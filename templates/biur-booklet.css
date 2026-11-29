@@ -119,3 +119,11 @@ li { margin-bottom: 1.5mm; }
 .steps li::before { background: none; height: auto; border-radius: 0; top: -1.2mm; right: 0; }
 /* The first section under a part heading, wrapped in .opening: no second rule under the part's rule. */
 h2 + .opening > h3:first-child { border-top: none; padding-top: 0; margin-top: 2mm; }
+
+/* A back page that carries one passage (פדה בשלום, 2026-11-29: the sicha of ח' מרחשון תשנ"ב):
+   the title, the source above the passage, the passage at reading size, the QR. */
+.sicha-page .wordmark { margin-bottom: 5mm; }
+.sicha-src { display: block; text-align: center; font-weight: 700; font-size: 13.5pt; margin: 0 0 5mm; }
+.works .sicha p { font-size: 12.5pt; line-height: 1.75; margin: 0 0 4mm; }
+.sicha-page img.qr { width: 28mm; height: 28mm; }
+.sicha-page p:has(img) { margin-top: 7mm; }
