@@ -53,7 +53,9 @@ teacher; nothing is lost). There is no queue: everything appears at once, and th
 ## 4. Data (the same Firebase project, free plan)
 
 `groups/{groupId}/posts/{postId}`: `kind` (`here` | `msg`), `uid`, `name`, `place`, `text`, `parentId`, `teacher`,
-`hidden`, `at`. A check-in's id is `here_<uid>`. `groups/{groupId}/pace/{uid}`: `last`.
+`hidden`, `at`; later `also` (the count of "גם אני תהיתי" / "תודה") and `hideReason`. A check-in's id is `here_<uid>`.
+`groups/{groupId}/pace/{uid}`: `last`. `groups/{groupId}/also/{postId}_{uid}`: `post`, `uid`, `at` (one per reader
+per post, written with the counter).
 Rules: `docs/onboarding-firestore.rules` (to paste into chayolei's `firestore.rules`), and one composite index
 (`posts`: `hidden` ↑, `at` ↓).
 
@@ -82,3 +84,46 @@ Before that, `site/padah/index.html?demo` runs the whole page in one browser wit
 The חיילי wellspring (`/maayan/...`, sign-in by email) stays where it is for now, out of the reader's path: the site's
 "join" links point to the group. The group is the door; if a reader later wants answers by email or to join the
 work, that is a step they choose, not one in front of the first word.
+
+## 6. What brings them back (research, 2026-11-30)
+
+Ronnie: "make the experience smarter ... research how the top networks do it ... don't do things without reason."
+A research pass (communities, forums, study groups, with sources) found one lever above the rest: **a newcomer whose
+first post is answered comes back** (Usenet, 2,777 newcomers: 56% posted again with a reply against 44% without,
+Joyce & Kraut 2006; on Wikipedia, rejection of a first good-faith edit predicts leaving, Halfaker et al., across 740
+wikis). A teacher's mere presence did not move participation in a randomized MOOC test (Tomkin & Charlevoix 2014); the
+reply does. With no email and no push, the work is to let the answer reach the reader.
+
+Built, by Ronnie's choice:
+
+| What | Why | On the page |
+|---|---|---|
+| The answer reaches the reader | the reply effect | a returning reader whose question was answered sees first "משה, המלמד ענה על שאלתך ↓"; one tap opens the answer (marked חדש), then the banner is gone; after sending: when the answer comes and how to find the page again |
+| A fixed weekly time | a known time is a reason to return without notifications; weekly fits Shabbos (Daf Yomi, the Rambam cycle) | "המלמד עונה על השאלות בכל יום ראשון בערב." under the title |
+| One-tap "גם אני תהיתי" | most readers never post (90-9-1), mostly from shyness; GitHub's reactions replaced "+1" noise | on a reader's question; "תודה" on the teacher's words; once per reader; also shows the teacher what to answer first |
+| A specific prompt | posts with a clear request get answered more (Burke et al. 2007) | "איזה עמוד עצר אתכם? מה הייתם שואלים את המלמד?" |
+| Hide with a reason | silent removal drives newcomers away; removals with an explanation do better (Jhaver et al. 2019) | the teacher's hide asks for one line; the author alone sees it |
+| WhatsApp as the way back only | WhatsApp reaches nearly all Israelis; Torah projects use admin-only links (Hadran, Mizrachi); a channel hides numbers | `WHATSAPP_CHANNEL` in the page: once set, buttons after check-in, after sending, and under "להישאר קרובים" |
+| Opening posts, under Ronnie's name | no one posts into an empty room; founders' early posts predict a community's first contributors (951 subreddits, 2024); never fake readers | `docs/onboarding-seed-padah.md`, a draft for him to approve |
+
+Not built, on purpose: daily streaks (Shabbos breaks them), "N online now" (shows an empty room; the count stays
+cumulative), badges and trust levels (nothing to delegate with one teacher), multi-question onboarding, an open
+WhatsApp discussion group (numbers exposed, spam, the teacher buried), push and add-to-home-screen (wrong first step
+for older readers), chavrusa matching (needs coordinators and contact details). Later, once the wall is busy: readers
+taking chapters toward a shared siyum, kept apart from dedications; and on the next booklet, the address in plain text
+under the QR for readers who cannot scan.
+
+Tested on the emulators with two phones (`?emu=local`): A asks, the teacher answers, B taps "גם אני תהיתי" (a second
+tap does nothing), B's off-topic post is hidden with a reason B alone sees, A returns to "שרה, המלמד ענה על שאלתך ↓",
+opens it, and the banner does not come back. Rules: 19 emulator tests.
+
+### Publishing the opening posts
+
+1. Ronnie reads `docs/onboarding-seed-padah.md`, changes what he wants, and sets `status: approved` in its front matter.
+2. `python scripts/group-seed.py docs/onboarding-seed-padah.md` writes `site/padah/seed.json` (it refuses a draft, and
+   any post over 1000 characters); commit, then `bash scripts/deploy-site.sh`.
+3. Ronnie opens `esoterics611.github.io/padah?teacher` on his phone, signs in (כניסת המלמד), and taps
+   "לפרסם את הפוסטים הפותחים". They go up one every 16 seconds (the rules' pace holds the teacher too), last first,
+   so the welcome ends on top; about two minutes with the page open. A post already on the wall is skipped, so the
+   button can be tapped again after a stop; it disappears once all are up. No reader ever sees it.
+
