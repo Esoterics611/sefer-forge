@@ -185,6 +185,11 @@
 
   <div id="teacherBox" hidden class="panel">
     <div class="act"><button class="b" id="teacherIn" type="button">כניסת המלמד</button><span class="hint" id="teacherState"></span></div>
+    <!-- The opening posts Ronnie approved (seed.json, from scripts/group-seed.py), for the teacher alone -->
+    <div id="seedBox" hidden style="margin-top:12px">
+      <button class="b" id="seedGo" type="button"></button>
+      <p class="hint" id="seedState" style="margin:8px 0 0"></p>
+    </div>
   </div>
 
   <p class="foot">נשמר רק מה שכתבתם, והשם והמקום שבחרתם. בלי אימייל ובלי מעקב. מה שכתבתם אפשר למחוק. לפנייה: <a href="mailto:esoterics611@gmail.com">esoterics611@gmail.com</a></p>
@@ -492,6 +497,33 @@ function paintWall() {
   paintAnswered();
 }
 
+// ─── The opening posts (teacher only) ─────────────────────────────────────────────────
+let seed = null, seeding = false;
+async function paintSeed() {
+  if (!be?.teacher || seeding) { if (!be?.teacher) $('seedBox').hidden = true; return; }
+  if (seed === null) {
+    try { const r = await fetch('seed.json', { cache: 'no-store' }); seed = r.ok ? (await r.json()).posts || [] : []; }
+    catch { seed = []; }
+  }
+  const up = new Set(posts.filter(p => p.teacher && p.kind === 'msg').map(p => p.text.trim()));
+  const pending = seed.filter(t => !up.has(t.trim()));
+  $('seedBox').hidden = !pending.length;
+  $('seedGo').textContent = `לפרסם את הפוסטים הפותחים (${pending.length})`;
+  $('seedGo').onclick = () => publishSeed(pending);
+}
+async function publishSeed(pending) {
+  // Last first, so the first ends at the top of the wall; one every 16 seconds (the rules' pace, the teacher's too).
+  seeding = true; $('seedGo').disabled = true;
+  const list = [...pending].reverse();
+  for (let i = 0; i < list.length; i++) {
+    $('seedState').textContent = `מפרסם ${i + 1} מתוך ${list.length}… נא להשאיר את הדף פתוח.`;
+    if (!(await safe(() => be.post(list[i], '', '', null)))) { $('seedState').textContent = `נעצר אחרי ${i} מתוך ${list.length}. לחצו שוב כדי להמשיך.`; break; }
+    if (i < list.length - 1) await new Promise(r => setTimeout(r, 16000));
+    if (i === list.length - 1) $('seedState').textContent = `פורסמו כל ${list.length} הפוסטים הפותחים.`;
+  }
+  seeding = false; $('seedGo').disabled = false; paintSeed();
+}
+
 async function safe(fn) {
   $('err').textContent = '';
   try { await fn(); return true; }
@@ -560,11 +592,11 @@ if (be) {
   if (DEMO) $('demoBar').hidden = false;
   if (params.has('teacher')) {
     $('teacherBox').hidden = false;
-    const st = () => { $('teacherState').textContent = be.teacher ? 'את/ה מחובר/ת כמלמד' : ''; $('teacherIn').hidden = be.teacher; };
+    const st = () => { $('teacherState').textContent = be.teacher ? 'את/ה מחובר/ת כמלמד' : ''; $('teacherIn').hidden = be.teacher; paintSeed(); };
     $('teacherIn').onclick = async () => { await safe(() => be.teacherSignIn()); st(); paintWall(); };
     st();
   }
-  be.watch(list => { posts = list; paintHere(); paintWall(); },
+  be.watch(list => { posts = list; paintHere(); paintWall(); paintSeed(); },
     e => { console.error(e); $('wall').innerHTML = '<p class="err">החבורה לא נטענה. רעננו את הדף בעוד רגע.</p>'; });
 }
 </script>

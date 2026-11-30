@@ -117,3 +117,13 @@ Tested on the emulators with two phones (`?emu=local`): A asks, the teacher answ
 tap does nothing), B's off-topic post is hidden with a reason B alone sees, A returns to "שרה, המלמד ענה על שאלתך ↓",
 opens it, and the banner does not come back. Rules: 19 emulator tests.
 
+### Publishing the opening posts
+
+1. Ronnie reads `docs/onboarding-seed-padah.md`, changes what he wants, and sets `status: approved` in its front matter.
+2. `python scripts/group-seed.py docs/onboarding-seed-padah.md` writes `site/padah/seed.json` (it refuses a draft, and
+   any post over 1000 characters); commit, then `bash scripts/deploy-site.sh`.
+3. Ronnie opens `esoterics611.github.io/padah?teacher` on his phone, signs in (כניסת המלמד), and taps
+   "לפרסם את הפוסטים הפותחים". They go up one every 16 seconds (the rules' pace holds the teacher too), last first,
+   so the welcome ends on top; about two minutes with the page open. A post already on the wall is skipped, so the
+   button can be tapped again after a stop; it disappears once all are up. No reader ever sees it.
+
