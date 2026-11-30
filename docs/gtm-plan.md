@@ -3,8 +3,7 @@
 > Written 2026-11-30 at Ronnie's request (`prompts/gtm-plan.md`). The research was read on 2026-11-30, and every
 > outside fact carries a source number [S#] listed at the end. Settled with Ronnie on 2026-11-30: **3–4 hours a week,
 > no ad budget** (tools only: a second phone number); **his voice, no camera**; **Chayolei not public yet, its names
-> reserved**. Languages: his answer did not come through. Until he decides (D1), the plan uses Hebrew and English
-> first, with French made by script.
+> reserved**; **Hebrew and English first, French by script**.
 >
 > **For Claude sessions.** Carry the plan out week by week from §4. Each week's posts are prepared in
 > `gtm/week-NN/` for Ronnie to approve (B6). These rules hold for every post:
@@ -83,7 +82,7 @@ Phone lines and Sefaria (775,000 monthly users in 2024 [S36]) are later steps (D
 
 | Channel | Sefer Forge | Chayolei |
 |---|---|---|
-| WhatsApp | Channel "ספר פורג'" (Hebrew); an English one when D1 says so | None |
+| WhatsApp | Channel "ספר פורג'" (Hebrew); an English one from week 7 if Ronnie wants one (D1) | None |
 | YouTube | The existing channel, named Sefer Forge, with a playlist per series and language | Handle reserved, empty |
 | Instagram | One account, English captions, Hebrew sources in the images | Handle reserved, empty |
 | Facebook | A Page, fed by the same posts | None until launch |
@@ -400,7 +399,7 @@ Ronnie's hours are the column that matters. Claude's work is separate.
 | 4 | Sun 20 – Fri 25 Dec | י׳ טבת (fast, Sunday) – ט״ו טבת | Rhythm. On the 10th of Teves the Sunday post goes out after the fast ends, or on Monday | 3 |
 | 5 | Sun 27 Dec – Fri 1 Jan | י״ז–כ״ב טבת | Rhythm. **Day-30 review** (Wed 30 Dec): reset the 60- and 90-day targets from the first month; drop or keep each format | 3.5 |
 | 6 | Sun 3 – Fri 8 Jan | כ״ד טבת – כ״ט טבת | Rhythm. Reddit may start (optional). A second WhatsApp admin may be invited (D2) | 3 |
-| 7 | Sun 10 – Fri 15 Jan | ב׳–ז׳ שבט | <ul><li>Ronnie's voice: the first clip from a שער היחוד lesson (B10) as a Short and a Reel</li><li>Podcast starts (B9, 2 a week)</li><li>An English WhatsApp channel if D1 says so</li></ul> | 3.5 |
+| 7 | Sun 10 – Fri 15 Jan | ב׳–ז׳ שבט | <ul><li>Ronnie's voice: the first clip from a שער היחוד lesson (B10) as a Short and a Reel</li><li>Podcast starts (B9, 2 a week)</li><li>An English WhatsApp channel, if Ronnie wants one (D1)</li></ul> | 3.5 |
 | 8 | Sun 17 – Fri 22 Jan | ט׳–י״ד שבט (Yud Shevat, Monday) | Rhythm with a clip. Tu BiShvat falls on Shabbos (23 January), so any post for it goes out on Thursday | 3 |
 | 9 | Sun 24 – Fri 29 Jan | ט״ז–כ״א שבט | Rhythm. **Day-60 review** (Fri 29 Jan, done on Thu 28): more of the best format, less of the weakest | 3.5 |
 | 10 | Sun 31 Jan – Fri 5 Feb | כ״ג–כ״ח שבט | Rhythm. If the Hebrew voice is in (B11), the Hebrew episodes start, linked from WhatsApp | 3 |
@@ -554,7 +553,7 @@ in three cities. Meta Business Suite is scheduled by hand, so Ronnie checks the 
 
 | # | Decision | Recommendation |
 |---|---|---|
-| D1 | **Languages first.** Your answer came through as "something else" with no text | Hebrew (WhatsApp, the group) and English (YouTube, Instagram) first, with French made by script on YouTube. An English WhatsApp channel in week 7 only if you want one |
+| D1 | **Languages first.** **Decided** (Ronnie, 2026-11-30): Hebrew and English first, French by script | Hebrew goes on WhatsApp and the group, English on YouTube and Instagram, and French on YouTube by script. Still open: an English WhatsApp channel in week 7, only if you want one |
 | D2 | **The phone number.** What was found: <ul><li>a channel is made from a WhatsApp account, and followers never see the admin's number [S1, S2]</li><li>a channel can have up to 16 admins, but the invitation comes from the owner's personal account, so every invited admin sees the owner's number [S3]</li><li>one number serves one app on a phone; two apps (WhatsApp and WhatsApp Business) on one phone need two numbers, which a dual-SIM or eSIM phone allows (third-party guides; the official page was not found [S9])</li><li>Meta's business verification asks for documents with the legal name and an address or phone number [S10]</li><li>YouTube's phone verification covers at most two channels a year per number [S11†]</li></ul> | **A dedicated number.** A prepaid second SIM or eSIM, with WhatsApp Business on it. The channel is created and owned from it, your personal account and any helper are invited as admins and see only that number, and it is the number for business verification later. It is never published: contact stays esoterics611@gmail.com |
 | D3 | **The episodes go public.** All 24 uploaded and the 64 queued, with the AI-voice disclosure, not for kids (as now) | Yes, after the one-video test in week 1. If the video is locked, the audit form (free; it also raises the quota) |
 | D4 | **The read-along of פדה בשלום** (2:25:24, synthetic voice) | Keep it on YouTube only, with the voice disclosed. The label speaks of the voice, not of how the text was made. Clips from it on Instagram only in your own voice. Or hold it until you read parts yourself |
