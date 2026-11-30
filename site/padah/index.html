@@ -85,6 +85,8 @@
   .more a { display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
     text-decoration: none; color: var(--text); font-size: 15px; }
   .more a b { display: block; font-size: 16px; color: var(--accent); }
+  .more .soon { background: transparent; border: 1px dashed var(--border); border-radius: 12px; padding: 12px 14px; font-size: 15px; color: var(--muted); }
+  .more .soon b { display: block; font-size: 16px; color: var(--muted); }
   .rhythm { margin: 8px 0 0; font-size: 15px; color: var(--text); }
   .rhythm b { color: var(--gold); }
   .answered { display: block; width: 100%; text-align: start; margin: 16px 0 0; padding: 14px 16px; border: 2px solid var(--gold);
@@ -177,6 +179,7 @@
     <div class="more">
       <a id="share" href="#"><b>לשתף חבר</b>לשלוח את החבורה בווטסאפ</a>
       <a class="channel-link channel-card" href="#" hidden><b>ערוץ הווטסאפ</b>התשובות של יום ראשון, ישר לטלפון</a>
+      <div class="channel-soon soon"><b>ערוץ הווטסאפ</b>בקרוב: התשובות של יום ראשון, ישר לטלפון</div>
       <a href="../samples/padah-beshalom/padah-beshalom.pdf"><b>החוברת כולה</b>72 עמודים, להורדה</a>
       <a href="../he/library.html"><b>עוד טקסטים</b>שער היחוד, התפילה, ועוד</a>
       <a href="../he/dedicate.html#padah-beshalom"><b>להקדיש</b>לעילוי נשמה או לזכות</a>
@@ -579,6 +582,7 @@ $('selfLink').href = 'https://wa.me/?text=' + encodeURIComponent('החבורה �
 if (WHATSAPP_CHANNEL) {
   for (const a of document.querySelectorAll('.channel-link')) { a.href = WHATSAPP_CHANNEL; a.target = '_blank'; a.rel = 'noopener'; }
   for (const el of document.querySelectorAll('.channel-btn, .channel-card, .channel-line')) el.hidden = false;
+  document.querySelector('.channel-soon').hidden = true;
 }
 paintHello();
 

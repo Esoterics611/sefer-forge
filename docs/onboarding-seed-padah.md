@@ -1,7 +1,7 @@
 ---
-title: The opening posts of the פדה בשלום readers' group (draft, for Ronnie to approve)
+title: The opening posts of the פדה בשלום readers' group (approved by Ronnie, 2026-11-30)
 group: padah-beshalom
-status: draft
+status: approved
 ---
 
 # The opening posts: פדה בשלום נפשי
