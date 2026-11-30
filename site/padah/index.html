@@ -85,6 +85,20 @@
   .more a { display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
     text-decoration: none; color: var(--text); font-size: 15px; }
   .more a b { display: block; font-size: 16px; color: var(--accent); }
+  .rhythm { margin: 8px 0 0; font-size: 15px; color: var(--text); }
+  .rhythm b { color: var(--gold); }
+  .answered { display: block; width: 100%; text-align: start; margin: 16px 0 0; padding: 14px 16px; border: 2px solid var(--gold);
+    border-radius: 14px; background: var(--surface); color: var(--text); font: 600 18px/1.4 system-ui, sans-serif; cursor: pointer; }
+  .answered small { display: block; font-weight: 400; font-size: 14px; color: var(--muted); }
+  .post.new { outline: 3px solid var(--gold); outline-offset: 2px; }
+  .new-mark { background: var(--gold); color: #fff; border-radius: 6px; padding: 0 6px; font-size: 12px; font-weight: 700; }
+  .tools .also { color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 3px 10px; }
+  .tools .also.done { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); cursor: default; }
+  .also-n { font-size: 14px; color: var(--muted); padding: 4px 0; }
+  .hid-note { margin: 8px 0 0; padding: 8px 10px; border-radius: 8px; background: var(--bg); font-size: 14px; color: var(--del); }
+  .sent { border-color: var(--gold); }
+  .wa { display: inline-block; margin-top: 8px; padding: 10px 16px; border-radius: 10px; background: #1f8f4e; color: #fff;
+    text-decoration: none; font-weight: 600; font-size: 16px; }
   .demo-bar { background: #fff3c4; color: #5c4600; text-align: center; font-size: 14px; padding: 6px 12px; }
   .foot { font-size: 13px; color: var(--muted); margin-top: 28px; }
   @media (prefers-color-scheme: dark) { body { background: var(--bg); } .face { border-color: var(--bg); } .demo-bar { background: #4a3d10; color: #ffe9a6; } }
@@ -108,6 +122,10 @@
     </div>
   </section>
   <p class="g-lead">כאן נפגשים מי שלומדים את המאמר. מודיעים שהגעתם, כותבים מה נגע בכם, שואלים, והמלמד עונה. בלי הרשמה ובלי סיסמה.</p>
+  <p class="rhythm"><b>המלמד עונה על השאלות בכל יום ראשון בערב.</b></p>
+
+  <!-- A returning reader whose question was answered sees it first (docs/onboarding.md §6) -->
+  <button class="answered" id="answered" type="button" hidden></button>
 
   <div class="here" id="here" hidden>
     <div class="faces" id="faces"></div>
@@ -125,17 +143,26 @@
       <label class="f"><span>מאיפה? (לא חובה)</span><input id="place" maxlength="40" placeholder="למשל: צפת"></label>
     </div>
     <div class="act"><button class="b" id="saveWho" type="button">שמירה</button><button class="b ghost" id="skipWho" type="button">אחר כך</button></div>
+    <p class="hint channel-line" hidden>התשובות של יום ראשון גם בערוץ הווטסאפ: <a class="channel-link" href="#">להצטרף לערוץ</a></p>
   </section>
 
   <!-- 3. Write -->
   <section class="panel" id="write">
     <h2>לכתוב לחבורה</h2>
-    <textarea id="text" maxlength="1000" placeholder="שאלה על המאמר, מחשבה, מה נגע בכם, או סתם שלום"></textarea>
+    <textarea id="text" maxlength="1000" placeholder="איזה עמוד עצר אתכם? מה הייתם שואלים את המלמד? (אפשר גם סתם לומר שלום)"></textarea>
     <div class="act">
       <button class="b" id="send" type="button">שליחה</button>
       <span class="hint" id="asName"></span>
       <span class="err" id="err" role="alert"></span>
     </div>
+  </section>
+
+  <!-- After sending: when the answer comes, and how to find the way back -->
+  <section class="panel sent" id="sent" hidden>
+    <h2>נשלח. תודה!</h2>
+    <p style="margin:0">המלמד עונה ביום ראשון בערב. כשתחזרו לדף הזה, התשובה תחכה לכם ראשונה למעלה.</p>
+    <a class="wa channel-link channel-btn" href="#" hidden>לקבל את התשובות בערוץ הווטסאפ</a>
+    <p class="hint" style="margin:10px 0 0">כדי למצוא את הדף שוב: <a id="selfLink" href="#">לשלוח את הקישור לעצמכם בווטסאפ</a></p>
   </section>
 
   <!-- The wall -->
@@ -149,7 +176,7 @@
     <h2 style="font-family:'Frank Ruhl Libre',serif;font-size:22px;margin:28px 0 8px">להישאר קרובים</h2>
     <div class="more">
       <a id="share" href="#"><b>לשתף חבר</b>לשלוח את החבורה בווטסאפ</a>
-      <a id="waGroup" href="#" hidden><b>קבוצת הווטסאפ</b>הודעה כשהמלמד עונה</a>
+      <a class="channel-link channel-card" href="#" hidden><b>ערוץ הווטסאפ</b>התשובות של יום ראשון, ישר לטלפון</a>
       <a href="../samples/padah-beshalom/padah-beshalom.pdf"><b>החוברת כולה</b>72 עמודים, להורדה</a>
       <a href="../he/library.html"><b>עוד טקסטים</b>שער היחוד, התפילה, ועוד</a>
       <a href="../he/dedicate.html#padah-beshalom"><b>להקדיש</b>לעילוי נשמה או לזכות</a>
@@ -166,7 +193,7 @@
 <script type="module">
 // ─── Settings ─────────────────────────────────────────────────────────────────────────
 const GROUP = 'padah-beshalom';
-const GROUP_WHATSAPP = '';            // a WhatsApp group invite link, if there is one; empty hides the button
+const WHATSAPP_CHANNEL = '';          // the Sefer Forge WhatsApp channel's link (whatsapp.com/channel/...); empty hides its buttons
 const PAGE_URL = 'https://esoterics611.github.io/padah';
 const FIREBASE = {
   apiKey: 'AIzaSyBWqojlpdFeYFyewlWDrHsucw10XnWs6V8',
@@ -233,12 +260,23 @@ async function firestoreBackend() {
   const be = {
     get uid() { return auth.currentUser?.uid || null; },
     get teacher() { return teacher; },
+    // What everyone sees, plus the reader's own hidden posts (so they see the teacher's reason); the teacher sees all.
     watch(cb, onErr) {
-      const view = q => F.onSnapshot(q, s => cb(s.docs.map(d => {
-        const x = d.data(); return { id: d.id, ...x, at: x.at?.toMillis?.() ?? Date.now() };
-      })), onErr);
-      let stop = view(F.query(posts, F.where('hidden', '==', false), F.orderBy('at', 'desc'), F.limit(300)));
-      onAuth = () => { if (teacher) { stop(); stop = view(F.query(posts, F.orderBy('at', 'desc'), F.limit(300))); } };
+      let pub = [], mine = [], stopMine = null, mineOf = null;
+      const rows = s => s.docs.map(d => { const x = d.data(); return { id: d.id, ...x, at: x.at?.toMillis?.() ?? Date.now() }; });
+      const emit = () => { const m = new Map(); for (const p of [...pub, ...mine]) m.set(p.id, p); cb([...m.values()]); };
+      let stop = F.onSnapshot(F.query(posts, F.where('hidden', '==', false), F.orderBy('at', 'desc'), F.limit(300)), s => { pub = rows(s); emit(); }, onErr);
+      const follow = () => {
+        const u = auth.currentUser;
+        if (teacher) {
+          stop(); stopMine?.(); mine = [];
+          stop = F.onSnapshot(F.query(posts, F.orderBy('at', 'desc'), F.limit(300)), s => { pub = rows(s); emit(); }, onErr);
+        } else if (u && mineOf !== u.uid) {
+          stopMine?.(); mineOf = u.uid;
+          stopMine = F.onSnapshot(F.query(posts, F.where('uid', '==', u.uid), F.where('hidden', '==', true)), s => { mine = rows(s); emit(); }, () => {});
+        }
+      };
+      onAuth = follow; follow();
     },
     async checkIn(name, place) {
       const u = await uid();
@@ -254,7 +292,15 @@ async function firestoreBackend() {
       await batch.commit();
     },
     remove: id => F.deleteDoc(F.doc(posts, id)),
-    setHidden: (id, hidden) => F.updateDoc(F.doc(posts, id), { hidden }),
+    setHidden: (id, hidden, reason = '') => F.updateDoc(F.doc(posts, id), { hidden, hideReason: hidden ? reason : '' }),
+    // "גם אני תהיתי" / "תודה": one per reader per post, a marker beside the counter, in one write.
+    async also(id) {
+      const u = await uid();
+      const batch = F.writeBatch(db);
+      batch.set(F.doc(db, 'groups', GROUP, 'also', id + '_' + u), { post: id, uid: u, at: F.serverTimestamp() });
+      batch.update(F.doc(posts, id), { also: F.increment(1) });
+      await batch.commit();
+    },
     async teacherSignIn() { await A.signInWithPopup(auth, new A.GoogleAuthProvider()); },
   };
   await ready;
@@ -274,7 +320,7 @@ function demoBackend() {
   let me = local.get('demoUid') || ('me' + Math.random().toString(36).slice(2, 8));
   local.set('demoUid', me);
   let listener = () => {};
-  const save = () => { local.set('demo', all); listener(all.filter(p => !p.hidden || be.teacher)); };
+  const save = () => { local.set('demo', all); listener(all.filter(p => !p.hidden || be.teacher || p.uid === me)); };
   const be = {
     uid: me, teacher: params.has('teacher'),
     watch(cb) { listener = cb; save(); },
@@ -288,7 +334,8 @@ function demoBackend() {
       save();
     },
     async remove(id) { all = all.filter(p => p.id !== id); save(); },
-    async setHidden(id, hidden) { all.find(p => p.id === id).hidden = hidden; save(); },
+    async setHidden(id, hidden, reason = '') { Object.assign(all.find(p => p.id === id), { hidden, hideReason: hidden ? reason : '' }); save(); },
+    async also(id) { const p = all.find(p => p.id === id); p.also = (p.also || 0) + 1; save(); },
     async teacherSignIn() { be.teacher = true; save(); },
   };
   return be;
@@ -321,22 +368,77 @@ function paintHere() {
   $('hereN').append(b, ` ${heres.length === 1 ? 'קורא כבר כאן' : 'קוראים כבר כאן'}` + (names.length ? `: ${names.join(', ')}${heres.length > names.length ? ' ועוד' : ''}` : ''));
 }
 
+// The reader's own questions, and the teacher's answers to them they have not opened yet.
+const seen = new Set(local.get('seen') || []);
+const alsoDone = new Set(local.get('also') || []);
+function freshAnswers() {
+  if (!be || be.teacher) return [];
+  const mine = new Set(posts.filter(p => p.kind === 'msg' && !p.parentId && p.uid === be.uid).map(p => p.id));
+  return posts.filter(p => p.teacher && p.parentId && mine.has(p.parentId) && !p.hidden && !seen.has(p.id)).sort((a, b) => a.at - b.at);
+}
+function paintAnswered() {
+  const fresh = freshAnswers();
+  $('answered').hidden = !fresh.length;
+  if (!fresh.length) return;
+  $('answered').innerHTML = '';
+  $('answered').append((me.name ? me.name + ', ' : '') + (fresh.length === 1 ? 'המלמד ענה על שאלתך ↓' : `המלמד ענה לך ${fresh.length} פעמים ↓`));
+  const sm = document.createElement('small'); sm.textContent = 'לחצו כדי לקרוא את התשובה'; $('answered').append(sm);
+  $('answered').onclick = () => {
+    document.getElementById('post-' + fresh[0].id)?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    for (const a of fresh) seen.add(a.id);
+    local.set('seen', [...seen]);
+    $('answered').hidden = true;
+  };
+}
+
+async function react(p, b) {
+  if (alsoDone.has(p.id)) return;
+  alsoDone.add(p.id); local.set('also', [...alsoDone]);
+  b.classList.add('done'); b.textContent = `${p.teacher ? 'תודה' : 'גם אני תהיתי'} ✓ · ${(p.also || 0) + 1}`;
+  try { await be.also(p.id); } catch (e) { console.error(e); }   // already counted from another tab: it stays marked
+}
+
 let replyOpen = null;
 function postEl(p, replies) {
   const el = document.createElement('article');
-  el.className = 'post' + (p.teacher ? ' t' : '');
+  const isNew = p.teacher && p.parentId && freshAnswers().some(a => a.id === p.id);
+  el.className = 'post' + (p.teacher ? ' t' : '') + (isNew ? ' new' : '');
+  el.id = 'post-' + p.id;
   const who = document.createElement('div'); who.className = 'who';
   const nm = document.createElement('b'); nm.textContent = p.teacher ? (p.name || 'המלמד') : label(p);
   who.append(face(p.teacher ? 'מ' : p.name, p.uid), nm);
   if (p.teacher) { const t = document.createElement('span'); t.className = 'badge'; t.textContent = 'המלמד'; who.append(t); }
   who.append(' · ' + ago(p.at));
-  if (p.hidden) { const h = document.createElement('span'); h.className = 'hidden-mark'; h.textContent = '(מוסתר)'; who.append(h); }
+  if (isNew) { const n = document.createElement('span'); n.className = 'new-mark'; n.textContent = 'חדש'; who.append(n); }
+  if (p.hidden && be.teacher) { const h = document.createElement('span'); h.className = 'hidden-mark'; h.textContent = p.hideReason ? `(מוסתר: ${p.hideReason})` : '(מוסתר)'; who.append(h); }
   const txt = document.createElement('p'); txt.className = 'txt'; txt.textContent = p.text;
   const tools = document.createElement('div'); tools.className = 'tools';
-  if (!p.parentId) tools.append(btn('להגיב', () => { replyOpen = replyOpen === p.id ? null : p.id; paintWall(); }));
+  // "גם אני תהיתי" on a reader's question, "תודה" on the teacher's words; one tap, one per reader.
+  const kind = p.hidden || p.kind !== 'msg' ? null : p.teacher ? 'תודה' : !p.parentId ? 'גם אני תהיתי' : null;
+  if (kind && p.uid !== be.uid) {
+    const done = alsoDone.has(p.id);
+    const b = btn(`${kind}${done ? ' ✓' : ''}${p.also ? ' · ' + p.also : ''}`, () => react(p, b), 'also' + (done ? ' done' : ''));
+    tools.append(b);
+  } else if (kind && p.also) {
+    const n = document.createElement('span'); n.className = 'also-n';
+    n.textContent = p.teacher ? `${p.also} הודו` : (p.also === 1 ? 'עוד קורא תהה על זה' : `עוד ${p.also} קוראים תהו על זה`);
+    tools.append(n);
+  }
+  if (!p.parentId && !p.hidden) tools.append(btn('להגיב', () => { replyOpen = replyOpen === p.id ? null : p.id; paintWall(); }));
   if (p.uid === be.uid) tools.append(btn('מחיקה', async () => { if (confirm('למחוק את מה שכתבת?')) await safe(() => be.remove(p.id)); }, 'x'));
-  if (be.teacher) tools.append(btn(p.hidden ? 'להחזיר' : 'הסתרה', () => safe(() => be.setHidden(p.id, !p.hidden)), 'x'));
-  el.append(who, txt, tools);
+  if (be.teacher) tools.append(btn(p.hidden ? 'להחזיר' : 'הסתרה', async () => {
+    if (p.hidden) return safe(() => be.setHidden(p.id, false));
+    const r = prompt('למה ההודעה מוסתרת? שורה אחת, והכותב לבדו יראה אותה. (לפרסומת: להשאיר ריק)', '');
+    if (r !== null) await safe(() => be.setHidden(p.id, true, r.trim().slice(0, 200)));
+  }, 'x'));
+  el.append(who, txt);
+  // The author of a hidden post sees why; no one else sees it.
+  if (p.hidden && !be.teacher && p.uid === be.uid) {
+    const h = document.createElement('p'); h.className = 'hid-note';
+    h.textContent = 'המלמד הסתיר את ההודעה מהחבורה' + (p.hideReason ? ': ' + p.hideReason : '.') + ' רק אתם רואים אותה.';
+    el.append(h);
+  }
+  el.append(tools);
   if (replies?.length || replyOpen === p.id) {
     const r = document.createElement('div'); r.className = 'replies';
     for (const c of replies || []) r.append(postEl(c));
@@ -387,6 +489,7 @@ function paintWall() {
   flush();
   if (!out.length) { const e = document.createElement('p'); e.className = 'hint'; e.textContent = 'עוד לא כתבו כאן. אתם הראשונים.'; out.push(e); }
   $('wall').replaceChildren(...out);
+  paintAnswered();
 }
 
 async function safe(fn) {
@@ -423,7 +526,11 @@ async function send() {
   const t = $('text').value.trim(); if (!t) { $('text').focus(); return; }
   $('send').disabled = true;
   if (!checkedIn) { await safe(() => be.checkIn(me.name, me.place)); checkedIn = true; local.set('checkedIn', true); local.set('lastTouch', Date.now()); }
-  if (await safe(() => be.post(t, me.name, me.place, null))) $('text').value = '';
+  if (await safe(() => be.post(t, me.name, me.place, null))) {
+    $('text').value = '';
+    $('sent').hidden = false;
+    $('sent').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
   $('send').disabled = false; paintHello();
 }
 
@@ -436,7 +543,11 @@ $('name').value = me.name; $('place').value = me.place;
 const shareText = 'קראת את פדה בשלום נפשי? יש חבורה של הקוראים: ' + PAGE_URL;
 $('share').href = 'https://wa.me/?text=' + encodeURIComponent(shareText);
 $('share').onclick = e => { if (navigator.share) { e.preventDefault(); navigator.share({ title: 'פדה בשלום נפשי · החבורה', text: shareText, url: PAGE_URL }).catch(() => {}); } };
-if (GROUP_WHATSAPP) { $('waGroup').href = GROUP_WHATSAPP; $('waGroup').hidden = false; }
+$('selfLink').href = 'https://wa.me/?text=' + encodeURIComponent('החבורה של פדה בשלום נפשי: ' + PAGE_URL);
+if (WHATSAPP_CHANNEL) {
+  for (const a of document.querySelectorAll('.channel-link')) { a.href = WHATSAPP_CHANNEL; a.target = '_blank'; a.rel = 'noopener'; }
+  for (const el of document.querySelectorAll('.channel-btn, .channel-card, .channel-line')) el.hidden = false;
+}
 paintHello();
 
 try {
