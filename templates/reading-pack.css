@@ -81,3 +81,10 @@ mark { background: var(--mark); color: inherit; font-weight: 700; padding: 0 0.5
 .todo { break-before: page; font-size: 13pt; line-height: 1.6; }
 .todo h2 { font-size: 22pt; text-align: center; }
 .todo li { margin: 0 0 1.5mm; }
+
+/* The guide (reading-guide.yaml): the run-on text broken into pieces, and short notes in small
+   type between them that carry the reader from one idea to the next. */
+p.t.cont { margin-top: -1.5mm; }
+p.gn { direction: ltr; text-align: left; font-size: 10.5pt; line-height: 1.4; color: var(--soft);
+       margin: 0 0 2mm 0; padding: 0.3mm 0 0.3mm 2.5mm; border-left: 1.4pt solid var(--rule);
+       break-after: avoid; break-inside: avoid; }

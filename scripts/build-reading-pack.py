@@ -9,6 +9,7 @@ Usage:
     python scripts/build-reading-pack.py <discourse> --ocr <file> # the OCR paragraphs it prints,
                                                                    # by address, for correcting
     python scripts/build-reading-pack.py <discourse> --png        # also page images for checking
+    python scripts/build-reading-pack.py <discourse> --check      # corrections and guide only, no PDF
 
 Reads <discourse>/places.yaml (the places) and <discourse>/reading-pack.yaml (title, the context
 around a place in words, which works print whole, the order of the works). A place from
@@ -16,6 +17,12 @@ hebrew.grimoar.cz prints from there; a place only in Gross's edition prints from
 sources/abulafia/gross/corrections.yaml applied (scripts/abulafia-gross.py stream). Stretches
 that touch are joined; each opens with the places it holds (number and summary as in
 places.md). The words the search looked for are marked.
+
+<discourse>/reading-guide.yaml (optional) breaks the text up and guides the reader through it:
+for a work and a paragraph's address, a list of items, each `at:` (the words a new piece starts
+with, once in the paragraph) and/or `note:` (a short note, printed in small type before that
+piece; with no `at`, before the paragraph). A long paragraph with no `at` of its own is broken
+at sentence ends into pieces of about AUTO_PIECE words. Only what prints changes.
 
 Writes <discourse>/reading-pack.md (the same text, for reading in the repository),
 output/reading/<discourse>.pdf and its HTML under output/reading/html/. Rendering: Chrome's
@@ -196,6 +203,56 @@ def ocr_dump(works: list[tuple[Stream, list[dict]]]) -> str:
     return "\n".join(out)
 
 
+# --- the guide: breaks in the run-on text and notes between the pieces ----------------------------
+
+AUTO_LONG, AUTO_PIECE, AUTO_TAIL = 130, 70, 25        # words: break a paragraph longer than AUTO_LONG
+SENT_CUT = re.compile(r"(?<=\S\S[.:?!])\s+(?=\S)")
+
+
+def load_guide(folder: Path) -> dict[str, dict[str, list[dict]]]:
+    f = folder / "reading-guide.yaml"
+    if not f.exists():
+        return {}
+    data = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+    return {wid: {str(a): list(items or []) for a, items in (paras or {}).items()}
+            for wid, paras in data.items()}
+
+
+def auto_cuts(text: str) -> list[int]:
+    """Positions to break a long paragraph at: sentence ends, pieces of about AUTO_PIECE words."""
+    if len(text.split()) <= AUTO_LONG:
+        return []
+    cuts, words, last = [], 0, 0
+    for m in SENT_CUT.finditer(text):
+        words = len(text[last:m.end()].split())
+        rest = len(text[m.end():].split())
+        if words >= AUTO_PIECE and rest >= AUTO_TAIL:
+            cuts.append(m.end())
+            last = m.end()
+    return cuts
+
+
+def pieces(text: str, items: list[dict], where: str, problems: list[str]) -> list[tuple[list[str], str]]:
+    """The paragraph as pieces, each with the notes printed before it."""
+    at_items = [it for it in items if it.get("at")]
+    cuts: dict[int, list[str]] = {0: []}
+    for pos in ([] if at_items else auto_cuts(text)):
+        cuts[pos] = []
+    for it in items:
+        pos = 0
+        if it.get("at"):
+            k = text.count(it["at"])
+            if k != 1:
+                problems.append(f"{where}: at found {k} times: {it['at']}")
+                continue
+            pos = text.index(it["at"])
+        cuts.setdefault(pos, [])
+        if it.get("note"):
+            cuts[pos].append(re.sub(r"\s+", " ", it["note"]).strip())
+    bounds = sorted(cuts)
+    return [(cuts[b], text[b:e].strip()) for b, e in zip(bounds, bounds[1:] + [len(text)])]
+
+
 # --- rendering ----------------------------------------------------------------------------------
 
 def marked(text: str, pats: list[re.Pattern]) -> str:
@@ -221,7 +278,8 @@ def gist(p: dict) -> str:
     return re.sub(r"\s+", " ", p["gist"]).strip()
 
 
-HEB_RUN = re.compile(r"\"?[\u0590-\u05FF][\u0590-\u05FF\s\"'״׳.,:;()\[\]\-0-9]*[\u0590-\u05FF\"'״׳]|[\u0590-\u05FF]")
+HEB_RUN = re.compile(r"\"?[\u0590-\u05FF](?:[\u0590-\u05FF\s\"'״׳.,:;()\[\]\-0-9]*[\u0590-\u05FF])?"
+                     r"(?:[\"'״׳](?![A-Za-z]))?")
 
 
 def mixed(text: str) -> str:
@@ -235,9 +293,13 @@ def mixed(text: str) -> str:
     return "".join(out)
 
 
-def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None) -> tuple[str, str]:
+def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None,
+           problems: list[str] | None = None) -> tuple[str, str]:
     data = yaml.safe_load((folder / "places.yaml").read_text(encoding="utf-8"))
     pats = [re.compile(t) for t in data["terms"]]
+    guide = load_guide(folder)
+    problems = [] if problems is None else problems
+    printed = set()
     css = Path("../../../templates/reading-pack.css")
     h = ['<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">',
          f'<title>{html.escape(cfg["title"])}</title><link rel="stylesheet" href="{css}"></head><body>',
@@ -277,8 +339,17 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None) -
                     h.append(f'<p class="sec">{html.escape(sec)}</p>')
                     md += [f"**{sec}**", ""]
                     last_sec = sec
-                h.append(f'<p class="t"><span class="ad" dir="ltr">{a}</span> {marked(t, pats)}</p>')
-                md += [f"<sub>{a}</sub> " + P.bold(t, pats), ""]
+                printed.add((st.sid, a))
+                for k, (notes, piece) in enumerate(pieces(t, guide.get(st.sid, {}).get(a, []), f"{st.sid} {a}", problems)):
+                    for note in notes:
+                        h.append(f'<p class="gn" dir="ltr">{mixed(note)}</p>')
+                        md += [f"> *{note}*", ""]
+                    if k == 0:
+                        h.append(f'<p class="t"><span class="ad" dir="ltr">{a}</span> {marked(piece, pats)}</p>')
+                        md += [f"<sub>{a}</sub> " + P.bold(piece, pats), ""]
+                    else:
+                        h.append(f'<p class="t cont">{marked(piece, pats)}</p>')
+                        md += [P.bold(piece, pats), ""]
             h.append('<div class="end"></div></div>')
         h.append("</section>")
     todo = [(st.title, a, re.search(r"\[(?:טבלה|ציור)[^\]]*\]", t).group(0))
@@ -294,6 +365,10 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None) -
             md.append(f"- {title} `{a}` {mark}")
         h.append("</ol></section>")
         md.append("")
+    for wid, paras in guide.items():
+        for a in paras:
+            if (wid, a) not in printed:
+                problems.append(f"{wid} {a}: in reading-guide.yaml but not printed")
     h.append("</body></html>")
     return "\n".join(h), "\n".join(md) + "\n"
 
@@ -342,7 +417,13 @@ def main(argv: list[str]) -> int:
     name = folder.name
     (OUT / "html").mkdir(parents=True, exist_ok=True)
     html_path, pdf_path = OUT / "html" / f"{name}.html", OUT / f"{name}.pdf"
-    page_html, md = render(folder, cfg, works, None)
+    guide_problems: list[str] = []
+    page_html, md = render(folder, cfg, works, None, guide_problems)
+    for p in guide_problems:
+        print("✗ guide:", p)
+    problems += guide_problems
+    if "--check" in argv:
+        return 1 if problems else 0
     html_path.write_text(page_html, encoding="utf-8")
     R.print_pdf(html_path, pdf_path)
     pages = page_of_works(pdf_path, works)

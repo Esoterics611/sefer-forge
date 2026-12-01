@@ -1,0 +1,758 @@
+# The guide through the reading pack (scripts/build-reading-pack.py): where the run-on text of a
+# paragraph is broken into pieces, and a short note in small type before a piece that carries the
+# reader from one idea to the next — what the argument is doing, how a letter play works, where a
+# saying comes from, where in Abulafia the same thing is opened (Ronnie, 2026-12-01: "break up the
+# run-on sentences and include in small letters your connections or brief capture of main ideas
+# guiding the flows ... not just repeat words from the section but help me connect").
+#
+# <work id>:
+#   <address>:                 the paragraph (L<line> in Gross's edition; "section.paragraph" for
+#     - note: ...              grimoar, quoted) — a note before the paragraph
+#     - at: "<words>"          a new piece starts at these words (exact, once in the paragraph)
+#       note: ...              and the note printed before it
+# A long paragraph with no `at` is broken at sentence ends by the script. Gematria and letter
+# exchanges in the notes are worked out from the text; "perhaps" marks a reading not stated there.
+
+shomer-mitzvah:
+  L4402:
+    - note: >-
+        The first page is lost; the text opens mid-argument. Three kinds of the learned: the masses
+        and their rabbis (Torah and mitzvah, with nothing sought beyond them), the philosophers
+        (Torah and mitzvah taken as mere parables), and the kabbalists, whose way alone is the way of
+        prophecy. Each of the first two stands near that way in one respect and far in another.
+    - at: "ודע שאלה הדרכים השלשה"
+      note: >-
+        The three kinds set against the three motions of nature: down to the centre (earth, water),
+        up from it (fire, air), around it (the spheres).
+    - at: "והביאור בזה הוא שכבר נודע"
+      note: >-
+        Each motion is double, by nature and by force: three become six. So each kind of the learned
+        both rises and falls (next paragraph).
+  L4452:
+    - at: "והמקובלים אשר הם המתנבאים לבדם"
+      note: >-
+        The prophets move around the truth, like the sun between east and west: "day" is the hour
+        the influx of the שכל הפועל shines on the soul, "night" the hour they reach for it and
+        nothing comes.
+  L4474:
+    - at: "ואמנם שני המינים הנזכרים הם שלמים"
+      note: >-
+        Back to the rabbis and the philosophers: what they lack is to be made good by prophets sent
+        to them.
+    - at: "כלומר ועתה אתה בני"
+      note: >-
+        The first turn to the reader, the young kohen the book is written for: find yourself among
+        the three; each kind divides further, down to single persons.
+  L4500:
+    - note: >-
+        Each person is a whole species to himself: knowing his own body and powers he knows the
+        general through the particular.
+    - at: "וביאור דבר זה שחמשת חושי"
+      note: >-
+        The five senses, with touch given to the fingertips, "the hands that act": the first hint of
+        the hands of the blessing.
+    - at: "כל אלה חברו אל עמק השדים"
+      note: >-
+        From here the text speaks in letters. All the senses gather around one drop, the seed: עץ
+        הדעת, desire with its "leaven" (שאור, חמץ: the יצר, Berachot 17a); טיפה סרוחה is Avot 3:1;
+        המלח holds the letters of לחם. ע"ז = 77, perhaps the number of מזל, "the prince of bodies".
+        He says these will be opened in their place.
+  L4532:
+    - note: >-
+        Five senses, four powers of nature (mixture, growth, life, speech): ה"ד, 5 and 4, bound
+        together in עץ.
+    - at: "והסוד כי שם עץ הוא"
+      note: >-
+        The key move. עץ by אתב"ש is ז"ה (ע for ז, צ for ה) = 12; and י"ב by אתב"ש is מ"ש, the letters of
+        שם. The tree is the Name, and the Name of twelve.
+    - at: "ולפי הדרך האחת המזג השוה"
+      note: >-
+        The balanced mixture is י"ד, the hand (14); "the joints of each hand are fourteen" (three to
+        each finger, two to the thumb), five fingers to each hand. The hands raised in the blessing:
+        "know the Name of the hand".
+    - at: "ועוד נודע שיש י' תוך"
+      note: >-
+        Water (מים) and wine (יין) both hold the י. ע (70) and צ (90) stand 10 below and above their
+        mean, 20 apart: so sun and moon, חכמה and בינה, mixed like water with wine.
+    - at: "וגם שם הקדש שווי חלקיו"
+      note: >-
+        The same with the Name: 26 = 13 + 13, אחד אחד; and יה (15) and וה (11) stand 2 above and
+        below 13, 4 apart.
+    - at: 'ואמנם עי"ן הוא ק"ל'
+      note: >-
+        Spelled out in full, the letters of עץ הדעת are multiples of the Name's 26: עין 130 = 5×26,
+        צדי 104 = 4×26, תיו 416 = 16×26. The tree of knowledge is built of Names.
+  L4566:
+    - note: >-
+        Man is made by the power of the Names. The ladder: from the masses to the rabbis, then the
+        philosophers, then the prophets — on each rung first one among them, then holding all of
+        them.
+    - at: "והיית לאיש שסודו"
+      note: >-
+        ל'בן א'דום י'רוק ש'חור: the initials spell לאיש, "ונהפכת לאיש אחר" (I Sam 10:6).
+    - at: "ולפיכך הדין נותן לך"
+      note: >-
+        The four verses of the lost first page: their first letters spell שלמה, the kohen's name;
+        inside them משה, his father; at their end מ"ה מ"ה (45, the Name spelled with א); the second
+        initials מלא"ך.
+    - at: "ואחר שהקדמתי"
+      note: >-
+        The plan: three gates, each opening with one of the three verses of the blessing.
+  L4621:
+    - note: >-
+        Why "שומר מצוה" (Eccl 8:5): one mitzvah weighs as the whole Torah. Deut 30:11-14 places it
+        in the mouth, the heart and the hands.
+    - at: "והעניין הוא שזה הדבר"
+      note: >-
+        Mouth, heart, hands are ספר, ספור, ספר (written, spoken, counted), the three of ספר יצירה
+        1:1, and the three ways of prophecy in knowing the Name. They are exactly the three acts of
+        the blessing: words, the Name in thought, the hands.
+    - at: "והנה מי ששומר המצוה הזאת"
+      note: >-
+        Who keeps it knows no evil: to him all being is true, so good. עת and משפט: time and judgment,
+        held in the heart.
+    - at: "ומזה ידע לב חכם"
+      note: >-
+        From the heart of man, to the heart of the middle world (the spheres) and of time, and from
+        them to their One governor.
+    - at: "ואמנם היתה כוונתי להתחיל"
+      note: >-
+        Two reasons for the title: שומר, guardians above guardians (Eccl 5:7); and לעבדה ולשמרה (Gen
+        2:15), study with deeds (Avot 5:14).
+  L4669:
+    - note: >-
+        Every act has four causes: matter, form, agent, end. The book will give the four causes of
+        the blessing.
+    - at: "וגם כוונתי בה למלאת"
+      note: >-
+        For whom it was written, and why: a kohen who knows what he does, who can tell the right
+        hand from the left, the blessing from its opposite: כף זכות and כף חובה.
+  L4700:
+    - note: >-
+        The blessing hangs on the Name: "כה" means "with the שם המפורש" (ספרי; Sotah 38a). The
+        Rambam hinted this in the Guide I:61-64; the mishnah of Sotah 7:6 gives the law.
+    - at: "ואמנם אנחנו נאמר תחלה"
+      note: >-
+        The four causes, three times over: mouth to bless, heart to think the Name, hands to form
+        known shapes. Their matter: ink for the written word, the holy tongue for the spoken,
+        blood for the thought. The holy tongue stands between them and decides.
+    - at: "והשכלים סודם ה'"
+      note: >-
+        Five on the right judge to the side of merit, five on the left to guilt, and the one Name
+        between them decides: ספר יצירה 1:3, "עשר אצבעות חמש כנגד חמש וברית יחיד מכוונת באמצע".
+        The ten fingers of the raised hands, with the Name in the middle.
+  L4754:
+    - note: >-
+        The agent is man, the kohen first; the end is that all receive the blessing through the
+        Name. Each cause has a cause above it, back to the first.
+    - at: "ואמנם ממה שראוי לדבר בו"
+      note: >-
+        The method of every gate: three readings of each verse. פשט for every Israelite, חכמה for
+        the Levites (the wise), the prophetic קבלה for the kohanim.
+  L4780:
+    - note: >-
+        The פשט, from the Rambam, Hilchot Tefillah 14: in the Temple the hands above the head, the
+        Name as written (יו"ד ה"א וא"ו ה"א), one blessing; outside, the hands at the shoulders, the
+        Name by its substitute (אל"ף דל"ת). After Shimon HaTzaddik it ceased; the Name was taught
+        once in seven years. Six times "כה תברכו".
+  L4810:
+    - note: >-
+        The way of חכמה: whoever is blessed in the Name is blessed. Providence follows the mind
+        (the Guide III:17-18): as a man attends to the Name, so the Name attends to him.
+    - at: "והנה הברכה והשמירה"
+      note: >-
+        The six forms of the blessing: ברכה (more good flowing) and שמירה (the flow not cut off)
+        here; אור פנים and חן in the second gate; נשיאות פנים and שלום in the third.
+    - at: "והנה הנמשך אחר החכמה"
+      note: >-
+        To the wise the blessing is more wisdom each day; the body follows the spirit.
+  L4847:
+    - note: >-
+        The way of קבלה agrees with both the other ways and adds what they cannot bear: so it is
+        given a handbreadth revealed and two covered, and to the fit student two revealed and one
+        covered.
+    - at: "ותכלית מה שיביאו אליו"
+      note: >-
+        Its end: the prophetic influx through the שכל הפועל, and bringing the blessing and the
+        guarding down through the Name.
+    - at: "ואומר כי דרכי הפשט הם כחומר"
+      note: >-
+        פשט is matter to חכמה, חכמה matter to קבלה. Each is a received tradition; each is climbed
+        the same way, first receiving, then connecting, and each climb harder than the last.
+  L4887:
+    - note: >-
+        The three ways are Israel, Levi and the kohanim, and the intellect's three: the intelligible
+        (מושכל), the knower (משכיל), the intellect itself (שכל), as in the Guide I:68. The kohen
+        holds all three.
+    - at: "ולפיכך נאמר בזה הסוד"
+      note: >-
+        So the blessing is threefold and one: one blessing in the Temple, three outside. The first
+        verse has no "פנים"; the other two do. Then a chain of triads, each kohen, levi, yisrael.
+    - at: "הנה אלה העניינים משותפים"
+      note: >-
+        What belongs to קבלה alone: the four Names אנקתם פסתם פספסים דיונסים, of 5, 4, 6 and 7
+        letters (הדו"ז), together 22: the Name of 22 letters said with the blessing.
+  L4938:
+    - note: >-
+        The objection, stated at full strength: Names are conventional, like any word in any
+        language; to think their mention helps is for fools.
+    - at: "והם שאנחנו טוענין מהם"
+      note: >-
+        His answer: knowing the Names, saying them and writing them as handed down bring the
+        kabbalist to the שכל הפועל, which is prophecy. That, and nothing less, is "the true
+        blessing called ברכת כהנים"; the bodily blessings come from it.
+    - at: "ואמנם ראשית הקבלה מכתב"
+      note: >-
+        The order of the training: writing, then speech, then thought (ספר יצירה's three again).
+  L4972:
+    - note: >-
+        The training itself is צירוף האותיות, which holds the seventy languages by number and by
+        meaning: first with the pen, then aloud (every language traced back to the holy letters),
+        then in the heart without pause.
+    - at: "ואם כן בראותך אותי"
+      note: >-
+        Receive before you judge: a child learning his letters does not ask what they are for.
+        "Straight, reversed and combined" describes how this book itself speaks.
+  L5001:
+    - note: >-
+        The Name the sages handed down shows both what parts us from God (powers bound to matter) and
+        what joins us (spirits without matter). The blessing comes down through all three kinds of
+        intermediaries, so the kohanim, who include all, give it.
+    - at: "ותבין מעניין זה שאמרנו"
+      note: >-
+        "A kohen who blesses is blessed" (Sotah 38b). Then the 22-letter Name opened: it "comes out of
+        ברכת כהנים". Each word rearranged: אנקתם = מתקנא; פסתם = סם פת; פספסים = פס פסים; דיונסים =
+        סימן דיו, סימן ידו. And פס is the palm: "פס ידא די כתבה" (Dan 5:5), the hand that wrote on
+        the wall. The Name of the blessing is the sign of the hand and of ink: the hand that blesses
+        and the hand that writes.
+  L5030:
+    - note: >-
+        Now their numbers. אנקתם = 591, and every phrase in the list is 591: תקופה, חמר בלי צורה,
+        קיום הנפש, השורף, והשרף, והשעיר, שר מלאך, ראש מלך, כל ישראל, מורה שם, השכל פועל האדם, תם
+        העולם, מכשף העולם, קץ פנים ואחור, רוח אופנים פנימי. Opposites stand side by side (the
+        seraph and the goat, the angel and the sorcerer): one number, both sides.
+  L5043:
+    - note: >-
+        The doubled letters of the Name (פס פס) lead to turning: what doubles can be reversed, curse
+        into blessing (Deut 23:6), like the flaming sword that turns.
+    - at: "הוא נגלה ממה שנאמר בעניין"
+      note: >-
+        The halachah witnesses it: the kohanim turn to the people and away only by the right
+        ("every turn you make, only to the right", Yoma 15b); "when Israel does His will, the left becomes right" (Mechilta, Shirah 5).
+    - at: "ומעניין אמרו"
+      note: >-
+        Both hands raised for the oath (Dan 12:7): ten fingers, five against five. And the numbers:
+        5 × 5 = 25 = כה; 5 × 25 = 125 = כהנים. ה is a line, כה a square. So "כה תברכו", and כה =
+        יה"י = 25, "יהי אור".
+  L5077:
+    - note: >-
+        ברכה and רכבה (chariot, combination) are one word rearranged. Ps 33:6: בדבר = 208 = 8 × 26,
+        with יהוה nine Names (ה"ד); ברוח פיו = 312 = 12 Names. The world is sealed with יה"ו, and
+        21 × 21 = 441 = אמת.
+    - at: "וכשנושא הכהן את כפיו"
+      note: >-
+        Ten fingers for ten sefirot, five and five, and three blessings: thirteen, the thirteen
+        attributes.
+    - at: "והזכרת השמות על דרך"
+      note: >-
+        How the Names are said: in pairs of letters, the first two of each of the six verbs — יב
+        (יברכך), וי (וישמרך), יא (יאר), וי (ויחנך), יש (ישא), וי (וישם). The OCR of the vowelled pairs
+        is damaged here; to check against the scan.
+    - at: 'וסימן "כי באש יהוה נשפט"'
+      note: >-
+        Isa 66:16: רבו = 208 = 8 Names, חללי = 78 = 3, with יהוה twelve: the Name of twelve again.
+        Then ב of בראשית (the world made new), א of אנכי (His existence), ש of שמע (His unity).
+    - at: "צורות הזמן בצורה זאת"
+      note: >-
+        Three times יהוה: past, present, future (היה הוה יהיה), like קדוש three times. מצפ"צ is יהוה
+        by אתב"ש, and = 300 = רוח אלהים.
+    - at: "וכאשר תקח קדוש מתחלף"
+      note: >-
+        קדוש by אתב"ש is דקפ"ב = 186 = קוף = מקום, and 186 is "the square of the Name": 10² + 5² +
+        6² + 5². Three times קדוש, three times קו"ף.
+  L5138:
+    - note: >-
+        The first verse itself. The kohen blesses Israel with the unique Name.
+    - at: "והראש עם הסוף"
+      note: >-
+        The first letters of the three words, י י ו = 26, the Name; the last letters, ך ה ך = 45, the
+        Name spelled out with א (יו"ד ה"א וא"ו ה"א) = אדם. The verse opens with the Name and closes
+        with Man.
+    - at: "ודע שהברכה היא שפע"
+      note: >-
+        Blessing is the first attribute: the world was made with ב, בראשית. A run of permutations
+        of the first verse of Genesis follows.
+    - at: "ואם כן הברכה קדמה לכל"
+      note: >-
+        Blessing comes before all the attributes; guarding completes it. Why singular (יברכך, not
+        "you all"), and why "you" and not your wealth: the blessing is in the self, prophetic flow
+        first.
+  L5164:
+    - note: >-
+        The counts. Letters in the three verses: 15, 20, 25, that is יה, היה, יהי; together 60.
+        Words: 3, 5, 7 = 15 = יה. And להם (in "אמור להם") = 75 = כהן = לילה.
+  L5176:
+    - note: >-
+        From verse to verse the words grow by 2 and the letters by 5. A dense run of number-plays
+        follows; it ends in "the whole secret, by the knowledge of the Name in נשיאות כפים, ten
+        fingers, five against five".
+    - at: 'וסוד ז"ה הו"א'
+      note: >-
+        7 and 5: the twelve signs of the zodiac, seven on one side, five on the other, with the head
+        and tail of the dragon; "in the Temple as written, outside by its substitute".
+    - at: "הנה גליתי לך קצת גלגולים"
+      note: >-
+        He says how he wrote this: some things plain, some hinted near to plain, some sealed, "to
+        reveal and cover, cover and reveal".
+  L5211:
+    - note: >-
+        Gate two, light. The first light of Gen 1:3 is hidden for the righteous (Chagigah 12a); ויאמר
+        has the letters of אורים. Day one and day four, א and ד: half the Name, spelled out אלף דלת.
+    - at: "ועניין אמרו"
+      note: >-
+        "יאר פניו": a light before Him, of which the sun's light is only a likeness; the righteous see
+        it with many faces, so the light is called פנים, and its near cause שר הפנים.
+    - at: "והם ד' פנים"
+      note: >-
+        Four faces to each of the four חיות: 16 = י"ו; 16 × 4 = 64. And ו: the six wings, the six
+        directions.
+    - at: "ורוח הכהן המברך"
+      note: >-
+        The kohen's practice in the moment of blessing: his thought spreads to the six directions,
+        gathers every power and rests it on Israel. The six forms come to three pairs.
+  L5254:
+    - note: >-
+        The threefold blessing with three Names is for the three perfections, body, soul, intellect:
+        not wealth. "ושמו את שמי ... ואני אברכם", not "their money".
+    - at: "ואמנם כל חכם יודע"
+      note: >-
+        Wealth has its own causes (the stars, chance, partnership, providence); this blessing begins
+        with the intellect. Job is the witness: Moses wrote it (Bava Batra 14b).
+    - at: "וסימן אלו הג' הדברים נח\"ת"
+      note: >-
+        נח"ת: נבואה, חכמה, תורה. And "ומפני שמי נחת הוא" is Malachi 2:5, the covenant of Levi, the
+        priests' covenant.
+  L5299:
+    - note: >-
+        613 = 248 + 365: the year and the soul; the intellect holds the world to come.
+    - at: "ומפני שאני עתיד לשתף"
+      note: >-
+        A promise for the end of the book: ציצית and תפלין joined to the blessing. Now a long
+        excursus on the traits, since from this second verse "the secrets of all the mitzvot" are
+        understood.
+    - at: "ואומר שהאדם המורה"
+      note: >-
+        Providence: general to the species by nature, particular to each one who prepares. The first
+        preparation is nature (no reward), the second is study (by choice), and more after it, until
+        the providence that comes without the stars.
+  L5339:
+    - note: >-
+        The remaining preparations are the traits: natural, acquired, and governed by the intellect.
+  L5357:
+    - note: >-
+        A trait is good or bad by place, time and person; the wise man mixes them. Ibn Gabirol's
+        "תיקון מדות הנפש" (twenty traits, four to each sense), Saadia, Bahya, Ibn Ezra, the Rambam,
+        the Ramban.
+  L5371:
+    - note: >-
+        Avot is the treatise of traits; the traits are the root of the intellect, and without them no
+        prophecy.
+    - at: "ומי שלוקח לו מהמדות"
+      note: >-
+        One trait made king over all: Abraham חסד, Isaac פחד, Jacob אמת, Moses ענוה, Aaron שלום,
+        David גבורה, Solomon משפט. Aaron's is the blessing's last word.
+    - at: "ואחר שנודע להם זה הסוד הגדול"
+      note: >-
+        Providence reaches a man only through the intellect and the traits; the Torah was given to
+        complete what the traits lack.
+  L5407:
+    - note: >-
+        Why the traits belong here: the sages' conditions for receiving the Name of 42 letters
+        (Kiddushin 71a), which the Rambam quotes in the Guide I:62, the chapter of ברכת כהנים. Five
+        parts, then the knot that ties them.
+  L5444:
+    - note: >-
+        Part one, the holiness of the Name. The Name of the essence, יהוה (with its parts יה, and
+        אהיה = 21 = יה"ו), takes none of the four forms a word takes: tense, plural, the definite ה,
+        the construct. אלהים takes three of them. The Rambam: all His other names come from His
+        acts (Guide I:61).
+  L5480:
+    - note: >-
+        So the Name of the essence, said only in the Temple (the kohanim, the high priest on Yom
+        Kippur), is "holy and hallowed", and so the Name of 42 that leads to it.
+    - at: "ומפני שהשם הראשון של ארבעים ושתים"
+      note: >-
+        The 42-letter Name opened by its parts. Its first word, אבגית"ץ = 506 = הראש: the head, the
+        first form. Its last, שקוצי"ת.
+    - at: "וגם ושם הוא שמ\"ו"
+      note: >-
+        שמו = 346 = 225 + 121: יה squared (15²) and וה squared (11²); "יהוה איש מלחמה יהוה שמו"
+        (Ex 15:3). Its middle word (בטר צת"ג) is set against אדני, whose letters interleave with the
+        Name.
+    - at: "וסוד ו\"ץ הוא סוד"
+      note: >-
+        קדושה is readiness: "make yourselves ready to receive My power". His Names teach His
+        traits, even the Name of the essence (רחמים; אלהים is דין), so that we may become like
+        them.
+  L5523:
+    - note: >-
+        Parts two and three: the teacher's duty to test the student, and the six conditions, three
+        to have and three to lack.
+    - at: "ועתה נאמר למה זכרו"
+      note: >-
+        צנוע: ashamed before himself, before others, before the Presence above him (Berachot 62a).
+        The Names are handed on in a whisper, from the modest to the modest.
+    - at: "ועניין אמרם ועומד בחצי ימיו"
+      note: >-
+        "In the middle of his days" is not an age but strength of soul, the mind at full power: the
+        Rambam's reason for withholding it from the young is the boiling of the blood.
+    - at: "ועניין אמרם ואינו כועס"
+      note: >-
+        Anger removes the mind (Shabbat 105b): who has no settled mind cannot be given the Name.
+    - at: "ועניין אמרם ואינו משתכר"
+      note: >-
+        Drunkenness: Nadav and Avihu (Lev 10:9), Noah's vineyard. "Wine goes in, the secret comes
+        out" (Eruvin 65a: יין = 70 = סוד): to reveal the secret to the many is the worst uncovering.
+  L5609:
+    - note: >-
+        "Not standing on his traits": the traits follow the intellect as matter follows form. A
+        settled mind, perhaps an even temperament from birth.
+  L5635:
+    - note: >-
+        Part four: knowing the Name, care, purity. Who knows it does not question His ways, even
+        when what he sees looks crooked.
+  L5651:
+    - note: >-
+        Part five, the reward. "His learning stays in his hand": the Rambam's reading, the grasp of
+        the שכל הפועל, which is never forgotten (Guide I:62).
+    - at: "והקשר הקושר אלה החמשה"
+      note: >-
+        The knot of all five: man's partnership with God through knowing the Name, which leads to
+        prophecy.
+  L5693:
+    - note: >-
+        Gate three, peace. תם and שלם are one ("תמים תהיה" is in the Targum "שלים תהא"). Peace is the
+        trait of Aaron, Pinchas ("בריתי שלום", Num 25:12) and Elijah; "ה' יברך את עמו בשלום" (Ps
+        29:11).
+    - at: "וצריך לכל"
+      note: >-
+        The traits are known only through the secrets of the mitzvot, given "to refine (לצרף) the
+        creatures" (Bereshit Rabbah 44:1): צירוף again. The highest mitzvah: knowing that He is,
+        "אנכי".
+    - at: "ואע\"פ שזה הדבור הוא מורכב"
+      note: >-
+        The Torah is written in letters alone; the crowns on them point to the hidden Names. אנכי
+        is "אנא נפשי כתבית יהבית" (Shabbat 105a). And אלהיך is אלהים with its מ split into כ + ך
+        (20 + 20): the כ makes אני into אנכי, the ך makes אלהי into אלהיך. One letter shared
+        between "I" and "your God".
+  L5741:
+    - note: >-
+        Grammar as theology: the pronouns. Three persons (I, you, he), the speaker, the one spoken to
+        face to face, the hidden one; and three tenses, היה הוה יהיה.
+    - at: "וכמוהו נפרד יה יה וה וה וה יה"
+      note: >-
+        "This is the way of the Name of twelve in ברכת כהנים": יה יה וה וה וה יה, twelve letters
+        (= 78 = 3 × 26), the Name broken into its halves. Compare the pairs taken from the six verbs
+        in the first gate (L5077).
+    - at: "ואמנם מלת אנכי שמנוה"
+      note: >-
+        The feminine three: אנכי, את, היא. אנכי is the Shekhinah's word, the glory dwelling in
+        Israel, cause of prophecy, providence and blessing; she "judged Israel, and her name is
+        Devorah" (דבורה, speech). Where scripture writes היא for הוא, or נער for נערה, it hints this.
+  L5790:
+    - note: >-
+        The plurals: אנחנו, אתם, הם; נחנו, אתן, הן.
+  L5802:
+    - note: >-
+        Twelve forms by nature, ten by usage, since Babel confused the tongues (until "שפה ברורה",
+        Zeph 3:9); the past tense has nine. The ten forms of אלהי (אלהי, אלהיך ... אלהינו): "the ten
+        forms shared by the name אלהים".
+  L5837:
+    - note: >-
+        Back to "אנכי ה' אלהיך": His speech with us always joins two attributes. Moses heard the voice
+        "from between the two cherubim" (Num 7:89): one beaten piece, right and left, the speech
+        deciding between them.
+  L5850:
+    - note: >-
+        Adam and Eve, two and one, face to face. "אנכי" and "לא יהיה" were heard in one utterance: to
+        affirm the one is to deny the other.
+    - at: "ופני השם הם מדותיו"
+      note: >-
+        "על פני" in the second commandment: His face is His attributes; anything apart from them is
+        idolatry. The attributes add nothing to His essence; they are how we name His acts.
+  L5891:
+    - note: >-
+        Who does not know His attributes ranks below man and above the ape. The ape is "the likeness
+        of man" among the four faces of the chariot: imitation without intellect.
+    - at: "ומפני היותך אתה גוף צומח"
+      note: >-
+        What you share with the animals and what is yours: speech, the potential intellect, which you
+        must bring into act.
+  L5929:
+    - note: >-
+        The separations: man from beast, Israel from the nations, Levi from the tribes, the kohanim
+        from Levi, each in the same proportion. So the blessing comes only through the set-apart
+        kohanim, with the set-apart Name, in the set-apart place.
+    - at: "ומפני שהיתה מדת השלום"
+      note: >-
+        Peace is the last of the attributes, so the last of the blessings: "סופך טב כולך טב"; "עת
+        מלחמה ועת שלום"; שים שלום after ברכת כהנים; Elijah comes only to make peace (Eduyot 8:7).
+  L5962:
+    - note: >-
+        The practice at the moment of blessing, the heart of the book. Three sefirot holding the seven
+        in the raised hands: ten in two hands, twelve holy Names "in the secret of ו"ו, which are ה"א
+        ה"א" (6 + 6 = 12; 5 + 5 = 10): five fingers bound in the left hand, five in the right.
+    - at: "ותכוון בחלק האצבעות"
+      note: >-
+        In the spaces between the fingers, the twelve attributes of mercy; in "the covenant of the
+        tongue" the one attribute of judgment, פקד, the soul of them all. מדת הדין = 513 = הנפש
+        החכמה = כוללת הטובה = יסודות החטה = בראשי = המחיה המת. So כף זכות too is "as the attribute of
+        judgment".
+    - at: "וחלוקין א'ד'ד'א'"
+      note: >-
+        The shapes of the fingers. 1-4 4-1: each thumb apart from four fingers. Then 1-2-2 2-2-1:
+        the thumb, then two pairs — the priests' hands as they are still held. Then 3-2 2-3. The
+        kohanim form them, part them, join them, change them, "and set their heart on them". To be
+        drawn against the chart of מפתח הספירות (Naso) and נר אלהים L102364, where the letters of
+        the Name are set on the fingers.
+    - at: "ויצירום בשבע ספירות"
+      note: >-
+        Seven and three are ten; all these shapes picture one world and one King. It ends with
+        בשכמל"ו, the people's answer in the Temple.
+  L5996:
+    - note: >-
+        The kohen should bless wrapped in his tallit and crowned with tefillin, so that he remembers
+        the Name all the more: so the promised ציצית and תפלין, "in hints".
+    - at: "ובא בקבלה, אחרי לבבכם"
+      note: >-
+        "After your heart" is heresy, "after your eyes" is lust (Berachot 12b); "the eye and the heart
+        are the two brokers of sin" (Yerushalmi Berachot 1:5). Then three kinds of memory: זכר,
+        זכרון, שמור.
+  L6027:
+    - note: >-
+        זכר comes back after forgetting; זכרון is sought out by will; שמור never lapses. A deed is
+        needed for the first two; שמור needs no deed.
+  L6040:
+    - note: >-
+        So Shabbat, "זכור ושמור in one utterance", the day of no deed: שמור. It is the seventh sefirah,
+        "the holy palace set in the middle" (ספר יצירה 4:3). Two drawings follow, a triangle and a
+        doubled one: in the scan, not in the OCR.
+  L6050:
+    - note: >-
+        The figure: nine angles that are seven, six triangles around one point, like the earth in the
+        midst of the spheres; twelve lines go out from the point like rivers, like veins from the
+        heart. The ציצית are made in this figure.
+    - at: "וכפי זאת הצורה עם שאר"
+      note: >-
+        The ציצית: a garment covering the whole body, made to be seen. Three steps: seeing with the
+        eyes, remembering in the heart, holiness in the soul (Num 15:39-41).
+  L6091:
+    - note: >-
+        Seeing starts with the colour: תכלת is like the sea, the sea like the sky, the sky like the
+        Throne (Menachot 43b), from the blood of the חלזון. Then letter-plays on רקיע, ים, כסא
+        הכבוד; five knots and eight threads to each corner.
+    - at: "ואמנם סוד התפלין"
+      note: >-
+        The תפלין: the hand's four passages in one house (the work of creation, things that come and
+        go), the head's four in four houses (the chariot, the Presence resting on the head). Two
+        shins, a ד and a י on the straps.
+    - at: "כי סוד הלכה כולל קללה וברכה"
+      note: >-
+        הלכה holds both: the end of קללה (לה, reversed הל) and the end of ברכה (כה). What is left, קל +
+        בר, spells לבקר: "דינו לבקר משפט" (Jer 21:12), and משפט is in the Targum הלכה. כלה; and the
+        "sixty" of the Song (3:7, 6:8) are the sixty letters of the priestly blessing.
+  L6139:
+    - note: >-
+        Why he writes in hints: they help the perfect and do not harm others, though fools will
+        reverse them. The three mitzvot of the book: ברכת כהנים, תפלין, ציצית.
+  L6154:
+    - note: >-
+        The blessing rests on the heart's remembering with the eyes' seeing; the תפלין add the mouth
+        (Ex 13:9). טטפת: "טט in Katpi is two, פת in Afriki is two" (Menachot 34b).
+    - at: "אבל צריך תחילה"
+      note: >-
+        How to learn the way: lay foundations of חכמה and בינה, then build; take it as a child takes
+        reading, letter, vowel, word, verse, book, from the easy to what is near it. This road "brings
+        those who know it to the levels of prophecy".
+  L6200:
+    - note: >-
+        The colophon: the night of Thursday 25 Adar 5047 (1287), "I, Abraham the prophet", son of
+        Shmuel, Abulafia, of Tudela in Navarre, for the young kohen Shlomo b. Moshe HaKohen of
+        Galilee.
+
+ner-elohim:
+  L98994:
+    - note: >-
+        "The secret of ברכת כהנים": a reading of the three verses word by word, as letters, numbers
+        and the shape of the hands. Gross prints the book as Abulafia's; whether it is his or of his
+        school is still to be checked.
+  L98997:
+    - note: >-
+        The three verses are themselves called "this holy Name", of נ"י (60) letters. כ"ה, "five and
+        twenty", read backwards in words is "fifty and ten", נ"י: so "כה תברכו" points to the 60.
+        Abraham bargained from fifty down to ten (Gen 18): no holy thing with fewer than ten.
+    - at: "והנה העשרה הם כלל כל המספרים"
+      note: >-
+        Ten holds all number: one the first, two the first pair, three the first whole (beginning,
+        middle, end; line, plane, body; six sides).
+  L99022:
+    - note: >-
+        Number games on three: 3² = 9; 1² + 2² + 3² = 14 = יד, the hand; 1 + 3 + 6 = 10 = י; together
+        ידי; and 9² = 81 = אף: "אף ידי יסדה ארץ" (Isa 48:13). The letter י and the hand are one.
+    - at: "כי כשהברכה באה לנו על ידי כהן"
+      note: >-
+        Israel's blessing comes by the mouth of the kohen in a known shape; its reverse comes to the
+        nations, "והכה ארץ בשבט פיו". Three times כ"ה = 75 = כהן = להם ("אמור להם").
+  L99040:
+    - note: >-
+        Ex 20:21, "בכל המקום אשר אזכיר את שמי אבוא אליך וברכתיך": five steps, place, mention, Name,
+        coming, blessing. "I will mention", not "you": the power to mention the Name is not in man's
+        hand. שם and זכר go together (Ps 135:13): kingship to the Name, dominion to the mention.
+    - at: "על כן בא בשלשת ספירות הגופניות"
+      note: >-
+        The three bodily rulers of ספר יצירה: the תלי (the dragon of the sky) in the world like a king
+        on his throne, the sphere in the year like a king in his land, the heart in the soul like a
+        king at war. The first is חסד.
+  L99072:
+    - note: >-
+        The attributes are fixed in their kinds; their reversals and combinations come with particular
+        providence. So "the kohen can bless and combine with the Name and with the mention": by the
+        motion of known letters, and by receiving the flow above in the shape of his hands.
+    - at: "וכן בגלגל שהוא בשנה"
+      note: >-
+        The sphere governs time from outside, the throne rules from within: "his throne", but "a land".
+  L99098:
+    - note: >-
+        The head of the dragon in the south is שר הפנים, the tail in the north שר האחור (Metatron and
+        Sandalfon, or Michael and Gabriel); mercy at the head, judgment at the tail. The kohen takes
+        both powers in ten sefirot, ten fingers, five against five, and turns from side to side to
+        bless face to face.
+    - at: "ומלת פנים עליונה מאד"
+      note: >-
+        פנים = 180 = עינים; פנימיות; פנינים, "more precious than the high priest who goes לפני
+        ולפנים" (Horayot 13a). The face is where thought shows.
+    - at: "והתלי על כתר עליון"
+      note: >-
+        The תלי over the crown that circles the head (thought), the sphere over חכמה and תבונה, the
+        heart over בינה.
+  L99137:
+    - note: >-
+        The war in the heart, between good and bad thought, and the flow of the sefirot into it; "the
+        Merciful wants the heart" (Sanhedrin 106b).
+  L99160:
+    - note: >-
+        Three witnesses, world, year, soul, with their three officers: so three Names in one form. The
+        world is the most hidden, so the first verse has no "פנים"; it is the root, and the whole is
+        named after it, ברכת כהנים.
+    - at: "ואל יטעך שם נשיאות כפים"
+      note: >-
+        "I drew at the head of the first verse the word יברכך, which is truly hands": יברכך holds
+        both forms of the letter כף, כ and ך, the two palms.
+  L99186:
+    - note: >-
+        יבר as יברר, choosing. Three times י"י: nine yuds = 90 = מלך; spelled out (יוד = 20) nine times
+        = 180 = פנים. As written, two and a half Names (2½ × 26 = 65 = אדני, the substitute).
+    - at: "וציור יד הכהן השנית"
+      note: >-
+        The hand shows the same: two fingers joined, two joined, one alone — "two and a half" in each
+        hand, the outer Name, אדני; tripled, the inner one.
+    - at: "על כן ברית לשון כנגד ברית מילה"
+      note: >-
+        The covenant of the tongue against the covenant of the flesh (ספר יצירה 1:3). "מי יעלה לנו
+        השמימה" (Deut 30:12): first letters מילה, last letters יהוה. After the first covenant, the
+        second, of speech, is completed at its time; the kohen intends all this in his shapes.
+  L99224:
+    - note: >-
+        The counts: words 3, 5, 7 = 15 (ה"י), growing by two; letters 15, 20, 25 = 60, growing by five.
+        Words and letters together, 75 = כהן = להם, "said to the kohen in חכמה and בינה".
+    - at: "בחכמה את העם ברכתו קללה"
+      note: >-
+        A kohen who blesses without wisdom curses. A blemish in body or speech disqualifies; ignorance
+        is the greatest blemish of the soul. "ברכת הדיוט" (Megillah 15a) is no excuse.
+  L99259:
+    - note: >-
+        יבר = יברר, choose: palm from palm, palm to palm, palm in palm, through all six verbs; "this is
+        נשיאות כפים". וישמרך: guarding implies an opposite to guard against.
+    - at: "ושם פנים נודע מן שם שר הפנים"
+      note: >-
+        Faces everywhere: "פנים בפנים" (Deut 5:4), seventy faces of the Torah, 49 pure and 49 impure;
+        in ספר יצירה "the wheel turns face and back", which is צירוף; Jacob "face to face".
+    - at: "ודע כי עניין"
+      note: >-
+        Grace comes only from the face and the eyes ("if I found grace in Your eyes"): so ויחנך
+        follows יאר.
+  L99293:
+    - note: >-
+        "ישא פניו" is not favouritism, which He does not have: it is His face, His providence, which
+        differs by what each receiver is, as a king's attention differs between the near and the far.
+  L99334:
+    - note: >-
+        "ושמו את שמי": His Name is His seal, set on us through the kohen. The verses end in "וישם",
+        answering "ושמו": you set, He sets (Deut 26:17-18). "ואני אברכם": the blessing is in His
+        hand; the kohen is its means, as Moses was for the Torah, and must be blessed first.
+  L99354:
+    - note: >-
+        This blessing is divine and particular, unlike the natural blessings anyone may have: so it is
+        said with the threefold Name, to many in the singular, in six forms, with the Name in the
+        middle like the holy palace among the six directions.
+  L99373:
+    - note: >-
+        The names of the mitzvah. The second letters of ברכת כהנים are ר and ה; spelled out ריש הא,
+        recombined הראש: so the kohen's hands are aimed at the head.
+    - at: "ומפה חמש כנגד הר גריזים"
+      note: >-
+        Five fingers are six (two, two, and the thumb against both, with the hand itself): Gerizim's
+        six tribes; six and six are twelve, the twelve diagonal edges of ספר יצירה, the months, the
+        leaders of the soul.
+    - at: "וידוע שהתורה ניתנה על הר"
+      note: >-
+        Torah, blessing and curse were all given on a mountain: הר = ראש, "ה"ר א"ש". Moses went to
+        "the head of the mountain", as high as man can; speech comes to each as he can bear it.
+  L99416:
+    - note: >-
+        The kohen draws "a true picture". The drawing is hidden in וישמרך, read as ויצר + רוחך + the
+        Name: "may He form your spirit". The three Names, spoken by the mouth and held in the heart,
+        stand for three hidden sefirot, במ"ח: בינה, מחשבה, חכמה.
+    - at: "והנשאר מן בינה הוא הנשאר מן חכמה"
+      note: >-
+        Take ב from בינה and ח from חכמה: ינה = 65 and כמה = 65, both אדני. במ"ח = 50 = כל: "כל
+        הנקרא בשמי" (Isa 43:7), Man, for all is in his brain (מח).
+  L99443:
+    - note: >-
+        י"ה + יהו"ה + שד"י = 355 = מחשבה = השכל. בינה (67) + חכמה (73) = 140 = פני = עיני: the face of
+        the intellect, the eyes of the intellect.
+  L99462:
+    - note: >-
+        The kohen serving is a ministering angel; Israel is one of the three bands that say קדושה. He
+        must know the Name in its secrets and its vowels, "or with what will he bless?"
+    - at: "ואמנם עניין \"ויחנך\" חלוק הוא"
+      note: >-
+        ויחנך read as light measured out: "as much as you can bear", lest you die; "ושכותי כפי
+        עליך" (Ex 33:22), His palm over Moses. So שדי, "who said to His world: enough (די)".
+  L99489:
+    - note: >-
+        ישא raises; the raised hands are set against the face, between the ears and the eyes: "an eye
+        that sees and an ear that hears" (Avot 2:1).
+  L99497:
+    - note: >-
+        Eye and ear are the heart's first messengers. אזן = 58 (נ"ח), עין = 130 (ל"ק): together נחלק,
+        "divided": so the power is divided among sefirot and fingers, the face between them, right and
+        left, mercy and judgment.
+    - at: "ועל כן בא שלום בסוף הכל"
+      note: >-
+        Peace comes last, to make peace between the attributes: שלום = 376 = שמי יהוה. Deut 28:10
+        ("וראו ... ויראו"): the added י.
+    - at: "ויהיו ב' אזנים"
+      note: >-
+        Two ears, two eyes, and ten fingers shaped as two ש's of three heads each: ש of שדי. ש + שדי =
+        614 = חרות ("חרות על הלחות") = רוח הנשמה. Three blessings for three spirits in man; the extra
+        soul of Shabbat.
+  L99537:
+    - note: >-
+        The philosophers' three souls, in the liver, the heart and the brain: מ'ח ל'ב כ'בד spell מלך.
+        One soul, three works; Shabbat's three meals; the speaking soul is the root, and its tools are
+        the letters, the vowels, the tunes: so ספר יצירה.
+  L99564:
+    - note: >-
+        The section ends here; the book turns to the letters themselves (their places in the mouth,
+        their exchanges), which the rest of נר אלהים opens.
