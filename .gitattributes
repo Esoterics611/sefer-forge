@@ -27,3 +27,4 @@
 site/**/*.pdf -filter -diff -merge -text
 site/**/*.jpg -filter -diff -merge -text
 sources/sharabi/*.grimoar.htm binary
+sources/abulafia/*.grimoar.htm binary
