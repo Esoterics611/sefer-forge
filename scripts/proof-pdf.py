@@ -76,6 +76,10 @@ PROFILES = {
     "references": {"css": "templates/references.css", "script": "scripts/build-references.py", "page": "A4",
                    "numerals": "hebrew", "running_header": False, "cover": False,
                    "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold"}, "heading": 20.0},
+    # Reading packs of sources (scripts/build-reading-pack.py): A4, large type, a cover and a contents page.
+    "reading": {"css": "templates/reading-pack.css", "script": "scripts/build-reading-pack.py", "page": "A4",
+                "numerals": "hebrew", "running_header": False, "cover": True, "margin_slack": 3.0,
+                "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold"}, "heading": 20.0},
     # Study explanations (scripts/build-biur.py): A4, numbered from p.1, no cover, no running header.
     "biur": {"css": "templates/biur.css", "script": "scripts/build-biur.py", "page": "A4",
              "numerals": "hebrew", "running_header": False, "cover": False,
@@ -409,13 +413,13 @@ def main(argv: list[str]) -> int:
     else:
         profile = None
     if len(args) != 1:
-        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|biur|handout|handout-latin|book] [--no-images]")
+        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|biur|handout|handout-latin|book] [--no-images]")
         return 1
     pdf = Path(args[0])
     if not pdf.exists():
         print(f"No such PDF: {pdf}")
         return 1
-    profile = profile or ("pamphlet" if "pamphlets" in pdf.parts else
+    profile = profile or ("reading" if "reading" in pdf.parts else "pamphlet" if "pamphlets" in pdf.parts else
                           "references" if "references" in pdf.parts else
                           ("handout-latin" if pdf.stem.endswith(("-en", "-fr")) else "handout") if "handouts" in pdf.parts else
                           "biur" if "biur" in pdf.parts else

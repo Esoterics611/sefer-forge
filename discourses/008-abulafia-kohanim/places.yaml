@@ -684,11 +684,12 @@ places:
 
   - id: matzref-hasechel-kohen-gadol
     kind: related
-    work: מצרף השכל (ספר המליץ)
+    work: "סולם העליה, ר' יהודה אלבוטיני (בהקדמת גרוס למצרף השכל)"
     gross: L62124-62136
     gist: >-
-      Combining the letters in thought, "על הדרך שהיה עושה הכהן הגדול בהזכרתו השם המפורש ביום
-      הכפורים" (the Temple service, not the blessing).
+      Not Abulafia: Gross's preface to מצרף השכל quotes chapter 8 of R. Yehuda Albotini's סולם העליה
+      (L61900-62139). Combining the letters in thought, "על הדרך שהיה עושה הכהן הגדול בהזכרתו השם
+      המפורש ביום הכפורים" (the Temple service, not the blessing).
 
 excluded:
   - {work: אור השכל, gross: L139-141, why: "the editor's preface: he adds שומר מצוה to the volume"}

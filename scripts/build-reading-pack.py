@@ -1,0 +1,364 @@
+#!/usr/bin/env python3
+"""Build a reading pack of sources: every place a discourse's places.yaml lists, with a large
+stretch of text before and after it, gathered work by work into one A4 PDF in large type, to
+read from and record over.
+
+Usage:
+    python scripts/build-reading-pack.py discourses/008-abulafia-kohanim            # md + PDF
+    python scripts/build-reading-pack.py <discourse> --plan      # the stretches and their words
+    python scripts/build-reading-pack.py <discourse> --ocr <file> # the OCR paragraphs it prints,
+                                                                   # by address, for correcting
+    python scripts/build-reading-pack.py <discourse> --png        # also page images for checking
+
+Reads <discourse>/places.yaml (the places) and <discourse>/reading-pack.yaml (title, the context
+around a place in words, which works print whole, the order of the works). A place from
+hebrew.grimoar.cz prints from there; a place only in Gross's edition prints from its OCR with
+sources/abulafia/gross/corrections.yaml applied (scripts/abulafia-gross.py stream). Stretches
+that touch are joined; each opens with the places it holds (number and summary as in
+places.md). The words the search looked for are marked.
+
+Writes <discourse>/reading-pack.md (the same text, for reading in the repository),
+output/reading/<discourse>.pdf and its HTML under output/reading/html/. Rendering: Chrome's
+headless print-to-PDF, templates/reading-pack.css (A4, Frank Ruhl Libre). The contents page's
+page numbers come from a first printing (pdftotext). Proof with
+scripts/proof-pdf.py --profile reading.
+"""
+from __future__ import annotations
+
+import html
+import importlib.util
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+import yaml
+
+import sourcelib as S
+
+ROOT = S.ROOT
+_spec = importlib.util.spec_from_file_location("abulafia_gross", ROOT / "scripts" / "abulafia-gross.py")
+G = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(G)
+_spec2 = importlib.util.spec_from_file_location("build_references", ROOT / "scripts" / "build-references.py")
+R = importlib.util.module_from_spec(_spec2)
+_spec2.loader.exec_module(R)
+_spec3 = importlib.util.spec_from_file_location("build_places", ROOT / "scripts" / "build-places.py")
+P = importlib.util.module_from_spec(_spec3)
+_spec3.loader.exec_module(P)
+
+OUT = ROOT / "output" / "reading"
+HEB = "אבגדהוזחטיכלמנסעפצקרשת"
+
+
+def heb_num(n: int) -> str:
+    ones, tens, hund = ["", *"אבגדהוזחט"], ["", *"יכלמנסעפצ"], ["", *"קרשת"]
+    s = "ת" * (n // 400)
+    n %= 400
+    s += hund[n // 100]
+    t, o = (n % 100) // 10, n % 10
+    s += "טו" if (t, o) == (1, 5) else "טז" if (t, o) == (1, 6) else tens[t] + ones[o]
+    return s
+
+
+# --- streams: a work as an ordered list of paragraphs --------------------------------------
+
+class Stream:
+    def __init__(self, sid: str, title: str, rows: list[tuple[str, str, str]], src: str):
+        self.sid, self.title, self.rows, self.src = sid, title, rows, src   # rows: (address, text, section)
+        self.index = {a: i for i, (a, _, _) in enumerate(rows)}
+
+    def words(self, i: int) -> int:
+        return len(self.rows[i][1].split())
+
+
+_streams: dict[str, Stream] = {}
+
+
+def grimoar_stream(work: str) -> Stream:
+    if work not in _streams:
+        rows = [(k, S.clean(raw), S.gate_title(work, k)) for k, raw in S.paragraphs(work).items()]
+        _streams[work] = Stream(work, S.catalog()[work]["title"], rows, "hebrew.grimoar.cz")
+    return _streams[work]
+
+
+def gross_stream(line: int) -> Stream:
+    for lo, hi, wid, name in G.ranges():
+        if lo <= line <= hi:
+            break
+    if wid not in _streams:
+        rows = [(a, t, P.gross_section(int(a[1:]))) for a, t in G.stream(lo, hi)]
+        _streams[wid] = Stream(wid, name.split(" (")[0], rows, "Gross's edition, OCR corrected")
+    return _streams[wid]
+
+
+def place_span(p: dict) -> tuple[Stream, int, int]:
+    """The stream a place is in and the indexes of its first and last paragraph."""
+    if p.get("grimoar"):
+        work, addr = p["grimoar"].split()
+        st = grimoar_stream(work)
+        lo, _, hi = addr.partition("-")
+        return st, st.index[lo], st.index[hi or lo]
+    lo, hi = P.gross_range(p["gross"])
+    st = gross_stream(lo)
+    starts = [int(a[1:]) for a, _, _ in st.rows]
+    first = max(i for i, s in enumerate(starts) if s <= lo) if starts[0] <= lo else 0
+    last = max(i for i, s in enumerate(starts) if s <= hi)
+    return st, first, last
+
+
+def widen(st: Stream, i: int, j: int, words: int) -> tuple[int, int]:
+    """Paragraphs added before i and after j until each side holds at least `words` words."""
+    got = 0
+    while i > 0 and got < words:
+        i -= 1
+        got += st.words(i)
+    got = 0
+    while j < len(st.rows) - 1 and got < words:
+        j += 1
+        got += st.words(j)
+    return i, j
+
+
+def plan(folder: Path) -> tuple[dict, list[tuple[Stream, list[dict]]]]:
+    """The pack's settings and its works in order, each with its stretches:
+    {"from": i, "to": j, "places": [(number, place)]}."""
+    cfg = yaml.safe_load((folder / "reading-pack.yaml").read_text(encoding="utf-8"))
+    data = yaml.safe_load((folder / "places.yaml").read_text(encoding="utf-8"))
+    pats = [re.compile(t) for t in data["terms"]]
+    numbered, n = [], 0
+    for kind in P.KINDS:                      # numbered as places.md numbers them
+        for p in data["places"]:
+            if p["kind"] == kind:
+                n += 1
+                numbered.append((n, p))
+    spans: dict[str, list[dict]] = {}
+    streams: dict[str, Stream] = {}
+    for n, p in numbered:
+        ctx = cfg["context"].get(p["kind"], cfg["context"]["direct"])
+        if p["kind"] == "work":
+            for label, ref in p["parts"]:
+                lo, hi = P.gross_range(ref)
+                st = gross_stream(lo)
+                idx = [i for i, (a, _, _) in enumerate(st.rows) if lo <= int(a[1:]) <= hi]
+                if not idx:
+                    continue
+                if p["id"] in cfg.get("whole", []):
+                    found = [(idx[0], idx[-1])]
+                else:                          # its places: every paragraph naming the blessing
+                    found = [widen(st, i, i, cfg["context"]["direct"]) for i in idx
+                             if any(pt.search(G.norm(st.rows[i][1])) for pt in pats)]
+                for a, b in found:
+                    spans.setdefault(st.sid, []).append({"from": a, "to": b, "places": [(n, p)]})
+                    streams[st.sid] = st
+            continue
+        st, i, j = place_span(p)
+        i, j = widen(st, i, j, ctx)
+        spans.setdefault(st.sid, []).append({"from": i, "to": j, "places": [(n, p)]})
+        streams[st.sid] = st
+    for sid, ss in spans.items():          # join stretches that overlap or touch
+        ss.sort(key=lambda s: (s["from"], s["to"]))
+        out = []
+        for s in ss:
+            if out and s["from"] <= out[-1]["to"] + 1:
+                out[-1]["to"] = max(out[-1]["to"], s["to"])
+                out[-1]["places"] += [x for x in s["places"] if x not in out[-1]["places"]]
+            else:
+                out.append(dict(s))
+        spans[sid] = out
+    order = cfg.get("order", [])
+    rank = {sid: (order.index(sid) if sid in order else len(order)) for sid in spans}
+    gross_rank = {wid: i for i, (_, wid, _) in enumerate(G.BOOKS)}
+    key = lambda sid: (rank[sid], gross_rank.get(sid, gross_rank.get(sid + "-gross", 99)))
+    return cfg, [(streams[sid], spans[sid]) for sid in sorted(spans, key=key)]
+
+
+# --- the OCR the pack prints, for correcting -----------------------------------------------------
+
+def ocr_dump(works: list[tuple[Stream, list[dict]]]) -> str:
+    """The raw OCR paragraphs (furniture left out, corrections applied) behind every Gross stretch."""
+    out = []
+    for st, spans in works:
+        if not st.src.startswith("Gross"):
+            continue
+        for s in spans:
+            a0 = int(st.rows[s["from"]][0][1:])
+            nxt = st.rows[s["to"] + 1][0] if s["to"] + 1 < len(st.rows) else None
+            end = next(hi for lo, hi, wid, _ in G.ranges() if wid == st.sid)
+            a1 = int(nxt[1:]) - 1 if nxt else end
+            out.append(f"===== {st.title} L{a0}-{a1}  places {[n for n, _ in s['places']]}")
+            for a, b, t in G.paragraphs():
+                if a0 <= a <= a1 and not G.is_furniture(t):
+                    c = G.corrected(f"L{a}", t)
+                    if c:
+                        out.append(f"[L{a}] {c}")
+            out.append("")
+    return "\n".join(out)
+
+
+# --- rendering ----------------------------------------------------------------------------------
+
+def marked(text: str, pats: list[re.Pattern]) -> str:
+    """HTML of a paragraph, the searched words in <mark>."""
+    n, idx = P.normalize(text)
+    spans = sorted((m.start(), P.word_end(n, m.end())) for p in pats for m in p.finditer(n) if m.end() > m.start())
+    merged: list[list[int]] = []
+    for a, b in spans:
+        if merged and a <= merged[-1][1]:
+            merged[-1][1] = max(merged[-1][1], b)
+        else:
+            merged.append([a, b])
+    out, last = [], 0
+    for a, b in merged:
+        oa, ob = idx[a], idx[b - 1] + 1
+        out += [html.escape(text[last:oa]), "<mark>", html.escape(text[oa:ob]), "</mark>"]
+        last = ob
+    out.append(html.escape(text[last:]))
+    return "".join(out)
+
+
+def gist(p: dict) -> str:
+    return re.sub(r"\s+", " ", p["gist"]).strip()
+
+
+HEB_RUN = re.compile(r"\"?[\u0590-\u05FF][\u0590-\u05FF\s\"'״׳.,:;()\[\]\-0-9]*[\u0590-\u05FF\"'״׳]|[\u0590-\u05FF]")
+
+
+def mixed(text: str) -> str:
+    """English with Hebrew in it: each Hebrew run isolated right to left, so its quotes and
+    punctuation stay with it."""
+    out, last = [], 0
+    for m in HEB_RUN.finditer(text):
+        out += [html.escape(text[last:m.start()]), f'<bdi dir="rtl">{html.escape(m.group(0))}</bdi>']
+        last = m.end()
+    out.append(html.escape(text[last:]))
+    return "".join(out)
+
+
+def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None) -> tuple[str, str]:
+    data = yaml.safe_load((folder / "places.yaml").read_text(encoding="utf-8"))
+    pats = [re.compile(t) for t in data["terms"]]
+    css = Path("../../../templates/reading-pack.css")
+    h = ['<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">',
+         f'<title>{html.escape(cfg["title"])}</title><link rel="stylesheet" href="{css}"></head><body>',
+         '<section class="cover">', f'<h1>{html.escape(cfg["title"])}</h1>',
+         f'<p class="sub">{html.escape(cfg["subtitle"])}</p>',
+         f'<p class="about" dir="ltr">{mixed(cfg["about"])}</p>', '</section>',
+         '<section class="contents"><h2>תוכן</h2><ol>']
+    md = ["---", f'title: "{cfg["title"]}"', f"generated_by: scripts/build-reading-pack.py (do not edit; edit "
+          f"places.yaml, reading-pack.yaml or sources/abulafia/gross/corrections.yaml and rerun)", "---", "",
+          f"# {cfg['title']}", "", cfg["subtitle"], "", cfg["about"], ""]
+    for k, (st, spans) in enumerate(works, 1):
+        pg = f'<span class="pg">{heb_num(pages[st.sid])}</span>' if pages and st.sid in pages else '<span class="pg"></span>'
+        nplaces = sum(len(s["places"]) for s in spans)
+        h.append(f'<li><span class="w">{html.escape(st.title)}</span>'
+                 f'<span class="cnt">{"מקום אחד" if nplaces == 1 else f"{nplaces} מקומות"}</span>{pg}</li>')
+    h.append("</ol></section>")
+    for st, spans in works:
+        h += [f'<section class="work" id="{st.sid}">', f'<h2 class="wt">{html.escape(st.title)}</h2>',
+              f'<p class="wsrc" dir="ltr">{html.escape(st.src)} · <span class="key">{st.sid}</span></p>']
+        md += [f"## {st.title}", "", f"*{st.src} · {st.sid}*", ""]
+        for s in spans:
+            rows = st.rows[s["from"]:s["to"] + 1]
+            sec = rows[0][2]
+            head = f'{st.rows[s["from"]][0]}–{st.rows[s["to"]][0]}'
+            h.append('<div class="stretch">')
+            h.append(f'<p class="where">{html.escape(sec) + " · " if sec else ""}<span dir="ltr">{head}</span></p>')
+            md += [f"### {sec + ' · ' if sec else ''}{head}", ""]
+            h.append('<ul class="places" dir="ltr">')
+            for n, p in s["places"]:
+                h.append(f'<li><b>{n}.</b> {mixed(gist(p))}</li>')
+                md.append(f"- **{n}.** {gist(p)}")
+            h.append("</ul>")
+            md.append("")
+            last_sec = sec
+            for a, t, sec in rows:
+                if sec and sec != last_sec:
+                    h.append(f'<p class="sec">{html.escape(sec)}</p>')
+                    md += [f"**{sec}**", ""]
+                    last_sec = sec
+                h.append(f'<p class="t"><span class="ad" dir="ltr">{a}</span> {marked(t, pats)}</p>')
+                md += [f"<sub>{a}</sub> " + P.bold(t, pats), ""]
+            h.append('<div class="end"></div></div>')
+        h.append("</section>")
+    todo = [(st.title, a, re.search(r"\[(?:טבלה|ציור)[^\]]*\]", t).group(0))
+            for st, spans in works for s in spans for a, t, _ in st.rows[s["from"]:s["to"] + 1]
+            if re.search(r"\[(?:טבלה|ציור)[^\]]*(?:לתעתק|לבדוק|קרא)", t)]
+    if todo:
+        h += ['<section class="todo"><h2>טבלאות וציורים לתעתק מן הסריקה</h2>',
+              '<p dir="ltr">Charts the OCR could not read, or read without a check: to be transcribed from the '
+              'page images of Gross\'s edition (archive.org) and set in place of the mark.</p><ol>']
+        md += ["## Charts to transcribe from the scans", ""]
+        for title, a, mark in todo:
+            h.append(f'<li>{html.escape(title)} <span class="ad" dir="ltr">{a}</span> {html.escape(mark)}</li>')
+            md.append(f"- {title} `{a}` {mark}")
+        h.append("</ol></section>")
+        md.append("")
+    h.append("</body></html>")
+    return "\n".join(h), "\n".join(md) + "\n"
+
+
+def page_of_works(pdf: Path, works: list) -> dict[str, int]:
+    """The page each work's heading falls on, read from a first printing."""
+    txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+    pages = txt.split("\f")
+    found: dict[str, int] = {}
+    for st, _ in works:
+        key = st.sid
+        for i, pg in enumerate(pages, 1):
+            if key in pg.replace(" ", "") and i > 2:
+                found[st.sid] = i
+                break
+    return found
+
+
+def main(argv: list[str]) -> int:
+    args = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--ocr")]
+    if len(args) != 1:
+        print(__doc__)
+        return 2
+    folder = (ROOT / args[0]).resolve()
+    cfg, works = plan(folder)
+    if "--plan" in argv:
+        total = 0
+        for st, spans in works:
+            for s in spans:
+                w = sum(st.words(i) for i in range(s["from"], s["to"] + 1))
+                total += w
+                print(f"{st.sid:28s} {st.rows[s['from']][0]:>9s}-{st.rows[s['to']][0]:<9s} {w:6d} words  "
+                      f"{'OCR ' if st.src.startswith('Gross') else '    '}places {[n for n, _ in s['places']]}")
+        print(f"total {total} words")
+        return 0
+    if "--ocr" in argv:
+        Path(argv[argv.index("--ocr") + 1]).write_text(ocr_dump(works), encoding="utf-8")
+        return 0
+    problems: list[str] = []
+    for st, spans in works:                       # corrections that did not apply
+        if st.src.startswith("Gross"):
+            lo, hi = next((lo, hi) for lo, hi, wid, _ in G.ranges() if wid == st.sid)
+            G.stream(lo, hi, problems)
+    for p in problems:
+        print("✗ correction:", p)
+    name = folder.name
+    (OUT / "html").mkdir(parents=True, exist_ok=True)
+    html_path, pdf_path = OUT / "html" / f"{name}.html", OUT / f"{name}.pdf"
+    page_html, md = render(folder, cfg, works, None)
+    html_path.write_text(page_html, encoding="utf-8")
+    R.print_pdf(html_path, pdf_path)
+    pages = page_of_works(pdf_path, works)
+    page_html, md = render(folder, cfg, works, pages)
+    html_path.write_text(page_html, encoding="utf-8")
+    R.print_pdf(html_path, pdf_path)
+    (folder / "reading-pack.md").write_text(md, encoding="utf-8")
+    n = subprocess.run(["pdfinfo", str(pdf_path)], capture_output=True, text=True).stdout
+    print(f"{pdf_path.relative_to(ROOT)}: {re.search(r'Pages:\s+(\d+)', n).group(1)} pages; "
+          f"{(folder / 'reading-pack.md').relative_to(ROOT)}")
+    if "--png" in argv:
+        png = OUT / "png" / name
+        png.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["pdftoppm", "-r", "60", "-png", str(pdf_path), str(png / "p")], check=True)
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

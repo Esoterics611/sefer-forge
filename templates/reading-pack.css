@@ -1,0 +1,83 @@
+/* Reading pack of sources (scripts/build-reading-pack.py): passages from the sources, each with
+   a large stretch before and after it, work by work. A4, large type, for reviewing and recording
+   over. Frank Ruhl Libre (static cuts in templates/fonts/, as templates/references.css).
+   Checked by scripts/proof-pdf.py --profile reading (docs/print-standard.md). */
+
+@font-face {
+  font-family: "Frank Ruhl Libre";
+  src: url("../../../templates/fonts/FrankRuhlLibre-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Frank Ruhl Libre";
+  src: url("../../../templates/fonts/FrankRuhlLibre-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+:root {
+  --ink: #1b1b1b;
+  --soft: #5a5246;
+  --rule: #8c7a5b;
+  --box-fill: #f6f2e9;
+  --mark: #f3df8f;
+}
+
+@page {
+  size: A4;
+  margin: 18mm 18mm 20mm 18mm;
+  @bottom-center { content: counter(page, hebrew); font-family: "Frank Ruhl Libre"; font-size: 11pt; color: var(--soft); }
+}
+
+@page :first { @bottom-center { content: none; } }
+
+html { direction: rtl; }
+bdi { unicode-bidi: isolate; }
+body {
+  margin: 0;
+  font-family: "Frank Ruhl Libre", serif;
+  font-size: 17pt;
+  line-height: 1.75;
+  color: var(--ink);
+  background: #fff;
+}
+
+/* Cover and contents. */
+.cover { text-align: center; padding-top: 70mm; break-after: page; }
+.cover h1 { font-size: 34pt; line-height: 1.3; margin: 0 0 6mm; }
+.cover .sub { font-size: 19pt; color: var(--soft); margin: 0 0 18mm; }
+.cover .about { font-size: 11pt; line-height: 1.5; color: var(--soft); text-align: left; max-width: 140mm; margin: 0 auto; }
+
+.contents { break-after: page; }
+.contents h2 { font-size: 24pt; text-align: center; margin: 0 0 8mm; }
+.contents ol { list-style: none; margin: 0; padding: 0; }
+.contents li { display: flex; align-items: baseline; gap: 3mm; font-size: 16pt; line-height: 1.9; }
+.contents .w { font-weight: 700; }
+.contents .cnt { font-size: 12pt; color: var(--soft); }
+.contents .pg { margin-inline-start: auto; font-weight: 700; }
+.contents li::after { content: ""; order: 2; flex: 1; border-bottom: 0.6pt dotted var(--rule); margin: 0 2mm; }
+.contents .pg { order: 3; }
+
+/* A work. */
+.work { break-before: page; }
+h2.wt { font-size: 28pt; text-align: center; margin: 0 0 1mm; line-height: 1.3; }
+.wsrc { font-size: 10.5pt; text-align: center; color: var(--soft); margin: 0 0 7mm; }
+.wsrc .key { font-style: italic; }
+
+/* A stretch: where it is, the places in it, then the text. */
+.stretch { margin: 0 0 8mm; }
+.where { font-size: 12pt; font-weight: 700; color: var(--soft); border-bottom: 0.8pt solid var(--rule);
+         margin: 0 0 2mm; padding-bottom: 1mm; break-after: avoid; }
+ul.places { background: var(--box-fill); border-left: 2.5pt solid var(--rule); list-style: none;
+            margin: 0 0 4mm; padding: 2mm 4mm; font-size: 11pt; line-height: 1.45; text-align: left;
+            break-inside: avoid; break-after: avoid; }
+ul.places li { margin: 0 0 1mm; }
+p.sec { font-size: 14pt; font-weight: 700; margin: 4mm 0 1mm; break-after: avoid; }
+p.t { text-align: justify; margin: 0 0 3.5mm; orphans: 2; widows: 2; }
+.ad { font-size: 8.5pt; color: var(--soft); margin-inline-end: 1.5mm; }
+mark { background: var(--mark); color: inherit; font-weight: 700; padding: 0 0.5mm; }
+.end { width: 30mm; margin: 5mm auto 0; border-top: 0.8pt solid var(--rule); }
+
+/* What is still to be done from the scans. */
+.todo { break-before: page; font-size: 13pt; line-height: 1.6; }
+.todo h2 { font-size: 22pt; text-align: center; }
+.todo li { margin: 0 0 1.5mm; }

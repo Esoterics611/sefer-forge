@@ -20,6 +20,17 @@ context.
   ("עניין סוד ברכת כהנים", `sources/md/ner-elohim/`), and ספר המלמד (on the שם המפורש of the
   blessing, after the Guide I:61-64, `sources/md/hamelamed/`).
 
+## The reading pack (2026-12-01)
+Ronnie: "fix the OCR as best as you can and take big chunks before and after the sections on birkas
+kohanim ... arrange in big easy to read letters, give me all the sources in 1 pdf so I can review and
+start recording my narrations over it." → `reading-pack.yaml`, `python scripts/build-reading-pack.py
+discourses/008-abulafia-kohanim` → `output/reading/008-abulafia-kohanim.pdf` (324 A4 pages; the same
+text as `reading-pack.md`). The OCR it prints corrected in `sources/abulafia/gross/corrections.yaml`.
+Charts: "the charts are important, and the original Hebrew names - these are all vectors of letters"
+(Ronnie): those the OCR read are printed as rows; those it could not are listed on the pack's last
+page, to transcribe from the page images (archive.org's page images were refused by the session's
+permission check on 2026-12-01; hebrewbooks.org refuses automated access).
+
 ## How the search was made (two passes)
 Every work searched, ignoring niqqud and quote marks, for: ברכת (ה)כהנים, ברכה משולשת, נשיאות /
 נשיאת כפים, נושאים כפיהם, the words of the three verses (יברכך, יאר .. פניו, ישא .. פניו, וישם לך
@@ -37,6 +48,10 @@ hands (נשיאה, כפיו, כפים), or a blessing within a few words of the 
 not in hand: none (`sources/abulafia/README.md`).
 
 ## Open
+- Next (Ronnie, 2026-12-01): read every work for the detailed explanations of the Names in the words
+  of the blessing - letters, words, how they relate, the manipulations of the שם המפורש - with their
+  big sections, and add them to the index and the pack.
+- The charts to transcribe from the scans (the pack's last page).
 - Authorship of נר אלהים (Gross prints it as Abulafia's; it is often counted a work of his
   school) and of ספר הצירוף, to check before either is quoted as his.
 - The OCR passages need proofing against the scan or the printed volumes before anything prints.

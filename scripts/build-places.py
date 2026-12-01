@@ -126,7 +126,12 @@ def gross_section(line: int) -> str:
         t = lines[i].strip()
         if t in heads and G.book(i + 1) == book and not t.startswith(G.TITLE_PAGE):
             rest = [w for w in t.split() if w not in book.split() and len(w) > 2]
-            return t if rest else ""
+            if not rest:
+                return ""
+            w, bw = t.split(), book.split(" (")[0].split()
+            if len(bw) == 2 and len(w) > 2 and w[0] == bw[0] and w[-1] == bw[-1]:
+                return f"{bw[0]} {bw[1]} · {' '.join(w[1:-1])}"     # a head printed around its section
+            return t
     return ""
 
 

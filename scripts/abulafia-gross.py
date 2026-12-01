@@ -124,14 +124,88 @@ def running_heads() -> frozenset[str]:
     return frozenset(l for l, n in c.items() if n >= 8)
 
 
+@lru_cache(None)
+def _head_keys() -> frozenset[tuple[str, str]]:
+    keys = set()
+    for h in running_heads():
+        w = h.split()
+        if len(w) >= 2 and not h.startswith(TITLE_PAGE):
+            keys.add((w[0][:3], w[-1]))
+    return frozenset(keys)
+
+
 def is_furniture(t: str) -> bool:
-    """A running head or a bare page number standing as a paragraph of its own."""
+    """A running head (also as the OCR garbled it: few words, opening and closing as a running head
+    does) or a bare page number, standing as a paragraph of its own."""
     t = t.strip()
-    return t in running_heads() or bool(re.fullmatch(r"[א-ת]{1,3}|\d{1,3}", t))
+    if t in running_heads() or re.fullmatch(r"[א-ת]{1,3}|\d{1,3}", t):
+        return True
+    w = t.split()
+    if len(w) == 1:                          # a running head the OCR split over two lines
+        return any(w[0] in (h.split()[0], h.split()[-1]) for h in running_heads()
+                   if len(h.split()) >= 2 and not h.startswith(TITLE_PAGE)) and len(w[0]) >= 3
+    return 2 <= len(w) <= 6 and (w[0][:3], w[-1]) in _head_keys()
 
 
 def norm(s: str) -> str:
     return re.sub(r"\s+", " ", NOISE.sub("", s))
+
+
+# --- the corrected text -------------------------------------------------------------------------
+# sources/abulafia/gross/corrections.yaml: the OCR's misreadings, put right by reading (the raw
+# text is never edited). Keyed by a paragraph's first line; each entry [old, new], old occurring
+# exactly once in that paragraph (its lines joined by spaces). new "" deletes; the entry
+# [ALL, ""] drops the whole paragraph (OCR noise), [ALL, "text"] replaces it (a table read again).
+CORRECTIONS = OUT / "corrections.yaml"
+SENTENCE_END = re.compile(r"[.:!?\"”״'\]]\s*$")
+
+
+def is_table_row(t: str) -> bool:
+    """A row of a chart: several short letter groups (names of three letters, vowelled letters)."""
+    w = norm(t).split()
+    return len(w) >= 3 and sum(len(x) <= 4 for x in w) >= 0.8 * len(w) and not re.search(r"[.:]", t)
+
+
+@lru_cache(None)
+def corrections() -> dict[str, list[list[str]]]:
+    if not CORRECTIONS.exists():
+        return {}
+    import yaml
+    return yaml.safe_load(CORRECTIONS.read_text(encoding="utf-8")) or {}
+
+
+def corrected(addr: str, text: str, problems: list[str] | None = None) -> str | None:
+    """The paragraph with its corrections applied (None: dropped)."""
+    for old, new in corrections().get(addr, []):
+        if old == "ALL":                   # the whole paragraph: dropped, or replaced by new
+            return new or None
+        n = text.count(old)
+        if n != 1:
+            if problems is not None:
+                problems.append(f"{addr}: {old!r} found {n} times")
+            continue
+        text = text.replace(old, new)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def stream(lo: int, hi: int, problems: list[str] | None = None) -> list[tuple[str, str]]:
+    """[(address, text)] of lines lo-hi as read: running heads and page numbers left out, the
+    corrections applied, and a paragraph the page cut off (no sentence end) joined to the next."""
+    out: list[tuple[str, str]] = []
+    open_ = False
+    for a, b, t in paragraphs():
+        if a < lo or a > hi or is_furniture(t):
+            continue
+        text = corrected(f"L{a}", t, problems)
+        if not text:
+            continue
+        row = is_table_row(text)
+        if out and open_ and not row:
+            out[-1] = (out[-1][0], out[-1][1] + " " + text)
+        else:
+            out.append((f"L{a}", text))
+        open_ = not row and not SENTENCE_END.search(text)
+    return out
 
 
 def fetch() -> int:
@@ -146,7 +220,7 @@ def fetch() -> int:
 
 
 def build(wid: str, name: str, lo: int, hi: int) -> dict:
-    text = {f"L{a}": t for a, b, t in paragraphs() if lo <= a <= hi and not is_furniture(t)}
+    text = dict(stream(lo, hi))
     return {
         "title": wid,
         "heTitle": name,

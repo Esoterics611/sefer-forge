@@ -33,12 +33,12 @@ generated_by: scripts/build-places.py (do not edit; edit places.yaml and rerun)
 | [14](#14) | חיי העולם הבא | `chayei-haolam-haba 1.213` · Gross L18923-18938 | The circles of the book: "והסוד כהנים", their count is ברכת כהנים by number. |
 | [15](#15) | חיי העולם הבא | `chayei-haolam-haba 1.243-1.245` · Gross L19686-19699 | The end of the book: one who reveals what he was told to reveal and hides what he was told to hide is blessed by God, "ויתקיים בו ברכה המשולשת בתורה על פי כהנים", by Moses and by the Almighty - then the three verses and ושמו את שמי. |
 | [16](#16) | ספר החשק | `sefer-hacheshek 3.3-3.4` (חלק א סימן ב) · Gross L22383-22568 | Before mentioning the 72-letter Name: raise your eyes and both hands "כדמות נשיאות כפים של הכהן": five fingers each side, the two small ones together, the two next together, a gap in the middle, the thumb alone; the tongue between them as the tongue of a balance. After the Name, "תוריד ידיך בנחת אשר נשאת אותם לפני השם בדמות עשר ספירות חמש כנגד חמש", right for merit and left for guilt; then the left hand on the heart and the right over it. Gross prints the opening twice (L22383, L22449) and adds the figure from the Chida's manuscript of שערי קדושה (L22463). |
-| [17](#17) | מפתח השמות | Gross L37955-37987 (מפתח ואלה השמות השמות) | The unique Name of four letters is the שם המפורש, written three times in ברכת כהנים, of which "ושמו את שמי"; the cause of the general blessing, through the kohanim; three times four = the 12-letter Name, three names called one (the 4-, 12- and 42-letter Names of the Talmud). |
-| [18](#18) | מפתח השמות | Gross L38649-38656 (מפתח ואלה השמות השמות) | "וכן בברכת כהנים בשלשת השמות שזה השם הוא שם בן שתים עשרה אותיות", hinted in אני והו. |
-| [19](#19) | מפתח השמות | Gross L39376-39390 (מפתח ואלה השמות השמות) | The letters count 216 (ריו), "שמהם סוד התחלת ברכת כהנים". |
+| [17](#17) | מפתח השמות | Gross L37955-37987 (מפתח השמות · ואלה השמות) | The unique Name of four letters is the שם המפורש, written three times in ברכת כהנים, of which "ושמו את שמי"; the cause of the general blessing, through the kohanim; three times four = the 12-letter Name, three names called one (the 4-, 12- and 42-letter Names of the Talmud). |
+| [18](#18) | מפתח השמות | Gross L38649-38656 (מפתח השמות · ואלה השמות) | "וכן בברכת כהנים בשלשת השמות שזה השם הוא שם בן שתים עשרה אותיות", hinted in אני והו. |
+| [19](#19) | מפתח השמות | Gross L39376-39390 (מפתח השמות · ואלה השמות) | The letters count 216 (ריו), "שמהם סוד התחלת ברכת כהנים". |
 | [20](#20) | מפתח השמות | Gross L41290-41299 | Closing parashat Shemot: the Name of 72 words from three verses holds the whole secret of ברכת כהנים, which is also threefold: 60 letters, 15 words, "והכל כהן"; כה כה כה תברכו. |
-| [21](#21) | מפתח הספירות | Gross L43467-43586 (מפתח במדבר סיני הספירות) | Parashat Naso, at length: after סוטה (the kohen tests her by the שם המפורש) and נזיר the Torah set ברכת כהנים "בשם המיוחד"; one cannot bless without knowing the Name, nor know it without the ways of ספר יצירה; the blessing's letters and words (נביא יה), the 12-letter Name, its sum; "ושמו את שמי" is the explaining of the שם המפורש; blessing and curse are seals of the Name; the twelve princes' offerings after the blessing. |
-| [22](#22) | מפתח התוכחות | Gross L47351-47373 (מפתח ראה אנכי התוכחות) | "מדת רחמים כוללת ברכת הכהנים שהיא ברכת עין". |
+| [21](#21) | מפתח הספירות | Gross L43467-43586 (מפתח הספירות · במדבר סיני) | Parashat Naso, at length: after סוטה (the kohen tests her by the שם המפורש) and נזיר the Torah set ברכת כהנים "בשם המיוחד"; one cannot bless without knowing the Name, nor know it without the ways of ספר יצירה; the blessing's letters and words (נביא יה), the 12-letter Name, its sum; "ושמו את שמי" is the explaining of the שם המפורש; blessing and curse are seals of the Name; the twelve princes' offerings after the blessing. |
+| [22](#22) | מפתח התוכחות | Gross L47351-47373 (מפתח התוכחות · ראה אנכי) | "מדת רחמים כוללת ברכת הכהנים שהיא ברכת עין". |
 | [23](#23) | שבע נתיבות התורה | `sheva-netivot-hatorah 1.153` (אגרת שבע נתיבות התורה) · Gross L54367-54385 | Peace: ברכת כהנים ends "וישם לך שלום", for שלום is the name of God. |
 | [24](#24) | שבע נתיבות התורה | `sheva-netivot-hatorah 1.157` (אגרת שבע נתיבות התורה) · Gross L54414-54422 | God made known the secret of His Name to bless us with it through the kohanim, the heads of the chosen tribe ("ושמו את שמי"), and taught the blessing's truth, nature and laws: said with the 12-letter Name in the Temple as written, in the country by its substitute. ברכת כהנים is מדת הרחמים by number; it gathers and scatters. |
 | [25](#25) | שבע נתיבות התורה | `sheva-netivot-hatorah 1.158` (אגרת שבע נתיבות התורה) · Gross L54435-54442 | The 42-letter Name reveals it: ברכת כהנים has 60 letters and 15 words; כה תברכו - כה doubled is 50 (נ), the secret of כהן and of אמור להם; the letters of each verse. |
@@ -47,8 +47,8 @@ generated_by: scripts/build-places.py (do not edit; edit places.yaml and rerun)
 | [28](#28) | אמרי שפר | `imrei-shefer 10.25` (חלק ג) · Gross L56208-56217 | The Name is threefold in truth, as in the threefold blessing of ברכת כהנים and the threefold kedusha, מלך מלך ימלוך, הוה היה יהיה: three holy names combined. |
 | [29](#29) | אמרי שפר | `imrei-shefer 10.72` (חלק ג) · Gross L56498-56508 | "סוד נשיאות כפיים בעשר אצבעות ידים שהן ידי כהן שהוא משלש"; כה is half of נ; the kohen has two faces; "ועל כן באו הפנים בברכת כהנים שהיא ברכה משלשת". |
 | [30](#30) | אמרי שפר | `imrei-shefer 10.291` (חלק ג) · Gross L59259-59279 | Five kohanim raising their hands: ten hands, fifty fingers raised like crowns looking upward; the Name of the Temple rises from the hearts to the heads and blessing and life come down. |
-| [31](#31) | מצרף השכל (ספר הישר) | Gross L65245-65248 (מצרף ספר הישר השכל) | Raziel is called ברכיהו בן שלויאל, having received blessing and peace, "בעניין ראש ברכת כהנים וסופה". |
-| [32](#32) | מצרף השכל (ספר הישר) | Gross L65364-65382 (מצרף ספר הישר השכל) | "ולזה כתב תחילה ברכת כהנים": the blessing written first, then the ways of His Name. |
+| [31](#31) | מצרף השכל (ספר הישר) | Gross L65245-65248 (מצרף השכל · ספר הישר) | Raziel is called ברכיהו בן שלויאל, having received blessing and peace, "בעניין ראש ברכת כהנים וסופה". |
+| [32](#32) | מצרף השכל (ספר הישר) | Gross L65364-65382 (מצרף השכל · ספר הישר) | "ולזה כתב תחילה ברכת כהנים": the blessing written first, then the ways of His Name. |
 | [33](#33) | אוצר עדן הגנוז | `otzar-eden-haganuz 3.1` (אוצר חלק א' י' ספירות בלימה) · Gross L74390-74408 | Opening אוצר חלק א: ספר יצירה is divided as the ten fingers; the hands open (scatter) and close (gather), so they were set between God and Israel to bless the congregation through the kohanim בנשיאות כפים, five against five. The kohen who blesses must first be blessed by God himself - know the 12-letter Name; "אם אין בידו ברכת כהנים איך יתננה הוא לזולתו". |
 | [34](#34) | אוצר עדן הגנוז | `otzar-eden-haganuz 3.31` (אוצר חלק א' י' ספירות בלימה) · Gross L75345-75360 | "והנה שלש הויות לברכת כהנים והם שמות היצור". |
 | [35](#35) | אוצר עדן הגנוז | `otzar-eden-haganuz 4.6` (אוצר חלק ב' עשרים ושתים…) · Gross L76290-76317 | In a list of what each book of the Torah holds: in במדבר "וענין ברכת כהנים בשם המפורש". |
@@ -58,9 +58,9 @@ generated_by: scripts/build-places.py (do not edit; edit places.yaml and rerun)
 | [39](#39) | אוצר עדן הגנוז | `otzar-eden-haganuz 31.3-31.4` (גנוז חלק ט' יגיד) · Gross L87692-87721 | Levi, the third tribe, given the covenant of peace, "כסוד ברכת כהנים המשולשת" (the verses); the Name is threefold in it. The kohen who blesses must first be blessed with the blessings of ברכת כהנים: six blessings from three names; the blessing is the wisdom of knowing the first Name, the keeping its completion, the raising the inner flow of the intellect. |
 | [40](#40) | אוצר עדן הגנוז | `otzar-eden-haganuz 31.7` (גנוז חלק ט' יגיד) · Gross L87736-87751 | The blessing comes through the kohen "שהוא כהן לוי וישראל והוא הכל"; "ונשיאות כפיו לישר המדות בכח הספירות"; the fingers hint at the sefirot. |
 | [41](#41) | אוצר עדן הגנוז | `otzar-eden-haganuz 31.14` (גנוז חלק ט' יגיד) · Gross L88114-88161 | The 22-letter Name (אנקתם פסתם פספסים דיונסים): "ועל כן הכהן סמן ידיו"; "ועל כן זה השם חובר על ברכת כהנים"; then the 42- and 72-letter Names. |
-| [42](#42) | סתרי תורה | Gross L93303-93321 (סתרי חלק א' אורח חיים תורה) | Man is made threefold by nature, "ועל כן אנו מקדשין את השם בקדושה משולשת, ומברכין את העם על פי הכהנים בברכה משולשת". |
-| [43](#43) | סתרי תורה | Gross L94371-94395 (סתרי חלק ב' מקור מים חיים תורה) | On prayer: one who prays is blessed and his curse turned to blessing, "וזה אמרוהו ברמז הכהן באמרם כל כהן שאינו מברך אינו מתברך". |
-| [44](#44) | סתרי תורה | Gross L95783-95807 (סתרי חלק ב' מקור מים חיים תורה) | Praising the Name by movements and raisings: the lulav is taken, the hands washed (נטילה), "ובכפים נשיאה. והידים והלולב כלליים ונמסרו לכל, אבל הכפים לכהנים לבד". |
+| [42](#42) | סתרי תורה | Gross L93303-93321 (סתרי תורה · חלק א' אורח חיים) | Man is made threefold by nature, "ועל כן אנו מקדשין את השם בקדושה משולשת, ומברכין את העם על פי הכהנים בברכה משולשת". |
+| [43](#43) | סתרי תורה | Gross L94371-94395 (סתרי תורה · חלק ב' מקור מים חיים) | On prayer: one who prays is blessed and his curse turned to blessing, "וזה אמרוהו ברמז הכהן באמרם כל כהן שאינו מברך אינו מתברך". |
+| [44](#44) | סתרי תורה | Gross L95783-95807 (סתרי תורה · חלק ב' מקור מים חיים) | Praising the Name by movements and raisings: the lulav is taken, the hands washed (נטילה), "ובכפים נשיאה. והידים והלולב כלליים ונמסרו לכל, אבל הכפים לכהנים לבד". |
 | [45](#45) | נר אלהים | Gross L100568-100577 | "וסוד הברכה כה תברכו"; the three yods of ישא יאר יבר(כך). |
 | [46](#46) | נר אלהים | Gross L102346-102371 | The fingers as the sefirot: "ולפי זה נחלקו ידי הכהן בשמונה אצבעות לד' חלקים בברכת כהנים", the thumbs alone; the fingers set as the letters of the Name. |
 | [47](#47) | גט השמות | `get-hashemot 1.32` · Gross L103938-103951 | The Name "ובו היה כהן גדול מברך את ישראל"; "כה תברכו": כה is the whole שם המפורש by number. |
@@ -73,27 +73,27 @@ generated_by: scripts/build-places.py (do not edit; edit places.yaml and rerun)
 | [49](#49) | חיי הנפש | Gross L8819-8830 | The 12-letter Name, "קדוש ומקודש", what the Talmud says of it and the Guide I:61 hints: read as three holy names as they are, without combining, reversing or changing them. |
 | [50](#50) | חיי העולם הבא | `chayei-haolam-haba 1.217` · Gross L19201-19211 | "ושמו את שמי": the names (שמות) are the souls (נשמות). |
 | [51](#51) | מפתח השמות | Gross L40732-40754 | "בכח כה תברכו", a hint at the time of the end. |
-| [52](#52) | מפתח השמות | Gross L42502-42515 (מפתח יתר הפרשיות השמות) | The breastplate and the names on Aaron's heart: their secret is given only "לצנועים פרחי כהונה", mouth to mouth. |
-| [53](#53) | מפתח הספירות | Gross L42867-42890 (מפתח במדבר סיני הספירות) | Chayei Sarah, Abraham's oath: "וסודה כה תברכו בשלשת הספירות". |
-| [54](#54) | מפתח הספירות | Gross L44979-44986 (מפתח חקת הספירות) | The red heifer: כה תברכו, "בכ"ג תברכו", the small Sanhedrin of 23. |
-| [55](#55) | מצרף השכל (איש אדם) | Gross L63607-63616 (מצרף איש אדם השכל) | The names straight and reversed, "ככתוב ושמו את שמי על בני ישראל ואני אברכם". |
-| [56](#56) | מצרף השכל (איש אדם) | Gross L63629-63634 (מצרף איש אדם השכל) | "אמור להם" as an acrostic; "והשם רצה לברך הקהל". |
+| [52](#52) | מפתח השמות | Gross L42502-42515 (מפתח השמות · יתר הפרשיות) | The breastplate and the names on Aaron's heart: their secret is given only "לצנועים פרחי כהונה", mouth to mouth. |
+| [53](#53) | מפתח הספירות | Gross L42867-42890 (מפתח הספירות · במדבר סיני) | Chayei Sarah, Abraham's oath: "וסודה כה תברכו בשלשת הספירות". |
+| [54](#54) | מפתח הספירות | Gross L44979-44986 (מפתח הספירות · חקת) | The red heifer: כה תברכו, "בכ"ג תברכו", the small Sanhedrin of 23. |
+| [55](#55) | מצרף השכל (איש אדם) | Gross L63607-63616 (מצרף השכל · איש אדם) | The names straight and reversed, "ככתוב ושמו את שמי על בני ישראל ואני אברכם". |
+| [56](#56) | מצרף השכל (איש אדם) | Gross L63629-63634 (מצרף השכל · איש אדם) | "אמור להם" as an acrostic; "והשם רצה לברך הקהל". |
 | [57](#57) | אוצר עדן הגנוז | `otzar-eden-haganuz 5.12` (אוצר חלק ג' שלש אמות אמ"ש) · Gross L79519-79535 | ירא + שמר = שיר אמר, "והרמז ושמו את שמי". |
 | [58](#58) | אוצר עדן הגנוז | `otzar-eden-haganuz 5.25` (אוצר חלק ג' שלש אמות אמ"ש) · Gross L79833-79860 | The few who go from potential to act become threefold, "מקודשים בקדושה משולשת ומבורכים בברכה משולשת". |
 | [59](#59) | אוצר עדן הגנוז | `otzar-eden-haganuz 31.76` (גנוז חלק ט' יגיד) · Gross L88861-88890 | "כענין אמור להם והוא דבור בלב". |
-| [60](#60) | סתרי תורה | Gross L91087-91097 (סתרי חלק א' אורח חיים תורה) | "סוד ושמו את שמי על בני ישראל ואני אברכם": join שמי with אני. |
+| [60](#60) | סתרי תורה | Gross L91087-91097 (סתרי תורה · חלק א' אורח חיים) | "סוד ושמו את שמי על בני ישראל ואני אברכם": join שמי with אני. |
 | [61](#61) | חיי העולם הבא | `chayei-haolam-haba 1.202` · Gross L18553-18559 | A combination read as "לכהן", five names "כנגד חמש אצבעות השמאל", and "ליהודים הכהנים". |
 | [62](#62) | אמרי שפר | `imrei-shefer 10.303` (חלק ג) · Gross L59418-59427 | The perfect ten who pray: a kohen, a levi, the chazan and seven of Israel, "ועל תנאי שיהיו כל העשרה הנזכרים יודעים את השם לשרתו ולברך בשמו". |
 | [63](#63) | אמרי שפר | `imrei-shefer 10.251` (חלק ג) · Gross L58724-58730 | "נתלו על השם המפורש הברכה והקללה" (as מפתח הספירות on Naso: blessing and curse are seals of the Name). |
-| [64](#64) | מפתח התוכחות | Gross L48587-48611 (מפתח כי תצא התוכחות) | The stranger, the orphan, the widow and the Levi: the Levi has no portion, "והוא חייב לשרתו ולברך בשמו", so the people provide for him. |
+| [64](#64) | מפתח התוכחות | Gross L48587-48611 (מפתח התוכחות · כי תצא) | The stranger, the orphan, the widow and the Levi: the Levi has no portion, "והוא חייב לשרתו ולברך בשמו", so the people provide for him. |
 | [65](#65) | נר אלהים | Gross L100818-100834 | To serve and bless in His Name (the OCR garbled at "ולשרתו ולברך"); one who mentions his Master's Name is blessed and receives the flow from it, as Moses, Joshua, Samuel, Elijah. |
 | [66](#66) | נר אלהים | Gross L99845-99858 | Three holy names in a threefold square (24 letters, 12 words); "מספר או או אי עולה כה, ועליהם הברכה". |
-| [67](#67) | מפתח השמות | Gross L41906-41924 (מפתח בשלח השמות) | Abulafia of himself: "שאני כהן מצד אשתי ואני לוי מצד אמי ואני ישראל מצד אבי"; Malki-tzedek was "כהן לאל עליון" before Aaron. |
+| [67](#67) | מפתח השמות | Gross L41906-41924 (מפתח השמות · בשלח) | Abulafia of himself: "שאני כהן מצד אשתי ואני לוי מצד אמי ואני ישראל מצד אבי"; Malki-tzedek was "כהן לאל עליון" before Aaron. |
 | [68](#68) | מצרף לכסף וכור לזהב | Gross L12478-12494 | "והכהן המקריב הוא כהן והוא לוי והוא ישראל": the three levels gathered in him (cf. אוצר עדן הגנוז 31.7, the blessing by the kohen who is all three). |
 | [69](#69) | נר אלהים | Gross L102080-102090 | "שהכהן, כהן לוי ישראל"; "אם כן הכהן הוא אחד והוא שלשתם". |
 | [70](#70) | אוצר עדן הגנוז | `otzar-eden-haganuz 13.5` (עדן חלק א' דרכי המולדות) · Gross L82323-82329 | Israel holy, the Levi holy twice, "והנה הכהן קדוש קדוש קדוש", having three degrees: יהודי, לוי, כהן. |
 | [71](#71) | גט השמות | `get-hashemot 1.42` · Gross L104177-104189 | The Name said only in the Temple, by the high priest, ten times on Yom Kippur, answered by בשכמל"ו aloud (the Temple service, not the blessing). |
-| [72](#72) | מצרף השכל (ספר המליץ) | Gross L62124-62136 (מצרף הקדמת העורך השכל) | Combining the letters in thought, "על הדרך שהיה עושה הכהן הגדול בהזכרתו השם המפורש ביום הכפורים" (the Temple service, not the blessing). |
+| [72](#72) | סולם העליה, ר' יהודה אלבוטיני (בהקדמת גרוס למצרף השכל) | Gross L62124-62136 (מצרף השכל · הקדמת העורך) | Not Abulafia: Gross's preface to מצרף השכל quotes chapter 8 of R. Yehuda Albotini's סולם העליה (L61900-62139). Combining the letters in thought, "על הדרך שהיה עושה הכהן הגדול בהזכרתו השם המפורש ביום הכפורים" (the Temple service, not the blessing). |
 
 ## The texts
 
@@ -105,11 +105,11 @@ generated_by: scripts/build-places.py (do not edit; edit places.yaml and rerun)
 
 The whole text: `sources/md/shomer-mitzvah/shomer-mitzvah.md`.
 
-**הקדמה** (L4391-4617): 23 paragraphs, 1 naming the blessing.
+**הקדמה** (L4391-4617): 17 paragraphs, 1 naming the blessing.
 
 - L4606-4612: …כלול עניין מענייני הקבלה. ואמנם כל בניינו יהיה כולל ג פסוקי **ברכת כהנים** ואחל בכל שער מכתוב אחד מהם, והשם יעזרני בם ורואיו ידינוני ב…
 
-**השער הראשון: יברכך יהוה וישמרך** (L4618-5207): 47 paragraphs, 22 naming the blessing.
+**השער הראשון: יברכך יהוה וישמרך** (L4618-5207): 45 paragraphs, 22 naming the blessing.
 
 - L4618: …השער הראשון- **יברכך** יהוה וישמרך…
 - L4669-4681: …שתדל בארבע סבותיה אלה. ומפני שכוונתי לחבר בזה הספר כלל מצות **ברכת כהנים** בארבע סבותיה אלה התחלתי מעניין שומר מצוה, וזה עשיתי לכבוד ה…
@@ -350,7 +350,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="17"></a>
 
-### 17. מפתח השמות — Gross L37955-37987 (מפתח ואלה השמות השמות)
+### 17. מפתח השמות — Gross L37955-37987 (מפתח השמות · ואלה השמות)
 
 *The unique Name of four letters is the שם המפורש, written three times in ברכת כהנים, of which "ושמו את שמי"; the cause of the general blessing, through the kohanim; three times four = the 12-letter Name, three names called one (the 4-, 12- and 42-letter Names of the Talmud).*
 
@@ -362,7 +362,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="18"></a>
 
-### 18. מפתח השמות — Gross L38649-38656 (מפתח ואלה השמות השמות)
+### 18. מפתח השמות — Gross L38649-38656 (מפתח השמות · ואלה השמות)
 
 *"וכן בברכת כהנים בשלשת השמות שזה השם הוא שם בן שתים עשרה אותיות", hinted in אני והו.*
 
@@ -372,7 +372,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="19"></a>
 
-### 19. מפתח השמות — Gross L39376-39390 (מפתח ואלה השמות השמות)
+### 19. מפתח השמות — Gross L39376-39390 (מפתח השמות · ואלה השמות)
 
 *The letters count 216 (ריו), "שמהם סוד התחלת ברכת כהנים".*
 
@@ -392,13 +392,11 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="21"></a>
 
-### 21. מפתח הספירות — Gross L43467-43586 (מפתח במדבר סיני הספירות)
+### 21. מפתח הספירות — Gross L43467-43586 (מפתח הספירות · במדבר סיני)
 
 *Parashat Naso, at length: after סוטה (the kohen tests her by the שם המפורש) and נזיר the Torah set ברכת כהנים "בשם המיוחד"; one cannot bless without knowing the Name, nor know it without the ways of ספר יצירה; the blessing's letters and words (נביא יה), the 12-letter Name, its sum; "ושמו את שמי" is the explaining of the שם המפורש; blessing and curse are seals of the Name; the twelve princes' offerings after the blessing.*
 
 > **[L43467-43489]** הנה עוד פקד אל הלויים איש איש על עבודתו ועל משאו, ומפני שהמחנה כולו קדוש וטהור צוה לשלוח ממנו "כל צרוע וכל זב וכל טמא לנפש". ונתן טעם לשילוחם באמרו "ולא יטמאו את מחניהם אשר אני שוכן בתוכם". והכונה בכל להורות על רוב אזהרה על התקדשות וטהרה. ועוד מפני צורך מזון הלויים צוה לתת האשם וחמישתו לכהן שגם הוא כן לוי וכן התרומות הקדושות. ומפני היות הצורה המיוחדת לחומר מיוחד ראויה לו לבדו ולא לזולתו הגיד השם דרך הבחינה, אם זנתה אשה עם איש "ונעלם מעיני אישה ונסתרה והיא נטמאה ועד אין בה והיא לא נתפשה". והברירה היא אחר עבור על איש רוח קנאה והכהן בוחן אותה בכח השם המפורש כמו שמפורש בפרשת סוטה כולה מראש ועד סוף. והוא עניינם מופת מקובל באומה ואע"פ שאין היום כהן בוחן. ועניין אומרם תולין לה בכך וכך הוא עיקר הסוד הנעלם, ויודע זה למבין שהוא מגלה עניין השגת הנפש את השכל. והוא שמאחר שהנפש מייחדת עצמה מכל וכל לקבל קדושה וטהרה מהשכל בטבעת האמת ואין הנפשיי נוטה ממנו ולא שוטה ולא מועלת בו מעל, מיד בכח השם החקוק במיעיה מתעברת ממנו בכח רחוק זכריי ונהנית מזיו השכינה ומתברכת. ואם תטה מן האמת ותשטה- ותמעול הדבר מתהפך בה. והרמז על זה אמרו "והעמיד את האשה לפני יהוה ועשה לה הכהן את כל התורה הזאת". ואחר השוטה הורה עוד על פרשיות חוקה בעניין הנזיר והפרשו מן היין ומכל ענייניו והודיענו קרבנו והורה דרכו ואיך ישתה
->
-> **[L43492]** מפתח נשא הספירות
 >
 > **[L43495-43501]** הנזיר יין אחר עשותו מה שצוה עליו לעשותו ואמר "זאת תורת הנזיר" וגו'. וסמך לפרשיות **ברכת כהנים** בשם המיוחד וזכר ענין הברכה ומהותה ואמר "דבר אל אהרן ואל בניו לאמר **כה תברכו** את בני ישראל **אמור להם**". ואין צורך פה להשיב עניין צירוף האותיות בברכה שכבר הודעתיך שאי אפשר לברך לבלתי ידיעת השם ואי אפשר לדעתה כי אם אחר ידיעת דרכי ספר יצירה ונסתריו. וזאת הברכה היא מצרפת
 >
@@ -408,11 +406,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 >
 > **[L43511-43520]** הנה זאת הברכה היא בעלת נ"י אותיות ובעלת א"ב פסוקים וסימנם נבי"א ותיבות י"ה הרי נבי"א י"ה של הברכה שמצאו חזון מיי" והכל החכמה שהיא הברכה בעצמה עם ידיעת שם בן י"ב אותיות שכך מספר השם המיוחד משולש על דרך היה והוה ויהיה בשכמל"ו. וסכום חשבון ס' אותיות שבה עולה יחד אלפים א' ב' ושבע מאות ושנים עשר (מחשבון האותיות עולה 2718) סימן להם ב' שבתי סוד להם בית האוצר. ורמז לאותיות שבה משתמשין פ' כה"ן אומ"ר בלח"ש א"ם שחו"ר יהפ"ך לב"ן א"ם לב"ן יהפ"ך שחו"ר, כי הברכה בזה מפורש האילן. ואמנם סכום החשבון הנזכר עולה כסכום אלפי ישראל שהם ת"ר
 >
-> **[L43526]** מפתח נשא הספירות
->
 > **[L43529-43553]** אלף, ואלה המספרים מורים על אמתת מהות הספירות. ותבין זה מסוד הש"ם הכולל באמתתה זמ"ן ומני"ן יוצא מכאן זמ"ן עם נו"ן זה סוד החמ"ר ועם זמן בעצמו עולה שמ"י זה שמי לעולם. וכן כתוב אחר הברכה "**ושמו את שמי** על בני ישראל ואני אברכם". וענין "ושמו" כעניין אשר תשים לפניהם שעניינו פירוש השם המפורש. ומספר א"ת שמ"י, השמו"ת אשר הברכה באה בהם. ומספר זה הפסוק במניינו עולה אלפים ומאה ושלשים וששה וסימן להם משה ידבר והאלהים יעננו בקו"ל. ואותיות ואותיות כ"ח והוא פסוק א' ותיבותיו ח' וסימנם והנה מלאכי אלהים עולים ויורדים ב"ו. ודע כי הברכה והקללה הם חותמות של שם המפורש שבהם העולם נדון ומהם הטוב והרע מתפשטים. והברכה היא שפע הטובה ויתרון כחה, והקללה היא חסרון הטובה וגרעון כחה. והשם צוה לחלק את שתיהן על שני הרים כאמרו " ונתת את הברכה על הר גריזים ואת הקללה על הר עיבל". וזה הם חרבן וזה הם בניין כי הכחות מתהפכות והרוחות נערכות וכסדר הן הולכות בממשלות ובממלכות ועל פי המדבר נסמכות בחי ובצמח ובמתכות וכל העולמות אחריו נמשכות בקללות ובברכות. ולפיכך נחלקו י"ב שבטים בהם שמעונ לוי יהודה יששכר יוספ בנימנ, אלה יעמדו לברך את העם על הר גריזים. ואלה יעמדו על הקללה בהר עיבל ראובנ גד אשר זבולנ דנ נפתלי. ודע כי הכל תלוי בשם כי הברכה ה"א פעמים שאומרים לעם ברוך בשם השם והקללה ו"ו פעמים שאומרים ארור אשר סופם אמן ועוד ה' פעמים אחרות. והשם שראשו יו"ד הוא שורש הברכה בעדות **ברכת הכהנים**. אמנם אלה ואלה הם ע"ח וסודם החכמה
->
-> **[L43559]** מפתח נשא הספירות
 >
 > **[L43562-43586]** כמו שכתבתי על ג' שמות שכוללים הברכה לה"א ולה"א. ולפיכך נאמר "ויהפך יהוה לך אלהיך את הקללה לברכה כי אהבך יהוה אלהיך". ודע כי מספר י" ברכות וי"א קללות עולה רכ"ה והוא אחרי"ו וסודם מז"ל מאזני"ם, ויצא מכלל חצי השם הראשון מורה על עצמו בחשבון המרובע י"ה פעמים י"ה. ומספר ויהפ"ך עולה קכ"א וסודו מז"ל טל"ה ויצא מכלל חצי השם השני מורה על עצמו בחשבון המרובע ו"ה פעמים ו"ה והכל תלוי בשם. וכבר רמזתי לך פעמים לפי ענייניו אלו שהכל תלוי בידיעת השם שהוא תכלית כל הכוונות כמו שהוא ראשיתם בתוכם והוא המכריע כל הדיעות והבוחן אותם. ואיני צריך להאריך בקרבנות שבאו אחר **ברכת כהנים** על ידי י"ב נשיאי ישראל. ובסוף הפרשה הזאת אחר הקרבנות נאמר "ובבא משה אל אהל מועד לדבר אתו וישמע את הקול מדבר אליו מעל הפרוכת אשר על ארון העדות מבין שני הכרובים וידבר אליו". זה הפסוק מאיר עיני עורים ברמזיו כולם. ואמרו ובבא משה אל אהל מועד לדבר אתו מעוררינו לדעת כי אהל מועד מדבר עם משה לפי הסוד הנעלם והוא אד עולם אשר ממנו עולה אדם לדבר אתו. וישמ"ע א"ת הקו"ל מלא"ך המו"ת מבש"ר ימדב"ר אלי"ן אד"ם ב"ר. ל"י .דב"ר מאלי"ו. ודרך פירשו מלת מדבר כמו מתדבר. מע""ל הכפר"ת ער"ל מתהפ"ך מפע"ל מש"ה מדב"ר אלי"ו הכת"ר. אש"ר ע"ל ארו"ן העדו"ת אש"ר ע"ל דע"ת אהר"ן והסוד על עדות השמות. מבי"ן שנ"י הכרובי"ם מבין שני הברכים ששם מקור היסוד והם רכבי השנים, מבי"ן שנ"י הכרובי"ם ראשי תיבות משי"ה מבייין: שלש"ה. וידב"ר אלליך דב" א"ל ול לפנים "ל
 
@@ -420,7 +414,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="22"></a>
 
-### 22. מפתח התוכחות — Gross L47351-47373 (מפתח ראה אנכי התוכחות)
+### 22. מפתח התוכחות — Gross L47351-47373 (מפתח התוכחות · ראה אנכי)
 
 *"מדת רחמים כוללת ברכת הכהנים שהיא ברכת עין".*
 
@@ -510,7 +504,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="31"></a>
 
-### 31. מצרף השכל (ספר הישר) — Gross L65245-65248 (מצרף ספר הישר השכל)
+### 31. מצרף השכל (ספר הישר) — Gross L65245-65248 (מצרף השכל · ספר הישר)
 
 *Raziel is called ברכיהו בן שלויאל, having received blessing and peace, "בעניין ראש ברכת כהנים וסופה".*
 
@@ -520,7 +514,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="32"></a>
 
-### 32. מצרף השכל (ספר הישר) — Gross L65364-65382 (מצרף ספר הישר השכל)
+### 32. מצרף השכל (ספר הישר) — Gross L65364-65382 (מצרף השכל · ספר הישר)
 
 *"ולזה כתב תחילה ברכת כהנים": the blessing written first, then the ways of His Name.*
 
@@ -622,7 +616,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="42"></a>
 
-### 42. סתרי תורה — Gross L93303-93321 (סתרי חלק א' אורח חיים תורה)
+### 42. סתרי תורה — Gross L93303-93321 (סתרי תורה · חלק א' אורח חיים)
 
 *Man is made threefold by nature, "ועל כן אנו מקדשין את השם בקדושה משולשת, ומברכין את העם על פי הכהנים בברכה משולשת".*
 
@@ -632,7 +626,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="43"></a>
 
-### 43. סתרי תורה — Gross L94371-94395 (סתרי חלק ב' מקור מים חיים תורה)
+### 43. סתרי תורה — Gross L94371-94395 (סתרי תורה · חלק ב' מקור מים חיים)
 
 *On prayer: one who prays is blessed and his curse turned to blessing, "וזה אמרוהו ברמז הכהן באמרם כל כהן שאינו מברך אינו מתברך".*
 
@@ -642,7 +636,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="44"></a>
 
-### 44. סתרי תורה — Gross L95783-95807 (סתרי חלק ב' מקור מים חיים תורה)
+### 44. סתרי תורה — Gross L95783-95807 (סתרי תורה · חלק ב' מקור מים חיים)
 
 *Praising the Name by movements and raisings: the lulav is taken, the hands washed (נטילה), "ובכפים נשיאה. והידים והלולב כלליים ונמסרו לכל, אבל הכפים לכהנים לבד".*
 
@@ -724,7 +718,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="52"></a>
 
-### 52. מפתח השמות — Gross L42502-42515 (מפתח יתר הפרשיות השמות)
+### 52. מפתח השמות — Gross L42502-42515 (מפתח השמות · יתר הפרשיות)
 
 *The breastplate and the names on Aaron's heart: their secret is given only "לצנועים פרחי כהונה", mouth to mouth.*
 
@@ -734,7 +728,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="53"></a>
 
-### 53. מפתח הספירות — Gross L42867-42890 (מפתח במדבר סיני הספירות)
+### 53. מפתח הספירות — Gross L42867-42890 (מפתח הספירות · במדבר סיני)
 
 *Chayei Sarah, Abraham's oath: "וסודה כה תברכו בשלשת הספירות".*
 
@@ -744,7 +738,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="54"></a>
 
-### 54. מפתח הספירות — Gross L44979-44986 (מפתח חקת הספירות)
+### 54. מפתח הספירות — Gross L44979-44986 (מפתח הספירות · חקת)
 
 *The red heifer: כה תברכו, "בכ"ג תברכו", the small Sanhedrin of 23.*
 
@@ -754,7 +748,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="55"></a>
 
-### 55. מצרף השכל (איש אדם) — Gross L63607-63616 (מצרף איש אדם השכל)
+### 55. מצרף השכל (איש אדם) — Gross L63607-63616 (מצרף השכל · איש אדם)
 
 *The names straight and reversed, "ככתוב ושמו את שמי על בני ישראל ואני אברכם".*
 
@@ -764,7 +758,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="56"></a>
 
-### 56. מצרף השכל (איש אדם) — Gross L63629-63634 (מצרף איש אדם השכל)
+### 56. מצרף השכל (איש אדם) — Gross L63629-63634 (מצרף השכל · איש אדם)
 
 *"אמור להם" as an acrostic; "והשם רצה לברך הקהל".*
 
@@ -804,7 +798,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="60"></a>
 
-### 60. סתרי תורה — Gross L91087-91097 (סתרי חלק א' אורח חיים תורה)
+### 60. סתרי תורה — Gross L91087-91097 (סתרי תורה · חלק א' אורח חיים)
 
 *"סוד ושמו את שמי על בני ישראל ואני אברכם": join שמי with אני.*
 
@@ -844,7 +838,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="64"></a>
 
-### 64. מפתח התוכחות — Gross L48587-48611 (מפתח כי תצא התוכחות)
+### 64. מפתח התוכחות — Gross L48587-48611 (מפתח התוכחות · כי תצא)
 
 *The stranger, the orphan, the widow and the Levi: the Levi has no portion, "והוא חייב לשרתו ולברך בשמו", so the people provide for him.*
 
@@ -874,7 +868,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="67"></a>
 
-### 67. מפתח השמות — Gross L41906-41924 (מפתח בשלח השמות)
+### 67. מפתח השמות — Gross L41906-41924 (מפתח השמות · בשלח)
 
 *Abulafia of himself: "שאני כהן מצד אשתי ואני לוי מצד אמי ואני ישראל מצד אבי"; Malki-tzedek was "כהן לאל עליון" before Aaron.*
 
@@ -924,9 +918,9 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 <a id="72"></a>
 
-### 72. מצרף השכל (ספר המליץ) — Gross L62124-62136 (מצרף הקדמת העורך השכל)
+### 72. סולם העליה, ר' יהודה אלבוטיני (בהקדמת גרוס למצרף השכל) — Gross L62124-62136 (מצרף השכל · הקדמת העורך)
 
-*Combining the letters in thought, "על הדרך שהיה עושה הכהן הגדול בהזכרתו השם המפורש ביום הכפורים" (the Temple service, not the blessing).*
+*Not Abulafia: Gross's preface to מצרף השכל quotes chapter 8 of R. Yehuda Albotini's סולם העליה (L61900-62139). Combining the letters in thought, "על הדרך שהיה עושה הכהן הגדול בהזכרתו השם המפורש ביום הכפורים" (the Temple service, not the blessing).*
 
 > **[L62124-62136]** בודאי שכאשר יהיה אדם זריז ומהיר ורגיל מאד בעשיית הדרכים הקודמים הנזכרים בפרקים הקודמים נקל מאד מאד יהיה עליו לעשות דרכי הדילוג. וירגיל עצמו בו ובשאר הדרכים בכותבו אותם על ספר בדיו פעמים רבות כ"כ זמן, עד שיהיו משוננים בפיו ולשונו ובשכלו כמו שרגיל לקרוא במהירות פסוק ק"ש אשר למדו והורגל בו מנעוריו. ולא יצטרך עוד לכותבם בחומר הדיו והנייר והקולמוס אלא במחשבתו יגלגלם ויצרפם על הדרך שהיה עושה הכהן הגדול בהזכרתו השם המפורש ביום הכפורים בצירופו וגלגוליו שהיה מגלגלו ומצרפו בשכלו ובמחשבתו, ופיו ולשונו מבחוץ, ולא היה צריך לא לכותבו ולא אפילו לקוראו מעל ספר. וכל זה הוא דבר נקל למתמידים בה זמן מה בעשיית המלאכה הזאת, אם יש לו ההכנות אשר צריך לזאת המלאכה כולם או קצתם כפי הדעת החכמה אשר חננו השי"ת כמו שנפרש ונבאר בפירוש
 
