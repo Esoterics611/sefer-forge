@@ -5,8 +5,8 @@
 #
 # Sources (sources/abulafia/README.md):
 #   grimoar: "<work> <address>"  a work from hebrew.grimoar.cz, in sources/ (typed, clean)
-#   gross:   "L<from>-<to>"       lines of the OCR of Amnon Gross's edition (archive.org), local only:
-#                                 python scripts/abulafia-gross.py fetch. Not proofread.
+#   gross:   "L<from>-<to>"       lines of the OCR of Amnon Gross's edition (archive.org), in
+#                                 sources/abulafia/gross/ (scripts/abulafia-gross.py). Not proofread.
 #   Where a work is in both, the passage is printed from grimoar and the Gross lines are given.
 #
 # kind:  work     a work or a section of one given to ברכת כהנים (its parts, and every line in it
@@ -15,6 +15,9 @@
 #        related  an allusion: a play on the verses (ושמו את שמי, כה תברכו, אמור להם), the priests and
 #                 the Name outside the blessing
 # excluded: hits of the search that are not about the blessing, kept so they are not looked at again.
+# The second, wider pass (152 paragraphs: every כהן/כהונה, אצבע, raised hands, blessing near the
+# Name) kept the places under "found by the second, wider pass"; the rest use the words otherwise
+# (כהן מדין, the Temple's laws, fingers in counting or writing) and are not listed.
 
 title: "ברכת כהנים בכתבי ר' אברהם אבולעפיה"
 terms:      # what the search looked for (niqqud and quote marks ignored); also bolded in the passages
@@ -99,6 +102,17 @@ places:
       was agreed that they bless with it as written in the Temple and by its substitute in the
       country. Those who broke through had the secret of the Name and broke the fence of the Torah.
 
+  - id: or-hasechel-unique
+    kind: direct
+    work: אור השכל
+    grimoar: or-hasechel 7.7
+    gross: L2646-2657
+    gist: >-
+      He chose four letters for His unique Name, "וצוה את משרתיו הכהנים לברך בו את עמו המיוחד", a
+      unique people as the Name is unique; the blessing comes through a unique tribe; "בחר ברכה
+      מיוחדת, ואם היא משולשת כמו ששמו אחד משולש", as His people is one and threefold: כהנים לוים
+      וישראל.
+
   - id: or-hasechel-yom-kippur
     kind: related
     work: אור השכל
@@ -179,6 +193,17 @@ places:
       knows the Name and blesses Israel with the שם המפורש, as written in the Temple and by its
       substitute in the country, by the Name written in ten combinations, five against five.
 
+  - id: chayei-haolam-haba-mitbarech
+    kind: direct
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.181
+    gross: L18020-18026
+    gist: >-
+      If the mentioning of the Name brought nothing, return in repentance: one who mentions it for
+      no purpose is not fit for blessing, for He promised to bless us with His Name, "בכל מקום אשר
+      אזכיר את שמי אבוא אליך וברכתיך" - where you mention My Name, with the movements of the head.
+      "והכהן מברך את העם בשם ומתברך מהשם. וכל כהן שאינו מברך אינו מתברך".
+
   - id: chayei-haolam-haba-gematria
     kind: direct
     work: חיי העולם הבא
@@ -208,13 +233,15 @@ places:
   - id: hacheshek-hands
     kind: direct
     work: ספר החשק
-    grimoar: sefer-hacheshek 3.3
-    gross: L22383-22466
+    grimoar: sefer-hacheshek 3.3-3.4
+    gross: L22383-22568
     gist: >-
       Before mentioning the 72-letter Name: raise your eyes and both hands "כדמות נשיאות כפים של
       הכהן": five fingers each side, the two small ones together, the two next together, a gap in
-      the middle, the thumb alone; the tongue between them as the tongue of a balance. Gross prints
-      the passage twice (L22383, L22449) and adds the figure from the Chida's manuscript of שערי
+      the middle, the thumb alone; the tongue between them as the tongue of a balance. After the
+      Name, "תוריד ידיך בנחת אשר נשאת אותם לפני השם בדמות עשר ספירות חמש כנגד חמש", right for
+      merit and left for guilt; then the left hand on the heart and the right over it. Gross prints
+      the opening twice (L22383, L22449) and adds the figure from the Chida's manuscript of שערי
       קדושה (L22463).
 
   - id: mafteach-hashemot-written-three
@@ -522,6 +549,22 @@ places:
       Man is made threefold by nature, "ועל כן אנו מקדשין את השם בקדושה משולשת, ומברכין את העם על פי
       הכהנים בברכה משולשת".
 
+  - id: sitrei-torah-prayer
+    kind: direct
+    work: סתרי תורה
+    gross: L94371-94395
+    gist: >-
+      On prayer: one who prays is blessed and his curse turned to blessing, "וזה אמרוהו ברמז הכהן
+      באמרם כל כהן שאינו מברך אינו מתברך".
+
+  - id: sitrei-torah-kapayim
+    kind: direct
+    work: סתרי תורה
+    gross: L95783-95807
+    gist: >-
+      Praising the Name by movements and raisings: the lulav is taken, the hands washed (נטילה),
+      "ובכפים נשיאה. והידים והלולב כלליים ונמסרו לכל, אבל הכפים לכהנים לבד".
+
   - id: ner-elohim-kh-tvarchu
     kind: direct
     work: נר אלהים
@@ -544,6 +587,108 @@ places:
     gross: L103938-103951
     gist: >-
       The Name "ובו היה כהן גדול מברך את ישראל"; "כה תברכו": כה is the whole שם המפורש by number.
+
+  # ---- found by the second, wider pass (2026-12-01): every כהן / כהונה, raised hands and
+  # fingers, and blessing with the Name, in every work (152 paragraphs read) ----------------
+
+  - id: chayei-haolam-haba-five-fingers
+    kind: related
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.202
+    gross: L18553-18559
+    gist: >-
+      A combination read as "לכהן", five names "כנגד חמש אצבעות השמאל", and "ליהודים הכהנים".
+
+  - id: imrei-shefer-minyan
+    kind: related
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.303
+    gross: L59418-59427
+    gist: >-
+      The perfect ten who pray: a kohen, a levi, the chazan and seven of Israel, "ועל תנאי שיהיו כל
+      העשרה הנזכרים יודעים את השם לשרתו ולברך בשמו".
+
+  - id: imrei-shefer-blessing-curse
+    kind: related
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.251
+    gross: L58724-58730
+    gist: >-
+      "נתלו על השם המפורש הברכה והקללה" (as מפתח הספירות on Naso: blessing and curse are seals of
+      the Name).
+
+  - id: mafteach-hatochachot-levi
+    kind: related
+    work: מפתח התוכחות
+    gross: L48587-48611
+    gist: >-
+      The stranger, the orphan, the widow and the Levi: the Levi has no portion, "והוא חייב לשרתו
+      ולברך בשמו", so the people provide for him.
+
+  - id: ner-elohim-lvarech-bishmo
+    kind: related
+    work: נר אלהים
+    gross: L100818-100834
+    gist: >-
+      To serve and bless in His Name (the OCR garbled at "ולשרתו ולברך"); one who mentions his
+      Master's Name is blessed and receives the flow from it, as Moses, Joshua, Samuel, Elijah.
+
+  - id: ner-elohim-three-names
+    kind: related
+    work: נר אלהים
+    gross: L99845-99858
+    gist: >-
+      Three holy names in a threefold square (24 letters, 12 words); "מספר או או אי עולה כה, ועליהם
+      הברכה".
+
+  - id: mafteach-hashemot-kohen-ishti
+    kind: related
+    work: מפתח השמות
+    gross: L41906-41924
+    gist: >-
+      Abulafia of himself: "שאני כהן מצד אשתי ואני לוי מצד אמי ואני ישראל מצד אבי"; Malki-tzedek
+      was "כהן לאל עליון" before Aaron.
+
+  - id: matzref-lakesef-kohen-levi-yisrael
+    kind: related
+    work: מצרף לכסף וכור לזהב
+    gross: L12478-12494
+    gist: >-
+      "והכהן המקריב הוא כהן והוא לוי והוא ישראל": the three levels gathered in him (cf. אוצר עדן
+      הגנוז 31.7, the blessing by the kohen who is all three).
+
+  - id: ner-elohim-kohen-levi-yisrael
+    kind: related
+    work: נר אלהים
+    gross: L102080-102090
+    gist: >-
+      "שהכהן, כהן לוי ישראל"; "אם כן הכהן הוא אחד והוא שלשתם".
+
+  - id: otzar-eden-kadosh
+    kind: related
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 13.5
+    gross: L82323-82329
+    gist: >-
+      Israel holy, the Levi holy twice, "והנה הכהן קדוש קדוש קדוש", having three degrees: יהודי,
+      לוי, כהן.
+
+  - id: get-hashemot-yom-kippur
+    kind: related
+    work: גט השמות
+    grimoar: get-hashemot 1.42
+    gross: L104177-104189
+    gist: >-
+      The Name said only in the Temple, by the high priest, ten times on Yom Kippur, answered by
+      בשכמל"ו aloud (the Temple service, not the blessing).
+
+  - id: matzref-hasechel-kohen-gadol
+    kind: related
+    work: מצרף השכל (ספר המליץ)
+    gross: L62124-62136
+    gist: >-
+      Combining the letters in thought, "על הדרך שהיה עושה הכהן הגדול בהזכרתו השם המפורש ביום
+      הכפורים" (the Temple service, not the blessing).
 
 excluded:
   - {work: אור השכל, gross: L139-141, why: "the editor's preface: he adds שומר מצוה to the volume"}

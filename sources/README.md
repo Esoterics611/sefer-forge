@@ -19,7 +19,7 @@ lesson is recorded (`prompts/references-pack.md`), and in anything printed later
 | נהר שלום (with הקדמת רחובות הנהר), the Rashash | `sharabi/nahar-shalom.he.json` | hebrew.grimoar.cz, kept as downloaded in `sharabi/nahar-shalom.grimoar.htm`; JSON by `scripts/grimoar-import.py` |
 | קונטרס חסדי דוד, R. David Magar | `sharabi/chasdei-david.he.json` | the same, `sharabi/chasdei-david.grimoar.htm` |
 | R. Abraham Abulafia: חיי העולם הבא, וזאת ליהודה, אור השכל, ספר החשק, אמרי שפר, גן נעול, שבע נתיבות התורה, אוצר עדן הגנוז, גט השמות | `abulafia/<id>.he.json` | hebrew.grimoar.cz, kept as downloaded in `abulafia/<id>.grimoar.htm`; addressed by heading (`abulafia/README.md`) |
-| R. Abraham Abulafia, all the works in Amnon Gross's edition (שומר מצוה, נר אלהים, ספר המלמד, the מפתחות, ...) | `scans/abulafia/gross-complete.djvu.txt`, **local only** | archive.org's OCR of the edition; `python scripts/abulafia-gross.py fetch` (`abulafia/README.md`) |
+| R. Abraham Abulafia, all 23 works in Amnon Gross's edition (שומר מצוה, נר אלהים, ספר המלמד, חיי הנפש, סתרי תורה, the מפתחות, ...) | `abulafia/gross/<id>.he.json` | archive.org's OCR of the edition, kept as downloaded in `abulafia/gross/gross-complete.djvu.txt`; JSON by `scripts/abulafia-gross.py import`; addressed by line (`abulafia/README.md`) |
 
 `sources.yaml` is the catalog: each work's file, how our texts abbreviate it
 (`cite_as`), where it was downloaded and when, and its `numbering:` notes.

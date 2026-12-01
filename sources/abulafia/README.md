@@ -1,10 +1,10 @@
 # sources/abulafia — R. Abraham Abulafia's writings
 
 Taken in for discourse 008 (`discourses/008-abulafia-kohanim/`, ברכת כהנים in his writings),
-2026-12-01. Two copies of his works are used: one typed and clean (nine works), one complete
-but OCR (twenty-three works).
+2026-12-01, for study (nothing here is reprinted). Two copies of his works: nine typed and
+clean, and all twenty-three as OCR.
 
-## 1. hebrew.grimoar.cz — nine works, in git
+## 1. hebrew.grimoar.cz — nine works, typed
 
 | Work | id | Sections |
 |---|---|---|
@@ -19,41 +19,51 @@ but OCR (twenty-three works).
 | גט השמות | `get-hashemot` | one |
 
 Each page is kept as downloaded (`<id>.grimoar.htm`, windows-1255, never edited); the JSON
-(`<id>.he.json`) is generated from it by `python scripts/grimoar-import.py <id>`, and the markdown
+(`<id>.he.json`) is generated from it by `python scripts/grimoar-import.py <id>`, the markdown
 (`sources/md/<id>/<id>.md`) by `python scripts/source-export.py <id>`. The site does not mark
 printed pages in these works, so the address is **section.paragraph**: section N is the Nth
-heading on the page (`layout: headings` in `sources.yaml`), so `otzar-eden-haganuz 31.3` is the
-third paragraph of גנוז חלק ט'. Look-ups as for every work here:
+heading on the page (`layout: headings` in `sources.yaml`); `otzar-eden-haganuz 31.3` is the
+third paragraph of גנוז חלק ט'. Sefaria's Gan Naul, Get HaShemot, Ohr HaSekhel, VeZot
+LiYehuda and Sefer HaCheshek are the same text (checked 2026-12-01, word counts).
 
-    python scripts/source-lookup.py otzar-eden-haganuz 31.3
-    python scripts/source-lookup.py --find 'נשיאות כפים'
-
-## 2. Amnon Gross's edition — all the works, OCR, local only
+## 2. Amnon Gross's edition — all the works, OCR (`gross/`)
 
 Amnon Gross published Abulafia's writings from the manuscripts (Jerusalem, distributed by
 Aharon Barzani, Tel Aviv, 1999-2003). Archive.org holds a scan of the whole set, item
 `abulafiacompletewritingshebrew` ("Abraham Abulafia Complete Writings Hebrew"), with the text
-archive.org read from it by OCR. That text is kept at `sources/scans/abulafia/gross-complete.djvu.txt`,
-which is **not in git**: the edition is the editor's ("כל הזכויות שמורות לעורך אמנון גרוס") and
-this repository is public. A fresh clone fetches it again:
+archive.org read from it by OCR. That text is kept as downloaded in
+`gross/gross-complete.djvu.txt` (never edited; `python scripts/abulafia-gross.py fetch` gets it
+again). `python scripts/abulafia-gross.py import` splits it into one JSON per work
+(`gross/<id>.he.json`), catalogued in `sources.yaml` (`importer: abulafia-gross`); their markdown
+is in `sources/md/<id>/<id>.md`.
 
-    python scripts/abulafia-gross.py fetch        # ~6 MB, from archive.org's full-text page
-    python scripts/abulafia-gross.py books        # the works in it, by line
-    python scripts/abulafia-gross.py find 'נשיא\S* כפ'
+The address is the **line** of the OCR text where a paragraph starts (`L87692`); running heads
+and page numbers are left out of the JSON. The works, ids and lines:
+`python scripts/abulafia-gross.py books`. In its order: אור השכל, **שומר מצוה**
+(`shomer-mitzvah`), חיי הנפש (`chayei-hanefesh`), מצרף לכסף וכור לזהב (`matzref-lakesef`),
+וזאת ליהודה, חיי העולם הבא, ספר החשק, מפתח הרעיון (`mafteach-haraayon`), ספר המלמד
+(`hamelamed`), מפתח החכמות, מפתח השמות, מפתח הספירות, מפתח התוכחות (`mafteach-…`), גן נעול,
+שבע נתיבות התורה, אמרי שפר, מצרף השכל (`matzref-hasechel`: ספר המליץ, איש אדם, ספר העדות,
+ספר החיים, ספר הישר, ספר ההפטרה), ספר האות (`sefer-haot`), אוצר עדן גנוז, סתרי תורה
+(`sitrei-torah`), נר אלהים (`ner-elohim`), גט השמות, ספר הצירוף (`sefer-hatzeruf`). A work also
+in part 1 has the id `<id>-gross`. The editor's own מחשבת חושב, at the end, is not imported.
+Each volume opens with Gross's preface; his notes are in the text (אמר העורך).
+
+    python scripts/source-lookup.py --find 'נשיאות כפים'     # every work, both copies
+    python scripts/source-lookup.py shomer-mitzvah L4618
+    python scripts/abulafia-gross.py find 'נשיא\S* כפ'       # regex over the raw OCR, by line
     python scripts/abulafia-gross.py show 87692 87721
 
-The address is the **line** of that text (`L87692`). The works, in its order: אור השכל, שומר מצוה,
-חיי הנפש, מצרף לכסף וכור לזהב, וזאת ליהודה, חיי העולם הבא, ספר החשק, מפתח הרעיון, ספר המלמד,
-מפתח החכמות, מפתח השמות, מפתח הספירות, מפתח התוכחות, גן נעול, שבע נתיבות התורה, אמרי שפר,
-מצרף השכל (ספר המליץ, איש אדם, ספר העדות, ספר החיים, ספר הישר, ספר ההפטרה), ספר האות,
-אוצר עדן גנוז, סתרי תורה, נר אלהים, גט השמות, ספר הצירוף; and the editor's own מחשבת חושב.
-Each volume opens with Gross's preface; his notes are in the text in parentheses (אמר העורך).
+**It is OCR and not proofread.** Letters are misread (ב/כ, ה/ח, ו/ז/י, ם/ס), a sentence can
+break at a page, and tables of letters come out as noise. Where a work is also in part 1, quote
+it from there; otherwise check a quotation against the scan before it prints. The archive.org
+data servers that serve the PDF are not reachable from the cloud sessions; the full-text page is.
 
-**It is OCR and not proofread.** Letters are misread (ב/כ, ה/ח, ו/ז/י, ם/ס), page numbers and
-running heads stand between paragraphs, and a sentence can break at a page. Where a work is
-also in part 1, quote it from there; otherwise a quotation is checked against the scan (or the
-printed volume) before it prints. The archive.org data servers (`*.archive.org` mirrors that
-serve the PDF) are not reachable from the cloud sessions; the full-text page is.
+## Looked for and not found (2026-12-01)
 
-Not here: Abulafia's letters other than these two, ספר הגאולה, and the works Gross had not
-yet printed (his list in the גן נעול volume, L49776-49950).
+Hebrew Wikisource has none of his works (its page of the Guide's commentators names סתרי תורה
+and חיי הנפש without text). Other archive.org items hold the same works: the commentaries on the
+prophetic books (`abraham-abulafia-prophetic-writings`), Levy's 1955 and Gross's חיי הנפש
+(`chayeihanefesh`), Jellinek's ספר האות (`seferhaot`), manuscripts of אור השכל. Not online:
+ספר הגאולה, and the works Gross lists as not yet printed (his list in the גן נעול volume,
+L49776-49950).

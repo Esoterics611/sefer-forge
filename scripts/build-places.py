@@ -7,10 +7,10 @@ Usage:
 
 places.yaml lists each place by where it is:
     grimoar: "<work> <address>"  or  "<work> <a>-<b>"   a work in sources/ (sources.yaml)
-    gross:   "L<from>-<to>"      lines of Gross's Abulafia OCR (scripts/abulafia-gross.py; local only)
+    gross:   "L<from>-<to>"      lines of Gross's Abulafia OCR (sources/abulafia/gross; scripts/abulafia-gross.py)
 A place of kind "work" (a work or a section of one given to the subject) is listed by its
-parts, with every line in it where a term matches and a few words around it; its full text
-goes to sources/scans/abulafia/full/<id>.md (local, not in git).
+parts, with every line in it where a term matches and a few words around it; its full text is
+the work's markdown in sources/md/ (named when the place's id is a work in sources.yaml).
 
 Each quotation in a gist (between "...") is checked against the passage, ignoring niqqud,
 quote marks and punctuation; --check fails if one is not found or places.md is stale.
@@ -101,47 +101,30 @@ def gross_range(ref: str) -> tuple[int, int]:
     return int(lo), int(hi or lo)
 
 
-_heads: set[str] | None = None
-TITLE_PAGE = ("שחיבר", "המקובלי", "העברית בירושלים", "שסייעו", "הפצה ראשית", "אהרון ברזני", "ובנו",
-              "רחוב העליה", "טל'", "כל הזכויות", "לעורך", "אמנון גרוס", "הקדמה", "הקדמת העורך")
-
-
 def short(a: str) -> str:
     """'L4618-4618' -> 'L4618'."""
     m = re.fullmatch(r"L(\d+)-(\d+)", a)
     return f"L{m.group(1)}" if m and m.group(1) == m.group(2) else a
 
 
-def running_heads() -> set[str]:
-    global _heads
-    if _heads is None:
-        from collections import Counter
-        c = Counter(l.strip() for l in G.lines() if 3 < len(l.strip()) < 45)
-        _heads = {l for l, n in c.items() if n >= 8}
-    return _heads
-
-
 def gross_rows(ref: str) -> list[tuple[str, str]]:
     lo, hi = gross_range(ref)
-    heads = running_heads()
     rows = []
     for a, b, t in G.paragraphs():
-        if b < lo or a > hi:
+        if b < lo or a > hi or G.is_furniture(t):   # a running head or a page number
             continue
-        if t.strip() in heads or re.fullmatch(r"[א-ת]{1,3}|\d{1,3}", t.strip()):
-            continue                          # a running head or a page number
         rows.append((f"L{a}-{b}", t))
     return rows
 
 
 def gross_section(line: int) -> str:
     """The running head over this line (the work's part or parashah as the edition heads it)."""
-    heads = running_heads()
+    heads = G.running_heads()
     lines = G.lines()
     book = G.book(line)
     for i in range(line - 1, max(0, line - 400), -1):
         t = lines[i].strip()
-        if t in heads and G.book(i + 1) == book and not t.startswith(TITLE_PAGE):
+        if t in heads and G.book(i + 1) == book and not t.startswith(G.TITLE_PAGE):
             rest = [w for w in t.split() if w not in book.split() and len(w) > 2]
             return t if rest else ""
     return ""
@@ -173,12 +156,11 @@ def check_quotes(p: dict, text: str) -> list[str]:
     return bad
 
 
-def build(folder: Path) -> tuple[str, list[str], dict[str, str]]:
+def build(folder: Path) -> tuple[str, list[str]]:
     data = yaml.safe_load((folder / "places.yaml").read_text(encoding="utf-8"))
     pats = [re.compile(t) for t in data["terms"]]
     places = data["places"]
     problems: list[str] = []
-    full: dict[str, str] = {}
     counts = {k: sum(1 for p in places if p["kind"] == k) for k in KINDS}
 
     lines = [
@@ -214,10 +196,12 @@ def build(folder: Path) -> tuple[str, list[str], dict[str, str]]:
     for n, p in numbered:
         lines += [f'<a id="{n}"></a>', "", f"### {n}. {p['work']} — {where(p)}", "", f"*{re.sub(r'\s+', ' ', p['gist'])}*", ""]
         if p["kind"] == "work":
+            if p["id"] in S.catalog():
+                lines += [f"The whole text: `sources/md/{p['id']}/{p['id']}.md`.", ""]
             whole: list[str] = []
             for label, ref in p["parts"]:
                 rows = gross_rows(ref)
-                whole += [f"## {label} ({ref})", ""] + [f"[{a}] {t}\n" for a, t in rows]
+                whole += [t for _, t in rows]
                 hits = []
                 for a, t in rows:
                     nt, _ = normalize(t)
@@ -233,7 +217,6 @@ def build(folder: Path) -> tuple[str, list[str], dict[str, str]]:
                 lines += [f"**{label}** ({ref}): {len(rows)} paragraphs, {len(hits)} naming the blessing.", ""]
                 lines += hits + [""]
             text = "\n".join(whole)
-            full[p["id"]] = f"# {p['work']} — {p['id']}\n\nGross OCR, not proofread. {p['gross']}\n\n" + text
         else:
             rows = grimoar_rows(p["grimoar"]) if p.get("grimoar") else gross_rows(p["gross"])
             text = "\n".join(t for _, t in rows)
@@ -250,7 +233,7 @@ def build(folder: Path) -> tuple[str, list[str], dict[str, str]]:
         for x in data["excluded"]:
             lines.append(f"| {x['work']} | {x.get('grimoar') or ''} {x.get('gross') or ''} | {x['why']} |")
         lines.append("")
-    return "\n".join(lines), problems, full
+    return "\n".join(lines), problems
 
 
 def main(argv: list[str]) -> int:
@@ -259,7 +242,7 @@ def main(argv: list[str]) -> int:
         print(__doc__)
         return 2
     folder = (ROOT / args[0]).resolve()
-    text, problems, full = build(folder)
+    text, problems = build(folder)
     out = folder / "places.md"
     for p in problems:
         print("✗", p)
@@ -269,11 +252,7 @@ def main(argv: list[str]) -> int:
             print(f"stale: {out.relative_to(ROOT)}")
         return 1 if stale or problems else 0
     out.write_text(text, encoding="utf-8")
-    for pid, t in full.items():
-        f = G.TEXT.parent / "full" / f"{pid}.md"
-        f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(t, encoding="utf-8")
-    print(f"{out.relative_to(ROOT)} written; {len(full)} full text(s) in {(G.TEXT.parent / 'full').relative_to(ROOT)}/ (local)")
+    print(f"{out.relative_to(ROOT)} written")
     return 1 if problems else 0
 
 

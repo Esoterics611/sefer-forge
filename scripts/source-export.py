@@ -101,8 +101,9 @@ def render(work: str, index: int, key: str, rows: list[tuple[str, str]]) -> tupl
     return OUT / work / name, "\n".join(lines)
 
 
-def render_whole(work: str, units: list[tuple[str, list[tuple[str, str]]]]) -> tuple[Path, str]:
-    """The whole work in one file, a `##` heading per part (catalog `md: one-file`)."""
+def render_whole(work: str, units: list[tuple[str, list[tuple[str, str]]]], flat: bool = False) -> tuple[Path, str]:
+    """The whole work in one file, a `##` heading per part (catalog `md: one-file`), or
+    paragraph after paragraph with no headings (`md: flat`: a work addressed by line)."""
     entry = S.catalog()[work]
     lines = [
         "---",
@@ -119,7 +120,8 @@ def render_whole(work: str, units: list[tuple[str, list[tuple[str, str]]]]) -> t
         "",
     ]
     for key, rows in units:
-        lines += [f"## {S.gate_title(work, key) or key} ({key})", ""]
+        if not flat:
+            lines += [f"## {S.gate_title(work, key) or key} ({key})", ""]
         for a, raw in rows:
             lines += [f"**[{a}]** {body(raw)}", ""]
     return OUT / work / f"{work}.md", "\n".join(lines)
@@ -140,10 +142,11 @@ def main(argv: list[str]) -> int:
         if not S.catalog()[work].get("file", "").endswith(".json"):
             continue                                   # a transcription kept as markdown
         units = parts(work)
-        if S.catalog()[work].get("md") == "one-file":     # a work addressed by printed page (grimoar imports)
+        md = S.catalog()[work].get("md")
+        if md in ("one-file", "flat"):                   # grimoar imports; Gross's Abulafia (by line)
             units = [(None, units)]
         for i, (key, rows) in enumerate(units, 1):
-            path, text = render(work, i, key, rows) if key is not None else render_whole(work, rows)
+            path, text = render(work, i, key, rows) if key is not None else render_whole(work, rows, md == "flat")
             if path.exists() and path.read_text(encoding="utf-8") == text:
                 continue
             if check:
