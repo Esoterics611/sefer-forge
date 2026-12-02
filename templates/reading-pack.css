@@ -124,3 +124,12 @@ span.rg { position: relative; }
 span.rg::after { content: "°"; position: absolute; top: -0.62em; left: 50%; transform: translateX(-50%); font-size: 0.75em; }
 .chart.rows .cr span { text-align: center; }
 table.chart td { line-height: 1.45; }
+
+/* The Hebrew copy (--lang he): notes, the places' summaries and the summary right to left. */
+p.gn.he { direction: rtl; text-align: right; font-size: 11.5pt; line-height: 1.45; border-left: none;
+  border-right: 1.4pt solid var(--rule); padding: 0.3mm 2.5mm 0.3mm 0; }
+ul.places.he { direction: rtl; text-align: right; border-left: none; border-right: 2.5pt solid var(--rule); font-size: 12pt; }
+.glance.he { direction: rtl; text-align: right; font-size: 12pt; }
+.glance.he ul { padding-left: 0; padding-right: 5mm; }
+.glance.he .pr { margin-left: 0; margin-right: 0.8mm; }
+.cover .about.he { direction: rtl; text-align: right; font-size: 12pt; }

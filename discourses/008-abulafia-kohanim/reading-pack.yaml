@@ -6,6 +6,10 @@ about: >-
   Every place in places.md, with the text before and after it. Typed works from hebrew.grimoar.cz;
   the rest from Amnon Gross's edition (archive.org OCR, corrected by reading; not checked against
   the printed page). Numbers are those of places.md; marked words are what the search looked for.
+about_he: >-
+  כל מקום שב־places.md, עם הכתוב שלפניו ושאחריו. החיבורים המוקלדים מאתר hebrew.grimoar.cz; השאר
+  ממהדורת עמנון גרוס (OCR של archive.org, מתוקן בקריאה; לא הושווה לדף המודפס, מלבד הטבלאות
+  והציורים שהועתקו מן הסריקה). המספרים הם של places.md; המילים המסומנות הן מה שהחיפוש ביקש.
 context:          # words of text added before and after a place (at least; whole paragraphs)
   direct: 350
   related: 150

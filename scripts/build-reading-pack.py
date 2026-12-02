@@ -24,6 +24,10 @@ with, once in the paragraph) and/or `note:` (a short note, printed in small type
 piece; with no `at`, before the paragraph). A long paragraph with no `at` of its own is broken
 at sentence ends into pieces of about AUTO_PIECE words. Only what prints changes.
 
+--lang he prints the Hebrew copy, <discourse>.he.pdf and reading-pack.he.md: the notes from
+reading-guide.he.yaml, the summary from reading-summary.he.yaml, the places' summaries from
+places.he.yaml (id: text), each held to the English by --check --lang he.
+
 <discourse>/reading-summary.yaml (optional) prints after the contents: the threads that run
 through the works and each work's main ideas, each with its places and their pages (--check: every
 place of a work is in one of its concepts).
@@ -209,12 +213,45 @@ def ocr_dump(works: list[tuple[Stream, list[dict]]]) -> str:
 
 # --- the guide: breaks in the run-on text and notes between the pieces ----------------------------
 
+LANG = "en"            # "he" (--lang he): the guide, the summary and the passages' summaries in Hebrew,
+                       # from <name>.he.yaml beside the English, printed to <discourse>.he.pdf
+LABELS = {
+    "en": {"gsub": "Each work's main ideas, and the places that hold them: the number of the place, then its page.",
+           "threads": "The threads that run through the works", "glance_md": "The sources at a glance",
+           "gross": "Gross's edition, OCR corrected"},
+    "he": {"gsub": "עיקרי כל חיבור, והמקומות שבהם: מספר המקום, ואחריו העמוד.",
+           "threads": "החוטים העוברים בין החיבורים", "glance_md": "המקורות במבט אחד",
+           "gross": "מהדורת גרוס, OCR מתוקן"},
+}
+
+
+def lang_file(folder: Path, stem: str) -> Path:
+    """<stem>.yaml, or in Hebrew <stem>.he.yaml."""
+    return folder / (f"{stem}.he.yaml" if LANG == "he" else f"{stem}.yaml")
+
+
+LATIN_RUN = re.compile(r"[A-Za-z][A-Za-z0-9.:,'’\-]*(?:\s+[A-Za-z0-9][A-Za-z0-9.:,'’\-]*)*")
+
+
+def note_html(text: str) -> str:
+    """A note or summary line: English with Hebrew runs isolated, or in Hebrew its Latin runs
+    (an address, a book's name) isolated left to right."""
+    if LANG != "he":
+        return mixed(text)
+    out, last = [], 0
+    for m in LATIN_RUN.finditer(text):
+        out += [html.escape(text[last:m.start()]), f'<bdi dir="ltr">{html.escape(m.group(0))}</bdi>']
+        last = m.end()
+    out.append(html.escape(text[last:]))
+    return "".join(out)
+
+
 AUTO_LONG, AUTO_PIECE, AUTO_TAIL = 130, 70, 25        # words: break a paragraph longer than AUTO_LONG
 SENT_CUT = re.compile(r"(?<=\S\S[.:?!])\s+(?=\S)")
 
 
 def load_guide(folder: Path) -> dict[str, dict[str, list[dict]]]:
-    f = folder / "reading-guide.yaml"
+    f = lang_file(folder, "reading-guide")
     if not f.exists():
         return {}
     data = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
@@ -294,8 +331,12 @@ def marked(text: str, pats: list[re.Pattern]) -> str:
     return symbols("".join(out))
 
 
+HE_GISTS: dict[str, str] = {}      # id → the place's summary in Hebrew (places.he.yaml), with --lang he
+
+
 def gist(p: dict) -> str:
-    return re.sub(r"\s+", " ", p["gist"]).strip()
+    g = HE_GISTS.get(p["id"]) if LANG == "he" else None
+    return re.sub(r"\s+", " ", g or p["gist"]).strip()
 
 
 # --- charts: transcribed from the page images, set in the text by corrections.yaml ---------------
@@ -372,7 +413,7 @@ PAGE_STANDIN = "תתת"            # printed until the pages are known: as wide 
 
 
 def load_summary(folder: Path) -> dict:
-    f = folder / "reading-summary.yaml"
+    f = lang_file(folder, "reading-summary")
     return (yaml.safe_load(f.read_text(encoding="utf-8")) or {}) if f.exists() else {}
 
 
@@ -418,15 +459,16 @@ def summary_html(summary: dict, works: list, pages: dict | None) -> tuple[list[s
     def item(c: dict) -> tuple[str, str]:
         text = re.sub(r"\s+", " ", c["text"]).strip()
         rh, rm = refs(c.get("places") or [])
-        return f'<li>{mixed(text)} <span class="refs">{rh}</span></li>', f"- {text} — {rm}"
+        return f'<li>{note_html(text)} <span class="refs">{rh}</span></li>', f"- {text} — {rm}"
 
-    h = ['<section class="glance" dir="ltr">', '<h2 dir="rtl">המקורות במבט אחד</h2>',
-         '<p class="gsub">Each work\'s main ideas, and the places that hold them: the number of the place, '
-         'then its page.</p>']
-    md = ["## The sources at a glance", ""]
+    L = LABELS[LANG]
+    d = "rtl" if LANG == "he" else "ltr"
+    h = [f'<section class="glance {LANG}" dir="{d}">', '<h2 dir="rtl">המקורות במבט אחד</h2>',
+         f'<p class="gsub">{html.escape(L["gsub"])}</p>']
+    md = [f"## {L['glance_md']}", ""]
     if summary.get("threads"):
-        h += ['<h3 class="th">The threads that run through the works</h3>', '<ul class="threads">']
-        md += ["### The threads that run through the works", ""]
+        h += [f'<h3 class="th">{L["threads"]}</h3>', '<ul class="threads">']
+        md += [f"### {L['threads']}", ""]
         for c in summary["threads"]:
             a, b = item(c)
             h.append(a)
@@ -441,7 +483,7 @@ def summary_html(summary: dict, works: list, pages: dict | None) -> tuple[list[s
         md += [f"### {st.title} ({pg(st.sid)})", ""]
         if entry.get("about"):
             about = re.sub(r"\s+", " ", entry["about"]).strip()
-            h.append(f'<p class="ga">{mixed(about)}</p>')
+            h.append(f'<p class="ga">{note_html(about)}</p>')
             md += [f"*{about}*", ""]
         h.append("<ul>")
         for c in entry.get("concepts") or []:
@@ -482,7 +524,8 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None,
          f'<title>{html.escape(cfg["title"])}</title><link rel="stylesheet" href="{css}"></head><body>',
          '<section class="cover">', f'<h1>{html.escape(cfg["title"])}</h1>',
          f'<p class="sub">{html.escape(cfg["subtitle"])}</p>',
-         f'<p class="about" dir="ltr">{mixed(cfg["about"])}</p>', '</section>',
+         (f'<p class="about he" dir="rtl">{note_html(cfg["about_he"])}</p>' if LANG == "he" and cfg.get("about_he")
+          else f'<p class="about" dir="ltr">{mixed(cfg["about"])}</p>'), '</section>',
          '<section class="contents"><h2>תוכן</h2><ol>']
     md = ["---", f'title: "{cfg["title"]}"', f"generated_by: scripts/build-reading-pack.py (do not edit; edit "
           f"places.yaml, reading-pack.yaml or sources/abulafia/gross/corrections.yaml and rerun)", "---", "",
@@ -500,7 +543,8 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None,
     md += smd
     for st, spans in works:
         h += [f'<section class="work" id="{st.sid}">', f'<h2 class="wt">{html.escape(st.title)}</h2>',
-              f'<p class="wsrc" dir="ltr">{html.escape(st.src)} · <span class="key">{st.sid}</span></p>']
+              f'<p class="wsrc" dir="ltr">{html.escape(LABELS[LANG]["gross"] if LANG == "he" and st.src.startswith("Gross") else st.src)}'
+              f' · <span class="key">{st.sid}</span></p>']
         md += [f"## {st.title}", "", f"*{st.src} · {st.sid}*", ""]
         for s in spans:
             rows = st.rows[s["from"]:s["to"] + 1]
@@ -509,9 +553,9 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None,
             h.append('<div class="stretch">')
             h.append(f'<p class="where">{html.escape(sec) + " · " if sec else ""}<span dir="ltr">{head}</span></p>')
             md += [f"### {sec + ' · ' if sec else ''}{head}", ""]
-            h.append('<ul class="places" dir="ltr">')
+            h.append(f'<ul class="places {LANG}" dir="{"rtl" if LANG == "he" else "ltr"}">')
             for n, p in s["places"]:
-                h.append(f'<li><b>{n}.</b> {mixed(gist(p))}</li>')
+                h.append(f'<li><b>{n}.</b> {note_html(gist(p))}</li>')
                 md.append(f"- **{n}.** {gist(p)}")
             h.append("</ul>")
             md.append("")
@@ -526,7 +570,7 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None,
                 printed.add((st.sid, a))
                 for k, (notes, piece) in enumerate(pieces(t, guide.get(st.sid, {}).get(a, []), f"{st.sid} {a}", problems)):
                     for note in notes:
-                        h.append(f'<p class="gn" dir="ltr">{mixed(note)}</p>')
+                        h.append(f'<p class="gn {LANG}" dir="{"rtl" if LANG == "he" else "ltr"}">{note_html(note)}</p>')
                         md += [f"> *{note}*", ""]
                     lead = f'<span class="ad" dir="ltr">{a}</span> ' if k == 0 else ""
                     ph, pmd = piece_html(piece, pats, lead, k > 0, problems, f"{st.sid} {a}")
@@ -577,12 +621,57 @@ def page_of_works(pdf: Path, works: list) -> dict[str, int]:
     return found
 
 
+def check_hebrew(folder: Path, works: list) -> list[str]:
+    """The Hebrew copy beside the English: every note at the same break, every concept of the
+    summary with the same places, every place's summary. Loads the Hebrew summaries of the places."""
+    out: list[str] = []
+    en = yaml.safe_load((folder / "reading-guide.yaml").read_text(encoding="utf-8")) or {}
+    he_f = folder / "reading-guide.he.yaml"
+    he = yaml.safe_load(he_f.read_text(encoding="utf-8")) if he_f.exists() else {}
+    for wid, paras in en.items():
+        for a, items in (paras or {}).items():
+            hi = ((he or {}).get(wid) or {}).get(a) or []
+            shape = [(it.get("at"), bool(it.get("note"))) for it in items or []]
+            if shape != [(it.get("at"), bool(it.get("note"))) for it in hi]:
+                out.append(f"reading-guide.he.yaml {wid} {a}: not the English's notes and breaks")
+    for wid, paras in (he or {}).items():
+        for a in paras or {}:
+            if a not in ((en.get(wid) or {})):
+                out.append(f"reading-guide.he.yaml {wid} {a}: not in the English")
+    se = yaml.safe_load((folder / "reading-summary.yaml").read_text(encoding="utf-8")) or {}
+    sh_f = folder / "reading-summary.he.yaml"
+    sh = yaml.safe_load(sh_f.read_text(encoding="utf-8")) if sh_f.exists() else {}
+    if [t.get("places") for t in se.get("threads") or []] != [t.get("places") for t in (sh or {}).get("threads") or []]:
+        out.append("reading-summary.he.yaml: the threads are not the English's")
+    for wid, e in (se.get("works") or {}).items():
+        h = ((sh or {}).get("works") or {}).get(wid) or {}
+        if [c.get("places") for c in e.get("concepts") or []] != [c.get("places") for c in h.get("concepts") or []] \
+                or bool(e.get("about")) != bool(h.get("about")):
+            out.append(f"reading-summary.he.yaml {wid}: not the English's concepts")
+    g_f = folder / "places.he.yaml"
+    HE_GISTS.clear()
+    HE_GISTS.update({str(k): v for k, v in ((yaml.safe_load(g_f.read_text(encoding="utf-8")) or {}) if g_f.exists() else {}).items()})
+    for st, spans in works:
+        for s in spans:
+            for n, p in s["places"]:
+                if p["id"] not in HE_GISTS:
+                    out.append(f"places.he.yaml: no summary for place {n} ({p['id']})")
+    for p in out:
+        print("✗ hebrew:", p)
+    return out
+
+
 def main(argv: list[str]) -> int:
-    args = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--ocr")]
+    global LANG
+    args = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] not in ("--ocr", "--lang"))]
     if len(args) != 1:
         print(__doc__)
         return 2
     folder = (ROOT / args[0]).resolve()
+    if "--lang" in argv:
+        LANG = argv[argv.index("--lang") + 1]
+        if LANG not in LABELS:
+            sys.exit(f"--lang: {LANG}? (en or he)")
     cfg, works = plan(folder)
     if "--plan" in argv:
         total = 0
@@ -605,8 +694,12 @@ def main(argv: list[str]) -> int:
     for p in problems:
         print("✗ correction:", p)
     name = folder.name
+    suffix = "" if LANG == "en" else f".{LANG}"
+    if LANG == "he":
+        problems += check_hebrew(folder, works)
     (OUT / "html").mkdir(parents=True, exist_ok=True)
-    html_path, pdf_path = OUT / "html" / f"{name}.html", OUT / f"{name}.pdf"
+    html_path, pdf_path = OUT / "html" / f"{name}{suffix}.html", OUT / f"{name}{suffix}.pdf"
+    md_path = folder / f"reading-pack{suffix}.md"
     guide_problems: list[str] = []
     page_html, md = render(folder, cfg, works, None, guide_problems)
     for p in guide_problems:
@@ -630,10 +723,10 @@ def main(argv: list[str]) -> int:
     missing = [n for st, spans in works for s in spans for n, _ in s["places"] if n not in pages]
     if missing:
         print(f"✗ pages: no page found for places {missing}")
-    (folder / "reading-pack.md").write_text(md, encoding="utf-8")
+    md_path.write_text(md, encoding="utf-8")
     n = subprocess.run(["pdfinfo", str(pdf_path)], capture_output=True, text=True).stdout
     print(f"{pdf_path.relative_to(ROOT)}: {re.search(r'Pages:\s+(\d+)', n).group(1)} pages; "
-          f"{(folder / 'reading-pack.md').relative_to(ROOT)}")
+          f"{md_path.relative_to(ROOT)}")
     if "--png" in argv:
         png = OUT / "png" / name
         png.mkdir(parents=True, exist_ok=True)
