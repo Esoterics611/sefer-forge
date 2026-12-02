@@ -185,6 +185,7 @@ def corrected(addr: str, text: str, problems: list[str] | None = None) -> str | 
                 problems.append(f"{addr}: {old!r} found {n} times")
             continue
         text = text.replace(old, new)
+    text = text.replace("\u200f", "").replace("\u200e", "")      # direction marks the OCR left
     return re.sub(r"\s+", " ", text).strip()
 
 

@@ -9,5 +9,6 @@ about: >-
 context:          # words of text added before and after a place (at least; whole paragraphs)
   direct: 350
   related: 150
-whole: [shomer-mitzvah, ner-elohim]   # printed whole: every part listed in places.yaml
+  names: 200
+whole: [shomer-mitzvah, ner-elohim, hamelamed]   # printed whole: every part listed in places.yaml
 order: [shomer-mitzvah, ner-elohim, hamelamed]   # first; the rest in the order of Gross's volumes

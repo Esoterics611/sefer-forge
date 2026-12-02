@@ -33,7 +33,8 @@ _spec.loader.exec_module(G)
 
 DROP = re.compile(r"[֑-ׇ\"'״׳]")
 SOFT = re.compile(r"[֑-ׇ\"'״׳.,:;!?()\[\]{}|\-–—=+*/\\…]")
-KINDS = {"work": "Works and sections given to the blessing", "direct": "Passages", "related": "Allusions"}
+KINDS = {"work": "Works and sections given to the blessing", "direct": "Passages", "related": "Allusions",
+         "names": "The Names in the blessing's words, and clues to the passages above"}
 
 
 def normalize(s: str) -> tuple[str, list[int]]:
@@ -178,7 +179,8 @@ def build(folder: Path) -> tuple[str, list[str]]:
         f"# {data['title']}",
         "",
         f"{counts['work']} works or sections given to the blessing, {counts['direct']} passages that name it,"
-        f" {counts['related']} allusions; {len(data.get('excluded', []))} hits of the search read and set aside"
+        f" {counts['related']} allusions, {counts['names']} passages that open the Names and the clues in them;"
+        f" {len(data.get('excluded', []))} hits of the search read and set aside"
         " (at the end). Where each text comes from: `sources/abulafia/README.md`."
         " Gross line numbers (`L…`) are lines of the OCR of his edition: `python scripts/abulafia-gross.py show <line>`.",
         "",

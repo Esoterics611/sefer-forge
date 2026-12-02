@@ -88,7 +88,7 @@ places:
       and says it deals with the שם המפורש, ברכת כהנים and the alphabets.
     parts:
       - [ספר המלמד, L31957-33262]
-      - [the copyist's note, L33265-33270]
+      - ["the copyist's note, and the treatise on the alphabet he copies after it", L33265-33429]
 
   # ---- passages ---------------------------------------------------------------------------------
 
@@ -690,6 +690,295 @@ places:
       Not Abulafia: Gross's preface to מצרף השכל quotes chapter 8 of R. Yehuda Albotini's סולם העליה
       (L61900-62139). Combining the letters in thought, "על הדרך שהיה עושה הכהן הגדול בהזכרתו השם
       המפורש ביום הכפורים" (the Temple service, not the blessing).
+
+  # ---- the Names in the blessing's words, and clues to the passages above (2026-12-01, the full
+  # ---- read: every work searched for each Name, number and figure the three works above use) -----
+
+  # how the Names explain one another
+  - id: names-chain
+    kind: names
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.18-1.20
+    gist: >-
+      The order of the Names: the Name of 72 explains the 42, "וגם שם בן מב אותיות, הוא פירוש שם בן
+      יב אותיות", and the 12 explains the Name of four, "אשר הוא השורש והעיקר". Then the 72 opened
+      first, "הנה אנכי בא אליך בעב הענן".
+  - id: names-kinds
+    kind: names
+    work: ספר החשק
+    grimoar: sefer-hacheshek 2.42
+    gist: >-
+      The kinds of Names defined: the Name of four with all its vowels; the Name of 12, "משולש
+      המרובע", three times the Name of four, or twelve whole Names combined; the Name of 42, "משולש
+      יד"; the Name of 72, out of 26 by addition.
+  - id: names-twelve-48
+    kind: names
+    work: מצרף השכל
+    gross: L66148-66190
+    gist: >-
+      The Name of 12 as twelve whole Names rolled, 48 letters, "ומספרו חדש": the key to the opening
+      of ספר המלמד.
+  - id: names-three-rolling
+    kind: names
+    work: מצרף השכל
+    gross: L65958-66002
+    gist: >-
+      The three rolling Names, of 72, 42 and 12 ("כי לי בני ישראל עבדים"): the 72 engraved in man's
+      brain, the sun, חכמה; the 42 in the heart, the moon, בינה; the 12 in the liver, the star, דעת.
+  - id: names-order-of-learning
+    kind: names
+    work: מצרף השכל
+    gross: L66244-66344
+    gist: >-
+      "כשתדע את שם בן יב קל הוא עליך מאז לדעת שם בן מב", and from the 42 the 72.
+  - id: names-guide-162
+    kind: names
+    work: שבע נתיבות התורה
+    grimoar: sheva-netivot-hatorah 1.139
+    gist: >-
+      The Name of four, of 12 and of 42 "ופירושיו": what the Rambam hinted in the Guide I:62, that
+      knowing them brings to the שכל הפועל; and the 72, which he did not name.
+
+  # the Name of 12
+  - id: twelve-derivation
+    kind: names
+    work: ספר החשק
+    grimoar: sefer-hacheshek 3.36-3.39
+    gist: >-
+      How the Name of 12 is drawn out: "זה השם המשולש, יצא מכח המשולש": the Name built up letter by
+      letter (י, יה, יהו, יהוה) three times over.
+  - id: twelve-words
+    kind: names
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.32-1.35
+    gist: >-
+      From the Name of four the Name of 12 "רצה לומר יב תיבות", with its combination; the 42 from the
+      first verse of the Torah, from the ב of בראשית to the ב of בהו; the 72 from ויסע (straight),
+      ויבא (reversed), ויט (straight).
+  - id: twelve-tenses
+    kind: names
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.160-1.161
+    gist: >-
+      Seeking the Name: its four letters are the hidden letters (אהוי); the first, the last and the
+      middle are היה, הוה, and יה יה: "וזה סוד שם בן יב".
+  - id: twelve-root
+    kind: names
+    work: אור השכל
+    grimoar: or-hasechel 7.19-7.21
+    gist: >-
+      The three Names היה הוה ויהיה, "שהם עקר שם בן יב"; the Name turning face and back with ו
+      deciding between, ten sefirot five against five; the Name of 12 whose halves are אינו גוף and
+      ולא כח בגוף.
+  - id: twelve-rolled
+    kind: names
+    work: אור השכל
+    grimoar: or-hasechel 10.7
+    gist: >-
+      Binding and loosing in six; the Name rolled twelve times, "שהוא שם בן יב וסודו מרבע", and אני
+      והו, אנא יהוה, הושיעה נא.
+  - id: twelve-cry
+    kind: names
+    work: מפתח השמות
+    gross: L38783-38806
+    gist: >-
+      The Name of 12 shows that He is the beginning, the sustainer and the end of all; who is in pain
+      cries out to Him by His Name, by nature: אי, אה, יה, וה.
+  - id: ani-vaho
+    kind: names
+    work: מפתח השמות
+    gross: L39831-39962
+    gist: >-
+      אני and והו, the first Names of the 72 (60 myriads of angels, 1000), "אני והו הושיעה נא": the
+      Name sought in every place; the half of the Name.
+  - id: twelve-tripled
+    kind: names
+    work: חיי הנפש
+    gross: L8626-8659
+    gist: >-
+      He is neither body nor a power in a body, and the two are equal in number; His witnesses, "יב
+      אותיות בשלושו, גם יב תיבות בצירופו": the attribute is the essence.
+  - id: twelve-chadash
+    kind: names
+    work: נר אלהים
+    gross: L102002-102047
+    gist: >-
+      Those who did not know "שם בן יב שסודו חדש" are judged twelve months; כף זכות rises from below,
+      from water, חסד, the moon; כף חובה comes down from above, fire from fire, judgment.
+
+  # the three yuds
+  - id: yuds-three-verses
+    kind: names
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.164-1.165
+    gist: >-
+      The three points that witness the unique Name in the form ייי, "צורת ג פסוקים שווים במספר
+      אותיותיהם", 72 each; "וסתרו ראשו וידיו". And י יה יהו יהוה together are 72; היה הוה ויהיה are 72
+      three times; "כף זכות כף חובה".
+  - id: yuds-substitute
+    kind: names
+    work: חיי הנפש
+    gross: L8443-8468
+    gist: >-
+      The Name אל, power over the three parts of being, each of ten sefirot: so "כנויו ית לפי הקבלה
+      ייי ג יודין".
+  - id: yuds-thirty
+    kind: names
+    work: אוצר עדן גנוז
+    grimoar: otzar-eden-haganuz 3.4-3.7
+    gist: >-
+      Man, year and world, ten sefirot each, thirty: "ועל זה קבלנו לכתוב השם בשלשה יודים". And the
+      one covenant set in the middle, in the tongue and in the flesh, "דהא בהא תליא".
+  - id: yuds-worlds
+    kind: names
+    work: סתרי תורה
+    gross: L91302-91317
+    gist: >-
+      The goats of Yom Kippur, right to merit and left to guilt; the three yuds of the three worlds,
+      the threefold holiness.
+
+  # the Names of 22 and 42
+  - id: name-22-42-72
+    kind: names
+    work: מפתח השמות
+    gross: L39216-39239
+    gist: >-
+      "סוד שם בן כב ואחריו יבוא שם בן מב ואחריו שם בן עב": the Name of 22 opened first (a gap in the
+      manuscript).
+  - id: name-42-alphabet
+    kind: names
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.517-10.522
+    gist: >-
+      The alphabet in its triples, from אבג to רשת, sixty letters; the first word of the Name of 42,
+      אבג יתץ, "הוא הראש והוא שם עליון", and its last, שקוצית.
+  - id: name-42-head
+    kind: names
+    work: מפתח התוכחות
+    gross: L46632-46656
+    gist: >-
+      אבגיתץ read as הראש, האש, הר אש: the first word of the 42 as head and fire (as in שומר מצוה).
+  - id: name-42-threefold
+    kind: names
+    work: נר אלהים
+    gross: L100047-100071
+    gist: >-
+      26, 65, 86 (יהוה, אדני, אלהים), three levels; the three Names in the three verses, וי וי וי: "על
+      כן תדע כי שם בן מב גם הוא שמותיו משולשים".
+  - id: name-42-palms
+    kind: names
+    work: נר אלהים
+    gross: L101902-101916
+    gist: >-
+      Everything made through the Names engraved on it; the 42 joined to the unique Name in the shape
+      of six wings; "והסוד כף זכות וכף חובה ולשון חק מכריע בנתים, ועל כן חמש כנגד חמש".
+
+  # מצפ"צ
+  - id: mtzptz-hayah
+    kind: names
+    work: אוצר עדן גנוז
+    grimoar: otzar-eden-haganuz 3.14-3.15
+    gist: >-
+      צפיה, the prophet's gaze, is the combining of letters; צפ by Atbash is הו: "ואם כן אין הפרש בין
+      צפיה ובין הויה"; מצפצ threefold like קקק.
+  - id: mtzptz-ruach
+    kind: names
+    work: מצרף השכל
+    gross: L64512-64539
+    gist: >-
+      "קח השם באת בש ויצא מצפצ והוא יצר וסודו רוח אלהים".
+
+  # the palms: כף זכות and כף חובה
+  - id: palms-yetzirah
+    kind: names
+    work: אוצר עדן גנוז
+    grimoar: otzar-eden-haganuz 5.1-5.2
+    gist: >-
+      On ספר יצירה's line on the three mothers, "יסודן כף זכות וכף חובה ולשון חק מכריע בנתים": the source of the
+      two palms of the blessing; three mothers, three hundred, three Names.
+  - id: palms-yetzirah-ner
+    kind: names
+    work: נר אלהים
+    gross: L102712-102884
+    gist: >-
+      The same line of ספר יצירה in נר אלהים: two palms, "ב מדות אלוהיות"; one covenant in the mouth
+      and one in the flesh, and the tongue the true judge between them.
+  - id: palms-upper-soul
+    kind: names
+    work: חיי הנפש
+    gross: L9423-9505
+    gist: >-
+      "ונקראו אצל הנשמה העליונה מדת הדין ומדת הרחמים, ואצלנו נקראו כף זכות וכף חובה".
+  - id: palms-scales
+    kind: names
+    work: חיי הנפש
+    gross: L7583-7605
+    gist: >-
+      Judgment as a scale: "על כן אמש יסודו כף זכות וכף חובה, ולשון חק מכריע בינתים".
+  - id: palms-thoughts
+    kind: names
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.191
+    gist: >-
+      Five thoughts against five, like the fingers, "ונשקלים בשתי ידים בסוד כף זכות וכף חובה ימין
+      ושמאל"; חשמל.
+  - id: palms-two-thrones
+    kind: names
+    work: שבע נתיבות התורה
+    grimoar: sheva-netivot-hatorah 1.98-1.101
+    gist: >-
+      The judge on two thrones, mercy and judgment, "כף זכות וכף חובה"; five motions right, five left,
+      ten sefirot, ten fingers five against five, "אשר על כן שם ה מתחיל מן י".
+  - id: palms-left-right
+    kind: names
+    work: גן נעול
+    grimoar: gan-naul 1.91
+    gist: >-
+      When Israel seek to know His great Name "מיד נעשה השמאל ימין": the drop written in judgment and
+      כף חובה is erased and written again in mercy and כף זכות.
+  - id: covenants-two
+    kind: names
+    work: מפתח הרעיון
+    gross: L29853-29926
+    gist: >-
+      Two covenants: of the flesh, completed through Abraham, and of the tongue, through Moses; the
+      head made of fire holds the covenant of the tongue.
+  - id: fingers-genesis
+    kind: names
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.217
+    gist: >-
+      The first verse of the Torah split, fourteen letters right and fourteen left: ten sefirot five
+      against five, ten fingers; hand against hand (יד כנגד יד), the two tablets.
+  - id: fingers-ehyeh
+    kind: names
+    work: נר אלהים
+    gross: L100391-100409
+    gist: >-
+      Ten divided five against five, "ובהשימך ברית יחיד מכוונת באמצע תמצא סוד אהיה": י split into ה and
+      ה with א between.
+  - id: fingers-tefillin
+    kind: names
+    work: מפתח התוכחות
+    gross: L47007-47040
+    gist: >-
+      The tefillin's ten passages (with the mezuzah's) are ten sefirot five against five, against the
+      head and against the heart.
+
+  # peace
+  - id: shalom-name
+    kind: names
+    work: מפתח השמות
+    gross: L40207-40247
+    gist: >-
+      "שלום שלום לרחוק ולקרוב", divided into parts; "ועל כן נאמר שלום שמו של הקבה".
+  - id: shalom-attribute
+    kind: names
+    work: מפתח התוכחות
+    gross: L46928-47006
+    gist: >-
+      Peace is the perfection of the attribute that brings the holy spirit and makes peace between us
+      and our Father in heaven; the heart is a king at war.
 
 excluded:
   - {work: אור השכל, gross: L139-141, why: "the editor's preface: he adds שומר מצוה to the volume"}
