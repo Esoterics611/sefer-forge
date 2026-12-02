@@ -91,7 +91,18 @@ three yuds over the Name (חיי הנפש); אבגית"ץ one by one up to one w
 ספר המלמד; the triangles of שומר מצוה; the diagrams of מצרף השכל; the teruah; and the six tables of
 72 in מפתח השמות, the first the 72 Names in order. How they are set: `sources/abulafia/README.md`.
 
+## The Hebrew copy (2026-12-02)
+Ronnie: "switch the notes and summary to Hebrew - in a new copy, so we keep the English and Hebrew".
+`build-reading-pack.py --lang he` prints `output/reading/008-abulafia-kohanim.he.pdf` (and
+`reading-pack.he.md`) beside the English: the summary (`reading-summary.he.yaml`) and the
+passages' summaries (`places.he.yaml`) in Hebrew in full; the notes from `reading-guide.he.yaml`,
+so far for the three works printed whole (שומר מצוה, נר אלהים, ספר המלמד, 171 paragraphs). Where
+a paragraph has no Hebrew yet its English note prints; `--check --lang he` counts them (499) and
+holds the Hebrew to the English's breaks. Stopped there at Ronnie's word (too many tokens).
+
 ## Open
+- The rest of the notes in Hebrew (499 paragraphs, from חיי העולם הבא on): `reading-guide.he.yaml`, the
+  same `at:` as the English, the note translated.
 - A few context paragraphs (mostly short headings and verses) still have no note of their own;
   long ones are broken at sentence ends.
 - Authorship of נר אלהים (Gross prints it as Abulafia's; it is often counted a work of his

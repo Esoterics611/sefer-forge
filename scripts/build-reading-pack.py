@@ -233,6 +233,11 @@ def lang_file(folder: Path, stem: str) -> Path:
 LATIN_RUN = re.compile(r"[A-Za-z][A-Za-z0-9.:,'’\-]*(?:\s+[A-Za-z0-9][A-Za-z0-9.:,'’\-]*)*")
 
 
+def is_hebrew(text: str) -> bool:
+    letters = re.findall(r"[A-Za-z\u05D0-\u05EA]", text)
+    return sum("\u05D0" <= c <= "\u05EA" for c in letters) > len(letters) / 2
+
+
 def note_html(text: str) -> str:
     """A note or summary line: English with Hebrew runs isolated, or in Hebrew its Latin runs
     (an address, a book's name) isolated left to right."""
@@ -251,10 +256,15 @@ SENT_CUT = re.compile(r"(?<=\S\S[.:?!])\s+(?=\S)")
 
 
 def load_guide(folder: Path) -> dict[str, dict[str, list[dict]]]:
-    f = lang_file(folder, "reading-guide")
+    f = folder / "reading-guide.yaml"
     if not f.exists():
         return {}
     data = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+    he = lang_file(folder, "reading-guide")
+    if LANG == "he" and he.exists():                 # the Hebrew where it is written, the English elsewhere
+        for wid, paras in (yaml.safe_load(he.read_text(encoding="utf-8")) or {}).items():
+            for a, items in (paras or {}).items():
+                data.setdefault(wid, {})[a] = items
     return {wid: {str(a): list(items or []) for a, items in (paras or {}).items()}
             for wid, paras in data.items()}
 
@@ -570,7 +580,9 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None,
                 printed.add((st.sid, a))
                 for k, (notes, piece) in enumerate(pieces(t, guide.get(st.sid, {}).get(a, []), f"{st.sid} {a}", problems)):
                     for note in notes:
-                        h.append(f'<p class="gn {LANG}" dir="{"rtl" if LANG == "he" else "ltr"}">{note_html(note)}</p>')
+                        he_note = LANG == "he" and is_hebrew(note)
+                        h.append(f'<p class="gn {"he" if he_note else "en"}" dir="{"rtl" if he_note else "ltr"}">'
+                                 f'{note_html(note) if he_note else mixed(note)}</p>')
                         md += [f"> *{note}*", ""]
                     lead = f'<span class="ad" dir="ltr">{a}</span> ' if k == 0 else ""
                     ph, pmd = piece_html(piece, pats, lead, k > 0, problems, f"{st.sid} {a}")
@@ -625,6 +637,7 @@ def check_hebrew(folder: Path, works: list) -> list[str]:
     """The Hebrew copy beside the English: every note at the same break, every concept of the
     summary with the same places, every place's summary. Loads the Hebrew summaries of the places."""
     out: list[str] = []
+    untranslated = 0
     en = yaml.safe_load((folder / "reading-guide.yaml").read_text(encoding="utf-8")) or {}
     he_f = folder / "reading-guide.he.yaml"
     he = yaml.safe_load(he_f.read_text(encoding="utf-8")) if he_f.exists() else {}
@@ -632,7 +645,9 @@ def check_hebrew(folder: Path, works: list) -> list[str]:
         for a, items in (paras or {}).items():
             hi = ((he or {}).get(wid) or {}).get(a) or []
             shape = [(it.get("at"), bool(it.get("note"))) for it in items or []]
-            if shape != [(it.get("at"), bool(it.get("note"))) for it in hi]:
+            if not hi:
+                untranslated += 1
+            elif shape != [(it.get("at"), bool(it.get("note"))) for it in hi]:
                 out.append(f"reading-guide.he.yaml {wid} {a}: not the English's notes and breaks")
     for wid, paras in (he or {}).items():
         for a in paras or {}:
@@ -658,6 +673,8 @@ def check_hebrew(folder: Path, works: list) -> list[str]:
                     out.append(f"places.he.yaml: no summary for place {n} ({p['id']})")
     for p in out:
         print("✗ hebrew:", p)
+    if untranslated:
+        print(f"· hebrew: {untranslated} paragraphs' notes not yet in Hebrew; they print in English")
     return out
 
 
