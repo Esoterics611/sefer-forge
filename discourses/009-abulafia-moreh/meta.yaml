@@ -1,0 +1,15 @@
+discourse: 009
+slug: abulafia-moreh
+title: "סתרי מורה הנבוכים לר' אברהם אבולעפיה"
+status: draft
+type: images+voice
+chapter: null
+
+# R. Abraham Abulafia's three commentaries on the Guide of the Perplexed, set against the Guide:
+# ספר הגאולה (1273), חיי הנפש (1279), סתרי תורה (1280). All three are built on the 36 secrets
+# of the Guide as he counts them (secrets.yaml). Ronnie, 2026-12-02: collect the four sources and
+# get the text right; break up and annotate the Abulafia in English; match each explanation to its
+# section of the Rambam, the related parts highlighted, the key terms brought out; explain the
+# Rambam's terms from Abulafia; working PDFs to check before the final version.
+# The working edition: moreh-pack.yaml (one entry per secret) → python scripts/build-moreh-pack.py
+# discourses/009-abulafia-moreh → output/reading/009-abulafia-moreh.pdf. Notes: notes.md.

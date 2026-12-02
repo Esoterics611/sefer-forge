@@ -1,0 +1,133 @@
+/* Abulafia on the Guide, the working edition (scripts/build-moreh-pack.py): secret by secret,
+   the Guide's passages with the words the commentaries take up marked, then each commentary cut
+   into pieces, each with an English note, its Guide paragraphs linked; the key terms; numbers
+   and letters. A4, for checking. Frank Ruhl Libre for Hebrew, EB Garamond for English (static
+   cuts in templates/fonts/). Checked by scripts/proof-pdf.py --profile moreh. */
+
+@font-face { font-family: "Frank Ruhl Libre"; src: url("fonts/FrankRuhlLibre-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Frank Ruhl Libre"; src: url("fonts/FrankRuhlLibre-Bold.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-SemiBold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-SemiBoldItalic.ttf") format("truetype"); font-weight: 700; font-style: italic; }
+
+:root {
+  --ink: #1b1b1b;
+  --soft: #5a5246;
+  --rule: #8c7a5b;
+  --box-fill: #f6f2e9;
+  --mark: #f3df8f;
+}
+
+@page {
+  size: A4;
+  margin: 17mm 17mm 19mm 17mm;
+  @bottom-center { content: counter(page); font-family: "EB Garamond"; font-size: 10.5pt; color: var(--soft); }
+}
+@page :first { @bottom-center { content: none; } }
+
+html { direction: rtl; }
+bdi { unicode-bidi: isolate; }
+body { margin: 0; font-family: "Frank Ruhl Libre", serif; font-size: 15pt; line-height: 1.7; color: var(--ink); background: #fff; }
+a { color: inherit; text-decoration: none; }
+.en, .en * { font-family: "EB Garamond", "Frank Ruhl Libre", serif; }
+.en { direction: ltr; text-align: left; }
+.en bdi[dir="rtl"] { font-family: "Frank Ruhl Libre", serif; font-size: 0.93em; }
+
+/* Cover, contents. */
+.cover { text-align: center; padding-top: 52mm; break-after: page; }
+.cover h1 { font-size: 34pt; line-height: 1.25; margin: 0 0 4mm; }
+.cover .sub { font-size: 17pt; color: var(--soft); margin: 0 0 3mm; }
+.cover .en-title { font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-size: 20pt; margin: 0 0 14mm; direction: ltr; }
+.cover .about { font-size: 11.5pt; line-height: 1.5; color: var(--soft); max-width: 150mm; margin: 0 auto; text-align: left; }
+.cover .about p { margin: 0 0 2.5mm; }
+.cover .state { margin-top: 8mm; font-size: 10.5pt; border-top: 0.6pt solid var(--rule); padding-top: 3mm; }
+
+.contents { break-after: page; }
+.contents h2, .part-title { font-size: 24pt; text-align: center; margin: 0 0 6mm; }
+.contents ol { list-style: none; margin: 0; padding: 0; }
+.contents li { display: flex; align-items: baseline; gap: 3mm; font-size: 14.5pt; line-height: 1.9; }
+.contents li .en { font-size: 12pt; color: var(--soft); }
+.contents li::after { content: ""; order: 2; flex: 1; border-bottom: 0.6pt dotted var(--rule); margin: 0 2mm; }
+.contents .pg { order: 3; margin-inline-start: auto; font-weight: 700; font-family: "EB Garamond", "Frank Ruhl Libre", serif; }
+
+/* The map: the 36 secrets, and the Guide chapter by chapter. */
+.map { break-before: page; }
+.map h2 { font-size: 22pt; text-align: center; margin: 0 0 1mm; }
+.map .msub { text-align: center; font-size: 11pt; color: var(--soft); margin: 0 0 4mm; }
+table.secrets, table.chapters { width: 100%; border-collapse: collapse; font-size: 10.5pt; line-height: 1.35; }
+table.chapters { font-size: 9.6pt; line-height: 1.25; direction: ltr; }
+table.chapters th, table.chapters td { text-align: left !important; }
+table.secrets th, table.chapters th { font-weight: 700; border-bottom: 1pt solid var(--rule); padding: 1mm 1.2mm; text-align: right; }
+table.secrets td, table.chapters td { border-bottom: 0.4pt solid var(--box-fill); padding: 0.8mm 1.2mm; vertical-align: top; }
+table.chapters td { padding: 0.35mm 1.2mm; }
+table.secrets tr, table.chapters tr { break-inside: avoid; }
+table.secrets tr.part td { font-weight: 700; border-bottom: 0.8pt solid var(--rule); padding-top: 2.5mm; }
+table.secrets td.n { white-space: nowrap; font-weight: 700; }
+table.secrets td.he { white-space: nowrap; font-weight: 700; }
+table.secrets td.en, table.chapters td.en { font-size: 10pt; }
+table.secrets .refs, table.chapters .refs { direction: ltr; text-align: left; font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-size: 10pt; }
+table.secrets tr.worked td.he::after { content: " ◆"; color: var(--rule); font-family: "EB Garamond"; font-weight: 400; }
+table.chapters td.ch { white-space: nowrap; font-weight: 700; direction: ltr; text-align: left; font-family: "EB Garamond", "Frank Ruhl Libre", serif; }
+.cols2 { column-count: 2; column-gap: 7mm; column-rule: 0.4pt solid var(--box-fill); }
+.cols2 table { break-inside: auto; }
+
+/* A secret. */
+.secret { break-before: page; }
+h2.st { font-size: 26pt; text-align: center; margin: 0; line-height: 1.3; }
+.st-en { font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-size: 15pt; text-align: center; color: var(--soft); margin: 0 0 4mm; direction: ltr; }
+.lead { font-size: 11.5pt; line-height: 1.5; background: var(--box-fill); border-left: 2.5pt solid var(--rule); padding: 2.5mm 4mm; margin: 0 0 5mm; }
+.lead p { margin: 0 0 1.8mm; }
+.lead p:last-child { margin: 0; }
+h3.sec { font-size: 18pt; margin: 6mm 0 1mm; border-bottom: 0.8pt solid var(--rule); break-after: avoid; }
+h3.sec .en { float: left; font-size: 12pt; font-weight: 400; color: var(--soft); padding-top: 2.5mm; }
+.sec-note { font-size: 11pt; line-height: 1.45; color: var(--soft); margin: 0 0 3mm; }
+
+/* Where the Guide teaches it: the three lists. */
+table.lists { width: 100%; border-collapse: collapse; font-size: 11pt; line-height: 1.4; margin: 1mm 0 3mm; }
+table.lists td { padding: 1mm 1.5mm; border-bottom: 0.4pt solid var(--box-fill); vertical-align: top; }
+table.lists td.w { font-weight: 700; white-space: nowrap; width: 22%; }
+table.lists td.refs { direction: ltr; text-align: left; font-family: "EB Garamond", "Frank Ruhl Libre", serif; }
+
+/* The Guide. */
+.g-ch { font-size: 13pt; font-weight: 700; margin: 4.5mm 0 1mm; break-after: avoid; color: var(--soft); }
+.g-ch .en { font-weight: 400; font-size: 11pt; margin-inline-start: 2mm; }
+.gp { margin: 0 0 3.5mm; break-inside: auto; }
+.gp .he { text-align: justify; margin: 0; }
+.gp .num { font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-size: 9.5pt; color: var(--soft); margin-inline-end: 1.5mm; }
+.gp .by { font-size: 10pt; line-height: 1.4; color: var(--soft); margin: 0.5mm 0 0; }
+.gp .by a { border-bottom: 0.5pt solid var(--rule); }
+.gp .fr { font-size: 10.5pt; line-height: 1.4; color: var(--soft); margin: 1mm 0 0; padding-left: 3mm; border-left: 1pt solid var(--box-fill); }
+mark { background: var(--mark); color: inherit; padding: 0 0.4mm; }
+sup.sig { font-size: 8.5pt; color: var(--soft); font-weight: 700; margin-inline-start: 0.4mm; }
+
+/* Abulafia: a commentary, cut into pieces, each with its English note. */
+h4.wk { font-size: 16pt; margin: 6mm 0 2mm; break-after: avoid; }
+h4.wk .en { font-size: 11.5pt; font-weight: 400; color: var(--soft); margin-inline-start: 3mm; }
+.piece { margin: 0 0 4.5mm; }
+.piece .he { text-align: justify; margin: 0 0 1mm; }
+.piece .ad { margin-left: 2.5mm; font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-size: 9.5pt; color: var(--soft); margin-inline-end: 1.5mm; unicode-bidi: isolate; }
+.piece .ad b { color: var(--ink); font-weight: 700; }
+.piece .note { font-size: 11.5pt; line-height: 1.45; margin: 0; padding: 0.3mm 0 0.3mm 3mm; border-left: 1.4pt solid var(--rule); break-before: avoid; }
+.piece .note p { margin: 0 0 1.2mm; }
+.piece .note p:last-child { margin-bottom: 0; }
+.piece .links { font-size: 10pt; color: var(--soft); margin: 0.8mm 0 0 3mm; }
+.piece .links a { border-bottom: 0.5pt solid var(--rule); }
+.piece .terms b { font-weight: 700; }
+.piece .he b { font-weight: 700; }
+
+/* Key terms. */
+table.terms { width: 100%; border-collapse: collapse; font-size: 11pt; line-height: 1.42; margin: 1mm 0 3mm; }
+table.terms th { text-align: left; border-bottom: 1pt solid var(--rule); padding: 1mm 1.5mm; font-weight: 700; }
+table.terms td { vertical-align: top; padding: 1.2mm 1.5mm; border-bottom: 0.4pt solid var(--box-fill); }
+table.terms tr { break-inside: avoid; }
+table.terms td.t { direction: rtl; text-align: right; font-family: "Frank Ruhl Libre", serif; font-weight: 700; font-size: 13pt; white-space: nowrap; }
+table.terms td.t .en { display: block; font-weight: 400; font-size: 10pt; color: var(--soft); text-align: right; }
+
+/* Numbers and letters. */
+ul.numbers { list-style: none; margin: 1mm 0 3mm; padding: 0; font-size: 11.5pt; line-height: 1.5; }
+ul.numbers li { margin: 0 0 2mm; padding-left: 3mm; border-left: 1.4pt solid var(--rule); break-inside: avoid; }
+ul.numbers .calc { font-family: "Frank Ruhl Libre", serif; direction: rtl; unicode-bidi: isolate; font-size: 13pt; }
+ul.numbers .kind { color: var(--soft); font-size: 10.5pt; }
+.together { font-size: 11.5pt; line-height: 1.5; }
+.together p { margin: 0 0 2mm; }

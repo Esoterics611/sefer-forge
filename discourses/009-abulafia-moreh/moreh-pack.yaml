@@ -1,0 +1,517 @@
+# The working edition of Abulafia's three commentaries on the Guide, secret by secret
+# (python scripts/build-moreh-pack.py discourses/009-abulafia-moreh; the format is in the
+# script's docstring). Phrases in from / until / marks are matched by their letters only, so
+# quote marks are left out of them. Every word of a secret's range must print in a piece.
+
+title: "סתרי מורה הנבוכים"
+subtitle: "שלשת פירושי ר' אברהם אבולעפיה על המורה, סוד אחר סוד, מול דברי הרב"
+en_title: "Abulafia's Secrets of the Guide — a working edition"
+about: |
+  This is a working edition, for checking before the final version. Its four sources: the Guide of the Perplexed in Samuel ibn Tibbon's Hebrew, the translation Abulafia read and quotes, with M. Friedländer's English (1903) under each passage; and Abulafia's three commentaries on the Guide: Sefer HaGeulah (1273), transcribed for this edition from R. Rafael Cohen's edition of MS Jerusalem 8°1303 and MS Leipzig 39; Chayei HaNefesh (1279) and Sitrei Torah (1280), from Amnon Gross's edition.
+
+  All three commentaries are built on the thirty-six "secrets" Abulafia finds in the Guide. For each secret: where the Guide teaches it, by each commentary's own list; the Guide's passages, every phrase a commentary takes up highlighted and marked with the siglum of each commentary that takes it up (G Geulah, C Chayei HaNefesh, S Sitrei Torah) and linked to those pieces; then each commentary cut into pieces, numbered G1, C1, S1 ..., each with an English note and links back to the Guide; the key terms, the Guide's sense beside Abulafia's reading; numbers and letters, each claim computed; the three compared.
+
+  Chapter numbers are the standard ones. Abulafia's Part I has 75 chapters (the chapter on Onkelos, I:27, belongs for him to I:26), so in Chayei HaNefesh and Sitrei Torah his I:N for N above 26 is I:N+1. Sefer HaGeulah counts as we do.
+state: "State, 2 December 2026: secret 1 (צלם ודמות) worked, its texts checked line by line against the page images of both editions. The map of all thirty-six secrets is from the commentaries' own lists as read; each list is checked against the page as its secret is worked."
+
+secrets:
+  - id: "1.1"
+    lead: |
+      The first secret is the subject of the Guide's first chapter: "Let us make man in our image, after our likeness" (Gen. 1:26). The Rambam (I:1) frees the two words from any bodily sense. צלם is not shape and outline (that is תאר) but a thing's natural, specific form, that by which it is what it is; in man, intellectual apprehension. דמות, from דמה, is likeness in some respect, not in appearance. Man is "in the image of God" because of the divine intellect joined to him, "not that God is a body".
+
+      All three commentaries find the secret in the same places: I:1, I:2, I:7, I:41, I:46, I:56 and the chapters on attributes, I:68, I:69, I:72; II:12; III:7, 8, 22, 27 and 54. Each does something different there. Sefer HaGeulah walks the list and finds the secret in the Guide's frame: the book opens with the image (I:1) and closes with man's final perfection (III:54). Chayei HaNefesh builds a theory of apprehension: דמות is imagination, צלם is intellect, and the image in the full sense belongs to the unique individual, the prophet, the חשמל. Sitrei Torah teaches how his references are to be read, makes the image's survival depend on its becoming like its Maker until it bears the name of the Active Intellect, and counts: צלם ודמות = 616 = התורה.
+    geulah_chapters: [I:1, I:2, I:7, I:41, I:46, I:56, "the attributes", I:68, I:69, I:72, II:12, III:7, III:8, III:22, III:27, III:54]
+    range:
+      G: {at: "7.1", to: "8.18", until: "סוד ב שתוף שם"}
+      C: {at: L6492, to: L6578}
+      S: {at: L90126, to: L90248}
+    guide:
+      - at: Part 1.1.2
+        chapter_en: "image and likeness"
+        marks:
+          - {t: "צלם ודמות", by: GCS}
+          - {t: "נעשה אדם בצלמנו כדמותנו", by: GC}
+      - at: Part 1.1.3
+      - at: Part 1.1.4
+      - at: Part 1.1.5
+        marks:
+          - {t: "צלם הוא נופל על הצורה הטבעית", by: S}
+          - {t: "והוא אמיתתו", by: S}
+          - {t: "ההשגה האנושית", by: S}
+          - {t: "בצלם אלהים ברא אותו", by: CS}
+      - at: Part 1.1.6
+        marks:
+          - {t: "בנפש אשר היא הצורה המינית", by: S}
+      - at: Part 1.1.7
+        marks:
+          - {t: "הצורה המינית אשר היא ההשגה השכלית לא התמונה והתואר", by: G}
+      - at: Part 1.1.8
+        marks:
+          - {t: "דמות הוא שם מן דמה והוא כן דמיון בענין", by: GCS}
+          - {t: "דמות כסא", by: GC}
+          - {t: "דמות החיות", by: GC}
+      - at: Part 1.1.9
+        marks:
+          - {t: "מה שאין כן בדבר מן הנמצאות מתחת גלגל הירח", by: G}
+          - {t: "אשר לא ישתמש בה חוש ולא מעשה גוף ולא יד ולא רגל", by: G}
+          - {t: "בהשגת האלוה אשר אינה בכלי", by: G}
+          - {t: "ואם אינו דמיון באמת אבל לנראה מן הדעת תחלה", by: G}
+          - {t: "מפני השכל האלהי המדובק בו", by: G}
+      - at: Part 1.2.5
+        chapter_en: "Adam's sin: the intellect and the accepted opinions"
+        from: "וזה כי השכל אשר השפיע"
+        until: "וכאשר היה על שמות"
+        en_from: "namely, the intellect"
+        en_until: "When Adam was yet"
+        marks:
+          - {t: "השכל אשר השפיע הבורא על האדם", by: GS}
+          - {t: "והוא שלמותו האחרון", by: GS}
+          - {t: "קודם מרותו", by: GS}
+          - {t: "במפורסמות לא במושכלות", by: C}
+          - {t: "ועל הנאה והמגונה טוב ורע", by: C}
+      - at: Part 1.6.1
+        chapter_en: "man and woman"
+        until: "ואחר כך הושאל"
+        en_until: "Then"
+        marks:
+          - {t: "איש ואשה", by: C}
+      - at: Part 1.7.3
+        chapter_en: "to beget"
+        from: "אמנם שת כאשר"
+        until: "וכבר ידעת"
+        en_from: "With reference to Seth"
+        en_until: "It is acknowledged"
+        marks:
+          - {t: "אמנם שת כאשר לימדהו והבינהו", by: G}
+          - {t: "ויולד בדמותו כצלמו", by: GS}
+      - at: Part 1.14.1
+        chapter_en: "man (אדם)"
+        marks:
+          - {t: "ויהיה שם המין", by: C}
+          - {t: "ויהיה שם להמון", by: C}
+      - at: Part 1.17.1
+        chapter_en: "natural science kept hidden"
+        from: "ואפלטון"
+        en_from: "Thus Plato"
+        marks:
+          - {t: "היה קורא החומר הנקבה והצורה הזכר", by: C}
+      - at: Part 1.41.1
+        chapter_en: "soul (נפש)"
+        from: "והוא גם כן שם הנפש המדברת"
+        until: "והוא שם הרצון"
+        en_from: "Another signification"
+        en_until: "Lastly"
+        marks:
+          - {t: "צורת האדם", by: G}
+          - {t: "והוא שם הדבר הנשאר מן האדם אחר המות", by: GS}
+      - at: Part 1.46.11
+        chapter_en: "the prophets liken the form to its Maker"
+        from: "והמאמר ההוא הכולל"
+        until: "ומה נפלא"
+        en_from: "The general principle alluded to"
+        en_until: "How pregnant"
+        marks:
+          - {t: "גדול כחן של נביאים שהם מדמין את הצורה ליוצרה", by: G}
+          - {t: "ועל דמות הכסא דמות כמראה אדם", by: GC}
+      - at: Part 1.56.1
+        chapter_en: "likeness is a relation"
+        until: "והמשל בו"
+        en_until: "e.g., we do not say"
+        marks:
+          - {t: "ההדמות הוא יחס אחד בין שני דברים", by: G}
+      - at: Part 1.68.5
+        chapter_en: "intellect, intelligent, intelligible"
+        en_from: "When, however,"
+        marks:
+          - {t: "אז תהיה הצורה המושכלת היא השכל", by: G}
+      - at: Part 1.69.3
+        chapter_en: "the four causes; the form of forms"
+        from: "כבר התבאר בחכמה הטבעית"
+        until: "ולזה אמרו"
+        en_from: "It has been shown in the science of Physics"
+        en_until: "therefore they call God"
+        marks:
+          - {t: "החומר והצורה והפועל והתכלית", by: G}
+      - at: Part 1.69.5
+        from: "אם כן הוא לו כדמות הצורה"
+        until: "ומפני זה הענין"
+        en_from: "Consequently God maintains"
+        en_until: "On that account"
+        marks:
+          - {t: "כדמות הצורה לדבר אשר יש לו צורה אשר בה הוא מה שהוא ובצורה תתקים אמיתתו ומהותו", by: S}
+          - {t: "צורת הצורות", by: GS}
+      - at: Part 1.72.3
+        chapter_en: "the world as one individual; man a small world"
+        until: "וכל אחד מאלו הארבעה"
+        en_until: "Each of the four elements"
+        marks:
+          - {t: "קיבל ארבע צורות ראשונות", by: G}
+      - at: Part 1.72.7
+        marks:
+          - {t: "ארבע כוחות", by: G}
+          - {t: "וכח יתן הדברי לכל מדבר", by: G}
+      - at: Part 1.72.16
+        until: "ובאור זה"
+        en_until: "This may be explained"
+        marks:
+          - {t: "שהוא עולם קטן", by: G}
+          - {t: "השכל שהוא השכל ההיולני אשר זה הענין לא ימצא באחד ממיני בעל החיים זולתו", by: G}
+      - at: Part 2.12.3
+        chapter_en: "the forms come from what is not a body"
+        from: "אמנם מה שנמצאנו ממחודשים"
+        en_from: "There are, however, changes"
+        marks:
+          - {t: "שאינם נמשכים אחר מזג והם הצורות כולם", by: G}
+      - at: Part 2.12.4
+        until: "והם כל מתחדש"
+        en_until: "The existence of actions"
+        marks:
+          - {t: "תחייב הכנת החמרים לקבלת פעולת מי שאינו גוף", by: GS}
+      - at: Part 2.30.18
+        chapter_en: "male and female; Eve, the trees, the serpent"
+        marks:
+          - {t: "זכר ונקבה ברא אותם", by: C}
+          - {t: "ודבר הנחש", by: C}
+      - at: Part 3.7.6
+        chapter_en: "the likeness of the glory; חשמל"
+        marks:
+          - {t: "הוא מראה דמות כבוד יי", by: G}
+      - at: Part 3.7.7
+        until: "וכן אמר הנביא"
+        en_until: "who i"
+        marks:
+          - {t: "חלקו דמות אדם שעל הכסא", by: GC}
+          - {t: "חש מל", by: C}
+          - {t: "פעמים חשות פעמים ממללות", by: C}
+      - at: Part 3.8.1
+        chapter_en: "corruption from matter, permanence from form"
+        marks:
+          - {t: "לא ישיגם ההפסד רק מצד החומר שלהם", by: GS}
+          - {t: "שהצורות המיניות כולם מתמידות עומדות", by: S}
+      - at: Part 3.8.2
+        marks:
+          - {t: "באשת איש זונה", by: C}
+      - at: Part 3.22.6
+        chapter_en: "Job: the Satan and the soul"
+        marks:
+          - {t: "שהוא נמנע מלשלוט על הנפש", by: GS}
+          - {t: "הדבר הנשאר מן האדם אחר המות", by: GS}
+      - at: Part 3.27.5
+        chapter_en: "the ultimate perfection"
+        marks:
+          - {t: "שיהיה משכיל בפועל", by: G}
+          - {t: "שידע כל מה שבכח האדם לדעתו מכל הנמצאות כפי שלמותו האחרון", by: G}
+          - {t: "אין בו מעשים ולא מדות", by: G}
+      - at: Part 3.54.8
+        chapter_en: "the fourth perfection: the end of the Guide"
+        until: "ובחון כל שלמות"
+        en_until: "Examine the first"
+        marks:
+          - {t: "והמין הרביעי הוא השלמות האנושי האמיתי", by: G}
+          - {t: "הגיע לאדם המעלות השכליות", by: G}
+          - {t: "ובה האדם אדם", by: G}
+
+    pieces:
+      G:
+        - at: "7.1"
+          to: "7.3"
+          until: "נעשה אדם"
+          en: |
+            The Leipzig manuscript opens here, inside brackets the editor kept: "In the name of the God of Israel I begin the סיבות (perhaps for סודות, the secrets) of the Guide, and speak of them as far as I can understand from the copy." Where he cannot understand he will leave the place blank, or fill it from another copy or from someone else; so these lines may be the copyist's, speaking of his exemplar. What follows is built as the later commentaries are: secret after secret, each "known from" named chapters (ונודע מפרק ...).
+        - at: "7.3"
+          to: "7.10"
+          from: "נעשה אדם"
+          until: "ונודע גם זה מפרק ב"
+          guide: [Part 1.1.7, Part 1.1.8, Part 1.1.9]
+          terms: [הצורה המינית, השגה השכלית]
+          marks: ["דמות הוא עם מן דמה והוא גם כן דמיון בעניין", "אשר לא משתמש בה חוש ולא יד ולא רגל"]
+          en: |
+            The core of Guide I:1 in Abulafia's summary, close to word for word: the image in "Let us make man in our image" is the specific form, which is intellectual apprehension; likeness (דמות) comes from דמה, a likeness in some respect. Man's apprehension, which uses no sense, hand or foot, is likened to God's apprehension that needs no instrument; hence man is in God's image, "not that God is a body".
+
+            Three readings differ from the Rambam's text: "לא האמונה והתואר" for *lo ha-temunah ve-ha-to'ar*, "not shape and outline"; "ואם יבינו דמיון באמת" where the Rambam says "ואם אינו דמיון באמת", it is not a true likeness, only at first sight; and "המדובר בו" for "המדובק בו", the divine intellect "joined to him". Each is a letter or two away: slips of the copyist or of Abulafia's copy of the Guide.
+        - at: "7.10"
+          to: "7.12"
+          from: "ונודע גם זה מפרק ב"
+          until: "ונודע גם כן מפרק ד"
+          guide: [Part 1.2.5]
+          terms: [שלמותו האחרון]
+          en: |
+            I:2, the Rambam's answer to the learned man who asked about Adam's sin: the intellect God bestowed on man is his ultimate perfection, which Adam had before he disobeyed, and "for its sake it is said that he is in the image of God and in His likeness". The image is the intellect, given before the sin; this is the first link between the image (I:1) and perfection, with which the list will close (III:54).
+        - at: "7.12"
+          to: "7.14"
+          from: "ונודע גם כן מפרק ד"
+          until: "ונודע גם כן מפרק מא"
+          guide: [Part 1.7.3]
+          en: |
+            Seth: "he begot in his likeness, after his image" (Gen. 5:3). In I:7 (the shared verb ילד, used also of teaching) the Rambam reads it of Seth alone: when Adam had taught him and made him understand, and he was perfect, Seth was "in his likeness"; the sons before him were not men in truth. The manuscript writes "chapter ד'" for ז'. Sitrei Torah closes the secret with the same verse and leads from it to the second secret, the name "son" (piece S12).
+        - at: "7.14"
+          to: "7.16"
+          from: "ונודע גם כן מפרק מא"
+          until: "ונודע גם כן מפרק מו"
+          guide: [Part 1.41.1]
+          terms: [צורת האדם]
+          en: |
+            I:41, נפש: among its senses, the speaking soul, "the form of man", and "the thing that remains of a man after death". Form, soul and image are one subject, and what survives is the image. For the Rambam's "הנפש המדברת", the speaking soul, the manuscript has "הנפש המוב'", perhaps המובדלת, the separate soul.
+        - at: "7.15"
+          to: "7.17"
+          from: "ונודע גם כן מפרק מו"
+          until: "ונודע גם כן מפרק נו"
+          guide: [Part 1.46.11]
+          en: |
+            I:46: the Sages' saying (Bereshit Rabbah 27) "Great is the power of the prophets, who liken the form to its Maker", on Ezekiel 1:26, "upon the likeness of the throne a likeness as the appearance of a man". The Rambam: every form the prophets see is a created form. דמות returns here in a prophetic vision, the likeness of the man on the throne, which Chayei HaNefesh puts at the centre of its reading (C7).
+        - at: "7.17"
+          to: "7.18"
+          from: "ונודע גם כן מפרק נו"
+          until: "ונודע עוד מפרק סח"
+          guide: [Part 1.56.1]
+          en: |
+            I:56 "as a whole": likeness is a relation between two things; there is no relation between God and anything else, so there is no likeness either. "And so the whole chapter of the attributes" (I:50-60). This sets the limit of דמות: man's likeness to God is no likeness of essence.
+        - at: "7.18"
+          to: "7.20"
+          from: "ונודע עוד מפרק סח"
+          until: "וגם מפרק עב"
+          guide: [Part 1.68.5, Part 1.69.3, Part 1.69.5]
+          en: |
+            I:68, "the matter of the intelligible Torah": read "the intelligible form" (הצורה for התורה), the form abstracted from its matter that becomes one with the intellect apprehending it. And I:69 as a whole, the four causes: matter, agent, form and end; there God is called "the form of forms". The two chapters give the vocabulary of form on which the secret stands: if the image is man's form, it is also what links him to the form of all forms.
+        - at: "7.20"
+          to: "8.6"
+          from: "וגם מפרק עב"
+          until: "ונרמז עוד בחלק השלישי"
+          guide: [Part 1.72.3, Part 1.72.7, Part 1.72.16, Part 2.12.3, Part 2.12.4]
+          terms: [עולם קטן]
+          en: |
+            I:72, the world as one individual: the four primary forms that made the four elements; the four forces the spheres send to this world, which end in the force of the speaking being; the "thirty-four kinds of compounds"; and the speaking faculty, the hylic intellect, for which man alone is called a small world.
+
+            Then, without naming it, what is II:12: the forms that come to be are not produced by the mixture of the elements; the mixture only prepares the matter, and the form is given by what is not a body. Man's specific form, the image, comes from above and not from the body. Sitrei Torah too names II:12 for this secret (S2).
+        - at: "8.6"
+          to: "8.8"
+          from: "ונרמז עוד בחלק השלישי"
+          until: "ומפרק ח יודע"
+          guide: [Part 3.7.6, Part 3.7.7]
+          en: |
+            In Part III, chapter 7 (Ezekiel's chariot): "the likeness of four living beings", "a likeness upon the heads of the living being, a firmament", "the likeness of a throne", "a likeness as the appearance of a man", "the likeness of the glory" (Ezek. 1:5, 22, 26, 28). The Rambam: the likeness of a man upon the throne is a parable of something created, not of God.
+        - at: "8.8"
+          to: "8.9"
+          from: "ומפרק ח יודע"
+          until: "ומפרק כב"
+          guide: [Part 3.8.1]
+          en: |
+            III:8, "the secret of form": all lack and corruption come from matter, every rank and every permanence from form. The image, being form, does not perish.
+        - at: "8.9"
+          to: "8.11"
+          from: "ומפרק כב"
+          until: "ומפרק כז"
+          guide: [Part 3.22.6]
+          en: |
+            III:22 (the manuscript's "מענין חיוב" is surely מענין איוב, "from the matter of Job"): the Satan was given power over all earthly things but not over the soul, "the thing that remains after death". The image is what the Satan cannot touch.
+        - at: "8.11"
+          to: "8.14"
+          from: "ומפרק כז"
+          until: "ומפרק נד"
+          guide: [Part 3.27.5]
+          terms: [משכיל בפעל, שכל בפעל]
+          en: |
+            III:27: man's ultimate perfection is to be intelligent in actuality, to know all that a man can know of existing things; it has neither deeds nor moral qualities, only knowledge.
+        - at: "8.14"
+          to: "8.18"
+          from: "ומפרק נד"
+          until: "סוד ב שתוף שם"
+          guide: [Part 3.54.8]
+          en: |
+            III:54, the last chapter of the Guide: the fourth and true human perfection, the intellectual virtues, true opinions about God; "by it man is man". Abulafia adds: that is, created in the image of God and in His likeness; "and he continued the matter to the end of the chapter, which is the end of the whole, for with what he began he ended, and revealed the whole secret".
+
+            The Guide's first chapter (the image) and its last (man's perfection) are one subject. This frame is Geulah's own contribution to the secret.
+      C:
+        - at: L6492
+          en: |
+            Chayei HaNefesh's list: I:1, I:2, I:7, his 55 and 45 (standard I:56 and I:46), and the chariot chapters of Part III. Part I of this commentary is called יום מועד.
+        - at: L6496
+          until: "והנה באה מלת בריאה"
+          guide: [Part 1.1.2, Part 1.1.5]
+          en: |
+            "The root of the secret of image and likeness, with study of the matter they share in the Torah." He gathers the verses: "Let us make man in our image, after our likeness", "in the image of God", "in the likeness of God", "made him", "created him", and Genesis 9:6, where the image is the reason given for the law against shedding man's blood.
+        - at: L6496
+          from: "והנה באה מלת בריאה"
+          until: "ועניין זכר ונקבה"
+          guide: [Part 1.72.16]
+          en: |
+            "Create" is said of the whole ("God created the heavens and the earth") and of a part (the great sea creatures); of man it is said together with the image: "God created man in His image". And as the whole has "on the day of making" (Gen. 2:4), man has "on the day they were created" (Gen. 5:2). Man stands beside the whole world, as part and as whole: the thought the Rambam develops in I:72, man the small world.
+        - at: L6496
+          from: "ועניין זכר ונקבה"
+          guide: [Part 1.6.1, Part 1.17.1, Part 2.30.18, Part 1.7.3]
+          terms: [מנהיג ונהוג]
+          en: |
+            "Male and female", part of this secret, he sends to I:6 (איש ואשה), I:17 (Plato called matter the female and form the male), II:30 (Eve, the tree of knowledge, the serpent) and III:1. Though both are called אדם, only "the man mentioned" was created in the image; Seth is the faithful witness (I:7). Male and female are governing and governed, form and matter ("women's understanding is light", b. Shabbat 33b).
+
+            Then the soul and the body: the soul is a whole and not a part, the body a part and not a whole. Joined to the body the soul is a part; and as the body, a part, is joined to the soul, a whole, so the rational soul, a part over against the Name, will cleave to the intellect, which is the whole, once separated from the body's parts and all its powers.
+        - at: L6526
+          until: "ודע כי שם צלם"
+          guide: [Part 3.8.2, Part 2.30.18]
+          en: |
+            The serpent: "when the serpent came upon Eve it cast filth into her; Israel, who stood at Mount Sinai, their filth ceased" (b. Shabbat 146a). Eve is read with the Rambam's figure of matter as "a married harlot" (III:8, from Proverbs): never without form, always seeking another. Adam's first wife was Lilith, the second "Yomit", a coinage: the night-one and the day-one. Whoever stands at Sinai and takes from the tree of life, the serpent's bite will not kill.
+        - at: L6526
+          from: "ודע כי שם צלם"
+          until: "וכל השגה היא חקוק"
+          guide: [Part 1.1.8, Part 1.1.5]
+          terms: [הרגש, דמיון, שכל, דמות, צלם]
+          en: |
+            The heart of his reading. Human apprehension is threefold: sense, imagination, intellect. There are three joinings: the sensed (man and wife), the imagined (form and matter), the intellected (intellect and soul). The first two join and part; the third, once joined, never parts. The Torah named the hidden two: דמות, the natural one, is imagination; צלם, the divine one, is the intellect. These two are God's doing; the sensed joining is a human act of will.
+
+            Here he goes beyond the Rambam. In I:1 דמות is likeness in some respect, from דמה; here it is the faculty of likeness itself, imagination (דמיון).
+        - at: L6526
+          from: "וכל השגה היא חקוק"
+          until: "ואמיתת דבר זה"
+          guide: [Part 1.1.8, Part 1.46.11, Part 3.7.7]
+          terms: [חקוק]
+          en: |
+            Every apprehension is an engraving (חקוק) of the thing's existence. By sense you engrave a man seen outside, by his accidents. By imagination, a man in a dream, a mirror or water: like a man, but no man; and the purer the medium (water, mirror, dream, waking), the nearer the likeness. By intellect, his essence: the true engraving, "the man in truth".
+
+            His ranks run below the throne and above it: among the living beings that bear the throne and among those who sit upon it. That is the "likeness" in which man was created, "the likeness of four living beings" and "a likeness as the appearance of a man upon the throne above" (Ezek. 1:5, 26): "in the image of God and in His likeness". The Rambam's דמות הכסא and דמות החיות (I:1) and the man on the throne (III:7) are read through the three apprehensions.
+        - at: L6526
+          from: "ואמיתת דבר זה"
+          until: "ועל זה נחלק"
+          guide: [Part 3.7.7]
+          terms: [חשמל]
+          en: |
+            "The truth of this is the living speaker called חשמל": he divides the word as חי שמל, a living one who circumcised, and חי שממלל, a living one who speaks; man is the living speaker. The Rambam (III:7) brings the Sages' two readings, חש מל, speed and pause, and "at times silent, at times speaking", said of a created thing. Abulafia adds circumcision: מילה is cutting, ערלה covering, פריעה uncovering; whoever cuts and does not uncover is "still uncircumcised and closed". The secret of the חשמל is opened from the secret of circumcision.
+        - at: L6526
+          from: "ועל זה נחלק"
+          guide: [Part 1.14.1]
+          terms: [המין, ההמון, המיוחד]
+          en: |
+            Hence the shared name אדם divides in three: the species, the multitude, and the unique one, "as mentioned in chapter 14". The Rambam's three senses in I:14 are the first man, the species, and the multitude. The third sense, "the unique one", is Abulafia's.
+        - at: L6578
+          until: "ולפי עניין המין"
+          guide: [Part 1.2.5]
+          terms: [המפורסמות, המושכלות]
+          en: |
+            This opens "the question and its answer in chapter 2": good and evil, born of the tree of knowledge, belong to the accepted opinions (המפורסמות); true and false, to the intelligibles (I:2). He adds that true and false are born of the two trees together: the tree of life is true life, grasped in the intelligibles; death is false, imagined opinions that have no existence. The accepted opinions come from the practical intellect joined with imagination, the intelligibles from the speculative intellect, though sense and imagination come first in time.
+        - at: L6578
+          from: "ולפי עניין המין"
+          guide: [Part 1.14.1, Part 1.1.9]
+          en: |
+            By species and multitude man is created in the likeness (בדמות): they resemble the hosts above and below, the chariots. By the unique individual, the man of intellect or the prophet, "the father and first master of the whole species", man is created in the image, for he alone is like the First Cause among the hosts: as Moses is king over Israel, "the hosts of the Lord", and weighs as all Israel, so God weighs as all that exists.
+
+            He closes: "צלם is the form of intellect, דמות the likeness of knowledge": the formula Sitrei Torah repeats word for word (S8).
+      S:
+        - at: L90126
+          en: |
+            Sitrei Torah's list, in his numbering: chapters 1, 2, 7, 40, 45, 55, all the chapters of the attributes, 67, 68 and 71 of Part I, that is, standard I:1, 2, 7, 41, 46, 56, the attributes, 68, 69, 72. It is Sefer HaGeulah's list place for place (G3-G9).
+        - at: L90155
+          until: "דע כי פעמים רבות"
+          guide: [Part 2.12.4, Part 3.7.7, Part 3.8.1, Part 3.22.6, Part 3.27.5, Part 3.54.8]
+          en: |
+            And hinted in Part II, chapter 12; in Part III, chapters 7, 8, 22, 27 and 54: again Geulah's places (G9-G14). Seven years later the map of the secret is unchanged.
+        - at: L90155
+          from: "דע כי פעמים רבות"
+          terms: [גלגול שם, סבוב עניין]
+          en: |
+            How his references are to be read, a key to the whole commentary. Sometimes one sentence in a chapter is the hint, and it is hinted elsewhere too; sometimes the whole chapter has one phrase that points to the aim; sometimes many words point to it plainly; and sometimes nothing in the chapter points to it at first thought, but it does after fine study, by "rolling a name" (גלגול שם: one name pointing to another) or "turning a matter" (סבוב עניין: one matter testifying to another). He will show his way on this one secret, "and on it build the rest" (applied in S9-S12).
+        - at: L90224
+          until: "וכוונת זה הסוד"
+          guide: [Part 1.1.5, Part 1.1.6]
+          terms: [הצורה הטבעית, המינית, הנפש]
+          en: |
+            What the Rambam revealed plainly: image and likeness both point to the true essence of man, who is man because he was created in God's image and likeness. צלם here is a name falling on the natural form, the specific form, the soul: human intellectual apprehension, like the divine apprehension and cleaving to it, from which it has its existence and by which it lives, is kept and endures for ever (I:1).
+        - at: L90224
+          from: "וכוונת זה הסוד"
+          until: "הורה בכפלו"
+          guide: [Part 1.41.1]
+          terms: [לשכל הפועל]
+          en: |
+            The secret itself: the image, which is the name of the soul that remains after death (I:41), endures as far as it is like its Creator in apprehension, existence, eternity and rule, until it "returns to be called by its master's name": the name proper to the Active Intellect, צלם בצלמו, an image in His image. So the verse: "God created man in His image, in the image of God He created him" (Gen. 1:27).
+        - at: L90224
+          from: "הורה בכפלו"
+          until: "וסוד צלם ודמות בגימט"
+          guide: [Part 1.68.5]
+          terms: [הפועל, הפעול]
+          en: |
+            The doubling teaches that the agent and the patient (the Active Intellect and the human intellect) share one name, and the shared name testifies that they are one thing, undivided. The Rambam teaches that intellect, intelligent and intelligible are one in act (I:68); Abulafia carries the oneness to the human intellect and its source.
+        - at: L90224
+          from: "וסוד צלם ודמות בגימט"
+          en: |
+            צלם ודמות in gematria equals דורות, "generations", to whom the Torah was given; התורה is the same number, 616. Its letters combined make למוד מצות, "the study of commandments" (both computed below). "And on them were built the chambers of understanding."
+        - at: L90248
+          until: "ואשר יעדתיו"
+          en: |
+            "So it is explained: צלם is the form of intellect, דמות the likeness of knowledge": the formula that closes the secret in Chayei HaNefesh (C11). The quote marks on שכ"ל, דמיו"ן, ידועי"ם, מפור"ש are his sign of words to weigh; no computation is given here.
+        - at: L90248
+          from: "ואשר יעדתיו"
+          until: "ושם נפש הנזכר"
+          guide: [Part 1.2.5]
+          en: |
+            The promised method, "on the division of the chapters and their hints". I:2 is the example: "the intellect the Creator bestowed on man, his ultimate perfection, which Adam had before he disobeyed"; so the image is called the ultimate perfection. "This is general, mentioned in one matter and not in another; so did the Master, and so will I": the Rambam names the image in one place and leaves it unnamed in others.
+        - at: L90248
+          from: "ושם נפש הנזכר"
+          until: "והנה עוד בבוא שם צורה"
+          guide: [Part 3.22.6, Part 3.8.1]
+          en: |
+            The first application: the נפש of Job in III:22 ("only guard his soul", over which the Satan has no power) is itself the secret of the image of I:1-2; and all of III:8 (corruption from matter, permanence from form) speaks of it at length.
+        - at: L90248
+          from: "והנה עוד בבוא שם צורה"
+          until: "ובבוא שם צלם ודמות נזכר במציאות שת"
+          guide: [Part 1.69.5]
+          terms: [גלגול שם]
+          en: |
+            The second: "rolling a name". Wherever "form" is said as what makes a thing stand, the truth of its being, as in his 67 and 68 (standard I:68-69: the form "by which it is what it is"; God "the form of forms"), read the secret of the image.
+        - at: L90248
+          from: "ובבוא שם צלם ודמות נזכר במציאות שת"
+          guide: [Part 1.7.3]
+          terms: [סבוב עניין]
+          en: |
+            The third: "turning a matter". When image and likeness are said of Seth, in his being like his father (I:7), the turn from one matter to another points to the image of Adam, and to Seth alone being called "son", none of his brothers: "as will be explained at the end of the shared name son, the one that follows, secret 2".
+
+    terms:
+      - he: "צלם"
+        en: "image"
+        guide: "Not shape and outline (that is תאר, I:1 ¶4) but the natural, specific form: that by which a thing is constituted and is what it is; in man, intellectual apprehension (I:1 ¶5-7). Perhaps a shared name, said of the specific form and of the shape of bodies (¶6)."
+        abulafia: "G: the specific form, intellectual apprehension (7.3). C: the intellect, the divine and hidden of the two joinings; fully, only the unique individual is in the image (L6526, L6578). S: the soul that survives; it endures by becoming like its Creator until it bears the name of the Active Intellect, צלם בצלמו (L90224)."
+      - he: "דמות"
+        en: "likeness"
+        guide: "From דמה: likeness in some respect, not in shape: דמות כסא, likeness in exaltation (I:1 ¶8). And no likeness of God to anything: likeness is a relation, and there is none (I:56)."
+        abulafia: "G: likeness in a respect (7.5). C: imagination, the natural and hidden joining of form and matter; species and multitude are 'in the likeness' (L6526, L6578). C and S: 'דמות is the likeness (imagination) of knowledge'."
+      - he: "הצורה המינית"
+        en: "the specific form"
+        guide: "The soul, the form of the species: what the image is said of (I:1 ¶6-7). Specific forms are permanent; corruption comes from matter (III:8). Forms are given by what is not a body; the mixture only prepares the matter (II:12)."
+        abulafia: "G: = intellectual apprehension (7.3); forms not made by the mixture (8.3). S: 'the natural form, which is the specific, which is the soul' (L90224); wherever 'form' means what makes a thing stand, read the image ('rolling a name', L90248)."
+      - he: "נפש"
+        en: "soul"
+        guide: "A shared name; among its senses the speaking soul, 'the form of man', and 'the thing that remains of a man after death' (I:41); over it the Satan has no power (III:22)."
+        abulafia: "G: 7.14, 8.9. S: 'the name of the soul that remains after death' is the image (L90224); Job's נפש is 'itself the secret of the image' (L90248)."
+      - he: "השלמות האחרון"
+        en: "the ultimate perfection"
+        guide: "The intellect God bestowed on man, which Adam had before his sin (I:2); to be intelligent in actuality, knowledge without deeds or moral qualities (III:27); the fourth perfection, 'by it man is man' (III:54)."
+        abulafia: "G: the Guide begins with the image and ends with this perfection, 'and revealed the whole secret' (8.14-8.18). S: 'the image is called the ultimate perfection' (L90248)."
+      - he: "אדם"
+        en: "man"
+        guide: "A shared name: the first man, the species, the multitude (I:14)."
+        abulafia: "C: the species, the multitude, and the unique one; only the unique one, the man of intellect or the prophet, is in the image (L6526, L6578)."
+      - he: "חשמל"
+        en: "hashmal"
+        guide: "חש מל, speed and pause; or 'at times silent, at times speaking': speech without sound; a created thing, the upper part of the likeness of a man on the throne (III:7)."
+        abulafia: "C: חי שמל, חי שממלל, the living speaker; the secret of circumcision, cutting and uncovering (L6526)."
+      - he: "עולם קטן"
+        en: "small world"
+        guide: "Man is called a small world not for his likeness to the universe but for the speaking faculty, the hylic intellect, which governs him as God governs the world (I:72)."
+        abulafia: "G: the speaking faculty, 'for which he is called a small world' (8.1). C: man set beside the whole in the verses of creation (L6496)."
+      - he: "שכל הפועל"
+        en: "the Active Intellect"
+        guide: "Not named in I:1. Intellect, intelligent and intelligible are one in act (I:68); the forms come from the separate intellect (II:12)."
+        abulafia: "S: the image is finally called by the name proper to the Active Intellect: agent and patient share one name and are one (L90224)."
+
+    numbers:
+      - say: "Sitrei Torah: 'the secret of צל\"ם ודמו\"ת in gematria is דורו\"ת, to whom the Torah was given'. התורה has the same number."
+        eq: ["צלם ודמות", "דורות", "התורה"]
+      - say: "Sitrei Torah: 'and their combination is למו\"ד מצו\"ת'."
+        letters: ["צלם ודמות", "למוד מצות"]
+
+    together: |
+      All three draw the secret from the same places. Geulah and Sitrei Torah give the same list, place for place, seven years apart; Chayei HaNefesh names its core. They differ in what they do there.
+
+      Sefer HaGeulah mostly quotes the Rambam, closely enough that its slips can be seen (התמונה read as האמונה, המדובק as המדובר). Its own contribution is the frame: the Guide begins with the image (I:1) and ends with man's true perfection (III:54), "by which man is man": "with what he began he ended, and revealed the whole secret".
+
+      Chayei HaNefesh reads the image through a theory of apprehension. דמות becomes imagination, the natural, hidden joining of form and matter; צלם the intellect, the divine joining of intellect and soul. The image in the full sense belongs to the unique individual, the prophet, the חשמל, the living speaker; species and multitude are in the likeness. Here it goes furthest beyond the Rambam, adding to אדם (I:14) a third sense, the unique one.
+
+      Sitrei Torah turns to method and to the end of man: how the references are to be read (a hint, rolling a name, turning a matter), and the survival of the image, which depends on its likeness to its Creator until it bears the name of the Active Intellect. Its numbers tie the secret to the Torah: צלם ודמות = 616 = התורה, and its letters are למוד מצות.
+
+      What all three keep from the Rambam: צלם is form, not shape; man's form is intellect; what survives is the intellect in act. What they add is Abulafia's: the image as the place where the human intellect and the Active Intellect come to share one name.

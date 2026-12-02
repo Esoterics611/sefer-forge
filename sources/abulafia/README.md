@@ -67,11 +67,38 @@ break at a page, and tables of letters come out as noise. Where a work is also i
 it from there; otherwise check a quotation against the scan before it prints. The archive.org
 data servers that serve the PDF are not reachable from the cloud sessions; the full-text page is.
 
+## 3. ספר הגאולה — R. Rafael Cohen's edition, transcribed (`geulah/`)
+
+Abulafia's first commentary on the Guide (1273). Archive.org item `AbrahamAbulafiaAStarterKit`,
+file `sefergeula.pdf`: R. Rafael Cohen, *ספר גאולה, מהדורה מדעית ... על פי כתב יד ירושלים 8°1303 וכתב
+יד לייפציג 39*, pp. 1-48 of the text and the edition's indexes (52 page images; its OCR is useless,
+read as Latin). Pages 1-6 are MS Jerusalem (the opening), 7-48 MS Leipzig, built secret by secret
+like the later commentaries (סוד א' צלם ודמות from 7.3). `geulah/sefer-hageulah.txt` is the hand
+transcription, line for line, the address page.line; each page marked `checked` (read against the
+image, every line) or `tesseract` (a second OCR, not yet read against the image);
+`python scripts/geulah-import.py` writes the JSON, `--status` lists what is checked. The page images
+(local only, `sources/scans/geulah/`) come from `https://dn801204.us.archive.org/BookReader/
+BookReaderImages.php?zip=/0/items/AbrahamAbulafiaAStarterKit/sefergeula_jp2.zip&file=sefergeula_jp2/
+sefergeula_NNNN.jp2&id=AbrahamAbulafiaAStarterKit&scale=1` (host allowed in the sefer-forge
+environment, 2026-12-02). The edition's index of Guide quotations numbers its pages one lower than
+the scan (its "ספר הגאולה 6" is page 7 here).
+
+## 4. Checking Gross's OCR against the printed page (2026-12-02)
+
+The page images of Gross's edition are reachable from the cloud sessions after all
+(`ia903206.us.archive.org`, allowed in the sefer-forge environment). `sources/abulafia/gross/
+leaf2line.json` maps each leaf of the scan to the OCR lines it holds. `python scripts/
+abulafia-ocr-check.py <first> <last> --fetch` downloads the pages a stretch needs
+(`sources/scans/gross/`, local only), reads them a second time with tesseract, and lists every
+word where the two readings disagree, to be settled against the image and recorded in
+`corrections.yaml`. Read so far: סתרי תורה and חיי הנפש whole (about 560 and 760 disagreements
+listed); settled: the first secret of each (discourse 009). חיי הנפש prints its running head as
+"חל הנפש", dropped by the corrections as each stretch is checked.
+
 ## Looked for and not found (2026-12-01)
 
 Hebrew Wikisource has none of his works (its page of the Guide's commentators names סתרי תורה
 and חיי הנפש without text). Other archive.org items hold the same works: the commentaries on the
 prophetic books (`abraham-abulafia-prophetic-writings`), Levy's 1955 and Gross's חיי הנפש
-(`chayeihanefesh`), Jellinek's ספר האות (`seferhaot`), manuscripts of אור השכל. Not online:
-ספר הגאולה, and the works Gross lists as not yet printed (his list in the גן נעול volume,
+(`chayeihanefesh`), Jellinek's ספר האות (`seferhaot`), manuscripts of אור השכל. Not online then: ספר הגאולה (found 2026-12-02, §3), and the works Gross lists as not yet printed (his list in the גן נעול volume,
 L49776-49950).

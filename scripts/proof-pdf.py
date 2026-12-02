@@ -80,6 +80,13 @@ PROFILES = {
     "reading": {"css": "templates/reading-pack.css", "script": "scripts/build-reading-pack.py", "page": "A4",
                 "numerals": "hebrew", "running_header": False, "cover": True, "margin_slack": 3.0,
                 "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold"}, "heading": 20.0},
+    # Abulafia on the Guide, the working edition (scripts/build-moreh-pack.py): A4, a cover and contents,
+    # Hebrew in Frank Ruhl Libre, the English notes in EB Garamond, page numbers in digits.
+    "moreh": {"css": "templates/moreh-pack.css", "script": "scripts/build-moreh-pack.py", "page": "A4",
+              "numerals": "decimal", "running_header": False, "cover": True, "margin_slack": 3.0,
+              "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "EBGaramond-Regular",
+                        "EBGaramond-Italic", "EBGaramond-SemiBold", "EBGaramond-SemiBoldItalic"},
+              "heading": 18.0},
     # Study explanations (scripts/build-biur.py): A4, numbered from p.1, no cover, no running header.
     "biur": {"css": "templates/biur.css", "script": "scripts/build-biur.py", "page": "A4",
              "numerals": "hebrew", "running_header": False, "cover": False,
@@ -413,7 +420,7 @@ def main(argv: list[str]) -> int:
     else:
         profile = None
     if len(args) != 1:
-        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|biur|handout|handout-latin|book] [--no-images]")
+        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|moreh|biur|handout|handout-latin|book] [--no-images]")
         return 1
     pdf = Path(args[0])
     if not pdf.exists():

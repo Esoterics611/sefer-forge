@@ -667,3 +667,43 @@ works:
     numbering:
       - "Lines 104395-110367 of the OCR. Address = the line a paragraph starts on (L4618); running heads and page numbers left out of the JSON. python scripts/abulafia-gross.py show <line>."
       - "Anonymous; Gross prints it with Abulafia's works."
+  moreh-nevuchim:
+    title: "מורה נבוכים"
+    en_title: "Guide for the Perplexed"
+    file: sources/rambam/guide-ibn-tibbon.he.json
+    cite_as: ["מורה", 'מו"נ', "המורה"]
+    gates: named
+    from: "https://storage.googleapis.com/sefaria-export/json/Jewish Thought/Rishonim/Guide for the Perplexed/Hebrew/Moreh Nevuchim, translated by Ibn Tibon.json"
+    sefaria: https://www.sefaria.org/Guide_for_the_Perplexed
+    version: "Moreh Nevuchim, translated by Ibn Tibon (versionSource http://mobile.tora.ws/), Public Domain"
+    fetched: 2026-12-02
+    numbering:
+      - "Addresses: 'Part 1.1.2' = חלק א' פרק א', its second paragraph; 'Part 2.Introduction.5' = the introduction of חלק ב' (the 25 premises), paragraph 5. Also 'Introduction of Ibn Tibon', 'Letter to R Joseph son of Judah', 'Prefatory Remarks' (פתיחת הרמב\"ם)."
+      - "Part 1 has 76 chapters here. Abulafia counts 75 (סתרי תורה, הקדמה): the chapter 'אונקלוס הגר' (here I:27) is for him part of I:26, so his I:N for N > 26 is I:N+1 here (his 'פרק ס\"א צונו בברכת כהנים' = Part 1.62). Parts 2 and 3 agree (48 and 54 chapters)."
+      - "Ibn Tibbon's translation, the one Abulafia read and quotes. Paragraphs match the English below one for one."
+  moreh-nevuchim-en:
+    title: "Guide for the Perplexed (Friedlander)"
+    en_title: "Guide for the Perplexed, tr. M. Friedlander"
+    file: sources/rambam/guide-friedlander.en.json
+    cite_as: []
+    gates: named
+    from: "https://storage.googleapis.com/sefaria-export/json/Jewish Thought/Rishonim/Guide for the Perplexed/English/Guide for the Perplexed, English Translation, Friedlander 1903.json"
+    sefaria: https://www.sefaria.org/Guide_for_the_Perplexed
+    version: "Guide for the Perplexed, English Translation, Friedlander (1903), from sacred-texts.com; Public Domain"
+    fetched: 2026-12-02
+    numbering:
+      - "The same addresses as moreh-nevuchim, paragraph for paragraph (checked 2026-12-02: every part's introduction and chapter has the same number of paragraphs)."
+  sefer-hageulah:
+    title: "ספר הגאולה"
+    en_title: "sefer-hageulah"
+    file: sources/abulafia/geulah/sefer-hageulah.he.json
+    md: one-file
+    cite_as: ["ספר הגאולה"]
+    gates: named
+    from: "https://archive.org/details/AbrahamAbulafiaAStarterKit (sefergeula.pdf: R. Rafael Cohen's edition, pp. 1-48 and his indexes)"
+    version: "R. Abraham Abulafia, ספר גאולה, R. Rafael Cohen ed. (scientific edition from MS Jerusalem 8°1303 and MS Leipzig 39); hand transcription, 2026-12-02. Kept for study."
+    fetched: 2026-12-02
+    numbering:
+      - "Address = page.line of the edition: 7.4 = page 7, line 4 (python scripts/geulah-import.py --status: the pages checked against the image)."
+      - "Pages 1-6: MS Jerusalem (the opening, on Isaiah 50, and why he writes); 7-48: MS Leipzig, the secrets (סוד א' צלם ודמות from 7.3, סוד ב' from 8.18, סוד ג' עניין כסא from 9.23 ...). His first commentary on the Guide (Capua? 1273); his chapter numbers of Part I are the standard ones."
+      - "The edition's index of Guide quotations (מפתח ציטוטים, pp. 52-54) gives page numbers one LOWER than this file's (its I:1 at 'ספר הגאולה 6' is 7.5 here): checked on I:1, I:62, III:8, III:27."
