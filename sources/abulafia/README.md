@@ -57,9 +57,9 @@ Each volume opens with Gross's preface; his notes are in the text (אמר העו
 **Corrections.** `gross/corrections.yaml` puts the OCR's misreadings right by reading (references
 restored, misread letters, garbled running heads and page numbers dropped, a paragraph the page cut
 off joined to its continuation, chart rows kept as rows); `import` applies it, so the JSON and the
-markdown carry the corrected text. 455 corrections so far, made for discourse 008's reading pack
-(every stretch it prints: all of שומר מצוה, נר אלהים's section on the blessing, and the text around
-every place). Charts the OCR could not read are marked "[טבלה ... לתעתק מן הסריקה]" until they are
+markdown carry the corrected text. 552 corrections so far, made for discourse 008's reading pack
+(every stretch it prints: all of שומר מצוה, נר אלהים's section on the blessing, all of ספר המלמד, and
+the text around every place and every clue passage). Charts the OCR could not read are marked "[טבלה ... לתעתק מן הסריקה]" until they are
 transcribed from the page images.
 
 **The rest is OCR and not proofread.** Letters are misread (ב/כ, ה/ח, ו/ז/י, ם/ס), a sentence can

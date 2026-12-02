@@ -75,7 +75,7 @@ p.sec { font-size: 14pt; font-weight: 700; margin: 4mm 0 1mm; break-after: avoid
 p.t { text-align: justify; margin: 0 0 3.5mm; orphans: 2; widows: 2; }
 .ad { font-size: 8.5pt; color: var(--soft); margin-inline-end: 1.5mm; }
 mark { background: var(--mark); color: inherit; font-weight: 700; padding: 0 0.5mm; }
-.end { width: 30mm; margin: 5mm auto 0; border-top: 0.8pt solid var(--rule); }
+.end { width: 30mm; margin: 5mm auto 0; border-top: 0.8pt solid var(--rule); break-before: avoid; }
 
 /* What is still to be done from the scans. */
 .todo { break-before: page; font-size: 13pt; line-height: 1.6; }

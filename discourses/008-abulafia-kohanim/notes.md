@@ -31,6 +31,23 @@ Charts: "the charts are important, and the original Hebrew names - these are all
 page, to transcribe from the page images (archive.org's page images were refused by the session's
 permission check on 2026-12-01; hebrewbooks.org refuses automated access).
 
+## The guide and the full read (2026-12-01/02)
+Ronnie: "in the pdf ... break up the run-on sentences and include in small letters your connections
+or brief capture of main ideas guiding the flows ... help me connect through these many run-on
+sections", and "the full read for the Names and the entire text, looking for more clues or
+explanations of the current sections". → `reading-guide.yaml` (applied by `build-reading-pack.py`):
+where a paragraph breaks, and a short note in small type before a piece; long paragraphs without
+breaks of their own are broken at sentence ends. Notes so far: שומר מצוה, נר אלהים's section and
+ספר המלמד whole (now printed whole, with the alphabet treatise its copyist adds), and every clue
+passage. The full read searched every work for each Name, number and figure the three works use
+(the Names of 4, 12, 22, 42, 48, 72; the 60 letters; ייי; מצפ"צ; the palms; the covenants; peace)
+and added 39 places (73-111, "The Names in the blessing's words, and clues"). What they open, in
+brief: the Name of 12 is three times the Name of four (one for each verse), or its twelve
+arrangements (48 letters, 312 = חדש = אינו גוף ולא כח בגוף); the three yuds are the heads of the
+three verses and the written substitute of the Name (30, with א = אל), each opening into 72; כף
+זכות and כף חובה are ספר יצירה's two pans of the scale with the tongue deciding between, the ten
+fingers five against five with the Name between, = 660 = עת קץ; אבגית"ץ = 506 = הראש = מכתב דם.
+
 ## How the search was made (two passes)
 Every work searched, ignoring niqqud and quote marks, for: ברכת (ה)כהנים, ברכה משולשת, נשיאות /
 נשיאת כפים, נושאים כפיהם, the words of the three verses (יברכך, יאר .. פניו, ישא .. פניו, וישם לך
@@ -48,9 +65,8 @@ hands (נשיאה, כפיו, כפים), or a blessing within a few words of the 
 not in hand: none (`sources/abulafia/README.md`).
 
 ## Open
-- Next (Ronnie, 2026-12-01): read every work for the detailed explanations of the Names in the words
-  of the blessing - letters, words, how they relate, the manipulations of the שם המפורש - with their
-  big sections, and add them to the index and the pack.
+- Guide notes for the remaining stretches (the passages and allusions, places 4-72): broken up at
+  sentence ends already, notes still to write.
 - The charts to transcribe from the scans (the pack's last page).
 - Authorship of נר אלהים (Gross prints it as Abulafia's; it is often counted a work of his
   school) and of ספר הצירוף, to check before either is quoted as his.

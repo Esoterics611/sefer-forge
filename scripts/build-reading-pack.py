@@ -278,8 +278,9 @@ def gist(p: dict) -> str:
     return re.sub(r"\s+", " ", p["gist"]).strip()
 
 
-HEB_RUN = re.compile(r"\"?[\u0590-\u05FF](?:[\u0590-\u05FF\s\"'״׳.,:;()\[\]\-0-9]*[\u0590-\u05FF])?"
-                     r"(?:[\"'״׳](?![A-Za-z]))?")
+_HEB_IN = r"(?:[\u0590-\u05FF\s'״׳,\-0-9]|(?<=[\u0590-\u05FF])\"(?=[\u0590-\u05FF]))*"   # " only as gershayim
+HEB_RUN = re.compile(r"\"[\u0590-\u05FF]" + _HEB_IN + r"[\u0590-\u05FF'׳]\"(?![A-Za-z])"      # a quoted Hebrew phrase
+                     r"|[\u0590-\u05FF](?:" + _HEB_IN + r"[\u0590-\u05FF])?(?:['׳](?![A-Za-z]))?")
 
 
 def mixed(text: str) -> str:
@@ -335,6 +336,7 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None,
             md.append("")
             last_sec = sec
             for a, t, sec in rows:
+                t = re.sub(r"\s*\|\s*", " · ", t)          # a chart's columns, as the OCR read them
                 if sec and sec != last_sec:
                     h.append(f'<p class="sec">{html.escape(sec)}</p>')
                     md += [f"**{sec}**", ""]
@@ -354,7 +356,7 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None,
         h.append("</section>")
     todo = [(st.title, a, re.search(r"\[(?:טבלה|ציור)[^\]]*\]", t).group(0))
             for st, spans in works for s in spans for a, t, _ in st.rows[s["from"]:s["to"] + 1]
-            if re.search(r"\[(?:טבלה|ציור)[^\]]*(?:לתעתק|לבדוק|קרא)", t)]
+            if re.search(r"\[(?:טבלה|ציור)[^\]]*\]", t)]
     if todo:
         h += ['<section class="todo"><h2>טבלאות וציורים לתעתק מן הסריקה</h2>',
               '<p dir="ltr">Charts the OCR could not read, or read without a check: to be transcribed from the '
