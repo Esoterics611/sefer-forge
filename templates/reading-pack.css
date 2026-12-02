@@ -106,3 +106,21 @@ p.gn { direction: ltr; text-align: left; font-size: 10.5pt; line-height: 1.4; co
 .glance .refs { overflow-wrap: normal; }
 .glance .pr { display: inline-block; font-size: 9.5pt; color: var(--soft); border: 0.5pt solid var(--rule);
   border-radius: 1.2mm; padding: 0 1.2mm; margin: 0.4mm 0 0.4mm 0.8mm; line-height: 1.35; white-space: nowrap; }
+
+/* Charts transcribed from the page images (⟦טבלה⟧, ⟦שורות⟧, ⟦ציור⟧ in corrections.yaml). */
+p.t.adl { margin: 0; line-height: 1; }
+table.chart { margin: 2mm auto 5mm; border-collapse: collapse; direction: rtl; break-inside: avoid; }
+table.chart td { padding: 0.6mm 4.5mm; text-align: center; white-space: nowrap; }
+table.chart.wide td { padding: 0.6mm 1.3mm; }
+.chart.rows { margin: 2mm 6mm 5mm; break-inside: avoid; }
+.chart.rows .cr { display: flex; justify-content: space-between; }
+.chart.rows .cr span:only-child { margin: 0 auto; }
+.chart.rows.wide .cr { justify-content: space-around; }
+figure.chart { margin: 2mm auto 5mm; text-align: center; break-inside: avoid; }
+figure.chart img { max-width: 100%; max-height: 95mm; }
+svg.sym { display: inline-block; vertical-align: -0.05em; height: 0.75em; }
+svg.sym.wave { height: 0.55em; width: 2.2em; vertical-align: 0.05em; }
+span.rg { position: relative; }
+span.rg::after { content: "°"; position: absolute; top: -0.62em; left: 50%; transform: translateX(-50%); font-size: 0.75em; }
+.chart.rows .cr span { text-align: center; }
+table.chart td { line-height: 1.45; }

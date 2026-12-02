@@ -13,13 +13,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ### The threads that run through the works
 
-- One Name said three times: the three verses with three times יהוה are one Name threefold, the Name of twelve letters (three times four, היה הוה ויהיה, יהוה מלך יהוה מלך יהוה ימלוך). — 6 (קפו), 17 (רעז), 18 (רפב), 27 (שעד), 28 (שפא), 38 (תפז), 49 (קפו), 66 (פג), 82 (קסח), 86 (קפו), 95 (פה)
-- The order of the Names, 12, 42, 72 (and 22), and the blessing's own numbers: 60 letters, 15 words, 3 verses; 216 = 3 × 72; the Name of 12 as 48 letters, 312 = חדש. — 19 (רצג), 20 (שיב), 25 (שסט), 41 (תק), 73 (רכג), 74 (רס), 75 (תלב), 76 (תכט), 77 (תלב), 78 (שסה), 79 (רסח), 80 (רכז), 81 (רלד), 87 (קא), 92 (רצ), 93 (תד), 94 (שלט)
-- The hands: ten fingers as ten sefirot, five against five; how the fingers are parted; the kohen's hands as the shape of שדי and as a posture for the Names. — 8 (רט), 9 (רטו), 11 (רטו), 16 (רסג), 29 (שפו), 30 (שצז), 33 (תלח), 37 (תעה), 40 (תצב), 46 (קט), 61 (רמו), 107 (שצב), 108 (פט), 109 (שמב)
-- כף זכות וכף חובה and the tongue that decides: ספר יצירה's scale (the three mothers) as the two palms of the blessing, judgment and mercy, with the covenant of the tongue between. — 26 (שעד), 96 (קא), 99 (תסח), 100 (קיג), 101 (קצו), 102 (קפ), 103 (שפט), 104 (שסא), 105 (שנח), 106 (רעא)
-- The Name as written or by its substitute: in the Temple and outside it, the three yuds (ייי), who may say it, and the high priest on Yom Kippur. — 4 (קס), 12 (רל), 24 (שסט), 36 (תנח), 47 (תקלח), 48 (קסח), 71 (תקמג), 72 (תיא), 88 (רלד), 89 (קפג), 90 (תלח), 91 (תקיז)
-- The kohen is כהן, לוי and ישראל in one; he must first be blessed himself; who is fit to bless. — 39 (תצב), 40 (תצב), 43 (תקכו), 58 (תעה), 62 (שצז), 64 (שנב), 67 (שטז), 68 (רו), 69 (קא), 70 (תפג)
-- The words of the frame: כה תברכו, אמור להם, ושמו את שמי, and שלום as the Name. — 13 (רמב), 23 (שסט), 45 (צב), 50 (רמו), 51 (שח), 53 (שכד), 54 (שלה), 55 (תיד), 56 (תיד), 57 (תעב), 59 (תקז), 60 (תקיג), 110 (שג), 111 (שמב)
+- One Name said three times: the three verses with three times יהוה are one Name threefold, the Name of twelve letters (three times four, היה הוה ויהיה, יהוה מלך יהוה מלך יהוה ימלוך). — 6 (קפח), 17 (רעט), 18 (רפד), 27 (שעז), 28 (שפד), 38 (תצב), 49 (קפח), 66 (פג), 82 (קע), 86 (קפח), 95 (פה)
+- The order of the Names, 12, 42, 72 (and 22), and the blessing's own numbers: 60 letters, 15 words, 3 verses; 216 = 3 × 72; the Name of 12 as 48 letters, 312 = חדש. — 19 (רצה), 20 (שיד), 25 (שעב), 41 (תקה), 73 (רכה), 74 (רסב), 75 (תלו), 76 (תלג), 77 (תלו), 78 (שסח), 79 (רע), 80 (רכט), 81 (רלו), 87 (קב), 92 (רצב), 93 (תז), 94 (שמב)
+- The hands: ten fingers as ten sefirot, five against five; how the fingers are parted; the kohen's hands as the shape of שדי and as a posture for the Names. — 8 (ריא), 9 (ריז), 11 (ריז), 16 (רסה), 29 (שפט), 30 (ת), 33 (תמג), 37 (תפ), 40 (תצז), 46 (קט), 61 (רמח), 107 (שצה), 108 (פט), 109 (שמה)
+- כף זכות וכף חובה and the tongue that decides: ספר יצירה's scale (the three mothers) as the two palms of the blessing, judgment and mercy, with the covenant of the tongue between. — 26 (שעז), 96 (קב), 99 (תעג), 100 (קיד), 101 (קצח), 102 (קפב), 103 (שצב), 104 (שסד), 105 (שסא), 106 (רעג)
+- The Name as written or by its substitute: in the Temple and outside it, the three yuds (ייי), who may say it, and the high priest on Yom Kippur. — 4 (קסב), 12 (רלב), 24 (שעב), 36 (תסג), 47 (תקמג), 48 (קע), 71 (תקמח), 72 (תיד), 88 (רלו), 89 (קפה), 90 (תמג), 91 (תקכב)
+- The kohen is כהן, לוי and ישראל in one; he must first be blessed himself; who is fit to bless. — 39 (תצז), 40 (תצז), 43 (תקלא), 58 (תפ), 62 (ת), 64 (שנה), 67 (שיט), 68 (רח), 69 (קב), 70 (תפח)
+- The words of the frame: כה תברכו, אמור להם, ושמו את שמי, and שלום as the Name. — 13 (רמד), 23 (שעב), 45 (צב), 50 (רמח), 51 (שי), 53 (שכז), 54 (שלח), 55 (תיז), 56 (תיז), 57 (תעז), 59 (תקיב), 60 (תקיח), 110 (שה), 111 (שמה)
 
 ### שומר מצוה (ט)
 
@@ -35,158 +35,158 @@ Every place in places.md, with the text before and after it. Typed works from he
 *Opens with "סוד ברכת כהנים", a commentary on the three verses word by word. Printed whole (its authorship by Abulafia is uncertain).*
 
 - The commentary on the words, יברכך to ושמו את שמי, and on the names נשיאות כפים and ברכת כהנים. — 2 (סה)
-- Three Names threefold: 26, 65, 86 in the three verses; the Name of 42 is threefold too; the Name of 12 "שסודו חדש". — 66 (פג), 95 (פה), 87 (קא)
+- Three Names threefold: 26, 65, 86 in the three verses; the Name of 42 is threefold too; the Name of 12 "שסודו חדש". — 66 (פג), 95 (פה), 87 (קב)
 - The hands: fingers as sefirot, the kohen's eight fingers in four parts and the thumbs apart; five against five with the covenant in the middle make אהיה. — 46 (קט), 108 (פט)
-- The palms as כף זכות וכף חובה with the tongue between; the covenant of the mouth and of the flesh. — 96 (קא), 100 (קיג)
-- כה תברכו and the three yods; blessing "in His Name"; the kohen who is levi and yisrael. — 45 (צב), 65 (צז), 69 (קא)
+- The palms as כף זכות וכף חובה with the tongue between; the covenant of the mouth and of the flesh. — 96 (קב), 100 (קיד)
+- כה תברכו and the three yods; blessing "in His Name"; the kohen who is levi and yisrael. — 45 (צב), 65 (צז), 69 (קב)
 
-### ספר המלמד (קכ)
+### ספר המלמד (קכא)
 
 *On the שם המפורש of the Guide I:61-70, chapter by chapter; the copyist calls it "the first part of ברכת כהנים". Printed whole, with the treatise on the alphabet copied after it.*
 
-- The Name of 12: twelve arrangements of יהוה, 48 letters, 312 = חדש, half 156 = "אינו גוף". The three yuds are the heads of the three verses. — 3 (קכ)
-- The Guide I:62, "we were commanded in ברכת כהנים, and in it the Name as written": how it is said and what it means; against amulets; to whom the secret is given. — 3 (קכ)
-- Prophecy, the tablets, the finger of God (ten fingers, two attributes), the chain of being, light; then the alphabet as number (אתב"ש, 613 from the Name). — 3 (קכ)
+- The Name of 12: twelve arrangements of יהוה, 48 letters, 312 = חדש, half 156 = "אינו גוף". The three yuds are the heads of the three verses. — 3 (קכא)
+- The Guide I:62, "we were commanded in ברכת כהנים, and in it the Name as written": how it is said and what it means; against amulets; to whom the secret is given. — 3 (קכא)
+- Prophecy, the tablets, the finger of God (ten fingers, two attributes), the chain of being, light; then the alphabet as number (אתב"ש, 613 from the Name). — 3 (קכא)
 
-### אור השכל (קס)
+### אור השכל (קסב)
 
 *His book of the letters and the Names, in ten parts.*
 
-- Why the Name as written was kept to the Temple: the breaches multiplied, so outside it the blessing was said by the substitute. — 4 (קס)
-- A unique Name, a unique tribe, a unique people: a blessing threefold as the Name is one and threefold. — 5 (קסד)
-- The root of the Name of 12 in היה הוה ויהיה; the Name rolled twelve times, אני והו; the Yom Kippur Name. — 82 (קסח), 83 (קעו), 48 (קסח)
+- Why the Name as written was kept to the Temple: the breaches multiplied, so outside it the blessing was said by the substitute. — 4 (קסב)
+- A unique Name, a unique tribe, a unique people: a blessing threefold as the Name is one and threefold. — 5 (קסו)
+- The root of the Name of 12 in היה הוה ויהיה; the Name rolled twelve times, אני והו; the Yom Kippur Name. — 82 (קע), 83 (קעח), 48 (קע)
 
-### חיי הנפש (קפ)
+### חיי הנפש (קפב)
 
 *His commentary on the Guide of the Perplexed.*
 
-- The Name three times in one verse, as יברכך יהוה, יאר יהוה, ישא יהוה: twelve names from one, the thirteen attributes; read as three holy names, not combined. — 6 (קפו), 49 (קפו)
-- The three yuds as the substitute: אל over three parts of being, ten sefirot each. — 89 (קפג)
-- The scale: מדת הדין ומדת הרחמים above are כף זכות וכף חובה with us. — 101 (קצו), 102 (קפ)
-- The 12 letters threefold and 12 words combined: the attribute is the essence. — 86 (קפו)
-- He blesses the reader with the three verses, one for each step of keeping a command. — 7 (רב)
+- The Name three times in one verse, as יברכך יהוה, יאר יהוה, ישא יהוה: twelve names from one, the thirteen attributes; read as three holy names, not combined. — 6 (קפח), 49 (קפח)
+- The three yuds as the substitute: אל over three parts of being, ten sefirot each. — 89 (קפה)
+- The scale: מדת הדין ומדת הרחמים above are כף זכות וכף חובה with us. — 101 (קצח), 102 (קפב)
+- The 12 letters threefold and 12 words combined: the attribute is the essence. — 86 (קפח)
+- He blesses the reader with the three verses, one for each step of keeping a command. — 7 (רד)
 
-### מצרף לכסף וכור לזהב (רו)
+### מצרף לכסף וכור לזהב (רח)
 
 *A short work, from Gross's edition.*
 
-- The hand at the blessing: second finger joined to the thumb, the palms as merit and guilt; three Names for body, soul and intellect. — 8 (רט)
-- The kohen who offers is kohen, levi and yisrael. — 68 (רו)
+- The hand at the blessing: second finger joined to the thumb, the palms as merit and guilt; three Names for body, soul and intellect. — 8 (ריא)
+- The kohen who offers is kohen, levi and yisrael. — 68 (רח)
 
-### וזאת ליהודה (רטו)
+### וזאת ליהודה (ריז)
 
 *A letter, on the way of the Names.*
 
-- The blessing threefold, six blessings with the general one seven, with the threefold ten, as the sefirot: so the kohanim part their fingers. — 9 (רטו)
-- The letters added from verse to verse spell יהו; inside them רכ רכ רכ, ברכה three times. — 10 (רטו)
-- Moses' hands against Amalek; the Name said as written in the Temple with the hands. — 11 (רטו)
+- The blessing threefold, six blessings with the general one seven, with the threefold ten, as the sefirot: so the kohanim part their fingers. — 9 (ריז)
+- The letters added from verse to verse spell יהו; inside them רכ רכ רכ, ברכה three times. — 10 (ריז)
+- Moses' hands against Amalek; the Name said as written in the Temple with the hands. — 11 (ריז)
 
-### חיי העולם הבא (רכג)
+### חיי העולם הבא (רכה)
 
 *His handbook of the practice of the Names, with circles of letters.*
 
-- The chain of the Names: 72 explains 42, 42 explains 12, 12 explains four; how each is drawn out. — 73 (רכג), 80 (רכז), 81 (רלד)
-- The Mashiach as high priest, blessing with the Name as written in the Temple, in ten combinations, five against five. — 12 (רל)
-- The three yuds as three verses of 72 letters each; י יה יהו יהוה = 72; כף זכות כף חובה. — 88 (רלד)
-- Who is fit to be blessed: one who says the Name for nothing is not; "בכל מקום אשר אזכיר את שמי"; names are souls; the blessing of the one who hides and reveals as told. — 13 (רמב), 50 (רמו), 15 (רנה)
-- The five fingers of the left hand; ברכת כהנים by number in the circles. — 61 (רמו), 14 (רמו)
+- The chain of the Names: 72 explains 42, 42 explains 12, 12 explains four; how each is drawn out. — 73 (רכה), 80 (רכט), 81 (רלו)
+- The Mashiach as high priest, blessing with the Name as written in the Temple, in ten combinations, five against five. — 12 (רלב)
+- The three yuds as three verses of 72 letters each; י יה יהו יהוה = 72; כף זכות כף חובה. — 88 (רלו)
+- Who is fit to be blessed: one who says the Name for nothing is not; "בכל מקום אשר אזכיר את שמי"; names are souls; the blessing of the one who hides and reveals as told. — 13 (רמד), 50 (רמח), 15 (רנז)
+- The five fingers of the left hand; ברכת כהנים by number in the circles. — 61 (רמח), 14 (רמח)
 
-### ספר החשק (רס)
+### ספר החשק (רסב)
 
 *His book of the practice, to the student who desires.*
 
-- The posture for the Name of 72: eyes and hands raised as the kohen's, the fingers parted as at the blessing, the tongue between them as the tongue of a balance. — 16 (רסג)
-- The kinds of Names defined (4, 12, 42, 72), and the Name of 12 built letter by letter three times. — 74 (רס), 79 (רסח)
+- The posture for the Name of 72: eyes and hands raised as the kohen's, the fingers parted as at the blessing, the tongue between them as the tongue of a balance. — 16 (רסה)
+- The kinds of Names defined (4, 12, 42, 72), and the Name of 12 built letter by letter three times. — 74 (רסב), 79 (רע)
 
-### מפתח הרעיון (רעא)
+### מפתח הרעיון (רעג)
 
 *One of his keys (מפתח) books, from Gross's edition.*
 
-- The two covenants, of the flesh and of the tongue; the head of fire holds the tongue's. — 106 (רעא)
+- The two covenants, of the flesh and of the tongue; the head of fire holds the tongue's. — 106 (רעג)
 
-### מפתח השמות (רעז)
+### מפתח השמות (רעט)
 
 *His commentary on the Torah's parashiot by the Names.*
 
-- The Name of four written three times in the blessing is the Name of 12: three names called one; hinted in אני והו. — 17 (רעז), 18 (רפב), 85 (רצז)
-- The numbers: the letters count 216; 60 letters and 15 words; the Name of 72 holds the whole secret of the blessing; the 22, then 42, then 72. — 19 (רצג), 20 (שיב), 92 (רצ)
-- The Name of 12 as the cry to the One who begins, sustains and ends all. — 84 (רפז)
-- Abulafia a kohen by his wife, a levi by his mother, a yisrael by his father; the breastplate's names given only to the modest. — 67 (שטז), 52 (שיט)
-- שלום as His name; "בכח כה תברכו" and the end of days. — 110 (שג), 51 (שח)
+- The Name of four written three times in the blessing is the Name of 12: three names called one; hinted in אני והו. — 17 (רעט), 18 (רפד), 85 (רצט)
+- The numbers: the letters count 216; 60 letters and 15 words; the Name of 72 holds the whole secret of the blessing; the 22, then 42, then 72. — 19 (רצה), 20 (שיד), 92 (רצב)
+- The Name of 12 as the cry to the One who begins, sustains and ends all. — 84 (רפט)
+- Abulafia a kohen by his wife, a levi by his mother, a yisrael by his father; the breastplate's names given only to the modest. — 67 (שיט), 52 (שכב)
+- שלום as His name; "בכח כה תברכו" and the end of days. — 110 (שה), 51 (שי)
 
-### מפתח הספירות (שכד)
+### מפתח הספירות (שכז)
 
 *His commentary on the Torah's parashiot by the sefirot.*
 
-- Naso at length: after סוטה and נזיר, the blessing with the unique Name; no blessing without knowing the Name, no Name without ספר יצירה. — 21 (שכז)
-- כה תברכו "בשלשת הספירות"; "בכ"ג תברכו", the Sanhedrin of 23. — 53 (שכד), 54 (שלה)
+- Naso at length: after סוטה and נזיר, the blessing with the unique Name; no blessing without knowing the Name, no Name without ספר יצירה. — 21 (של)
+- כה תברכו "בשלשת הספירות"; "בכ"ג תברכו", the Sanhedrin of 23. — 53 (שכז), 54 (שלח)
 
-### מפתח התוכחות (שלט)
+### מפתח התוכחות (שמב)
 
 *His commentary on the Torah's parashiot, of rebukes.*
 
-- The blessing is "ברכת עין", held in the attribute of mercy. — 22 (שמח)
-- אבגיתץ as הראש, האש: the head of the 42. — 94 (שלט)
-- The tefillin's ten passages as ten sefirot five against five, against head and heart. — 109 (שמב)
-- The Levi who serves and blesses in His Name; peace as the attribute of the holy spirit. — 64 (שנב), 111 (שמב)
+- The blessing is "ברכת עין", held in the attribute of mercy. — 22 (שנא)
+- אבגיתץ as הראש, האש: the head of the 42. — 94 (שמב)
+- The tefillin's ten passages as ten sefirot five against five, against head and heart. — 109 (שמה)
+- The Levi who serves and blesses in His Name; peace as the attribute of the holy spirit. — 64 (שנה), 111 (שמה)
 
-### גן נעול (שנח)
+### גן נעול (שסא)
 
 *His commentary on ספר יצירה.*
 
-- When Israel seek the Name the left becomes right: the drop written in guilt is rewritten in merit. — 105 (שנח)
+- When Israel seek the Name the left becomes right: the drop written in guilt is rewritten in merit. — 105 (שסא)
 
-### שבע נתיבות התורה (שסא)
+### שבע נתיבות התורה (שסד)
 
 *A letter on the seven paths of reading the Torah.*
 
-- The secret of the Name made known to bless us by it, through the kohanim: in the Temple as written, outside by the substitute; peace as the name of God. — 24 (שסט), 23 (שסט)
-- The 42 reveals the blessing: 60 letters, 15 words; כה doubled is 50; the Names the Rambam hinted in the Guide I:62. — 25 (שסט), 78 (שסה)
-- The judge on two thrones, ten motions five against five, ten fingers; "שם ה מתחיל מן י". — 104 (שסא)
+- The secret of the Name made known to bless us by it, through the kohanim: in the Temple as written, outside by the substitute; peace as the name of God. — 24 (שעב), 23 (שעב)
+- The 42 reveals the blessing: 60 letters, 15 words; כה doubled is 50; the Names the Rambam hinted in the Guide I:62. — 25 (שעב), 78 (שסח)
+- The judge on two thrones, ten motions five against five, ten fingers; "שם ה מתחיל מן י". — 104 (שסד)
 
-### אמרי שפר (שעד)
+### אמרי שפר (שעז)
 
 *His book of the Names and the letters, in many parts.*
 
-- Creation sealed in נשיאות כפים, two hands as merit and guilt, the scales of world, year and soul; five thoughts against five; the first verse split fourteen and fourteen. — 26 (שעד), 103 (שפט), 107 (שצב)
-- Three that are one: the three Names of the blessing, of ואלה שמות, the threefold holiness. — 27 (שעד), 28 (שפא)
-- Ten fingers of a threefold kohen, כה half of נ; five kohanim's fifty fingers as crowns. — 29 (שפו), 30 (שצז)
-- Blessing and curse hang on the Name; the minyan who know the Name to bless by it. — 63 (שצה), 62 (שצז)
-- The alphabet in triples, sixty letters; אבג יתץ the head and the highest Name. — 93 (תד)
+- Creation sealed in נשיאות כפים, two hands as merit and guilt, the scales of world, year and soul; five thoughts against five; the first verse split fourteen and fourteen. — 26 (שעז), 103 (שצב), 107 (שצה)
+- Three that are one: the three Names of the blessing, of ואלה שמות, the threefold holiness. — 27 (שעז), 28 (שפד)
+- Ten fingers of a threefold kohen, כה half of נ; five kohanim's fifty fingers as crowns. — 29 (שפט), 30 (ת)
+- Blessing and curse hang on the Name; the minyan who know the Name to bless by it. — 63 (שצח), 62 (ת)
+- The alphabet in triples, sixty letters; אבג יתץ the head and the highest Name. — 93 (תז)
 
-### מצרף השכל (תיא)
+### מצרף השכל (תיד)
 
 *Gross's volume of short works (ספר המליץ, איש אדם, ספר העדות, ספר החיים, ספר הישר, ספר ההפטרה) with his preface; place 72 is Albotini quoted in it, not Abulafia.*
 
-- The three rolling Names, 72, 42, 12, in brain, heart and liver; the Name of 12 as 48 letters; the order of learning, 12 then 42 then 72. — 76 (תכט), 75 (תלב), 77 (תלב)
-- Raziel called ברכיהו בן שלויאל, the blessing's head and end; the blessing written first. — 31 (תכב), 32 (תכב)
-- ושמו את שמי, the Names straight and reversed; אמור להם as an acrostic; מצפצ. — 55 (תיד), 56 (תיד), 98 (תיח)
-- Combining the letters as the high priest did on Yom Kippur (Albotini). — 72 (תיא)
+- The three rolling Names, 72, 42, 12, in brain, heart and liver; the Name of 12 as 48 letters; the order of learning, 12 then 42 then 72. — 76 (תלג), 75 (תלו), 77 (תלו)
+- Raziel called ברכיהו בן שלויאל, the blessing's head and end; the blessing written first. — 31 (תכה), 32 (תכה)
+- ושמו את שמי, the Names straight and reversed; אמור להם as an acrostic; מצפצ. — 55 (תיז), 56 (תיז), 98 (תכא)
+- Combining the letters as the high priest did on Yom Kippur (Albotini). — 72 (תיד)
 
-### אוצר עדן הגנוז (תלח)
+### אוצר עדן הגנוז (תמג)
 
 *His commentary on ספר יצירה: after the works printed whole, the richest source.*
 
-- ספר יצירה divided as the ten fingers: the hands set between the Name and Israel; the kohen must first be blessed, by knowing the Name of 12. — 33 (תלח), 39 (תצב)
-- The three הויות of the blessing are the names of יצירה, the three mothers; the scale with the tongue deciding; the three yuds of man, year and world. — 34 (תנב), 99 (תסח), 90 (תלח)
-- The whole Torah as Names; two angels contend over the Name as written or its substitute; the threefold blessing, holiness and Sabbath. — 35 (תנח), 36 (תנח)
-- The kohanim draw שדי with their fingers, as at the covenant; the kohen is kohen, levi and yisrael, holy three times; his raised palms straighten the attributes. — 37 (תעה), 40 (תצב), 58 (תעה), 70 (תפג)
-- R. Ahilai: יהוה מלך three times is the Name of 12 of the blessing; the Name of 22 joined to the blessing. — 38 (תפז), 41 (תק)
-- צפיה is הויה; ירא + שמר = שיר אמר; אמור להם, speech in the heart. — 97 (תמז), 57 (תעב), 59 (תקז)
+- ספר יצירה divided as the ten fingers: the hands set between the Name and Israel; the kohen must first be blessed, by knowing the Name of 12. — 33 (תמג), 39 (תצז)
+- The three הויות of the blessing are the names of יצירה, the three mothers; the scale with the tongue deciding; the three yuds of man, year and world. — 34 (תנז), 99 (תעג), 90 (תמג)
+- The whole Torah as Names; two angels contend over the Name as written or its substitute; the threefold blessing, holiness and Sabbath. — 35 (תסג), 36 (תסג)
+- The kohanim draw שדי with their fingers, as at the covenant; the kohen is kohen, levi and yisrael, holy three times; his raised palms straighten the attributes. — 37 (תפ), 40 (תצז), 58 (תפ), 70 (תפח)
+- R. Ahilai: יהוה מלך three times is the Name of 12 of the blessing; the Name of 22 joined to the blessing. — 38 (תצב), 41 (תקה)
+- צפיה is הויה; ירא + שמר = שיר אמר; אמור להם, speech in the heart. — 97 (תנב), 57 (תעז), 59 (תקיב)
 
-### סתרי תורה (תקיג)
+### סתרי תורה (תקיח)
 
 *His commentary on the secrets of the Guide, a second one.*
 
-- Man threefold by nature: so the threefold holiness and the threefold blessing; the three yuds of three worlds. — 42 (תקכא), 91 (תקיז)
-- A kohen who does not bless is not blessed; the hands and the lulav for all, the palms for the kohanim alone. — 43 (תקכו), 44 (תקלב)
-- ושמו את שמי: join שמי with אני. — 60 (תקיג)
+- Man threefold by nature: so the threefold holiness and the threefold blessing; the three yuds of three worlds. — 42 (תקכו), 91 (תקכב)
+- A kohen who does not bless is not blessed; the hands and the lulav for all, the palms for the kohanim alone. — 43 (תקלא), 44 (תקלז)
+- ושמו את שמי: join שמי with אני. — 60 (תקיח)
 
-### גט השמות (תקלח)
+### גט השמות (תקמג)
 
 *His book of the Names.*
 
-- The high priest blessed by the Name; כה is the whole שם המפורש by number; said ten times on Yom Kippur, answered aloud. — 47 (תקלח), 71 (תקמג)
+- The high priest blessed by the Name; כה is the whole שם המפורש by number; said ten times on Yom Kippur, answered aloud. — 47 (תקמג), 71 (תקמח)
 
 ## שומר מצוה
 
@@ -712,9 +712,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>L6027</sub> הזכר הוא בלתי רצוף והוא עניין שיזכור אדם ממנו אחר עברו לעתים והוא בעת שישים דעתו עליו לבד לזכרו ועברה לו שכחה בינתיים ואחר השכחה הוזכר, זהו עניין זכר שזכרוהו החוקרים. ואמנם הזכרון אצלם הוא עניין דרישת הדבר בהתעוררות רצון כשיביאהו החושב אל מציאות אחר העלמו מן המחשבה לגמרי כאלו התחדש עתה אצל החושב. ומתוך כך זוכר שזה כבר היה עניינו כך וכך, והוא קרוב לזכר. אבל השומר מעולה משניהם שהוא זכר רצוף שאין שכחה בינתיים כלל ולא יצטרך להביאו אל זכרון, כי נזכר ועומד הוא וחקוק בלב בשלמות. והמעשה עניינו כדי להזכיר הדבר על דרך הזכר והזכרון, אבל השמור הוא שהמעשה צריך אליו והוא אינו צריך אל המעשה.
 
-> *So Shabbat, "זכור ושמור in one utterance", the day of no deed: שמור. It is the seventh sefirah, "the holy palace set in the middle" (ספר יצירה 4:3). Two drawings follow, a triangle and a doubled one: in the scan, not in the OCR.*
+> *So Shabbat, "זכור ושמור in one utterance", the day of no deed: שמור. It is the seventh sefirah, "the holy palace set in the middle" (ספר יצירה 4:3). Two figures follow: the triangle of three points, and three triangles together, nine angles that are seven.*
 
-<sub>L6040</sub> ולפי זה הסוד הגדול אשר בא בסוד השבת שהוא יום שכל מעשה אסור בו, אבל ימי החול הם ששת ימי המעשה. והוא בא בו "זכור ושמור בדבור אחד", מפני היותו כולל השמור שהוא זכר רצוף אשר אינו צריך למעשה לחזקו בלב כי חזק ואמיץ הוא בעצמו. והוא עניין הספירה השביעית הנקראת בשם היכל הקדש המכוון באמצע. כי הספירות השלש כל אחת ואחת בעצמה היא עומדת על דמות שלש נקודות שבשלשת זויות המשולש כצורה הזאת [ציור] וכשתשלש זאת על דרך רבוע כפול יעלו תשע זויות כצורה הזאת [ציור]
+<sub>L6040</sub> ולפי זה הסוד הגדול אשר בא בסוד השבת שהוא יום שכל מעשה אסור בו, אבל ימי החול הם ששת ימי המעשה. והוא בא בו "זכור ושמור בדבור אחד", מפני היותו כולל השמור שהוא זכר רצוף אשר אינו צריך למעשה לחזקו בלב כי חזק ואמיץ הוא בעצמו. והוא עניין הספירה השביעית הנקראת בשם היכל הקדש המכוון באמצע. כי הספירות השלש כל אחת ואחת בעצמה היא עומדת על דמות שלש נקודות שבשלשת זויות המשולש כצורה הזאת, △ וכשתשלש זאת על דרך רבוע כפול יעלו תשע זויות כצורה הזאת,
+
+![שלשה משולשים](../../sources/abulafia/gross/figures/shomer-mitzvah-triangles.png)
 
 > *The figure: nine angles that are seven, six triangles around one point, like the earth in the midst of the spheres; twelve lines go out from the point like rivers, like veins from the heart. The ציצית are made in this figure.*
 
@@ -1014,11 +1016,9 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>L100356</sub> ודע כי כל מה שתוכל להשיג מן הייחוד "אנכי יהוה אלהיך" יגלוהו לך שהם שלש העדים נאמנים יחד במספר אח"ד. ובידיעתם תוכל לחד"ש הא"ש ותהיה אד"ם בתר"א ותכיר כי אד"ם קמ"א פוע"ל והוא כ"ו מרובע שהוא מקו"ם מעול"ם והנה קו"ף עד נאמן. ואמנם אד"ם מציע"א הוא שם כ"ל דב"ר והנה אברה"ם יצח"ק יעק"ב יגלו לך זה הסוד גם כן בעוז שד"י.
 
-> *Nine closes the units; אב"ג in threes (a drawing of points, in the scan); 1 to 9 sum to 45 = אדם = מה.*
+> *Nine closes the units; אב"ג in threes (points in groups, as Gross prints them); 1 to 9 sum to 45 = אדם = מה.*
 
-<sub>L100376</sub> והתשעה תכלית המספר מצד אחד גם הם כוללים הכל בצורת אב"ג. והעניין שאם תעשה לצורת אב"ג ראש תוך סוף ישתוו שלשתם, מה שאין כן בשאר החשבונות כלל ממערכת האחדים שהם הכ"ל הנכללים בצורת ", וזה לפי מה שתשמע. וכדי שיבוא לך הכל מבואר בביאור מובן אצייר לך הדברים. וזאת היא הצורה הראשונה של אב"ג הנמצא בשווי מצויירת בשלשה שלשה, ב"א וב"ב וב"ג כזו [ציור: ה-OCR אינו קריא (יודים בשורות של שלשה); לתעתק מן הסריקה].
-
-ואלה הנקודות נשלמו במספרם בכלל בכלל תשעה, מפני שעלו א"ב למספר ט', וכן ג' לבדו עלה למספר ט' וסימניך ג"ט. וברבעך ג' על ט' תמצא כ"ז, על כן מיני בני אדם הם כ"ז, כמספר האותיות עם הכפולות המשלימות סימני המספרים כולם של ג' מערכות. וגם הכלל הנכלל מן א' עד ט' הוא אד"ם וסודו מ"ה, ה"ם הנמצאים כולם.
+<sub>L100376</sub> והתשעה תכלית המספר מצד אחד גם הם כוללים הכל בצורת אב"ג. והעניין שאם תעשה לצורת אב"ג ראש תוך סוף ישתוו שלשתם, מה שאין כן בשאר החשבונות כלל ממערכת האחדים שהם הכ"ל הנכללים בצורת ", וזה לפי מה שתשמע. וכדי שיבוא לך הכל מבואר בביאור מובן אצייר לך הדברים. וזאת היא הצורה הראשונה של אב"ג הנמצא בשווי מצויירת בשלשה שלשה, ב"א וב"ב וב"ג כזו ··· ·· ·· ·· ··· ··· ···. ואלה הנקודות נשלמו במספרם בכלל בכלל תשעה, מפני שעלו א"ב למספר ט', וכן ג' לבדו עלה למספר ט' וסימניך ג"ט. וברבעך ג' על ט' תמצא כ"ז, על כן מיני בני אדם הם כ"ז, כמספר האותיות עם הכפולות המשלימות סימני המספרים כולם של ג' מערכות. וגם הכלל הנכלל מן א' עד ט' הוא אד"ם וסודו מ"ה, ה"ם הנמצאים כולם.
 
 > *CLUE: ten divided five against five, and the covenant set in the middle gives אהיה: the י (ten) parted into ה and ה, with the א of unity between: the priest's two hands of five, with the One between them.*
 
@@ -1060,11 +1060,12 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 כי הוא לבדו העושה הכל "אני יהוה עושה כל" (ישעיה מד כד). ואין עוד מלבדו תהו "יהוה איש מלחמה". ונסתרו לפי כנויו אדנ"י שמו, וצרפהו ותדע סודו מן ד"ם ומן הנשאר נער מלאך נקרא שם מלא על עולם מלא. שי"ן מ"ם, עי"ן ו"ו למ"ד מ"ם, משמין מנשים מעינו מלמדו מלמוד מעוין מעיון מלומד מדמיון עולם מעולם דמיון. שי"ן מ"ם יו"ד הוא דמיו"ן שמ"י, וסוד נסתריהם דמיון מדמיון. על כן בהו אחד. וידוע כי תהו קראוהו חמר, אבל בהו קראוהו צורה ולמדו שארץ תוהא ובוהא.
 
-> *A drawing and a table follow, unreadable in the OCR: see the list on the last page.*
+> *The letters in two rows: ב to כ above and ת back to מ below, א and ל set apart at the end (the row continues on the next page).*
 
-<sub>L100594</sub> ואני אגלה הסוד בראשי פרקים. [ציור]
+<sub>L100594</sub> ואני אגלה הסוד בראשי פרקים.
 
-<sub>L100604</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
+    ב   ג   ד   ה   ו   ז   ח   ט   י   כ   ·   א
+    ת   ש   ר   ק   צ   פ   ע   ס   נ   מ   ·   ל
 
 > *ב is ת in number "two" (2 and 400 in two rows): the ב of בהו is the ת of תהו.*
 
@@ -1098,21 +1099,25 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 > *The method: two wheels, of the tree of knowledge and of the tree of life, turning each letter against the others; the drawings follow.*
 
-על כן צריך המגלגל גלגל של עץ הדעת וגלגל של עץ החיים, שבם יגלגל כל גלגל מן א' עד ", ויהיה " אמצעי עונה לימין במקום י' ועונה לשמאל במקום א' בחזרת חללה, ויהיה כ' במקום ב', וכן עד ק'. ויהיה ק' עונה לימין בצורת " ולשמאל בצורת א', ויהיה הכל חוזר חללה בזה הגלגול. על כן האות השלישית מתחלת מן ג' והיא משלמת בת' של רש"ת שהיא תיבה שלישית בחזרת האחור, והגלגול ידוע אחר זה הציור, ואמנם זה ביאור צירוף השם עם האות. [ציור]
+על כן צריך המגלגל גלגל של עץ הדעת וגלגל של עץ החיים, שבם יגלגל כל גלגל מן א' עד ", ויהיה " אמצעי עונה לימין במקום י' ועונה לשמאל במקום א' בחזרת חללה, ויהיה כ' במקום ב', וכן עד ק'. ויהיה ק' עונה לימין בצורת " ולשמאל בצורת א', ויהיה הכל חוזר חללה בזה הגלגול. על כן האות השלישית מתחלת מן ג' והיא משלמת בת' של רש"ת שהיא תיבה שלישית בחזרת האחור, והגלגול ידוע אחר זה הציור, ואמנם זה ביאור צירוף השם עם האות.
 
-> *The first rows of the practice: א with the letters of the Name and the five vowels (as far as the OCR read them; check against the scan). Then ב and ג the same way.*
+> *The practice: א with each letter of the Name (י, ה, ו) under the five vowels, holam, segol, hiriq, qamatz, tsere; then ב and ג the same way.*
 
-<sub>L100789</sub> א"י" אי אי אָי אי אה" · אֶהַ · אק אֶחָּ אֶה או או או או או
+    אֹיֹ   אֶיֶ   אִיִ   אָיָ   אֵיֵ
+    אֹהֹ   אֶהֶ   אִהִ   אָהָ   אֵהֵ
+    אֹוֹ   אֶוֶ   אִוִ   אָוָ   אֵוֵ
 
-<sub>L100794</sub> וכן לכולם זו היא גם כן דרך הבי"ת וציירתיה לך לפי הא'. [ציור]
+<sub>L100794</sub> וכן לכולם זו היא גם כן דרך הבי"ת וציירתיה לך לפי הא'.
 
-<sub>L100797</sub> בי בי בִי בָי בה בה בה בָּהָ בה
+    בֹיֹ   בֶיֶ   בִיִ   בָיָ   בֵיֵ
+    בֹהֹ   בֶהֶ   בִהִ   בָהָ   בֵהֵ
+    בֹוֹ   בֶוֶ   בִוִ   בָוָ   בֵוֵ
 
-<sub>L100807</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
+<sub>L100810</sub> גם אצייר הגימל לפי שעל שלש הן יתגלגלו כולן ודרך אחת לכולן.
 
-<sub>L100810</sub> גם אצייר הגימל לפי שעל שלש הן יתגלגלו כולן ודרך אחת לכולן. [ציור]
-
-<sub>L100813</sub> גר גר היה גָיָבָי גה גה גה גָהָ גְהָ גו גן גו גָןָ כו
+    גֹיֹ   גֶיֶ   גִיִ   גָיָ   גֵיֵ
+    גֹהֹ   גֶהֶ   גִהִ   גָהָ   גֵהֵ
+    גֹוֹ   גֶוֶ   גִוִ   גָוָ   גֵוֵ
 
 > *"עלה אלהים בתרועה" (Ps 47:6). The place's words: "it is fit for the kohen to serve Him and to bless in His Name, with strength and wisdom". Whoever uses the Name must be like those who dwell above, "beloved above and dear below" (Kiddushin 71a), and stand wrapped in his tallit, crowned with his tefillin, his house surrounded by its mezuzah: as שומר מצוה L5996 asks of the kohen who blesses.*
 
@@ -1150,7 +1155,7 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 והוא סוד גדול איני ר"שאי לבארו מובן כי יש בו ח"רם' פן יפרץ פרץ. וחש"ך ואו"ר שני עדים נאמנים. ואם תדע להשיגו יחלשו שדים שכנגדך, כי הם חלושי כח כנגד כחך הגדול ותבטל כל כשוף ממך. ודע כי הכשוף נברא מן תה"ו שהוא י"ש מאי"ן ועליו רמז יו"ם הכפרי"ם אשר הכהנים הי"ו מכפרי"ם בו כל חטאת השנה שהיא חלק הזמן. על כן נאמר בסודו יום אחד זה יום הכפרים שסודו יום הספירה.
 
-והסוד א' מיוחד וזהו שם הגלגל אשר [ציור, כפי שקרא אותו ה-OCR:] א ד נ י ש מ ורמז "יהוה איש מלחמה יהוה שמו". רמז יו"ם ד"ן א"ש ורמז יו"ם השו"ה. ואם כן השם הוא שם הכינוי המנהיג את הגלגל פנים ואחור בכח השם המיוחד השוכן.
+והסוד א' מיוחד וזהו שם הגלגל אשר א֯ ד֯ נ֯ י֯ ש֯ מ֯ ו֯ והרמז "יהוה איש מלחמה יהוה שמו". רמז יו"ם ד"ן א"ש ורמז יו"ם השו"ה. ואם כן השם הוא שם הכינוי המנהיג את הגלגל פנים ואחור בכח השם המיוחד השוכן.
 
 > *CLUE for the palms with the Name: the 42 joined to the unique Name "in the form of six wings"; "its secret, כף זכות and כף חובה and the tongue of law deciding between them; therefore five against five". The ten fingers of the raised hands with the Name between, out of ספר יצירה.*
 
@@ -1216,7 +1221,7 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 א' אמ"ת ש' שקר מ' מכריע, וסוד מכריע הוא שם. גם זו קבלת אמת משותפת במעלה אם זו א' אותיות מ' מספרים ש' שמות, וזה בצורה זו אב"ג הן ג' אותיות בעלות ג' צורות משונות זו מזו ולהם ג' מספרים משונים זה מזה, והם אח"ד שני"ם שלש"ה, ולהם שלשה שמות אל"ף בי"ת גימ"ל. ואלה השלשה עניינים אי אפשר שום נמצא להמצא בלעדיהם מכל הבריות, ר"ל אין בריה בלא צורה ואין בריה בלא מספר ואין בריה בלא שם.
 
-### L102278–L102403
+### L102278–L102435
 
 - **46.** The fingers as the sefirot: "ולפי זה נחלקו ידי הכהן בשמונה אצבעות לד' חלקים בברכת כהנים", the thumbs alone; the fingers set as the letters of the Name.
 
@@ -1244,11 +1249,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ולפי זה נחלקו ידי ה**כהן בשמונה אצבעות** לד'
 
-> *The letters of the Name set on the fingers: the right thumb as א, the two equal fingers, the middle one (the tallest, third from the thumb) between, the little finger as ה; on the left the little finger ו and the thumb י, "and the Name is completed in them". The drawing and the table are in the scan (the list on the last page).*
+> *The letters of the Name set on the fingers: the right thumb as א, the two equal fingers, the middle one (the tallest, third from the thumb) between, the little finger as ה; on the left the little finger ו and the thumb י, "and the Name is completed in them". The drawing in Gross's edition: two hands, each a palm with its fingers in groups, the letters written in them.*
 
-<sub>L102364</sub> חלקים ב**ברכת כהנים**. והגודל הימני לבד והשמאלי לבד, והסוד בב"א בב"א, ועל כן "קר"ץ מצפון בא בא" (ירמיה מו כ). והנה הם עם אצבעות הרגלים שהם י' כולם כ', חבר אליהם ב' בריתות באמצע הרי כ"ב. כן חלק האותיות ושים גודל ימין בצורת א', והשנים השווים זה ימיני וזה שמאלי, ואצבע צרדה באמצע שהוא הגבוה והוא השלישי לגודל, והקטון בצורת ה'. וכן ליד שמאל יהיה הקטון ו', והגודל בצורת י', ויושלם בהם שם השם ויוזכר ויצויר בצורה זו: [ציור]
+<sub>L102364</sub> חלקים ב**ברכת כהנים**. והגודל הימני לבד והשמאלי לבד, והסוד בב"א בב"א, ועל כן "קר"ץ מצפון בא בא" (ירמיה מו כ). והנה הם עם אצבעות הרגלים שהם י' כולם כ', חבר אליהם ב' בריתות באמצע הרי כ"ב. כן חלק האותיות ושים גודל ימין בצורת א', והשנים השווים זה ימיני וזה שמאלי, ואצבע צרדה באמצע שהוא הגבוה והוא השלישי לגודל, והקטון בצורת ה'. וכן ליד שמאל יהיה הקטון ו', והגודל בצורת י', ויושלם בהם שם השם ויוזכר ויצויר בצורה זו,
 
-<sub>L102374</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
+![שתי ידי הכהן ואותיות השם על האצבעות](../../sources/abulafia/gross/figures/ner-elohim-hands.png)
 
 > *Fourteen joints in each hand (יד). The feet move, the hands act; the tongue's covenant leads to the world to come, the flesh's to this world. ספר יצירה's end: "He made a covenant with him, bound the 22 letters to his tongue".*
 
@@ -1263,6 +1268,10 @@ Every place in places.md, with the text before and after it. Typed works from he
 כן לחכמת האדם יש לה סוף מצד המקבל ואין לה סוף מצד המשפיעה. על כן ראוי להשתכל בכל הספירות בדמות החיות ברצוא ושוב, כי זה טבע הנפש שהיא אחת מהחיות. והספירות סופן י' והוא תחילת העשרות וכן כולן קשורות זו בזו, וצריך לחזור תמיד לייחוד שאדון יחיד ואין לו שני, ולפני אחד מה אתה סופר. ועל כן צוה לבלום הפה מרוב הדבור בם, ולהשים רסן שכלי להרהור, ומאזני מדע לתאות אהבת השם פן תפרד הנפש מהגוף ברוב חשק, ותבקש נשיקות פיהו של המשפיע החכמה והאהבה.
 
 ואם רץ לבך שוב למקום, וכאשר חייב מיעוט ההרהור ומיעוט מרוצת הלב, כך חייב לבלתי עזוב המרוצה לגמרי, שלכך נאמר רצוא ושוב, מרוצה לעיין ומרוצה לשוב ולנוח, ועוד לשוב ולרוץ אך במשקל בינוני, בסוד חציו ליי' וחציו לכם. ועל כן אמר "ועל דבר זה נכרת ברית" לקיים המרוצה והתשובה, והיא הברית הנזכרת ללשון ולמילה שהלב מכריע ביניהן.
+
+<sub>L102435</sub> הנה עוד חזר ומנה הספירות ואמר שאחת מהן היא הדבור המשותף בקול ורוח, וקראה "רוח אלהים חיים". וזכר שהיא שמו והיא רוח הקדש, והיא באמת צירו"ף האותיו"ת הכולל שבעי"ם לשונו"ת הנמצאים בדבור הפה, וזו היא רוח הקדש הוא זיו רוח הקדש. "שתים רוח מרוח" אלה הנזכרים מהם רוחניים ומהרוחניים יצאו הגופנים. ועל כן אמר חק"ק וחצ"ב שסודם שד"י. והנה האותיות החקוקות והחצובות ברוח, ורוח אחת מהן, כלומר כל אחת מהן רוח, ורוח הקדש הן כולן רוחניות.
+
+וכן המים והאש שאחר שהן ספירות תחילה הן רוחניות ומהן נבראו הגופניות. ועל כן הביא ראיה מן מלאכיו ומשרתיו ומן רוח ואש. ואע"פ ששם מלאך ושם משרת משותפים בשם רוח ובשם אש. ואחר שזכר הארבע החל מן החמש וזכר על החתימות המצורפות שבהן חתם ו"ו קצוות. וזאת לך ראיה ברורה כי שם המפורש סודו מצורף, ותחת צירוף השם וצירוף כל האותיות הנכללות בשם עומד כל העולם.
 
 ### L102671–L102885
 
@@ -1384,9 +1393,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 והנה שם זה התחלתו מן תכלית המספר, כלומר מן עשרה. וזה סוד גדול מכלל סודות עשר ספירות בלימה, להורות כי השם ית' כולל כל ספירה והוא אינו ספירה, אבל בו כל הספירות, כי לא ימצאו מבלעדיו, וכחו וקיומו והודו משפיעם. ואמנם היות ה' אחר י" הוא סוד גדול, כי י' נולד מה' והוא להורות כי י' ספירות הם ה"ה הרי י', ה' וה' עשר ספירות חמש וחמש כלומר חמש וחמש נעשים עשר. והורה תחילה על החבור הנמצא יחד, ואחר כך הורה על שורש מציאותם, ושפל מורכב יש לו מרכיב. והנה י' מורכב מן ה' וה' ועל כן הורה עליו בחבור תחילה, בסוד יו"ד.
 
-> *Why the Name is written as three yuds: the "seal of Solomon", a wheel's axles need a third side, the turning. A drawing follows (in the scan).*
+> *Why the Name is written as three yuds: the "seal of Solomon", a wheel's axles need a third side, the turning. A drawing follows: two wheels with the Name written around them.*
 
-ואמנם היות זה השם מכונה ביו"י ר"ל בשלש נקודות המורות על ג' עשרות ייי' אין זה כי אם לעניין גדול, והוא סוד החותם המצוייר למעלה הנקרא חותם שלמה, שהוא תהום השלם כאשר זכרתי בעניין המספר בעלת אב"ג שהם ג' ראשיות כל מספר. כי סרני הגלגל צריכין צד שלישי והוא צד הגלגל התנועה הסבובית בצורה זו: [ציור]
+ואמנם היות זה השם מכונה ביו"י ר"ל בשלש נקודות המורות על ג' עשרות ייי' אין זה כי אם לעניין גדול, והוא סוד החותם המצוייר למעלה הנקרא חותם שלמה, שהוא תהום השלם כאשר זכרתי בעניין המספר בעלת אב"ג שהם ג' ראשיות כל מספר. כי סרני הגלגל צריכין צד שלישי והוא צד הגלגל התנועה הסבובית בצורה זו:
+
+![שני גלגלים, ובהם השם](../../sources/abulafia/gross/figures/hamelamed-wheels.png)
 
 > *The three yuds are written two side by side and one above them. And they are ברכת כהנים: the three verses open with י (יברכך, יאר, ישא), each followed by the Name. Bless the past, light the present, raise the future; was, is, will be; yesterday, today, tomorrow.*
 
@@ -2031,11 +2042,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 וכן באו בו ב' שמות יחד, ה' ה' אלהי"ם וכו' וכן בא שלשה יהו"ה מלך יהו"ה מלך יהו"ה ימלוך. וכן "היכל יהוה היכל יהוה היכל יהוה" (ירמיה ז ד) וכן "אדני שמעה אדני סלחה אדני הקשיבה" (דניאל ט יט). וכן עוד "**יברכך** יהו"ה.. יאר יהו"ה.. ישא יהו"ה" (במדבר ו כד-כו), וכן באים ששה "תורת יהוה תמימה.. פקודי יהוה.. מצות יהוה..יראת יהוה.. משפטי יהוה.. עדות יהוה" (תהלים יט ח-י). אמנם יותר מזה לא בא בשום פנים. אך בצירוף הם שנים עשר שמות מצורפים מן האחד, וזהו סוד י"ג מדות. שהנה כולם מורות על המצאה והנהגה והשגחה ושמירה ותכלית וגמול. והמצאה סבת הנהגה, והנהגה סבת ההשגחה, וההשגחה סבת שמירה, ושמירה סבת המצאה. והנה הם הסבות על עצם אחד לא סבות נוספות עליו חלילה וחס, אלא סבה אחת משפעת י"ב סבות מעצם אחד. וזה סוד מלת אח"ד, כלומר א' מורה על יחוד השם וח"ד הם שנים עשר עניינים נשפעים מאחד הרי הכל אחד. והנה אמר הרב, כי מאחד אמנם ברא אחד ובהיות הגבולים שנים עשר מזה שזכרנו התחייב במציאותם כן. אמנם ח"ד הוא סוד לח"ד גלגלי עולם ח' לשמים וד' לארץ ואחד מנהיג את כולם הרי א' וזה מבואר. ובבא ג' הויות יחד, הוראה מופת תוריי ומקובל, שהשגחת הויתו ומציאות יתברך בעולם השלישי השפל שהם להורות על ג' הויות המציאות. ובאמת הוא שם בן י"ב אותיות הנקרא קדוש ומקודש. וכל הנאמר עליו בתלמוד ונרמז במורה הנבוכים בחלק א' פרק ס"א, וקריאתו שלש שמות הקדש כמו שהם בעצמם בלא צרוף והפוך ושנוי.
 
-<sub>L8833</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
+> *The chart: יהוה three times; over the second and the third the three yuds, one above two (the written substitute of the Name, ייי); over the first, הויה.*
 
-> *The three Names as the table gives them (the table above it is unreadable in the OCR).*
-
-<sub>L8836</sub> יהוה יהוה יהוה
+    ·   י   י
+    הויה   י י   י י
+    יהוה   יהוה   יהוה
 
 > *יהוה in the world of angels, of spheres, of the low world: three degrees of being; was, is, will be. "החכמה והמדע נתון לך" (II Chr 1:12).*
 
@@ -2159,13 +2170,17 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ועוד תדע שהן עשר אותיות השם הנכבד והנורא שהוא א'ב'ג'יית'ץ' נמנות תחילה נפרדות אחת אחת, ואחר כך נמנות מורכבות שתים שתים, ואחר כך נמנות מורכבות שלש שלש, ואחר כך נמנות כולן מחוברות יחד, והן תיבה אחת שם אחד. וזו דרך מהלך זה הסדר האלוהי המופלא המקובל השלם בשם.
 
-> *A table here and a drawing after it are unreadable in the OCR (the list on the last page).*
+> *The ten letters of the Name: אבגית"ץ counted one by one, then two by two, then three by three, then joined as one word.*
 
-<sub>L12463</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
+    א'   ב'   ג'   י'   ת'   ץ'
+    א'ב'   ג'י'   ת'ץ'
+    א'ב'ג'   י'ת'ץ'
 
 > *Four Names changing their forms in six letters, "the secret of יוד is הראש"; the river from Eden parting into four heads (Gen 2:10), each 26. The sefirot are counted one, two, three (not first, second): each emanated apart. A blemished man may not offer.*
 
-<sub>L12471</sub> [ציור] והמשיג ידיעת השם כאשר היא על האמת לפי הקבלה, ישיג כי זה הכלל הוא כלל מודיע שארבעה שמות אלה המתחלפים בצורותיהם מן ששה אותיות בסוד יו"ד הוא הרא"ש. וכתוב בסוד המרכבה, "כי המקום אשר יפנה הראש אחריו ילכו לא יסבו בלכתם" (יחזקאל י יא). והנה ארבעה פנים לאחד ומספר כולם כב"ד. שהנה יורה זה על עניין הנהר היוצא מעדן, שנאמר בו "ומשם יפרד והיה לארבעה ראשים" (בראשית ב י). וכל ראש מהם סודו ו"ך שהוא סוד השם. וכל ארבעה מהם חוזרים לשם אחד וסוד ו"ך שר"ו של עולם הכולל י' ספירו"ת. וסדר הספירות לפי דרך ספר יצירה אינו על דרך ימי התורה אחד שני וכו', אבל על דרך אחת שתים שלש ארבע וכן עד עשר. והיא הוראה על האצילות שכל אחת מהספירות נאצלת באצילות נבדלת לעצמה מזולתה בעשר. אך הבניין נשלם בעשר ספירות ודמיון מציאותם בדמיון רמ"ח איברי האדם שמהם נבנה בניין הגוף כולו, וכל אחד לעצמו מיוחד ובכולם נשלם בניין כל הגוף. ואם חסר אחד מהם בבעל חיים אינו ראוי לקרבן, ואם מאדם אינו ראוי להקריב קרבן כי הוא בעל מום.
+    א'ב'ג'י'ת'ץ'
+
+והמשיג ידיעת השם כאשר היא על האמת לפי הקבלה, ישיג כי זה הכלל הוא כלל מודיע שארבעה שמות אלה המתחלפים בצורותיהם מן ששה אותיות בסוד יו"ד הוא הרא"ש. וכתוב בסוד המרכבה, "כי המקום אשר יפנה הראש אחריו ילכו לא יסבו בלכתם" (יחזקאל י יא). והנה ארבעה פנים לאחד ומספר כולם כב"ד. שהנה יורה זה על עניין הנהר היוצא מעדן, שנאמר בו "ומשם יפרד והיה לארבעה ראשים" (בראשית ב י). וכל ראש מהם סודו ו"ך שהוא סוד השם. וכל ארבעה מהם חוזרים לשם אחד וסוד ו"ך שר"ו של עולם הכולל י' ספירו"ת. וסדר הספירות לפי דרך ספר יצירה אינו על דרך ימי התורה אחד שני וכו', אבל על דרך אחת שתים שלש ארבע וכן עד עשר. והיא הוראה על האצילות שכל אחת מהספירות נאצלת באצילות נבדלת לעצמה מזולתה בעשר. אך הבניין נשלם בעשר ספירות ודמיון מציאותם בדמיון רמ"ח איברי האדם שמהם נבנה בניין הגוף כולו, וכל אחד לעצמו מיוחד ובכולם נשלם בניין כל הגוף. ואם חסר אחד מהם בבעל חיים אינו ראוי לקרבן, ואם מאדם אינו ראוי להקריב קרבן כי הוא בעל מום.
 
 > *The place: "the kohen who offers is kohen, levi and Israel"; three ranks gathered in him as one, like the speaking, living and growing powers in man; the nations are as the mineral, and so make gods of silver and gold.*
 
@@ -2996,19 +3011,22 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>L38562</sub> ודי לנו בעדות הנמצאים המעידים על מציאות מציאותיהם. וידוע שכל מה שהתבאר אצלנו שהוא נמצא צריך שנחקור מציאותו. ואם הוא עלול נדע מיד שיש לו עלה והיא אשר המציאתהו, ואם הוא עלה נחקור, אם יש לו עלה אם לאו. ואם נמצא לו עלה נדע כי הוא עלול. וכך נעשה עם כל נמצא אשר נשיג מציאותו עד שנגיע אל נמצא אחד שהוא עלה מחויבת המציאות בבחינת עצמה ושהיא עלה לכל נמצא ואין לה עלה.
 
-וזהו מה שיורה עליו שם י"ה ושם יה"ו ושם אהי"ה ושם יהו"ה שהשם יתע' הוא עלה מחוייבת המציאות בבחינת עצמה ואין זולתו דומה לו. וכל זה נחקור בארבעת מיני שאלות שהם יש ומה ואיך ולמה על כל נמצא זולת השם ית, שאין לנו עליו רשות להפיל שלשת השאלות האחרונות רק הראשונה בלבד והיא מלת יש, שהיא שוה למלת נמצא ומורה על מציאות דבר והוא שוה למלת הויה. ועל כן נאמר "להנחיל אהבי יש" (משלי ח כא) והוא סוד שדי, יש ד', כלומר יש דל"ת כחות שהם מעידות על מה שלמעלה מהם ועל ממציאם והם עדים על דל"ת אותיות אהו"י שהן אותיות ההעלמה והן חמר לשם השם המפורש על ל אהי"ה עם יהו"ה א"ה פנים [...] אחור ה"א [ציור] והי"ה ויהי"ה רוח אופנים כך דרכו פנים ואחור מתגלגל ומתנועע על פי הש"ם אל שדי בסוד כסוי הדם כסוי גלוי הדיו בסם הסם בדיו הכסוי גלהו הגלוי כסהו דם חיה ועוף כסהו דם בהמות שמרהו דם האדם גלהו דם בחול טמנהו ובקדש לעולה העלהו. ולפי דרך זו דרך השם תדעהו ובדרך אמת בחנהו ותמצאהו.
+וזהו מה שיורה עליו שם י"ה ושם יה"ו ושם אהי"ה ושם יהו"ה שהשם יתע' הוא עלה מחוייבת המציאות בבחינת עצמה ואין זולתו דומה לו. וכל זה נחקור בארבעת מיני שאלות שהם יש ומה ואיך ולמה על כל נמצא זולת השם ית, שאין לנו עליו רשות להפיל שלשת השאלות האחרונות רק הראשונה בלבד והיא מלת יש, שהיא שוה למלת נמצא ומורה על מציאות דבר והוא שוה למלת הויה. ועל כן נאמר "להנחיל אהבי יש" (משלי ח כא) והוא סוד שדי, יש ד', כלומר יש דל"ת כחות שהם מעידות על מה שלמעלה מהם ועל ממציאם והם עדים על דל"ת אותיות אהו"י שהן אותיות ההעלמה והן חמר לשם השם המפורש על ל
+
+    אהי"ה עם יהו"ה א"ה פנים ו' אחור ה"א י"ה יה"ו יהו"ה הי"ה ו"ה ה"ו הו"ה והי"ה ויהי"ה
+
+<sub>L38592</sub> רוח אופנים כך דרכו פנים ואחור מתגלגל ומתנועע על פי הש"ם אל שדי בסוד כסוי הדם כסוי גלוי הדיו בסם הסם בדיו הכסוי גלהו הגלוי כסהו דם חיה ועוף כסהו דם בהמות שמרהו דם האדם גלהו דם בחול טמנהו ובקדש לעולה העלהו. ולפי דרך זו דרך השם תדעהו ובדרך אמת בחנהו ותמצאהו.
 
 > *אלהים is powers, צבאות "a sign in His host"; Metatron. All the Names show a Being necessary in Himself, without attributes; the thirteen attributes open with the Name, "ויעבור ה' על פניו ויקרא ה' ה'".*
 
 <sub>L38599</sub> והנה אלהי"ם עניינו כחות הם ואמנם צבאו"ת עניינו אות הוא בצבא שלו סימן יש לו שבו נבדל מכל נמצא והוא מורה עליו שהכל צבאותיו והוא מלך שופט ומושל על כולם. ועל כן נקרא בשמות כוללים כל הכחות והצבאות, ואומר אלהי האלהים כעניין אמרו אלהי הצבאות ונאמר צורי ונאמר אלהי צורי וכמוהו רבים. וסוד שניהם " עשר"ה והנה שר מילה שר פ"ה הו"ה ה' חמש"ה משי"ח ו"ה ושש"ה תור"ה. ועוד ה' הנה ה' חמש"ה חמש"ה חמש"י התור"ה. ועוד שהוא מטטרו"ן צור חי בציורו רחוק חוקר וקרוב ובוקר בקורו בארבע בחדש ביבש מסדיר סדרים סדרן מטרטון מנטטור שליח רגלי אדניו רגלי הגלגל מלאך הירח מגלה ומכסה טפיו המכריח ההויה מזכיר הלב כחמר לגבוה כלו חציו מיעוטו רובו. הנה כבר גיליתי לך קצת פרטים מסתרי השמות הנגלים המפורסמים בספרים וכללתי בם גם כן כללים גדולים וכולם מעידים על היות שם דבר מחויב המציאות בבחינת עצמו אשר אין לו סבה ואינו בעל תארים, הוראתם על תארי פעולותיו ועל מדות נשפעות מעצם אמתתו על ברואיו מהם להמציאם ומהם לשמור מציאותם ומהם להנהיגם מסודרים כפי הראוי להם. וזה כולו כפי מה שבא בסדר י"ג מדות שנאמר עליהם ברית כרותה לי"ג מדות שאינן חוזרות ריקם. ושם הורה בהם בראשם ענין השם המיוחד באומרו שם "ויעבור יהוה על פניו ויקרא יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת". כי שם העובר הוא שם הקורא והוא שם הנקרא, עם היות על פניו חוזר אל העובר שהוא בעל פנים המורים על אמתת מציאותו. וכבר יורה זה שהתאר אינו נוסף על עצמו של המתאר. כמו שרמז הרב המורה בסוד שם "אהיה אשר אהיה" שהתאר הוא המתואר בעצמו והוראתו היא כאילו אמר הנמצא כלומר המחויב המציאות. וכן בעניין אומרו בהשגה "וחנתי את אשר אחן ורחמתי את אשר ארחם". וכן הנה מלת אשר כאלו שם אהי"ה שמורה בעברי בלתי היותו שם על עניין הויה נצחית לעתיד אחר שאינה מחוברת אל זמן, וכל שכן בהקשר שם אהי"ה הראשון בשם אהי"ה השני עם מלת אשר. וזהו זה בעצמו וכל שכן כשבאר בו עוד שאלה השנים הם עניין אחד באמתת מציאות, והוא שאמר "אהיה שלחני אליכם". והיו שלשה שמות מורים על עניין אחד באמתת הבחינה. וכן במדות באו שלשתם בצורה אחת כי שלשתם יורו על דבר אחד.
 
-> *The place: three Names said as one, "and so in ברכת כהנים with the three Names, for this Name is the Name of 12 letters, hinted in אני והו הושיעה נא" (Sukkah 45a); then the Name "combined thus" (the drawing and tables, unreadable in the OCR).*
+> *The place: three Names said as one, "and so in ברכת כהנים with the three Names, for this Name is the Name of 12 letters, hinted in אני והו הושיעה נא" (Sukkah 45a); then the Name "combined thus": the twelve orders of its four letters, in two rows.*
 
-וכן ב**ברכת כהנים** בשלשת השמות שזה השם הוא שם בן שתים עשרה אותיות והוא נרמז בשם אני והו הושיעה נא. גם החכמה מגלה הגלם שסודו לחם ורמזו "ולא תשבית מלח ברית אלהיך מעל מנחתך על כל קרבנך תקריב מלח". סוד האב מגלה סוד הבא. אב הסובב הגלם הכולל החכמה והבינה. והנה השם כולו מצורף כזה: [ציור]
+וכן ב**ברכת כהנים** בשלשת השמות שזה השם הוא שם בן שתים עשרה אותיות והוא נרמז בשם אני והו הושיעה נא. גם החכמה מגלה הגלם שסודו לחם ורמזו "ולא תשבית מלח ברית אלהיך מעל מנחתך על כל קרבנך תקריב מלח". סוד האב מגלה סוד הבא. אב הסובב הגלם הכולל החכמה והבינה. והנה השם כולו מצורף כזה:
 
-<sub>L38659</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
-
-<sub>L38662</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
+    יהוה   יההו   יוהה   הוהי   הויה   ההיו
+    והיה   והוי   ויהה   היהו   היוה   ההוי
 
 > *How the Name of 12 is drawn: in threes, then reversed, then from the fifth Name forward, the seventh backward: "the Name of 12 letters, meaning words in a full combination".*
 
@@ -3286,7 +3304,7 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 והוא סוד יגרתי רוח הקדש המנהיג איש ואשה שהם היצור והצורה וציור היצור אשר צירו היוצר הנקרא יוצר היצור בעצמו. ובעל ספר יצירה גלה סודו מבואר באומרו "חקקן חצבן שקלן המירן צרפן ויצר בהן נפש כל יצור וכל העתיד לצור". וזה מבואר מידיעת מהות האותיות וענייני צירופם.
 
-### L41222–L41753
+### L41222–L41305
 
 - **20.** Closing parashat Shemot: the Name of 72 words from three verses holds the whole secret of ברכת כהנים, which is also threefold: 60 letters, 15 words, "והכל כהן"; כה כה כה תברכו.
 
@@ -3308,73 +3326,87 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 > *The place. The section ends with the combinations of the Name of 72 words from three verses, "which holds the secret of all ברכת כהנים, threefold too: its letters 60, its words 15 (יה), and all together כהן" (60 + 15 = 75 = כהן). "כה כה כה תברכו ... אמור להם": 25 three times, 75; with its three verses, 78 (3 × 26). The table of the 72 follows.*
 
-<sub>L41290</sub> הנה כבר השלמנו מה שעלה בדעתנו להזכירו בזאת הפרשה ואע"פ שרחקנו בה מן הדרך של הפרשה הראשונה מפני סבות רבות, מספיק מה שאמרנו בה לפי כוונתי. ואמנם נחתום אותה במה שהוא עיקרה והוא בצירופי השם הנכבד בן ע"ב תיבות ובן ג' פסוקים שהוא כולל סוד כל **ברכת כהנים** שגם היא משולשת ומספר אותיותיה ס' ותיבותיה י"ה והכל כה"ן. והיא כ"ה כ"ה **כ"ה תברכו** את בני ישראל **אמור להם**, והנה ע"ה ועם ג' פסוקים שבה הנה ע"ח. וזאת היא אמתת שלש אמות שהן שלש הויות וסודם שלש מאות הרי ח"ש מ"ל פת"א מאמ"ת דברי אלה. [טבלה: צירופי השם בן ע"ב, שתים עשרה תיבות בשורה, כפי שקרא אותה ה-OCR; לבדוק מול הסריקה]
+<sub>L41290</sub> הנה כבר השלמנו מה שעלה בדעתנו להזכירו בזאת הפרשה ואע"פ שרחקנו בה מן הדרך של הפרשה הראשונה מפני סבות רבות, מספיק מה שאמרנו בה לפי כוונתי. ואמנם נחתום אותה במה שהוא עיקרה והוא בצירופי השם הנכבד בן ע"ב תיבות ובן ג' פסוקים שהוא כולל סוד כל **ברכת כהנים** שגם היא משולשת ומספר אותיותיה ס' ותיבותיה י"ה והכל כה"ן. והיא כ"ה כ"ה **כ"ה תברכו** את בני ישראל **אמור להם**, והנה ע"ה ועם ג' פסוקים שבה הנה ע"ח. וזאת היא אמתת שלש אמות שהן שלש הויות וסודם שלש מאות הרי ח"ש מ"ל פת"א מאמ"ת דברי אלה.
 
-> *The table of the 72 Names in combination, row by row as the OCR read it (some groups garbled, to check against the scan).*
+> *Six tables, twelve rows of six. The first is the 72 Names in order: the even columns hold names 1-36 and the odd 37-72, three of each in a row. The second sets the same 72 in another order; the other four are further combinations.*
 
-<sub>L41305</sub> אני ייז וול עדי והו עממ מבה ייל ומב מחי איע יבמ
+    אני   והו   חעמ   ילי   רהע   סיט
+    ייז   עלמ   ההה   מהש   מיכ   ללה
+    וול   אכא   ילה   כהת   סאל   הזי
+    עדי   אלד   עשל   לאו   מיה   ההע
+    והו   יזל   דני   מבה   החש   הרי
+    עממ   הקמ   ננא   לאו   נית   כלי
+    מבה   לוו   פוי   פהל   נממ   נלכ
+    ייל   ייי   הרח   מלה   מצר   חהו
+    ומב   נתה   יהה   האא   ענו   ירת
+    מחי   שאה   דמב   ריי   מנק   אומ
+    איע   לכב   חבו   ושר   ראה   יחו
+    יבמ   להח   היי   כוק   מומ   מנד
 
-<sub>L41319</sub> והו סיט מהש אכא נתה ירת ריי לכב והו החש ננא מבה
+    והו   הזי   לאו   ילי   אלד   כלי
+    סיט   לאו   לוו   עלמ   ההע   פהל
+    מהש   יזל   נלכ   ללה   מבה   ייי
+    אכא   הרי   מלה   כהת   הקמ   חהו
+    נתה   יחו   ההה   האא   להח   מיכ
+    ירת   כוק   וול   שאה   מנד   ילה
+    ריי   אני   סאל   אומ   חעמ   ערי
+    לכב   רהע   עשל   ושר   ייז   מיה
+    והו   נממ   דמב   דני   ייל   מנק
+    החש   הרח   איע   עממ   מצר   חבו
+    ננא   ומב   ראה   נית   יהה   יבמ
+    מבה   ענו   היי   פוי   מחי   מומ
 
-<sub>L41333</sub> והו עלמ אכא אלד יזֶל הקמ לוו ייר נתה שאה לכב להח
+    האל   והז   יוו   כלל   ילי   אדי
+    וטל   ולי   אסו   מעל   העל   הפה
+    להז   ילכ   שמנ   ללב   ייה   מיה
+    המל   אכי   ראה   הכח   המת   וקה
+    הנח   תהי   הוה   כחי   האה   מלא
+    כתר   ווק   ולי   הנא   הלש   דימ
+    אני   אסי   רלי   אחר   עמי   עמו
+    כלב   עלע   שרה   השר   ימז   יוי
+    ומנ   הוב   דממ   דינ   מני   קלי
+    אחה   עהח   ריש   עצמ   מבר   וחמ
+    ארנ   מנב   ואה   תבי   ניה   מיה
+    נוב   עיה   מיה   ממח   יומ   פיו
 
-<sub>L41347</sub> הזי לאו יזל הרל יחו כוק אני רהע נממ חרת ומב ענו
+    מהמ   ילה   ומה   ירח   ליל   העק
+    בכה   אדמ   עלי   ומז   ההו   אבי
+    להב   ריח   נזק   מרמ   אפה   אלה
+    ימנ   תנו   עלה   יהו   דימ   שלו
+    הנה   ראש   יתי   הוא   מיש   ראל
+    לוי   היה   לבי   חוק   דמע   דנכ
+    אני   רוח   העמ   יחס   הלי   אלה
+    ימש   זככ   והו   להא   ירע   מעת
+    החנ   והח   יימ   לנו   מלפ   ניכ
+    המו   בכל   יומ   רצי   מיה   ליה
+    האל   והמ   עדנ   הנא   תכמ   אחי
+    באש   המע   לימ   סיו   יוט   ובי
 
-<sub>L41364</sub> לאו לוו נלכ מלה ההה וול סאל עשל דמב איע ראה היי
+    ווו   ניה   והו   ייי   השא   דלי
+    סבט   ירת   היש   עאמ   שאה   ליב
+    מבש   רלי   והר   ליה   אומ   יין
+    עלמ   נהא   נות   אנא   החי   פאי
+    כמת   מלה   נקמ   אנד   להח   ירל
+    להו   כעק   הבח   המע   מנד   מזר
+    יצל   אני   והב   מרה   חומ   יאה
+    היי   רהע   עלו   הממ   יחז   מזי
+    לוו   השה   דהב   כבי   מככ   מכק
+    ליו   וול   אלע   פנל   ייה   חהו
+    נמכ   סאל   רלה   יחי   ערי   יימ
+    מנה   עאל   הלי   חהו   מתה   מהמ
 
-<sub>L41381</sub> ילי מהש כהת לאו מבה לאו פהל מלה האא ריי ושר כוק
-
-<sub>L41395</sub> ילי עלמ ללה כהת האא שאה אומ ושר דני עממ נית פוי
-
-<sub>L41415</sub> רהע מיכ סאל מיה החש נית נממ מצר ענו מנק ראה מומ
-
-<sub>L41429</sub> אלד ההע מבה הקמ להח מנד חעמ ייז ייל מצר ילהה מחי
-
-<sub>L41443</sub> סיט ללה הזיו ההע הרל כלי גל5 חהו ירת אומ יחו מנד
-
-<sub>L41457</sub> פלו פהל ריר חהו מיכ יולה ערי מיה מנק חבו יבמ מומ
-
-<sub>L41471</sub> האל וטל לחז המל הנח כתר אני כלב ומנ אחה ארנ נוב
-
-<sub>L41485</sub> מהמ בכה לחב ימנ הנה לוי אני ימש החנ המו האל באש
-
-<sub>L41499</sub> והז ולי ילכ אכי תהי ווק אסי עלע הוב עהח מנב עיה
-
-<sub>L41513</sub> "לה אדמ ריח תנו ראש היה רוח זככ והח בכל והמ המע
-
-<sub>L41530</sub> יוו אסו שמנ ראה חוה ולי רלי שרה דממ ריש ואה מיה
-
-<sub>L41544</sub> ומה עלי נזק עלה יתי לבו העמ והו
-
-<sub>L41554</sub> יומ עדנ לימ
-
-<sub>L41562</sub> כלל מעל ללב הכח כחי הנא אחר השר דיב עצמ תבי ממח
-
-<sub>L41576</sub> ירח ומז מרמ יהו הוא חוק יחס להא לנו רצי הנא סיו
-
-<sub>L41596</sub> ההו אפה דימ מיש דמע חלי ירע מלפ מיה תכמ יוט
-
-<sub>L41609</sub> העק אבי אלה שלו ראל דנכ אלה מעת ניכ ליה אחי ובי
-
-<sub>L41623</sub> ווו סבט מבש עלמ כמת להו יצל היי לוו ליו נמכ מנה
-
-<sub>L41637</sub> היו ירד יעמ ווא ארר ואש עלצ ישמ יקנ האנ רימ היי
-
-<sub>L41651</sub> אומ ושם ללג טמח לאר פנח למא לית יוי מלו אחי מהו
-
-<sub>L41668</sub> והו היש והר נות נקמ הבח והב עלו דהב אלע רלה הלי
-
-<sub>L41682</sub> לינ "המ יעי לעה ללנ שאו נהה הימ הוה למב הכה תתמ
-
-<sub>L41702</sub> עאמ ליה אנא אנד המע מרה הממ כבי פנל יחי חהו
-
-<sub>L41715</sub> וזה כהד אבק ויע סחי מיע לרמ ללב מרמ אהע ההמ וחפ
-
-<sub>L41735</sub> המו לרל דלל למה היו האמ היר עסב יתי כאי כומ קני
-
-<sub>L41749</sub> דלו ליב
-
-<sub>L41753</sub> פאי ירל מזר יאה מזי
+    היו   אומ   לינ   וזה   המו   זיב
+    ירד   ושם   והמ   כהד   לרי   לשנ
+    יעמ   ללנ   יעי   אבק   דלל   יכי
+    ווא   טמח   לעה   ויע   למה   יעח
+    ארר   לאר   ללנ   סחי   היו   כהב
+    ואש   פנח   שאו   מיע   האמ   מנא
+    עלצ   למא   נהה   לרמ   היר   זדנ
+    ישמ   לית   הימ   ללב   עסב   בוי
+    יקנ   יוי   הוה   מרמ   יתי   הכה
+    האנ   מלו   למב   אהע   כאי   יחה
+    רימ   אחי   הכה   ההמ   כומ   חהח
+    היי   מהו   תתמ   וחפ   קני   ההו
 
 ### מפתח השמות · בשלח · L41868–L41967
 
@@ -3490,7 +3522,7 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>L43448</sub> מפני שכתוב לפני זה "וכלה אהרן ובניו לכסות את הקדש ואת כל כלי הקדש בנסע המחנה ואחר כן יבאו בני קהת לשאת ולא יגעו אל הקדש ומתו". ואם להם כך איך לא יהיה כן לזר הקרב. וזאת ראיה נכונה על שמירת קרבת ההשגה ברוחניות והוא שאם בקרבת הגופים שנתקדשו יקרה זה כל שכן שיקרה יותר רע מזה בקרבת הרוחניות, כי כשיהיה בלתי שמירה רבה, "והמשכילים יזהירו כזוהר הרקיע ומצדיקי הרבים ככוכבים לעולם ועד" (דניאל יב ג).
 
-> *The place (21), Naso. Sending the impure from the camp; the suspected wife tested by the kohen "with the power of the שם המפורש" (the Name erased in the water): the soul that keeps faith with the intellect conceives from it and is blessed. The Nazirite. "And beside them, ברכת כהנים with the unique Name": "no blessing without knowing the Name, and no knowing it without the ways of ספר יצירה". "This blessing is combined from three" — the table that follows is the chart of the blessing, unreadable in the OCR (first on the list on the last page).*
+> *The place (21), Naso. Sending the impure from the camp; the suspected wife tested by the kohen "with the power of the שם המפורש" (the Name erased in the water): the soul that keeps faith with the intellect conceives from it and is blessed. The Nazirite. "And beside them, ברכת כהנים with the unique Name": "no blessing without knowing the Name, and no knowing it without the ways of ספר יצירה". "This blessing is combined from three": the chart that follows sets its sixty letters in three rows of twenty, the verses running on from row to row.*
 
 <sub>L43464</sub> פרשת נשא הנה עוד פקד אל הלויים איש איש על עבודתו ועל משאו, ומפני שהמחנה כולו קדוש וטהור צוה לשלוח ממנו "כל צרוע וכל זב וכל טמא לנפש". ונתן טעם לשילוחם באמרו "ולא יטמאו את מחניהם אשר אני שוכן בתוכם". והכונה בכל להורות על רוב אזהרה על התקדשות וטהרה. ועוד מפני צורך מזון הלויים צוה לתת האשם וחמישתו לכהן שגם הוא כן לוי וכן התרומות הקדושות. ומפני היות הצורה המיוחדת לחומר מיוחד ראויה לו לבדו ולא לזולתו הגיד השם דרך הבחינה, אם זנתה אשה עם איש "ונעלם מעיני אישה ונסתרה והיא נטמאה ועד אין בה והיא לא נתפשה".
 
@@ -3498,7 +3530,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ואם תטה מן האמת ותשטה- ותמעול הדבר מתהפך בה. והרמז על זה אמרו "והעמיד את האשה לפני יהוה ועשה לה הכהן את כל התורה הזאת". ואחר השוטה הורה עוד על פרשיות חוקה בעניין הנזיר והפרשו מן היין ומכל ענייניו והודיענו קרבנו והורה דרכו ואיך ישתה הנזיר יין אחר עשותו מה שצוה עליו לעשותו ואמר "זאת תורת הנזיר" וגו'. וסמך לפרשיות **ברכת כהנים** בשם המיוחד וזכר ענין הברכה ומהותה ואמר "דבר אל אהרן ואל בניו לאמר **כה תברכו** את בני ישראל **אמור להם**".
 
-ואין צורך פה להשיב עניין צירוף האותיות בברכה שכבר הודעתיך שאי אפשר לברך לבלתי ידיעת השם ואי אפשר לדעתה כי אם אחר ידיעת דרכי ספר יצירה ונסתריו. וזאת הברכה היא מצרפת משלוש, [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
+ואין צורך פה להשיב עניין צירוף האותיות בברכה שכבר הודעתיך שאי אפשר לברך לבלתי ידיעת השם ואי אפשר לדעתה כי אם אחר ידיעת דרכי ספר יצירה ונסתריו. וזאת הברכה היא מצרפת משלוש,
+
+    י   ב   ר   כ   כ   י   ה   ו   ה   ו   י   ש   מ   ר   כ   י   א   ר   י   ה
+    ו   ה   פ   נ   י   ו   א   ל   י   כ   ו   י   ח   נ   כ   י   ש   א   י   ה
+    ו   ה   פ   נ   י   ו   א   ל   י   כ   ו   י   ש   מ   ל   כ   ש   ל   ו   מ
 
 > *Its counts: 60 letters (נ"י) and 3 verses, together נביא (63); 15 words (י"ה); with the Name of 12, היה הוה ויהיה. The sum of its letters is 2,718 (the editor's figure, which checks). "ושמו את שמי": את שמי = 751 = השמות; the verse = 2,136, 28 letters, 8 words. Blessing and curse are seals of the שם המפורש: Gerizim and Ebal, six tribes and six.*
 
@@ -4536,7 +4572,7 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 באמרו בשבועה, ידי נשאתי דומה ואשבע בשמי הגדול לבלתי הושיעכם עד תחקרון מחקרי שמי והנה משיח שמי מדבר אליכם. והנה פיהו כפי וזה הפסוק מבואר לפי הנסתר ואינו צריך ביאור אחר לפי דעת כל משכיל שיש בידו שום רמז בשום דרך מדרכי הקבלה האלוהית.
 
-### מצרף השכל · ספר החיים · L65174–L65478
+### מצרף השכל · ספר החיים · L65174–L65492
 
 - **31.** Raziel is called ברכיהו בן שלויאל, having received blessing and peace, "בעניין ראש ברכת כהנים וסופה".
 - **32.** "ולזה כתב תחילה ברכת כהנים": the blessing written first, then the ways of His Name.
@@ -4561,15 +4597,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 לפיכך אני רוצה לדבר בו בסופו בסוד הנבואה בע"ה. וזה הספר לא אדבר בו כי אם בקצת מקומות ולא אעיין בשום סדר בו רק בדילוגים, כי אין פירושי זה כדמות שאר הפירושים ולא בצלמם. כי לא כצורינו צורם ואין מקורנו זר ממקורם אבל דברנו בדמם ובבשרם ודברם בגידם ובעורם וימנע מרשעים אורם. והמבקשים עלינו בחדרם ודברינו יחשבו לסתרם הלא צורם מכרם וי" הסגירם. ועל כן צריך לך לעיין על אמיתת הנפשות מכל השמות עד שתדע כלל הספירות לכל המחשבות הנחשבות במיוחד. ועליו תבנה כל מחשבותיך ובו תדבק ובשמו תשבע.
 
-> *The place (31): "Raziel is called ברכיהו בן שלויאל in this book, for he received blessing from the Name, and peace (שלום, שלוה): the head of ברכת כהנים and its end". Blessing is flow, the opposite of curse; peace good, the opposite of evil. A garbled drawing follows (on the list).*
+> *The place (31): "Raziel is called ברכיהו בן שלויאל in this book, for he received blessing from the Name, and peace (שלום, שלוה): the head of ברכת כהנים and its end". Blessing is flow, the opposite of curse; peace good, the opposite of evil. A diagram follows: the four elements, כה four times, "ספר הישר לרזיאל", and כ"ח with each element.*
 
-<sub>L65245</sub> וצריך שתדע כי רזיאל נקרא ברכיהו בן שלויאל בזה הספר בשמו הראשון והוא מפני שנודע שקבל ברכה מהשם ושלום ושלוה בעניין ראש **ברכת כהנים** וסופה. וכל ברכה שפע והיא הפך הקללה וכל שלום טוב והוא הפך רע. והנה טוב זכר, ברכה היתה נקבה ושבה זכר. חיים טוב וברכה יחד וברכה עץ החיים וטוב החי חיה ואין חיים וברכה וטוב, כי אם ברכת ה' וחכמתו והשגחתו. ואם האדם מתברך באלהי אמן, אשרהו ואשרי חלקו בזה ובבא.
+<sub>L65245</sub> וצריך שתדע כי רזיאל נקרא ברכיהו בן שלויאל בזה הספר בשמו הראשון והוא מפני שנודע שקבל ברכה מהשם ושלום ושלוה בעניין ראש **ברכת כהנים** וסופה. וכל ברכה שפע והיא הפך הקללה וכל שלום טוב והוא הפך רע. והנה טוב זכר, ברכה היתה נקבה ושבה זכר. חיים טוב וברכה יחד וברכה עץ החיים וטוב החי חיה ואין חיים וברכה וטוב, כי אם ברכת ה' וחכמתו והשגחתו. ואם האדם מתברך באלהי אמן, אשרהו ואשרי חלקו בזה ובבא. ודע שזה הספר קראו רזיאל ספר הישר שסודו שם שירה ישרה תפלה על שם מעשה שקראו שם התנין וסודו מציר שני הפכים בשם מדת הדין בשם הנפש החכמה וכולל,
 
-ודע שזה הספר קראו רזיאל ספר הישר שסודו שם שירה ישרה תפלה על שם מעשה שקראו שם התנין וסודו מציר שני הפכים בשם מדת הדין בשם הנפש החכמה וכולל, [ציור, כפי שקרא אותו ה-OCR:] א"ש רו"ה מי"ם עפ"ר כה פףי"י פה פה יהיה וה יה והוה ספר הישר לרזיאל בת איש כ"ח "חי כ"ח הלמ כייה עפ"ר גל כל כה יהיה וכה כה היה וכה הוה וסוד עיר דיבונה בתחילה היתה עינה דבורי.
+![אש רוח מים עפר, כה כה כה כה, ספר הישר לרזיאל](../../sources/abulafia/gross/figures/matzref-hasechel-elements.png)
 
-ובהעדר רזיאל ממנה נתהפך זיוה ופנה הדרה ופנה הודה כי בראש היה הדרה בעיונה ונמתקו אלה דברי העיון. ועל כן היתה לכבוד ולתפארת על פני כל הארץ, ושריה היו אנשי חסד. ועתה נהפך להם חסד לחסר. והנה נוס"ף זה על זה עולמים למענו ונעלם בהפרדו והפסידו שני עולמים אשר היו מלכי עכו. ועל זה נרמז "יש מפזר ונוסף עוד וחשך מישר אך למחסור" (משלי יא כד) דחסד חסר. וסודם מפרש זיו נוסף דעו וכח שם ישר כחו לא חסר, והנו יוד מלא וחסר, וכח השם דיו, חסר מלאכו, ומלא כחסר, וחסר כמלא, מלאך חסרו, חסרך מלאו.
+<sub>L65280</sub> וסוד עיר דיבונה בתחילה היתה עינה דבורי. ובהעדר רזיאל ממנה נתהפך זיוה ופנה הדרה ופנה הודה כי בראש היה הדרה בעיונה ונמתקו אלה דברי העיון. ועל כן היתה לכבוד ולתפארת על פני כל הארץ, ושריה היו אנשי חסד. ועתה נהפך להם חסד לחסר. והנה נוס"ף זה על זה עולמים למענו ונעלם בהפרדו והפסידו שני עולמים אשר היו מלכי עכו. ועל זה נרמז "יש מפזר ונוסף עוד וחשך מישר אך למחסור" (משלי יא כד) דחסד חסר.
 
-ודע כי כמו שמלת חסד נאמרת על הפלגת הטוב באמרו "בחסד עולם רחמתיך" (ישעיה נד' ח), ונאמרת על הפלגת הרע באמרו חסד עשו דמיהם בם. כן מלת חסר נאמרת על חסרון ועל יתרון אבל במעט הפוך. כי חסר יורה על חסרון, אך סרח יורה על יתרון. שנאמר "וסרח העדף" (שמות כו יב). וחשך מישר חסר ו"ו כזב ספר הישר.
+וסודם מפרש זיו נוסף דעו וכח שם ישר כחו לא חסר, והנו יוד מלא וחסר, וכח השם דיו, חסר מלאכו, ומלא כחסר, וחסר כמלא, מלאך חסרו, חסרך מלאו. ודע כי כמו שמלת חסד נאמרת על הפלגת הטוב באמרו "בחסד עולם רחמתיך" (ישעיה נד' ח), ונאמרת על הפלגת הרע באמרו חסד עשו דמיהם בם. כן מלת חסר נאמרת על חסרון ועל יתרון אבל במעט הפוך. כי חסר יורה על חסרון, אך סרח יורה על יתרון. שנאמר "וסרח העדף" (שמות כו יב). וחשך מישר חסר ו"ו כזב ספר הישר.
 
 > *The people of "Dibon" (Abulafia's code-name for a city) lost the divine help: the attribute reversed; the tree of knowledge.*
 
@@ -4603,25 +4639,37 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>L65406</sub> "ולכל היד החזקה ולכל המורא הגדול אשר עשה משה לעיני כל ישראל" (סוף התורה).
 
-> *28 and 47 letters (= 28 + 19); 7 words and 12: seven planets and twelve signs; a drawing of the letters in two directions (see the list); "אחור וקדם צרתני ותשת עלי כפכה" (Ps 139:5).*
+> *28 and 47 letters (= 28 + 19); 7 words and 12: seven planets and twelve signs; a drawing of the letters in two directions (drawn below); "אחור וקדם צרתני ותשת עלי כפכה" (Ps 139:5).*
 
 <sub>L65410</sub> אותיות בראשית הם כ"ח, אבל אותיות ולכל הם מ"ז שהם כ"ח י"ט וסודם אהי"ה יהו"ה, יה הוא היה, והוא יהיה, מ"מ ז"ז מזל טוב לטב ולטוב הגופ. עמוסי בטן, נסע ומביט, סם עין טוב, מעין מביטיו, מביט מעיניו, מביט עיונים, ודעם.
 
 <sub>L65416</sub> והנה כל האותיות של ראש התורה וסופה בשני הפסוקים הם כ"ח מ"ז. והנה כהן גדול זכה והוא: לב. גדול בחכמה ובבינה לאדם למה להם לילה נוטי יהודים ולגאלה הכח בם והנבואה כח בהם. ואין צורך לפרש לך כי זה סוד העבור שידוע ומפורסם הוא לכל עניין דרכו, רק סתריו הם נעלמים מאד מאד. והנה ז' תיבות לראשון וי"ב לאחרון, ז' כוכבים הם וי"ב מזלות שמתנהגים על פי התורה. ויש לנו עדים נאמנים על זה מועילים יותר מכל חכמה זרה דמיונית. ואני ארמוז מהם קצת כדי שתבין זה. מנה חצי אותיות הפסוק הראשון ותמצא הנשאר ז' מימינים כפולים וכן חציים הנשאר ז' מהם משמאילים, וזו צורת כתיבתם:
 
-<sub>L65434</sub> [ציור, כפי שקרא אותו ה-OCR:] צראהתאו מימשהת א בראשיתב ראהאלהים וזה סוד מהלכם [ציור, כפי שקרא אותו ה-OCR:] שלשה אבות אמיר מא צבאם תראה יראה של מעלה הולך ישר ושל מטה הולך הפוך בסדר, אך התיבות ישרות. וזהו "אחור וקדם צרתני ותשת עלי כפכה" (תהלים קלט ה) מנה כ"ח פעמים י"ט תמצא תקל"ב.
+![צראהתאו מימשהתא, בראשיתב ראאלהים](../../sources/abulafia/gross/figures/matzref-hasechel-halves.png)
+
+<sub>L65438</sub> וזה סוד מהלכם
+
+    שלשה   אבות   אמיר
+    מא   ·   ·
+    צבאם   תראה   יראה
+    תי   ·   ·
+
+<sub>L65458</sub> של מעלה הולך ישר ושל מטה הולך הפוך בסדר, אך התיבות ישרות. וזהו "אחור וקדם צרתני ותשת עלי כפכה" (תהלים קלט ה) מנה כ"ח פעמים י"ט תמצא תקל"ב.
 
 > *Whoever knows the secret of this poem inherits the honour of two kings.*
 
 <sub>L65463</sub> ואם תרצה תקבל רכושו ושכרו דמפתח הוא לבשר, לבשר העין והלשון. ודע כי היודע סוד שירי זה הוא יירש כבוד שני מלכים ודעם שסודם מלכי תבל.
 
-<sub>L65468</sub> [ציור: ה-OCR אינו קריא; לתעתק מן הסריקה]
+![וזהו כח שם יהו"ה עליון](../../sources/abulafia/gross/figures/matzref-hasechel-elyon.png)
 
 > *The book ends with four words headed by יהוה; then prophecy in brief: wisdom raises a man in this world and the next; its grasp has a beginning and no end.*
 
-<sub>L65478</sub> ועל זה הסוד חתם רזיאל ספרו בארבע תיבות ובראשם יהו"ה ובסופם תחלת, וסודו [ציור, כפי שקרא אותו ה-OCR:] "דיעת ה'משיח ו"חכמת הג'ואל תחלת הויה אגו חכם שמי עדי ואחר שהודעתיך כוונת ספר הישר בכלל והשלמתיו שבח לאל אדבר לך פה מעט בסוד הנבואה בקצור גדול וברמזים, מפני שכוונתי עוד להשלים זה העניין בחותם ההפטרה, ושים לבך להבין דברי. דע כי החכמים הקדמונים שעברו היו תמיד רודפים זה אחר זה למצוא דבר חכמה זה מזה מפני שני דברים.
+<sub>L65478</sub> ועל זה הסוד חתם רזיאל ספרו בארבע תיבות ובראשם יהו"ה ובסופם תחלת, וסודו
 
-האחד מפני שנתאמת אצלם פחיתות העולם הזה ומעלת העולם הבא. והשני מפני שידעו שהדבר המעלה את האדם בזה ובבא היא החכמה. ויש מהם משיגים מעט, ויש מהם משיגים בינוני, ויש מהם משיגים הרבה. וההשגה לפי מה שאנו רואים יש לה אצלנו התחלה אבל אין לה תכלית, והכל מודים בזה. ואם כן יש להשגה קצה אחד לבד, וממנו מתחיל כל משכיל ומתעלה בכל יום.
+    י'דיעת ה'משיח ו'חכמת הג'ואל
+    תחלת הויה אגו חכם שמי עדי
+
+<sub>L65492</sub> ואחר שהודעתיך כוונת ספר הישר בכלל והשלמתיו שבח לאל אדבר לך פה מעט בסוד הנבואה בקצור גדול וברמזים, מפני שכוונתי עוד להשלים זה העניין בחותם ההפטרה, ושים לבך להבין דברי. דע כי החכמים הקדמונים שעברו היו תמיד רודפים זה אחר זה למצוא דבר חכמה זה מזה מפני שני דברים. האחד מפני שנתאמת אצלם פחיתות העולם הזה ומעלת העולם הבא. והשני מפני שידעו שהדבר המעלה את האדם בזה ובבא היא החכמה. ויש מהם משיגים מעט, ויש מהם משיגים בינוני, ויש מהם משיגים הרבה. וההשגה לפי מה שאנו רואים יש לה אצלנו התחלה אבל אין לה תכלית, והכל מודים בזה. ואם כן יש להשגה קצה אחד לבד, וממנו מתחיל כל משכיל ומתעלה בכל יום.
 
 ### מצרף השכל · ספר ההפטרה · L65924–L66003
 
@@ -5402,7 +5450,7 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 > *The shofar's three sounds drawn as lines: one long, three broken, one long.*
 
-והנה תדע כי בראש השנה אנו תוקעין בשופר בשלשת מיני תקיעה. והם תקיעה בצורה זו שהיא ארוכה כקו ישר ---- והיא מנקודה לנקודה. ועוד שלשה שברים בצורה זו שהם בשלשה קוים ארוכים בשיווי וישרים והם יותר קצרים מן התקיעה וזו היא צורתם - - - . ועוד תקיעה כזו ----- והנה זאת הצורה האחרונה היא שווה לראשונה. ועוד הודיעך כי יש צורת תקיעה כזאת ----- וצורת שלשה שברים כזו - - - וצורת תרועה [ציור]. ועוד תקיעה כראשונה ----- ועוד אודיעך כי יש צורת תקיעה כזו ----- וצורת תרועה כזאת [ציור]. ועוד תקיעה כמו הראשונה כזו -----. והנה עלה מספר כולם ן' תקיעות וב' מיני תקיעה דבקים שווים זה קרוב לזה שנקראו ו' שברים. וב' מיני תקיעה דבקים יותר מכולם וממהרים התנועה יותר מכולם ונקראו ב' תרועות, וסימן הכל תש"ת תשר"ת תר"ת. ואל תחוש מסדרם ואל תחוש גם כן ממספר רוב התקיעות כי הם כולם נמשכות אחר כוונה אחת והיא זו.
+והנה תדע כי בראש השנה אנו תוקעין בשופר בשלשת מיני תקיעה. והם תקיעה בצורה זו שהיא ארוכה כקו ישר ---- והיא מנקודה לנקודה. ועוד שלשה שברים בצורה זו שהם בשלשה קוים ארוכים בשיווי וישרים והם יותר קצרים מן התקיעה וזו היא צורתם - - - . ועוד תקיעה כזו ----- והנה זאת הצורה האחרונה היא שווה לראשונה. ועוד הודיעך כי יש צורת תקיעה כזאת ----- וצורת שלשה שברים כזו - - - וצורת תרועה ∿∿∿∿. ועוד תקיעה כראשונה ----- ועוד אודיעך כי יש צורת תקיעה כזו ----- וצורת תרועה כזאת ∿∿∿∿ ועוד תקיעה כמו הראשונה כזו -----. והנה עלה מספר כולם ן' תקיעות וב' מיני תקיעה דבקים שווים זה קרוב לזה שנקראו ו' שברים. וב' מיני תקיעה דבקים יותר מכולם וממהרים התנועה יותר מכולם ונקראו ב' תרועות, וסימן הכל תש"ת תשר"ת תר"ת. ואל תחוש מסדרם ואל תחוש גם כן ממספר רוב התקיעות כי הם כולם נמשכות אחר כוונה אחת והיא זו.
 
 ### סתרי תורה · חלק א' אורח חיים · L91221–L91328
 
@@ -5699,33 +5747,4 @@ Every place in places.md, with the text before and after it. Typed works from he
 וסודו אחרת מכל הלשונות כי הלשונות כולם נכללות תחת הלשון שבכולם והוא לשון הקודש הבנוי בכ"ב אותיות ובחמש הברות שאזכור לפנים בעז"ה, כי אין דבור ולא כתוב זולתו ולא שינוי האותיות שהם קדוש שהוא לשון הקודש, קו"ף דל"ת וי"ו שי"ן. והוא "תי" בלשון יון תי"ו יו"ז, והוא שנטו או שנתו בלשון לעז הוא שי"ן נו"ן תי"ו וי"ו או טי"ת וי"ו. וכן אם תזכירו בע' לשונות אין אותיותיו כי אם לשון הקודש והכל עניין אחז, אלא שזה הלשון שמוכן בו לזה היודע ואינו מוכן לזה שאינו יודעו שם, לכך לזה העניין המופלג כי יש בו סוד גדול מאד.
 
 והוא נודע מפסוק, "ויהי כל הארץ שפה אחת ודברים אחדים" (בראשית יא' א'). ואח"כ בכלל, כלל אף שפת כל הארץ. וגם נודע מפסוק הנאמר על ימות המשיח, "כי אז אהפך אל עמים שפה ברורה לקרא כלם בשם יהוה לעבדו שכם אחד" (צפניה ג' ט'). וידוע לכל ששבעים לשונות נכללים בלשון הקודש כאשר אמרנו. ‏
-
-## Charts to transcribe from the scans
-
-- שומר מצוה `L6040` [ציור]
-- נר אלהים `L100376` [ציור: ה-OCR אינו קריא (יודים בשורות של שלשה); לתעתק מן הסריקה]
-- נר אלהים `L100594` [ציור]
-- נר אלהים `L100604` [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
-- נר אלהים `L100739` [ציור]
-- נר אלהים `L100794` [ציור]
-- נר אלהים `L100807` [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
-- נר אלהים `L100810` [ציור]
-- נר אלהים `L101862` [ציור, כפי שקרא אותו ה-OCR:]
-- נר אלהים `L102364` [ציור]
-- נר אלהים `L102374` [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
-- ספר המלמד `L32196` [ציור]
-- חיי הנפש `L8833` [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
-- מצרף לכסף וכור לזהב `L12463` [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
-- מצרף לכסף וכור לזהב `L12471` [ציור]
-- מפתח השמות `L38562` [ציור]
-- מפתח השמות `L38599` [ציור]
-- מפתח השמות `L38659` [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
-- מפתח השמות `L38662` [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
-- מפתח השמות `L41290` [טבלה: צירופי השם בן ע"ב, שתים עשרה תיבות בשורה, כפי שקרא אותה ה-OCR; לבדוק מול הסריקה]
-- מפתח הספירות `L43464` [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
-- מצרף השכל `L65245` [ציור, כפי שקרא אותו ה-OCR:]
-- מצרף השכל `L65434` [ציור, כפי שקרא אותו ה-OCR:]
-- מצרף השכל `L65468` [ציור: ה-OCR אינו קריא; לתעתק מן הסריקה]
-- מצרף השכל `L65478` [ציור, כפי שקרא אותו ה-OCR:]
-- סתרי תורה `L91137` [ציור]
 

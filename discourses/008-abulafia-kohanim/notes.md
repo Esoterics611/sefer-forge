@@ -79,10 +79,21 @@ hands (נשיאה, כפיו, כפים), or a blessing within a few words of the 
 מצד אשתי". Hebrew Wikisource, Sefaria and the other archive.org editions were checked for works
 not in hand: none (`sources/abulafia/README.md`).
 
+## The charts (2026-12-02)
+Ronnie gave the go-ahead to fetch the scan from archive.org. The 22 pages that hold a chart the OCR
+could not read were found by matching the OCR text into archive.org's own page index, fetched
+(`sources/scans/gross/`, local only) and read close up. They now print in the pack as they stand
+in Gross's edition: the kohen's two hands with the letters of the Name in the fingers (נר אלהים, the
+drawing beside "ויצויר בצורה זו"); א, ב, ג with each letter of the Name under the five vowels; the
+letters in two rows (ב to כ, ת back to מ, א and ל apart); the points of אב"ג; the sixty letters of
+the blessing in three rows of twenty (מפתח הספירות, "מצרפת משלוש"); the twelve orders of יהוה; the
+three yuds over the Name (חיי הנפש); אבגית"ץ one by one up to one word (מצרף לכסף); the wheels of
+ספר המלמד; the triangles of שומר מצוה; the diagrams of מצרף השכל; the teruah; and the six tables of
+72 in מפתח השמות, the first the 72 Names in order. How they are set: `sources/abulafia/README.md`.
+
 ## Open
 - A few context paragraphs (mostly short headings and verses) still have no note of their own;
   long ones are broken at sentence ends.
-- The charts to transcribe from the scans (the pack's last page).
 - Authorship of נר אלהים (Gross prints it as Abulafia's; it is often counted a work of his
   school) and of ספר הצירוף, to check before either is quoted as his.
 - The OCR passages need proofing against the scan or the printed volumes before anything prints.

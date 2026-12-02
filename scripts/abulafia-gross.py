@@ -157,7 +157,7 @@ def norm(s: str) -> str:
 # exactly once in that paragraph (its lines joined by spaces). new "" deletes; the entry
 # [ALL, ""] drops the whole paragraph (OCR noise), [ALL, "text"] replaces it (a table read again).
 CORRECTIONS = OUT / "corrections.yaml"
-SENTENCE_END = re.compile(r"[.:!?\"”״'\]]\s*$")
+SENTENCE_END = re.compile(r"[.:!?\"”״'\]⟧]\s*$")
 
 
 def is_table_row(t: str) -> bool:

@@ -227,7 +227,10 @@ def auto_cuts(text: str) -> list[int]:
     if len(text.split()) <= AUTO_LONG:
         return []
     cuts, words, last = [], 0, 0
+    charts = [(m.start(), m.end()) for m in re.finditer(r"⟦.*?⟧", text, re.S)]
     for m in SENT_CUT.finditer(text):
+        if any(a < m.end() < b for a, b in charts):     # never inside a chart
+            continue
         words = len(text[last:m.end()].split())
         rest = len(text[m.end():].split())
         if words >= AUTO_PIECE and rest >= AUTO_TAIL:
@@ -259,6 +262,19 @@ def pieces(text: str, items: list[dict], where: str, problems: list[str]) -> lis
 
 # --- rendering ----------------------------------------------------------------------------------
 
+TRIANGLE = ('<svg class="sym tri" viewBox="0 0 10 9" aria-label="△"><path d="M5 .6 9.4 8.4H.6Z" fill="none" '
+            'stroke="currentColor" stroke-width=".7"/></svg>')
+WAVE = ('<svg class="sym wave" viewBox="0 0 40 10" aria-label="∿"><path d="M1 5q4.5-5 9 0t9 0 9 0 9 0" fill="none" '
+        'stroke="currentColor" stroke-width="1.3"/></svg>')
+
+
+def symbols(h: str) -> str:
+    """Signs the house fonts lack, drawn: the triangle, the wave of a teruah, a letter with a small
+    circle above it (U+05AF)."""
+    h = re.sub("∿+", WAVE, h).replace("△", TRIANGLE)
+    return re.sub("(.)\u05af", r'<span class="rg">\1</span>', h)
+
+
 def marked(text: str, pats: list[re.Pattern]) -> str:
     """HTML of a paragraph, the searched words in <mark>."""
     n, idx = P.normalize(text)
@@ -275,11 +291,79 @@ def marked(text: str, pats: list[re.Pattern]) -> str:
         out += [html.escape(text[last:oa]), "<mark>", html.escape(text[oa:ob]), "</mark>"]
         last = ob
     out.append(html.escape(text[last:]))
-    return "".join(out)
+    return symbols("".join(out))
 
 
 def gist(p: dict) -> str:
     return re.sub(r"\s+", " ", p["gist"]).strip()
+
+
+# --- charts: transcribed from the page images, set in the text by corrections.yaml ---------------
+# ⟦טבלה: c | c | c / c | c | c⟧  a grid (rows by " / ", cells by "|"; short rows padded)
+# ⟦שורות: c | c / c | c | c⟧     each row's cells spread across the line (one cell: centred)
+# ⟦ציור: <name> | caption⟧      a drawing, sources/abulafia/gross/figures/<name>.png
+
+CHART = re.compile(r"⟦(טבלה|שורות|ציור): (.*?)⟧", re.S)
+FIGURES = ROOT / "sources" / "abulafia" / "gross" / "figures"
+
+
+def chart_rows(body: str) -> list[list[str]]:
+    return [[c.strip() for c in r.split("|")] for r in re.split(r"\s+/\s+", body.strip())]
+
+
+def chart_html(kind: str, body: str, problems: list[str], where: str) -> str:
+    if kind == "ציור":
+        name, _, cap = body.partition("|")
+        f = FIGURES / f"{name.strip()}.png"
+        if not f.exists():
+            problems.append(f"{where}: no figure {f.relative_to(ROOT)}")
+        rel = Path("../../..") / f.relative_to(ROOT)
+        return f'<figure class="chart"><img src="{rel}" alt="{html.escape(cap.strip())}"></figure>'
+    rows = chart_rows(body)
+    wide = " wide" if max(map(len, rows)) > 10 else ""
+    if kind == "טבלה":
+        n = max(map(len, rows))
+        trs = "".join("<tr>" + "".join(f"<td>{html.escape(c)}</td>" for c in r + [""] * (n - len(r))) + "</tr>"
+                      for r in rows)
+        return f'<table class="chart{wide}">{trs}</table>'
+    return (f'<div class="chart rows{wide}">' + "".join(
+        '<div class="cr">' + "".join(f"<span>{html.escape(c)}</span>" for c in r) + "</div>" for r in rows)
+        + "</div>")
+
+
+def chart_md(kind: str, body: str) -> str:
+    if kind == "ציור":
+        name, _, cap = body.partition("|")
+        return f"![{cap.strip()}](../../sources/abulafia/gross/figures/{name.strip()}.png)"
+    return "\n".join("    " + "   ".join(c or "·" for c in r) for r in chart_rows(body))
+
+
+def piece_html(piece: str, pats: list, lead: str, cont: bool, problems: list[str], where: str) -> tuple[list[str], list[str]]:
+    """A piece of a paragraph as HTML and markdown: its text, and any chart in it set apart."""
+    h: list[str] = []
+    md: list[str] = []
+    pos = 0
+    parts = []
+    for m in CHART.finditer(piece):
+        parts += [("t", piece[pos:m.start()]), ("c", m)]
+        pos = m.end()
+    parts.append(("t", piece[pos:]))
+    first = True
+    for kind, x in parts:
+        if kind == "t":
+            text = x.strip()
+            if not text:
+                continue
+            cls = "t cont" if (cont or not first) else "t"
+            h.append(f'<p class="{cls}">{lead if first else ""}{marked(text, pats)}</p>')
+            md += [(lead and first and f"<sub>{re.sub(r'<[^>]+>', '', lead).strip()}</sub> " or "") + P.bold(text, pats), ""]
+        else:
+            if first and lead:
+                h.append(f'<p class="t adl">{lead}</p>')
+            h.append(chart_html(x.group(1), x.group(2), problems, where))
+            md += [chart_md(x.group(1), x.group(2)), ""]
+        first = False
+    return h, md
 
 
 # --- the sources at a glance: after the contents, each work's main ideas and their places ---------
@@ -433,7 +517,8 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None,
             md.append("")
             last_sec = sec
             for a, t, sec in rows:
-                t = re.sub(r"\s*\|\s*", " · ", t)          # a chart's columns, as the OCR read them
+                t = "".join(x if x.startswith("⟦") else re.sub(r"\s*\|\s*", " · ", x)   # a chart's columns as the
+                            for x in re.split(r"(⟦.*?⟧)", t, flags=re.S))              # OCR read them; not in a ⟦chart⟧
                 if sec and sec != last_sec:
                     h.append(f'<p class="sec">{html.escape(sec)}</p>')
                     md += [f"**{sec}**", ""]
@@ -443,12 +528,10 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None,
                     for note in notes:
                         h.append(f'<p class="gn" dir="ltr">{mixed(note)}</p>')
                         md += [f"> *{note}*", ""]
-                    if k == 0:
-                        h.append(f'<p class="t"><span class="ad" dir="ltr">{a}</span> {marked(piece, pats)}</p>')
-                        md += [f"<sub>{a}</sub> " + P.bold(piece, pats), ""]
-                    else:
-                        h.append(f'<p class="t cont">{marked(piece, pats)}</p>')
-                        md += [P.bold(piece, pats), ""]
+                    lead = f'<span class="ad" dir="ltr">{a}</span> ' if k == 0 else ""
+                    ph, pmd = piece_html(piece, pats, lead, k > 0, problems, f"{st.sid} {a}")
+                    h += ph
+                    md += pmd
             h.append('<div class="end"></div></div>')
         h.append("</section>")
     todo = [(st.title, a, re.search(r"\[(?:טבלה|ציור)[^\]]*\]", t).group(0))

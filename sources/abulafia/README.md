@@ -59,8 +59,16 @@ restored, misread letters, garbled running heads and page numbers dropped, a par
 off joined to its continuation, chart rows kept as rows); `import` applies it, so the JSON and the
 markdown carry the corrected text. 552 corrections so far, made for discourse 008's reading pack
 (every stretch it prints: all of שומר מצוה, נר אלהים's section on the blessing, all of ספר המלמד, and
-the text around every place and every clue passage). Charts the OCR could not read are marked "[טבלה ... לתעתק מן הסריקה]" until they are
-transcribed from the page images.
+the text around every place and every clue passage). Charts the OCR could not read were transcribed from the page images (2026-12-02; the pages fetched
+from archive.org into `sources/scans/gross/`, local only, by leaf number, e.g. `n2467.jpg`): letter
+tables as `⟦טבלה: c | c / c | c⟧` (a grid; rows by " / ", cells by "|"), rows of letters spread
+across the line as `⟦שורות: …⟧`, and drawings as `⟦ציור: <name> | caption⟧`, the figure cropped from
+the page into `gross/figures/<name>.png` (black and white, committed: the kohen's hands in נר אלהים,
+the wheels in ספר המלמד, the triangles in שומר מצוה, three diagrams in מצרף השכל).
+`build-reading-pack.py` prints them as tables and figures. Gross prints the letters' final forms as
+plain ones (עממ, דימ) and so do the tables. The table of 72 in מפתח השמות (six tables, two to a
+page, n1002-n1004), which the OCR had read column by column, was read from the page and each
+doubtful cell checked close up.
 
 **The rest is OCR and not proofread.** Letters are misread (ב/כ, ה/ח, ו/ז/י, ם/ס), a sentence can
 break at a page, and tables of letters come out as noise. Where a work is also in part 1, quote
