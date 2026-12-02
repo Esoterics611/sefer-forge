@@ -9,6 +9,185 @@ generated_by: scripts/build-reading-pack.py (do not edit; edit places.yaml, read
 
 Every place in places.md, with the text before and after it. Typed works from hebrew.grimoar.cz; the rest from Amnon Gross's edition (archive.org OCR, corrected by reading; not checked against the printed page). Numbers are those of places.md; marked words are what the search looked for.
 
+## The sources at a glance
+
+### The threads that run through the works
+
+- One Name said three times: the three verses with three times יהוה are one Name threefold, the Name of twelve letters (three times four, היה הוה ויהיה, יהוה מלך יהוה מלך יהוה ימלוך). — 6 (קפו), 17 (רעו), 18 (רפא), 27 (שעג), 28 (שפ), 38 (תפה), 49 (קפו), 66 (פג), 82 (קסח), 86 (קפו), 95 (פה)
+- The order of the Names, 12, 42, 72 (and 22), and the blessing's own numbers: 60 letters, 15 words, 3 verses; 216 = 3 × 72; the Name of 12 as 48 letters, 312 = חדש. — 19 (רצב), 20 (שיא), 25 (שסח), 41 (תצח), 73 (רכג), 74 (רס), 75 (תלא), 76 (תכח), 77 (תלא), 78 (שסד), 79 (רסח), 80 (רכז), 81 (רלד), 87 (קא), 92 (רפט), 93 (תג), 94 (שלח)
+- The hands: ten fingers as ten sefirot, five against five; how the fingers are parted; the kohen's hands as the shape of שדי and as a posture for the Names. — 8 (רט), 9 (רטו), 11 (רטו), 16 (רסג), 29 (שפה), 30 (שצו), 33 (תלז), 37 (תעד), 40 (תצ), 46 (קט), 61 (רמו), 107 (שצא), 108 (פט), 109 (שמא)
+- כף זכות וכף חובה and the tongue that decides: ספר יצירה's scale (the three mothers) as the two palms of the blessing, judgment and mercy, with the covenant of the tongue between. — 26 (שעג), 96 (קא), 99 (תסז), 100 (קיג), 101 (קצו), 102 (קפ), 103 (שפח), 104 (שס), 105 (שנז), 106 (רעא)
+- The Name as written or by its substitute: in the Temple and outside it, the three yuds (ייי), who may say it, and the high priest on Yom Kippur. — 4 (קס), 12 (רל), 24 (שסח), 36 (תנז), 47 (תקלד), 48 (קסח), 71 (תקלט), 72 (תי), 88 (רלד), 89 (קפג), 90 (תלז), 91 (תקיד)
+- The kohen is כהן, לוי and ישראל in one; he must first be blessed himself; who is fit to bless. — 39 (תצ), 40 (תצ), 43 (תקכג), 58 (תעד), 62 (שצו), 64 (שנא), 67 (שטו), 68 (רו), 69 (קא), 70 (תפב)
+- The words of the frame: כה תברכו, אמור להם, ושמו את שמי, and שלום as the Name. — 13 (רמב), 23 (שסח), 45 (צב), 50 (רמו), 51 (שז), 53 (שכג), 54 (שלד), 55 (תיג), 56 (תיג), 57 (תעא), 59 (תקד), 60 (תקיא), 110 (שב), 111 (שמא)
+
+### שומר מצוה (ט)
+
+*His book on the blessing (1287), for a young kohen, so that he know what he does when he blesses. Three gates, one for each verse. Printed whole.*
+
+- Three ways of reading (פשט, חכמה, קבלה) are Israel, Levi and the kohanim; the four causes of the blessing; the blessing hangs on the Name ("כה" means with the שם המפורש). — 1 (ט)
+- Gate one: the training (צירוף האותיות), the counts of the three verses (15, 20, 25 letters; 3, 5, 7 words), the Name of 42 and the conditions for receiving it (Kiddushin 71a). — 1 (ט)
+- Gate two, light; gate three, peace (תם, שלם; the pronouns and tenses as theology). — 1 (ט)
+- The practice at the moment of blessing: three sefirot holding seven in the raised hands, twelve Names, five fingers against five; tallit, tefillin, ציצית with a drawn figure. — 1 (ט)
+
+### נר אלהים (סה)
+
+*Opens with "סוד ברכת כהנים", a commentary on the three verses word by word. Printed whole (its authorship by Abulafia is uncertain).*
+
+- The commentary on the words, יברכך to ושמו את שמי, and on the names נשיאות כפים and ברכת כהנים. — 2 (סה)
+- Three Names threefold: 26, 65, 86 in the three verses; the Name of 42 is threefold too; the Name of 12 "שסודו חדש". — 66 (פג), 95 (פה), 87 (קא)
+- The hands: fingers as sefirot, the kohen's eight fingers in four parts and the thumbs apart; five against five with the covenant in the middle make אהיה. — 46 (קט), 108 (פט)
+- The palms as כף זכות וכף חובה with the tongue between; the covenant of the mouth and of the flesh. — 96 (קא), 100 (קיג)
+- כה תברכו and the three yods; blessing "in His Name"; the kohen who is levi and yisrael. — 45 (צב), 65 (צז), 69 (קא)
+
+### ספר המלמד (קכ)
+
+*On the שם המפורש of the Guide I:61-70, chapter by chapter; the copyist calls it "the first part of ברכת כהנים". Printed whole, with the treatise on the alphabet copied after it.*
+
+- The Name of 12: twelve arrangements of יהוה, 48 letters, 312 = חדש, half 156 = "אינו גוף". The three yuds are the heads of the three verses. — 3 (קכ)
+- The Guide I:62, "we were commanded in ברכת כהנים, and in it the Name as written": how it is said and what it means; against amulets; to whom the secret is given. — 3 (קכ)
+- Prophecy, the tablets, the finger of God (ten fingers, two attributes), the chain of being, light; then the alphabet as number (אתב"ש, 613 from the Name). — 3 (קכ)
+
+### אור השכל (קס)
+
+*His book of the letters and the Names, in ten parts.*
+
+- Why the Name was blessed with only in the Temple: the breaches multiplied, so outside it the substitute. — 4 (קס)
+- A unique Name, a unique tribe, a unique people: a blessing threefold as the Name is one and threefold. — 5 (קסד)
+- The root of the Name of 12 in היה הוה ויהיה; the Name rolled twelve times, אני והו; the Yom Kippur Name. — 82 (קסח), 83 (קעו), 48 (קסח)
+
+### חיי הנפש (קפ)
+
+*His commentary on the Guide of the Perplexed.*
+
+- The Name three times in one verse, as יברכך יהוה, יאר יהוה, ישא יהוה: twelve names from one, the thirteen attributes; read as three holy names, not combined. — 6 (קפו), 49 (קפו)
+- The three yuds as the substitute: אל over three parts of being, ten sefirot each. — 89 (קפג)
+- The scale: מדת הדין ומדת הרחמים above are כף זכות וכף חובה with us. — 101 (קצו), 102 (קפ)
+- The 12 letters threefold and 12 words combined: the attribute is the essence. — 86 (קפו)
+- He blesses the reader with the three verses, one for each step of keeping a command. — 7 (רב)
+
+### מצרף לכסף וכור לזהב (רו)
+
+*A short work, from Gross's edition.*
+
+- The hand at the blessing: second finger joined to the thumb, the palms as merit and guilt; three Names for body, soul and intellect. — 8 (רט)
+- The kohen who offers is kohen, levi and yisrael. — 68 (רו)
+
+### וזאת ליהודה (רטו)
+
+*A letter, on the way of the Names.*
+
+- The blessing threefold, six blessings with the general one seven, with the threefold ten, as the sefirot: so the kohanim part their fingers. — 9 (רטו)
+- The letters added from verse to verse spell יהו; inside them רכ רכ רכ, ברכה three times. — 10 (רטו)
+- Moses' hands against Amalek; the Name said as written in the Temple with the hands. — 11 (רטו)
+
+### חיי העולם הבא (רכג)
+
+*His handbook of the practice of the Names, with circles of letters.*
+
+- The chain of the Names: 72 explains 42, 42 explains 12, 12 explains four; how each is drawn out. — 73 (רכג), 80 (רכז), 81 (רלד)
+- The Mashiach as high priest, blessing with the Name as written in the Temple, in ten combinations, five against five. — 12 (רל)
+- The three yuds as three verses of 72 letters each; י יה יהו יהוה = 72; כף זכות כף חובה. — 88 (רלד)
+- Who is fit to be blessed: one who says the Name for nothing is not; "בכל מקום אשר אזכיר את שמי"; names are souls; the blessing of the one who hides and reveals as told. — 13 (רמב), 50 (רמו), 15 (רנה)
+- The five fingers of the left hand; ברכת כהנים by number in the circles. — 61 (רמו), 14 (רמו)
+
+### ספר החשק (רס)
+
+*His book of the practice, to the student who desires.*
+
+- The posture for the Name of 72: eyes and hands raised as the kohen's, the fingers parted as at the blessing, the tongue between them as the tongue of a balance. — 16 (רסג)
+- The kinds of Names defined (4, 12, 42, 72), and the Name of 12 built letter by letter three times. — 74 (רס), 79 (רסח)
+
+### מפתח הרעיון (רעא)
+
+*One of his keys (מפתח) books, from Gross's edition.*
+
+- The two covenants, of the flesh and of the tongue; the head of fire holds the tongue's. — 106 (רעא)
+
+### מפתח השמות (רעו)
+
+*His commentary on the Torah's parashiot by the Names.*
+
+- The Name of four written three times in the blessing is the Name of 12: three names called one; hinted in אני והו. — 17 (רעו), 18 (רפא), 85 (רצו)
+- The numbers: the letters count 216; 60 letters and 15 words; the Name of 72 holds the whole secret of the blessing; the 22, then 42, then 72. — 19 (רצב), 20 (שיא), 92 (רפט)
+- The Name of 12 as the cry to the One who begins, sustains and ends all. — 84 (רפו)
+- Abulafia a kohen by his wife, a levi by his mother, a yisrael by his father; the breastplate's names given only to the modest. — 67 (שטו), 52 (שיח)
+- שלום as His name; "בכח כה תברכו" and the end of days. — 110 (שב), 51 (שז)
+
+### מפתח הספירות (שכג)
+
+*His commentary on the Torah's parashiot by the sefirot.*
+
+- Naso at length: after סוטה and נזיר, the blessing with the unique Name; no blessing without knowing the Name, no Name without ספר יצירה. — 21 (שכו)
+- כה תברכו "בשלשת הספירות"; "בכ"ג תברכו", the Sanhedrin of 23. — 53 (שכג), 54 (שלד)
+
+### מפתח התוכחות (שלח)
+
+*His commentary on the Torah's parashiot, of rebukes.*
+
+- The blessing is "ברכת עין", held in the attribute of mercy. — 22 (שמז)
+- אבגיתץ as הראש, האש: the head of the 42. — 94 (שלח)
+- The tefillin's ten passages as ten sefirot five against five, against head and heart. — 109 (שמא)
+- The Levi who serves and blesses in His Name; peace as the attribute of the holy spirit. — 64 (שנא), 111 (שמא)
+
+### גן נעול (שנז)
+
+*His commentary on ספר יצירה.*
+
+- When Israel seek the Name the left becomes right: the drop written in guilt is rewritten in merit. — 105 (שנז)
+
+### שבע נתיבות התורה (שס)
+
+*A letter on the seven paths of reading the Torah.*
+
+- The secret of the Name made known to bless us by it, through the kohanim: in the Temple as written, outside by the substitute; peace as the name of God. — 24 (שסח), 23 (שסח)
+- The 42 reveals the blessing: 60 letters, 15 words; כה doubled is 50; the Names the Rambam hinted in the Guide I:62. — 25 (שסח), 78 (שסד)
+- The judge on two thrones, ten motions five against five, ten fingers; "שם ה מתחיל מן י". — 104 (שס)
+
+### אמרי שפר (שעג)
+
+*His book of the Names and the letters, in many parts.*
+
+- Creation sealed in נשיאות כפים, two hands as merit and guilt, the scales of world, year and soul; five thoughts against five; the first verse split fourteen and fourteen. — 26 (שעג), 103 (שפח), 107 (שצא)
+- Three that are one: the three Names of the blessing, of ואלה שמות, the threefold holiness. — 27 (שעג), 28 (שפ)
+- Ten fingers of a threefold kohen, כה half of נ; five kohanim's fifty fingers as crowns. — 29 (שפה), 30 (שצו)
+- Blessing and curse hang on the Name; the minyan who know the Name to bless by it. — 63 (שצד), 62 (שצו)
+- The alphabet in triples, sixty letters; אבג יתץ the head and the highest Name. — 93 (תג)
+
+### מצרף השכל (תי)
+
+*Gross's volume of short works (ספר המליץ, איש אדם, ספר העדות, ספר החיים, ספר הישר, ספר ההפטרה) with his preface; place 72 is Albotini quoted in it, not Abulafia.*
+
+- The three rolling Names, 72, 42, 12, in brain, heart and liver; the Name of 12 as 48 letters; the order of learning, 12 then 42 then 72. — 76 (תכח), 75 (תלא), 77 (תלא)
+- Raziel called ברכיהו בן שלויאל, the blessing's head and end; the blessing written first. — 31 (תכא), 32 (תכא)
+- ושמו את שמי, the Names straight and reversed; אמור להם as an acrostic; מצפצ. — 55 (תיג), 56 (תיג), 98 (תיז)
+- Combining the letters as the high priest did on Yom Kippur (Albotini). — 72 (תי)
+
+### אוצר עדן הגנוז (תלז)
+
+*His commentary on ספר יצירה: after the works printed whole, the richest source.*
+
+- ספר יצירה divided as the ten fingers: the hands set between the Name and Israel; the kohen must first be blessed, by knowing the Name of 12. — 33 (תלז), 39 (תצ)
+- The three הויות of the blessing are the names of יצירה, the three mothers; the scale with the tongue deciding; the three yuds of man, year and world. — 34 (תנא), 99 (תסז), 90 (תלז)
+- The whole Torah as Names; two angels contend over the Name as written or its substitute; the threefold blessing, holiness and Sabbath. — 35 (תנז), 36 (תנז)
+- The kohanim draw שדי with their fingers, as at the covenant; the kohen is kohen, levi and yisrael, holy three times; his raised palms straighten the attributes. — 37 (תעד), 40 (תצ), 58 (תעד), 70 (תפב)
+- R. Ahilai: יהוה מלך three times is the Name of 12 of the blessing; the Name of 22 joined to the blessing. — 38 (תפה), 41 (תצח)
+- צפיה is הויה; ירא + שמר = שיר אמר; אמור להם, speech in the heart. — 97 (תמו), 57 (תעא), 59 (תקד)
+
+### סתרי תורה (תקיא)
+
+*His commentary on the secrets of the Guide, a second one.*
+
+- Man threefold by nature: so the threefold holiness and the threefold blessing; the three yuds of three worlds. — 42 (תקיח), 91 (תקיד)
+- A kohen who does not bless is not blessed; the hands and the lulav for all, the palms for the kohanim alone. — 43 (תקכג), 44 (תקכח)
+- ושמו את שמי: join שמי with אני. — 60 (תקיא)
+
+### גט השמות (תקלד)
+
+*His book of the Names.*
+
+- The high priest blessed by the Name; כה is the whole שם המפורש by number; said ten times on Yom Kippur, answered aloud. — 47 (תקלד), 71 (תקלט)
+
 ## שומר מצוה
 
 *Gross's edition, OCR corrected · shomer-mitzvah*
@@ -761,15 +940,21 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **66.** Three holy names in a threefold square (24 letters, 12 words); "מספר או או אי עולה כה, ועליהם הברכה".
 
+> *The vowels, after the letters: חלם moves the letter from above (a point over it), חירק from below; the שורק is fast (three points under the letter) or slow (a point in the ו).*
+
 <sub>L99821</sub> ואחר שכללתי לך מקומות מוצאם ומבטאם בקצור אכלול לך ניקודם גם כן בקיצור. וזה דרכם, דע כי הניקוד נחלק לחמשה חלקים. והם חלם, שהוא מניע את האות למעלה ועל כן הוא נקודה למעלה מן האות בצורה זו, או עם ו" או בלא ו" גם כן א'. וחֶרַק שהוא הפך מן החלם שהוא מניע את האות מלמטה, ועל כן הוא נקודה למטה מן האות בצורה זו, אי או בלא יוד גם כן א. ואלו השנים שהם למעלה ולמטה הם פשוטים ולעולם אינם מורכבים, כי הם לעולם בנקודה מיוחדת כל אחד מהם.
 
 אך יש להם הרכבה מצד האותיות לא מצד הניקוד, ולא ישתנה אחד מהם מטבעו אלא במקרה. ולא ישתנה שום ניקוד אל החיריק אבל חטף קמץ לבד ישתנה אל דמיון חלם לא אל חלם ממש, כי החלם תנועתו באיחור והחטף תנועתו באיחור, ועל כן נקרא חטף שתנועתו חטופה. ואמנם השורְק נחלק לשני חלקים בנקודו, אחד מהיר ואחד מאחר. המהיר משולש בג' נקודות זו על גב זו תחת האות בצורה זו א וכשהוא כך הוא בלא וא"ו, והמאחר נינקד בנקודה אחת לבד ולא [יבוא] לעולם בלא וא"ו ונקודתו תוך אות ו' בצורה זו או.
+
+> *Above, below and between: heaven, earth, and man between them. The vowel-letters או, או, אי add up to 25, כה: "on them rests the blessing". Then the Name of the blessing read three times with the three vowels, o, u, i (יו יו יי הו הו הי ...): 24 letters, 12 words; "בידך אפקיד רוחי" (Ps 31:6), בידך = 36. The revealed twelve and the hidden twelve, day and night.*
 
 <sub>L99845</sub> הנה שלש צורות הניקוד הנזכרות כוללות מעלה ומטה ואמצע. והאמצעי משולש ומציאותו למטה, גם כן רמז לשמים, וארץ, ואדם, שמים למעלה וארץ למטה ואדם בין שמים לארץ ושכינתו בארץ. והנה מספר או או אִי עולה כ"ה, ועליהם הברכה והסוד בשם שלם בשלשתם, יו יו יי הו הו הִי וו וו וי הו הו הָי. הנה אלה השלשה שמות הקדש נזכרים בצורת שלוש מרובע והם כ"ד אותיות וי"ב תיבות וסימנם "ביד"ך אפקיד רוחי" (תהלים לא ו).
 
 והסוד "הנו ביד"ך אך את נפשו שמור" (איוב ב ו). ומספרם לב"ד הוא ברמז ב"ן הב"ל מ' הב"ל, אם לא זכה היודעו נגלה לו בושתו ואם זכה נגלה לו סודו. ב"ן הלב מ' הל"ב צרף הלב ותבין, וכללו יחד הוא במספרו הנחשב במחשבת הלב, עליו"ן. על כן כל מי שהוא "שומע אמרי אל ויודע דעת עליון מחזה שדי יחזה" (במדבר כד טז). וגם "יושב בסתר עליון בצל שדי יתלונן" (תהלים צא א).
 
 ועל זה נרמז עלינו לשבח, שסודו ש"ם עליו"ן, זה שהוא אדון הכל. והנה האותיות הנזכרות שווים לנסתרות, ר"ל אלה י"ב ואלה י"ב בסוד מדת יום ומדת לילה, כי היום נגלה והלילה נסתר. על כן סוד הנסתרות גלגל אהוי, וסוד הנגלות החכמה, גלגל החכמה אהוי גלגל אהוי החכמה, ובדבר זה נשלים עניין סודם בע"ה.
+
+> *צרי, סגול, and the שוא, "a servant", fastest in motion and fullest at rest. 32 paths: 22 letters and 10 sefirot; the letters themselves stand for 30 sefirot, ten each in world, year and soul.*
 
 <sub>L99871</sub> ואמנם צרי הוא מורכב משתי נקודות תחתונות שוות אחת ימנית ואחת שמאלית, וסודו יצר בצורה זו אִי, פעמים ביו"ד ופעמים בלא יו"ד כזה א. אבל סגול הנקרא כמוהו מורכב מן ג' נקודות. וכן שוא מורכב משתי נקודות, אבל אינו מכלל המלכים אך הוא עבד גמור משרת מהיר מאד יותר מכל עבדיו, ונקודותיו למטה זו על גב זו. ובעת נוחו ינוח לגמרי, ולא ינוח שום אות בלעדיו חוץ מאותיות העלמה הארבעה הנקדשים לשם המיוחד כמו שנאמר לפנים בע"ה.
 
@@ -780,6 +965,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 ### L99972–L100072
 
 - **95.** 26, 65, 86 (יהוה, אדני, אלהים), three levels; the three Names in the three verses, וי וי וי: "על כן תדע כי שם בן מב גם הוא שמותיו משולשים".
+
+> *The vowels as the three motions of nature (as in the opening of שומר מצוה): חולם rises like fire and air, חירק falls like water and earth, פתח circles like the spheres; קמץ = 190 = כדור = מקיף.*
 
 <sub>L99972</sub> כבר רמזתי לך ארבעה נתיבות הניקוד ונשאר נתיב אחד ושמו קמץ, והוא אָ מורכב מן פתח ומין חירק. ובן עזרא אמר כי השלשה ניקודים הם שורש לכולם והם בלתי מורכבים. והם אלה א' א א ושמם חולם חירק פתח, והשאר מורכבים מאלה השלשה. וזה מפני שכלל התנועות שלש נתיבות ואלה הן, תנועה מן האמצע ותנועה אל האמצע ותנועה סביב אל האמצע מן האמצע עולה למעלה. וזו צורת חלם שהיא למעלה ואל האמצע יורדת למטה.
 
@@ -801,6 +988,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ועל כן אב"ג הוא השם הראשון אמנם ית"ץ שם שני הוא, ואם תאמר ששניהם שם אחד בן ו' אותיות תצטרך לומר שהוא מורכב משני שמות בסוד שם בן ארבע אותיות שהוא מורכב משני שמות. והנה י"ה לעד נאמן, ואע"פ שלא מצאנו השני כי אם הפוך ומשותף לא לבדו. ושני עדים הורוגר זה לבד והם הללר יה הלל יה וזה גם' כן לסוד גדול ונרמזהו לפנים בע"ה.
 
+> *After letters and vowels, the tune: twelve cantillation "kings" like the twelve signs, with servants; the four elements, four natures, four forms (mineral, plant, animal, speaker).*
+
 <sub>L100072</sub> והנה נודע כי כל אות צריכה אל ניקוד ואל ניגון, וכבר כתבנו רמזי האותיות ועתה נדבר בניגון במקצת ממנו. ונאמר כי הטעמים הנקראים מלכים הם י"ב כמספר המזלות, והם ידועים. ויש להם ו" משרתים, והוא להורות שמצד אחד הכוכבים משרתים למזלות, ומצד אחד הם מלכים להם והמזלות משרתים לכוכבים. וזה על דרך היות הגוף שמש לנפש מצד אחד, והנפש משמשת לגוף מצד אחד. וכן עניינים רבים במציאות דומים להם בציור זה שהם שמשים מצד ומלכים מצד, בין בעניינים הטבעיים בין בהנהגיים והם עבדים ונעבדים.
 
 והנה ארבעה יסודות הם פועלים קצתם בקצתם ומתפעלים קצתם מקצתם. ובשתי איכויות נקראו פועלים מצדם והם החום והקור, אחת לאש והיא החום ואחת למים והיא הקור. ובשתי איכויות אחרות נקראו מתפעלים מצדם והם היובש והלחות, אחת לעפר והיא היובש ואחת לאויר והיא הלחות. ואלו הארבע איכויות הן כפולות ליסודות אשר כל יסוד ויסוד מהן יש לו שתי איכויות והן שרשים לכל הטבע. כי בעדם היו היסודות הארבעה יסודות לכל מה שהורכב מהם, וכאשר היו הם ארבעה כן הורכבו מהם ארבעה מינים משונים זה מזה.
@@ -811,6 +1000,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **108.** Ten divided five against five, "ובהשימך ברית יחיד מכוונת באמצע תמצא סוד אהיה": י split into ה and ה with א between.
 
+> *Numbers as shapes: three and six, four and eight; וה squared (11²) and יה squared (15²); the first word of the Ten Commandments, אנכי, and the Names that follow it, mercy on the right and judgment on the left.*
+
 <sub>L100314</sub> והשלשה והששה הם בעלי מדרגה אחת, כי הששה הם שלשה זוגות שווים, וזהו זה, כי התוך שווה לראש ולסוף. אבל הארבעה הם זוגות שאין אמצעי ביניהם וסובלים להפרד ולהשים אמצעי ביניהם, והוא בשני נפרדים וזוג אחד בתוך. ובנפרדיו הנה הושווה לשלשה ובזוגו נבדל מהם, כי כל מה שהוא אמצעי בזה הציור שאנו בו להגיע אל כוונתנו צריך שתשים האמצעי ההוא או נפרד אחד או זוג אחד לא יותר כי פחות לא יתכן אבל יותר יתכן, ועל כן אמרתי לא יותר.
 
 על כן השמונה שני חלקיו הם נפרדים שלשה מפה ושלשה מפה וזוג אחד באמצע, כמו הארבעה שהוא חציו. ונבדל הששה מהשמונה והארבעה כי הששה הוא חשבון שווה בכל שלשת חלקיו, מה שאין כן חבריו הזוגות ונשתתף עם חבריו בשהוא והם זוגות. ולפי מדרגות החמשה והששה ששניהם גם כן חשבון עגול וכל עגול מסבב ומקיף, הושמו ו"ה חצי השם האחרון ועלה רבוע זה על זה ל', והוא כפל חצי השם הראשון והוא ג' פעמים " שהוא בכלל י"ג, חצי כל השם במספרו.
@@ -819,7 +1010,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ועל כן בא אחר השם המיוחד שהוא מדת רחמים שם שני שהוא מדת הדין, והיו התיבות שלש. שם מורה מימינו על שם שלם ברבועו והייחוד הוא מנהיגו, ושם כינוי משמאלו והוא מצד אחד חצי השם כמו שהוא, ומרובע ומצד אחר, ושם כינוי שלם והוא כינוי המיוחד שגם הייחוד מנהיגו. וזה סוד נסתר ראוי להעלימו. והראשון א"ף ודעהו, והאמצעי כ"ו והבינהו, והאחרון ס"ו וזכרהו. ואם תדע לצרפם ולחבר כ' לכ' תבין סודם שהוא כ"ך, כמו שהודעתיך. ודע כי סוד שמו"ת ש'ווי מ'גרעת ות'וספת, וכך תעשה ותבין.
 
+> *"אנכי יהוה אלהיך": three witnesses that are one (אחד). 26 squared, 186 = מקום = קוף (as in שומר מצוה L5077).*
+
 <sub>L100356</sub> ודע כי כל מה שתוכל להשיג מן הייחוד "אנכי יהוה אלהיך" יגלוהו לך שהם שלש העדים נאמנים יחד במספר אח"ד. ובידיעתם תוכל לחד"ש הא"ש ותהיה אד"ם בתר"א ותכיר כי אד"ם קמ"א פוע"ל והוא כ"ו מרובע שהוא מקו"ם מעול"ם והנה קו"ף עד נאמן. ואמנם אד"ם מציע"א הוא שם כ"ל דב"ר והנה אברה"ם יצח"ק יעק"ב יגלו לך זה הסוד גם כן בעוז שד"י.
+
+> *Nine closes the units; אב"ג in threes (a drawing of points, in the scan); 1 to 9 sum to 45 = אדם = מה.*
 
 <sub>L100376</sub> והתשעה תכלית המספר מצד אחד גם הם כוללים הכל בצורת אב"ג. והעניין שאם תעשה לצורת אב"ג ראש תוך סוף ישתוו שלשתם, מה שאין כן בשאר החשבונות כלל ממערכת האחדים שהם הכ"ל הנכללים בצורת ", וזה לפי מה שתשמע. וכדי שיבוא לך הכל מבואר בביאור מובן אצייר לך הדברים. וזאת היא הצורה הראשונה של אב"ג הנמצא בשווי מצויירת בשלשה שלשה, ב"א וב"ב וב"ג כזו [ציור: ה-OCR אינו קריא (יודים בשורות של שלשה); לתעתק מן הסריקה].
 
@@ -828,6 +1023,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 > *CLUE: ten divided five against five, and the covenant set in the middle gives אהיה: the י (ten) parted into ה and ה, with the א of unity between: the priest's two hands of five, with the One between them.*
 
 <sub>L100391</sub> והעשרה נחלקו בדרך ראשון בלא אמצעי חמש כנגד חמש. ובהשימך ברית יחיד מכוונת באמצע תמצא סוד אהי"ה, כלומר י" נחלקת לה' ולה' וא' בתווך, והוא סוד הייחוד. רבע זה השם חציו על חציו שהוא ו' פעמים ט"ו יעלה מל"ך מכ"ל, רבע חציו לבד בשתי אותיותיו הראשונים שהם א"ה יעלו ה', ורבע עוד חציו האחרון לבד שהוא י"ה יעל"ה כ"ל. חבר שני המרובעים תמצאם הכ"ל, ואם כן שם אהי"ה הוא הכל והוא מלך הכל וכבר עולה כלל"י שהוא בעצמו מל"ך, והשם המיוחד שהוא לכל. הרי הסוד של השם מעיד שהוא מלך הכל והוא מלך לכל והוא כללי לכל והוא הכל כללי. והבן דבריי כי הם מפלאות תמים דעים נבואות גמורות הלכות פסוקות, קיבלם משה מסיני ומסרם לתלמידיו פה אל פה.
+
+> *א, ב, ג each a beginning; squared they stay, become 4, become 9; their sums spell אחד; אב"ג holds יוד הא, the Name: "יודו ליהוה חסדו" (Ps 107:8), אהיה with יהוה, "כי טוב".*
 
 <sub>L100410</sub> על כן י" בכלל מספר וה' היא הכל, וזה דרך סודה ונסתרה. דע כי א' הוא ראשית וב' הוא ראשית וג' הוא ראשית. כיצד, א' ראשית המספר כולו ואינו מספר והוא בכל מספר בפועל וכל מספר בו בכח. ב' ראשית הזוגות, גם הוא זוג ומה שאין כן בא' שהוא ראשית מספר ואינו מספר, ועל כן אינו מקבל לא רבוע ולא עקוב ולא דבר מכל דרכי המספר עד שישתתף עם המספר.
 
@@ -839,15 +1036,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **45.** "וסוד הברכה כה תברכו"; the three yods of ישא יאר יבר(כך).
 
-<sub>L100490</sub> דע בני יעזרך השם כי כל אדם שהוא דבק בשם, השם דבק בו. וסוד דבק הוא מגלג"ל כ"ח החכמ"ה, על כן כל הגלגל הנמצא באותיות שמוציא הרוח מן הכח אל פועל יצירה, בצפיית המרכבה, לגלגל השם עם כל אות ואות בגלגול שבעים לשונות, הוא הכח הנמצא בצירוף המשולש אשר התחלתו מן אב"ג שהוא השפע הראשון האמיתי המושג לאדם. וצורותיהם שלש, ושמותיהם שלשה, אל"ף בי"ת גימ"ל, ומספריהם של אלה אב"ג קר"ש, והחשבון הקבוע להם הוא אחד שנים שלשה.
+> *Who cleaves to the Name, the Name cleaves to him. Rolling the Name with each letter through the seventy tongues begins from אב"ג, three letters, three names, three numbers. "בדבר ה' שמים נעשו" (Ps 33:6) read as the work of the one who rolls the letters.*
 
-וזה דרך סתריהם 'שלשה תגי' 'השתלש אחד' ברוח הקדש תחיה'. והיודע זה הסוד שהוא 'שלש השם המיוחד' 'יברא בחיות הקדש' 'אותיות רוח ואד'. על כן נודע כי חצי השם מרובע מוליד א"ד ורו"ח, וחצי השם השני מוליד ברבועו עם הראשון הצל"ם, שהוא כלל שניהם רכ"ה קכ"א, שהם זכ"ר ונקב"ה אנדריגונו"ס. והסוד 'רוח אדם מגלגל היו"ד' על כן 'מגלגל הדיו ברוח גדול' 'חמר הגלגל כח גדול' והנה 'כח הגלגל ארץ' כלומר נקודה קיימת שמתגלגל סביבה.
+<sub>L100490</sub> דע בני יעזרך השם כי כל אדם שהוא דבק בשם, השם דבק בו. וסוד דבק הוא מגלג"ל כ"ח החכמ"ה, על כן כל הגלגל הנמצא באותיות שמוציא הרוח מן הכח אל פועל יצירה, בצפיית המרכבה, לגלגל השם עם כל אות ואות בגלגול שבעים לשונות, הוא הכח הנמצא בצירוף המשולש אשר התחלתו מן אב"ג שהוא השפע הראשון האמיתי המושג לאדם. וצורותיהם שלש, ושמותיהם שלשה, אל"ף בי"ת גימ"ל, ומספריהם של אלה אב"ג קר"ש, והחשבון הקבוע להם הוא אחד שנים שלשה. וזה דרך סתריהם 'שלשה תגי' 'השתלש אחד' ברוח הקדש תחיה'. והיודע זה הסוד שהוא 'שלש השם המיוחד' 'יברא בחיות הקדש' 'אותיות רוח ואד'. על כן נודע כי חצי השם מרובע מוליד א"ד ורו"ח, וחצי השם השני מוליד ברבועו עם הראשון הצל"ם, שהוא כלל שניהם רכ"ה קכ"א, שהם זכ"ר ונקב"ה אנדריגונו"ס. והסוד 'רוח אדם מגלגל היו"ד' על כן 'מגלגל הדיו ברוח גדול' 'חמר הגלגל כח גדול' והנה 'כח הגלגל ארץ' כלומר נקודה קיימת שמתגלגל סביבה. ועל כן נאמר "אמת מארץ תצמח" (תהלים פה יב) וכן מנין אר"ץ אמת קיים בפרט המעלה ארץ, כי אחר שאדם מגלגל האותיות "בדבר יהוה" הנה "שמי"ם נעשו" בו, שסודם זכר ונקבה. וכן השם מרובע גם הפוך "וברוח פיו" הנה נמצאו בו "כל צבאם" שסודו בצל"ם הי"ו, ורמז "כל צבאם", "א"ך בצל"ם יתהלך איש" וסוף הכתוב "יצבור ולא ידע מי אוספם" (תהלים לט ז), רומז אל סוד כנס עפרו בכח הדיבור, שזה בא אחר אמרו אך בצלם יהמיון שהוא לשון המון והומיה, בסוד קבוץ עפרות זהב.
 
-ועל כן נאמר "אמת מארץ תצמח" (תהלים פה יב) וכן מנין אר"ץ אמת קיים בפרט המעלה ארץ, כי אחר שאדם מגלגל האותיות "בדבר יהוה" הנה "שמי"ם נעשו" בו, שסודם זכר ונקבה. וכן השם מרובע גם הפוך "וברוח פיו" הנה נמצאו בו "כל צבאם" שסודו בצל"ם הי"ו, ורמז "כל צבאם", "א"ך בצל"ם יתהלך איש" וסוף הכתוב "יצבור ולא ידע מי אוספם" (תהלים לט ז), רומז אל סוד כנס עפרו בכח הדיבור, שזה בא אחר אמרו אך בצלם יהמיון שהוא לשון המון והומיה, בסוד קבוץ עפרות זהב.
+> *Gathering powers by the heart's murmur and the mouth's word until a creature appears: "רבא ברא גברא", the calf "עגלא תילתא" made by ספר יצירה (Sanhedrin 65b), and Abraham's "עגלה משולשת" (Gen 15:9): three threefold powers.*
 
-כי המגלגל ואוסף ומקבץ כוחות היצירה בהמית לבו ובמאמר פיהו ואינו יודע מאיזה כח אוספם הכוחות המקובצות איתו, עד שרואה פעל הבריה בעיניו, בסוד רבא ברא גבר"א. והוא בכח אב"ג קדמו"ן, כלומר עצ"ם אב"ג פירוש בשיתוף אב"ג מנוק"ד עם שם העצם. ועל כן בא הסוד משולש רבא ברא גברא, כי הוא שלוש שמיה רבא. ועל כן היה סוד עגלא תילתא כי הוא סוד משולש השלוש של אב"ג בסוד הקרבן, "קחה לי עגלה משולשת ועז משולש ואיל משולש ותור וגוזל" (בראשית טו ט).
+כי המגלגל ואוסף ומקבץ כוחות היצירה בהמית לבו ובמאמר פיהו ואינו יודע מאיזה כח אוספם הכוחות המקובצות איתו, עד שרואה פעל הבריה בעיניו, בסוד רבא ברא גבר"א. והוא בכח אב"ג קדמו"ן, כלומר עצ"ם אב"ג פירוש בשיתוף אב"ג מנוק"ד עם שם העצם. ועל כן בא הסוד משולש רבא ברא גברא, כי הוא שלוש שמיה רבא. ועל כן היה סוד עגלא תילתא כי הוא סוד משולש השלוש של אב"ג בסוד הקרבן, "קחה לי עגלה משולשת ועז משולש ואיל משולש ותור וגוזל" (בראשית טו ט). וסוד עגל עגול, ועז עוז, ואיל כח אילות. ואם כן שלשתם הם שלשת כוחות משולשות. ואמנם תור סודו עת כמו תור אסתר, דלאו כל שעתא מתרחיש ניסא כי אם לעתים. והנהו תרגומו של פר והעגל הוא תור.
 
-וסוד עגל עגול, ועז עוז, ואיל כח אילות. ואם כן שלשתם הם שלשת כוחות משולשות. ואמנם תור סודו עת כמו תור אסתר, דלאו כל שעתא מתרחיש ניסא כי אם לעתים. והנהו תרגומו של פר והעגל הוא תור.
+> *The other side: the satan accuses in danger; revealing secrets to the unfit is uncovering nakedness. "Not the forbidden unions before three, nor creation before two, nor the chariot before one" (Chagigah 11b): read as the ג, ב and א of אב"ג.*
 
 <sub>L100538</sub> ואמנם גוזל הוא שפעמים רבות ועתים גוזלין הכח מיד בעל הכח לבלתי הועיל הקרבן לכפרה. ועל כן סוד קרבן נקרב, והרמז "ונקרב בעל הבית אל האלהים" (שמות כב ז). ועוד "אשר ירשיעון אלהים ישלם שנים לרעהו" (שם ח). והר"ע ידוע וכנגד קרב"ן מקטר"ג. והנה השטן מקטרג בשעת סכנה והוא מקריב קרבן ברקי"ם לכב"ש בכח, על כן כבש נקר"ב, וכל קרבן כב"ש בכח. והסוד כוב"ש הגו"י, ולשון גוי מלשון גויה, וגוף מנגף מגפה, וכל קטרת קשר מלשון קטרין לקשור הכח.
 
@@ -855,17 +1052,25 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ולא במרכבה ביחיד הוא סוד א' של אב"ג, מפני סכנת נפשות, אלא אם כן היה חכם ומבין מדעתו. זהו משולש כלומר מעוטר בג' כתרים חכמה ובינה ודעת שהם ג' ספירות אב"ג, מוסרין לו ראשי פרקים מן השמים אחר השלשו והתבשרו בשלש עטרות ששכרם מלכות וחתונה ושמחה. והרמז במלך שלמה ביום חתונתו וביום שמחת לבו.
 
+> *CLUE: rolling אב"ג with the Name: take the א with the י, each pointed with the other's vowel. "כה תברכו": כה combined holds 26. "Three yuds from below upward", ישא, יאר, יבר: the first letters of the blessing's three verbs, from the last verse back to the first, as the three sounds. Then תהו and בהו, matter and form.*
+
 <sub>L100568</sub> ועל כן אנו חייבים לגלות קצת ולמסור ראשי פרקים לראויים ולכסות הראשים ההם בעצמם מזולתם. ואחר זה הבן מה שאומר אותו בסוד גלגול אב"ג עם יהו"ה. והשם יכפר עונותינו וימחול פשעינו ויסלח חטאתינו למען שמו הגדול והנורא בעל הגבורה. קח א' של אב"ג וחבר עם י' של השם ונקד זו בניקוד זו מפני שמספר כלל השם כו. וסוד הברכה "**כה תברכו**" ואם תצרפהו תמצא הרכבת כו, ואם כן או אוּ.
 
 וקח ג' יודים ממטה למעלה שהם י' י' י' בג' הברות יִשָא יְאָר יַבֶר, ורמז ב' הניקודים הראשונים ושהם ראויים להיותם קודמים ליצירה בראיה ובמופת לבראת מהם עפר הארץ, שמות שני עדים נאמנים בניקודם, שם האחד תהו ושם השני בעצמותו בהוּ. והנה תהו יש מאין ורמזו "אני יהוה הוא שמי" (ישעיה מב ח). ראש וסוף לתיבות "יהוה הוא הטוב בעיניו יעשה" (שמואל א ג יח). ועל כן אמר "וכבודי לאחר לא אתן ותהלתי לפסילים" (ישעיה מב ח).
 
 כי הוא לבדו העושה הכל "אני יהוה עושה כל" (ישעיה מד כד). ואין עוד מלבדו תהו "יהוה איש מלחמה". ונסתרו לפי כנויו אדנ"י שמו, וצרפהו ותדע סודו מן ד"ם ומן הנשאר נער מלאך נקרא שם מלא על עולם מלא. שי"ן מ"ם, עי"ן ו"ו למ"ד מ"ם, משמין מנשים מעינו מלמדו מלמוד מעוין מעיון מלומד מדמיון עולם מעולם דמיון. שי"ן מ"ם יו"ד הוא דמיו"ן שמ"י, וסוד נסתריהם דמיון מדמיון. על כן בהו אחד. וידוע כי תהו קראוהו חמר, אבל בהו קראוהו צורה ולמדו שארץ תוהא ובוהא.
 
+> *A drawing and a table follow, unreadable in the OCR: see the list on the last page.*
+
 <sub>L100594</sub> ואני אגלה הסוד בראשי פרקים. [ציור]
 
 <sub>L100604</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
 
+> *ב is ת in number "two" (2 and 400 in two rows): the ב of בהו is the ת of תהו.*
+
 <sub>L100607</sub> ב' היא ת' במספר שני"ם, אם כן ב' של בהו היא ת של תהו,
+
+> *"קו תהו ואבני בהו" (Isa 34:11): a line and stones; "אבני שיש טהור" (Chagigah 14b). ספר יצירה's order: spirit from spirit, water from spirit, fire from water; the holy spirit is the first sefirah, from which all came.*
 
 <sub>L100610</sub> ועל כן בא הסוד רמוז על זה תת' בּ' הוּ הוּ, אלא שזה תולדתו קוים וזה תולדתו אבנים. והרמז "ונטה עליה קו תהו ואבני בהו" (ישעיה לד' יא). וזה בעל קו ראשון אחד נמשך ומתגלגל, וזה בעל אבנים שהם יסודי הבנין. וסודם אותיות אבק שהם זיו"ף כל יצירה, ונקראו 'אבני שיש טהור' 'אבן יש יש טהור', והסוד 'יש אבן ויש רוח', והנסתר הרוח איש בן איש' בעניין רוח מרוח שהוא חמר ורוח, והרוח צורה לחמר.
 
@@ -874,6 +1079,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 רק המים לא ממים והאש לא מאש, אבל מים מרוח ואש ממים. כי השיתוף כך היה, רוח הקדש מצורף עם הרוח הנמצא ממנו והרוח מורכב מרוח יסודי שהוא האד והוא החמר. ומרוח הקדש המצורף אתו והמתלבש ממנו בסוד רוח הקודש לובשתו, כי האדם מלבוש לרוח הקדש כלומר מתכסה בתוכו ומתגלה לו בצורת מלבוש ובדמות הנפש המתלבשת מהגוף. ולא שלא היה עמו, אבל היה נסתר ממנו ועתה נגלה לו, כי "מלא כל הארץ כבודו" (ישעיה ו ג).
 
 "והארץ האירה מכבודו" (יחזקאל מג' ב). "ברוך כבוד יהוה ממקומו" (יחזקאל ג' יב). מציאותו ומעלתו הוא מקום עולמו, ואין עולמו מקומו. על כן העמיד כל העולם על הרוח, וקול ורוח ודבור זו היא רוח הקדש.
+
+> *So the Name with the threefold letters breeds its power: the Name is the letter's form, the letter its matter; א is the air that "decides between". The spirit binds the vapour (אד) of the seed; the worker needs a will, a former and a formed.*
 
 <sub>L100644</sub> על כן בהזכרת שמו עם האותיות המשולשות יוליד כח שמו שהוא צורה לאות והאות חומר לו רוח באות הראשונה שהיא א' רוח חק מכריע בנתים, וסוד בנתים בי"ן שי"ן מ"ם, כי סוד ב"ג הוא סוד ש"ם ורמזו "בשג"ם הוא בשר" (בראשית ו ג). ועל כן "לא ידון רוחי באדם לעולם" (שם). ובלי אדם רוח אדנ"י לעולם הוא שר בש"ם ב"ג. ועל כן א' ב"ג בסוד א"ה שהוא חצי השם כעין אל"ף בי"ת גימ"ל, מל"ת.
 
@@ -885,17 +1092,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **65.** To serve and bless in His Name (the OCR garbled at "ולשרתו ולברך"); one who mentions his Master's Name is blessed and receives the flow from it, as Moses, Joshua, Samuel, Elijah.
 
-<sub>L100739</sub> ודע כי אלה הרמזים הם פלאי פלאות חכמה, אך בך אל ואין עוד אפס אלהים. וגם כן הראשון פיאל והוא חצי השם השני, והמרובע עצמו על עצמו, וכפול פיא"ל הוא אריא"ל, ובחברך פיא"ל עם אריא"ל יבוא לך מכח שניהם כבשיא"ל והוא המשי"ח הכוב"ש בכ"ח כל אשר תחתיו, כמו שנאמר עליו "כל שתה תחת רגליו" (תהלים ח ז) אחר שאמר "תמשילהו במעשה ידיך". וכן כתיב עליו "וירד מים עד ים ומנהר עד אפסי ארץ" (תהלים עב ח).
+> *Four angel-names as four powers: פיאל (power in the mouth to speak), אריאל (a lion's strength), כבשיאל (conquering all), מתגיאל (a bit in the mouth: "במתג ורסן עדיו לבלום", Ps 32:9). They answer to the letters of the Name rolled with every letter of the alphabet in five vowels, through the seventy tongues.*
 
-ודע שבו הכל כי בו השכל. ואם כן הנה ששם כבשיא"ל מושל ושולט וכובש כל כח וכח, והוא שכל אחד. ולו שם חיה, כעניין חיה אחת יש ברקיע ששמה ישראל וחקוק על מצחה ישרא"ל. והנה הוא שכ"ל הפוע"ל אשר הוא רוא"ה ואינ"ו נרא"ה והוא מנהיג פועל ואינו נפעל פוע"ל בכ"ל ואינ"ו נפע"ל. והנה הם לכל רביע אלפא ביתא קכ"א אותיות ראשונות וקכ"א אותיות שניות וקכ"א אותיות שלישיות. והנה אלה קכ"א, ואלה עם אלה רמ"ב, ואלה עם אלה ועם אלה שס"ג.
+<sub>L100739</sub> ודע כי אלה הרמזים הם פלאי פלאות חכמה, אך בך אל ואין עוד אפס אלהים. וגם כן הראשון פיאל והוא חצי השם השני, והמרובע עצמו על עצמו, וכפול פיא"ל הוא אריא"ל, ובחברך פיא"ל עם אריא"ל יבוא לך מכח שניהם כבשיא"ל והוא המשי"ח הכוב"ש בכ"ח כל אשר תחתיו, כמו שנאמר עליו "כל שתה תחת רגליו" (תהלים ח ז) אחר שאמר "תמשילהו במעשה ידיך". וכן כתיב עליו "וירד מים עד ים ומנהר עד אפסי ארץ" (תהלים עב ח). ודע שבו הכל כי בו השכל. ואם כן הנה ששם כבשיא"ל מושל ושולט וכובש כל כח וכח, והוא שכל אחד. ולו שם חיה, כעניין חיה אחת יש ברקיע ששמה ישראל וחקוק על מצחה ישרא"ל. והנה הוא שכ"ל הפוע"ל אשר הוא רוא"ה ואינ"ו נרא"ה והוא מנהיג פועל ואינו נפעל פוע"ל בכ"ל ואינ"ו נפע"ל. והנה הם לכל רביע אלפא ביתא קכ"א אותיות ראשונות וקכ"א אותיות שניות וקכ"א אותיות שלישיות. והנה אלה קכ"א, ואלה עם אלה רמ"ב, ואלה עם אלה ועם אלה שס"ג. ואם כן חשוב ד' פעמים קכ"א לכל מספר תיבות אלפא ביתא אחת שלימה לארכה ורחבה, ויבוא חבור קכ"א עם שס"ג שווה לחבור פיא"ל עם כבשיא"ל ויעלה תפ"ד. וסודו מתגיא"ל שהוא משים בפיות מתג (גורפן) [ורסן] ובולמם מלדבר, כמי שרוכב על פרד ועל סוס. והרמז "אל תהיו כסוס כפרד אין הבין במתג ורסן עדיו לבלום בל קרוב אליך" (תהלים לב ט). ובעבור שהראשון הוא פי אל, שמורה שיש כח בפה לדבר. והשני הוא אריאל שמורה שהכח כח גבור כמו כח ארי בולע בפה תמיד. והשלישי כבשיאל שמורה שבכוחו כובש הכל. היה הרביעי מתגיאל שמורה שמתיש כל הכוחות בכוחו שהוא כולל כולם. ועל סבוב אלו הארבעה כוחות, שהם כנגד אותיות השם המתגלגלות עם כל אות ואות בה' ניקודים לכל אות ואות שבאלפא ביתא, וה' ניקודים הנזכרים לכל אות ואות של השם כמו שתשמע, יסובבו כל האלפא ביתות עד השלימם ע' לשון, שלא יחסר מהם דבור משולש באותיותיו. ויהיה מספר תפ"ד דעת"י וחכמת"י ז"ה בינת"י. ולכל אלפא ביתא שלם יהיה מספר כל תיבותיה כמספר דעת"י, וכללם כ"ב פעמים גלגל, והסוד דעת"י גלגל גלגל.
 
-ואם כן חשוב ד' פעמים קכ"א לכל מספר תיבות אלפא ביתא אחת שלימה לארכה ורחבה, ויבוא חבור קכ"א עם שס"ג שווה לחבור פיא"ל עם כבשיא"ל ויעלה תפ"ד. וסודו מתגיא"ל שהוא משים בפיות מתג (גורפן) [ורסן] ובולמם מלדבר, כמי שרוכב על פרד ועל סוס. והרמז "אל תהיו כסוס כפרד אין הבין במתג ורסן עדיו לבלום בל קרוב אליך" (תהלים לב ט). ובעבור שהראשון הוא פי אל, שמורה שיש כח בפה לדבר.
+> *The method: two wheels, of the tree of knowledge and of the tree of life, turning each letter against the others; the drawings follow.*
 
-והשני הוא אריאל שמורה שהכח כח גבור כמו כח ארי בולע בפה תמיד. והשלישי כבשיאל שמורה שבכוחו כובש הכל. היה הרביעי מתגיאל שמורה שמתיש כל הכוחות בכוחו שהוא כולל כולם. ועל סבוב אלו הארבעה כוחות, שהם כנגד אותיות השם המתגלגלות עם כל אות ואות בה' ניקודים לכל אות ואות שבאלפא ביתא, וה' ניקודים הנזכרים לכל אות ואות של השם כמו שתשמע, יסובבו כל האלפא ביתות עד השלימם ע' לשון, שלא יחסר מהם דבור משולש באותיותיו.
+על כן צריך המגלגל גלגל של עץ הדעת וגלגל של עץ החיים, שבם יגלגל כל גלגל מן א' עד ", ויהיה " אמצעי עונה לימין במקום י' ועונה לשמאל במקום א' בחזרת חללה, ויהיה כ' במקום ב', וכן עד ק'. ויהיה ק' עונה לימין בצורת " ולשמאל בצורת א', ויהיה הכל חוזר חללה בזה הגלגול. על כן האות השלישית מתחלת מן ג' והיא משלמת בת' של רש"ת שהיא תיבה שלישית בחזרת האחור, והגלגול ידוע אחר זה הציור, ואמנם זה ביאור צירוף השם עם האות. [ציור]
 
-ויהיה מספר תפ"ד דעת"י וחכמת"י ז"ה בינת"י. ולכל אלפא ביתא שלם יהיה מספר כל תיבותיה כמספר דעת"י, וכללם כ"ב פעמים גלגל, והסוד דעת"י גלגל גלגל. על כן צריך המגלגל גלגל של עץ הדעת וגלגל של עץ החיים, שבם יגלגל כל גלגל מן א' עד ", ויהיה " אמצעי עונה לימין במקום י' ועונה לשמאל במקום א' בחזרת חללה, ויהיה כ' במקום ב', וכן עד ק'. ויהיה ק' עונה לימין בצורת " ולשמאל בצורת א', ויהיה הכל חוזר חללה בזה הגלגול.
-
-על כן האות השלישית מתחלת מן ג' והיא משלמת בת' של רש"ת שהיא תיבה שלישית בחזרת האחור, והגלגול ידוע אחר זה הציור, ואמנם זה ביאור צירוף השם עם האות. [ציור]
+> *The first rows of the practice: א with the letters of the Name and the five vowels (as far as the OCR read them; check against the scan). Then ב and ג the same way.*
 
 <sub>L100789</sub> א"י" אי אי אָי אי אה" · אֶהַ · אק אֶחָּ אֶה או או או או או
 
@@ -909,13 +1114,19 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>L100813</sub> גר גר היה גָיָבָי גה גה גה גָהָ גְהָ גו גן גו גָןָ כו
 
+> *"עלה אלהים בתרועה" (Ps 47:6). The place's words: "it is fit for the kohen to serve Him and to bless in His Name, with strength and wisdom". Whoever uses the Name must be like those who dwell above, "beloved above and dear below" (Kiddushin 71a), and stand wrapped in his tallit, crowned with his tefillin, his house surrounded by its mezuzah: as שומר מצוה L5996 asks of the kohen who blesses.*
+
 <sub>L100818</sub> סוד השם הראשון לפי גלגולו "על"ה אלהים בתרועה" שהוא על"ה, מנהגת המי"ן בכללו, והמקבל כוחו גם הוא כ"ל הכ"ל, וראוי לכהן לשרתו ולברך בשמו בכ"ח בחכמ"ה, כי הוא כל"ל היו"ד גם כול"ל הי"ד, והוא מלאך שנקרא שמו ד"י מלא"ך אהובי והשיגה יד שכלו אל היותו במקום כ"ל האדמ"ה שהיא עושה מיני פירות, ויש לו ל"ב חכמ"ה שבו יכול לכלכל דבריו במשפט. ובהזכירו שם רבו לכל חפץ שיחפוץ יבורך ויקבל שפע ואצילות ממנו ויעשה השם חפצו ולא ישוב ריקם בדבר, כמשה וכיהושע ושמואל ואליהו ואלישע וכל הדומים להם.
 
 אך צריך המקבל כח בארץ שיהיה דומה לשוכני השמים בכל ענייניו כפי יכולת האדם הטוב החכם השלם. לא שיהיה דומה לשוכני בתי חמר אשר בעפר יסודם ותאבים להשתמש בעפרוריתם. על כן צריך המשתמש בשם, אחר שכל הכלים שמשתמשין בהם נמסרו בידו, שיהיה איש אלהים איש חמודות איש חסד אהוב מלמעלה ונחמד מלמטה, וכל המדות המזהירות הדעת שיהיה נזהר בהן. ויעמוד מעוטף בטליתו ומוכתר בתפליו ומוקף במזוזת ביתו, כדרך מי שמתחנן לפני מלכו שהוא אלהיו.
 
+> *"הגדול הגבור והנורא" heard by Him as the trumpet-call of His Name; its secrets passed on "from one to one". A run of letter-exchanges follows.*
+
 <sub>L100840</sub> והוא לפניו שומע תפלתו ומאזין תרועת הזכרת שמו הגדו"ל הגיבו"ר והנור"א, שסודם מ"ח רי"ו רסב"ו. וסתריהם נמסרים בקבלה פה אל פה ליחיד מיחיד ליחיד. והידועים בראשי תיבות ההו"ה ובסופי תיבות רא"ל שסודו ר"ש אל"ף למ"ד. הפוך ר"ש תמצא ש"ר, עשה מן א"ד אות אחת תמצא ה', קח פ' של אלף וחברהו אל ה' תמצא ה"פ, שים מן ל' על ל' כ"ף ותמצא חלוק ראשון בשניהם נ"י, חבר נ' אל ה"פ שהיה לך ותמצא הפ"נ, חבר הנשאר אל סוד ה"פ ותבין הסוד, וזהו ההו"ה.
 
 עוד קח פ"מ וצרפם אל ש"ר וישארו א"ד של ה' בצורתם הראשונה, וחברם אל הנשאר ותבין הסוד יותר מפר"ש. מלא מפר"ש בכל אותיותיו מ"ם פ"ה ר"ש שי"ן ושים ש"ם ואחריו ש"ם ואחריו ה"פ שהוא פ"ה הפוך, וחבר הנשאר אל ה"פ ותבין הסוד, חבר הכל ותמצא אשר הו"א אהו"ב לך. אם תדע לחשוק בו ולהדבק בו לעד.
+
+> *Man has צלם and דמות; the chariot has only דמות. "זה שמי וזה זכרי": the Name breeds likeness.*
 
 <sub>L100856</sub> על כן חבר הג' מדות ותמצא חות"ם החכמ"ה והיא חכמה חתומה בשם ונפתחת במפתח ב' שהוא ש"ר לבכי לב שר לבשר. והוא יחיד על כן זכה להיות כבוד ויהו"ה עמו. וסודו א' א"ל אל"ף אל"ף למ"ד, כללם צו"ר צרי זו ר"ש צור ושדי והבינם כי הם סתרי התורה. על כן האדם בעל צלם ודמות מצווה להיותו לומד מצות. צלם, צד"י למ"ד מ"ם, דקדק"ן בדברי"ם, וסימן ר"ב וכ"ל. ורמז עשו ויעקב בעניין מנחת יעקב ששלח לעשו.
 
@@ -931,6 +1142,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **87.** Those who did not know "שם בן יב שסודו חדש" are judged twelve months; כף זכות rises from below, from water, חסד, the moon; כף חובה comes down from above, fire from fire, judgment.
 - **69.** "שהכהן, כהן לוי ישראל"; "אם כן הכהן הוא אחד והוא שלשתם".
 
+> *On ספר יצירה 1:8, "if your heart runs, return to the place": gaze and turn back, like a flash, like the rainbow that takes all colours. The "sapphire brick" under His feet (Ex 24:10) is the white sefirah, the snow of "לשלג יאמר הוי ארץ" (Job 37:6). Yom Kippur, "one day", the day of the sefirah, when the kohanim atone for the year.*
+
 <sub>L101862</sub> ואמנם אחר דעתך אלה הדברים ויתעלה ויתגאה שכלך להשתכל בעליונים, השתכל. אבל "אם רץ לבך שוב למקום שלכך נאמר רצוא ושוב ועל דבר זה נכרת ברית" (ספר יצירה א ז), ועל דבר הזכרת דברות שהן ספירות מספרות. ועל כן בשמעך מהן קול דברים יהיה שובך במהירות אל (ועת) [הדעת] האנושית, ואחר כן אליהם והסתר פניך מהם, ובגלגול זה אם תברח מהם, תברח אליהם חללה כמראה הבזק, כמראה העגול, בסוד הקשת שהוא בצורת חמר ראשון שהוא מקבל המראים כולם הקבועים במציאות, כמו שהחמר מקבל הצורות כולן.
 
 וכמו שאלה חמש כך אלה חמש, וכמו שאלה ב' עליונים וב' תחתונים כן אלה. ואמנם מה שזכר בספר לפי הסדר ל"בנת"יבו"ת, ואמנם שהם פלא"ו ת' חכמ"ה, הוא רמז למעשה בראשית ולמעשה מרכבה מדרך "ותחת רגליו כמעשה לבנת הספיר". שהיא ספירה הנקראת ספירת הלבן והוא רמז לשלג שתחת כסא הכבוד שממנו נבראת הארץ. שסודו "כי לשלג יאמר הוי ארץ" (איוב לז ו). וביאורו י"ש ג"ל ה"ו וכללו ראוי להשיג משד"י. וזו היא הברית הנקראת בראשי"ת מצורפת עם מ 'ט ט ר רנ וסודו נתגלה ב"מ ת"ן תורה.
@@ -945,11 +1158,17 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 כי חתם חול בכל קדש בם חתם קדש בכל חול. חלק רוח ומים, חק מים לרוח, חק רוח למים. "חק נתן ולא יעבור", ועל כן חלקו רחמים, והסוד חלוק חמרים, כי חלקו חמר האדם שהוא חמר ודם, ועל כן דם מרוח גם רוח מדם. והבן אלה העניינים הם פלאות חכמה כי יש מאל"ף הכחו"ת וממנו קבלנום ועליהם בנה בתים.
 
+> *On "בשלשה ספרים": the Name threefold, 26 three times; ויסע, ויבא, ויט, "the שם המפורש in truth". The OCR of the next paragraph is badly damaged (check against the scan).*
+
 <sub>L101917</sub> בשלשה ספרים. בספירה של שם משלש בכ"ו, ועל כן ספ"ר ן' ספ"ר ו' ס"פ ו"ר משולש בסוד שמ"ו. והסוד שם ו' יסע שם ו"
 
 <sub>L101927</sub> יבא שם ו' יט, וזהו סוד השם המפורש באמת. טב"ע אי"ן לח"י וכולם אח"ד אח"ד אח"ד ט"ל יוצא משם ו"ז כ"ו, וכן שלש"ה ספרי"ם): כ" הי חפמ ה ה' תבונ"ה ה' דעית והסודי שלש"ה ה"ם הש"ם. הנה זכר ונקבה בזכר ונקבה בראם ועל כן סוד ההולות:-כך, חקק לה הצ"ל "ה חצ" זה ועל.כך חצל השם ככל השם, לכך השם חצי השם, חצי השם י"ה בכל השם יהו"ה, כי כל השם הוה משהיה חצי. ואלה הם גלגוליו והבינם.
 
+> *On "עשר ספירות בלימה": the sanctification said only among ten; the cantor, an elder weak in his inclination, the tenth.*
+
 <sub>L101936</sub> עשר ספירות בלימה. ואלה הם עשר ספירות מהאלוה, שכל האלהות מעושר מערשו. וזהו שמו מיוחד תי"ד קדי"ש אינו נאמר כי אם בעשרה, ' מתגלגלים וא' קטן שהוא ", ועל כן תשעה קטן קבלה מסוד י' רמז ואם הוא קטן הוא גדול מכולם כי הוא שליח צבור זקן, זקן חלוש ביצר. וכך צריך שיהיה שליח ציבור חלש ביצרו לשבח יוצרו בציור של ח"ת, ש"ל חש"ק. וסימניך "כ"י ב"י חש"ק ואפלט ה"ו אשגב ה"ו כ"י ידע שמי" שד"י עמ"י.
+
+> *On "עשרים ושתים אותיות": א"ר, the middle of the world; the שכל הפועל "sees and is not seen", light to the seeing, darkness to the blind. מצ"פ"צ again: gazing at the chariot "peeps through the lattices" (Song 2:9); ten sefirot in the flesh and ten in the mouth.*
 
 <sub>L101948</sub> ועשרים ושתים אותיות. סודם א"ר, אמצע כל העולם, אמצע העולמים, אלף רש, שר אלף. והוא סוד ישראל, סבוב המצות הם כולם תורה, סימן ותהר, הוסף ו" ועשרים שהוא קשור עם עשר ספירות בלימה והוא הקושר והקשר והתר שווים יעלה כתר"ו, וכתר עיר שמו "ורשעים בחשך ידמו" ששמואל א ב' ט). ואם שמו עיר יהיה אז מפורש ומפרש ספירות אותיות ומפרש לעם אותיות התורה. והכל או"ר מלא רוח הקדש שר ואלוף.
 
@@ -957,7 +1176,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 על כן מציצה במילה, כי " ספירות במילה " ספירות בפה יי" ספירות ביסודה בסבוביה סתרי פיו במילה סתרי מילה בפיו סתרי הויה בפה סתרי פה בהויה בעטרה שעטרה לו אמו. על כן ג' אמות דמות ג'
 
+> *The three mothers are the three fathers, the chariot. "אני יהוה הוא שמי" (Isa 42:8).*
+
 <sub>L101978</sub> אבות כי האבות הן הן המרכבה א" ה" ו" י" ד' אות יות גם האבות הן עשר ספירות בלימה א'ב'ג'ד' על כן של ש מאו"ת, של מקראות, אות של שם, שלש אותם, שתף אמ"ש יום, יה"ו רמז אני י" הו"א שמ"י, אבל עוד שתף "אני יהו"ה הו"א שמ"י" ועיין סופי תיבות ומצא שם. ועיין בראשי תיבות ותמצא האיש, חבר אני עם שמי ותמצא הוצאת יש מאין, והסוד איש מאין שיאמין בשם מלאכו מטטרון.
+
+> *אמ"ש: א, air, the law deciding between מ and ש; "כולן אדוקין זה בזה" (ספר יצירה 2:3): the Names exchange for one another.*
 
 <sub>L101987</sub> דע כי שלש אמות אמש הנזכרות הם אלף מם שין, וסודם אל מם מם שני, וכל מם יסוד. על כן אמר כ"ב אותיות יסוד, ותבין משם פניאל נפלאים מעשיך י". והסוד אלף מם שין מנשים לאף, וזהו מאמר "אלף רוח חק מכריע בנתים" פפר צירה), ומצורף חור פאל, כלומר כח חריף ודק. הנה מ"ש הוא ספר פרס או סם רם או מס מר קבוע, וזה סוד מס"ר ל"י כי ממירים תמיד השמות זה בזה כי זה קשור בזה. ועל כן אמר "וכולן אדוקין ז"ה בז"ה" (שם).
 
@@ -969,17 +1192,23 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ועל כן סוד שמ"ו וסוד שמ"א וכף זכות עולה מלמטה ממים מחסד מלבנה ומצדק, וכף חובה יורדת מלמעלה אש מאש מן המשפט. "כי באש יהוה נשפט" (ישעיה סו טז). ואילמלא מקרא כתיב לא היה אפשר לאמרו. וזה אמת כי סוד נעלם הוא, וממנה קשה וממנה רפה. כי מדת הדין של מעלה קשה מפני שהוא מהמשפט השוה הנידון בתשרי במאזנים של צדק, כי הוא דין ישר. ומדת הדין של מטה רפה מפני שהיא מהמשפט השוה הנידון בניסן בפלס של פסח ברחמים. ועל כן משם התחלת משיבת הימים והוספת האור בעולם, וחסרון הלילות והחשך מהעולם, בסוד מדת יום ומדת לילה על פי אור וחשך ויום ולילה וערב ובקר החתומים בתחילת היצירה והבריאה ביום אחד. וכן בצורה זו הארבע תקופות, כי השנים למדת רחמים רפה וקשה. ומסוד השם המיוחד תדע זה בצורת היותו מרובע, היות בו ב' אותיות שוות, ואחת בתכלית הקרבה להן והיא ו', ואחת בתכלית הרחק מהן וכשתשווה אלה השנים ותחברם ישיגו את הרחוק בשווי.
 
+> *Intercalation of the year, the world and the soul. The Name is יהוה on one side and אהיה on the other; ten sefirot, five against five, and the ו added: "ואהיה אצלו אמון" (Prov 8:30). "בה' בראם" (Gen 2:4): ה alone is the whole Name; 5² = 25 (כה). The tribe of Levi never served idols (Yoma 66b).*
+
 <sub>L102048</sub> והיודע סוד העבור שהוא סוד שנה ידע סוד העבור של העולם וסוד העיבור של הנפש. כי על כן היו כל האותיות כ"ב והיה שם השם מצד אחד יהו"ה ומצד אחד אהי"ה. כי הספירות הם מן א' עד י" והם ה' כנגד ה'. ועל כן נוסף ו" בסוד "ואהיה אצלו אמון" (משלי ח ל). וסוד אמון הוא סוד ארבע אותיות בסוד, שם תפארתך. ובסוד "שמן תורק שמך" (שיר השירים א ג), והן ארבעה אותיות.
 
 כי שם אות, סובל זכרות ונקבות. "והיה לאות", "אות היא לעולם". והסוד, באות ה' ברא העולם כמו בה' בראם, והוא י"ה, וסודו א'ב'ג'ד'ה', ה' ספירות, וכן י"ה, יו"ד ה"א. הנה ה' הוא לבדו כל השם. גם מדרך רבוע ה' שהוא כ"ה, שים עמו מלואו שהוא א' שרבועו בעצמו הרי אכ"ה, וסוד העבור אכ"ה הכ"א. וכן ו" הוא אהיה א'ב'ג'ד'ה'ו', והסוד של השמ הוא :כ א'ביגד' -א'ביגיד'הי א'ביג'ד' הי יל- יי ה לקה והתיבות ד'הו" וצירופו הו"ד, והוא סוד השם המשולש המתגלגל ברבועו שהוא שם גדול ונורא.
 
 ומתגלגל בסימני י"ה מכל צד ואפילו באלכסוניו להורות שבו השם משגיח בעולמו מכל פנה ומכל פאה. והנה בגלגול זה השם שסודו ל' הוה כ"ו היה י"ו יהיה, יעלה הנסתר ויכל"ו וסימניך "ויכלו השמים והארץ". וסודו ע"ב הוא גלגול חסד והשאר גלגל הרי גלגול גלגל, גלגל גלגול. והוא אהי"ה והכל חל"ק, לק"ח, והנסתר להלהי הוה מ"ר לול יהו"ה: היה הוהי להיה, ולך פלח- לור לוי וזה יובן סודו ממאמר שב"ט לו"י לא עבד ע"ז לעולם.
 
+> *The place: "the kohen is levi, and Israel is under the kohen and the levi; the kohen is kohen, levi and Israel" — one, and all three (as שומר מצוה L4887). Then the narrowing: seventy nations, twelve tribes, one tribe, one family, one man, the high priest; and in being, the holy spirit, spirit, water, fire.*
+
 <sub>L102080</sub> אמנם אנו"ש הוא אשר נאמר עליו "אז הוחל לקרוא בשם יהוה" (בראשית ד כו), והיה זה כנגד זה. גם אליהו הנביא הוא משבט לוי, כי הכהן הוא לוי, וישראל הוא תחת הכהן והלוי, שהכהן, כהן לוי ישראל. תוך התיבות ש"ר הו"א, ראשי תיבות כל"י והוא שם מן ע"ב, סופי תיבות נל"י, שלשתם שר הוא יכללני. כהן ולוי וישראל, וה"ו יל"י סודו נודע לכן ראשו וה"ו יל"י. והלוי הוא לוי וישראל.
 
 והישראל הוא ישראל לבד. אם כן הכהן הוא אחד והוא שלשתם, והסוד כי ישראל הוא כלל אומה נבחרת מבין כל האומות ונבדלת לעבוד את השם בעבודה מיוחדת מובחרת ונבדלת מכל עבודות האומות. ומהכלל ההוא השני הנבדל מכל האומות אשר היה כללם יחד נכלל בשם המין שהוא שם אדם. בסוד שמ"א ד"ם, גם שמ"א ד"י, כי אמ"ש עם אש"ם דדי"ם מבדילים ביניהם, כי שניהם מעש"ה מרכבה, בסוד ש"ם בש"ם. הנה יצא מהם כלל אחד יותר נפרט, והובחר והובדל לעבודה מיוחדת מובחרת מובדלת מעבודת הכלל הראשון, ומעבודת הכלל השני.
 
 והכלל הא' כולל ע', והכלל הב' כולל י"ב, והג' הוא שבא אחד מי"ב, והד' הוא משפחה אחת משבט, והאחרון הוא איש כללי והוא הכהן הגדול מאחיו, ואינו משתנה כי אם בדורות. כן במציאות הכלל הראשון רוח כללי והוא רוח הקדש, וממנו רוח פרטי, וממנו ומהפרטי מים, וממנו ומשני הפרטים א"ש, וממנו ומשלשתן יסד מעונו.
+
+> *אמ"ש read many ways: air, water, heaven; good, evil, and peace deciding; אופן, מלאך, שרף; and "truer than all", אמת, שקר and מ deciding, which is the Name. Every creature has a form, a number and a name: letters, numbers, Names (אב"ג).*
 
 <sub>L102111</sub> הנה כבר רמזתי לך סוד האמות שהן אמ"ש שכוללים שלשת מיני אדם. והם, אנשים מלאכים שדים, וכן הנפרדים המדברים עם הנביאים הם מתהפכים בצורות משונות לפי מזג כל נביא ולפי מקומו ולפי חכמתו ולפי מחשבותיו ולפי זמנו ולפי דורו. באמרם פעמים אנשים פעמים נשים פעמים מלאכים פעמים רוחות. עד שאפילו על משה רבינו ע"ה נאמר קרוב לכיוצא בזה. כאמרם, על הים ראהו כגבור עושה מלחמה, ועל הר סיני ראהו כשליח ציבור מעוטף בטליתו, והראה לו קשר של תפילין, מסוד "וראית את אחורי" וכו'.
 
@@ -991,9 +1220,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **46.** The fingers as the sefirot: "ולפי זה נחלקו ידי הכהן בשמונה אצבעות לד' חלקים בברכת כהנים", the thumbs alone; the fingers set as the letters of the Name.
 
+> *Ten Names against the ten sefirot (אהיה, אל, אלוה, אלהים, אדני, שדי, צבאות ...): so the Name is called יוד, ten. יה three times is 45, אדם: "the secret of the name אדם is the Shekhinah". "הבן בחכמה וחכם בבינה" (ספר יצירה 1:4).*
+
 <sub>L102278</sub> ואלה עשרה שמות כנגד י" ספירות, ועל זה נקרא שם יו"ד, ד' לעצמים, ו" לכינויים, וכולם " לפי צורה זו, [...] אהיה אל אלוה אלהים אדני שדי צבאות ל' ל' ל' מ' נ' ש' צ' ת', והנשארים א' א' ו' ה' א' ה' י" א' ד' " ד' " ב' א' ו'. ומספר כולם יחד מני"ן עשר"ת. וסוד השלשה נשלם י"ה י"ה י"ה הרי נשלם אדם, והרמז כל אדם שלם, כל שלם אדם, וזהו כלל שם אדם.
 
 וסוד שם אדם הוא שכינה, על כן דמות אדם למעלה מהכל, כי הוא שלם מהכל. ואשר ידע ד' שמות העצ"ם כבר החכי"ם שכך מספרם. וכן כתיב "גלמ"י ראו עיניך ועל ספרך כולם יכתבו" (תהלים קלט טז). וסוד ספרך הוא שמך. והנשארים מהמיוחדים המשותפים הם בסודם הבי"ן, כי האדם אם החכי"ם הבי"ן, ואם הבין החכים. ועל כן אמר ב"ספר יצירה" "הבן בחכמה וחכם בבינה בחון בהם וחקור מהם". כלומר שיהיה בוחן בספירות החכמה והבינה ויחקור מהספירות הבינה והחכמה וכך יכיר את בוראו בהעמידו כל דבר על בוריו.
+
+> *The two heads of the year, Nisan (the lamb, the sun, the day) and Tishrei (the scales, the bound ram, the moon, the night): both R. Eliezer and R. Joshua were right (Rosh Hashanah 10b). A run of calendar-numbers follows.*
 
 <sub>L102310</sub> וכשתחלק הסוד לשנים תמצאם בחכמה ובבינה, והנה סודם ק"ן בפסח במאזנים המעלה מתשרי ניסן מניסן תשרי. וזהו סוד מנין עשרת כי מקח השר בעשור והוא טלה לניסן הנאחז בסבך בקרניו, ושופרו תתקע בתשרי ובעשור כפרה, וניסן שהוא פלס שעשו ממזלו המצריים פסל הוא ראש השנה לחדשים. והנה הוא התחלה לתקופות אלדא בלהו וכו" הנמנים לפי מהלך החמה, שהשנים לה והימים תחת ממשלתה. על כן היום גובר באריכות ובכח וסודו אש ורוח לחמה ומאזנים שהוא מזל תשרי והוא זכרון האיל הנעקד הוא ראש השנה לשנים.
 
@@ -1003,15 +1236,27 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 סודו ידוע מן שתוף שבתי עם לבנה, ראש תוך סוף, ורמזים די לבעלי הרזים. וסוד ברי"ת יחי"ד עם לשון ועם מעור יתרון של מעורב, והסוד יתרון עולם כשר, שר כעולם, הגלגל העשירי, וזה סוד כל התורה כעניין "יש יתרון לחכמה" (קהלת ב יג).
 
-<sub>L102346</sub> ונמנו הספירות באמצעות להעיר על פנימיותן ועל חיצוניותן, כלומר להורות בם צורות המדות העליונות והתחתונות שהם נחלקות בצורות רבות, גוונין גוונין בסוד דמות הקשת. מדת הדין קשה וקשה מהקשה, ומדת הדין רפה ורפה מהרפה. וזו חלושה מזו, וזו חזקה מזו, וזו מזו, וזו מזו. וכן בכולם בצורת האצבעות הפועלות העליונות הראשונות שהן י', וליד ימין אחד נבדל מנהיג גדול חזק, על כן שמו גודל. ואצלו ארבעה כל אחד מהן יותר רחוק ויותר חלוש ויותר מעט צורך לגודל ממנו, ועל כן היה הגודל הימני פועל ראשון וכנגדו השמאלי יותר חלוש ממנו וכן כולן. ולפי זה נחלקו ידי ה**כהן בשמונה אצבעות** לד'
+> *CLUE, the fingers as sefirot. The attributes come in shades, harsh and harsher, soft and softer, like the fingers: the right thumb, "גודל", the strongest, four weaker beside it, and the left weaker than the right.*
+
+<sub>L102346</sub> ונמנו הספירות באמצעות להעיר על פנימיותן ועל חיצוניותן, כלומר להורות בם צורות המדות העליונות והתחתונות שהם נחלקות בצורות רבות, גוונין גוונין בסוד דמות הקשת. מדת הדין קשה וקשה מהקשה, ומדת הדין רפה ורפה מהרפה. וזו חלושה מזו, וזו חזקה מזו, וזו מזו, וזו מזו. וכן בכולם בצורת האצבעות הפועלות העליונות הראשונות שהן י', וליד ימין אחד נבדל מנהיג גדול חזק, על כן שמו גודל. ואצלו ארבעה כל אחד מהן יותר רחוק ויותר חלוש ויותר מעט צורך לגודל ממנו, ועל כן היה הגודל הימני פועל ראשון וכנגדו השמאלי יותר חלוש ממנו וכן כולן.
+
+> *"So the kohen's hands are divided, eight fingers in four parts, in ברכת כהנים, each thumb alone": בב"א בב"א, 2-2-1 and 2-2-1, the 1-2-2 2-2-1 of שומר מצוה L5962. With the ten toes, twenty; with the two covenants, twenty-two, the letters.*
+
+ולפי זה נחלקו ידי ה**כהן בשמונה אצבעות** לד'
+
+> *The letters of the Name set on the fingers: the right thumb as א, the two equal fingers, the middle one (the tallest, third from the thumb) between, the little finger as ה; on the left the little finger ו and the thumb י, "and the Name is completed in them". The drawing and the table are in the scan (the list on the last page).*
 
 <sub>L102364</sub> חלקים ב**ברכת כהנים**. והגודל הימני לבד והשמאלי לבד, והסוד בב"א בב"א, ועל כן "קר"ץ מצפון בא בא" (ירמיה מו כ). והנה הם עם אצבעות הרגלים שהם י' כולם כ', חבר אליהם ב' בריתות באמצע הרי כ"ב. כן חלק האותיות ושים גודל ימין בצורת א', והשנים השווים זה ימיני וזה שמאלי, ואצבע צרדה באמצע שהוא הגבוה והוא השלישי לגודל, והקטון בצורת ה'. וכן ליד שמאל יהיה הקטון ו', והגודל בצורת י', ויושלם בהם שם השם ויוזכר ויצויר בצורה זו: [ציור]
 
 <sub>L102374</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
 
+> *Fourteen joints in each hand (יד). The feet move, the hands act; the tongue's covenant leads to the world to come, the flesh's to this world. ספר יצירה's end: "He made a covenant with him, bound the 22 letters to his tongue".*
+
 <sub>L102377</sub> ועל כן יו"ד היא בעלת שם כללי כמו קהלת יעקב, ויד קשרים בכל יד שהם רמז שד"י. והרגלים בעלי התנועה כמו שהידים בעלי המעשים, אבל הידים מורכבים מתנועה ומפועל. והנה בעל הברית הוא הלשון ופעולתו הדבור, והוא כלי מביא לידי חיי העולם הבא את המתנהג ממנו כראוי לו. והמילה הוא כלי מביא לידי העולם הזה לראוי ולמוכן, ושאר כלים לתקון אלה גם אלה לתקון אחרים, אך אות ברית חתום לזה ואות ברית חתום לזה.
 
 ואמר בסוף הספר "כרת לו ברית" וגו', "וקשר לו כ"ב אותיות בלשונו", מה עשה הוא ע"ה "משכן במים" בחסד, "דלקן באש" בדין, "רעשן ברוח" ברחמים, "בערן בשבעה" במאור העין, "נהגן בי"ב מזלות" בהשגחת השכל. הא למדת שמתוך כך גלה לו את סודו. וכבר הודיעך שזה אחר עיון שכלי והשתדלות רבה מאמרו "וכיון שצפה" וכל הנמשך אליו וכו'.
+
+> *The depth of the sefirot has no end: ten upon ten. Gaze "running and returning", "before One what do you count?" (ספר יצירה 1:7); curb the mouth, lest the soul part from the body in longing. "For this a covenant was made": of tongue and flesh, the heart deciding.*
 
 <sub>L102403</sub> ואמנם מה שזכר עמק הספירות וקראן בשם מדה שאין לה סוף כלומר תכליות אלו העניינים הם בלתי מושגים לנו. וכשנחקרם, תכליתנו שנדע מהם ונכיר בהם שאדון יחיד אמ"נ (אל מלך נאמן) מושל בכולן ממעון קודשו ועד עדי עד. ואמנם ציוונו שצפייתנו בספירות תהיה מאירה ובלתי מאירה, פעם נשיג ופעם לא נשיג. אבל להגיע אל סוף אי אפשר מפני שאין לספירות תכלית כי אם י', ולחבור י' על י' אין תכלית ואין סוף.
 
@@ -1022,6 +1267,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 ### L102671–L102885
 
 - **100.** The same line of ספר יצירה in נר אלהים: two palms, "ב מדות אלוהיות"; one covenant in the mouth and one in the flesh, and the tongue the true judge between them.
+
+> *יצירה is said only of what has matter: the work of creation, and the chariot nearer to the divine. Letters on the page live by those who write them; letters in the heart, by the שכל הפועל, through צירוף, exchange and number.*
 
 <sub>L102671</sub> וידוע לכל משכיל שאין שם יצירה נופל על דברים נפרדים מכל חמר, אבל נופל על מה שהוא בעל חמר, ר"ל על צורות החמריות כולן שהן הטבעיות. ועוד נקרא יוצר בראשית ולא נקרא בורא בראשית, כי מעשה בראשית לבד הוא מעשה הטבעיים כולם. וגם נקרא (ששה) [מעשה] בראשית וגם מעשה מרכבה שהוא חכמת האלוהות, נאמר בו מעשה מפני שגם הוא מעשה באמת, והוא קרוב לעניין האלוהי יותר ממעשה בראשית. אבל מעשה מרכבה הוא כולל העניינים הגבוהים הנעלמים מעיני בשר והנגלים לעיני השכל האלוהי.
 
@@ -1060,6 +1307,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 והראשונים מכריעים והשניים תחתונים והשלישיים עליונים. ושם הקור תחתון והחום כנגדו עליון מפני שרומו של עולם לפי השמש שהוא סבת החום ההוא בתקופת תמוז, ותחתיתו הוא בתקופת טבת אע"פ שהמקומות הפוכים בזה כי הצפון קר בטבעו, ותקופת תמוז צפונית לשמש, והדרום חם בטבעו ותקופת טבת דרומית לשמש. אבל הוא זכר זה מפני שזכר השנה והיא מיוחסת לשמש לבד, והשמש פועל באש, והירח במים, ושאר כוכבי לכת ברוח בכלל, וי"ב מזלות בעפר המורכב מארבעתם.
 
 ועל כן נחלקו לארבעתם טא"ק אש, שב"ג עפר, תמ"ד רוח, סע"ד מים. והשתתפו עם כוכבי לכת בצורת א"ח שמ"ן תב"כ ס"ל גד"ש קד"ץ טע"ם, ב' לב' וי" לה' (שנימלות לשני כוכבי לכת ועשרה מזלות לחמשה כוכבי לכת).
+
+> *The seven doubled letters (בג"ד כפר"ת). Spirit, water and fire are "carved and hewn"; "וצר בהם" comes after the combining: knowing the Creator, His Name and His secret, which is prophecy, comes only after the secrets of צירוף.*
 
 <sub>L102885</sub> ואחר שזכר אמ"ש שב ופירש בג"ד כפר"ת שהן ז' אותיות. זכר בם סוד בנייניהם עד ז' והוא מה שאפשר לצרף בקלות. ודע שמה שרמז למעלה בעניין הספירות באמרו " ספירות בלימה אחת רוח אלהים חיים, ומנה אותם אחת אחת. ושם תחילה הראשונה מהם רוח הקדש, וזכר שהיא משותפת בקול ורוח ודיבור. ועוד אמר שתים רוח מרוח, וזכר שם חקיקה וחציבה אשר חקק וחצב בה כ"ב אותיות. וכך זכר במים ובאש חקיקה וחציבה, הנה זה גלה לך שאין שם צירוף כי אם חקיקה וחציבה בעניינים.
 
@@ -1465,15 +1714,23 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **4.** When the breaches multiplied the priests were kept from blessing with the Name as written; it was agreed that they bless with it as written in the Temple and by its substitute in the country. Those who broke through had the secret of the Name and broke the fence of the Torah.
 
+> *אור השכל's plan, ten parts, each named by letters: the sixth (ש ת) the unity of the Name; the seventh (ת ש ר ק) the turning of letters: צירוף, exchange, weighing, gematria and initials.*
+
 <sub>1.13</sub> והחלק השישי כולל שתי אותיות, והם ש'ת', ואותם כוללים שני חלקים מסומנים באותיות א'ל', ובהם אכלול שני ענינים. הא' אשר סימנו א'. יכלול אותיות השם המיוחד. והב' אשר סימנו ל', יכלול ענין הוראתם, ולפי נקרא שם זה החלק הששי יחוד השם:
 
 <sub>1.14</sub> והחלק השביעי כולל ארבע אותיות, והם ת'ש'ר'ק', ואותם כוללים ארבע חלקים מסומנים באותיות ע'פ'י'א', ובהם אכלול ארבע ענינים. הא' אשר סימנו ע', יכלול צירוף האותיות. והב' אשר סימנו פ', יכלול תמורת האותיות. והג' אשר סימנו י', יכלול משקל האותיות. והד' אשר סימנו א' יכלול גימ' ונוטריקון וראשי תיבות ותוכי תיבות וסופי תיבות, ולכן נקרא שם זה החלק השביעי בכללו הפוך האותיות:
 
+> *The eighth (ה ו ה): saying the Name with its vowels, the secrets of the vowels, letters with vowels.*
+
 <sub>1.15</sub> והחלק השמיני כולל שלש אותיות, והם ה'ו'ה', ובהם כוללים לשלשה חלקים מסומנים באותיות ז'כ'ר', ובהם אכלול שלשה עניינים. הא' אשר סימנו ז', יכלול סוד הזכרת השם בניקודיו. והב' אשר סימנו כ', יכלול סתרי הניקוד. והג' אשר סימנו ר', יכלול ענין שתוף האותיות עם הנקוד. ועל כן נקרא שם זה החלק השמיני בכללו מבטא השם:
+
+> *The ninth (ו ה י ה): binding the upper and lower powers by the Name, "forbidden and permitted"; the tenth: the form of prophecy.*
 
 <sub>1.16</sub> והחלק התשיעי כולל ארבע אותיות, והם ו'ה'י'ה', והם כוללים ארבע חלקים מסומנים באותיות צ'ד'י'ק', ובהם אכלול ארבע ענינים. הא' אשר סימנו צ', יכלול קשר הכחות העליונות והתחתונות בשם. והב' אשר סימנו ד', יכלול כמות השמות שבהם קושרים ומתירים. והג' אשר סימנו י', יכלול איכות הקשר וההיתר. והד' אשר סימנו ק', יכלול תועלת הקשירה וההתרה. ונקרא שם זה החלק התשיעי בכללו סוד איסור והיתר:
 
 <sub>1.17</sub> והחלק העשירי כולל חמש אותיות, והם ו'י'ה'י'ה', ואותם כוללים חמשה חלקים מסומנים באותיות ל'ב'ר'כ'ה', ובהם אכלול חמשה עניינים. הא' אשר סימנו ל', יכלול השגת השכל. והב' אשר סימנו ב', יכלול צורת השגתו. והג' אשר סימנו ר', יכלול תואר דברו עם הנביאים בכלל. והד' אשר סימנו כ', יכלול ההבדל אשר בין המשיגים והמתנבאים. והה' אשר סימנו ה', יכלול ציור הכרח השפע המביא לדבר ולחבר, והנה ראוי שנקרא שם זה החלק העשירי שהוא התכלית האחרון צורת הנבואה:
+
+> *The ten parts by name: the first is "fencing the breaches".*
 
 <sub>1.18</sub> ואחר שהשלמנו הי' חלקים, לפני סדוריהם נכלול שמותיהם בסדר שוה יחד. ואלה הם הא' גודר פרצות. והב' כולל מצות, והג' סוד לשון הקודש. והד' סוד אותיות היצירה. והה' שלוש הדבור. והו' יחוד ה'. והז' הפוך האותיות. וח' סוד מבטא השם. והט' סוד איסור והיתר. והי' צורת הנבואה. ואחר שזכרנום בכלל נשוב, לפרשם בכלל כל חלק וחלק כפי מה שסובל מהפירוש, כאשר תשיג קצור יד שכלינו, אחר היותינו בטוחים בכח העליון המעורר דעתינו לזאת ואם לא היינו ראויים לכך:
 
@@ -1481,11 +1738,17 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>2.1</sub> חלק א' ענין א' סימן א' כולל גדר כל הפריצה:
 
+> *The place. Why the book opens with fences: many of the wise stumbled. "Since the breaches grew, the kohanim were kept from blessing with the Name as written; it was agreed they bless with it as written in the Temple, and by its substitute outside" (Sotah 38a). The rule of the Name in the blessing is itself a fence.*
+
 <sub>2.2</sub> תחלת מדרגות כל מבקש ה' לכבודו, הוא שלא יפרוץ גדר פן ישכנו נחש, הרגיל לבוא בפרצות לנשוך, שעל זה רמז שלמה החכם באמרו בקהלת [י, ח ] חופר גומץ בו יפל ופורץ גדר ישכנו נחש, ומפני שזה החיבור כולל ענינים זרים מאד מאומתינו היום בדורינו זה, התחלנו בו בענין גדר הפרצות אשר בימים הקדמונים נכשלו בהם רבים מן המשכילים, כמו שייעד להם דניאל באמרו יבקשו להעמיד חזון ונכשלו, ואמר [דניאל יא, לה] ומן המשכילים יכשלו, ונתן טעם לדבר, באמרו לברר וללבן וכל הנמשך לזה, עד שאמר כי באחרית הימים ישוטטו רבים ותרבה הדעת, מפני שאמר [עמוס ח, יב] (ירמיה בי עוד הרע) ישוטטו לבקש את דבר ה' ולא ימצאו, כי משרבו הפרצים מנעו מאז הכהנים מלברך בשם **ככתבו**, אבל הסכימו שיברכו את העם בשם במקדש **ככתבו**, ובמדינה בכנוייו [סוטה לח, א]:
+
+> *Faith received in childhood must be understood when the mind grows ("פתי יאמין לכל דבר", Prov 14:15); the nurse gives milk, not bread: the deep belief is a drug of life to the wise and of death to fools.*
 
 <sub>2.3</sub> והנה הפרוצים בדעתם סוד ה', היו פורצים גדר התורה והמצוה, והיו מפסידים האמונה כשהיו מגיעים לדעת שהאמונה האמתית היתה הפך מחשבתם השקרית ומדמיונם הרע, וזה שהאדם המאמין דבר אחד ואין בידו מאזני שקל והשקול, אם האמונה ההיא אשר קבלה בימי קטנותו, אשר לא היה אפשר להיותו מאמין זולתה לפי מיעוט שכלו שאם לא היה מקבל שום אמונה, היה נשאר תמיד כבהמה בצורת אדם, ראוי עם כל זה אחר הגדיל שכלו שיחקור, וישים דעת באמונתו המקובלת, וילמוד עד שיוצאנה לפועל מושכל, שעל זה נאמר [משלי יד] פתי יאמין לכל דבר וערום יבין לאשורו, ואם הוא תמיד באמונה מקובלת בלתי מובנת, לפי הראוי להבין בה על פי המושכל האלהיי, הנה הוא עודנו עומד בפתיותו, ובהבינו אמנתו אשר קבל בקטנותו, הנה נעדר ממנה מקצת הפתיות ושב מבין, וכך עולה ממדרגה למדרגה מעט מעט, ושכלו מתגדל בכל יום בעיינו בעניינים המושכלים אשר קיבלם, מרומים נמשכים אחר המורגשים, ואין ראוי לחשוד יולדיו או רבותיו ומלמדיו, מפני שלא גלו לו סתרי האמונה בקטנותו כי לא נשאר בעדם, אבל נשאר בעד חלישות שכלו, כמו שאין ראוי שיאשים מיניקתו אשר היניקתהו מחלב שדיה בעבור שלא האכילתהו שאר המזונות העבים מיד, שהרי אם היתה עושה כן היה יותר קל עליה מאד לפרנסו מחוץ, ממה שתפרנסהו מדמה, אבל היא כוונה להחיותו בחכמה ולא להמיתו במזון שאינו ראוי לו, שידוע כי הלחם והבשר והיין, אע"פ שהם חיים לגדולים שכחם סובלם, הם סם המות לקטנים שאין כחם סובלם, כן ענין קבלת האמונה המושכלת עם המקובלת.
 
 שאע"פ שהמשכלת סם חיים למשכילים אשר דעתם סובלה, והיא סם המות לפתאים אשר אין דעתם יכול לסבלה, ועל כן משיגלה אדם האמונה האמתית למשכיל ישיג דעתו אם סובל אם לא, וזה לך האות אם ישמח בה, ולא יבהל בשומעו סודה, ולא יפרוץ גדריה, אשר הם לה מפתחות למנעול שבשניהם, ישמר הגן מליכנס בו חיות רעות, תבין מיד שזה המקבל האמונה המשכלת הוא החכם, ומבין מדעתו, ותן לחכם ויוסיף עוד הודע לצדיק ויוסיף לקח, ואל תמנע טוב מבעליו בהיות לאל ידך לעשות:
+
+> *Test the listener with an easy secret first; if he is alarmed, mend the breach at once without his noticing: "the fencer of breaches".*
 
 <sub>2.4</sub> ואמנם אשר תגלה לו סוד אחד, ויבהל וישתומם עליו ויחשוב שסר מעליו כח אמונתו, ושאתה שכל בעיניו או מין ואפיקורוס, אל תאכילהו סם חיים פן תמיתהו, ונפשו מידך יבוקש, שכבר הזהירך שלמה עליו באמרו [משלי כג] באזני כסיל אל תדבר כי יבוז לשכל מליך, ואל תשג גבול עולם אשר גבלו ראשונים, וכפי הענין הזה תבחן כח כל מקבל דבר מושכל או מקובל, ותבינהו כפי מה שהוא, והסוד הראשון אשר הגלה לו יהיה מן הקלים אשר בפיך, לא מאשר בלבך אשר לבא לפומא לא גלי, ובעשותך כן תתן לכל אדם חקו, ותמשך אחר דרכי ה' יתברך אשר נותן לחם לכל בשר, ומשביע לכל חי רצון, כל חי משביע לכל חי, מרצונו כאשר ירצה כפי מה שהכיר בו, והשתדל בענין זה לתת לאיש כדרכיו וכפרי מעלליו, ואם יצאו מפיך דברים מורים אשר פרצת הגדר אצלו, רוץ מהר וגדור מה שפרצת, עד שתהפך כוונתו אל אשר היה בו מתחלה, ועשה בתחבולה עד אשר לא ירגיש בך ולא ישיג כוונתך בשום פנים, ובזה תקרא גודר פרצות:
 
@@ -1493,19 +1756,33 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **5.** He chose four letters for His unique Name, "וצוה את משרתיו הכהנים לברך בו את עמו המיוחד", a unique people as the Name is unique; the blessing comes through a unique tribe; "בחר ברכה מיוחדת, ואם היא משולשת כמו ששמו אחד משולש", as His people is one and threefold: כהנים לוים וישראל.
 
+> *All His names follow the one Name, as all being follows His existence; the Name is the root of the mention (זכר), kingship of dominion, the One who sits of the throne.*
+
 <sub>7.5</sub> והנני רומז סודם לבעלי השכל, אין ספק שהנמשך אחר הממשיך הנמשך פחות ממנו בהיותם משני מינים, אבל בהיותם ממין אחד יתכן היותם שוים במעלה, ואע"פ שאינם שוים במציאות, ומפני היות הנמשך או הממשיך אחד מהג' חלקים, והם נבדל או כח בלתי נבדל או גוף, נצטרך להכריך בשכל מי נמשך אחר מי מאלו הג', ובדעתינו שהשכל הנבדל מושך ואינו נמשך ודע שהכח הוא האף נמשך אחריו והוא בלתי נמשך אחר אחד מהם, ובדעתינו שה' שהוא הסבה הראשונה לכל המציאות, הוא מחויב המציאות בבחינת עצמו, והוא שכל בעליונה שבכל מדרגות המציאות, ידענו ג"כ מזה שהכל נמשך אחר עצמו, וכל מה שידומה מהתוארים המיוחסים אל עצמו, כולם נמשכים אחר עצמו, אחר שאין בעצמו שום הרכבה, שאם היה מורכב לא היה מחויב המציאות בבחינת עצמו, אבל בבחינת שני חלקי הרכבתו, וכל הרכבה הוא מקרה שקרה לנרכב, וכל מורכב יש לו מרכיב, וכל זה כבר התבאר במופתים בספרי החכמה, ואם כן כל שם שיורה עליו יהיה שם מורה על מציאותו או על הבדל שבו נבדל מזולתו, וזהו מנהג הוראה על העצמים בהבדלים, או יורה על תאר מיוחס אליו, או על היותו פועל, או על מה שידמה שום שלמות בתחלת מחשבה אצל ההמון, אשר אין להם השגה שמציאותו כי אם בקבלה, ואם כן הנה יהיו כל שמותיו נמשכין גם כן אחר השם המיוחד לו, כמו שכל נמצא נמשך אחר מציאותו, ויהיה השם הנכבד והנורא הנקרא שם המפורש לבדו ראשית לו כל שמותיו, כמו שהוא עצמו ראשית לכל העצמים, והוא כלם בפעל, והם כלם עומדים בכחו, ומפני שהשם עקר לזכר, והזכר אינו כי אם בשם ימשך הזכר אחר השם, ומפני שהמלכות עקר לממשלה, שכל מלך מושל ואין כל מושל מלך, תמשך הממשלה אחר המלכות, ומפני שהעצם הראשון עקר לכל עצם, ימשך כסא העצם אחר העצם היושב עליו, ואם היה היושב על הכסא גוף, היה צריך אל כסא שהוא גוף לשבת עליו, אבל ה' יתברך שהוא אינו גוף ולא כח בגוף, אינו צריך אל כסא שישב עליו, אבל אם יוחס לו שם כסא יהיה הכסא ענין בלתי גוף:
+
+> *No name can show His essence; the שם המפורש shows that He is, and how utterly He differs from all else.*
 
 <sub>7.6</sub> ומזה תבין שהכסא ההוא הוא ענין מעולה, ואעפ"כ הנה השם עליו בדמות, והנה ה' נצב עליו [בראשית כח, יג] על הסלם על דרך משל, ואחר שהדבר כן איך יתכן למצוא שם שיורה על אמתת מהות עצמו יתברך שהוא ענין בלתי מושג בשכל, ואיך הושג בשאר השגות שהם למטה מהשגת השכל, ואמנם יורה שמו המפורש על מציאותו, ויורה על הבדלו מזולתו וההבדל ההוא אינו הבדל עצמו מעצם זולתו לבד, אבל הוא הבדל עצמו תכלית ההבדל מעצם זולתו, וגם הבדל ענייני עצמו מענייני עצם זולתו תכלית ההבדל, אשר אין הבדל גדול ממנו, כמו שנאמר בחלק הקטן הבא אחר זה:
 
+> *The place, and the heart of the matter: of 22 letters He chose four for His Name, "and commanded His servants the kohanim to bless with it His chosen people, as His Name was chosen from the letters". One Name, one tribe, one blessing; and threefold as the Name is one and threefold, as the people is one and threefold: kohen, levi, Israel.*
+
 <sub>7.7</sub> ואמנם בזה אודיע בו אי זה אותיות הם שנתיחדו להיותם שם לו יתברך שמו, והוא שנאמר שהאותיות כולן כ"ב, ובחר ה' מהן כשהודיע זה לבעלי הלשון ד' אותיות, ובא להורות בם מציאותו, וראה שלא היה אפשר להורות על מציאותו המיוחד כי אם בשם מיוחד, וצוה את משרתיו הכהנים לברך בו את עמו המיוחד המובחר משאר אומות, כמו שנבחר שמו משאר אותיות, ואע"פ שכלן הן אותיותיו, כמו שכל האומות הן בריותיו, וכאשר היה הוא מיוחד ושמו מיוחד, צוה להביא הברכה באמצעות שבט מיוחד מכל שבטיו, ואע"פ שכלן שבטיו מיוחדים, וכמו שהכל מיוחד, בחר ברכה מיוחדת, ואם היא משולשת כמו ששמו אחד משולש, וכמו שעמו אחד ומשולש, כהנים לוים וישראל, וכולן ישראל, אבל אין כולם לוים, וכן כל כהן לוי אבל אין כל לוי כהן:
+
+> *No name has fewer than two letters: first יה, then ו, then א: the four hidden letters (אהוי) are the letters of the Name.*
 
 <sub>7.8</sub> ואחר שהודעתיך זה, אודיעך שאין שום שם פחות מב' אותיות בשום פנים, והנה הם הראשונים הנבחרים מכל האותיות שהם י"ה, ועוד נבחר ו' לשתפו אל השם. ועוד נבחר א'. והנה אלה הד' הם אותיות השם, והם אשר מציאותם בכל, וכל גלגול מתגלגל על שם המיוחד אין בו שום שתוף מאות אחר כי אם מאלה הארבעה, והם הם לבדם אותיות ה' המיוחד, ואחר שהודעתיך זה, שמע מה שאומר בהם בסתריהם לפי הקבלה בחלק זה:
 
 <sub>7.9</sub> חלק ת' ענין ב' סימן ל' כולל ענין הוראת אותיות ה':
 
+> *Together they are יח"ד. א first of all: no letter is spoken without it, every vowel shares its motion.*
+
 <sub>7.10</sub> בעבור שהשם נמצא, חיוב מציאות יורו עליו האותיות, אשר מכללם במספרם התחייב במציאות כולם בהכרח, והם כולם יח"ד, ומה שהוא ראשית כל מה שנמצא אחריו, והתחייב מרצונו הוא האלוה יתברך, ועל כן צריך שיורה עליו אות שיורה שם עניינו עם הבאים אחריו, וזהו אות א', כי א' הוא אות נמצא ראשון לכל האותיות במדרגה, ולא יתכן להזכיר אחד מהן במבטא בלתי א', וכל נקוד שמניע אות עמו תנועה א' משותפת, והזכר כל האותיות מופשטות מכל הרכבה אחת אחד, ר"ל מן א' עד ת', עם כל אחד ואחד מהנקודים:
 
+> *Hold any letter long and what remains is the א with its vowel, carried on the breath: the breath, on which life hangs, points to Him who is the life of all life.*
+
 <sub>7.11</sub> ותאריך בכל אות אריכות מעט, ותמצא שהתנועה התחלתה משתוף א' עם אות ועם נקוד, ואחר צאת הברת האות מן הפה, נשארה הנקודה המשותפת עם א' מתגלגלת בנגון בהארכה בתנועה מתמדת, על דרך משל על הא' לבדה בלי הפסק עתים אלה מנשימה לנשימה, וזה הכרחי לפי מציאות האדם, שאם תפסק ממנו נשימתו אשר היא הסבה הקרובה להיותו קצת שעה, ימות מיד ועל הנשימות, הן סיבות חיותו הקרובות, הורה אות הנשימה שעליה נתלו כל הנשמות על מציאות האלוה שהוא חיי כל חי והוא הסיבה הראשונה לכל חיי החיים כולם, ועליו נתלו כל התנועות מראש ועד סוף:
+
+> *The five sounds: חולם above, חירק below, שורק between, קמץ and צרי below.*
 
 <sub>7.12</sub> וידוע שכל ההברות הן ה' מינים במציאות הדבור, אחת למעלה ושמה חולם וציורה נקודה אחת על סוף האות, ואחת למטה ושמה חירק וציורה נקודה אחת באמצע האות, ואחת תלויה בין מעלה ובין מטה באמצע אחר גוף האות ושמה שורק, ואחת למטה מושכת ישרה ושמה קמץ. וציורה קו ישר מסוף האות עד ראשו ונקודה אחת תחת הקו באמצעיתו. ואחת למטה ושמה צרי, וציורה שני נקודים א' בסוף האות ואחת בראש האות מלמטה, נמצא שכל ה' הברות הן למטה ולמעלה ובאמצע, אלא שהאחד התיחד להיות עליון לבד, והאמצעי התיחד להיות באמצע, וציור למטה נקוד אחד נקרא בשמו ונזכר בהברתו, והג' הנשארים היו למטה, ושאר הנקודים מאלו הורכבו, וזה הענין יושלם במקומו בחלק השמיני בסוד מבטא השם:
 
@@ -1514,9 +1791,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **82.** The three Names היה הוה ויהיה, "שהם עקר שם בן יב"; the Name turning face and back with ו deciding between, ten sefirot five against five; the Name of 12 whose halves are אינו גוף and ולא כח בגוף.
 - **48.** The 12-letter Name, which the kohen mentioned ten times on Yom Kippur (the Temple service, not the blessing).
 
+> *A second reason: the Name is known only by rolling it and by its vowels, the cause of every motion, circular and straight.*
+
 <sub>7.16</sub> ועוד טעם שני מעולה מן הראשון והוא שה' האמתי לא יובן סודו בלתי גלגול, שהוא יורה שכל גלגול מאמתת מציאותו התחייב, וגם לא יודע מבלתי נוקודו הראוי לו, שבנקודו יכיר אדם סוד כל התנועות, ושהוא סבת כל תנועה סבובית או ישרה, וצריך שתמצא בו תנועה סבובית בהכרח להורות על התחייב התנועה סבובית ממנו, וגם צריך שתמצא לו התנועה הישרה כמו כן להורות על שממנו התחייבה גם היא:
 
+> *Saying it whole needs the tunes of its breaths, which show its powers. The Name of the essence, יהוה, everywhere in the Torah; once, in a second rolled form, אהיה.*
+
 <sub>7.17</sub> והנה לא תהיה הזכרתו שלימה בלתי נגוני הנשימות הידועות לו, שהם יורו על כחותיו, ועל התחייב ממנו כל כח כללי או פרטי שבמציאות, כי זאת ההשגה בכללה היא הנקראת על פי הקבלה האלהית המושכלת ידיעת השם באמת, ואם כן לא היה מורה בשם בעצמו זה כולו היאך היה מורה עליו בשלמות האחרונה, ועל כן בא השם הנקרא שם העצם בכל התורה כלה, בענין מורה על גלגל חוזר חלילה תמיד, וזה סודו יהוה והמשכל יבין. ובא עוד במקום אחד מיוחד בצורה שנית מגולגלת והיא זו, אהיה:
+
+> *אהיה as a holy Name comes three times in the Torah only (Ex 3:14), never in the Prophets: the sign of the general redemption.*
 
 <sub>7.18</sub> והחכם יכיר שהנה זו הצורה השניה לא באה כי אם ג' פעמים בכל התורה בשם ראוי להיותר בלתי נמחק, גם לא בא בנביאים ולא בכתובים בגזרת שם השם אפילו פעם אחת. ואמנם המקום שבא בו בתורה ג"כ לא בא אלא להורות על היותו סבת הגאולה הכללית, והרמז ה' אלפים וי' פעמים ה' והבן זה:
 
@@ -1544,19 +1827,33 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 חשוב אלהי האלהים ותמצא אל"ף ויו"ד כלומר ראשון ואחרון, וחשוב עוד אדני האדנים, ותמצא המעי"ן הכולל מדה כנגד מדה, חברם ותמצא שיו"ב, ודע שהוא לרמז שש"ת ימ"י בראשית, ויוצא מכלל שם בן י"ב מצורף שלם שסוד חציו אינ"ו גו"ף, וסוד חציו הנשאר ולא כח בגוף, והגלגול שמי שית בראשית והסוד שמי נסתר. ברא נסתר. שמי שני יצרים ברא שני יצרים שמי המיוחד והמפורש. ואם תוכל להבין הדרך המופלאה מדיעת השם תדע את השם, חבר שי"ת עם שי"ת ותמצא גלגל השכל את"ך, ורמז [ירמיה טו, כ ] כי אתך אני להצילך נאם ה', וחבר שמי שסודו שכ"ל עם בר"א שסודו אב"ר והוא רב"א, ותמצאהו בכ"ל רא"ש והוא רא"ש בכ"ל, ואם תמצאהו בצורה תמצאהו בחומר, וכשתמצאהו בחומר תמצאהו בצורה בסוד נר באש, וכלל הסוד ב' יצרים בחומר ב' יצרים בצורה:
 
+> *The six wings (Isa 6:2): face, feet, and the wings under which are a man's hands (Ezek 1:8): two hands, ten sefirot "against the ten fingers of the hands"; two feet, ten against the toes; 27 kinds of men, 27 letters.*
+
 <sub>7.22</sub> והרי התגלה לך סוד ששת ימי בראשית, והוא סוד [יחזקאל א, י] שש כנפים, בשתים יכסה פנים ובשתים יכסה רגליו ובשתים יעופף, שהם הפנים שהם בראש והרגלים שהם למטה. והכנפים אשר ידי אדם תחתיהם שהם באמצע פנים ב', ולהם ז' שערים ידים שתים ולהם י' ספירות כנגד י' אצבעות הידים רגלים ב', ולהם ג"כ י' ספירות כנגד י' אצבעות הרגלים, ומהם התחייבו כ"ז מיני אדם וכ"ז אותיות:
+
+> *Tishrei is judgment, כף זכות and כף חובה turn, their secret עת קץ, and שדי decides between. "5 × 5 = 25 (כה), 5 × 25 = 125": יום הדין = 125 = כהנים, as שומר מצוה L5043 counts the kohanim.*
 
 <sub>7.23</sub> והנה די"ן תשר"י דין ו' ימי בראשית ועל כן יום ראש השנה הוא יום הדין, ומתגלגלין כף זכות וכף חובה, שסודם ע"ת ק"ץ, והיה שד"י מכריע ביניהם, ועוד הסוד מטטרון שד"י שמו, כי יהיה סוד פירושו שדי שמו שדי, והמוכרח תתקע"ד, גם שם מטטרון נער והכל כתר שדי לי, ועל זה תדע שגלגול ה' מעיד על יום הדין, ה' פעמים ה' כ"ה, ה' פעמים כ"ה קכ"ה, וסודם יו"ם הדי"ן, והדיני"ם כהני"ם א' אלף אחד צורה ושם ויחוד:
 
+> *Why ו and ד follow the י in its spelling: ten, six edges and four sides. From יוד's sums come אל, הכל, אלהים; from יה spelled out, יהוה and אלהים: the attributes reversed.*
+
 <sub>7.24</sub> והסוד שם יחוד מציאה סופי תיבות מד"ה כנגד מציאות הד"ם ודעם, ודע כי חובר אל אות הראשון של שם ו"ד מפני שני עניינים ראשונים, אחד מפני היותם גם הם שניהם במספר י' בעצמו, ושני מפני הוראת ממשלת יו"ד על כל המציאות, אשר ו"ד יורו עליו שהוא ו' קצוות וד' סודות, ואמנם יש לו אחר אלה הב' דרכים רבים, ואלה מהם כתוב י' מל"א, ותמצא סודו מלא"ך, ואמנם הוא האלהי"ם בעצמו כי סודו היה מלא והוא סוד ה"א יו"ד, ה"א שהוא כבו"ד יחי"ד ל"ב, ויהו"ה הוא האלהי"ם, והוא אדני יהו"ה כמו שאמרנו, והרמז עליו מעשה ידי אמ"ן שהוא סימן אל מלך נאמן, הנור"א ורמז ונהורא עמיה שרי, והנה אהיה בלעז שריאו, וממנו תבין צורת דרך אהיה אשר אהיה, ועוד כתוב יו"ד ודע כמה עולה המחובר מן יו"ד, והנה הוא הכ"ל ג"ם הי"ם, וראה עוד כמה עולה המחובר מן ו' ותמצא א"כ, והמחובר מן ד' שעולה י' הרי מספר שניהם א"ל, חברם מן המחובר מן י' שעלה הי"ם, והנה אלהי"ם יוצא מן מחוברי יו"ד והוא א"ל הכ"ל ג"כ, ועוד חבר מחוברי ה"א במרובעם ותמצא יהו"ה, והנה כבר מצאת שיצאו מן י"ה מלא יהו"ה אלהים, והוא הוראת הפוך המדות, כי יהו"ה מדת רחמים, אבל אלהי"ם מדת הדין, כי אלהים הוא דיין, והנה הי"ו אדנ"י גם הנה יו"ד ה"א, והסוד הא' יודי"ן שהן ס' והם יו"ד האי"ן שה"ם ימ"ן הרי הכל סימן נסי"ם, ועל כן היה השם מיוחד ובנוי, ורמזם נקו"ד, ועניינם חסד ואמת יקדמ"ו פני"ך. והנה רמז יו"ם הדי"ן יצא מן ד' מיון י"ה מצד י' פעמים הרי מי"ן, וה' פעמים ה' הרי היו"ד, והנה הכל מן יו"ד ה"י:
+
+> *Imagination and intellect, body and form, both dead until the Name joins them: "מחיה המתים"; "הוא עד, הוא דיין" (Avot 4:22).*
 
 <sub>7.25</sub> והוא הסוד הנקרא כח הדמיוני, וכאשר יצא ממנו הדמיוני יצא ממנו גם כן השכלי, מן סוד י"ה שמ"י, וגם הוא ש"ם היו"ד כמו שזה מי"ן היו"ד, חבר שניהם ותמצא סודם אד"ם שם המי"ן, גו"ף ע"ל צור"ה צור"ה ע"ל גו"ף ושניהם מתים, אך בהשתתף אליהם שם המיוחד שהוא ש"ם החיי"ם, נמצא השם מחי"ה המתי"ם, והכלל יצ"ר הטו"ב ויצ"ר הר"ע הוא שם מחי"ה המתי"ם תתצ"ג חשוב עוד ענין הא' ו"ו ה"א ותמצא חבור כולם על הדרך הנזכר, עולה ע"ד שהוא בעצמו דיי"ן, ועל כן אמרו רז"ל [אבות ד, כב] הוא עד הוא דיי"ן שסודם ה"א ו"ו הא' ע"ד ודיי"ן:
 
+> *"זה שמי ... וזה זכרי" (Ex 3:15): the two inclinations; the upper live, the lower are dead until joined: the resurrection and the world to come.*
+
 <sub>7.26</sub> ואמנם הסוד המבואר מהם הוא הוא, ועל זה נאמר [שמות ג, טו] זה שמי לעולם וזה זכרי לדור, והסוד זה ימש וזה יזכר, וזה על דרך ב' היצרים שמהם השגנו האלהות, שהם משותפים בעליונים עם חומר וצורה, ברמז צדיק ונשגב, המעידים על החומר והצורה בפסוד מגדל עז הרמוז למעלה, ועם התחנונים בעצמם זה דרכם ושתופים, אלא שהעליונים חיים והתחתונים מתים, ובהשתתף כח החיים עם המתים, כי שוים המתים חיים, ומכאן תבין מהו ענין תחיית המתים, ומהו ענין חיי העולם הבא:
+
+> *The place. Not to circle like a mill-donkey: the book closes this part "with the secret of the Name of 12". "The kohen said the Name of 12 ten times on Yom Kippur" (Yoma 39b), against the ten days of repentance, sefirot, utterances, commandments; the cantor is the tenth, "holy to the Lord". 12's parts (6, 4, 3, 2) and the one: 16 = היא; 12 = הוא. Its form: יהוה יוהה יההו.*
 
 <sub>7.27</sub> ודע שדרכי השם אין להם חקר כי סתריו בלי קץ, אבל אם תרצה להתעלות לפניו בכל יום, ושלא תהיה דומה לחמור הרחים אשר סובב סובב ואינו זז ממקומו, ואע"פ שפעל פעולת הטחינה בתנועתו והוא כלי לזולתו, חמור היה וחמור הוא, ואין לו מכל פעולתו שום מעלה נוספת על עצמו, תצטרך להדמות למשכלים בחכמות, שנפשותם בכל יום מתעלות לפני מי שבראם מתוך ידיעת שמו יתברך, ולפיכך אחתום זה החלק בסוד שם בן י"ב ובהוראתו, וממנו התעורר לידיעת שם בן מ"ב, ולסוד שם בן ע"ב, כי הכל יצא ממקום אחד והכל הולך אל מקום אחד, ודע כי שם בן י"ב היה הכהן מזכירו י' פעמים ביום הכפורים, כנגד י' ימי התשובה וי' ספירות וי' מאמרות וי' דברות, שהכל עתה אל רמז אחד, מתפשט ממציאות למציאות וגם ממעלה אל מעלה ומענין לענין ומסבה לסבה עד הגע הכל לידי שליח דציבורא, שהנה שליחא דציבורא יוד הוא כלומר עשירי הוא והעשירי יהיה קדש לה'.
 
 והנה שם בן י"ב עולה למספר זה, בעבור חלקיו השוים שחציים ו' ושלישיהם ד' ורביעיתם ג' וששיתם ב', וכלל חלקיו אלה עם החלק המיוחד שהוא א' עלה הי"א, וסוד י"ב הוא הו"א, הרי הסוד היא הוא, או אמור הוא היא, והכל כ"ח י"ה אחד. וזה דרכם - יהוה יוהה יההו:
+
+> *One of its explanations: the three tenses, יהיה, והוה, והיה (as in חיי העולם הבא 1.161).*
 
 <sub>7.28</sub> וזה אחד מפירושיו - יהיה והוה והיה:
 
@@ -1566,13 +1863,19 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>8.1</sub> חלק ת', ענין א', סימן ע', כולל צירוף האותיות:
 
+> *The seventh part opens: צירוף האותיות, "in gematria the seventy tongues"; every speech is letters mixed as every body is elements mixed.*
+
 <sub>8.2</sub> זה הכלל הוא קל להבינו, ואע"פ שאין לו מושג לנו, אבל יש לו סוף בהכרח, כמו שיש לכל כתב סוף ולכל לשון סוף בפעל, אבל בכח אין להם סוף, והנה מפני שזו הדרך היא הראשונה מן החכמה המקובלת שבה כדמות כללית, ועל כן כל חלקיה נכללו בשמה הכללי, והוא שם הצירוף האותיות, שהוא בגימ' שבעים לשונות, או נקרא הפוך האותיות שהכל אחד, וידוע שאין בלשונות כי אם הפוך התחברות האותיות ויקרא זה מזג, מפני שבדמותו נמזגו היסודות, וכמו שכל דבור מורכב מאותיות, כן כל מזג מורכב מד' יסודות, וזהו סוד ה' שהוא יו"ד ה"א, כי א"ה וי' מורה על כ"ב אותיות, וד' מורה על ד' יסודות, ואם כן נמצא כל הדבור וכל היוצור יוצא בשם אחד, והוא כ"ו שסודו כ"ו, ומורה על היותו כת"ר תור"ה, וממנו הקשר מפורש, על כן הורה על היות השם המפורש באיברים:
 
 ### החלק הט', סימני אותיותיו ו'ה'י'ה', חלקיו ד', וענייניו ר', והשם צ'ד'ק' · 10.4–11.3
 
 - **83.** Binding and loosing in six; the Name rolled twelve times, "שהוא שם בן יב וסודו מרבע", and אני והו, אנא יהוה, הושיעה נא.
 
+> *What the prophet alone can do: joined to the שכל הפועל his mind makes new knowledge, and can give a particular form to matter, as nature does; so the deed is ascribed to the Name.*
+
 <sub>10.4</sub> אבל מה שהתאמת אצלינו אשר אמרנו עליו שלא עלה ביד אדם על דרך זו זולת הנביא, ולא כל נביא אלא הידוע אשר נזכר עליו זה הכח המופלא הוא שאמרנו, כי בהדבק שכלו המתפעל עם השכל הפועל כן יוליד בו מדע מחודש אצל הנביא שלא היה נמצא בו בפעל כי אם בכח, ובעת התדבקות יצא מה שהיה בכח אל פעל וחדש בו חלק, ודמה זה מצד אחד לשנוי הטבע, מפני שהטבע הוא ברוב או כמה שהוא דומה לכל או לרוב, נוסף בו ג"כ מפני שכלו שכל פועל בפעל דומה לחלק הכולל הכל, ובהיות שכל האדם משכיל כל המושכלות שתחתיו כולל את כלם, ואז יתכן לקבל שפע מכח השפע ההוא, יוכל גם הוא לתת צורה חלקיית בחומר חלקיי, בדמות פעל הטבע המתפעל בהויה ובהפסד בצורה חלקיית קצה זמן, ומפני שהטבע הכללי קיים, יאריכו ענייני פעולותיו החלקיות זמן יותר ארך, ממה שהאריך פעל שכל הנביא, שהוא לא יעמד עמו תמיד, ועל כן ראוי ליחס הפעל ההוא המשתנה על פי שכל הנביא אל מי שיהיה סבה ראשונה לשנוי ההוא שהוא השם, ומפני שהנביא לא ישיג את השם אלא מתוך ידיעת השם, כמו שהפילוסוף השלם לא ישיג את השם אלא מתוך מעשיו, יחסנו אנחנו וכל מי שקדם לנו בהסכמה שוה, זה הפעל האישי המשתנה מדרכי הטבע המיני אל שם השם, ואמרנו שבכח השם עשה הנביא מה שעשה, והשם הוא אחד ושמו אחד, וזה דבר שלא יושג בהרגש ולא בדמיון ולא במושכל ראשון, אבל יושכל אחר מופתים רבים מושכלים, ויש לנו טענות רבות ברורות מקובלות ומושכלות, שהיינו יכולים לאמת בם מה שאמרנוהו על דרך ספור, אבל לא נכתב זה החבור על כוונת כן, אלא שכוונתינו בו לכתוב הענין המקובל והמוסרו בקבלה, ואע"פ שכבר השכלנוהו גם כן שהוא כן, ואי אפשר להיות זולתו אחר שקובל, וגם הושכל, ועל כן נכתוב ממנו המקובל, ואם יזכו גם כן החכמים והמשכילים יבינו, ולא יבינו כל רשעים, והרוצה לבחון יחקור וימצא:
+
+> *Ten sefirot, ten Names around יה. אהבה, 13, twice: divine and human love joined in the Name (26), the lower rising and the upper coming down "like a groom kissing his bride".*
 
 <sub>10.5</sub> ואחר זה תדע כי הכחות הכלליות אשר בכל המציאות הם י' ספירות בלימה, וסודם י' שמות בסבוב י"ה, והם הנזכרות אשר כתבנום, וידוע כי חצי י' הוא ה' ובחבור מה שקדם אל ה' עמה תמצא י"ה, ובמלואו הוא יו"ד ה"א, והיה הנמצא המחובר הו"ד אות ד' ויהיה הסוד דו"ד הו"א, והנה החשוק הנותן החשק בלב החושק והעד אהוב הו"א, ומפני שבין ב' אוהבים ב' חלקי אהבה שהיא שבה דבר אחד, בצאתה לפעל הורכב השם בב' חלקים, והוא שתוף אהב"ה אלהי"ת שכלית עם אהב"ה אנושית שכלית והיא אחת, כמו ששמו כולל אחד אחד, מפני חבור מציאות האנושי עם המציאות האלהי בעת ההשגה השוה עם השכל, עד היותו היא והוא דבר אחד, וזהו כחו של האדם שיוכל לקשור החלק התחתון וידבק בעליון, וירד העליון וינשק את הדבר העולה לקראתו, בדמות החתן המנשק את כלתו בפעל מרב חשק אמתי מיוחד לתענוג שניהם מכח השם:
 
@@ -1588,9 +1891,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 **חלק י', ענין ג', סימן י', כולל איכות הקשר וההתר**
 
+> *Binding a man's name with the Name: הושע made יהושע (the crown at the head), אברם made אברהם (in the middle), אליה made אליהו (at the end).*
+
 <sub>11.1</sub> ודע שהיודע את השם צריך שידע שם העצם, שבו נקרא ביום בריתו, ויקשרנו עם השם המפורש אשר הוא גם כן שם העצם, ויש ממנו חלקים ויש ממנו כללים ויש בראש ויש בתוך ויש בסוף. בראש כעניין [במדבר יג, טו] ויקרא משה להושע בן נון יהושע, שקשר לו כתר השם בראשו, ובתוך כעין אברם שהוסיף לו השם ה' שהוא סוף הכתר, והיה מהשם תוך וסוף, ולאברהם תוך קרוב לסוף. ובסוף אליה שהוא שלם אליהו, וסופו הוא קשר ו' של שם עמו, וכן נביאים רבים, וכפי הצורה הזו צריך לחבר ולהמיר שם בשם ולחדש ענין, לקשור ההתר ולהתיר ההקשר בשמות הידועים, בהתגלגלם עם י"ב מזלות ועם ז' כוכבים ועם ג' יסודות, עד שיתפשט והקושר והמתיר מחומר האסור והמותר, וילבש צורה מחדש בו אסור והתר:
 
 <sub>11.2</sub> חלק ה', ענין ד', סימן ק', כולל תועלת ההקשר וההתר:
+
+> *The use of binding and loosing: Joseph from the prison-house to ruler over his masters.*
 
 <sub>11.3</sub> זו היא תכלית התועלת לפי המושכל והמורגש, כגון האדם שהיה בבית הסהר, על דרך משל ביוסף הצדיק ע"ה, ויצא מבית האסורים למלוך, וגבר ומלך עד שאמר [בראשית מה, ט] על עצמו שמני אלהים לאדון לפרעה, שהוא אדון אדניו, ויכול לאסור את אוסריו אשר אסרוהו ולהתיר עצמו, שאין ספק שכבר הגיע בזה התכלית אשר חשק בהא האסור אל מה שבקש מהשם, והנה תכלית התכליות היא התועלת האחרונה, והתועלת האחרונה היא השגת המבוקש האחרון בכל דבר ודבר כפי עניינו:
 
@@ -1602,6 +1909,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **102.** Judgment as a scale: "על כן אמש יסודו כף זכות וכף חובה, ולשון חק מכריע בינתים".
 
+> *Nisan the head of the day, Tishrei the head of the night: "a day for a year" (Num 14:34), measure for measure; "seven for your sins" (Lev 26:18). חק and משפט, the root of the Torah; the curses open with "neglect".*
+
 <sub>L7549</sub> ועניין היות נקשרים אלו הסימנים בניסן כי בתקופות א"ו א"ז שהם נחלקים לארבעה חלקים, ראש היום וראש הלילה חצי היום וחצי הלילה. ובזה הסוד בעצמו כל השנה כפי מה שגיליתי לך בסוד שני המאורות. כי ניסן ר"ה שהוא ראש היום ותשרי ר"ה שהוא ראש הלילה. ותמוז חצי השנה שהוא חצי היום, וטבת חצי השנה שהוא חצי הלילה. וחשוב בזה כי מניסן ועד תשרי הכל יום, ומתשרי ועד ניסן הכל לילה ותבין הסוד.
 
 כי על זה נאמר יום אחד לשנה חשוב שנה (מסכת ראש השנה ב). והוא סוד אומרו "יום לשנה יום לשנה תשאו את עונותיכם" כבמבר ד לד). וכבר אמר "במספר הימים אשר תרתם את האר" שס. והיא מדה אלהית נקראת אצלנו מדה מרובעת מדה כנגד מדה. וכן מדת דין שבע תחת אחת, כאומרו "ויספתי ליסרה אתכם שבע על חטאתיכם" (ויקרא כו יח). ובא לזה הלשון ארבע פעמים בעניין הקללות כמו שגיליתי בסוד הרבוע והחטא תחת בטול השבועה בדין הארץ.
@@ -1609,6 +1918,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 ועל כן בתכלית "אז תרצה הארץ את שבתותיה" שפ לי). ואמר בזה עוד "יען וביען במשפטי מאסו ואת חוקותי געלה נפשם שפ מג). וסוד חוק ומשפט הוא שורש כל התורה "שם שם לו חק ומשפט" (שמות טו' כה'). ואמרו חז"ל שבת ודינים במרה איפקוד (מסכת שבת פז). וחק לשון דבר חקיקת אמונה בנפש, כי זה חק הנפש. על כן התחיל לאמר "אם בחקותי תלכו" (ויקרא כו ג). והמצוות באמתתם "וחוקים ומשפטים צדיקים" (דברים ד ח).
 
 על כן התחיל מהם בקללות "ואם בחוקותי תמאסו ואם את משפטי תגעל נפשכם" וקיא כו טי). ואחר כן "אף אני אעשה זאת לכם והפקדתי עליכם בהלה" שפטיי. והפקידה היא ראשית הקללות.
+
+> *In repentance, only remembering: "וזכרתי את בריתי יעקוב" (Lev 26:42).*
 
 <sub>L7578</sub> ובתשובה לא אמר כי אם זכירה "וזכרתי את בריתי יעקוב ואף את בריתי יצחק ואף את בריתי אברהם אזכור והארץ אזכור" וגו שם מבי).
 
@@ -1620,17 +1931,23 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 אמנם "מות וחיים ביד הלשון" (משלי יח כא), על כן אמ"ש יסודו כף זכות וכף חובה, ולשון חק מכריע בינתים. כי סוד המשפט מדת הדין ומדת הרחמים. והם שתי כפות מאזנים לפי שקול הדעת, הנקראים כף זכות וכף חובה, ואם אינם שוים מה משפט הוא זה. אמנם המשפט הוא להיותם שווים כקרני טלה, אם כן סוד שווי הוא בשני הזמנים בשנה לבד, והם תשרי וניסן כמו שזכרנו.
 
+> *R. Eliezer and R. Joshua again; אף, "anger", said ten times for ill and three for good: with the anger that strikes He heals.*
+
 <sub>L7606</sub> ועם הבנת זה העניין כצרכו יוּתֶר לך עניין מחשבת הקושיא שבין שני החכמים, ר'"ל ר' אליעזר ור' יהושע ז''ל. ועל זה רמזתי לך סוד אוא"ז תשרי עם ניסן בגימ' אלף ושמונים בסוד מספר חלקי השעה הנחלקים לשני חלקים בשווה לת"קם תק"ם, וסימנם שמר שמר, וכללם אף. והוא שבו הפחיד השם את עמו "אף אני אעשה זאת לכם " (ויקרא כו טז). "והלכתי אף אני עמכם בקרי ויסרתי אתכם אף אני" (שם כח).
 
 "ואף בעונות אבותם אתם ימקו" (שם לט) "ואף אשר הלכו עמי בקרי" (שם מ) "אף אני אלך עמם בקרי" (שם מא). הנה זכרו עשרה פעמים לרעה וחזר והורה שכמו שבאף מכה באף מרפא. וזכרו לטובה חצי ו' פעמים והם ג' "ואף את בריתי יצחק ואף את בריתי אברהם" (שם מב). "ואף גם זאת" (שם מד). אע"פ שהם מאסו חוקותי וגאלה נפשם משפטי וגם מאסו משפטי וגעלה נפשם חקותי, "לא מאסתים ולא געלתים לכלותם להפר בריתי אתם" וגו' (שם), בין יחטאו ובין לאו, אבל יסרם ביסורין קשים כאשר אמר "כי כאשר ייסר איש את בנו" (דברים ח ה).
 
 ואמר אחר כל זה "וזכרתי לכם ברית ראשונים" (ויקרא כו מה). ודע כי מצוות בלשונם תרגום פקודייא וכן בלשון עברי "פקודי יהוה ישרים " (תהלים יט ט) והבן כזה כולו.
 
+> *A list of the Guide's chapters behind this "secret".*
+
 <sub>L7634</sub> סוד חמישי-נודע מחלק ראשון מט' פרקים והם ה' ייג ייך יייז כ"ז מ"ב ס"ח ס"ט ע"א. ומחלק שני מח' פרקים והם ד' יי י"ב כ' כ"א כייךלי מה ומחלק ג' מסבות המצות וטעמיהם.
 
 ### L8403–L8469
 
 - **89.** The Name אל, power over the three parts of being, each of ten sefirot: so "כנויו ית לפי הקבלה ייי ג יודין".
+
+> *His attributes are His essence; the soul is "all" by its being and "part" by its body, and when it cleaves to the intellect it becomes intellect. צבאות: He is a sign (אות) in His host.*
 
 <sub>L8403</sub> אך בהאמינך ציור תארי השם שהם עצמות הייחוד קיים באמונתך ואפילו אם יהיו התארים בשמות רבים כגון אמרנו הוא צורת העולם והוא תכלית והוא צורת הצורות כולם והוא תכלית התכליות כולם כמו שהוא פועל הפעולות כולם בפועל תמיד מעת שנפעלו מתוך אמיתת מציאות עצמו המחויב. כי הוא סבה ועילה וראשית והתחלה ראשונה לכל ובו הכל ומאתו הכל והוא כל לכל וכל לכל חלק הנכלל בכל והוא הכל ית' שמו. ועל זה יתחייב כל משכיל להדמות לו עד שיהיה כל אחד היותו חלק.
 
@@ -1648,6 +1965,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 וכן אלו"ה חציו א"ל וחציו ו"ה, וכן אלהי"ם חצי א"ל וחצי ה"י ותוספת מ'"ם להורות בו על סוד מופלג ומופלא מעניינו כשאבארהו לך ביאור מספיק ולכיוצא בך ושים דעתך עליו כי ממנו תכיל בלבך חכמה. כבר ידעת כי שם א"ל הוא תואר ושם י"ה הוא עצם וכן שם ו"ה הוא שם עצם כמו שנבאר שמו בשם העצם.
 
+> *"זה שמי לעלם וזה זכרי לדר דר" (Ex 3:15), the first prophecy, of the redemption: "by knowing His Name the redemption comes". The Name spelled out = 44 = דם, the blood-redeemer. Lover, beloved and love are one.*
+
 <sub>L8469</sub> ואומרו באבות "יְהוָה אֶלהִי אַבְתִיכֶם אֶלְהַי אַבְרְהֶם אֶלְהִי יצַחָק וְַאלהַי יצַקב שִלְחָנִי אַלִיכֶם זֶה שָמִי לְעַלֶם וַזֶה זַכְרִי לדר ד" (שמות ג טו). ובא בו הפירוש המקובל לעלם כתיב לדר דר ובא לפני זה בלשון אחד גם בזה בעצמו. ויודע שזאת הנבואה היתה למשה רבינו ע"ה ראשית נבואתו, ובאה לו לפרסם גאולת ישראל ר"ל יציאת מצרים. והורנו השם כי בידיעת שמו הגאולה באה. וכן השם במבטאו מלא עולה במספרו ד"ם הגאול"ה שהוא באמת גואל הדם מיד הרוצח בשגגה שבעבור זה גולה אדם וכל גוף מדמה גוף ה' מהדם אשר בו הוא מגדל מציאותו.
 
 ואלה דברים גלויים אשר בהם תהיה מגלה סוד אויב הנפש וסוד האוהב היודע אותה, והוא היודע והוא הדיעה כמו שהוא האוהב והוא האהוב והוא האהבה. וכן הוא החושק והוא החשוק והוא החשק הכל דבר אחד. אלא שהשמות רבים כמו שבח הפה שהאדם משבח ומהלל ומפאר ומקלס ומהדר ומעלה ומכבד ומרומם וכיוצא בם, שהכל נכללים בשם שבח. ואלה כולם עונים על ציור אחד ומיוחד עד שוב המצייר הציור הוא המצוייר בעצמו.
@@ -1664,11 +1983,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **6.** On the Guide: the Name comes three times in one verse (יהוה מלך..., היכל יהוה...), and so "יברכך יהוה.. יאר יהוה.. ישא יהוה"; combined they are twelve names from the one, the secret of the thirteen attributes.
 - **49.** The 12-letter Name, "קדוש ומקודש", what the Talmud says of it and the Guide I:61 hints: read as three holy names as they are, without combining, reversing or changing them.
 
+> *On the Guide I:61-64. The questions "whether" (יש) and "what" (מה): "ואמרו לי מה שמו" (Ex 3:13). Moses hid his face and was granted "ותמונת יהוה יביט"; האלהים is nature, the throne on which the glory rests, the angel of God.*
+
 <sub>L8572</sub> וסוד אם הוא שאלת היש כלומר אם יש דבר נמצא בך. וסוד מה הוא שאלת המהות מהו הדבר הנמצא אחר שהתבאר חיוב מציאותו והוראתו אצלנו בשם. כאמרו "ואמרו לי מה שמו מה אומר אליהם" (שמות ג' יג) וסודו אלהי"ם ומיד "ויאמר אלהים". וכן חייב כל אדם לומר בלבו מה אלו ואם בעצמו כוחות רבות דין עליו לישאל לשכלו מי אלה וימצא מי שיענה לו, אלה הם הכוחות המרגישות. וכן נבראו מאלה ספירות באדם ועל כל הכוחות ראוי לשאול מה המה ואלה, והם יענו אלה הם כך וכך.
 
 והנה בא המלאך אחר הוראה זו שהורה למשה ר"ל אחרי אומרו "וירא מלאך יהוה" שפב) "ויקרא אליו אלהים" שפר). בא עוד "ויאמר אנכי אלהי אביך אלהי אברהם ואלהי יצחק ואלהי יעקב ויסתר משה פניו כי ירא מהביט אל האלהים" שפו). ובשכר הסתרת פנים זכה לקלסתר פנים, ובשכר כי ירא מהביט זכה לותמונת יהוה יביט. וזה הראשון האלהים בה"א הידיעה והוא סוד הכוחות האלהיות הפועלים באנושות בהפכים לפי הכרח טבע החומר והצורה.
 
 על כן הטבע אלהי"ם. אמנם האלהי"ם הוא מלאך האלהי"ם הכולל אדנ"י יה ו"ה גם סוד אהי"ה. ועל זה הכנוי הוא הכסא שהוא הטבע אשר עליו שוכן הכבוד הזיוי והכבוד הזיוי הוא, והוא בלא ספק גם כן מלאך האלהי"ם כאשר אמרתי כלומר זיו השכינה אשר יורה על השם המיוחד. וכן בא עוד "יהוה אלהי אבותיכם נראה אלי אלהי אברהם אלהי יצחק ואלהי יעקב" שפ טו) ועוד בא "למען יאמינו כי נראה אליך יהוה אלהי אבותיכם אלהי אברהם אלהי יצחק ואלהי יעקב" (שמות ד ה) אחר שהורה לו עוד מופת מורגש אחר המושכל וזכרו האלהות על האבות שהם אבות ובנים כלומר התחלות והתולדות הוא מבואר מושכל להורות על שהוא ית' סבת סבות הסבות הראשונות כלומר הוא לבדו ית' מחוייב המציאות אשר אין סבה למציאותו כלל משום צד וכן כל תואר בא עליו מזה המין.
+
+> *The Name of the essence and the names of attributes: in the Rambam, in his own מפתח הרעיון, in Ibn Ezra; knowing the Name is the end of all happiness, the life of the world to come.*
 
 <sub>L8610</sub> ומפני שאני עתיד לבאר עוד שם העצם בסוד הבא אחר זה ששניהם נקשרים, אשלים פה הדברים בעניין התארים הנזכרים מהם וממה שאגיד בזה עוד. וממה שביאר הרב במקומות אשר עוררתיך עליהם תבין עניין ההבדל אשר בין שם העצם ובין שם התואר. וכבר אמרתי גם אני דברים מזה העניין גם כן בספר "מפתח הרעיון". וכן אבן עזרא דבר בם בפרוש החומש, גם ב"ספר השם" וגם הפילוסופים דברו בו הרבה, אך לא ידענו כתבם מהמורה באותיותיו, ומה שאותיותינו הורונו גם כן הם לא ידעוהו, כי לא ידעו כתבינו. ואין ספק שבכל לשון ימצאו סודות מזה העניין, שכונת מציאות האדם האחרונה היא להגיע אל ההצלחה, ותכלית כל ההצלחות הוא ידיעת השם ית', ועל זה נתלו חיי העולם הבא.
 
@@ -1682,11 +2005,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 והנני מגלה לך סודם בע"ה, ודע כי כ"ב אותיות הקדש הם נמצאים היום בידינו, כאשר נמסרו לנו בקבלה דור אחר דור. והם האותיות אשר כל לשון בנוי עליהם. והנה לשונינו שהוא לשון הקדש נחלק לפי הנמצא כתוב ממנו בכל מקום, לשני חלקים ראשונים והם י"א וי"א או אמור ה"ו וה"ו. וזה חצי האותיות הם שורש ועיקר תמיד. והם ח"ט גז"ע צד"ק ספ"ר וחצי האותיות עוד הנשארים לפעמים שרש ולפעמים משרתים והם בסימנם עיקר תמיד.
 
+> *Why אהוי were chosen for the Name: the softest letters to sound, and both revealed and hidden, as body and soul, world and its hidden soul.*
+
 <sub>L8660</sub> והנה תדע שנבחרו מאלה ד' להיותם שם לאלוה ית', והנם אותיות אהו"י. מפני שאין בכל האותיות, אותיות אחרים שהם נעימים בקריאתם כאלה. והדבר הנעלם דין הוא שממנו יובן נעלם אחר. ואע"פ שגם אלה גלויים גם כן, והנה גם אלה יקראו נגלים ונסתרים, מה שאין כן בשאר אותיות. ותדע כי הגוף נגלה והנשמה נסתרת והנה חיבורם יחד. והעולם גוף נגלה ונשמתו על דרך משל נסתרת והיא הסיבה הראשונה הוא האלוה ית' שמו.
 
 וכמו שיש לגוף הנגלה נשמה מיוחדת נסתרת, והיא הנקראת "יחידה" ויש לו ג"כ כוחות רבים טובים ורעים, והם כולם שמשים לנשמה היחידה והם נסתרים כמעט כמוה. כן יש לעולם הנגלה נשמה מיוחדת נסתרת והיא נקראת יחידה, ויש לה ג"כ כוחות רבים טובים רעים והם כולם שמשים לנשמה היחידה והם נסתרים ג"כ ממנו כמעט כמוהו. כן יש לעולם הנגלה נשמה מיוחדת נסתרת היא הנקראת אלהות ויש לה כוחות רבים טובים ורעים ר"ל מלאכים ושרים והם כולם שמשים לש"י והם נסתרים ג"כ ממנו כמעט כמוהו.
 
 ומפני זה חויב אצל לשוננו שיקרא שם העצם בשם שאותיותיו נגלים ונסתרים, שכן כלל מציאות העצמים, מהם נגלים ומהם נסתרים. והנה בהשימך שם אהו"י לבדו, נשאר מן האותיות כך שתשתכל ומזה תבין שאין בכל השמות שתבין כמו אלה, ובהם נבראת בראשית יצירך בלא ספק מפני היות נשמת אהו"י בכל. ודע כי כל נשמתך באלוה ונשמתך מאלה , וכאשר יש בעולם אלהות כן יש בהם גם כן אלהות. ועתה אודיעך כוונת העניין הנסתר.
+
+> *The four letters show ten sefirot: א their head, י their end, ה ו their middle. Combined, יו"ד ה"א, הוד and אד: "הוד והדר לבשת" (Ps 104:1), "ואד יעלה מן הארץ" (Gen 2:6): form and matter. Each half of being implies the other, so "half the Name is as the whole Name".*
 
 <sub>L8689</sub> דע שאלה הד' אותיות שהם קדש הקדשים בלא ספק, הנה נודע כי הם מורים סוד עשרה ספירות. והנה א' הוא ראשיהם והנה יו"ד תכליתם וגם ה"ו אמצעיתם. ובחברך ה"א בראש הדבור עם אל"ף בסוף הדבור יבא משניהם ה"א. ובחברך באלה ג"כ יו"ד עם ו"ו יבא משניהם י"ו. ואלה האותיות עם אלה הם ד' אותיות. שים ד' על יו"ד ויש לך ה"א הרי יו"ד ה"ה והוא חצי השם בכל השם. וזה סוד גדול בידיעת השם ית' והנה תשמענו בע"ה.
 
@@ -1696,31 +2023,21 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ואם ימצא אחד מהם בעצם שלם שהוא חצי המציאות, ימצא החצי האחר בהכרח עמו. ועל כן החצי ממנו הוא ככולו כי לא ימצא חציו באמת, כי אם בהימצא כולו, ובהימצא חציו ימצא כולו. ועל כן חצי השם ככל השם, והנה הוד ואב וצורה וחמר והנה הוד הוא זיו נברא הוא אור וכבוד יי' זוהר זך ונקי וטהור נשפע מהשם. וי' מורה על עשר ספירות בלימה, הם עשר מחשבות שבלב. וה' מורה על ה' הרגשות, ובשניהם נשלם המציאות כולו, ר"ל המציאות ההוה והנפסד, שהוא עולם האדם.
 
-<sub>L8725</sub> ודע שכל נמצא צורתו לפי השם המוטבע בו, כי היא צורתו והוא שמו וזכרו, כאשר אגלה סודו. הנה הודעתיך אלו הד' אותיות שהם אהו"י, מהם הוא שם העצם. אך הם בעצמם ארבעתם שיהיו שם, לא נכתב שם זה כלל. אמנם נמסר בקבלה ונודע שהשם שהוא מהם, הוא השם המיוחד המפורש בכל מקום והוא השרש לבדו היותו מיוחד, הוא מפני היותו מורה יחוד שלם אמתי שאין שלמות אחריו. ואם אתה בקי בצרוף האותיות ובגימטריות ונוטריקון, אשר רוב סתרי תורה תלויים בהם, כמו שהם תלויים על שתוף השמות ועל המשלים שגם הם ממינם, ידעתי שתשיג כוונתי ותבין כל דברי, ואם לאו לאו.
+> *The Name is "מפורש" and set apart: יה (written alone: "כי יד על כס יה", "הללויה"), יהו (the six seals of ספר יצירה, never written as a name), אהיה (only in the Torah, only at the redemption).*
 
-כי לא יתכן שידע אדם את השם באמת במופתים תוריים בלעדם. וזה לך האות, דע כי השם הזה נקרא מפורש, ופירושו שעניינו מפורש פירוש מספיק. וגם הוא מפורש ומובדל מזולתו במעלה שאם כל השמות קדש זה קדש קדשים והוא י"ה ו"ה וסודו יה"ו וממנו יא"ו בחילוף ה"א לאל"ף. כי אותיות אהו"י מתחלפים זה בזה, ופירושו יחושק לחושק בחשק שלם שישיגהו. והנה נחלק לשני עניינים. והאחד נמצא כתוב בתורה נביאים וכתובים, והוא י"ה "כי יד על כס יה" (שמות יז טז), "עזי וזמרת יה" (שמות טו ב), וכן "כי ביה יהוה צור עולמים" (ישעיה כו ד), "הללויה" (תהלים).
+<sub>L8725</sub> ודע שכל נמצא צורתו לפי השם המוטבע בו, כי היא צורתו והוא שמו וזכרו, כאשר אגלה סודו. הנה הודעתיך אלו הד' אותיות שהם אהו"י, מהם הוא שם העצם. אך הם בעצמם ארבעתם שיהיו שם, לא נכתב שם זה כלל. אמנם נמסר בקבלה ונודע שהשם שהוא מהם, הוא השם המיוחד המפורש בכל מקום והוא השרש לבדו היותו מיוחד, הוא מפני היותו מורה יחוד שלם אמתי שאין שלמות אחריו. ואם אתה בקי בצרוף האותיות ובגימטריות ונוטריקון, אשר רוב סתרי תורה תלויים בהם, כמו שהם תלויים על שתוף השמות ועל המשלים שגם הם ממינם, ידעתי שתשיג כוונתי ותבין כל דברי, ואם לאו לאו. כי לא יתכן שידע אדם את השם באמת במופתים תוריים בלעדם. וזה לך האות, דע כי השם הזה נקרא מפורש, ופירושו שעניינו מפורש פירוש מספיק. וגם הוא מפורש ומובדל מזולתו במעלה שאם כל השמות קדש זה קדש קדשים והוא י"ה ו"ה וסודו יה"ו וממנו יא"ו בחילוף ה"א לאל"ף. כי אותיות אהו"י מתחלפים זה בזה, ופירושו יחושק לחושק בחשק שלם שישיגהו. והנה נחלק לשני עניינים. והאחד נמצא כתוב בתורה נביאים וכתובים, והוא י"ה "כי יד על כס יה" (שמות יז טז), "עזי וזמרת יה" (שמות טו ב), וכן "כי ביה יהוה צור עולמים" (ישעיה כו ד), "הללויה" (תהלים). וכן בכתובים "הללוהו" (תהלים). אך לבדו לא מצאנוהו זה החצי בשום מקום כמו שמצאנו הראשון. גם משלש אותיות ממנו, שהם ו' חותמות שבספר יצירה והם יה"ו לא מצאנוהו שם בשום מקום אך קבלנו שסודו אהי"ה וי"ה במספרו וכפלו השם במבטאו וגם "אהיה" שהוא שם לא בא כי אם בתורה לבד, ולא בשאר ספרים. ולא עוד, אלא שלא בא בתורה כי אם בעניין אחד בלבד. ואמנם בואו במקום שבא שם, הוא על עניין גאולה לבד ולהביא מופת בו על היות היודע זה השם יוצא מאפלה לאורה ומעבדות לחרות, ומוציא גם אחרים עמו. והיא שבאה הוראתו כמו שידעת מפירוש הרב באמתת מאמרו "אהי"ה אשר אהי"ה" שנים יחד ושניהם שמות הקודש. ואחר כן אחד לבדו "אהי"ה שלחני אליכם". ועניין אהי"ה לפי הלשון המבואר מורה הויה ומציאות לעתיד. כאומרו יתעלה, "כי אהיה עמך" (שמות ג' יב) ועניינו כי אמצא עמך, דומה לאומרו "בכל המקום אשר אזכיר את שמי אבא אליך וברכתיך" (שמות כ כא). והנה שורש מלת אהי"ה הוא הי"ה, ושורש היה או הוה אחד. אלא שזה בפעל קל, וזה יבא בפעל כבד משלש, במשקל הטה הכה היה זה הוה, וכן יטה יזה יכה ואם הם מהמשולש. אלו הנזכרים השלשה הם מהבניין הכבד הנוסף באמת. וקראום משולשים מפני שבאו משלש שלש אותיות. והיה דינם להיות מחמש אותיות ושרש הטה נטה והנו"ן נבלע בדגש הטית. אמנם הגה במשקל היה באמת, הגה הוא מבניין הקל ואית"ן שלו אהגה יהגה תהגה נהגה. וכן זה אהיה יהיה תהיה נהיה. אמנם אם שרשו הוה הנה תאמר באית"ן שלו אהוה יהוה תהיה נהוה. ולא בא מאלו כולם, כי אם שנים לבד אחד משרש היה והוא אהי"ה ואחד משרש הוה והוא יהו"ה. והסוד המעולה הוא שמורים אלו השנים כי השם עתיד להיות והוא העתיד לימות המשיח במהרה בימינו יבא. כאמרו "והיה יהוה למלך על כל הארץ ביום ההוא יהיה יהוה אחד ושמו אחד" (זכריה יד ט). וכן סוד מספר השם אח"ד אח"ד, להודיע שכמו שהוא אחד כן שמו אחד לבדו, והוא סוד מיוחד במספרו יהו"ה לבדו מיוחד. ובמבטאו יו"ד ה"א ו"ו ה"א, הו"א הו"א די"ו, הי"א הו"א הי"א, כלומר מציאותו היא עצמו, וכן מפורש במספרו המחויב במציאותו. וכמו שבא במופת המושכל כן בא במופת המקובל. וכן בזה עדות עוד בהיות תאריו עצמו במופת מקובל כאומרו, "יהוה הוא האלהים" (דברים ד לה). כלומר העצם הוא התואר. ואם תאמר א"כ היה ראוי שיבוא עוד הפך, כלומר אלהים הוא ה', נאמר לך אמת הוא, וכבר בא זה בהוראת אמיתת הייחוד, באומרו "יהוה אלהינו יהוה אחד". הנה הורה שני העניינים כלומר העצם הוא התואר והתואר הוא העצם הכל אחד אין שום דבר נוסף ולא הרכבה כלל, אלא אחד בעצם ובתואר. וכן בא בנסתר, בצירוף אלהי"ם י"ה מלא, שהוא יו"ד ה"א והוא יהו"ה, וכן כ"ו פ"ו שהם שנים והוא אחד והוא כ"ף ו"ו שהוא כ"ו לבדו. וכל הכוונה להרחיק התואר הנוסף על העצם כמו שבאר הרב בפרק ס"ב בחלק א' בסוד אהי"ה אשר אהי"ה ומשם תבינהו.
 
-וכן בכתובים "הללוהו" (תהלים). אך לבדו לא מצאנוהו זה החצי בשום מקום כמו שמצאנו הראשון. גם משלש אותיות ממנו, שהם ו' חותמות שבספר יצירה והם יה"ו לא מצאנוהו שם בשום מקום אך קבלנו שסודו אהי"ה וי"ה במספרו וכפלו השם במבטאו וגם "אהיה" שהוא שם לא בא כי אם בתורה לבד, ולא בשאר ספרים. ולא עוד, אלא שלא בא בתורה כי אם בעניין אחד בלבד. ואמנם בואו במקום שבא שם, הוא על עניין גאולה לבד ולהביא מופת בו על היות היודע זה השם יוצא מאפלה לאורה ומעבדות לחרות, ומוציא גם אחרים עמו.
+> *The places (6 and 49). The Name twice (ה' ה'), three times ("ה' מלך, ה' מלך, ה' ימלוך"; "היכל ה'" three times; "אדני שמעה ..."), "and so יברכך יהו"ה .. יאר יהו"ה .. ישא יהו"ה", six times in Ps 19, never more. Combined, twelve Names from the one, "the secret of the thirteen attributes": אחד, א the One and ח"ד the twelve flowing from Him. Three Names together are the Name of 12 "called holy and hallowed", read as three holy Names, without combining or changing them: the blessing's way of saying it.*
 
-והיא שבאה הוראתו כמו שידעת מפירוש הרב באמתת מאמרו "אהי"ה אשר אהי"ה" שנים יחד ושניהם שמות הקודש. ואחר כן אחד לבדו "אהי"ה שלחני אליכם". ועניין אהי"ה לפי הלשון המבואר מורה הויה ומציאות לעתיד. כאומרו יתעלה, "כי אהיה עמך" (שמות ג' יב) ועניינו כי אמצא עמך, דומה לאומרו "בכל המקום אשר אזכיר את שמי אבא אליך וברכתיך" (שמות כ כא). והנה שורש מלת אהי"ה הוא הי"ה, ושורש היה או הוה אחד.
-
-אלא שזה בפעל קל, וזה יבא בפעל כבד משלש, במשקל הטה הכה היה זה הוה, וכן יטה יזה יכה ואם הם מהמשולש. אלו הנזכרים השלשה הם מהבניין הכבד הנוסף באמת. וקראום משולשים מפני שבאו משלש שלש אותיות. והיה דינם להיות מחמש אותיות ושרש הטה נטה והנו"ן נבלע בדגש הטית. אמנם הגה במשקל היה באמת, הגה הוא מבניין הקל ואית"ן שלו אהגה יהגה תהגה נהגה. וכן זה אהיה יהיה תהיה נהיה.
-
-אמנם אם שרשו הוה הנה תאמר באית"ן שלו אהוה יהוה תהיה נהוה. ולא בא מאלו כולם, כי אם שנים לבד אחד משרש היה והוא אהי"ה ואחד משרש הוה והוא יהו"ה. והסוד המעולה הוא שמורים אלו השנים כי השם עתיד להיות והוא העתיד לימות המשיח במהרה בימינו יבא. כאמרו "והיה יהוה למלך על כל הארץ ביום ההוא יהיה יהוה אחד ושמו אחד" (זכריה יד ט). וכן סוד מספר השם אח"ד אח"ד, להודיע שכמו שהוא אחד כן שמו אחד לבדו, והוא סוד מיוחד במספרו יהו"ה לבדו מיוחד.
-
-ובמבטאו יו"ד ה"א ו"ו ה"א, הו"א הו"א די"ו, הי"א הו"א הי"א, כלומר מציאותו היא עצמו, וכן מפורש במספרו המחויב במציאותו. וכמו שבא במופת המושכל כן בא במופת המקובל. וכן בזה עדות עוד בהיות תאריו עצמו במופת מקובל כאומרו, "יהוה הוא האלהים" (דברים ד לה). כלומר העצם הוא התואר. ואם תאמר א"כ היה ראוי שיבוא עוד הפך, כלומר אלהים הוא ה', נאמר לך אמת הוא, וכבר בא זה בהוראת אמיתת הייחוד, באומרו "יהוה אלהינו יהוה אחד".
-
-הנה הורה שני העניינים כלומר העצם הוא התואר והתואר הוא העצם הכל אחד אין שום דבר נוסף ולא הרכבה כלל, אלא אחד בעצם ובתואר. וכן בא בנסתר, בצירוף אלהי"ם י"ה מלא, שהוא יו"ד ה"א והוא יהו"ה, וכן כ"ו פ"ו שהם שנים והוא אחד והוא כ"ף ו"ו שהוא כ"ו לבדו. וכל הכוונה להרחיק התואר הנוסף על העצם כמו שבאר הרב בפרק ס"ב בחלק א' בסוד אהי"ה אשר אהי"ה ומשם תבינהו. וכן באו בו ב' שמות יחד, ה' ה' אלהי"ם וכו' וכן בא שלשה יהו"ה מלך יהו"ה מלך יהו"ה ימלוך.
-
-וכן "היכל יהוה היכל יהוה היכל יהוה" (ירמיה ז ד) וכן "אדני שמעה אדני סלחה אדני הקשיבה" (דניאל ט יט). וכן עוד "**יברכך** יהו"ה.. יאר יהו"ה.. ישא יהו"ה" (במדבר ו כד-כו), וכן באים ששה "תורת יהוה תמימה.. פקודי יהוה.. מצות יהוה..יראת יהוה.. משפטי יהוה.. עדות יהוה" (תהלים יט ח-י). אמנם יותר מזה לא בא בשום פנים. אך בצירוף הם שנים עשר שמות מצורפים מן האחד, וזהו סוד י"ג מדות. שהנה כולם מורות על המצאה והנהגה והשגחה ושמירה ותכלית וגמול.
-
-והמצאה סבת הנהגה, והנהגה סבת ההשגחה, וההשגחה סבת שמירה, ושמירה סבת המצאה. והנה הם הסבות על עצם אחד לא סבות נוספות עליו חלילה וחס, אלא סבה אחת משפעת י"ב סבות מעצם אחד. וזה סוד מלת אח"ד, כלומר א' מורה על יחוד השם וח"ד הם שנים עשר עניינים נשפעים מאחד הרי הכל אחד. והנה אמר הרב, כי מאחד אמנם ברא אחד ובהיות הגבולים שנים עשר מזה שזכרנו התחייב במציאותם כן. אמנם ח"ד הוא סוד לח"ד גלגלי עולם ח' לשמים וד' לארץ ואחד מנהיג את כולם הרי א' וזה מבואר.
-
-ובבא ג' הויות יחד, הוראה מופת תוריי ומקובל, שהשגחת הויתו ומציאות יתברך בעולם השלישי השפל שהם להורות על ג' הויות המציאות. ובאמת הוא שם בן י"ב אותיות הנקרא קדוש ומקודש. וכל הנאמר עליו בתלמוד ונרמז במורה הנבוכים בחלק א' פרק ס"א, וקריאתו שלש שמות הקדש כמו שהם בעצמם בלא צרוף והפוך ושנוי.
+וכן באו בו ב' שמות יחד, ה' ה' אלהי"ם וכו' וכן בא שלשה יהו"ה מלך יהו"ה מלך יהו"ה ימלוך. וכן "היכל יהוה היכל יהוה היכל יהוה" (ירמיה ז ד) וכן "אדני שמעה אדני סלחה אדני הקשיבה" (דניאל ט יט). וכן עוד "**יברכך** יהו"ה.. יאר יהו"ה.. ישא יהו"ה" (במדבר ו כד-כו), וכן באים ששה "תורת יהוה תמימה.. פקודי יהוה.. מצות יהוה..יראת יהוה.. משפטי יהוה.. עדות יהוה" (תהלים יט ח-י). אמנם יותר מזה לא בא בשום פנים. אך בצירוף הם שנים עשר שמות מצורפים מן האחד, וזהו סוד י"ג מדות. שהנה כולם מורות על המצאה והנהגה והשגחה ושמירה ותכלית וגמול. והמצאה סבת הנהגה, והנהגה סבת ההשגחה, וההשגחה סבת שמירה, ושמירה סבת המצאה. והנה הם הסבות על עצם אחד לא סבות נוספות עליו חלילה וחס, אלא סבה אחת משפעת י"ב סבות מעצם אחד. וזה סוד מלת אח"ד, כלומר א' מורה על יחוד השם וח"ד הם שנים עשר עניינים נשפעים מאחד הרי הכל אחד. והנה אמר הרב, כי מאחד אמנם ברא אחד ובהיות הגבולים שנים עשר מזה שזכרנו התחייב במציאותם כן. אמנם ח"ד הוא סוד לח"ד גלגלי עולם ח' לשמים וד' לארץ ואחד מנהיג את כולם הרי א' וזה מבואר. ובבא ג' הויות יחד, הוראה מופת תוריי ומקובל, שהשגחת הויתו ומציאות יתברך בעולם השלישי השפל שהם להורות על ג' הויות המציאות. ובאמת הוא שם בן י"ב אותיות הנקרא קדוש ומקודש. וכל הנאמר עליו בתלמוד ונרמז במורה הנבוכים בחלק א' פרק ס"א, וקריאתו שלש שמות הקדש כמו שהם בעצמם בלא צרוף והפוך ושנוי.
 
 <sub>L8833</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
 
+> *The three Names as the table gives them (the table above it is unreadable in the OCR).*
+
 <sub>L8836</sub> יהוה יהוה יהוה
+
+> *יהוה in the world of angels, of spheres, of the low world: three degrees of being; was, is, will be. "החכמה והמדע נתון לך" (II Chr 1:12).*
 
 <sub>L8840</sub> אבל עניינם הוא יהו"ה בעולם המלאכים שהם הויה ראשונה בסוד החיוב, יהו"ה בעולם הגלגלים שהם הויה שניה בסוד החיוב, יהו"ה בעולם השפל שהם הויה שלישית אחרונה בסוד החיוב, באלה כפי מעלתם ובאלה כפי מעלתם. על כן החכמה כוללת שלשתם אלה ואלה, וכל נמצא משלשתם הוא מחויב מיחוד ה' ית'. אמנם עם זה הוא ית' יחיד אחד לבד, כי באח"ד בא הויה יחידה מה שאין כן בזולתו. ומפני שאינו נופל תחת הזמן יותרו עליו שלשת הזמנים בשווי כאומרך עליו ית', שהוא היה והוה ויהיה.
 
@@ -1738,6 +2055,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **101.** "ונקראו אצל הנשמה העליונה מדת הדין ומדת הרחמים, ואצלנו נקראו כף זכות וכף חובה".
 
+> *"The Holy One puts on tefillin" and what is written in them (Berachot 6a): a hidden matter, with hints around it. The body in the grave neither eats nor is punished; the world to come has no eating, "the righteous sit with their crowns and delight in the radiance of the Shekhinah" (Berachot 17a).*
+
 <sub>L9368</sub> ומזה העניין תבין אמרם שהקב"ה מניח תפילין, אמרו תפילין של הקב"ה מה כתיב בהן "ומי כעמך ישראל גוי אחד בארץ" (שמואל ב' זי כגי). הנה גילו לך שאינן תפילין, שהרי אין זה כתוב בתפילין שלנו ולו נכתבו בהן היו פסולין בלא ספק. וכן בכל מקום שתמצא זה על עניין נסתר בתורה שבכתב או בתורה שבע"פ, מיד תמצא סביבו רמזים מורים אמיתת עניינו ומה הכוונה עליו ברוב המקומות. או יסמוך המחבר על מה שכבר התפשט בקבלה, כגון "דברה תורה בלשון בני אדם".
 
 ו"דברה תורה בלשון הבאי". ולא דברה תורה, אלא לשבר את האזן. ועם אלו המעוררות כולם ורבים כמותם בשתי תורות האמיתיות לא היה ראוי שהיה תועה שום חכם מחכמי תורתנו בשום אמונה מן האמונות הדמיוניות ההמוניות. והנה בראות עינינו שהגופות נקברים תחת העפר ובדעתינו בקבלה שתשמישי מצוה נזרקים ותשמישי קדושה נגנזין, איך נחשוב שהגוף הזה הגנוז מקבל גמול או עונש. שהרי החמור החי אינו מקבל גמול או עונש כבהמות וכל שכן המת.
@@ -1747,6 +2066,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 וכן פירש הרב כל זה בפירוש יותר רחב מזה בפרק חלק. והנה אם כן תענוג הנפש כתענוג המלאכים וכתענוג השם ותענוג חכמי הנפש בחייהם קרוב לתענוג הגלגלים, שגם הם בעלי נפש משכלת. אלא שאנחנו יוצאים בשכלינו מכח לפעל. ועל שהעולם הבא אצלנו בכח ובפעל הצעתי זאת ההקדמה.
 
 <sub>L9408</sub> שני ימים רצופים הם ולהם שני שמות ושם אחד מיוחד בני אדם מחוברים כמוהם ביום שבת שני אחים ביחד.
+
+> *The second part, "the day of Shabbat"; a list of the Guide's chapters.*
 
 <sub>L9412</sub> החלק השני-שמו יום שבת. "טובים השנים מן האחד אשר יש להם שכר טוב בעמלם". קהלתדיט) סוד ראשון-נודע מתחילת חלק שני מן ההקדמות מהקדמה ה' ןי וי"א וי"ב וי"ו וי"ז וייח וכ"ג וכ"ד. ומן י"ג פרקים מחלק ב' והם פרק די וירד רל לקיב הלייה רייד ריית וכיט וליך ולייד רלייחי המיח: ומן פרקים מחלק א' והם פרק מ"ה ונ"ב ונ"ד ס"ז וס"ח. ומשני פרקים מחלק שלישי והם פרק כ"ז ונ"ד.
 
@@ -1770,6 +2091,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 כי שם ההוד וההדר והזיו והאור והתפארת והכבוד. ושם תענוג הנשמות המתענגות בהשגת הצורות העליונות הנפרדות מכל חומר. ועל זה אין להם שום מניעה מהשגת תענוגיהם והנאותיהם תמיד ומעלתם עמם בפעל לעד בלי הפסק ובלי מניעה.
 
+> *What blocks the grasp is matter; the prophets saw through a dim glass, Moses through a clear one (Yevamot 49b): a face seen in clear or muddy water, by candle, moon or noon sun. Those who keep the mitzvot not for their own sake see as in a dream.*
+
 <sub>L9506</sub> ועל כן הודעתיך כי המונע מההשגה הוא החומר הלובש צורה והפושט צורה. ואם הוא זך ובהיר נקרא אספקלריא. הנו נחלק לשני מינים עליון ותחתון במקום ומעלה, ומאיר ולא מאיר. וכל הנביאים מסתכלים באספקלריא שאינה מאירה, ומשה רע"ה השתכל באספקלריה המאירה. ושם המראה הוא "אספקלריה" בלשון לע"ז, ושם הכבוד בלשון לע"ז "קלורייא", וכן שם הזיו בלשון לע"ז "קלרו". ועל כן שם הנבואה מראה. והדמיון בהשגת הנביאים והחוזים והצופים וזכי המדע וחכמי השכל ודומיהם, הוא כדמיון מי שרואה צורת פני אדם בתוך מים זכים, ואחר רואהו בתוך מים עבים, ואחר רואהו בתוך מראה זכה, ואחר רואהו בתוך עכורה, ואחר רואהו בתוך האור בלילה לאור הנר, ואחר לאור הכוכבים ואחר לאור הירח, ואחר לאור הברק, ואחר לאור אבן זכה מאירה בלילה, ואחר לאור השמש ביום ענן וערפל, ואחר מקרוב ואחר מרחוק, ואחר בחצי היום לאור השמש הבהיר תמיד.
 
 וזו לבדה היא מדרגת משה רע"ה, כמו שזכר הרב בהצעת ספרו בחלק א', עד ששווה אצלו הלילה כיום הבהיר המאיר, ולילה כיום יאיר כחשכה כאורה. ואלה הם כולם מדרגות ליראי השם ולחושבי שמו, כפי כוונת כחם לקבל פעל ההשגה האלהית. אמנם שאר העם זולתם כרוב המון חכמי אומתנו בדורנו, השומרים מצוות שלא לשמן, הם למטה ממדרגה זו מאד. והם דומים במחשבתם עם השם, למי שרואה צורת פני אדם בחלומו, שאין מציאות לצורה ההיא כלל, לא בעצם ולא במקרה, כי אם במחשבת הדמיון לבד.
@@ -1786,6 +2109,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **7.** He blesses the reader with the three verses, one for each step: keep this command in your heart - יברכך; love it - יאר; ask mercy for it - ישא.
 
+> *Even the great sage who seeks prophecy may or may not become a messenger; the kabbalists are the sons of the prophets. "מנא מנא תקל ופרסין" (Dan 5:25) combined by the sages (Sanhedrin 22a), by אתב"ש; מדאה = האדם.*
+
 <sub>L10456</sub> והתבאר עוד במופת שאפילו החכם הגדול המופלא בחכמה בהשתדלותו בבקשת הנבואה, אפשר שיתנבא ואפשר שלא יתנבא, ר"ל אפשר שיעשה שליח ואפשר שאמיתת נבואתו תהיה להשלים עצמו לבד, ולא ישלים זולתו בשליחותו. אך שיתחכם ויוסיף לקח בכל יום וידבר ויחבר ברוח הקדש. זאת דעתנו ודעת אמיתת תורתנו, ואין מכח המקובלים שיכחישו זה, כי המקובלים הם בני הנביאים ותלמידיהם, אשר קבלו מפי המקובלים דור אחרי דור עד משה רע"ה. כי משה קבל תורה מסיני, ומסרה ליהושע, ויהושע לזקנים, וזקנים לנביאים וכו'.
 
 והנה הם ראשית החכמה, והם החכמים האמיתיים המקובלים מהנביאים, הם מחברי התלמוד ז"ל, ומהם ומדבריהם נודע לכל מה שידעו ומה שאדענו מעניין חכמת הנבואה אשר הגדתיה לך. ואם תרצה גם אתה הקבלה אשר קבלתיה גם אני, ואם לא הרשות בידך. אמנם תדע קצת ראיה מדבריהם מעניין דניאל מסוד "מנא מנא תקל ופרסין" (דניאל ה כה), שהחכמים צרפום בצרופים רבים. ואלה קצת דבריהם "אנמ אנמ לקת ניסרפו". ואמרו, בגמטריא איכתיב כלומר בחלוף א"ת ב"ש, "יטת יטת אדך פוג חמט".
@@ -1796,6 +2121,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 אמן ואמן הוא מת, ואנחנו נחיה לעד אמן ואמת. ומזה תבין עניין אומרם ז"ל "בגימטריא איכתיב להו", שכן הוא בגימטריא "ובדין האלהים ימות השר". וכן גם דריוש מדאה בגימטריא רשע. ועניין איך פירש דניאל "מנא מנא תקל ופרסין" שסודם מנין משקל ומספר, ומורה גזירת פרס, שהוא מעניין פריסת מלכות, וסודו עוד פרס ומדי. וקבלנוהו ספירת מלכות כאילו אמר ספר ספירות מלכותך. וסוד פרס ומדי מספר ומדה, ונשאר עוד ופרסין פרס יון.
 
+> *The place: what happens to a man awake is not like a dream he cannot interpret; practise it little by little, "running and returning". The book's second part ends with the blessing as its promise: keep this command, "יברכך ה' וישמרך"; love it, "יאר ה' פניו אליך ויחנך"; seek mercy for it, "ישא ה' פניו אליך וישם לך שלום".*
+
 <sub>L10504</sub> ואחר שהדבר כן, נודע מכל צד הביאור האמיתי השלם אשר בארתי לך. ויש ביאור יותר גדול מזה יותר מבואר, והוא שאינו דומה העניין שקורה לאדם בעצמו, ומבינו ומשיגו בשני דרכי ההשגה האנושית, ובהשגה השלישית האלהית בהקיץ, לעניין שקורה לו בחלומו. והשכל ממה שביארתי לך אני ממה שהשגתיו, מעניין מה שקרה לי, או הגדתי לך כמו שקרה לאחרים רבים. ואין ספק כי זה יהיה אצלך מצוייר בחלום שאינך יודע פתרונו, אבל דעתך משוטטת להבינו, ואתה משים עליו פתרונים רבים.
 
 והנה עניינו מסופק אצלך אבל היותך בוחן ומצרף ומשיג מעצמך העניין שבארתי לך, לא יתבלבל דעתך בדבר ולא יסתפק עליך שום עניין כלל. אבל אתה צריך להרגיל עצמה בזה העניין מעט מעט, ברצוא ושוב כאשר צויתיך, ואם תשמור מצותי זאת בלבבך, "**יברכך** יהוה וישמרך". ואם תאהבה בכל לבבך ויצרך "**יאר יהוה פניו** אליך ויחונך". ואם תבקש רחמים עליה בכל מאדך לעולם, "**ישא יהוה פניו** אליך **וישם לך שלום**". ואם תשכיל ותצליח את דרכיך, ינחך ה' תמיד והשביע בצחצחות נפשך, וישכילך ה' ברוב רחמיו וישפיע טובה עליך עושה שלום, והיית כגן רוה וכמוצא מים אשר לא יכזבו מימיו.
@@ -1803,6 +2130,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 <sub>L10532</sub> נשלם החלק השני תהילה לאחד ואין שני.
 
 <sub>L10538</sub> משכיל עבוד מאהבת השם וביה שמו קדוש והנצל עיון לבך שים בזכרון שם לא יעבר גופך כדמיון צל.
+
+> *The third part: serving God from love, the last perfection, reached only after much wisdom and long habit. The mitzvot weigh on the inclination; "the yoke of Torah" taken on for life.*
 
 <sub>L10542</sub> עבודת השם מאהבה היא העבודה המרוצה והמקובלת באמת, והיא תכלית השלמות האחרון, אשר בעבורו נברא כל חי משכיל, ומצדה האדם אדם. וידוע ומבואר לכל בעל דעת כי העבודה ההיא האמיתית אי אפשר לשום אדם להגיע אותה בבלתי רוב החכמה, ואחר הרגל גדול מאד וזמן רב עד שוב ההרגל הרצוני כח טבעי. ומפני היות האדם חזק בימי הילדות והשחרות באהבת העניינים האנושיים לפי רתיחת דמו ולפי הפלגת חום לבבו, ואין כלי לו לכבות זעמו הושמה לו להכריחו ולבלות יצרו ולהחליש כוחו.
 
@@ -1820,6 +2149,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **68.** "והכהן המקריב הוא כהן והוא לוי והוא ישראל": the three levels gathered in him (cf. אוצר עדן הגנוז 31.7, the blessing by the kohen who is all three).
 
+> *Food and the powers that feed: seven, against seven sefirot. The first three sefirot breed the three powers that govern the body. אב"ג ית"ץ, head of the Name of 42, holds the ten sefirot: it is "הראש, שם עליון", כתר עליון (as in שומר מצוה L5480); the Name is כתר תורה, 26.*
+
 <sub>L12426</sub> והיודע סוד המזונות הראשונות וכוחותיהם ופעולותיהם ידע מהם עיקר עצמו הניזון ועיקר הכח הזן, אשר כוחותיו לפי פעולותיו הם שבע כנגד שבע ספירות הנאצלות ממנו. וסוד הז"ן כסוד הבנ"ה ועל כן שם זי"ן הוא שם בינ"ה. והחכמה והבינה שיתופם יחד כשיתוף הכח המרגיש עם הכח הצומח בחי. ושיתוף המחשבה והחכמה והבינה כשיתוף הכח הדברי עם הכח החי ועם הצומח. ועל כן ראוי לדעת שהשלש ספירות הראשונות הולידו והשפיעו והאצילו שלשת הכוחות הראשונות המנהיגות הגוף הזה המורכב מהיסודות הארבעה, שהוא בכללו בנוי כבניין אחד מיוחד יחד.
 
 וישתתפו בו הכוחות הנזכרים בדברים, ויבדלו בו בדברים לפי מציאות האיברים החיצונים והפנימיים הנגלים והנעלמים. ושלשת הכוחות יחד הן מצד אחד כ"ח אחד לבד, ומצד אחר הן שנים, ומצד אחר הן שלשה. והנה אב"ג שהוא סוד ית"ץ לפי היותו ראש לשם בן מ"ב אותיות מעיד על זה וסודו י' ספירו"ת לפי הקבלה האמיתית. והנה הוא הרא"ש והוא ש"ם עליו"ן כלומר כתר עליון. וסוד השם כת"ר תור"ה שסוד מספרו עשרי"ם ושש"ה והוא קשו"ר ברו"ח הקד"ש בגימטריא ובעניין באמת.
@@ -1828,13 +2159,19 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ועוד תדע שהן עשר אותיות השם הנכבד והנורא שהוא א'ב'ג'יית'ץ' נמנות תחילה נפרדות אחת אחת, ואחר כך נמנות מורכבות שתים שתים, ואחר כך נמנות מורכבות שלש שלש, ואחר כך נמנות כולן מחוברות יחד, והן תיבה אחת שם אחד. וזו דרך מהלך זה הסדר האלוהי המופלא המקובל השלם בשם.
 
+> *A table here and a drawing after it are unreadable in the OCR (the list on the last page).*
+
 <sub>L12463</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
 
-<sub>L12471</sub> [ציור] והמשיג ידיעת השם כאשר היא על האמת לפי הקבלה, ישיג כי זה הכלל הוא כלל מודיע שארבעה שמות אלה המתחלפים בצורותיהם מן ששה אותיות בסוד יו"ד הוא הרא"ש. וכתוב בסוד המרכבה, "כי המקום אשר יפנה הראש אחריו ילכו לא יסבו בלכתם" (יחזקאל י יא). והנה ארבעה פנים לאחד ומספר כולם כב"ד. שהנה יורה זה על עניין הנהר היוצא מעדן, שנאמר בו "ומשם יפרד והיה לארבעה ראשים" (בראשית ב י).
+> *Four Names changing their forms in six letters, "the secret of יוד is הראש"; the river from Eden parting into four heads (Gen 2:10), each 26. The sefirot are counted one, two, three (not first, second): each emanated apart. A blemished man may not offer.*
 
-וכל ראש מהם סודו ו"ך שהוא סוד השם. וכל ארבעה מהם חוזרים לשם אחד וסוד ו"ך שר"ו של עולם הכולל י' ספירו"ת. וסדר הספירות לפי דרך ספר יצירה אינו על דרך ימי התורה אחד שני וכו', אבל על דרך אחת שתים שלש ארבע וכן עד עשר. והיא הוראה על האצילות שכל אחת מהספירות נאצלת באצילות נבדלת לעצמה מזולתה בעשר. אך הבניין נשלם בעשר ספירות ודמיון מציאותם בדמיון רמ"ח איברי האדם שמהם נבנה בניין הגוף כולו, וכל אחד לעצמו מיוחד ובכולם נשלם בניין כל הגוף.
+<sub>L12471</sub> [ציור] והמשיג ידיעת השם כאשר היא על האמת לפי הקבלה, ישיג כי זה הכלל הוא כלל מודיע שארבעה שמות אלה המתחלפים בצורותיהם מן ששה אותיות בסוד יו"ד הוא הרא"ש. וכתוב בסוד המרכבה, "כי המקום אשר יפנה הראש אחריו ילכו לא יסבו בלכתם" (יחזקאל י יא). והנה ארבעה פנים לאחד ומספר כולם כב"ד. שהנה יורה זה על עניין הנהר היוצא מעדן, שנאמר בו "ומשם יפרד והיה לארבעה ראשים" (בראשית ב י). וכל ראש מהם סודו ו"ך שהוא סוד השם. וכל ארבעה מהם חוזרים לשם אחד וסוד ו"ך שר"ו של עולם הכולל י' ספירו"ת. וסדר הספירות לפי דרך ספר יצירה אינו על דרך ימי התורה אחד שני וכו', אבל על דרך אחת שתים שלש ארבע וכן עד עשר. והיא הוראה על האצילות שכל אחת מהספירות נאצלת באצילות נבדלת לעצמה מזולתה בעשר. אך הבניין נשלם בעשר ספירות ודמיון מציאותם בדמיון רמ"ח איברי האדם שמהם נבנה בניין הגוף כולו, וכל אחד לעצמו מיוחד ובכולם נשלם בניין כל הגוף. ואם חסר אחד מהם בבעל חיים אינו ראוי לקרבן, ואם מאדם אינו ראוי להקריב קרבן כי הוא בעל מום.
 
-ואם חסר אחד מהם בבעל חיים אינו ראוי לקרבן, ואם מאדם אינו ראוי להקריב קרבן כי הוא בעל מום. והכהן המקריב הוא כהן והוא לוי והוא ישראל, ושלשת מעלות נבדלות משאר האומות נתקבצו בו והם בו דבר אחד כדמות הכח הדברי שהוא כהן והחי שהוא לו לוי והצומח שהוא להם ישראל ושאר האומות אצלם כדומם. ועל כן הם עושים להם אלהי כסף ואלהי זהב שהם כוחות הדומם.
+> *The place: "the kohen who offers is kohen, levi and Israel"; three ranks gathered in him as one, like the speaking, living and growing powers in man; the nations are as the mineral, and so make gods of silver and gold.*
+
+והכהן המקריב הוא כהן והוא לוי והוא ישראל, ושלשת מעלות נבדלות משאר האומות נתקבצו בו והם בו דבר אחד כדמות הכח הדברי שהוא כהן והחי שהוא לו לוי והצומח שהוא להם ישראל ושאר האומות אצלם כדומם. ועל כן הם עושים להם אלהי כסף ואלהי זהב שהם כוחות הדומם.
+
+> *כסף and זהב turned to the Tabernacle's gift (Ex 25:3). Four trials: by food, water, the living and speech; Adam and Moses (the tree, the staff) failed, Noah and Abraham stood (the ark, the ram for his son).*
 
 <sub>L12497</sub> והנה סוד כס"ף וזה"ב, סו"ף הכז"ב והוא נכסף ונאהב לעובדיו, הפך ממה שהוונו השם בתורת המשכן בעניין "ויקחו לי תרומה" (שמות כה ב) באמרו "וזאת התרומה אשר תקחו מאתם זהב וכסף ונחשת" (שם ג). והיא התמורה להפך כח האילן שהוא בבריאתו הפוך. והשפע הרוחני משתדל להציל זה מן האור שהוא כח האש. ולפיכך נאמר "משגיח מן החלונות מציץ מן החרכים" (שיר השירים ב ט). ועל כן המנוסה הראשון נוסה במזון, והשני במים ונצל בזכות העץ, והשלישי בחי, והרביעי בדבור.
 
@@ -1846,6 +2183,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **8.** ברכת כהנים בנשיאות כפים joins the second finger to the thumb; the parted fingers; the two palms are כף זכות וכף חובה, judgement and mercy; the kohen raises them at the blessing, which is threefold by three holy names, completing body, soul and intellect.
 
+> *Against those who think saying the names of God and the sefirot makes them kabbalists, who pray to a sefirah: "near in their mouth and far from their reins" (Jer 12:2); Elijah mocking (I Kings 18:27). The sefirot are neither bodies nor powers nor angels: emanations, without time.*
+
 <sub>L12704</sub> אבל מי שחושב שהוא מקובל שלם מפני הזכירו בפיו בלבד שמות לשם ולספירות ואינו יודע להם עניין לא בחיוב ולא בשלילה ואין לו בם שום השגה אחרת אחריה וגם חושב שאין שם זולת מה שהוא אומר בפיו ולבו בל עמו, זה אצלי וכל הדומים לו הוא מכלל מי שנאמר עליהם קרוב אתה בפיהם ורחוק מכליותיהם. ומשלם אצלי ואפילו אם הם מתפללים כל היום לשם ספירה מיוחדת או לשתים שכוללן בהזכרה או במחשבה דמיונית עד שתתפעל אותה הספירה בתפילתו לשמוע בקולו עד שאם ירצה להתחכם ידרים ואם להתעשר יצפין, כמשל מי שקורא לאיש אחד או לשנים או ליותר מהם בשמות שאינן שמותיהן שבריא לו שלא יענוהו.
 
 ועל כזה נאמר "ויהתל בהם אליהו ויאמר קראו בקול גדול כי אלהים הוא כי שיח וכי שיג לו וכי דרך לו אולי ישן הוא ויקץ" (מלכים א יח כז). ואמרו ז"ל על זה ועל כיוצא בזה המין מן ההתול, כל ליצנותא אסורה בר מליצנותא דע"ז. והמתפלל לאחת מהספירות או לשתים או יותר מהן או לקצתן או לכולן יחד מבלתי שידע להן עניין מושכל או מקובל בציור תוריי כראוי, כמו שנאמר רחמנא לבא בעי, הוא אצלי רע מאד מעובד ע"ז בסכלות שמנהג אבותיהם בידיהם.
@@ -1854,15 +2193,21 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ואין בין הספירות קדימת זמן וכל שכן קדימת טבע. שהזמן והטבע הם עניינים נבראים והשפע העליון האלוהי השפיע תחילה שכלים נבדלים מחמר. והשכל והשפע השפיעו על דרך אצילות ובריאה בריות עצומות גלגליות בעלי חומר וצורה ובעלי נפש ושכל. ואחריהם נבראו כל הנבראים התחתונים עד האדם עדינו היום. וזה העניין הוא רמז לתשובת שאלתך אשר שאלתני על סוד דבוק כל ענף בשרשו וכל רוחני בנפשו, והיא תשובה כללית צריכה לפרוט ענייניה וזה רמזה.
 
+> *CLUE: ספר יצירה's "ten sefirot, the number of ten fingers, five against five" set beside the two tablets "written by the finger of God": ten commandments, five against five, each facing its partner (1 and 6, 2 and 7, 3 and 8). The third: "who carries His Name in vain", for every man was handed the Name he was sealed with, to carry.*
+
 <sub>L12745</sub> דע כי נאמר בספר יצירה "עשר ספירות בלימה מספר עשר אצבעות חמש כנגד חמש" (א ב). ונאמר בתורה על "שני לוחות אבנים כתובים באצבע אלהים" (דברים ט י), ובם עשרת הדברים שהם חמש כנגד חמש. א' מציאות השם וכנגדו ו' העדר צורת האדם. ב' חלוף השם האדון מעבדיו הנקנים לו בזולתו. ז' כנגדו חלוף האשה שהיא קנויה לבעלה במי שאינה קניין לו. וזה ענף יוצא מן השרש הראשון גם הוא העדר המציאות המסודר מן העיקר.
 
 ג' הסרת קניין מיוחד מבעליו והוא שכל אדם נמסר לו שם המיוחד שבו נכתב ובו נחתם והוא נושא אותו. ולא נמסר לו לשאת אותו עמו לשוא. ועל כן נאמר בו "כי לא ינקה יהוה את אשר ישא את שמו לשוא" (שמות כ ז). וגילה בו עונש האיש הסובלו לשוא ולא גילה בו גמולו כי אם ברמז הנשיאה לבד, כלומר שמאחר שהוא נתנו בכוחו לשאת אותו לא נתנו לו מצדו לשוא אלא אם המניעה מאתו ועליה ראוי שיענש.
 
 כי הגמול כבר נחקק בו בטבע. והסוד בו שבעבורו האדם משכיל בכח ואם לא יוציא שכלו לפועל הנה נשא הכח ההוא לשוא ואין כאן ניקוי. ועם כל זה אין מקרא יוצא מידי פשוטו גם הפשט ענף לזה השרש ולשרשים שלפניו. ח' כנגדו לא תגנוב והוא גם כן הסרת קניין מבעליו והנו ענף לשרשים שקדמו לו.
 
+> *The place, the hands in motion. The two middle sefirot turn right and left: the hand tefillin are bound on the middle finger, the longest. "ברכת כהנים in raising the hands joins the second to the thumb." The shape of yuds and hands is the even division of the fingers, "their joining, nearing, parting, bending, rising and falling in their motions". The two palms are כף זכות and כף חובה, judgment and mercy; the kohen raises them, for they are branches of the head, in a blessing threefold by three Names that seal body, soul and intellect; "the two hands divide, and the tongue of law decides between them". He lifts the middle world up to receive the flow.*
+
 <sub>L12773</sub> ואלה הספירות השתים הן אמצעיות לימין ולשמאל ועל זה נקשרו התפילין שביד כהה באצבע צרדה והוא דבר פונה לכאן ולכאן. ועל כן זו הספירה ארוכה מן השאר לשני צדדים. ו**ברכת כהנים** ב**נשיאות כפים** מתחברת עם השניה לגודל. וצורת יודי"ם וידי"ם צורת שווי בחלוק האצבעות, וחיבורם וקירובם וריחוקם ונטיותיהם ועליותיהם וירידותיהם בתנועותם. ושתי כפים בכלל הם כף זכות וכף חובה שהן מדת הדין ומדת הרחמים בכלל. ומפני שהם ענפים לראש בכלל מעלה אותם הכהן בעת הברכה שהיא משלשת על ידי שלשה שמות הקדש, שהם כחותם המשלים שלשת חלקי האדם שהם הגוף והנפש והשכל.
 
 ושתי הידים חולקות שהם בעלי הפעולות ולשון חק מכריע בינתיים ששכינתו בעולם העליון. והוא מעלה העולם האמצעי למעלה כדי לקבל משם הברכה שהיא אצילות ושפע אלוהי. והנה הענפים מקבלים ויונקים משרשיהם בגופני וברוחני ובשכלי. והשפע שופע מהפנימי אל האמצעי ומהאמצעי אל החיצון, והכל מזה לזה ומזה לזה מן הראשון לכל עד האחרון שבכל.
+
+> *The fourth against the ninth: to confess the truth against false witness. Abraham's morning prayer is חסד, Jacob's evening prayer אמת.*
 
 <sub>L12791</sub> ד' הודאה על האמת, על החול שהוא חול ועל הקדש שהוא קדש. כי מכאן נצחון הדין אחר שנשלם בית דין של שלשה ודנו שני בעלי הדין ואמרו זה זכאי וזה חייב והבדילו בין הקדש ובין החול, ראוי לסבול ולקבל הדין בסבר פנים יפות ולהודות על האמת. ועל זה הדרך נאמר ברביעי נבראו מאורות להבדיל בין היום ובין הלילה ולמשול. והנה הורו על מה שנעשה ביום אחד "ויבדל אלהים בין האור ובין החשך".
 
@@ -1871,6 +2216,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 והנה יהודה מלשון הודיה גם הוא מצורף כן. גם אינו מזרע יעקב שמדתו אמת שנאמר "תתן אמת ליעקב" (מיכה ז כ) והיא מדת התפארת שהיא חותמו של הב"ה ית', שנאמר "ויהוה אלהים אמת" (ירמיה י י). ומי שלא אמר אמת ויציב בשחרית ואמת ואמונה ערבית לא יצא ידי חובתו בתפילתו. ודע כי החסד דומה למדת שחרית, כי החסיד הוא חכם וצדיק וכולל שתי מדות יחד, והן השנית שהיא חכמה והעשירית שהיא צד"ק.
 
 ועל זה נרמז "ב"י נשבעתי נאם יהוה" (בראשית כב טז). ועל זה נאמר אברהם תקן תפילת שחרית שהיא מדת החסד, שנאמר "חסד לאברהם" (מיכה ז כ). ונאמר יעקב תקן תפילת ערבית שהיא מדת אמת ושכינה במערב ושמה צד"ק ושם מקור האמונה. שנאמר "והאמין ביהוה ויחשבה לו צדקה" (בראשית טו ו). והרמז על שתי המדות של שני האבות הנזכרים ע"ה "להגיד בבקר חסדך ואמונתך בלילות" (תהלים צב ג).
+
+> *יה"ו squared is אמת (441, as in שומר מצוה L5077): sealed on the six edges. The fifth: honouring the roots, father and mother, and the earth. 1 to 10 sum to 55 = האדמה; "הכל יודוך".*
 
 <sub>L12830</sub> ורמזי הכתובים על התפילות, "וישכם אברהם בבקר ויחבש את חמורו" (בראשית כב ג) "ויפגע במקום וילן שם כי בא השמש" (בראשית כח יא) ועל מדת יעקב נאמר "ומהללים לשם תפארת"ך" (דברי הימים א כט יג) שסודו ארבע"ה אותיו"ת וכשתחשוב עצמם הנפרד שהוא יה"ו מרובע יעלה אמ"ת והנה אם כן כל קצה וקצה משש קצוות שהן ש"ש פאו"ת שסודן ש"ש טבעו"ת הן תפארת"ו של הב"ה ית' כי מדת אמת ספיר"ה ששי"ת וצריך להגבירה על מחשב"ה שקרי"ת והוא חתום בשם אמת על כן נחתם יה"ו ע"ל אמ"ש מצורף בכל קצה והרמז "מוליך לימין משה זרוע תפארת"ו" (ישעיה סג יב).
 
@@ -1888,21 +2235,37 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **10.** Each verse adds to the one before (15 letters, then 5 more and 5 more; two words each time): the additions spell יהו; inside them רכ רכ רכ, ברכה three times.
 - **11.** The hands that bless; Moses' raised hands against Amalek; "בהזכרת השם ככתבו במקדש עם הידים".
 
+> *The letter to R. Yehudah (Salmon). Wisdom did not bring him to prophecy; the Names did, untying the knots of the seal. Answering the Rashba's letter to Palermo: the kabbalists of sefirot, fleeing the Trinity, made God ten.*
+
 <sub>1.5</sub> וכל הנזכר לפני דעתי לא הביאני אל תפארת הנבואה אבל הביאני אל התהללות החכמה וכבר נאמר אל יתהלל חכם בחכמתו, אבל בהגיעי אל השמות ובהתירי קשרי החותמת נגלה אלי אדון הכל וגלה לי את סודו והודיעני עד קץ הגלות וזמן התחלת הגאולה על גואל הדם, ואז הכריחני להתבאר בנבואה והביאני לדבר ולחבר בחכמות גם בתושבחות מופלאות מחודשות ושירות נעימות, ואחרי הודיעי אותך אהובי חבירי הנכבד אתה ר' יהודה את כל זאת אשוב להודיעך שאני שמעתי מפי אנשים נכבדים נאמנים עליך שמיום הפרדי ממך התעסק(ת) בחכמות וקבעת עתים לתורה אבל לא ידעו לומר אם שום קבלה משני מיני הקבלה אשר זכרתי קבלת או לא קבלת דבר מהם, ע"כ לא יכולתי לדבר עמך בה אפילו ברמז קטן עצמיי כי אם במקרה, ועתה הכריחני לדבר עמך בזה המעט הכתב ששלח הרב לבני פלירמו לר' אחיטוב שהיה מלא נאצות ולא היה שום דבר חכמה כי אם חרופים וגדופים כמנהג הנערים הקטנים שאינם בעלי דעת עד שרבים מרואיו הכחישו חתימת ידו וקראוה מזויף ואמנם אני שהכרתי מדבריו ענינים ידועים לענות לו על דבריו להודיע לך והדומים לך שהדברים שחשב או ששמע היו להפך, ולפיכך אודיעך שבעלי הקבלה הספירות חשבו לייחד השם ולברוח מאמונת השלוש ועשרוהו וכמו שהגוים אומרים הוא שלשה והשלשה אחד כן מקצת בעלי הקבלה מאמינים ואומרים כי האלוהות עשר ספירות והעשרה הם אחד, והנה הם רבוהו תכלית הריבוי והרכיבוהו תכלית המרכבה ואין ריבוי אחר העשרה, ואלה יודעים שלא עלה למעלה מעשרה ולא ירדה השכינה למטה מעשרה ולא הבדילו בין הצבור שהם תשעה ובן שליח הצבור שהוא עשירי, והיודעים לחלק הספירות ולכוללן יודעים שהספירות הם תשע נטיעות רמז לתשע מראות שראה יחזקאל הנכללות בפסוק אחד והעשירי שורש האילן אם האחד פרי האילן או האחד שורש האילן והעשירי יהיה קודש לה' והוא הפרי, אבל הסבה הראשונה שבראה אין סוף לפי דרכנו אינה ספירה אבל סופר הספירות והוא אשר נטע האילן משרשו ועד פריו, והגן עד לא כי הוא מקום הנטיעות כולו הנטועים בעדן:
+
+> *The river parting into four heads: two ears and two eyes ("עין רואה ואזן שומעת", Avot 2:1); the four passages of the tefillin; the hand tefillin facing the heart: one house, four passages, א"ח"ד.*
 
 <sub>1.6</sub> ונהר יוצא מעדן להשקות את הגן ומשם יפרד והיה לארבעה ראשים, שתי אזנים שומעות הקבלות ושתי עינים רואות פני המלך ודע מה מלמעלה ממך עין רואה ואזן שומעת וכתיב עין רואה ואזן שומעת ה' עשה גם שניהם, ומשם יפרד והיה לארבעה ראשים ארבעה ראשים עדים נאמנים ארבע פרשיות בתפילין שהם שמע והיה קדש והיה בארבעה בתים שהם קשרים במקום שמוח של תינוק רופס, מוחו של תינוק סופר עשר הספירות שהם נכללין בארבע לפי צורות האצילות בדרך זו א"ב ג"ד אשר האצילות נאצלות משם כזו (כאלו נכתבו יוד אלפי' זה אחר זה), ומזה תדע כי המורכב אחרון שהוא האדם הכולל כל הספירות אשר שכלו הוא השכל הפועל כשתתיר קשריו תמצא עמו הייחוד המיוחד ואפילו האצילות הראשונה שהיא המחשבה המייחדת עם סוד החותם וביד כל אדם יחתום, וצורות תפילין של יד לעד ברורה אשר ביד כהה כנגד הלב שהוא מקור חיים כולם ושם ארבע פרשיות בבית אחד וזה סוד כולל מלת אחד על דרך זו א"ח"ד, כי הבתים הם כולם ה' שנחלקים בסוד הציצית אל ה' קשרים ואל ח' חוטין והתפילין נחלקין כך אל א' ד' בית אחד סימנו א' ארבע בתים סימנם ד', ועוד הפרשיות כולם הם ח' והם תוך הבתים על כן באה אות ח' בתוך א' ד':
 
+> *The place (9). Freed from their knots, the powers run back to their source; who mentions the Name rises to the crown, and thought draws "a threefold blessing" down: so ברכת כהנים with the holy Names. Its letters are sixty; ברכה three times holds תרועה (ב"ר three times = 606 = תר"ו; כ"ה three times = 75 = ע"ה): "אשרי העם יודעי תרועה, ה' באור פניך יהלכון" (Ps 89:16), the light of the middle verse, "יאר ה' פניו".*
+
 <sub>1.7</sub> והנה סוד אחר נגלה מסוד הרכבת הפרשיות עם הבתים, וידוע כי הכחות הפנימיות והרוחות הנעלמות האנושיות הם תוך הגופים נחלקים ובעצם אמיתת כל כח וכח וכל רוח ורוח כשיותרו מקשריהם ירוצו אל מקורם הראשון שהוא אחד בלתי שום שניות וכולל רבוי עד א"ס וההתרה מגעת עד למעלה שמזכיר שם את השם מתעלה ויושב בראש הכתר העליון והמחשבה שואבת משם **ברכה משולשת** שהוא מלוי החסרון כמו שנאמר ואמלא אותו רוח אלקי' בחכמה ובתבונה ובדעת ובכל מלאכה כי גם המלאכה מקבלת שפע אצילות וברכה מכח הממלכה, נמצאת אומר שהמזכרת השם שואבה מזכיר הברכה מלמעלה ומורידה מלמטה ונמצאת למד כי **ברכת הכהנים** בשמות הקבלה הנזכרתם בשמות הקודש משו"לשה בסוד **ברכה משולשת** כלומר מספר מלת ברכה שלש פעמים היא נכרת מדרך מספר אותיותיה, תחלה שהם ששים כנגד שהיו ששים רבוא ותדע זה מסוד פסוק אחר והוא אמרו אשרי העם יודעי תרוע"ה ה' באור פניך יהלכון והוא סוד אמרו עלה אלקים בתרועה ה' בקול שופר, כי סוד ברכה זכר וע"כ זכרון תרועה נאמר ביום הדין לסלק מידת הדין, תבין זה מן השלש שלש ב"ר של ברכה ותמצאו תרועה ועוד שלש כ"ה הנשאר ממלת ברכה ותמצא ע"ה חבר תר"ו עם ע"ה ותמצא תרועה, והמחבר זה החיבור בידיעה לא במקרה הוא אשר יחבר אר"ץ עם שמי"ם כלומר הכח התחתון הארציי הנקרא ארץ ושמו יבשה שנאמר ויקרא אלקים ליבשה ארץ עם הכח העליון האלקי הנקרא שמים ושמו רקיע שנאמר ויקרא אלקים לרקיע שמים, וכן רקיע עם יבשה עולים במספרם כמספר השמים והארץ ולפיכך נאמר אשרי העם יודעי תרועה ולא אמר תקעו ולא שמעו אבל ידעו, ולא עוד אלא שהשלים הענין של הברכה באמרו ה' באור פניך יהלכון בסוד הברכה באור האמצעית **יאר ה' פניו** אליך, ורמז העם הוא המיוחד שבכל העמים והוא העם הידוע והוא בסוד התרועה ולא זולתו, ועל שאר עמים נאמר ועתה לא ראו אור בהיר הוא בשחקים, ועל ישראל בהיותם בגלות מפני שהסתיר פניו מהם וסלק שכינתו מביניהם נאמר העם ההולכים בחשך ראו אור גדול, והשלים וכפל ואמר יושבי בארץ צלמות אור נגה עליהם כי אי אפשר לומר זה על האומות, והנה תדע כי הפסוק הראשון תיבותיו הם ג' רמז לכלל הברכה שהיא משולשת והשני ג"ב תיבות לו רמז אל תוספות שני הברכות על השלישי והשלישי ה"ב תיבות לו רמז אל תוספות ב' ברכות, עוד כי כל הברכות הנכללות תחת הברכה הכללית האחת המשולשת הן שש ועם הכללית הן שבע ברכות, וכשתשים הכל שבע כנגד שבע ספירות תחבר אותם אחת שהיא המשולשת המיוחדת בעצמותה תמצא הכל עשר כנגד עשר ספירות, ולפיכך ה**כהנים נושאים את כפיהם ומחלקין אצבעותיהם** בחלקיו ידועים בקבלה ליחידים כדי לקבל כח האצילות מכל הספירות יחד בייחוד אחד לשאוב הברכה הכללית מן הברכה העליונה המשקה הכל השורש עם הענפים והעלים והפירות ואוכליהם:
+
+> *The place (10). The hand and palm are the root, the fingers branches, alike and unlike. The verses grow: 15 letters, then five more, then five more; words by two: יה"ו, "בי"ה שמו"; ר"כ in ברכה three times: "אל יהוה אלהים".*
 
 <sub>1.8</sub> וידוע כי צורת היד והכף צורה כללית מורכבת מיוחדת והיא שורש לאצבעות והאצבעות הם ענפים ליד נחלקים בצורות מתחלפות בגדול ובעובי ובכח ובפועל ובאורך וברוח ובמערכת מקומות ונבדלו זו מזה בענין ובסגולה ונשתתפו בשם מלת אצבע ובקצת ענינים האחרים, כי האברים באברים יש מהם מתדמין מאד ויש מהם רחוקים מהתדמות ויש מהם נוטים נטייה גדולה אל הצד האחד מן הקרוב והרחוק בדמות ויש מהם נטייה קטנה וכמה אמצעיים יש בין הנטייות וכך דרך המראים והצבעים שבין הקצוות כלבן ושחור וכן במטעמים כמר והמתוק וכן הקולות קול הרעש וקול הלוחש וכן הריחות ריח מושך עם הפכו הידוע בלי מקום וכן הממוששים כענין הקור והחום והלח והיבש וכן בכח הכחות, לפיכך כל יקריב המקריב הכחות צריך שיקריב הזך אל הזך כדי שיתאחדו בזכות וע"כ קדמו המדות לשכל כדי לזכות בהם הרוחות הנפשות והנשמות, והנה תדע עוד שיש ב**ברכת כהנים** נוספות בכל פסוק לפי סדר אותיותיה כי הראשון יש בו י"ה אותיות ונוסף עליו השני ה' והשלישי נוסף על הראשון ועל השני נוסף ה' והנה התוספות בשם השם והרמז בי"ה שמו כלומר בשם יה"ו כי תוספות התיבות ב' ב' ב' ותוספות האותיות ה' ה' ה' וכללם יה"ו והנה תוכם עוד ר"כ ר"כ ר"כ לפי סוד ברכה ברכה ברכה ו"ג פעמים ר"כ סודם כתר ורמזם בכלל יחד סוף תוך וראש וסוד תוספותם אל ידוד אלוקים:
 
+> *The place (11), the hands. Esau's hands that shed blood, Moses' hands "heavy", "and when Moses raised his hand Israel prevailed" (Ex 17:11). "When we say קול יעקב, the Name as written in the Temple, with the hands, ידי עשו, above, and set the single covenant deciding between them, the covenant of the tongue", and the covenant of the flesh below, in the power of the 22 letters, the exiles are gathered.*
+
 <sub>1.9</sub> ראה גם ראה היאך צריך להזהיר מן המדות המתחייבות מן הספירות היש שם מציל מהם ואת השם האומר ואין מידי מציל, והידים ידי עשו חוזרות להתברך ולברך במעשה עם היותם בעלי הריב שופכי דמים בידי עמלק וידי משה כבדים ויהי ידיו אמונה עד בא השמש והסוד תלוי על אמרו כאשר ירים משה ידו וגבר ישראל וכאשר יניח ידו וגבר עמלק, וא"כ בזכרנו קול קול יעקב בהזכרת השם **ככתבו** במקדש עם הידים ידי עשו בעליונים ונשים ברית יחיד מכריע בינותים והיא ברית הלשון וכן נעלה בתחתונים עם ברית מילה ונשתף הדיבור המוליד תלמידים עם המעשים והכח המוליד בנים עם התנועה אשר יד ורגל רמז לשני הענינים בהם בכח כ"ב אותיות המגלות סוד הספירות באמת לא במקרה מיד נקח קבוץ הכחות יחד ונרים דג"ל ירושלי"ם בשם השם ונקבץ הגלויות ונדחי ישראל יכנס השם למען שמו שכן כתיב לא למענכם אני עולה כי אם למען שמי, והנה סוד שלם רמז אל חסרון השכינה מעירנו ומתוכינו ומציאותה הכוללת י' ספירות יחד:
+
+> *1² + 2² + ... + 10² = 385 = שכינה: "return to dwell among us". Thirty forms, the letters with their finals.*
 
 <sub>1.10</sub> אל שובה לשכון בתוכנו ובארצנו ובבתינו ובבית מקדשינו. ודע כשתכלל שפע עשר ספירות בחשבון המרובע מן אחד עד עשרה יעלו שכינה כאלה א ב ג ד ה ו ז ח ט י, ודע שאלו האותיות הקדושות העשר מורות ענין כל הספירות ומי שחושב לדעת הספירות בלתי הוראתם טועה ומותעה ומתעה אבל צריך להתבונן באמיתתינו אחר קבל החכם מדעתו ראשי פרקים שקבל מרבו ורבו מרבו עד משה מפי הגבורה וצריך לדעת שתופם והבדלם וסגולתם ושמותם וצורות חותמיהם איך תשתתף החתימה עם הכתיבה והכתיבה עם החתימה כדמות מה שאנו עושים היום במלת א"ל א"ל כי מכלל החתימות הוא וצריך לכלול הספירות העליונות עם האמצעות והתחתונות לפי שלשים צורות אלו א ב ג ד ה ו ז ח ט י י כ ל מ נ ס ע פ צ ק ק ר ש ת ך ם ן ף ץ א:
 
 <sub>1.11</sub> הידועים לכל ורמז לחכם די:
 
+> *The letters as the body: א the head; ה the arms, five fingers each; ב receives from א as the kidneys counsel; the first verse has no "פנים" because wisdom cannot face thought.*
+
 <sub>1.12</sub> והשתכל בעצמך השתכלות שלם ועיין בם עיון תמים ותמצא בצורות א' כלומר תמצא שיש למחשבותיך ראשית ע"כ תורה הענין ראש א' על זה, ועוד המחשבות נמשכות ויורדות מן הראש אל הזרועות השתים שסופיהם ה' ה' ספירות האצבעות דרך הצואר עד תוך הלב אשר משם מתפלשים הזרועות, ועוד המחשבה מתפשטת מצד שמאל ויורדת עד הכליות אשר אחד מהן ימנית ואחד שמאלית והנה ה"א בעלות שלש צורות כלליות כולל שלשה עולמות מעלה ומטה ואמצע וסימן שלשתם זכר זרוע כוליא ראש, והנה סימן ברכ"ה מחשב לב מבין כליות יועצות על כן עצת חכמה שהיא עצתה היא תקום, ולפיכך צורת ב' מקבלת מכח צורת א' ברכה מן הכליות והיא פושטת ידה לקבל מהן למטה ואין פני החכמה אל המחשבה כי אינה יכולה לקבל ממנה פנים אל פנים על כן יש פנים בלתי הברכות השניות ואין פנים בראשונה, וגם ראוי לצייר ב כזו ב' שיש לה לחכמה אשר ב' של בראשית מעידה עליה עם ב' של ברכה קבול קטנה של מעלה וגבולה מלמטה, ומפני א' של ארור המן אשר סודו בשר וענינו ב' ש"ר כלומר ב' המורה על החכמה הוא שר העולם כלומר של כל בשר לפיכך היה ב' של ברוך מרדכי סימן המשקה והשתייה ויובן זה מסוד נבי"א שהם אותיות כוללות ראשי שני הענינים וסופיהם ורמז להם אבנ"י שיש טהור:
+
+> *ג is בינה, with a head and a tail, the heart and the spine; three spirits in liver, heart and brain. He names his teachers' books: R. Yehudah HaNagid of Rothenburg, R. Eleazar of Worms. Untie every knot of the sefirot and only the First Cause remains.*
 
 <sub>1.13</sub> וצורת ג' צורת בינה כזו ג' כי יש לה ראש וזנב, הנה לב מבין וסוף שם מו"ח רמז אל ראש שם חכמ"ה סוף שם ל"ב רומז על ראש שם בינ"ה וסוד שם כב"ד רומז לראש שם דע"ת, ואלה השלשתם בהם שלש רוחות צומח שוכן בכבד חי שוכן בלב מדבר שוכן במוח וסימנך כולם כאחד קדושה לך ישלשו, והנה הם שלשת מקורות הגוף ושם העיר מיום השמה רמז אל עיר קטנה ואנשים בה מעט שהוא משל נשוא על גוף בן אדם ועל התחלף כחותיו כמו שנרמז במורה ובשתוף עמהם המקור הרביעי שהם שני הביצים שסימנם לפי ראשם ב' ותחברנה עם כל"ם הנזכר יהיה סוד ארבעת מקורות הגוף בכ"לם וע"כ הם משמשים בלשון הקודש המקור אותיות בכ"לם בראשי התיבות והשמות, כך קבלנו מספרו של הרב ר' יהודה הנגיד אשכנזי ז"ל מרוטנבורגו והענין הראשון קבלנו מספרו של הרב ר' אליעזר אשכנזי ז"ל מוורמשא אשר לא היו בזמנינו ונשארו זכרוניהם בספריהם ואלו ראינום שאלנום על יותר עמוק מזה, ואמנם היות צורת גימל מורה על צורת בינה הוא מצד היותה נשרשת בלב וחוט השדרה שהוא בעל ראש וזנב ברדת דרך ישרה ממוח הראש מוציא ממנו קול בדרך ממנו הלב וממה שנזכרת בין מה שלא נזכר, ותדע שכמו שנמצא צורת אברי גוף מתחלפות צורות האותיות ותוכן הספירות מתחלפות ומשתתפות וכאשר תחשוב לומר על ספירה אחת זו אינה זו האחרת תמצאינה שאינה היא מצד והוא הוא מצד וכשתתיר כל קשרי הספירות תייחדם בעל כרחך וכשתייחדם תכלית הייחוד לא תמצא בם כי אם הייחוד וכשתהיה מייחד מן המיוחד לא תמצא שם שום ספירה כי אם הסבה הראשונה בלבד, רמז אל זה כשתתן כל העצים המתחלפים עם שרשיהם וענפיהם ועליהם ופירותיהם אל כבשן האש ישובו כולם ראש תחלה וכשיותרו מן האש ישובו אל העפר שהוא הדשן הנקרא עפר ותדע זה מעפר שריפת הפרה, וזה רמז הכל היה מן העפר והכל שב אל עפר, והמספר המושכל לעד הנאמן כי בהתיכך הרכבותיו ישוב הכל אל ראשיתו שהוא אחד:
 
@@ -1914,9 +2277,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **73.** The order of the Names: the Name of 72 explains the 42, "וגם שם בן מב אותיות, הוא פירוש שם בן יב אותיות", and the 12 explains the Name of four, "אשר הוא השורש והעיקר". Then the 72 opened first, "הנה אנכי בא אליך בעב הענן".
 
+> *The book's opening prayer (Aramaic in part): that all who study it, in writing or speech, be joined by the power of the Name.*
+
 <sub>1.4</sub> רבון עולמים יהי רצון מלפניך להיכלל בזה הספר עליונים ותחתונים ושישתכח כל אחד ואחד בלימודו בין בכתוב ובין בדיבור בכח ואמיץ שמך הגדול והנורא והמיוחד ובכל כח הויו"ת בזהיר משמך הגדול יהוה ובכל שמות וכינויין דיליה דכולהו יזהירו עיניה הכי יהי כולהון עליונין ותחתונים באזכרים בההוא ספר זהירין משמך ומההויותו דיליה כזוהר דנהיר ברקיע ותן נא רשות לכל מאן דאדכר בספר הזה בכח ואמיץ שמך לאזדמנא מיד ביה בהרף עין לגלאה ביה כל חד וחד מילין יקירין ורזין גניזין קמי שכינתא באיהי יחידא בגלותא לאנהרא משמך מזה הספר ולאתחבר עמך בדא החיבור ולאתקשרא שכינתך בך בכמה (קידושין) קישוטין לקיים בה וראיתיה לזכורי ברית עולם אמן סלה נצח ועד:
 
 <sub>1.5</sub> בעזרת שוכן רומה אתחיל לכתוב הקדמה:
+
+> *A poem: the first letters of its twelve lines spell שם המפורש יהוה. It ends "ברכב ע"ב משולש בשם המפורש", riding the threefold 72.*
 
 <sub>1.6</sub> שלח יד ברואה. להשיג נבואה. אך ברוח נכאה. תחיה כמו רש:
 
@@ -1960,13 +2327,19 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>1.22</sub> (סליק ההקדמה):
 
+> *The faith of Israel: He made all from nothing by an unchanging will; His unity cannot be pictured; all that prophets and philosophers reach is to remove the bodily from Him.*
+
 <sub>1.23</sub> אמיתות האמונה הישראלית היא, שהשי"ת ב"ה ברא הכל והוציאו מאין ליש, כשגזרה ידיעת חכמתו ית"ש ברצונו הקדום התמידי, אשר לא ישתנה בשום פנים מאופני השינוי, ולא יתרבה בשום ריבוי. אבל בריותיו הרבה על כל פנים, והוא לבדו בלתי ריבוי כלל. ואמנם יחודו חזק מאוד לציירו בשום ציור אצלנו, כי אין בכל ברואיו בעליונים ובתחתונים מי שיוכל להשיג אמיתת יחודו, וקל וחומר שלא יוכל האדם לדעת מהות עצמו ית"ש. אבל תכלית השגת הנביאים והחכמים והפילוסופים, להרחיק ממנו ית"ש כל המידות הגופניות המדומות, הנחשבות בתחילת הדעת בכח הדמיון המתעה השכל האנושי, והמבריחו מכל השגה אמיתית:
+
+> *So the prophet, grasping the word through the שכל הפועל "by the combinations of letters thought in the heart", must picture a speaking body, and knows it has no bodily being.*
 
 <sub>1.24</sub> והנה כל הנביאים והחכמים וגם הפילוסופים, ביארו מהות ציור הדמיונות ותכלית השגתם, ואמרו שהציור הדמיוני הוא גופני מאד. ומפני זה לא יוכל לצייר דבר מן הדברים המושכלים, כי אם בשתפו עם השגותיו צורות גשמיות. ועל כן אפילו הנביא בעת השיגו הדיבור הנבואי הנשפע מהשם ית' באמצעות השכל הפועל, על פי צירופי האותיות הנחשבות בלבבות, אי אפשר שלא יצייר מה שהשיג בצורות גוף מדבר בדבור עם הנביא, מפני מציאות כח המדמה שבו. אבל הנביא יודע באמת שזה הגוף המתדמה לו בהשגתו בעת הנבואה, אין לו מציאות גופני כלל, אבל הוא דבר שכלי כולו רוחני, והתגשם אצלו בעת השגתו, מפני היות הנביא גוף המשכיל האמת בשכלו הרוחני, היוצא לפועל בעת ההיא:
 
 ### חיי העולם הבא · 1.31–1.49
 
 - **80.** From the Name of four the Name of 12 "רצה לומר יב תיבות", with its combination; the 42 from the first verse of the Torah, from the ב of בראשית to the ב of בהו; the 72 from ויסע (straight), ויבא (reversed), ויט (straight).
+
+> *The man of intellect is not drawn after the woman deceived by the serpent; he knows the tree of life. "עץ חיים היא למחזיקים בה" = ישראל = שכל הפועל = "רואה ואינו נראה".*
 
 <sub>1.31</sub> אמנם המשכיל האמת אשר הוא האדם באמת לא יתפתה אחרי דעת האשה המפותה מהנחש הנושך והורג בסם המות שבפיהו אבל ימשיך תמיד אחרי מצות השם ית' ב"ה המשפיע עליו השכל ויאכל מה שמחיהו ולא יאכל מה שימיתהו ויכיר עץ החיים הנטוע בתוך הגן הנטועה בעדן על פי ה' אלהי"ם מקדם והנה עץ החיים הוא חיי העצם הקדמון והם חיי מעלה ומטה וסודו כח דן העולם והמשל ידוע. אבל גימ' שלו אותיות הקודש וכן נאמר על התורה "עץ חיים הוא למחזיקים בה ותומכיה מאושר" בגימ' ישראל שאין אומה מחזקת בתורה כמונו וסוד ישראל שכל הפועל והוא בגימ' רואה ואינו נראה אבל מאשר בגימ' המצות כלומר שהם תומכי התורה והמצוה וכן כתיב "התורה והמצוה אשר כתבתי להורותם", "כי נר מצוה ותורה אור ודרך חיים תוכחת מוסר".
 
@@ -1984,7 +2357,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>1.34</sub> זה השם המפורש שם ע"ב יוצא מן הפסוק ויסע ישר ומן פסוק ויבא הפוך ומן פסוק ויט ישר וסימנך יה"י אור וסודו אור בגימ' העולם כולו:
 
+> *The 72 written out in its first combination: initials from ויסע straight, middles from ויבא reversed, ends from ויט straight. From its four corners come further Names (מדתו, מהוה ...); who rolls it rightly is clothed by the holy spirit, if he is wise.*
+
 <sub>1.35</sub> וזהו צירופו הראשון מג' פסוקים ויסע, ויבא, ויט, ר"ת מן השמות הוא ישר מן ויסע. אמצע אמצע אותיות מהשמות הוא הפוך מן ויבא סופי תיבות מהשמות הוא ישר מן ויבא ויט וזהו הנה לך זה השם המפורש כתוב מפורש ומצורף כראוי והוא הצירוף הראשון וממנו יוצא בד' זוויותיו שם המתחיל מדתו ואחריו מהוה ואחריו המין ומגלגוליו יוצאים מפלאות תמים דעים. והיודע לגלגלו (כשעה) כשורה על כל הפנים רוח הקודש לובשתו או שפע חכמה נשפע עליו להורות לשכלו אמיתות המציאות (פתאום). אבל צריך שיהיה המגלגל חכם ומבין מדעתו ומפני שאם מוסרים לו ראשי תיבות פרקים מן השמים שיבין הוא סוף הכוונה וירגיש במעט רמז כי טבע האדם שמבין מה שישכילהו במשלים ובשיתוף שמות ובצירוף אותיות בנוטריקון ובגימטריאות כולה:
+
+> *54 Names from the four corners, each made of letters taken from four of the 72.*
 
 <sub>1.36</sub> וזהו הצירוף היוצא מארבע זויות, הוא נ"ד שמות:
 
@@ -2018,9 +2395,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **12.** Israel, Levi, kohen, and the most honoured of the kohanim, the Mashiach: the high priest who knows the Name and blesses Israel with the שם המפורש, as written in the Temple and by its substitute in the country, by the Name written in ten combinations, five against five.
 
+> *The practice: combining the letters, head with end, end with head, middle with each, every letter turned face and back in many tunes (vowels); first fear and trembling, then the spirit of God, "as if his whole body were anointed with the anointing oil": he is called an angel of God, named as his master, שדי, Metatron.*
+
 <sub>1.92</sub> והנה נודע בקבלה נבואית אלוהית תוריית, שבעת שהחכם המשכיל מצרפם, תשפע עליו רוח הקודש. וזה לך האות, בעיונך באותיות הקדושות האלה באמת ובאמונה, ובצרפך אמנם מה שבראש עם הסוף והסוף עם הראש ראש עם תוך והתוך עם ראש והסוף עם התוך והתוך עם הסוף וכן כולם לפי זה הדרך יגלגל כל אות פנים ואחור בניגונים רבים (פי' עם הנקודות). ויתחיל בנחת וימהר עוד וירגיל עצמו עד שיהיה בקי מאוד בחילופי הצירופים זה בזה וצריך לו ג"כ שיהיה בקי מאוד בסתרי תורה ובחכמתם כדי שיכיר מה שיבוא לו בגלגלי הצירוף ויתעורר לבו בחושבו הציור השכלי האלוהי הנבואי.
 
 ותחילת מה שיעלה לו מן הצירוף בהתבודדותו תתחדש עליו פחד ורעדה ויעמדו שערות ראשו ויזדעזעו אבריו אח"כ אם יזכה תעבור עליו רוח אלהים חיים ונחה עליו רוח השם רוח חכמה ובינה רוח דעת ויראת ה' וידמה לו כאילו משוח כל גופו מראשו עד רגליו בשמן המשחה ויהיה משרת ה' ושלוחו ויקרא מלאך האלהי"ם ויכונה שמו כשם רבו והוא שד"י אשר כינוהו מטטרו"ן שר הפנים:
+
+> *The arrangement of the Name is complete; the circular one follows (charts in the manuscript).*
 
 <sub>1.93</sub> נשלמה המערכה הזאת של זה השם המפורש והזכרת אותיותיו תבוא אחריה מערכה זאת:
 
@@ -2030,21 +2411,39 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>1.96</sub> אלה הם המערכות השם המפורש ודרכיו ומהלכיו ומהלך אותיותיו לפי סוד צירופיו ולפי עניין הזכרת כל אות ואות מכל בית ובית מט' אותיות הבית ואלה הם דרכי הבנת העניינים הנולדים ממנו לכל פועל הנפעל מכוחו בשינוי חלקי טבעו הדברים הנבראים בו וזה דרך הזכרתו בניקוד אותיותיו ובניגונם כל דבר ודבר על בוריו:
 
+> *Every Israelite who fears the Name should mention it for His honour; "וראו כל עמי הארץ כי שם ה' נקרא עליך" (Deut 28:10). Change no letter or vowel: the limb made by that letter would move.*
+
 <sub>1.97</sub> דע בני הנה כל בר ישראל הירא את השם חייב להזכירו לכבודו וכל היודע זה השם המפורש ומשמרו בקדושה ובטהרה לכבוד השי"ת ב"ה לבדו ואז נוחל שני עולמות ועליו נאמר "וראו כל עמי הארץ כי שם ה' נקרא עליו ויראו ממך" (דברים כח'). אבל צריך להיזהר מאוד (בעת ההזכרה) שלא ישנה אות או נקודה ממקומה כי ישתנה האבר הנברא באות ההיא ממקום בריאתה מגווייתך כפי מה שתשמע:
+
+> *Head of fire, belly of water, body of air (ספר יצירה's אמ"ש with יה"ו): "fire is כף חובה, water כף זכות, and air decides between".*
 
 <sub>1.98</sub> דע כי יש באדם ג' עניינים נבראים בג' אמות אמ"ש מצורפות עם יה"ו והם מלאכי אש ורוח ומים והנה ראש נברא מאש בג' צורות של אש כנגד טא"ק אש. ובטן ממים בג' צורות כנגד סע"ד מים. וגויה מרוח כנגד תמ"ד רוח. והאש כף חובה והמים כף זכות והרוח מכריע בינתיים. ומידה של מעלה קשה ושל מטה רפה וכן הפכי המידות כפי הקבלה ויודעך לגלגל חכמת מידות השם:
 
+> *Not to use the Name for one's own needs. The ladder: man, Israel, Levi, the kohen, and the greatest among the kohanim, the anointed.*
+
 <sub>1.99</sub> הזהר בני מאוד מאד כאשר הזהירוך אבותיך מן האש שלא תשרף ומן המים שלא תטבע ומן הרוח שלא תזיקך שלא תשמש בתגא וכל המשתמש בשם המפורש לצורך מצרכי עצמו עובר על מצות ה' כי ראוי לשמש לכבודו ית"ש לבד כמו שנאמר כל הנקרא בשמי לכבודי יצרתי וכו' ועל זה הודיע השם לנביאיו עניין שמו בשלשה דרכי בריאות ואלה הם השמים והארץ והאדם ודע כי הנכבד במין האדם הוא איש הישראלי כי חלק ה' עמו. והנכבד בישראל הוא הלוי. והנכבד בלויים הוא הכהן והנכבד בכוהנים הוא המשיח:
+
+> *The place: "the anointed is the high priest above his brothers, who knows the Name and blesses Israel with the שם המפורש as written in the Temple, and by its substitute outside". The way of the Name: ten combinations, five against five.*
 
 <sub>1.100</sub> והמשיח הוא הכהן הגדול מאחיו והוא היודע את השם ומברך בו את ישראל בשם המפורש **ככתבו** במקדש ו**בכינויו** במדינה על פי הקבלה והדרך האלוהית הזאת של השם הכתובה והמצורפת בעשרה צירופים חמש כנגד חמש וכל דרך ודרך מורה על שם המפורש כולו שלם ואמנם הדרכים החמשה יוצאים מן החמשה וחמשה מהם מובנים. אבל הם נזכרים בניקוד אחד בלתי מובן כפי מה שהם מנוקדים וצריך הרוצה להזכירו לשמור פיו מטעות בשום אות מאותיותיו פן יבא ח"ו לידי סכנה מתוך טעותו כפי מה שאכתוב בעיגולים על דרך פירוש:
 
+> *The Name of 72 letters in each of three verses: 216, "בהר ה' יראה" (Gen 22:14); five times ריו = אנכי? (the manuscript's gloss); ten arrangements for "ירו שלם".*
+
 <sub>1.101</sub> דע בני שהשם הנכבד והנורא הזה הוא שם ע"ב אותיות כלומר בכל פסוק ופסוק מן הג' פסוקים שבו ע"ב אותיות הנה א"כ עולים כולם יחד רי"ו אותיות וסודם הוא בהר ה' יראה וזו פירוש העניין הסוד הזה ה ר י ה ו ה ה' פעמים ריש ה' פ' יוד ה' פ' ויו עולה הכל אנכי פי' אלף נכ"י אנכ"י כך כתוב בגיליון אח"כ והנה הכל ה'' פעמים ירו שלם ואלה הם ה'' מובנים עיגולים הפוכים עיגול זה צריך להיות לצד חוץ והחיצון לצד פנים הרי אנכי אנכי כפול שהם עשר מערכות לשם יר"ו:
+
+> *So Jerusalem: ירו (216) and שלם, short a י. Ten times 216; "בצלם אלהים עשה את האדם" (Gen 9:6): each letter, said, answers in the limb engraved by it.*
 
 <sub>1.102</sub> ועל כן נקראת עיר הקודש ירושלם רמז לי' הנחסר מן השם ירו שלם בעבור י' מערכות אלו שהם מתגלגלים פה והנה יוד פעמים רי"ו סודם בצלם וסופי תיבות של סתר אשר בגלגל הסובב שסודם סו"ף תו"ך רא"ש לפי צירופם הם שפך על זה רמזה התורה באמרה "שפך דם האדם באדם דמו ישפך כי בצלם אלהים עשה את האד"ם" (בראשית ט') מ"ה האד"ם וזה כולו הוא מפני שנדע באמת שאם אדם מזכיר השם באות החקיקה בכל אבר ואבר מהאברים הנחלקים בגופו תענהו האות:
 
+> *A wrong letter moves the limb and blemishes the man: so the Name והו is sealed in מום.*
+
 <sub>1.103</sub> ואם היה מזכיר את האות וטועה ח"ו בקריאת האות המולך על האבר ההוא אשר בראש האדם הקורא ח"ו היה נתק האבר ההוא ומחליף מקומו ומשנה טבעו מיד והיה נתק (ס"א נתן) בו צורה אחרת והיה האדם בעדו בעל מום ועל כן נחתם שם וה"ו במלת מו"ם כדי להיזהר בזוכרו וגם סוד אלהי"ם אשר הוא דיין על זה עניין האלהו"ת הנכבד והנורא ועל כן תזכור אותם אלא אחר היותך בקי בהם מאוד מאד בצירוף האותיות ובכל דרכיו האלוהיים:
 
+> *The way grows from a little flow to the holy spirit to prophecy; who dies in it dies "by a kiss", as R. Akiva's soul left at "אחד" (Berachot 61b).*
+
 <sub>1.104</sub> וזאת הדרך המעולה היא בתחילתה מעוטה בשפע ואח"כ עוד מתגברת ועולה ומשפיעה באיש רוח הקודש ופועלת באיש שפע נכבד מן הראשון ועולה ומתעלה עוד ומביאה באיש רוח נבואה ואמנם מי שתיפרד נשמתו ממנו בעת ההזכרה ימות בנשיקה ועל זה אמרו, רבי עקיבא יצא נשמתו באחד כמו נפשי יצאה בדברו ועל זה נאמר "אשריך ישראל מי כמוך עם נושע בה' מגן עזריך ואשר חרב גאותך ויכחשו אויבך לך ואתה על במותימו תדרך" (דברים לג'):
+
+> *From ויסע ויבא ויט, והו ילי; from them, combined, further Names (האל והז יוו ...), to "סמר אלי הוה", read "מסר לנו יהוה": "Elijah handed this down to us".*
 
 <sub>1.105</sub> זה השם המתפרש (ס"א המתפשט) מן המערכה השנית אשר כתבנו וכבר הוציאנו מן הפסוקים ויסע ויבא ויט שם והו ילי ומן והו ילי מצורף יצא האל והז יוו וצרפהו שם האל והז ויצא מתוך צירופו היו אום ממנו יצא עוד שם הוד מהל ליו וממנו יוצא עוד שם הול ויב וממנו יצא עוד שם סלה ווז כהו וממנו יוצא עוד שם סמא לעפ וממנו יצא עוד שם סמר אלי הוה שסודו מסר לנו יהו"ה וכל מי שהוא מקובל מכח השפע ידע כי זאת הקבלה אליהו מסרה לנו:
 
@@ -2053,11 +2452,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **81.** Seeking the Name: its four letters are the hidden letters (אהוי); the first, the last and the middle are היה, הוה, and יה יה: "וזה סוד שם בן יב".
 - **88.** The three points that witness the unique Name in the form ייי, "צורת ג פסוקים שווים במספר אותיותיהם", 72 each; "וסתרו ראשו וידיו". And י יה יהו יהוה together are 72; היה הוה ויהיה are 72 three times; "כף זכות כף חובה".
 
+> *Letters are signs made by hands, the pen a finger between the body that writes and the parchment; ink the matter, the mind's form in it. Through the eyes the forms reach the heart, then the soul, then the intellect.*
+
 <sub>1.158</sub> ואחר שהקדמתי אלו ג' ההתחלות של קבלה עליך שתדע הכוונה כולה שבהם והוא שתדע כל האותיות אינם כי אם סימנים מורגשים נפעלים בידים שהם כלי הפעולה האנושית והעט הוא כלי המכתב מצוייר בו וכאילו הם אצבע הכותב ומצייר ציורי האותיות וכאילו הוא אמצעי בין שני גופים גוף פועל וגוף נושא צורת הפעולה ר"ל גוף האדם וגוף הקלף שהאותיות מצויירות בו והעט הוא מתנועע ומניע הדיו מן הקסת אל הקלף והדיו דומה לחומר והדעת האנושי נותן בו צורה ולא נמצא אות מדיו בלתי צורה ולא צורה בלתי אות מדיו וכל הצבעים שבהן יתכן לכתוב שמם כלל בדיו ועשה השי"ת ב"ה החכמה בצורת אותיות לפעול אותם בידי אדם כדי שיורגשו לעיניים עד שיחקקו הצורות ההן המורגשות ויושגו בדמיון מחשבות הלב וממחשבות הלב יבואו במעלות הבנת הנפש ותצייר הנפש בציור שכלה המוטבע בה בכח מציאות העניינים המובנים מהאותיות בפועל שלם כמו שיורגשו לעיניים העניינים הטבעיים הקרים והלחים הממשיים בידים והיבשים והחמים אחר הנגיעה כי אין ספק שהאדם הרואה האש א"צ למשמשו עד שיבחנוהו לדעת אם הוא קר או חם כי כל בר דעת יודע זה בלי מישוש שהוא שורף.
 
 וכן דרדר הוא עשב השורף, כל אדם יודע ששורף את הגוף הנוגע בו ר"ל בשר האדם אעפ"י שבשרו עב שסובלו וכיוצא בזה בשאר הדברים היודעים. וכן האותיות כבר נודע בבירור שהם מחכימות הלבבות כי זה טבע בריאתם ולכך יצוירו ונכתבו בספרים ואעפ"י שיש אנשים רבים שרואים ציורם ואינם מכירים תועלתם הם כמו הבהמות כי ההבדל בין האדם והבהמה הוא הדיבור והדיבור הוא האותיות הנזכרות בה' מוצאות הפה והן חקוקות בקול וחצובות ברוח וקבועות בפה ואמנם ההבדל בבני אדם הוא הבנת דרכי ענייני האותיות ומי שיודע יותר בסתריהם הוא גדול מחבירו אצל השם והוא אשר השם משפיע עליו מחכמתו יותר באמצעות האותיות ובהבנת דרכיהן ואין ספק שכל הצירוף והניקוד נכלל בזה ואמנם כל משכיל יודע באמת שיש ספרים שמחכימים את האדם אפילו בפשטותם יותר מאחרים אעפ"י שאלו ואלו מהאותיות השוות ולשונם אחד שאין ספק שיש ספרים רבים כתובים משירים ומדברי הימים ומענייניהם שאין בהם תועלת ולא חכמה ויש ספרים שיש בהן תועלת גדולה וחכמה גדולה וסודות נפלאים עד שמקרבין את האדם לידיעת השם ולהשגת חכמה נפלאה.
 
 וידוע שהמשתדל בראשונים סכל הוא וסכל יהיה ואם החכים מעט עודו מחזיק בסכלותו אך משתדל באחרונים והממית עצמו עליהם הוא האדם האמתי ושילם מה שהיה חייב לבוראו שלכך נברא:
+
+> *All books of wisdom bring to wisdom after long effort; the wisdom of the Names alone brings to the last perfection, often, quickly, after the middle traits.*
 
 <sub>1.159</sub> ואם כל ספרי החכמה מביאים את האדם לידי חכמה זאת הנזכרת פעם אחר השתדלות גדולה אחר שנים רבות זאת החכמה אשר היא חכמת השמות היא לבדה באמת היא המביאה את האדם לידי השלמות האחרון אשר הוא השגת האלוהות פעמים רבות מאד בהשתדלות מעוטה אחר זמנים מועטים ממוזג ומובן ומורגל כאשר זכרנו מהמידות הטובות הבינוניות שהן הקדמה יסודית לזאת החכמה העליונה הקדושה והטהורה הנכבדת:
 
@@ -2079,7 +2482,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 הפס"ד הוא בהיותה כוחה החלק העליון שהוא יסוד טבעי והוא טבע יסודי כלומר טבע כללי ויודיעו האמת בכל זה כללי צורות האותיות המתמידות וחלקיהן כי החלק קל לשנותו לשעתו אך לא יתמיד על שונאיו (ס"א שינוייו):
 
+> *Five aims of mentioning the Name: to receive wisdom, to increase it, to be told the future, to strengthen the heart to speak and write, and to change nature when commanded.*
+
 <sub>1.162</sub> וע"כ הכוונה הראשונה להזכיר בשם השם כדי לקבל ממנו שפע חכמה ודעת והשני להרבות מה שקבל ולתקן הספיקות הנחשבות בעניינים רבים ולחזק השפע עד שובו יותר שלם אצל המקבל ממה שהיה ויעלה המדבר לדבר וישוב רוח הקודש. והשלישי לקבל ציווי דבר בהגדת העתידות. והרביעי לחזק הלב עד שיוכח וידבר ויכתוב. והחמישית לכתוב וללמוד אותיות ומופתים לשנות הטבעים בחלקיהן בשעת הצורך כאשר יצווה השם:
+
+> *All hangs on the Name of ויסע, "the angel of God" (Ex 14:19).*
 
 <sub>1.163</sub> וכל זה הדרך ידוע שהוא תלוי בשם ויסע שסודו חכמה ובינה והנה נסתרו מלא"ך האדמ"ה והוא בעצמו מלאך האלהים ע"כ נאמר ויסע מלאך האלהים וזה הסוד הוא שורש כל מה שבא אחריו וגימ' שלו המוכרח בי"ד אותיות הוא נודע מסוד כ"י י"ד ע"ל כ"ס י"ה כ"י יעי"ד הסכ"ל כ"י יד"ע הכסי"ל מלחמ"ה ליהו"ה בע' מ' לק' מד"ר ד"ר והמוכרח שכח בסוד העיבור ואמנם לא תשכח והבן זה:
 
@@ -2093,7 +2500,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>1.165</sub> ומאחר שהודעתיך סודות הדרכים האלה המשולשים בשילוש קדוש המשולשות וכלל השם כולו הוא אחד והוא שם המיוחד שהוא בעצמו שם המפורש אודיעך כי יהו"ה הוא ע"ב בצורה זו י' י"ה יה"ו יהו"ה כולם יחד ע"ב ואחר שהוא כן הנה הי"ה הו"ה ויהי"ה שהם יהו"ד יהו"ד יהו"ד הם ע"ב ע"ב ע"ב ואמנם זה בסוד עניין ה' ה"ו הו"ה וזה סוד עניין והי"ה ו' ו"ה וה"י והי"ה וזה סוד עניין ויהי"ה ו' ו"י וי"ה ויה"י ויהי"ה והראשון לב והשני דין והשלישי דמיון ושלשתן כ"ו פני"ם עצמו וסוד כ"ף ו"ו וכ"ף כף זכות כף חובה:
 
+> *These ways are keys to the ten Names written above.*
+
 <sub>1.166</sub> הנה אלה הדרכים כולם אשר זכרתי לך הם כמו מפתח לפתוח בהם דרכי שמות העשרה הנכתבים למעלה ואח"כ אראך חדרי חדרים אשר תכנוס בהם עד שתמצא דבר המבוקש אצלך לתכליתו לפי יכולתך ואל תזוז מזה הדרך בשום פנים אם אתה חפץ למצוא האמת ובזה תצליח בעזרת השם:
+
+> *The preparation: a room alone, at night with many candles, clean white clothes, "wrapped in tallit and tefillin" (as the kohen of שומר מצוה L5996), ink, pen and tablet; serve with joy.*
 
 <sub>1.167</sub> והכן לקראת אלהיך ישראל הכן עצמך לייחד לבבך וטהר גופך ובחר לך מקום מיוחד שלא ישמע קולך לשום אדם. והיה יחיד ומיוחד ומתבודד מבלי אחד ושב בחדר או בעליה ואל תגלה סודך לשום אדם. ואם תוכל שתעשהו ביום בבית, אפל מעט עושיהו. ואמנם הטוב והישר שתעשהו בלילה. והזהר לפנות מחשבותיך מכל הבלי עולם באותה שעה שאתה מכין את עצמך לדבר עם בוראך, ואתה מבקש שיודיעך גבורותיו. ותתעטף בטלית ותפילין ושים תלמודך ובוראך בידיך, כדי שתהיה ירא וחרד מפני השכינה אשר היא עמך בעת ההיא.
 
@@ -2107,21 +2518,35 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **13.** If the mentioning of the Name brought nothing, return in repentance: one who mentions it for no purpose is not fit for blessing, for He promised to bless us with His Name, "בכל מקום אשר אזכיר את שמי אבוא אליך וברכתיך" - where you mention My Name, with the movements of the head. "והכהן מברך את העם בשם ומתברך מהשם. וכל כהן שאינו מברך אינו מתברך".
 
+> *The practice of the vowels with the head: with קמץ move the head from left to right, then back to the east, facing it "as one who prays", and bow a little; with צרי from right to left. קמץ = כדור, the sphere.*
+
 <sub>1.178</sub> ועל כן המזכיר את השם לחיות בו תמיד, הוא עובד את השם מאהבה עם היות השכר כולו שלו בלבד, כי כן רצה השם בחכמתו. והנה הניקוד אשר שמו קמץ כזה א שהוא כעין מטה ונקודה למטה ממנה, כשתזכירהו באחת מן עשר אותיות שכתבתי, נגן באות והנע ראשך מהשמאל אל הימין באורך כצורת קו ישר כאשר (כמו) ניקדו המנקד. ואחר כך שוב והשב ראשך אל פני המזרח אשר לפניך, (כ)אשר אתה מזכיר השם כנגדו.
 
 כי פניך אתה צריך שיהיו לצד מזרח כדרך מי שמתפלל לשם. והשתחווה למטה מעט והשלם הכל כאחד (הנשימה ותנועת הראש) כמו שציוויתיך באות הראשון. ועוד הניקוד אשר שמו צרי כזה א שהוא שתי נקודות יושבות אחת לימין ואחת לשמאל, כשתזכירהו עם אחת מן שבע אותיות שכתבתי, התחל בהזכרת האות ובתנועתה ונענע ראשך מהימין אל השמאל, היפך מן הקמץ כי זה קמץ קטן וזה קמץ גדול וסוד קמץ כדור וסוד כדור מקיף והוא מפיק כלומר מוציא הלחם וממנו תבין סוד המוציא לחם מן הארץ רק הבין ג"כ שממנו הוציא אדם חכמה והוא המוציא החכמה וגם החכמה המוציא כל אדם ממנה מטבע עגול כפי גזרת החכמה והמצוה בעץ חיים בכח קדמון בצלם מיוחד וסוד צר"י יצר והנה הוא כדור קטן כי קמץ גדול סודו כדור גדול אבל קמץ קטן סודו כדור קטן אבל סודו כדור סתום אדנ"י הקט"ן וזה מבואר כי הוא גלגל נקודה:
 
+> *חיריק: bow the head down before the Name; שורק: stretch the neck straight ahead. In these motions you crown the Name over the directions.*
+
 <sub>1.179</sub> ואחר שתשלים עוד, שוב ועשה ההזכרה במקום שנמצא אות שין בצורת חיריק כזה א ונענע לראשך למטה כצורת המשתחווה לפני השם שאתה מדבר אתו, (ו)אשר הוא עומד לפניך. (תנועה זו היא) הפך מתנועת חולם. ודע כי בד' תנועות אלו משכת (המלכת) את השם (על ארבעה כיווני השמים). ועוד שוב (המשך) בהזכרת נ'. והמליכהו (את השם בכיוון) מהתחלת עצמך (ממך והלאה) ביושר (ישר קדימה), עד סיום משיכת צאורך ביושר ככל אשר תוכל. ואל תעלה ראשך ואל תורידהו, כי אם הכל בדרך ישרה (קדימה) כצורת שורוק כזו א שהוא שלוש נקודות ישרות הנחשבות לנקודה אחת בתוך האות כשיש עמה וא"ו כזו או והכל כוונה אחת:
 
+> *Five vowels crown the Name over six edges: up and down, front and back, right and left. Their sign: ביד יהוה (Ps 31:6), "נפלה נא ביד ה'" (II Sam 24:14).*
+
 <sub>1.180</sub> הנה באלו חמש צורות של הניקוד המלכת את השם בשש קצוות העולם (שהם) מעלה ומטה כצורת או אי, פנים (קדימה) ואחור כצורת או ארוך, ימין ושמאל כצורת אה אי. וסימן הניקוד כולו בי"ד יהו"ה. וסימנך "נפלה נא ביד יהו"ה, כי רבים רחמיו, וביד אדם אל אפלה". וסודם אלוה יחידי, בם יזכה לבי. והסוד (הוא) די, די, די:
+
+> *The place. If nothing comes after two verses, go on to the third (והו דני החש ...). If still nothing, repent: "you are not fit for blessing, for He promised to bless us with His Name: בכל המקום אשר אזכיר את שמי אבוא אליך וברכתיך" (Ex 20:21) — the head (ראש, in באשר) moving as you say it. "And the kohen blesses the people with the Name and is blessed from the Name; every kohen who does not bless is not blessed."*
 
 <sub>1.181</sub> ואם חס ושלום עדיין לא הגיע לך, ב(זמן) הזכרת שני הפסוקים (האלה), לא שפע ולא דיבור ולא השגת מראה אדם והדומה לו ממראה הנבואות, שוב (המשך) עוד והחל מן הפסוק השלישי. ועשה בו כאשר עשית לראשונים, לא תוסיף עליו ולא תגרע ממנו. וזהו התחלתו והו דני החש עממ ננא נית. וכאשר תשלים (את) כל השם, ותקבל ממנו מה שיחפוץ השם לתת לך, הודה השם. ואם וחלילה לא היה עולה בידך דבר אשר בקשת מהשם, דע שאתה צריך לשוב בתשובה שלימה ולבכות על חיסרון מעלתך ועל אשר זכרת את השם (לשוא) שלא לשמו, והוא עוון פלילי.
 
 ואינך ראוי לברכה כי השם הבטיחנו בתורה לברכינו בשמו באומרו, "בכל מקום אשר אזכיר את שמי אבוא אליך וברכתיך" (שמות כ, כא). והנה (השם אומר) "אשר אזכיר את שמי" באשר (אתה) תזכיר את שמי, והסוד (של באשר תזכיר את שמי, הוא) בראש (אותיות "באשר") תזכיר את שמי, כאשר הודעתיך בעניין תנועות הראש בעת ההזכרה הקדושה. והכהן מברך את העם בשם ומתברך מהשם. וכל כהן שאינו מברך אינו מתברך:
 
+> *Do not despise the rebuke; try again later. The ten Names of the Torah, "the number of אבוא אליך וברכתיך". It may be a test of your love.*
+
 <sub>1.182</sub> ועם כל זאת "מוסר ה' בני אל תמאס, ואל תקוץ בתוכחתו" (משלי ג, יא). אבל שוב עוד אחר זמן מה כשתשוב בתשובה שלמה ועשה כבראשונה והזכיר שמו הנורא על הדרך ההיא בעצמה, עד שתקבל מהשם דבר. (תוכל גם ל)הזכיר אחד מהשמות האחרים (שהם) העשרה (שמות המוזכרים בתורה), שהם במספר "אבוא אליך וברכתיך" (שמות כ'). אולי יענוך מן השמים. ואולי היה מה שקרה לך (כאשר לא נענית), ניסיון ובחינת אהבתך לשם, אם תכפור ואם תאמין. והישמר לך ושמור נפשך מאוד מלייחס לשם עול או חמס... "כי לא דבר רק הוא" (דברים לב, מז), "ואם ריק הוא, ממך הוא". והנה נשלמה קבלת ההזכרה כולה ובהרגילך בה באמת תצליח ותשכיל בעזרת ה' יתברך שמו לעד לנצח נצחים:
 
+> *The last way of mentioning: limbs with the letters, five circular ways, 24 "houses" in each; the four camps of the Shekhinah and four "banners of delight" around the fifth, of the souls (a drawing follows).*
+
 <sub>1.183</sub> ועוד, אשוב להודיעך עוד דרך ההזכרה האחרונה הנזכרת בשיתוף כללי האברים עם האותיות השם לפי חמשת הדרכים העיגולים אשר בשם המובנים שהם שם הא"ל וה"ז יו"ו ושם הו"ד מה"ל לי"ו ושם סל"ה וו"ז כה"ו ושם סמרא"ל יהו"ה ושם מה"מ יל"ה ומ"ה יר"ח אלה השמות הנכתבים בדרכים האלה עיגולים וכל אחד כולל כ"ד בתי"ם שסודם כת"ם דמ"י ובהם אני משבי"ע דמ"י בשעת ההזכרה והם עדים בשמי שמים עדי וסודם עבד משכיל מלחש בקול ומקבל בלחש הדבר בדעת בכפו עתו משקול משקלו ישקלו מנפשו והנפש וגם מנשם בדם ומוסר השם בלחש ומשם מניע תנועת אבריו בכ"ד בתים ומזכיר אות ורואה בספר ונושם ועוד חוזר מהספר וסותם עיניו ומכוון דעתו והכוונה הראשונה היא שיצייר שיש ארבע מחנות שכינה או משכן סביביו וד' דגלי חמדה בצורות עגולות סובבים המחנה החמישית והיא נפשות ולה דגלו בדגל מחנה הלוים האלוהים והם כולם דגלי חמדה בשמו והסובבים הם ארבעה הסוד דגלי החמדה. ואלה הם דגלי החמדה וזהו הציור:
+
+> *The three witnesses again: תלי, גלגל, לב; the heart a king at war. The letters are kings of kings, hidden within one another, "a seal within a seal".*
 
 <sub>1.184</sub> הנה אלה השמות הקדושים ארבעה אשר לב וגלגל בתוכם מסבב מבית ומבחוץ כלומר מצוייר בהרגשה ובדמיון כי הדמיון שבלב הוא פנימי והוא מבית שהוא מבפנים וההרגשה שבלב היא חיצונית מצד פעולותיו המורגשות והנה מבחוץ ועל כן הוא בדמיון דגל פנימי מסבב דגלי חמדה לעד והוא לשם לעד נאמן כי שלש עדים נאמנים יש לאלוה ית"ש בעולמו והם תלי וגלגל ולב והם כדמות שלשה מלאכים תלי בעולם כדמות מלך על כסאו גלגל בשנה כמלך במדינה.
 
@@ -2132,6 +2557,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **61.** A combination read as "לכהן", five names "כנגד חמש אצבעות השמאל", and "ליהודים הכהנים".
 - **14.** The circles of the book: "והסוד כהנים", their count is ברכת כהנים by number.
 - **50.** "ושמו את שמי": the names (שמות) are the souls (נשמות).
+
+> *The five ways of the Name joined to the limbs: each Name said 216 times; 216 × 5 = 1080 (אף), twice: אנכי אנכי, "בצלם אלהים". Count the letters shared at head and end.*
 
 <sub>1.195</sub> הנה לך סתרי חמשת דרכי השם והטעם למה השתתפו עם אברי כל הגוף בכלל ועולים בכל שם רי"ו פעמים נזכרים רי"ו פעמים ה' עולים א"ף וסודם מסרת השעה כי כן א"ף שע"ה שפ"ע ה"א שע"ת שכ"ח אנכ"י וכן סוד ה' שנית הרי סוד שתיהן אנכ"י אנכ"י ושניהם בצל"ם אלהי"ם ברא את האדם ואמנם רי"ו פעמים י' עולים כשני ההי"ן והוא סוד בצלמו בצלם ובצלם ואמנם רי"ו פעמים ו' עולים אפריו אבל רי"ו פעמים א' הוא רי"ו בעצמו ובכלל צור ישראל.
 
@@ -2147,9 +2574,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>1.196</sub> כזה הציור ההפוכה:
 
+> *Two forms, straight and reversed, sealing the body of the world; then the six seals.*
+
 <sub>1.197</sub> אלה הם דרכי שתי הצורות הישרה וההפוכה אשר בם כל גוף העולם נחתם וסימן מספר אלה עבדים ואלה עבדים ושניהם רבים ונשארו עוד מן השם הנכבד לפי זה הציור המתהפך ו"ו ההי"ן להשלמתו שסודם הוא יום מיוחד ה"א ווי"ן חיי"ם זה כולו הוא ליהו"ה ודעם צייר עתה ו' פעמים ה"' לפני השמות הששה להשלים שם המיוחד כולו שלם בארבע אותיות ותמצא כי כן כל השם יושלם בו באמת וזוהי צורתה הישרה כזה:
 
 <sub>1.198</sub> צורה הישרה:
+
+> *The six seals of ספר יצירה (1:13): the six arrangements of יהו, each with ה, for above, below, front, back, right, left (as the kohen's spirit spreads to the six directions, שומר מצוה L5211).*
 
 <sub>1.199</sub> חותם מעלה יו"ה ה' חותם מטה הי"ו ה':
 
@@ -2157,9 +2588,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>1.201</sub> חותם ימין יה"ו ה' חותם שמאל הו"י ה':
 
+> *The place (61). "נכה"ל לכהן: five Names against the five fingers of the left hand" — the fingers again bearing Names; "כה ליהודים הכהנים", כה the seal.*
+
 <sub>1.202</sub> סודם נכה"ל ל**כהן זה אל ה' שמות כנגד חמש אצבעות השמאל וסודם על"ה מהל"ל ליהודים לכהן** והנשאר בסופם ל"ה יה"י הוד"י יוד"ה הדי"ו והי"ד והחותם ידוע שהוא מיוחד כ"ה ליהודים הכהנים כל היהודים יודעים ומולידים ועדים ממים כללים:
 
+> *סיני = סלם; brain and heart, sun and moon, חכמה and בינה; five Names together and one alone: כה and כו. "מימינו אש דת למו" (Deut 33:2): right and left exchanged; a long chain of combinations of ימין, שמאל, דמות, שמים.*
+
 <sub>1.203</sub> והשמות סיני הוא סלם בעל כח בעל החכמה כי הכל בחכמה כאשר החכמה בכל ואמיתות יצירת האדם המוח והלב כאשר הלב והמוח חובר אליהם השם נמצא סודם החמה והלבנה שבם חתם החכמה והבינה ובהם אקנה עולמו וסוד השמות ה"א חמשה ביחד ואחד לבדו וסימנם נכה"ל כ"ה כ"ו והסוד מימינ"ו א"ש ד"ת למ"ו מימינ"ו ד"ת שמאל"ו משמא"ל ד"ת ימינ"ו והסוד מד"ת ימי"ן ושמא"ל מד"ת ימינ"ו שמאל"ו מד"ת שמלא"ו ימינ"ו אי"ן ל"ו דמו"ת שמי"ם שאי"ן ל"ו דמו"ת מי"ם דמו"ת ימינ"ו שמאלו דמות שמאלו ימינו ומולדת"ם י"ש מאי"ן מולי"ד מאי"ן שמו"ת מלמ"ד אמונת י"ש מלמדי אמונת לאדם מיני שמות מימ"י אד"ם לשונו"ת מודים לשון אמיתי מלמדי אמונת איש דמו למינות שמאמינים לו דתו ושמאמינים לדתו מולדת שמים מאי"ן מולדו"ת אי"ן שמי"ם שמ"י מאי"ן לו דמות דמות"י מאי"ן ל"ו ש"ם ואין ל"ו ש"ם מדמו"ת ואי"ן ל"י דמו"ת מש"ם שי"ן מ"ם יו"ד מלאת שמי דמיון לאמת כי סוף דבר מכל מה שצרפתי בזה הגילגול יתאמת לך שורש ידיעת השם ותבין כל הכוונה בה ובהזכרתה ותדע כי סוד בשם הגלמי הוא מילה בשמי כי יש בשם הגלמי נפ"ש מ"ן ש"ם מנש"ם מהשכינ"ה והוא שם ידוע שהוא שם כללי גוף מצורה צורה מגוף:
+
+> *The reversed form of the six seals.*
 
 <sub>1.204</sub> וזו היא הצורה ההפוכה חותם מעלה יו"ה ה':
 
@@ -2173,11 +2610,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>1.209</sub> חותם שמאל וי"ה ה':
 
+> *The place (14). These combinations need study: twelve of them, 312 in number, 48 letters (as in מצרף השכל L66148 and ספר המלמד's opening); their secret, "דוד משיח בן ישי".*
+
 <sub>1.210</sub> הנה אלה הצירופים שהן בשמות שלימים מצויירים פה סידורם צריך עיון גדול אבל צירופם י"ב ומספרים שי"ב ואותיותיהם מ"ח (ס"א מ"ה). וסודם דויד משיח בן ישי והסוד מצורף דויד בן ישי משיח וכן משיח בן דויד נער והשמות הכפולים שב"ע שב"ע במד"ת הרחמי"ם:
 
 <sub>1.211</sub> הנה כבר נשלמו העניינים הראשונים של השם הזה המיוחד ולא נשאר לכתוב ממנו כי אם צורה זו והם קד"ם הויו"ת:
 
 <sub>1.212</sub> עיין בציור בגוף הספר:
+
+> *The place (50). Twelve circles of the high Name, twelve Names in each, 48 letters a circle (כוכב, יובל, חיל), governing the twelve signs: the secret of new moons and new years. "אחור וקדם צרתני ותשת עלי כפכה" (Ps 139:5): read הפכך, "and its secret כהנים" (כפכה = 125 = כהנים); the circles add up to חדש, twelve months, "and their number ברכת כהנים".*
 
 <sub>1.213</sub> אלה הם י"ב עיגולים של שם עליון הכולל י"ב שמות בכל עיגול ועיגול והנה סוד מספר כל עיגול מצירוף שלם לפי אותיותיו מ"ח וסודו כוכ"ב והוא יוב"ל ושמו חי"ל וישראל עושה חיל ימין ה' רוממה ימין ה' עושה חיל וסוד י"ב הוא הוא זה הרי שניהם מחזה וסימנך מחז"ה שד"י יחז"ה וסודו גלוי עינים שמספרם מחז"ה עיגולים והוא חוזה מ"ע גלי"ם והם י"ב שמות בכל עיגול מנהיגים י"ב מזלות בכל גילגול.
 
@@ -2187,11 +2628,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 הנה גלה לך סוד הזמן בסוד על"ם ד"ר ד"ר שסודם ד"ם ע"ל ד"ת ד"ת על ד"ם ועד למ"ד דע"ת את העם באמרו דור הולך ודור בא והארץ לעולם עומדת ה"ה שמך לעלם ה' זכרך לדור ודור ה"ה הוא חתום על האדם הזכה בו והכירו וחיה לא זכה בו ולא הכירו ימות:
 
+> *Holy and profane combined (חול, קודש, ש"ם, חשמל, מאזנים). Study these circles before you mention the Name; it cancels sorcery (כשפים "deny the household above", Sanhedrin 67b).*
+
 <sub>1.214</sub> חו"ל ע"ל הקוד"ש קוד"ש ע"ל חו"ל י"ש ש"ם קוד"ש וי"ש שם חו"ל ש"ם קוד"ש וש"ם חו"ל חשמ"ל שמ"ו קדו"ש ש"ם קדו"ש חו"ל שמ"ו ש"ם חו"ל קדו"ש שמ"ו לוקח ש"ם משמש"ו שד"י שמ"ו חל"ק שמ"ו שד"י של"ו של"ו שד"י של"י שד"ו די"ו של"ש חל"ק שמ"ו ק"ו ש"ל מ"ח שקו"ל מא"ז שקו"ל מ"ח שקו"ל מא"ז מאזני"ם של"ו מחנ"ים של"ו נוח"ל שמי"ם חשמ"ל מינ"ו דע כי אלה הגלגלים כולם אתה צריך לעיין בהם היטב ולדקדק בהם מאוד בפרטם ובכללם אם אתה חושק לדעת את השם כאמרו כ"י ב"י חש"ק ואפלטיה"ו אשגביה"ו כ"י יד"ע שמ"י.
 
 ואם אינך מדקדק שתדעם כולם או רובם או קצתם עד שתבין מה היתה הכוונה בהם הזהר מהזכיר את השם היקר הזה שהוא שם העצם המגלה כל החכמה ודעת וסוד התקופות וגלגלי הגלגלים ועיגולי הנבראים ומחנותיהם וכוחותיהם ומבטל כח השדי"ם וכל הכשפים כי לשונ"ך כשו"ף גם כ"ח נפש"ך נ"ח כשפ"ך. וע"כ אתה מבטל הכשפים ממנה ומן העולם בכח הזכרת השם כי למה נקרא שמם כשפים שמכחישין פמליא של מעלה שהם אלפ"י אלפי"ם וסודם שלש מתנועע בשתי דרכים והבן זה דרכו השני גם כן תבין שניהם:
 
 <sub>1.215</sub> עיין בציור בגוף נספר:
+
+> *Twelve more circles of the Name of the essence; יה, its half, is the king Messiah, Shabbat; the seasons of Nisan and Tishrei (the lamb, the scales).*
 
 <sub>1.216</sub> אלה הם י"ב עיגולים כמו הראשונים הם ג"כ עיגולים של שם העצם כי שני שמות הקדושים האלה הם לבדם שמות העצם השלמים. אמנם שם י"ה הנמצאים בכתובים הרבה ובנביאים מעט ובתורה מעט מהמעט הנה הוא חלק משם השם השלם העצמי והוא חצי (השם) מזה והוא בראשית וחצי מזה והוא בסופו אעפ"י שחציו ככולה הנה חצי השם שהוא מגיד סוד מל"ך המשי"ח וסודו יו"ם השביע"י והוא מושל על גוף השט"ן אשר שמו תמי"ד מבכות את התמיד והוא עבודה זרה אחת שהיו עובדות הנשים בימים הקדמונים ומסוד תקופות טבת שיבינוהו המקובלים יובן עניין חצי השם האחד ומסוד תקופת תמיד יובן חצי השם האחר וזה השם השלם האחד יורו על שלימות תקופת ניסן וחצי השם השלם יורה על תקופת תשרי וזה סודו טלה וזה סודו מאזנים וזה טבת וזה תמיד ושנים מלאים בחלקיהן והשנים חצאין בחלקהן ר"ל שעותם וחצאיהן.
 
@@ -2199,15 +2644,25 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ואמנם הנזכר מהם לשם יהי"ה איה"ו זה האחרון יהי"ה נזכור בכל מקום שיכתוב אדני והמשכילים יבינו לבדם ולא יבינו כל הרשעים כי המשכילים יזהירו כזוהר הרקיע ויבינו היטב:
 
+> *The Names of the essence are the roots of heaven and earth: "את השמים" read as "את שמי", the Names; ארץ from the Name by exchange.*
+
 <sub>1.217</sub> ואמנם אם תהיה מכת המשכילים עיין באמיתות השכליות תחילה שהם הקדמות חכמת השכליות ואז יתבארו לך הדברים כולם אשר זכרתי. אבל זה אני צריך להודיעך כי השמות הנקראים עצמיות הם לבדם שרשי שמים וארץ ובהם מתנהג כל העולם העליון והעולם השפל וזה תבינהו מסוף פסוק בראשית ברא והוא סוד את השמים והעניין בהם את השמים הם **ושמ"ו את שמ"י** הם א"ת שמ"י **ושמ"ו א"ת שמ"י** שסודו השמו"ת והעיקר נשמו"ת ה"ם השמו"ת והם שמו"ת האד"ם ש"ם האו"ת ד"ם ש"ם הד"ם או"ת הי"א ת"י ש"ל ד"ם האו"ת ש"ל יד"י מת"י ש"ל די"ו ל"ו שמו"ת ד"י ל"ו שמו"ת.
 
 והבינם כי שם י"ה אתם אך ואת הארץ רצו"א את"ה אוצ"ר את"ה והסוד אצורו"ת נשמו"ת אוצרו"ת בצורת"ה צורת"ה בשמו"ת האד"ם בשמו"ת אוצרו"ת ועיקר או"ר א"ת צ"ה שהוא סימן מנין כ"ב אותיות שמהם תצ"א אורה (ס"א תצא תורה). עם השם האמיתי ובחילוף ה' עם א"י י' אמיתית שם יהו"ה ארא"ץ והיא הארץ:
 
+> *The rows of the six arrangements of יהו.*
+
 <sub>1.218</sub> יה"ו יו"ה יו"ה הו"יה"וי הי"ו הי"ו וי"הוי"ה וה"י וה"י יה"ו הו"י הי"ו הי"ו וי"הוי"ה וה"י וה"י יה"ויה"ו יו"ה יו"ה הו"י וי"ה וה"י וה"י יה"ויה"ו יו"ה יו"ה הו"יהו"י הי"ו הי"ו וי"ה:
+
+> *All these Names show His governing; the Name of the essence is four letters only, יוה"א.*
 
 <sub>1.219</sub> דע כי אלה השמות הקדושים והטהורים שהם אדני המציאות כולו הם כולם מורים על הנהגת השם ית"ש ב"ה בעולמו כולו בהם. וכבר ידוע שאין שם העצם כי אם ארבע אותיות שהם יוה"א ברוך שם כבוד מלכותו לעולם ועד:
 
+> *"ויהי ערב ויהי בקר": וי"ה יערב, וי"ה יבקר: the halves of the Name evening and morning.*
+
 <sub>1.220</sub> ומחלקיהם עליונים ותחתונים מתנהגים והתורה רמזה אותם על מעשה השם כולו שנאמר בחותם כל יום ויום מששת ימי בראשית ויהי ערב ויהי בוקר וי"ה יערב וי"ה יבקר זה יערב וזה יבקר זה יבער וזה יברק זה יעבר וזה יקבר זה בעיר וזה ביקר זה עברי וזה קברי וכן תבין הכל בסוד יעקב ובסוד רקיע:
+
+> *"יהי אור ויהי אור" combined: הוא, היא, ראייה, רוח, זהב, אהבה, אור: the Name in the first light.*
 
 <sub>1.221</sub> גם תבין הסוד ממאמר אלהים יהיה אור ויהי אור הו"א רי"י והי"א רי"ו ריר"י יוה"א ויוה"א וסוד ריר"י מעשה והבינם חלקם ארי"ם ארי"ב אהו"י ארי"ב אהו"י רו"ח הי"ו רו"ח הי"ו חזר"ו זה"ב חזר"ו זה"ב ז"ו החר"ב חר"ב הז"ו אחו"ר זו"ז אזו"ר חז"ו אחו"ר זז"ו חרו"ז אז"ו בחו"ר חו"ה ב"א הזכ"ר י"ז הבחו"ר אהב"ה רכ"ב א"ז כר"ת בא"ז כר"ה זוה"ר זי"ו זה"ר זי"ו האו"ר וי"ו רוא"ה רז"ו יוה"א רז"ו יוה"א:
 
@@ -2215,7 +2670,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **15.** The end of the book: one who reveals what he was told to reveal and hides what he was told to hide is blessed by God, "ויתקיים בו ברכה המשולשת בתורה על פי כהנים", by Moses and by the Almighty - then the three verses and ושמו את שמי.
 
+> *No nation is as near the Name as Israel, and so none is chastised as much: "רק אתכם ידעתי" (Amos 3:2). Who leaves the wings of the Presence is punished until he returns.*
+
 <sub>1.241</sub> ובאמת שאין אומה בעולם קרובה לשם כמונו שנשתדל לעבוד את ה' בוראנו כאשר ציוונו על יד"י מש"ה אשר קראו בשמו א"ל שד"י ועל כן (העולם) הדין עמו ג"כ לייסרנו יותר מכל אומה וכן אמר על ידי הנביאים רק אתכם ידעתי מכל משפחות האדמה וגומר. וכתיב ופקדתי בשבט פשעם ובנגעים עוונם. וכן פסוקים רבים מעידים על זה העניין שהוא כן והשכל מעיד עליו כי עם שקבל התורה מפיו הוא לבדו עמו ונחלתו כמו שנאמר עמו ונחלתו ישראל. ובהיות הדבר הזה כן אם יצא אחד ממנו מיודעי השם מתחת כנפי שכינתו הלא הדין נותן לייסרו בייסורין וישים עד שישוב אל השם ית"ש ב"ה ויתעלה:
+
+> *As a father with a son who rebels; and so a man must judge himself: who mentions the Name to cleave to Him and, when the flow comes, turns back to live as a beast, "אדם ביקר בל ילין" (Ps 49:13).*
 
 <sub>1.242</sub> כן אם היה לאדם בן או תלמיד נאמן שלם וטוב מכיר האמת מפי אביו או מפי רבו לפי דעת אביו או רבו ונכנס שט"ן בלבו וקטרג וקלקל מחשבתו ושינה דעתו הלא הדין נותן לאב או לרבו במרדו (שישוב) כאחד מהם בכוונה ורצון לייסרו מאד בייסורין קשים ומרים ובנגעים גדולים עד שישוב אל האמת ויודה לאביו או לרבו על האמת ויצילו נפשם משאול תחתיות בעל כרחו ויחי עוד לנצח ולא יראו השחת.
 
@@ -2223,21 +2682,31 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ואעפ"י שהשם יודע לכוונתו יש לנו אנחנו דרך אחת להכיר בו קצת כוונתו מתוך פעולותיו אשר יעשה אחר שובו מהשם, והוא שאם ישתדל עוד וילמוד ויקרא ויעיין ויוסיף חכמה ללמוד לאשר ימצא ויוכיח או יכתוב דברי חכמה או דברי שבחות או תוכחת הנה בזה נודע באמת שכוונתו לשם שמים. ואם לא יעשה כן נדע בלי ספק לפי הנחשב אצלנו שכוונתו בלתי שלימה והשם לבדו מכיר האמת:
 
+> *Use the Name only to know Him and His works, never for the body's needs; flesh and blood, matter and form.*
+
 <sub>1.243</sub> אתה בן אדם אם תבקש את ה' אלהיך באמת ובתמים אל תחשוב בעצמך לשמש בשם כי אם לידיעת השם והשגות פעולותיו ולא לתועלת צרכי הגוף אעפ"י שהוא יכול ופעולותיו טבעו כך אבל מפני היותך מורכב מיצ"ר הר"ע ואתה גוף בשר ודם ששם שניהם מלאכ"י המו"ת צריך שתחשוב זה סודם פרט"י החומ"ר הכולל כל האברים הפרטים ונקרא חומ"ר הפריד"ה ושמו נה"ר דינו"ר וסודו חומ"ר ח"י פרט"י ונקרא בשם ה' צבאו"ת והעיקר בש"ר וד"ם חומ"ר מי"ם רו"ח חומ"ר רו"ח מי"ם והחכמ"ה רו"ח מרו"ח ולסוד בש"ר וד"ם יש ארבע דרכים כי אם החכמ"ה דע"ת גם הדע"ת חכמ"ה ויתרון הדעת החכמ"ה תחי"ה א"ת בעלי"ה ואל יעלה בדעתך זולת זה שכבר התבאר מופתי בשלימות האחרון שאין בו ספק שהעניין הוא כך מדרכי העיון הפילוסופים ומדרכים תורניים אמיתיים ומדרכי הנביאים הנצחיים ומדרכי התוכנים האמיתיים כי יתרון דע"ת החכמ"ה תחי"ה א"ת בעלי"ה א"ת בעל"י התחי"ה וכל משכיל התחייב עליה לדעתה לחיות הטבעיה אבל המבקש חכמה לפעול בה כל דבר לכבוד השם הוא מבקש את השם אבל אם הוא מבקש חכמת השם לעשות בו עניינים גופניים שמועילין לעושר וחיים או לבנים או לאהבה או להרוג שונאו לכבוד עצמו או לכבוד בני אדם הוא עושה זה טרם השיגו מהשם השפע או רוח מהשם המפורש אעפ"י שהוא אומר בפיו או חושב בליבו שהוא מזכיר את השם לכבודו אין הדבר כן ועולה בידו פעולה מהזכרת השם הנכבד והנורא הזה הרי האיש הזה פושע רשע וטמא מחלל את השם הנכבד.
 
 והנורא ומשתמש בשמו הגדול לשוא ועליו נאמר לא תשא את ה' אלהיך לשוא כי לא ינקה בו וזה האיש ארור לה' אלה"י צבאו"ת ומקולל מפי מטטרו"ן שר הפנים מלמד אותיות שר הפנים ומוחרם הוא מפי כל שרף וכל מלאך ובשמתא יהיה מפי כל נביא וחכם ומנודה יהיה מפי כל הנביאים וארור יהיה ומוחרם ומנודה מפי כל תלמיד שיראה הספר הזה. אבל המבקש ללמוד לשם שמים ברוך ומבורך יהיה מפי השם ומפי העליונים ומפי תחתונים אם ישתמש בו לכבוד השם ב"ה לבד לכוונת קבלת שפע חכמה או דיבור מרוח הקודש או מעלת הנבואה ואחרי כן כפי מה שיצא מפי השם לפי חכמתו ודעתו יזהר עד מאד לעשות ולא יטה ימין ושמאל אם יורוהו דבר דיבור ידבר ואם יורוהו דרך כתיבה בספר יכתוב ויגלה מה שציווהו לגלות ויכסה מה שיצווהו לכסות ואז יתברך מהשם ברוך הוא ויתנשא בעיניו מאד ויתקיים בו ברכה המשולשת בתורה על פי כהנים על פי משה ע"ה על פי הגבורה וזוהי:
+
+> *The place. The book closes with the three verses of the blessing, and "ושמו את שמי על בני ישראל ואני אברכם": the whole practice of the Name ends as ברכת כהנים.*
 
 <sub>1.244</sub> **יברכך** יהו"ה וישמרך **יאר יהו"ה פניו** אליך ויחנך **ישא יהו"ה פניו** אליך **וישם לך שלום**:
 
 <sub>1.245</sub> **ושמו את שמי** על בני ישראל ואני אברכם:
 
+> *His farewell: walk in these ways if they ring true, leave them if not; "בחרת בחיים".*
+
 <sub>1.246</sub> כבר גליתי לך כל דעתי וכל כוונתי וכל דרכי קבלותי שכל מה שידעתיך מעניין ידיעת השם בדרכי נביאות אותיות הקודש ואם תרצה ללכת בדרכים אל אשר הודעתיך להתקרב בם אל ה' באמת והוא יוסיף לך חכמה בכל יום ויום בעבור כבוד שמו הגדול כי יהו"ה ייתן חכמה מפיו דעת ותבונה לך ועשה כן והחיה את נפשך המשכלת בשם המפורש ואם נראה לך שיש בדרכים האלה שום עניין שאינו אמיתי אצלך או הוא עניין שבדוהו בני אדם מלבם ולא באו להם מאת הדרך האלוהית אשר זכרתיה ולא יועילו לך בדבר בשום פנים סור מהם והתרחק מהסתכל בהם כל מה שתוכל עד שתמצא דברים אחרים שיחיו את נפשך כי כל כוונת השם בבריאותך בעולמו לא הייתה לבטלה אלה אם תבטלה אתה כדי לעבור על רצונו אשר רצה לתת לך כח להיות רשותך בידך לבחור בטוב ובחיים ואם תבחור במותך תמות ואם תבחור בחיים תחיה ואם באתה לטמא ח"ו תמצא פתחים פתוחים ואם באתה לטהר יסעדוך מן השמים ובחרת בחיים ותחיה:
+
+> *"Life" in the Torah, wherever it stands alone, is the life of the world to come.*
 
 <sub>1.247</sub> ועל זו הכוונה נתנה לנו התורה הקדושה כדי לעזרינו בחכמה ולהאיר עינינו בכל הדרך שנלך בה להמית המתים ולהחיות החיים לחיי התורה בכל מקום שתמצאם נזכרים על עניין סתם דע שאינם כי אם חיי עולם הבא כ"ש אם נשתתפו עליהם אורך ימים:
 
 <sub>1.248</sub> ואחר שהודעתיך כל מה שראוי להזהירך עליו כדי שלא תיכשל ח"ו ולא תחטא והדרכתיך בדרכים ישרות נשאר הדרך עליך ללכת בדרכי השם ולאהבה אותו ולדבקה בו ולהישבע בשמו הנכבד והנורא ההוא מי חכם ויבין אלה ונבון וידעם כי ישרים דרכי השם צדיקים ילכו בם ופושעים ייכשלו בם והצדיקים יאירו באור החיים ברוך הנותן ליעף כח ולאין אונים עצמה ירבה:
 
 <sub>1.249</sub> ברוך ה' לעולם אמן ואמן:
+
+> *A closing poem; the first letters of its lines run ר ז י ח י י ה ע ו: "רזי חיי העו[לם הבא]", the book's own title, as far as the lines go.*
 
 <sub>1.250</sub> רוח נבואה הוא מלמד בעלי מדע להשאיר הוד יקר ותפארת:
 
@@ -2265,9 +2734,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **74.** The kinds of Names defined: the Name of four with all its vowels; the Name of 12, "משולש המרובע", three times the Name of four, or twelve whole Names combined; the Name of 42, "משולש יד"; the Name of 72, out of 26 by addition.
 
+> *Before each letter of the Name say where it stands, "head, middle, end" (ראש הראש, תוך הסוף ...), with awe and joy: the three verses (ויסע, ויבא, ויט).*
+
 <sub>2.39</sub> ויכוין לכל אות שמזכיר לומר לפניה דברים שהם עיקר השם והם שלושה שכוללים כל שם ושם ואלה הם שלשתם, ראש, תוך, סוף. ויאמר ראש הראש באימה וברעדה, משותפות עם שמחה שכלית, או ראש התוך או ראש הסוף לפי מציאות האות, או יאמר תוך הראש תוך התוך תוך הסוף, או יאמר [סוף הראש] סוף התוך סוף הסוף ולא יפרד מגלגול שלשה דברים אלו המורים על ג' הפסוקים המדברים, שסודם סת"ר א"ש כופ"ו:
 
+> *"כף זכות וכף חובה" in number, the hidden light; the six wings; the flow of חכמה, בינה and דעת with each of the 72 Names.*
+
 <sub>2.40</sub> והנה אש כופו עוד בלשון יון מדע, גם בלשון לעז כופו הוא אש בעצמו, ומספרם כ"ף זכו"ת וכ"ף חוב"ה בעלי צורה ובכללם תכשף או"ר ס"ו, כלומר אור גנו"ז, שש כנפים (יחזקאל א, ו) ארבע ארבע כנפים שש, והכל בע"ב כלומר בגלגו"ל, בחסד ועליך שתדע שאלה הג' הדברים המתגללים עם כל שם ושם מן ע"ב שמות, שהם מושפעות להשפיע עליו שפע חכמה, שהוא ש"ר פר"י המחשבה, ושפע בינה שהוא פרי חכמה, ומחשבה ודעת שהוא פרי בינה וחכמה:
+
+> *All this flows from the שכל הפועל through צירוף and the mention of the Names, until a man cleaves to the intellect.*
 
 <sub>2.41</sub> כל אלה הדברים נשפעים מן השכל הפועל המודיע לאדם אמתת מהות עצמו באמצעית צרוף האותיות, והזכרת השמות בלא ספק עד שישוב האדם במדרגת השכל להיותו דבק בו בחיי העולם הזה כפי כוחו, ובחיי העולם הבא כפי השגתו, ועל זה אני מעוררך אל צורת ההזכרה, ואל חכמתה עד שלא תחסר ממך כוחה בע"ה, ושים לבך להבין ולהבחין כל מה ביארנו אליך בעניין:
 
@@ -2275,9 +2750,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>2.42</sub> הנה כל עת אשר תרצה להזכיר שם משמות הקדש או שם בן ד' עם כל נקודיו או שם בן י"ב שהוא משולש המרובע, כלומר שהם ג' פעמים שם בן ד', או שם בן י"ב שהוא עוד י"ב שמות שלמים ומצורפים וגם יקרא משולש ומרובע, או שם בן מ"ב שהוא משולש י"ד והוא מתגלגל על סוד י"ג שהוא ז"ו, או שם בן ע"ב הנזכר היוצא מן כ"ו על דרך התוספת, כמו שאודיעך כל אלה הדרכים לפנים בעזרת ה':
 
+> *The preparation: man loves this world's goods by nature and measures himself against others; turn the same longing (חשק) to the Name.*
+
 <sub>2.43</sub> אתה צריך להכין עצמך מהכנה הראויה לזה החכמה הנבואית האלוקית והיא זו הקדמה. כידוע שהאדם בטבעו אוהב בעניני העולם הזה הרבה בחושק אמיץ, מפני שעליהם נתגדל, ובם רואה המעלות הרבות האנושיות זו על זה, וטבע חשקו מבקש ממנו שישתדל להשיגם בכל יכלתו, ויטרח יום ולילה עליהם, אלי ישיג מהם מעט או רב, כמו שרואה שהשיג מהם זולתו שהוא בעיניו פחות ממנו או מעולה ממנו, שכל אדם משער עצמו אל זולתו:
 
+> *Every measure has two ends and a middle that decides.*
+
 <sub>2.44</sub> והנה השיעור משולש בחלקיו הקצוות, והם מי שהוא למעלה מן המשער בקצה האחד מן המעלה בדבר מן הדברים, ומי שהוא בקצה האחרון של הפחיתות בדבר ההוא בעצמו, כלומר בימינו, ומי שאמר שהוא תוך הקצוות בשוי, מכריע בנתים אצלו והוא אשר הוא כמוהו בענין ההוא, ואין ספק שאין בטבע תאות בני אדם להיותם חושקים דבר שהוא אצלם פחיתו, אצל מה שהם כן אם אין כדבר ההוא הנכתב תועלת רב או מעט או הנאה רבה או מעוטה, כי התאוה יש לה שמות הרבה וכולם מורים ענין, כגון רצון וכונה ובחירה ואהבה וחושק וכיוצא בהן:
+
+> *חשק, longing, is the crown of every will; without it no thought would move. Its degrees reach the intellect, knower and known.*
 
 <sub>2.45</sub> וכל אלה הכללים בשם החושק שהוא כתר עליון לכולם, שאלמלא ההשתוקקות הרב שהוא החושק והוא הקצה האחרון של התאוה, והקצה הראשון לההוא החיצון והשאר כולם אמצעיים, בין הרוב והמיעוט, הנה לא היה האדם (התעורר) [מתעורר] במחשבתו להתנועע כדי להשיג השגה מההשגות גופניות או רוחניות, ואם כן זה מופת שהמניע הראשון הקרוב למחשבה והמעורר תנועתה לבקש המבוקש הוא הרצון והמחשבה שניהם דבר אחד, כי לא יפרד זה מזה ולא ימצא זה בלא זה, אלא שאנו יודעין שהרצון מתעלה בכל מעלותיו, עד שהגיעו אל מעלת החושק שהוא תכליתו, וגם לחושק בעצמו מדרגות אין קץ, הנה הוא כצורה למעלות המחשבה מראשיתה שהוא החשבון ועד תכליתה, שהוא השכל והמשכיל והמשוכל כאשר הוא המושג הנחשב עד היות המחשבה המחשבת המציירת ציור האותיות, המצוירות המושכלות הנחשבות מחשבות שכליות מלאה אותיות, שהם הצורות האמתיות, מצוירות בצלם ודמות כמלאכי השרת שכל אות מראה ממראות הנבואה וכן כולם זהרורית זכה:
 
@@ -2285,9 +2766,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **16.** Before mentioning the 72-letter Name: raise your eyes and both hands "כדמות נשיאות כפים של הכהן": five fingers each side, the two small ones together, the two next together, a gap in the middle, the thumb alone; the tongue between them as the tongue of a balance. After the Name, "תוריד ידיך בנחת אשר נשאת אותם לפני השם בדמות עשר ספירות חמש כנגד חמש", right for merit and left for guilt; then the left hand on the heart and the right over it. Gross prints the opening twice (L22383, L22449) and adds the figure from the Chida's manuscript of שערי קדושה (L22463).
 
+> *Names in the Torah derived from words (אברהם from אב המון, קין from קניתי): hints at the secrets of the Names. אלהים is the name for all the natural powers and for His attribute of judgment.*
+
 <sub>2.58</sub> ואמנם י"ה שמות שלמים עולים פר"י הרי שניהם מפורשים ורמזם אם תאירה פני מהם וכיוצא באלו השמות יש מהם בתורה הרבה שהם נגזרים ויש מתנגדים, ורבים ג"כ בלתי הנגזרים כגזרים, ויש מהנגזרים שהם מוסיפים ונגרעים על הוראתם, ויש שהם נראים מצורפים, ויש מהם משונים מאד כשם אברהם שהורה הכתוב עליו שהוא שם נגזר מאב המון, ואין ספק באמונה זאת אצלינו שאלה הם רמזים נפלאים על השמות, והנה שם קין נגזר מן קניתי איש (בראשית ב' א) והוא נחלף ובהם רבים אין קץ, רק אין זה כלום כי אם הערה שהעירתנו התורה הקדושה על ידיעת ס תרי השמות, שהנה גם אנחנו אנשי לשונינו הסכמנו, וגם נמשכנו אחר המוסד הראשון על היות ש"ם אלהים כולל, והוא כנוי לכלל כל הכוחות הטבעיות אחר היותו בכלל ש"ם לסבה הראשונה, וגם לאחת ממדותיו אשר הוא יתעלה נבדל בה מכל הנמצאים ובה מבדיל בין כ"ח לכ"ח, וסודו י"ה אלא וגם הו"א דיי"ן הנ"ה יו"ד ה"א לנ"ו עלאי גם הוא חוז"ה מחז"ה החזיו"ן, וע"כ נקרא מד"ת הדי"ן, אשר הכוונה בם להיותה צורה ולכל צרכי המשפטים כי כל דרכיו משפט (דברים לב, ד), וגם תבין שכל שם שהודיע לנביאיו להיותו נקר"א כ"ן, בו היא לענין הוראת כח מן הכוחות המיוחדות לו יתברך, שבכוח ההוא יודע שהוא נבדל מזולתו תכלית ההבדל, וזה הוא מופת מקובל אצלינו על [כל] שם ושם משמותיו:
 
+> *The secret of mentioning: knowledge of the Name first, so loved that the one who mentions thinks of nothing else, cleansed of the world's vanities, with nothing holding him back.*
+
 <sub>2.59</sub> ועל כן ראוי שתדע שסוד ההזכרה, בהיות שם ידיעה קודמת חזקה וחשוקה אל המזכיר עד שלא יחשוב בדבר זולתה, ויהיה נקי מהבלי העולם ומחשבתו בשם, ועם השם זכה ברוב ונקיה, ורודף וחושק להדבק בסבתו עת מן העתים, ואינו מוצא בעצמו שום מונע משום צד, ואחר כל זאת ההכנה השלמה הוא מזכיר:
+
+> *Like one the king sends for: "more than the calf wants to suck, the cow wants to suckle" (Pesachim 112a).*
 
 <sub>2.60</sub> הנה נודע לך שזה דומה למי שהמלך שלח אחריו ורוצה לדבר אתו על כל פעם, שהנה המלך חושק לדבר אתו יותר ממה שהוא רוצה לדבר עם המלך ועל זה אמרו חכמינו ז"ל (פסחים קיב.) יותר ממה שהעגל רוצה לינק פרה רוצה להניק, והתקין (לפרס דוד) [לעצמך דרך] לפרוזדור כדי שתכנס לטרקלין:
 
@@ -2297,25 +2784,43 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>3.1</sub> החלק ב' קטן, סימנו ב':
 
+> *Mentioning the Name of 72: a place apart, every former thought dismissed, as one who has given a bill of divorce to all the forms of the lower world.*
+
 <sub>3.2</sub> כשתרצה להזכיר שם בן ע"ב אחר ההכנה הנזכרת אתה צריך לתקן עצמך להיותך במקום מיוחד להזכיר סוד שם המיוחד ולהיותך מופרש ומובדל מכל חי מדבר, וגם מכל הבלי שותפיו, שלא תשאר בלבך שום מחשבה מהמחשבות הקודמות האנשיות ולא טבעיות ולא הכרחיות ולא רצוניות וכאלו אתה האיש אשר נתתה גט לכל ציורי העולם השפל אשר נתנו האיש אשר עשה צוואה בפני עדים וצוה להשגיח באשתו ובניו והונו לזולתו, והוא סגר לעצמו כל דין והשגחה והעבירו ממנו ועבר והלך לו:
+
+> *The place, and the clearest account of the hands. Face the Name as if a man stood before you waiting to speak. Say "תכון תפלתי ... משאת כפי מנחת ערב" (Ps 141:2), lift your eyes, "and lift your right and left hands in the likeness of the kohen's raised hands, who divides his five fingers here and five there: the two small ones joined, the two next to them joined, a parting in the middle, and the thumb stretched alone; so for both your hands, and your tongue shall decide between them, like the tongue of the scale". The priest's hands are the posture of the practice itself.*
 
 <sub>3.3</sub> ואחר עשותך כן תכוין פניך כנגד השם [הנזכר], וחשוב כאלו הוא איש אחד, ועומד לפניך ומחכה ממך שתדבר [עמו] והוא מוכן לענות על כל מה שתשאלהו, ואתה אומר דבור והוא עונה, וזה הדרך לכה בו. והחל בכוונה שלמה לכבוד השם יתעלה ואמור תחלה, תכון תפלתי קטרת לפניך משאת כפי מנחת ערב (תהלים קמא ב'), ושא עיניך למרום, ושא את כפיך הימנית והשמאלית כדמות **נשיאות כפים** של ה**כהן, שהוא מחלק חמש אצבעותיו** מפה וחמש מפה, והשתים הקטנות דבקות ושתים הקרובות להן ג"כ דבקות וחלוק באמצע והגודל פשוט לבדו, וכך לשתי ידיך בצורה זה, ולשונך תכריע בנתים כלשון הפלס:
 
+> *Then ask, "ראש הראש", and answer in another voice with the letter (ו, from ו of ויסע); "סוף התוך", answer ה; "ראש הסוף", answer ו: the first Name, והו. Then lower the hands, which were raised "as ten sefirot, five against five, five right and five left, these to merit and these to guilt", and lay the left hand flat on the heart and the right upon it: merit has overcome guilt. Bow to the form pictured in your heart.*
+
 <sub>3.4</sub> ואז [ואח"כ] תתחיל להזכיר ואומר תחילה, רא"ש הרא"ש באריכות הנשמה ובנחת הרבה ואח"כ חשוב כאלו [אדם] אחד העומד [לנגדך] עונה לך, וענה אתה בעצמך בשנוי קול, שלא תדמה העניה אל השאלה, גם לא תאריך בעניה כלל אבל אמור אותה בנחת ובישוב ואז תזכיר בעניה אות אחת של השם כפי מציאותה, וזו היא האות הראשונה שתענה בה [ו'], ואחר שעה תאמר עוד, סו"ף התו"ך ותענה עוד ה', ועוד תאמר רא"ש הסו"ף ותענה ו', ואחר שתשלים השם הראשון שהוא שם וה"ו שהוא נלקח מן ראש הראש שהוא ו' של ו'יסע, ומן סוף התוך שהוא ה' של הליל'ה, ומן ראש הסוף שהוא ו' של ו'יט, מיד תוריד ידיך בנחת אשר נשאת אותם לפני השם בדמות עשר ספירות חמש כנגד חמש במספר עשר אצבעות, חמש מימינות וחמש משמאילות, אלה לזכות ואלה לחובה, ואתה הפכת הכוחות וזכית החייב, וע"כ תשים יד שמאלך על לבך, פשוטה בחמש אצבעות, ושים עליה יד ימינך פשוטה בחמש אצבעות להורות שהמזכה גבר וכבש תחתיו את המחוייב, עד שהוא אסר עצמו והודה ונכבש, ועל זה אתה ישר לבך מיד והשתחוה לפני הצורה הנחשבת בלבך שהיא לפניך שהיא בעלת התנועה, ר"ל אשר הניעה העניה אשר ענית אשר טבע [לבך] לה בכסא כבוד, ושמה מלאך ה', והוא אמצעי שבינך ובין בוראך והוא כבודו יתעלה, ואחר שעשית כך לשם הראשון ישר, עשה עוד לשם השני הפוך, ולשלישי ישר, וכן לכלם ג' ג' שמות תוליכם בגלגול יה"י, שסודם [ר"ת] י'שר ה'פוך י'שר:
+
+> *דם three times: blood; Mars and the lamb; "להט החרב המתהפכת" (Gen 3:24); Gideon's sign of the fleece (Judg 6:40).*
 
 <sub>3.5</sub> ופירושם ד"ם ד"ם ד"ם ועניינו עוד גלה"ו גלה"ו [גלה"ו], וב' מהם חברם ותמצא סודם נגל"ה וגם אתה גלה"ו, והנה סוד ראש תוך סוף ע"ד וסודו לד"ם, והוא כח לטל"ה, (שהוא בבא) [שהוא דם בכח], והנה כוכבו מאדים שסודו ד"ם י"ה ל"ו ובעדו הם המי"ם הי"ו לד"ם ביבש"ת (שמות ד, ט), בשבת"י שהוא כוכב הל"י שגם הוא ד"ם, והנה זה הוא סוד לה"ט החר"ב המתהפכ"ת(בראשית ג, כב) שסודו (כא"ב) [רט"ב] הלח"ה וסוד המתהפכ"ת תני"ן דכתב תל"י, שהיה ישר וכבר המתהפך בשחר במדת הדין ככוכבי לכת בחכמתם, כי להט החרב המתהפכת סודה גלה"ו גדעון בענין האות והמופת שבקש, בסוד יה"י, כענין החרב והטל אשר על הגיזה ועל הארץ (שופטים ו, מ):
 
+> *The drop and the chariot; right and left, intellect and imagination: "let the intellect prevail, and tip כף זכות over כף חובה" (ספר יצירה 2:1).*
+
 <sub>3.6</sub> והנה סוד התחלת הטיפ"ה מרכב"ה, וכאשר התחלת מרכבה טיפ"ה, והנה המים טפ"ל את מאדים שהוא אש, חבר מאדי"ם גופו עם טל"ה שהוא ד"ם ויתחייב ממנו גוף אדם שהוא טיפה מאדים, כי היסודות אדי"ם, ומהם הכל והיא סודות הם תאומים בדמות השמאל והימין אשר עליהם היו השכל והדמיון חקוקים על כן צויתיך שתגביר השכל על הדמיון ותכריע כף זכות על כף חובה (ספר יצירה פ"ב מ"א):
+
+> *The second Name (ילי) the same way, the third (סיט); the hands may be raised again or not; the middle Name always reversed.*
 
 <sub>3.7</sub> ואמנם אחר שתזכיר השם השני, ותאמר ראש הסוף ותענה י', ותאמר עוד תוך התוך ותענה ל', ותאמר עוד סוף הראש ותענה י', ועוד תשתחוה, וכן תעשה לשם השלישי שהוא סי"ט, תזכירהו ישר כראשון והאמצעי הפוך לעולם בכלם, הנה הג' שמות ואילך אם תרצה לישא ידיך יותר ג' הרשות בידך, ואם לאו אינך חושש, אבל תזכיר השמות אחד אחד, (אחרי) הראשון והאחרון ישרים והאמצעי הפוך כאשר צויתיך, אשר סודם במערכת תנועתם אח"ד שני"ם:
 
+> *If you are clean, the Glory will show itself in a form you can know, or bring speech you know is not your own; then "running and returning" (Ezek 1:14).*
+
 <sub>3.8</sub> ואם אתה נקי ושלם בכל מה שהזהרתיך עליו אין ספק אצלי שהכבוד יתגלה לך, ויתראה לפניך בצורה שתוכל להכיר כוחו או יביא לך דבור שתבין כי הוא מאתו [יתברך] ואינו ממך, ומה אוכל ללמדך אני או אלף כמוני, שהנה הוא ילמדך ברגע קטן חכמות נפלאות אשר לא שמענום אנחנו לעולם, אך מה שיש לאל ידינו בדרך זה, [הוא] שנזהירך על התשובה, כלומר אם רץ לבך שוב למקום שלבך נאמר והחיות רצוא ושוב (יחזקאל א, יד), ועל דבר זה נכרת ברית:
+
+> *The wisdom of the Name has no end; another way follows, from the rolling of the Name.*
 
 <sub>3.9</sub> אחר שהודעתיך הדרך המקובלת בהזכרת שם בן ע"ב, והזהרתיך ללכת בדרכיו ולחשוק עניינו וצירופיו, יש לך לדעת שאין קץ לחכמת השם הנכבד ההוא, אלא שיש לו דרכים רבים נפלאים וזה אחת מהם, עוד אחר הנזכרות והיא יוצאת מגלגול:
 
 ### חלק א סימן ב · 3.30–3.47
 
 - **79.** How the Name of 12 is drawn out: "זה השם המשולש, יצא מכח המשולש": the Name built up letter by letter (י, יה, יהו, יהוה) three times over.
+
+> *Rows of a Name combined from the first (as the manuscript sets them).*
 
 <sub>3.30</sub> ומ"נ הו"ב דמ"מ אר"נ מנ"ב וא"ה:
 
@@ -2325,7 +2830,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>3.33</sub> עצ"ם מב"ר וח"מ ממ"ח יו"מ פי"ו:
 
+> *Roll the Name without end, but keep its order; beware the "seized blood", the imagination; cleave to the intellect.*
+
 <sub>3.34</sub> הנה זהו השם המצורף היוצא מן הראשון זה הדרך תוכל גם אתה לעיין בשם הנכבד הזה ותוציא ממנו גלגולים כרצונך עד אין קץ, רק ראוי לך שתשמור מערכותיו תמיד בכל מה שתגלגלוהו, והזהר מן הד"ם התפוס שהוא המתעה, וממנו נברא (וחממה) [ונמצאו] הדמיון שהוא גלג"ל הד"ם, אבל התדבק בשכל והוא יתדבק בך, ולא תירא מדבר, והיה ה' עמך:
+
+> *What you draw out of the Name was in it before you thought it: all thought is engraved in the Name, as all speech comes from 22 letters.*
 
 <sub>3.35</sub> ואל יקשה בעיניך מפני שאמרתי לך שתוציא מעצמך ומדעתך מהשם מערכות נפלאות וסודות שהיו נעלמות ממך, ותבינם מתוך הבנתך, מה שתוציא מגלגול השם, שזה השם כולו יש לנו מופת על אמתתו, שהענין מוכרח להיות כן, והוא שתדע שכל מה שתחשוב אתה [בשם] כבר היה כן בעצמו טרם מחשבתך, מפני שהכל בו, והוא בכל, ואם כן כבר נחקקו בשם כל מחשבות הנבראים, וכל שכל מחשבותיך, וגם כל המחשבות העתידות להבראות, (ואמר) ואחר שהדבר כן, מה יוכל שום מלמד ללמדך בשכל נקי בו שיגיע אל קצה קטן מאשר ילמדך השם בו בעיונך בשכל נקי מכל מחשבות ההבל, ואם תאמר ואיך יתכן זה, הנה לך מופת מושכל ומקובל, וגם קצתו מורגש, שכל הדיבור יוצא מכ"ב אותיות, וכל שכן שיבנו החכמות על [רי"ו] כל אחד מאותיות שבשם:
 
@@ -2339,11 +2848,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>3.39</sub> י' י"ה יה"ו יהו"ה:
 
+> *Each row of the triangle is 72; the three together 216. "Taken long", four ways: כ"י מ"ה ס"ג ע"ח (the Name spelled out in different fillings).*
+
 <sub>3.40</sub> כ"י מ"ה ס"ג ע"ח:
 
 <sub>3.41</sub> [רי"ו]:
 
 <sub>3.42</sub> והנה כל שם ושם הוא ע"ב, ואמנם שלשתם יחד הם רי"ו, וכשתקחם באורך יהיו שם ד' דרכים, ואלה הם כ"י מ"ה ס"ג ע"ח ואיני צריך לפרש לך סודותיהם, אבל אני צריך לרמזם ועליהם תבנה כאשר [אתה] רואה, כי כל שם מורה סוד מופלא, והוא שמם שמספרם:
+
+> *The three tenses, היה הוה ויהיה, three times: the three verses again (חיי העולם הבא 1.165).*
 
 <sub>3.43</sub> הי"ה הו"ה ויהי"ה:
 
@@ -2351,7 +2864,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>3.45</sub> הי"ה הו"ה ויהי"ה:
 
+> *Their sum יראה: the might of a warrior, the dragon (תלי) that moves by this Name "like a king on his throne" (ספר יצירה 6:1), called פקיד, צדק, judgment.*
+
 <sub>3.46</sub> ואולם כללם ירא"ה והיא גבורה על שם חרב"ו צב"א מלחמה והנה חכם בעולם בואו ונעלם ונלחם במזל ארי"ה ומטיל בו יראה כי הוא בחו"ר ברו"ח, ויש לו מעינים עליונים שכבר נתנה החכמה לאזנים ולעינים והדם לאפים וההודעה לפה ואור"ג הגבו"ר גבור"ה בהרג"ו ברו"ח וחר"ב פיפיות (הוא) בידו והוא מעיין ביו"ד ה"א וא"ו ה"א [ישר הוא] חלק החכמה וחלק הבינה, ומנינם ברו"ח על דרך סבוב חכמ"ה ובינ"ה, ועל פי סבוב חמה ולבנה, והכל עם זה השם הנכבד והנורא ועניינו הוא שעל פיו מתנועע התלי אשר הוא בעולם כמלך על כסאו [ספר יצירה פ"ו מ"ג], ונקרא פקי"ד בשם צד"ק כי הוא מד"ת הדין:
+
+> *In the year 5040 (1280) the dragon completed 280 cycles of 18 years; blessing and curse in ח"י, ten and ten.*
 
 <sub>3.47</sub> ובשנת ה' אלפים ומ' שנה ליצירה השלים ר"פ מחזורים כי מחזורו י"ח שנים, וסודם השם המיוחד שעל פיו מתגלגל ומניע י"ב מזלות, וכל הכוכבים בהרהור, והכל במחשבה, כי בספירה הולך בשנויים בכל חשבון ומאותו המחשבה בנה, והוא הברכה והקללה בח"י, ועל כן היה י' ברכה וי' קללה, והנה גלגולו במחזורים י"ח חדשים המה בכל מזל, ויש למזל ל' מעלות והוא הולך בכל ג' חדשים ה' מזלות, עד שיושלמו לו י"ח בכל מזל ומזל, ומכאן חייבו להיות בכל מזל ה' גבולות, וג' פנים, והגבולות הם לדרכי כוכבי לכת החמשה שהם כ'צ'מ'נ'ש, והפנים הם ל"ו שהם ח'ל'כ' צ'מ'נ'ש', וגם הם ג' שנקראו משולשות במהלכם:
 
@@ -2409,15 +2926,21 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **17.** The unique Name of four letters is the שם המפורש, written three times in ברכת כהנים, of which "ושמו את שמי"; the cause of the general blessing, through the kohanim; three times four = the 12-letter Name, three names called one (the 4-, 12- and 42-letter Names of the Talmud).
 
+> *Names general and particular: a name that encloses a whole kind (חי), and one that sets a thing apart; names of essence and of accident.*
+
 <sub>L37902</sub> על כן יהיו הדברים בכח לעתים ובפעל לעתים ולפיכך יתהפכו החמרים אל קבלת הצורות ויאמר על הדבר המורכב מחמר וצורה שהוא חמר לצורה שהוא מוכן לקבלה וכן על קבלו אותה כח קרוב או רחוק. ואם כן לפי מה שהתגלגלו אליו הדברים להביא העניין אל הכוונה בידיעת השם כפי הראוי נאמר כי שם הדבר ההוא מכל צד ומקיף בו עד שלא יצא דבר מגבול השם ההוא הנזכר כשם חי שהוא שם כולל מקיף כל מתנועע מעצמו וכל מרגיש ואע"פ שההרגש כח בחי והתנועה מקרה לו.
 
 ואמנם שם הדבר הפרטי הוא המורה על מי שיש לו ייחוד ממה שיחשב שדומה לו ובשמו יורה על שזה הנקרא בזה השם אינו זה הנקרא בזה השם האחר. כי בשמות יורה על הבדל דבר מדבר או על שתוף דמיון שיש בין דבר לדבר, אם כן הנה יהיה זה לעתים בשם העצם ולעתים בשם המקרה. ועוד יהיה לעתים בחיוב ולעתים בשלילה ושם העצם הוא הדבר שיורה על איש מיוחד שאין שמו מקיף וכולל כל מינו ויורה גם כן על כל המין ועל כל הסוג מצד היותו מורה על מהות הדבר אשר השתתפו בו כל אישי המין.
+
+> *Three kinds of speech in man: written (made by craft), spoken (agreed), thought (natural); and a fourth that flows into man from outside, prophetic speech, given only to the chosen of the chosen nation.*
 
 <sub>L37921</sub> ולפי הסכמת הדבור מצאנו דקדוק דרך הפעלה ודקדוק דרך ההגיון ולפי המציאות מצאנו שהדבור כללי לכל מין האדם ואמרנו עליו בזה שכל אדם מדבר מפני היותו בעל כח על הדבור השכלי. ומצאנו במציאות שלשת מיני הדבור. האחד הוא הדבור הנכתב וזהו מלאכותיי. והשני הוא הדבור הנבטא וזהו הסכמיי. והשלישי הוא הדבור הנחשב וזהו טבעיי. וסימנם מט"ה נהפך בכ"ח. ואלה השלשה הם בעולם האדם, ואמנם יש שם רביעי שמשפיע על עולם האדם ואינו מכלל עולם האדם והוא הדבור הנבואיי.
 
 וידוע שזה מעולה מכולם וממנו התחייבו השלשה בשלשת מדרגות כי הנחשב מעולה מהנבטא והנבטא מעולה מהנכתב. והטבעי כולל כל האומות ונשתתפו בו כולם יחד בטבע. וזהו אמרנו בכלל כי כל אדם מדבר ואמנם הדבור המוסכם והוא הנבטא כלומר הנזכר בפיות הוא שבו תבדל אומה מאומה וההבדל ביניהן נתלה בשינוי הלשונות. ואמנם הדבור הנכתב הוא שבו יבדילו דרכי צורות הכתיבות זו מזו ואין מלאכת זו הכתיבה דומה למלאכת זו האחרת מצד נתינת צורות בחמר הדיו.
 
 ועל כן קראנו זה הדבור הנמצא במכתב מלאכתיי עם היותו גם כן הסכמיי כי אינו טבעיי. ואל יטעך עניין מאמר התורה שאמרה "והלחת מעשה אלהים המה והמכתב מכתב אלהים הוא חרות (אלהים) על הלוחות". כי זה העניין אינו ממה שאנו מדברים בו עתה ויתבאר במקומו בע"ה. ואשר הוא נבואיי הוא אלוהיי ואינו כולל כל מין האדם אבל הוא לקצת אישי המין והם המיוחדים שבאומה המיוחדת והוא שבעדו יאמר בם שהם בעלי כח לקבל הנבואה.
+
+> *The place. So prophecy as a whole is called קבלה. The Name of four, the שם המפורש, "is the Name written three times in ברכת כהנים, of which it is said ושמו את שמי ... ואני אברכם": the cause of the blessing of the whole nation through the part that serves Him, "כה תברכו". Written three times, its letters are twelve, three Names called one: the Name of 12 is "the threefold", the 42 "the sevenfold", the 72 from three verses of 216 letters.*
 
 <sub>L37955</sub> ולפיכך תקרא כללותה של הנבואה קבלה, כעניין אמרם ז"ל משה קבל תורה מסיני ומסרה ליהושע ויהושע לזקנים וזקנים לנביאים ונביאים לאנשי כנסת הגדולה, מפני שנמשכה הקבלה ממי שקבל ומסר למי שקבל ממנו עד היום הזה וככה יהיה העניין מעתה ועד עולם. מפני היות ידיעת השם נעלמת בטבעה יותר מכל הידיעות נמצא לפי מה שאמרנו ששם השם המיוחד הוא השם הנקרא שם בן ד' אותיות והוא שנאמר עליו בקבלה שהוא שם המפורש.
 
@@ -2427,15 +2950,21 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 וכל אלו הרבים בעלי אותיות רבות עם היותם שמות רבים נקרא כל כלל מהם שם בן כך וכך אותיות, וזה מפני שהם כולם על עניינים אלהיים.
 
+> *What every such Name gives: the grasp of the separate intellect that brings man's intellect into act (the radiance of the Shekhinah, the light of the intellect, the holy spirit). Who seeks it must be alone, "מיוחד ומפורש" himself, with his traits weighed to the middle.*
+
 <sub>L37990</sub> והעניינים ההם נכללים בכל שם ושם מהם על עניין אחד והוא שבו יושג מציאות השכל הנפרד המשפיע על מין האדם, ושהוא מוציא שכל האדם מן הכח אל הפעל על פי השפע הנשפע מאתו על הנפש האנושית אחר היותה ראוייה להשיג עם היותה מכינה עצמה לקבל אותו השפע הנקרא אצל כל מקובל זיו השכינה ואצל כל חוקר אור השכל ואצל כל צדיק רוח הקדש. והנה ברצות זה האיש המיוחד להשיג השגת השם המיוחד על פי ידיעת שם העצם המיוחד צריך שישתדל ויתבודד עד שישוב עצמו מיוחד ומפורש, ויכין עצמו לקבל תחלה דרכי הקבלה כולם מהם מפי סופרים ומהם מפי ספרים, עד שלא יחסר לו דבר מענייני השלמות המשלימים כח האדם הדברי ברוב הענין המחשבי אחר היותו שלם בעצם מוחו מעיקר היצירה, ואחר היותו שלם במדותיו הטבעיות והנפשיות והשכליות, ר"ל שתהיינה כל מדותיו או רובן שלמות לפי מזגו הטבעי וימזגם עוד בהרגל הנפשיי וישקלם עוד בשקול הדעת עד שיכריח שכלו כל מדה ומדה שבמדותיו עד שיוכל ללכת בה באמצעיותה ולא יטה ימין ושמאל, ויוכל עם זה להנהיג זולתו במדות.
 
 ואחר שהדבר כן והתחלנו כבר לדבר בעניין השם המיוחד נודיע מה שהוא הכרחי להודיעו בידיעת אמתת זה השם ונמסור בקבלה כללית הקדמות כוללות הכרחיות להקדימם לידיעה זו ואלו הן.
+
+> *Tradition comes before knowledge, as language before understanding; it is built on the 22 letters, their vowels and tunes. Letters differ in form, number and name.*
 
 <sub>L38020</sub> דע שהקבלה קודמת לידיעה בכל דבר כמו שהלשון קדמה לידיעה ליודעיו להבנת כוונת המדבר בו. והקבלה הנזכרת פה קדמה ללשון בתכלית האמת ואינה מסופקת אצל אחד מן המקובלים. כי קבלה היא לנו שם מורה על דבר שהשומעו מקבלו מיד אם אינו חסר דעת, ואנו לא נשגיח בחסרי הדעת בדרך זו כאשר לא ישגיחו החוקרים במחשבת קצת אישים שלא למדו חכמת ההגיון. וזו הקבלה היא באמת בנויה על כ"ב אותיות ועל ניקודם ועל ניגונם וכל מקובל יודע שיש שם ה' אותיות גדולות והם מנצפ"ך. וראוי שתדע שיש לאותיות עניינים ראשונים והם עניין הכרת הבדל צורותיהם ועניין ידיעת הבדל מספריהם ועניין השגת הבדל שמותיהם. כאילו נאמר על דרך משל א ב ג ד יש הבדל בין כל אחת ואחת מהן בצורה ויש הבדל ביניהם במספר ויש הבדל ביניהם בשם.
 
 <sub>L38040</sub> וההבדל שיש ביניהן בצורה הוא מורגש בחוש הראות שהוא
 
 <sub>L38043</sub> הנראה לעין שכל אדם רואה שזו הצורה שהיא א היא זו
+
+> *Five alephs differ only by accident (beauty, colour of ink, vowel, tune); א and ב differ in essence, as their names and numbers show.*
 
 <sub>L38046</sub> בעצמה א גם זו בעצמה א גם זו בעצמה א גם זו בעצמה א. אין בין אלו הצורות החמש הבדל עצמיי אבל יש ביניהן הבדל מקריי והוא יופי הצורה לפי מהותה ולפי ארכה ורחבה ועמקה וקויה ונקודותיה וזויותיה וכיוצא בהן מן המקרים. גם מן המראים שכבר אפשר שיובדלו בצבעים לפי החמר שלהם שיהיה דיו אדום או שחור או לבן או ירוק או תכלת וכיוצא בם. ואמנם אישיהם דבר אחד בצורה הכללית ויורה על מהות השם הכללי הנופל על כל פרט ופרט מהם בשוה והוא שם אלף.
 
@@ -2447,35 +2976,43 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **18.** "וכן בברכת כהנים בשלשת השמות שזה השם הוא שם בן שתים עשרה אותיות", hinted in אני והו.
 
+> *Combine יהוה, אדני, אלהים; or יהוה three times; or י"ה, יה"ו, יהו"ה. שדי, Metatron שר הפנים, the power over increase; the general names (אלהים, צבאות) point to compounds of matter and form.*
+
 <sub>L38531</sub> הנה בחברך שלשת השמות הנזכרים יהו"ה אדנ"י אלהי"ם תבין נפלאות מצירוף שלשתם יחד. וכן מצירוף שלשה שמות מיוחדים יהו"ה יהו"ה יהו"ה וכן מצירוף המיוחדים בשם העצם י"ה יה"ו יהו"ה וכן שד"י. גם א"ל שד"י סודו אל"ף למ"ד הנה הפני"ם דל"ת יו"ד שי"ן מטטרו"ן ש"ר, חברם עם הפנים והנה מטטרו"ן שר הפנים והנו שכבת זרע. זהו הכח הממונה על פריה ורביה בסוד פר"ו ורב"ו הנוסף על שד"י מלא במבטאו שהוא בסודו נולדתי.
 
 וסוד שד"י אנ"י נבר"א נברא החמר בלי אמצעי עץ מאבן אבן מעץ אל שדי מלא שר צבאות בתנועת הגלגל. והנה אל"פ למ"ד הראשים כוללים ההויה והנעלמים כוללים ההפסד ואלה הם הפני"ם שהם העיני"ם. והנה מטטרו"ן שר ההויה ההפסד, מטטרו"ן שר ההפסד ההויה. וסוד מטטרו"ן מחזור חמה שהוא מלאך הירח ממחזה רוח מרוח מחזה מיום ירח יום מירח מירח יום חמר יומי רוחנים דין בחמר דין ברחם רחם בדין רחום בחן, כל שדי רחמים בדין דין ברחמים.
 
 וידעתי שדי לך בידיעה זו שגיליתי לך סוד שתוף הכחות במדות, ודע שהשמות הכללים כגון אלהי"ם או צבאו"ת שהם מורים על נמצאים כוללים שולטים ומושלים על כל העניינים הכוללים כחות הזכרים וכחות הנקבות, יעידו שהם שמות לעניינים בעלי חמרים וצורות ויודו על הרכבות, והמורכבים שהם בעלי השמות ויורו על הפשוטים שהם בלתי בעלי שמות.
 
+> *Ask of each thing whether it has a cause, back to the one cause that has none: what יה, יהו, אהיה and יהוה show. Of Him we may ask only "whether" (יש): "להנחיל אהבי יש" (Prov 8:21), שדי = "יש ד'": four powers that witness the four hidden letters אהוי. A drawing follows.*
+
 <sub>L38562</sub> ודי לנו בעדות הנמצאים המעידים על מציאות מציאותיהם. וידוע שכל מה שהתבאר אצלנו שהוא נמצא צריך שנחקור מציאותו. ואם הוא עלול נדע מיד שיש לו עלה והיא אשר המציאתהו, ואם הוא עלה נחקור, אם יש לו עלה אם לאו. ואם נמצא לו עלה נדע כי הוא עלול. וכך נעשה עם כל נמצא אשר נשיג מציאותו עד שנגיע אל נמצא אחד שהוא עלה מחויבת המציאות בבחינת עצמה ושהיא עלה לכל נמצא ואין לה עלה.
 
 וזהו מה שיורה עליו שם י"ה ושם יה"ו ושם אהי"ה ושם יהו"ה שהשם יתע' הוא עלה מחוייבת המציאות בבחינת עצמה ואין זולתו דומה לו. וכל זה נחקור בארבעת מיני שאלות שהם יש ומה ואיך ולמה על כל נמצא זולת השם ית, שאין לנו עליו רשות להפיל שלשת השאלות האחרונות רק הראשונה בלבד והיא מלת יש, שהיא שוה למלת נמצא ומורה על מציאות דבר והוא שוה למלת הויה. ועל כן נאמר "להנחיל אהבי יש" (משלי ח כא) והוא סוד שדי, יש ד', כלומר יש דל"ת כחות שהם מעידות על מה שלמעלה מהם ועל ממציאם והם עדים על דל"ת אותיות אהו"י שהן אותיות ההעלמה והן חמר לשם השם המפורש על ל אהי"ה עם יהו"ה א"ה פנים [...] אחור ה"א [ציור] והי"ה ויהי"ה רוח אופנים כך דרכו פנים ואחור מתגלגל ומתנועע על פי הש"ם אל שדי בסוד כסוי הדם כסוי גלוי הדיו בסם הסם בדיו הכסוי גלהו הגלוי כסהו דם חיה ועוף כסהו דם בהמות שמרהו דם האדם גלהו דם בחול טמנהו ובקדש לעולה העלהו. ולפי דרך זו דרך השם תדעהו ובדרך אמת בחנהו ותמצאהו.
 
-<sub>L38599</sub> והנה אלהי"ם עניינו כחות הם ואמנם צבאו"ת עניינו אות הוא בצבא שלו סימן יש לו שבו נבדל מכל נמצא והוא מורה עליו שהכל צבאותיו והוא מלך שופט ומושל על כולם. ועל כן נקרא בשמות כוללים כל הכחות והצבאות, ואומר אלהי האלהים כעניין אמרו אלהי הצבאות ונאמר צורי ונאמר אלהי צורי וכמוהו רבים. וסוד שניהם " עשר"ה והנה שר מילה שר פ"ה הו"ה ה' חמש"ה משי"ח ו"ה ושש"ה תור"ה. ועוד ה' הנה ה' חמש"ה חמש"ה חמש"י התור"ה.
+> *אלהים is powers, צבאות "a sign in His host"; Metatron. All the Names show a Being necessary in Himself, without attributes; the thirteen attributes open with the Name, "ויעבור ה' על פניו ויקרא ה' ה'".*
 
-ועוד שהוא מטטרו"ן צור חי בציורו רחוק חוקר וקרוב ובוקר בקורו בארבע בחדש ביבש מסדיר סדרים סדרן מטרטון מנטטור שליח רגלי אדניו רגלי הגלגל מלאך הירח מגלה ומכסה טפיו המכריח ההויה מזכיר הלב כחמר לגבוה כלו חציו מיעוטו רובו. הנה כבר גיליתי לך קצת פרטים מסתרי השמות הנגלים המפורסמים בספרים וכללתי בם גם כן כללים גדולים וכולם מעידים על היות שם דבר מחויב המציאות בבחינת עצמו אשר אין לו סבה ואינו בעל תארים, הוראתם על תארי פעולותיו ועל מדות נשפעות מעצם אמתתו על ברואיו מהם להמציאם ומהם לשמור מציאותם ומהם להנהיגם מסודרים כפי הראוי להם.
+<sub>L38599</sub> והנה אלהי"ם עניינו כחות הם ואמנם צבאו"ת עניינו אות הוא בצבא שלו סימן יש לו שבו נבדל מכל נמצא והוא מורה עליו שהכל צבאותיו והוא מלך שופט ומושל על כולם. ועל כן נקרא בשמות כוללים כל הכחות והצבאות, ואומר אלהי האלהים כעניין אמרו אלהי הצבאות ונאמר צורי ונאמר אלהי צורי וכמוהו רבים. וסוד שניהם " עשר"ה והנה שר מילה שר פ"ה הו"ה ה' חמש"ה משי"ח ו"ה ושש"ה תור"ה. ועוד ה' הנה ה' חמש"ה חמש"ה חמש"י התור"ה. ועוד שהוא מטטרו"ן צור חי בציורו רחוק חוקר וקרוב ובוקר בקורו בארבע בחדש ביבש מסדיר סדרים סדרן מטרטון מנטטור שליח רגלי אדניו רגלי הגלגל מלאך הירח מגלה ומכסה טפיו המכריח ההויה מזכיר הלב כחמר לגבוה כלו חציו מיעוטו רובו. הנה כבר גיליתי לך קצת פרטים מסתרי השמות הנגלים המפורסמים בספרים וכללתי בם גם כן כללים גדולים וכולם מעידים על היות שם דבר מחויב המציאות בבחינת עצמו אשר אין לו סבה ואינו בעל תארים, הוראתם על תארי פעולותיו ועל מדות נשפעות מעצם אמתתו על ברואיו מהם להמציאם ומהם לשמור מציאותם ומהם להנהיגם מסודרים כפי הראוי להם. וזה כולו כפי מה שבא בסדר י"ג מדות שנאמר עליהם ברית כרותה לי"ג מדות שאינן חוזרות ריקם. ושם הורה בהם בראשם ענין השם המיוחד באומרו שם "ויעבור יהוה על פניו ויקרא יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת". כי שם העובר הוא שם הקורא והוא שם הנקרא, עם היות על פניו חוזר אל העובר שהוא בעל פנים המורים על אמתת מציאותו. וכבר יורה זה שהתאר אינו נוסף על עצמו של המתאר. כמו שרמז הרב המורה בסוד שם "אהיה אשר אהיה" שהתאר הוא המתואר בעצמו והוראתו היא כאילו אמר הנמצא כלומר המחויב המציאות. וכן בעניין אומרו בהשגה "וחנתי את אשר אחן ורחמתי את אשר ארחם". וכן הנה מלת אשר כאלו שם אהי"ה שמורה בעברי בלתי היותו שם על עניין הויה נצחית לעתיד אחר שאינה מחוברת אל זמן, וכל שכן בהקשר שם אהי"ה הראשון בשם אהי"ה השני עם מלת אשר. וזהו זה בעצמו וכל שכן כשבאר בו עוד שאלה השנים הם עניין אחד באמתת מציאות, והוא שאמר "אהיה שלחני אליכם". והיו שלשה שמות מורים על עניין אחד באמתת הבחינה. וכן במדות באו שלשתם בצורה אחת כי שלשתם יורו על דבר אחד.
 
-וזה כולו כפי מה שבא בסדר י"ג מדות שנאמר עליהם ברית כרותה לי"ג מדות שאינן חוזרות ריקם. ושם הורה בהם בראשם ענין השם המיוחד באומרו שם "ויעבור יהוה על פניו ויקרא יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת". כי שם העובר הוא שם הקורא והוא שם הנקרא, עם היות על פניו חוזר אל העובר שהוא בעל פנים המורים על אמתת מציאותו. וכבר יורה זה שהתאר אינו נוסף על עצמו של המתאר.
+> *The place: three Names said as one, "and so in ברכת כהנים with the three Names, for this Name is the Name of 12 letters, hinted in אני והו הושיעה נא" (Sukkah 45a); then the Name "combined thus" (the drawing and tables, unreadable in the OCR).*
 
-כמו שרמז הרב המורה בסוד שם "אהיה אשר אהיה" שהתאר הוא המתואר בעצמו והוראתו היא כאילו אמר הנמצא כלומר המחויב המציאות. וכן בעניין אומרו בהשגה "וחנתי את אשר אחן ורחמתי את אשר ארחם". וכן הנה מלת אשר כאלו שם אהי"ה שמורה בעברי בלתי היותו שם על עניין הויה נצחית לעתיד אחר שאינה מחוברת אל זמן, וכל שכן בהקשר שם אהי"ה הראשון בשם אהי"ה השני עם מלת אשר. וזהו זה בעצמו וכל שכן כשבאר בו עוד שאלה השנים הם עניין אחד באמתת מציאות, והוא שאמר "אהיה שלחני אליכם".
-
-והיו שלשה שמות מורים על עניין אחד באמתת הבחינה. וכן במדות באו שלשתם בצורה אחת כי שלשתם יורו על דבר אחד. וכן ב**ברכת כהנים** בשלשת השמות שזה השם הוא שם בן שתים עשרה אותיות והוא נרמז בשם אני והו הושיעה נא. גם החכמה מגלה הגלם שסודו לחם ורמזו "ולא תשבית מלח ברית אלהיך מעל מנחתך על כל קרבנך תקריב מלח". סוד האב מגלה סוד הבא. אב הסובב הגלם הכולל החכמה והבינה. והנה השם כולו מצורף כזה: [ציור]
+וכן ב**ברכת כהנים** בשלשת השמות שזה השם הוא שם בן שתים עשרה אותיות והוא נרמז בשם אני והו הושיעה נא. גם החכמה מגלה הגלם שסודו לחם ורמזו "ולא תשבית מלח ברית אלהיך מעל מנחתך על כל קרבנך תקריב מלח". סוד האב מגלה סוד הבא. אב הסובב הגלם הכולל החכמה והבינה. והנה השם כולו מצורף כזה: [ציור]
 
 <sub>L38659</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
 
 <sub>L38662</sub> [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
 
+> *How the Name of 12 is drawn: in threes, then reversed, then from the fifth Name forward, the seventh backward: "the Name of 12 letters, meaning words in a full combination".*
+
 <sub>L38665</sub> זה השם צריך ללקחו משלש בראשון ויתחברו ממנו שלשה שמות שלמים. וצריך לקחתו עוד ולהפכו מסופו לראשו ולקחת אות מכל שם ויתחייב שם אחד מן הארבעה שמות ושם אחד מן הארבעה ושם אחד מן הד' ויעלו שלשה שמות. ועוד צריך ללקחו לפי השניות על דרך הראשונים שהם שלש שלש אותיות יחד אבל צריך להפכם לאחור ולהתחיל מן התיבה השנית לאחרונה לאחור ולהשלים עוד באחרונה להורות על צורת הגלגול בו. ועוד צריך לעשות לשלשיות כן גם כן, אלא שצריך להתחיל מן השם שהוא חמישי לראשון ולהוליכו לפנים עד הסוף ואחר כן צריך לשוב אל הראש הראשון ולהשלים בשם הרביעי, או אם תתחיל מן השם השביעי הוליכהו לאחור עד הראשון ועוד תשוב אל האחרון ותשלים בשמיני לראשון שהוא החמישי לאחרון. וזהו עניין סוד השם הזה שנאמר עליו שהוא שם בן י"ב אותיות, שרוצה לומר תיבות מצורפים בצירוף שלם וכמוהו זה השם בעצמו.
+
+> *CLUE: the twelve arrangements of אהיה, in two rows of six. Twelve Names of four letters, 48 letters: the "Name of 12 ... 48" of ספר המלמד's opening and מצרף השכל L66148, here drawn out.*
 
 <sub>L38690</sub> אהיה אההי איהה היהא היאה ההאי
 
 <sub>L38693</sub> יהאה יההא יאהה האהי האיה ההיא
+
+> *Each arrangement differs by ה: 12 × 5 = 60 = 6 × 10, "בי"ה ה' צור עולמים" (Isa 26:4); 312 (מרבע, as in ספר המלמד) "מרבע ומשלש", squared and tripled. חטה = 22; "the staff with which you shall do the signs (האתת)" (Ex 4:17).*
 
 <sub>L38696</sub> וזה בעצמו צריך ללקחו בראשון וימצא כמוהו בשוה, וידוע שהתוספת מזה על זה בכל שם ושם הוא ה' יבוא הסוד ה' פעמים י"ב או י"ב פעמים ה'. ורמזם "כי בי"ה יהוה צור עולמים" (ישעיה כו ד). וכן "סלו לרוכב בערבות בי"ה שמו" (תהלים סח' ה'). נמצא י"ב פעמים ה' הוא שוה למספר ו' פעמים י', והנה כל השם בשניהם ועולים נ"י ויצאו ממספר י"ב פעמים א"ד. והנה סודם "בי אדנ"י שלח נא ביד תשלח".
 
@@ -2489,9 +3026,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **84.** The Name of 12 shows that He is the beginning, the sustainer and the end of all; who is in pain cries out to Him by His Name, by nature: אי, אה, יה, וה.
 
+> *The Name is form to all, its first and its end, the four causes; we know it only by משל, חידה, רמז (חמר, matter).*
+
 <sub>L38756</sub> לכל, וכמו שהוא התחלה ראשונה לכל כן הוא עוד מקיים הכל כדמות הרוח שממנו הכל ובו בשם הכל על צורת ה"ו אשר תוך כל מספר וכאשר הוא תוך וראש לכל כן הוא תכלית לכל מארבע הסבות. הנה התכלית מעולה מכולן ובעבורה היו השלש שהן החמר והפועל והצורה. והשם כצורה לכל מפני שהוא ראשית לכל כמו שהצורה ראשית לכל בעל חמר מתהוה על דרך משל לפי יכלת הדבור על דרך צורת דברה תורה בלשון בני אדם.
 
 כי אין לנו כח לעמוד על אמתת דבר כאשר הוא בשם מן השמות כי אם בדרך משל וחידה ורמז שהוא חמר. ח' חידה מ' משל ר' רמז אשר תוכם שדי"ם וסופם לז"ה, וסוד צירופם בשלשתם זה חמר לשדים ובהם שר המזל מיחד, וסודם הלב חמר השדים, והמופלא שבו לב חמר השטן, שטן חמר הלב, חמר הלב שטן, וסוד שטן זרע לבן זנב ערל והנו לב נזרע גם לב מזריע שהוא הוא מזל רע והנהו גוף רע כי חמר הלב זרע לבן. ואם ידיעת זה כולו איך נדבר בשם כי אם השם? ועל דרך חידה או משל או רמז.
+
+> *Matter is created; the Name acts in every act; ספר הבהיר: "פעל, פועל, פעול".*
 
 <sub>L38774</sub> וכל נברא הוא החמר כי החמר הוא נברא ואפילו בגימטריא שוה. וסוד החמר ה"א ח"ת מ"ם ר"ש, והנו משמרה אחת, שמר חתם הא. והשם פועל עלת כל פועל וכל פעל וכל פעול ועל כן נאמר בספר הבהיר,
 
@@ -2501,11 +3042,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>L38783</sub> כלומר יש פעל ויש פועל ויש פעול וכולן פעולותיו יתע'. ויורה על זה שם בן י"ב המורה שהשם ראשית הכל ומעמיד ומקיים הכל ותכלית הכל, והכל מחכים לו ומקוים לטובו. וכל מי שיש לו צער צועק לו בשמו בטבע ובהרגל, כי הפונה צועק אי אה גם יה גם וה וה גם הוי אוי יא יוי וי וכיוצא בם הה הא וכן רבים. וחצי השם דאגה וחציו אהבה אחד אחד, וכולו חוזה אחד אחד והשני המחזה והשלישי החזיון. ובחבור אהי"ה עם אדנ"י יהיה אלהי"ם, ושני שמות וחצי הם אדנ"י. ואם כן ה' מהם עולים ב' מאלה, גם י" מהם עולים ד' מאלה, ואחד הוא מצפ"ץ ועולה ש' הרי שד"י ועד כאן ד"י. הנה כבר ראוי לך ולכל הדומים לך שיספיק מה שאמרתיו בכלל מענייני השמות המפורסמים.
 
+> *The hidden Names: "כוזו במוכסז כוזו" on the mezuzah is "יהוה אלהינו יהוה" moved one letter on. Who is called by his own name answers; by another's name, not.*
+
 <sub>L38807</sub> ואמנם עתה אשוב לדבר בשמות הנעלמים כמו שייעדתי לעשות וגם בהם אדבר בכלל בהכרח, שכבר אמרתי לך שהפרטים אין להם תכלית ואומר תחלה שזה השם שכותבים אותו במזוזות מחוץ לא היה צריך לכתבו שם אלא מפני רמזו הביאוהו והוא כוזר במוכסן כוזר הלוצא מך יהו"ה אלהינ"ר יהו"הי בא"ב ג"ד; ונקדים הקדמה לזה הביאור ולמה שיבוא אחריו והוא שכבר נודע לכל, שכל בעל שם שקוראים אותו בשמו והוא מבין לשון הקורא ומכיר שקורא אותו שראוי הוא לפי דין האנושות שיעננו ואין שום סבה מונעתו מענות לו.
 
 ומי שקוראין אותו בשם שאינו שלו הדין נותן שלא יענה לקורא ואע"פ שמבין השומע שהקורא מכון לקרוא אותו אלא שאינו קוראו לא בשמו ולא **בכינויו**. ואשר יקרא בשם למי שאינו מבין בקריאת שם אין שם מי שיענהו. וכבר נאמר בתורה שלפעמים השם היה קורא את משה ומשה עונה לשם, כעניין אומרו בסנה "ויקרא אליו אלהים מתוך הסנה ויאמר משה משה ויאמר הנני". ולפעמים משה קורא והשם עונה לו כעניין אומרו "משה ידבר והאלהים יעננו בקול" ופרשו בו בקולו של משה.
 
 ויתחייב מזה הנזכר בזו ההקדמה שכל מי שמזכיר את השם ומדבר כראוי לו לפי מה שיש מהדבור בשתופו ובצירופו בין השם והאדם שיענה לו לפי קריאתו, וזה יהיה מתוך התפעלות הנפש מהדבור בהתפעלות מהנגון.
+
+> *So prophets prepare by melody to receive the flow; prophecy rests only on joy, on the wise, strong and rich (Shabbat 92a): perfect in traits, master of his inclination, glad in his lot.*
 
 <sub>L38838</sub> ולפיכך המתנבאים מכינים עצמם על דרך הנגון לקבל שפע מן השכל הפועל ויבוא להם הדבור גם כן מנגן ומרנן ומפזז ומכרכר. שזהו טבע באדם לקבל מתוך שמחה כמו שאמרו לא מתוך עצבות ולא מתוך עצלות אלא מתוך שמחה. ונאמר אין הנבואה שורה אלא על חכם גבור ועשיר. והחכם הנה הוא השלם במדותיו, והגבור הוא הכובש את יצרו, והעשיר הוא השמח בחלקו. ומהות הנבואה ואמתתה הוא שפע שופע מהשם יתע' באמצעות השכל הפועל על הכח הדברי וממנו עובר לכח המדמה וממנו עובר לכח המתעורר וממנו לכח המעשי וממנו לכח המחשבי וממנו לכח המרגיש.
 
@@ -2516,6 +3061,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 ### מפתח השמות · ואלה השמות · L39185–L39240
 
 - **92.** "סוד שם בן כב ואחריו יבוא שם בן מב ואחריו שם בן עב": the Name of 22 opened first (a gap in the manuscript).
+
+> *דם and לחם; אלהינו as "yes" and "no"; אחד by אתב"ש is תסק, the scribe's inkwell; 13 attributes in the number of אחד.*
 
 <sub>L39185</sub> והנה ס"ם ב"ז כשתחלק ס' לשני חלקים שוים יהיו ל"ל ואז יהיה הסוד כול"ל הד"ם ושני השמות פנים ואחור לח"ם הרי דם כולל הלחם לחם כולל הדם, כי הדם סודו מדה אלוהית מ"ט ועניינן ליט שוב טיט דילה מדה: דליה לידה הילד גלןל החם כנגד כסוי הדם כי כן במוכסז כסוי הדם. והנה אלהינו סוד הין ולאו אלה אלהיך, ואלה השנים שיצאו ממנו הוסיפו עליו ג"ל והסוד אלה גלגל זה בני"ם וזה קה"ל חברם ויעלה זכר"י, חבר הנשארים שהם כ"ו כ"ו גם כ"ו עם כוז"ו ויעלו כולם אדנ"י אדנ"י, החלף מלת אחד באת בש והנה היא תס"ק.
 
@@ -2529,6 +3076,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ונאמר לו "ידיו רב לו ועזר מצריו תהיה". וכשתקחם בחשבון מעקב שהוא עולה א"ח כ"ז ס"ד יהיה הכל ק' חברם עם המרובעים ויעלו ק"ל. ועל זה נאמר "שמע יהוה קול יהודה". ומלת שמע רמז לשמעון אחיו שהוא שני וזה רביעי ונכלל בלחם יין עם בשר שהם פרפראות לפת. וסוד תפלין יין כפת פת כיין.
 
+> *Ten sefirot like ten thoughts; the four elements; the moon's 19-year cycle.*
+
 <sub>L39240</sub> ודע כי סוד עשר ספירות בלימה ס' בעגולה אחת בסימן בשר לחם יין הם. והסוד מחנה בלי שרים או שרים בלי מחנה, כן עשר ספירות בלי אדם שהן עשר מחשבות, לחם בשר ב' מח שמות והוא שר שלחם במות. והנה תלי במח של הראש והוא קושר כתרים לרבו על פי עשר סעודות. כל סוד עשר הוא סוד תפלין ובתחילתו הוא יצר רע, ציר מכיר, וחברו רוח ועפר, בו עפר ורוח, והנה טבעיהם הפכיים.
 
 ואמנם בם הכל כי זה טבעו חם ולח וזה טבעו קר ויבש. וכך צריך שתמשיך הדרך לנשארות וכשתמנה את ארבעתם תמצאם עולים שני יודים והם שת"י. ועוד חבר אש ומים שהם שצ"א וטבעיהם הפכיים גם כן ותמצאם בשמנ"ה בשבע"ה, והנה בם חקוק שם איו"ם. כך צריך שתמשיך אלה הסודות. ואמנם י"ט הוא סימן למחזור הלבנה אשר בו י"ב שנים פשוטות וז' מעוברות ועליהם נרמז סוד "ויבז עשו את הבכורה". וכן בהמן ויבז י"ב ו"ז.
@@ -2539,11 +3088,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **19.** The letters count 216 (ריו), "שמהם סוד התחלת ברכת כהנים".
 
+> *Entering the orchard (פרדס) of the Name of 72: עדן; ספר יצירה's "two stones build two houses" (4:12), 231 gates; the key for which the book is named "מפתח השמות".*
+
 <sub>L39314</sub> דע בני המעיין בשם הנכבד והנורא הזה, כי בשעה שאתה נכנס לפרדס הזה אשר סודו עד"ן כי הוא בן ע"ב יש עליך עדי"ם ושמם דם מולד אחד נוטה לדיו ואחד נוטה לדם, וזה דם חי וזה דם חי זה מיחד וזה מיחד. ואמנם הטעם המעט מטעה המטע בעבור היות הקשר בין זנב וזנב, כי הטבע לח. וסוד גן הוא אב"ן ועניינו אות, והשם הוא בן ע"ב אותיו"ת שהם בגימטריא אבנים על דרך מספר גכ"ף שהם תתכ"ג גם כן.
 
 וכך כתוב בספר יצירה שתי אבנים בונות שני בתים והם רל"א שערים שמהם כל יש והוא סוד ישרא"ל אבינו הנקרא שכ"ל הפוע"ל והוא ישראל סבא נבי"א, על דרך "אבני שהם ואבני מלואים לאפד ולחשן" אשר לשניהם נפש אחד ודעם, והעדים שמם פ"ר ד"ס כרס אב בטן. והנה ספ"ר הוא ש"ם ונשאר ד' רמז לשלשה ספרים שחבר שלמה, ד'ברי קהלת, מ'שלי שלמה, ש'יר השירים, רמז שם הקדש והוא סוד שם בן ד' אותיות שהוא יסוד היסודות ועמוד החכמות והכל תלוי עליו.
 
 ואם תחפוץ להכנס לפרדס בזה השם דע כי אני פותח לך בו שערי אורה וזהו המפתח שעליו קראתי שם זה החומש השני מפתח השמות אשר בו מפתחות השם בזה השם הנורא.
+
+> *The 72 is 216 letters, 72 words of three; Jerusalem "built from the Name of 216"; "בהר ה' יראה" (Gen 22:14), גבורה. The three verses have no ג. אני והוא: "if you think Him far you find Him, if you think yourself far, He found you" (Ps 145:18). Its letters equal three Names, as follows.*
 
 <sub>L39342</sub> ואמנם כבר נתגלתה הקבלה על היות זה השם רי"ו אותיות וכולל ע"ב תיבות של ג'ג' אותיות וכל תיבה ותיבה ממנו הוא שם והוא כולו בכללו שם אחד ונבנתה ירושלי"ם מש"ם רי"ו וסודו גבורה גם יראה "בהר יהוה יראה" (בראשית כב יד) שם גבריאל מלא יראה ונגזר משם גבורה ובלי י' יראה שלם, ועוד יראה עד האש והנו סוד שלם והוא ש"ם אהר"ן והוא שכ"ל מדב"ר וסודו דם בשר ודם הוא ירושלים של רומי (מלה מחוקה) של המחזור של רס"ו.
 
@@ -2551,7 +3104,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 וזה הסוד הגדול שבכל התורה כולה הלקוח מידיעת השם. ועוד סוד אני והוא אנו הנו ודע זה גם כן על דרך אנכי שסוד אינך והנך, כלומר כשיחשוב אדם למצאו רחוק, וכשיחשוב שרחק מצאנו. כי הוא קרוב לו ית' כמו שנא' "קרוב יהוה לכל קראיו לכל אשר יקראהו באמת" (תהלים קמה יח) זה השם הנכבד והנורא אשר מספר אותיותיו כמספר שלשת שמות על דרך זו
 
+> *CLUE, the place: the Name built up as a triangle, י יה יהו יהוה (= 72), three times: 216, "and from them the secret of the beginning of ברכת כהנים". The three Names of the blessing, each opened, are the 216 letters of the 72 (as in ספר החשק 3.36-3.42, חיי העולם הבא 1.165).*
+
 <sub>L39373</sub> י' י"ה יה"ו יהו"ה י' י"ה יה"ו יהו"ה י' י"ה יה"ו יהו"ה
+
+> *216 with אב"ג for its ו spells גבריאל. Verse-counts of Ex 14:19-21 and a reckoning of the end of exile (5050, the cycle of 266).*
 
 <sub>L39376</sub> הרי הכל רי"ו במספרם וזהו סוד היות מניין כל האותיות האלה רי"ו שמהם סוד התחלת **ברכת כהנים**. וזהו רמז ל' שים אב"ג במקום ו' של רי"ו חברם ויהיה הסוד אב"ג מחובר עם רי"ל צרפם ותמצאם יחד גבריא"ל, קח ראשו וסופו הנה ג"ל ובתוכו יג"ר. והנה נתגלה סוד גל עם סוד יג"ר שהדותא עם היות סוד יג"ר אביר. והנה שתי ידות שעה תש"כ והוא מספר שהדותא עם ד' של מלת ע"ד ונשאר ע' עם ג' של גל הרי ע"ג חלקים.
 
@@ -2559,11 +3116,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ומספר הכלל של האותיות אדנ"י אלהי"ם אדנ"י. ואמנם התיבות אשר הם נמצאים לפי הפשט בשלשת הפסוקים מספרם נ"ו ורמזם "עד אנה ינאצני העם הזה". וסודם הוא שרמז להם קץ אחד מקצי הגלות, שעניין מספר אנה, ה' אלפים וחמשים והמבין יבין. וכשתשתף שני המספרים יחד יעלה כללם מצורף סורו, והנה הו"ו שסימנו ה"א מורה שבמחזור רס"ו אחר חמשת אלפים יושלם עניין זה השם הכולל. והקבלה מעידה שזה השם הנכבד והנורא הוא לעד על דרכי הצירוף הנרמזים בספר הראשון שהוא מפתח החכמות.
 
+> *How the 72 is taken: the first verse straight, the second backward, the third straight: two scripts that run forward (Hebrew, Arabic) and one backward; all three nations will call on the Name, "שפה ברורה" (Zeph 3:9), through the redeemer, "ירום ונשא וגבה" (Isa 52:13).*
+
 <sub>L39406</sub> ולקיחתו ככה, אות לקוחה מן ראש הראשון ומסודרת בראש השם והיא ו' מן ויסע, ואות מסוף הפסוק השני והיא ה' מן הלילה האחרון, ואות מראש הפסוק השלישי שהיא ו' של ויט. ולפי לקיחתם בצירוף זה ימצא הפסוק הראשון כולו מסודר יוצא ישר בראש תיבות של השמות, והשני הוא מסודר לאחור ויוצא מתוכי תיבות של השמות, והשלישי כולו מסודר ישר יוצא מסופי תיבות של השמות. נמצא שהשנים יוצאים דרך ישר והאחד דרך הפוך, סימן לשנים שתי כתיבות ישרות לשתי אומות יהודית והגרית שהן עברית וערבית וסימן לשלישי כתיבת הנצרים שהיא למפרע והולכת למפרע ולא לפנים.
 
 ורמז לשלשתם עניין השביתה בשלשת ימי השבוע. ואין ספק שאלו השלש אומות נדונות בשם הזה מפני כבוד האבות כי עשו הוא אדום. ואע"פ שהאומות רבות לפי שמירת [שניותם] הנה השלש כוללות את כולן. והיה זה השם נלקח בצירוף זה להודיע ששלשתן עתידין לדעת את השם בשם בימי הגואל האחרון כמו שנאמר "כי אז אהפוך אל עמים שפה ברורה לקרוא כולם בשם יהוה ולעבדו שכם אחד" (צפניה ג ט). והסבה בידיעה זו היא רוב חכמת הגואל שנאמר עליו "הנה ישכיל עבדי ירום ונשא וגבה מאד" (ישעיה נב יג).
 
 ונאמר בקבלה ירום ממשה ונשא מאברהם וגבה ממלאכי השרת מאד מכל אדם. ולפי זו הדרך תודע אמתת כל התורה ויושכל למשכיל המקובל השלם עניין מעלתו בהיות כל נקודה ונקודה שבה חלק משם המפורש וכל פסו"ק שבם מדב"ר תמיד. ואם כן שלשה פסוקים הנזכרים הם שלש"ה מדברי"ם והמשכיל יבין. ומכאן ראיה ברורה שאין בתורה שום נקודה וכל שכן אות לבטלה ולא תוספת ולא גרעון כי התורה כולה אלוהית ובה הכל תלוי.
+
+> *Read the Torah so, all seventy tongues melted into Hebrew script. Exodus read as the birth of the anointed, Moses; the staff that becomes a serpent and a staff again.*
 
 <sub>L39442</sub> ועל כן ראוי לעיין בה על זה הדרך המצורף שזכרנו בשם וללקחה על צורת שבעים לשונות ולהתיכם כולם לכתיבה עברית ואל לשון יהודית כלשוננו וכמכתבנו שתתחיל מלכותם במקדם ותשלטנה על העליונים ועל התחתונים. ואחר שהדבר כן מה אומר בפירוש התורה לפי הפרטים ואפילו בכללים לא אוכל לדבר לפי זו הדרך ולפי שאר הדרכים הראשונים או לפי מה שהתחלתי בדרך הראשון של הספר הראשון לא אצטרך להאריך בם שכבר שמתים לסימן ולרמז למה שיתחייב לפי הנזכר בם משאר הספרים.
 
@@ -2577,9 +3138,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **85.** אני and והו, the first Names of the 72 (60 myriads of angels, 1000), "אני והו הושיעה נא": the Name sought in every place; the half of the Name.
 
+> *Some of what was revealed to him of the 72, "from the mouth of scribes, of books, and of the Power". Do not think the Torah is lessened by being all Names: only the Names are holy of holies.*
+
 <sub>L39784</sub> ואחר שתדע כן אי אפשר שלא אכתוב מקצת מה שנגלה לי מעניין שם בן ע"ב ממנו מפי סופרים וממנו מפי ספרים וממנו מפי הגבורה. והרוצה להשים לב מה שאכתוב ממנו ישים, כי אני מודיעו באמת אם לבו שלם באהבת השם וביראתו שיועיל לו מה שיראה בדברי בהבינו כוונתי בם, להביא רואי דרכי השם לפי סתרי התורה בדרך השמות אל השגת הנבואה. ואם יחשוב חושב שמעלת התורה הקדושה היא יתירה בהיותה על שאר דרכים זולתי היות כולה שמות והחושבים שכולה שמות מפחיתים מעלתה.
 
 ידע בלא ספק שהוא בדעה בתכלית הטעות במחשבתו זאת, והוא שהשמות הקדשים הם קדש קדשים ושאר הדבור זולתם נחלק לשני חלקים. כי יש ממנו משותף בין קדש לחול, ויש ממנו כולו חול. ואי אפשר היותו כולו קדש אלא בהיות כולו שמות הקדש. ומי שלא ייטבו דבורנו בעיניו מפני סבות יחשבם כאילו לא חוברו, שאני לא ארצה להניח כל חולה מאהבת השם שלא ארפאהו בעבור סבות נכריות. ועל כן שים לבך להבין השם.
+
+> *The angel of God that travels before the camp (Ex 14:19), in the bush, the pillars of fire and cloud; מלאך from מלאכה, its four letters four kinds of His governing.*
 
 <sub>L39810</sub> דע כי מלא"ך האלהי"ם הנזכר בשם שהוא הנוסע וההולך לפנים הוא הדבר השומר הדרך המושגחת להנהיגם בם. והוא אשר נראה למשה בתחלת מראותיו בלבת אש מתוך הסנה בהר האלהים ושמו מפורש עמוד האש המאיר הלילה ושני לו עמוד הענ"ן המאיר היום מצד השכינה, וסודו עמוד המס"ע ופעם יעמוד ופעם יסע. ויתגלה זה משני כתובים שנאמר "ויהוה הלך לפניהם יומם בעמוד ענן לנחותם הדרך ולילה בעמוד אש להאיר להם ללכת יומם ולילה" ונאמר עוד "לא ימיש עמוד הענן".
 
@@ -2593,11 +3158,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 וכשישגיח זה המלאך באיש מהאישים פרטי אשר שב כללי כמשה שהוא אחד במקום אלף שהם י' פעמים ק' כמספר ל"פ אשר התחייב ממלויים הד"ם הפו"ך אז יקרא מלאך יי'. כמו שנאמר "וירא אליו מלאך יהוה".
 
+> *"הנה אנכי שולח מלאך ... כי שמי בקרבו" (Ex 23:20-21): Metatron, "the scribe of the Name"; "אם אין פניך הולכים" (Ex 33:15).*
+
 <sub>L39863</sub> וכן במקומות הרבה יקרא מלאך לבד. כאומרו "הנה אנכי שלח מלאך לפניך לשמרך בדרך ולהביאך אל המקום אשר הכנתי", להיותך ראה שכינתי. ושם נגלה עניינו של זה המלאך באומרו יתע' השמר מפניו שהוא בעל פנים רבים, ושמע בקולו שהוא המדבר אתך, אל תמר בו פרשו בו אל תמיריני בו, כי לא ישא לפשעכם כך מדתו באחד מחלקי פניו לבלתי סלוח עון וכל שכן פשע שהוא מרד, אבל החטא הוא שגגה וזה אינו מעצמו אלא מפני היותו מקנא על כבוד שמי, כי שמי בקרבו רמז כי שמו מטטרון בגימטריא ובידו ספר וספור.
 
 והוא מיכא"ל רמז כי ילך מלאכ"י לפניך, וכך נמשך כל העניין. ואמנם זה המלאך המיוחד מכל מלאכי השם יתעלה והוא האמצעי בינו ובין עמו ישראל להשגיח ולהנהיג. הוא סופר של השם ויושב וכותב זכויותיהן של ישראל. כי שר ממונה עליהם והוא שרו של עולם. ומאמר משה לשם "אם אין פניך הלכים אל תעלנו מזה" אחר אמרו לו יתעלה "פני ילכו והנחתי לך". ואמ' ז"ל על פי אפילו פרונקא בעל פנים מתחלפים לפי המשפט של הגמול והענש.
 
 ולפיכך פחד משה מפניו אולי יפשע העם ולא ישא לפשעיהם. וידוע שאין מרד ולא פשע גדול ממרד המכיר את קונו ומורד בו, כמרד נמרוד בימי אברהם.
+
+> *Who enters this orchard of the Names and turns back denies more than any idolater (Elisha Acher); Akiva went in and came out in peace (Chagigah 14b). The offerings brought powers near; nothing brings them near as knowing the Names.*
 
 <sub>L39892</sub> והנכנס לפרדס הזה הנזכר בידיעת השמות וחוזר לאחור מדרכו לגמרי עד שיכפור וימרוד בעניינם, הוא העובד ע"ז יותר בחזקה מכל עובדיה זולת זה כאלישע אחר שעניינו ידוע לחכמי ישראל ז"ל. שנאמר עליו יצא לתרבות רעה כי הוא נכנס ויצא ור' עקיבה נכנס ויצא, אבל יצא לרעה אלישע, ויצא לשלום עקיבה. והם הפכים שנאמר "עשה שלום ובורא רע" (ישעיה מה ז) כעניין "יוצר אור ובורא חשך" ₪שם). וכמוהו כל הדומים לאלישע אחר.
 
@@ -2617,6 +3186,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 והנה השם המיוחד שמספרו כ"ו כשתחלקהו לשני חלקים שוים יצא כל חלק מהם אח"ד שלם עם היותו חצי השם. כי זה ח"ק השם וכשתחבר השנים אח"ד אח"ד יעלו שניה"ם כ"ל הש"ם והוא ש"ם אדנ"י. ודע שכל חלק מהם עם היותו חצ"י אח"ד והוא חצי השם שמספרו קכ"א הוא חלק שלם מפני הרכבת המציאות. ותבין זה משם אנ"י וה"ו אשר יובן מדרך אנ"א יהו"ה. כשתדע שכל נ' מספרו א"ב וא"ם ונשאר מהם הו"א הי"א ויורה זה על שני מורכבים ששניהם דבר אחד בעצמו. והסוד הו"א אב והוא אם ונמצא שהם אחד מצד אחד והם שנים מצד שני והם שלשה מצד שלישי והם ארבעה מצד רביעי.
 
+> *216 as a cube (6³), its parts; the 72 begins with אב"ג (6). A count of every letter in the three verses follows (a damaged line in the OCR).*
+
 <sub>L39963</sub> ואין זה צריך ביאור איך הוא כי ידוע הוא מצד המספר, עד שיעלה זה אל היותם חמשה מצד חמישי וששה מצד ששי והוא החשבון השוה בחלקיו שכל חלקיו שוים לעצמו. וזה כי חציו ג' ושלישיתו ב' וששיתו א' והנה ו' שהם אב"ג והוא ראש לשם בן ע"ב, אלא שהוא חצי השם הראשון לו ומעניין חצי רי"ו בתים תבין חציו הנשאר. ואמנם חבור שם י"ו עלה מהרכבת " על ן' וזה כי חציו הוא חצ"י, ושלישיתו ע"ב, ורביעיתו הוא נ"ד, ואין לו חמישית במספר השלם.
 
 וששיתו הוא חלק מן ל"ו והנה רי"ו לפי חשבון ו' מספר מעוקב בעל גוף שלם כולל ארך ורחב העומל- על דרךי · " פעמים: הי שהם ל"ר מהר מרובע. ג"כ לו פעמים ו' וזהו מעוקב שיעלה רי"ו. ואמנם שביעית שלם אין לו אך יש לו שמינית והוא כ"ז ותשיעיתו כ"ד ואין לו עשירית שלם. והנה חסרו מחלקיו יז"ה ורמזם "יזה גוים רבים" (ישעיה נב טו) והיו חלקיו חו"ט עם בג"ד ובלו א' והטועה בידיעתו חט"א ובג"ד.
@@ -2626,6 +3197,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 ### מפתח השמות · ואלה השמות · L40083–L40252
 
 - **110.** "שלום שלום לרחוק ולקרוב", divided into parts; "ועל כן נאמר שלום שמו של הקבה".
+
+> *The three verses have no ג; the threefold Name "squared and tripled" (312); a reckoning of the destruction.*
 
 <sub>L40083</sub> ראה שרשנו ביחסי האבות ותבין שתופינו עם האומות והבדלינו מהם. ודע שלא בא השם זה גימ"ל שסודו גלמ"י והוא גלם עשירי וכל לחם שהוא הגלם כלו חטה ורמזו ביו"ם טוב"ה הי"ה בטו"ב" (קהלת ז יד) שהוא טוב הטוב והוא מביט לסימניו בעצם היום הזה נכח פני י". והוא מגל"ה אזנ"ך לעמוד על אמתת החכמה והבינה עם ג' הויות הכוללים ו' אחדים ושלשתם כוללים שם אדני אחד אשר סודו ה"א .והשם המשלש מורכב מדרך שלשה עם ארבעה שסודם לב ראש השעה ראש לב השעה והוא סוד בראשית אשר הורה שהעלה בראש כלומר הנשימה בראש וסוד צירופו אשתבר"י והוא לשון יון שתי וערב שהוא בגימטריא מרבע ומשלש והוא ש"ר התועב"ה ובו תלויה ע"ת הבשור"ה מפני שכבר תע"ו ב"ה הכשפני"ם בצורת ד"ג.
 
@@ -2643,7 +3216,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 והפשתים קושר גם כן אך הוא יותר קרוב אל פנימיות הצמיחה. תבין זה מן החלק הקרוב אל הגוף ועליו בגדי הצמר, ועל כן הותר המלבוש בשעטנז בגדילים לבד בסמוך זה לזה "לא תלבש שעטנז צמר ופשתים יחדו גדילים תעשה" כי זה הפך הטבע. וסוד לא תלבש שעטנז, ללבש אש ע"ז שט"ן והוא כח הגבורה. והנוסף על פשתים הוא דמיון והדמיון הוא מלך השדים כשיושלם ושלמותו תלויה בעיון התורה על דרך השמות המדייניות שבם ימצא הכח האנושי משותף עם הכח האלוהי שתוף מופלג, והוא סבת השארות הנפש בטובה שבמעלותיה.
 
+> *"אני אעביר כל טובי" (Ex 33:19); marvel at the ways of the Name's combinations.*
+
 <sub>L40179</sub> ועל כן לא יקשה עליך כל זה הדרך וכל שכן בטוי המלות הנעלם מן העין ונגלה בלב. וזה כי סוד בטוי הוא שרמזו השם למשה באומרו לו אני אעביר כל טוב"י וכו'. וכן רמז לו במלת אנ"י על השם. וראה דרכי צירופיו וחלוקיו ותפלא מהם ותשבח ותודה לשם עליהם שבח שלם והודאה גמורה לפי כח שכל האדם השפל הזה.
+
+> *The 72 as the three verses set in three-letter groups, straight, reversed, straight (rows as the OCR read them).*
 
 <sub>L40193</sub> ויס עמל אכה אלה ימה חלם הלי להל כהז לאה זבר קאל ויט משה · אתי דוע להי מוי לפנ ימח נהי שרא לוי לכמ וחל ילה תאר איו כשח הונ ולכ יהו האת הימ ברו חקד אחר יהמ ויס עעמ ודה עננ נעה יהי ולא רשי הנח מינ ימע זהכ להל ילה ויש מאת מפנ יהמ ויע מדמ אחר יהמ בומ ירצ מהנ חמנ יבא ביו הימ לחר בהו יבק עוה מימ
 
@@ -2659,6 +3236,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>L40248</sub> במקום ש' והוא מספר י"ה פעמים י"ה והוא מסעיהם וכל מים עסה לידיעת השם.
 
+> *The first Name in breadth, the second in length; the cube of six faces, the holy dwelling; water hot, cold and lukewarm, the three kinds of Torah.*
+
 <sub>L40252</sub> ודע כי השם הראשון שהוא מתחיל וה"ו מסודר במערכתו לפי צורת רחב, וסוד השני מסודר לפי צורת ארך. והנה אי אפשר לצייר צורה הדומה במכתב אך ידענו שצורת הגוף השוה היא צור"ת הקובי"א שזכרנו שהוא גוף מעצם בעל שש פסוקים בשר"ש בש"ש כנפי"ם הכולל העצ"ם השש"י הנקרא משכ"ן קדו"ש בסוד ה"א אשר הוא בעל הפני"ם השל"ש. וסוד המי"ם המשלשי"ם חמים וקרים ופושרים מרים ומתוקים ובינונים זה באיכויותיהם וחלוקים רבים להם במקריהם, אך בעצמם מכבים האש שכנגדם.
 
 וזה מפני שהם קרים ולחים וכחם שם מוכח. והאש חם ויבש ובם נכללו טבעי חבריהם השנים עם היותם גם הפכים, אך נחקור כל זה על דרך ידיעת השם כי נשתנו הטבעים במים בשוב המרים מתוקים כסוד הלמוד בשלשת מיניו שהם תורה שבכתב, ותורה שבעל פה, ותורה כוללת יחד שהיא במציאותה דומה למה שבכתב ולמה שבעל פה. ועוד נשתנו בשוב הלחים יבשים בבקיעת ים סוף. והיודע טבע האנושות קל עליו להבין כל זה ולזולתו כבד, ולקצת העם נמנע.
@@ -2671,6 +3250,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **51.** "בכח כה תברכו", a hint at the time of the end.
 
+> *The crowns of the tefillin, the two shins. The tenth plague: Pharaoh's hardened heart, "לא אבה לשלחם"; "the day you see my face you shall die", like the tree of knowledge.*
+
 <sub>L40671</sub> וזה גם כן אצלי סימן גדול על היותכם אצלי בדמות כתרי התפלין שהם התאגין המפורשים שנאמר עליהם שהם הלכה למשה מסיני. והם השיני"ם ואני כנגד האבות והאמהות קבלתי סודם רק להם סוד נעלם עוד בכל עניין הטוטפות ואין צורך פה לדבר בו כי לא מפני הסתרת עניינו נעזבהו עתה אלא כדי שנשוב אל עניינינו הראשון. ומן הראוי הוא לדבר כאן בעניין המכה העשירית מפני היות בעניינה דרכים מופלאים. ונתחיל לומר, בסוף המכה התשיעית אמר הכתוב "ויחזק יהוה את לב פרעה ולא אבה לשלחם", ערף הלב והוא המחזק והמקשה את הלב לבלתי שמוע בקול יי' ולבלתי שלח את עמו לעבדו כאשר אהב.
 
 ועל כן לא אבה לשלחם, לא אהב לשלחם, לחשמל, לקר לחם שהוא קר בכח חם בכח כלומר שהוא כח ברק כח במח. והעיקר יודע עניינו מדרך אומרו אז ויאמר לו פרעה הנקרא אשמדי, והוא אשר ממנו דם היצור הדם שהוא א"ש מט"ה א"ט הש"ם אל"ף ט"ת וסודו טפת ההויה או אמור הוית הטפה שחותם עליה מות וחיים, ובידה כח השם לחבר נפש וגוף בכח שם יהו"ה צבאות שהם שרי השכל, ובידם כלי הקשת וסודם נפש הנפש ויודעים סוד לשון הקדש סל"ה ועליו ברית החמר במקום חותם תהו שהוא שר החותמות עליו שליט הא שסודו חמשה ואלף כלומר אלף החמש אשר לו המשפט.
@@ -2679,11 +3260,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 כעניין אומרו על פני כל הארץ ומשה קבל דברו ואמר "כן דברת לא אס"ף עוד ראות פניך" בסוד לא אסעו"ד עוד, ראות פניך ראות עיניך, את רעיונך, אות ספרך שבו חתום שמך והוא אות המחשבה שהוא דבר משבח התאוה, מתאוה הקרי אשר הוא מת ואשר ירצה שיהיה קיים ובלתי מקבל מקרים ופגעים ונגעים בארבעה רגעים תהיה התורה אצלו שעשועים ולא יתחבר עם פושעים ורשעים ולא עם חסידים ונדיבים ושועים. ואז יתכן עם התחבר אליו רוח הקדש שיבדל מכל מקרה עד עת פרידת נפשו מגופו. שימות הגוף החי המת בסופו ותנצל נפשו מן המות.
 
+> *The place. "עוד נגע אחד ... כשלחו כלה גרש יגרש": "כלה" read as a hint, "already finished in near power, in the power of כה תברכו: a hint to the time of the end". זה שמי וזה זכרי; midnight (כחצות) and the lamb roasted in fire.*
+
 <sub>L40720</sub> ואמנם פרעה מן הדין היה שינוגע בעשר נגעים ועל כן אמר השם למשה "עוד נגע אחד אביא על פרעה ועל מצרים אחרי כן ישלח אתכם מזה כשלחו כלה גרש יגרש אתכם מזה". מזה כשלחו הוא כחו שלו הוא שכתוב עליו ולחשך קרא לילה, כמו שנאמר יצאו בני ישראל מארץ מצרים אתכם. ישלח מזה למשיח זה, וסימן כלה כבר כלה בכח קרוב, בכח **כה תברכו** והוא רמז לזמן הקץ אשר שם הכל כלה אתכם יגרש מזה יגר שם זה, והוא רז המשיג אשר יגרש השמות זה מפני זה.
 
 כעניין זה שמי וזה זכרי שסודם זה יזכרו וזה ישכחו על פי השם המדבר עמנו שסודו כולל עניין שתי המדות השומרות המציאות ושמם מדת יום ומדת לילה או אמור "שדה ושדות". כמו שנרמז בקהלת (ג' ח) ורמזו דש דוש תהו ושניהם שד ושַד או אמור שד ושד שכך קבלנוהו על דרך להט החרב המתהפכת מפני אכילת עץ הדעת לארבעה חלקים כנגד ארבע רוחות העולם לפי כח הרגע שסודו ארבעה. כלומר מרע לטוב מטוב לרע מרע לרע ומטוב לטוב וירא אלהים את האור כי טוב ויבדל אלהים בין האור ובין החשך.
 
 על כן כתוב "ויאמר משה כה אמר יהוה כחצת הלילה אני יצא בתוך מצרים ומת כל בכור". וסוד כחצת הלילה, הצל כח התלי, כי החשך אינו כי אם צל והוא היות החשך גם כח שה כלומר כח טלה. ועל כן נאמר "כי אם צלי אש" שסודו צל איש ותמונתו ברקיע, ראשו על כרעיו ועל קירבו וכך נאכל ונתעכל. יהיה מובן בשמו גם כן שה עם טלה לשמט"ה ששני שמותיו היו ממונים על השמטה וכנגדו העט השלם ובו טעה שלמה בענין הנשים שנאמר בו "בהם דבק שלמה לאהבה" (מלכים א יא ב). שהיו נשותיו עובדות ע"ז לפניו והוא היה שותק וע"כ גנהו עליהן הכתוב.
+
+> *The lamb first of the twelve signs; Pharaoh's firstborn. Polemic against the faiths of Edom; the seal of the seventh day, half the Name, the power of the king Messiah. ספר יצירה: "He carved, hewed, weighed, exchanged, combined, and formed".*
 
 <sub>L40763</sub> וידוע שהוא בכור פרעה כי הוא רוכב העפר. וגם הוא לפי פעלו בגוף האדם רוכב הערף על פי עפר הכרוב היושב על כסאו. והנה טלה הוא ראשון לי"ב מזלות וממנו עד גדי עשרה מזלות. ועל זה נאמר "מן הכבשים ומן העזים תקחו". והיותו צלי אש מאדים שהוא כוכבו, והנותר גם כן נשרף באש ששם כחו, ועליו ראש הדלי וכח הגדי הוא העפר. הנה א"ש ועפ"ר פרעו"ש א'חד ולא ש"ר נקב"ה שכחו בזנב התולדה והוא נקש"ר ב"ה ומשם נולד ישו הנצרי.
 
@@ -2697,6 +3282,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **20.** Closing parashat Shemot: the Name of 72 words from three verses holds the whole secret of ברכת כהנים, which is also threefold: 60 letters, 15 words, "והכל כהן"; כה כה כה תברכו.
 
+> *Jacob blessed through the garments, the birthright through the red dish; "ליל שמרים" (Ex 12:42) as the time of the end; the fasts of Tevet and Tammuz.*
+
 <sub>L41222</sub> הנה כי בסבתם נתברך וקבל הברכה מפי אביו ובסבת האדום האדום קבל ולקח הבכורה מיד אחיו. ועניין המ"ט עמים שנותן בעת קץ מט לכל העמים בסוד הצחוק רמז לשם יצחק "צחוק עשה לי אלהים כל השומע יצחק לי". והוא מטה דרך העמים ממה שהיו בו במעלה אל שפלות. "ליל שמרים הוא ליהוה" עת קץ הוא ליי' להוציאם לעתיד מארץ מצרים מארץ בעלת שני מצרים ששמם תהו ובהו אשר הם טב"ת ותמו"ז בשנה שהם חדש ד' וחדשי-י.
 
 ובי"ז בז"ה צום. ובי' בז"ה צום ירמז לגבו"ל אם כל חי "הוא הלילה הזה ליהוה" רמז לסוד הלילה שהוא חוזר לאחור בשם ויסע שהוא סוף של ויבא הקרוב אל ויט, שהפסוקים ההם השלשה הם סבת הגאולה והכל תלוי בהתהפכות מם שתומה של מום שהוא סוף כל השם שצריך לפתחה בכח שם מפתח ולמצוא ראשו בסוד מ' פתח הנמצא במלת למרבה המשרה והפוכה למרבה המשרה. "קדש לי כל בכר פטר רחם בבני ישראל באדם ובבהמה לי הוא".
@@ -2705,11 +3292,17 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 מים ועפר יורדים ומעבר כל אחד מהם דם הנטף עד שובו עב ועכור ובאמצעות הזכים המזככים, הצופה החוזה בהם רואה מה שרואה אבל באמצעות העבור יתעוור הרואה כי הדל איננו נולד כי אם מאמצעות הגוף העב. והשמש באורו והארץ בצלה הם עניינים מעידים על זה עדות ברורה. וכבר מכתב השין עד נאמן בשש פאות כמו שפירשנוהו למעלה בששה ראשים ונקודה באמצע וכל ראש וראש מהם מביט פנים ואחור. רמז לאילן האמצעי שכולו מלא עינים, ובעלי העינים רואין אותו מכל הצדדים והוא רואה אותם ונעלם מזולתם וזה פתוחי חותם.
 
+> *The tefillin hint at the שם המפורש and the tree of knowledge (תפלין, in gematria); "על ידך", the weak hand; "ולזכרון בין עיניך", "וזה זכרי".*
+
 <sub>L41263</sub> וכבר נודע כי התפלין הם רמז לשם המפורש ולצורת האילן הנקרא בשם אילן הדעת שכן תפלי"ן בגימטריא. ומה נבאר בהם יותר מן הטעם המופלג שבהם הניתן בהם, והיה לך לאות ולא לאחרים לאות, על ידך רשע יד כהה, ולזכרון בין עיניך וזה זכרי, וכלל הכונה למען תהיה תורת יהוה בפיך אשר בם תדע שיש ב' פיך ב' שמרים. ועל כן נרמז פעמים שמרים שמרים בסוד ליל שמרים, יד במקום יד כי ביד חזקה לא ביד כהה, הוציאך יהוה ממצרים והוא מדת הדין הקשה.
 
 החקה הזאת החזקה למועדה נהפך מימים ימימה מאדר סודו עצם הגואל אדם קדמון. ואמנם ההפוך הנמצא בעניין זה יקרא בעל ד' הפכים בסוד מ' ימ' ימ' ימ' ימ' ה' הם ארבעה ימים היוצא מפרידת הנהר. ואם תמנה מספרם ותוסיף עליו י' אותיותיהם שהם ה' ה' תבין ההמרה בשם נהר שהוא מזר"ח ונה"ר מחזו"ר והוא סוד העבור. על כן כל פטר רחם פטר כל רחם הוא פטר חמור, תפדה בשה שהוא טלה והוא סוד השאלה כי ישאלך בנך מחר לאמר מה זאת חצי השם מלך המשיח. על כן אני זבח ליהוה כל פטר רחם הזכרים לזכרון והשאר הבן.
 
+> *The place. The section ends with the combinations of the Name of 72 words from three verses, "which holds the secret of all ברכת כהנים, threefold too: its letters 60, its words 15 (יה), and all together כהן" (60 + 15 = 75 = כהן). "כה כה כה תברכו ... אמור להם": 25 three times, 75; with its three verses, 78 (3 × 26). The table of the 72 follows.*
+
 <sub>L41290</sub> הנה כבר השלמנו מה שעלה בדעתנו להזכירו בזאת הפרשה ואע"פ שרחקנו בה מן הדרך של הפרשה הראשונה מפני סבות רבות, מספיק מה שאמרנו בה לפי כוונתי. ואמנם נחתום אותה במה שהוא עיקרה והוא בצירופי השם הנכבד בן ע"ב תיבות ובן ג' פסוקים שהוא כולל סוד כל **ברכת כהנים** שגם היא משולשת ומספר אותיותיה ס' ותיבותיה י"ה והכל כה"ן. והיא כ"ה כ"ה **כ"ה תברכו** את בני ישראל **אמור להם**, והנה ע"ה ועם ג' פסוקים שבה הנה ע"ח. וזאת היא אמתת שלש אמות שהן שלש הויות וסודם שלש מאות הרי ח"ש מ"ל פת"א מאמ"ת דברי אלה. [טבלה: צירופי השם בן ע"ב, שתים עשרה תיבות בשורה, כפי שקרא אותה ה-OCR; לבדוק מול הסריקה]
+
+> *The table of the 72 Names in combination, row by row as the OCR read it (some groups garbled, to check against the scan).*
 
 <sub>L41305</sub> אני ייז וול עדי והו עממ מבה ייל ומב מחי איע יבמ
 
@@ -2779,6 +3372,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **67.** Abulafia of himself: "שאני כהן מצד אשתי ואני לוי מצד אמי ואני ישראל מצד אבי"; Malki-tzedek was "כהן לאל עליון" before Aaron.
 
+> *Why these books are not plain commentaries: new insights came; he finishes them only at his students' request. The שכל הפועל teaches him as a child is taught, letter, word, verse: "יום ליום יביע אמר" (Ps 19:3).*
+
 <sub>L41868</sub> כבר יחשבו קצת הרואים שזה הספר השני והבאים אחריו אינם פירושי התורה, אבל הם חבורים שהתחדשו לגלות בהם קצת ספר תורה. ומפני שדילגתי בם מן הדרך הנזכרת בספר הראשון אל דרך אחרת מעולה ממנה ושמתי אותה כדמות ההקדמה לשאר אינו פלא שיחשוב רואם שכך הוא העניין. אבל אפשר שיאמר מפני מה לא דרכתי בהם בדרך הראשון, הנני אומר לו שהדין איתו במאמרו זה. אך גם אני הדין אתי בדילוגי מפני שנתחדשו אצלי העיונים מחודשים וראיתי לקצר במה שאמרתי להאריך, והוא כעניין אומ' מהדורא קמא ומהדורא בתרא.
 
 ואמנם הדר ביה רבא מההיא וכיוצא בם. כבר אמרתי בראשית זה החבור שאילולי סבות שנתחדשו לא הייתי בשום פנים מחבר זה הספר, וכך אני אומר עוד שאילולי שחליתם אתם פני בכתבכם שאשלים לכם שאר הספרים הארבעה ואע"פ שהתחלתים לא הייתי משתדל להשלימם. וזה לא מפני עצלה ולא מפני צורך האריכות ולא מפני מונע גופני שבכל עת שאני נכנס בדרך זו השפע גובר עלי ומגלה לי דרכי נפלאות תמים דעים שהם כבשנו של עולם.
@@ -2787,13 +3382,19 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 כי הדבור הבא ממנו הוא על דרך השגת השכל. והמקובל שכבר קבל סוד האורים המאירים את העניינים ואיך התומים מתמימים את הלב. והכתוב אומר "עד עמד הכהן לאורים ותמים" (נחמיה ז סה).
 
+> *The place: "I am a kohen through my wife, a levi through my mother, an Israelite through my father": all three ranks in one man, as the kohen holds them (שומר מצוה L4887). Malchizedek, "כהן לאל עליון" (Gen 14:18), was a kohen before Aaron. The letters light up like sun, moon, candles, crystal, gold; seeing them is the Oral Torah, which cannot be written.*
+
 <sub>L41906</sub> והסוד אצלי שאני כהן מצד אשתי ואני לוי מצד אמי ואני ישראל מצד אבי ז"ל. ואע"פ שיש בזה שינוי מהסדר הראשון לפי מחשבת השכל אין בו שינוי למי שיודע סוד "ומלכי צדק מלך שלם הוציא לחם ויין והוא כהן לאל עליון". כל שכן באומרו "ויתן לו מעשר מכל". שהכהונה הייתה לפני היולד אהרן ובניו בעניינים משתנים. וכן יעקב אומר "וכל אשר תתן לי עשר אעשרנו לך". ואחר שהדבר כן איך יש לי תחבולה להפרד מקבלת תלמודי ולימודי וללכת בדרך זולתה או להשתדל לכתוב מה שכוונתי לכתבו בה מה שכוונתי לכתבו בתחלה לפי פשטי התורה או לפי מה שידעתי בתחלה בנסתריה, לא אם אעשה זה בקצת מקומות אחר שכבר נתגלו בתורה פנים חדשות מופלאות בטעמיה ובטעמי המצות, אשר לא עלו על לבנו ולא חשבנו שאפשר לנו לעלות אל זו המעלה העליונה בה.
 
 עד שהיא מראה פניה מקושטות ומשתנות אל כל מיני הצורות שאפשר לציירם מהן על צורת האורים המאירים את העינים. עד שהאותיות מאירים כשמש לעתים וכירח לעתים וכנרות לעתים וכאבנים המאירות לעתים וכבדולח לעתים וכאבן שיש לעתים וכזהב לעתים. והוא זמן החשך שאין שם אור כלל עובר בצדיו, כי אם הפירוש, והפשט והמליצה כפשוטה. והרואה מכיר אלה ההבדלים בה ולא זולתו, ואע"פ שיכירו מהם מקצת חכמים ואשר יראה בה באספקלריא שאינה מאירה אחר שראה בה במראה כבר ניבא.
 
 אך מי שראה בה במראה כבר ניבא בשום צד באספקלריא מאירה הוא משה. ולגלות זו ההשגה אי אפשר בכתב כי היא תורה שבעל פה באמת, והיא ההוצאה מן הכח אל הפעל. ואם כן מה ראוי לכתוב, ואיך אמנע מלכתוב אחר שהתחלתי. ועל כן אל יפלא הרואה מענייני ומדלוגי בפסוקים ובעניינים מפסוק לפסוק ומעניין לעניין. וכבר קדמונו רבנן חכמי הקבלה האמיתיים המתנבאים על עניין זה באומרם ז"ל על עניינים רבים דרך תירוץ למקשים אין מוקדם ומאוחר. ומעתה כבר התנצלתי מכם ומן הדומים לכם בענייני החבור ושימו דעתכם לקבץ דברי ותשמעו פלאות בקצת מקומות.
 
+> *Beshalach: leaving Egypt, the journeys, Pharaoh's pursuit, little trust after many signs; "ה' ילחם לכם ואתם תחרשון".*
+
 <sub>L41948</sub> הכלל שכוללת אותו זו הפרשה המעולה הוא עניין איכות יציאת מצרים ואיכות הנהגת השם עמם בכל מה שהלכו בו במסעות דרך המדבר ים סוף מסכת ומאתם אשר בקצה המדבר שהוא הקצה הראשון, עד בואם אל רפידם שסודו פרידם אשר עמלק שולט עליו. וכוללת איכות רדיפת פרעה וחילו אחריהם עם כמות ידוע מכל עמו, וכוללת מיעוט הבטחון שבלבבות בני אדם על השם ואפילו אחר כמה נסיונות וכמה מופתים זרים מופלאים וכל שכן בלעדם. וכוללת עניין השם היות השם עם אוהביו תמיד לעזר ולהועיל ולהצילם מיד כל מי שיעמוד כנגדם עד שמקבל על עצמו כל מלחמתם והם נחים שלוים ושקטים, כמו שנאמר "יהוה ילחם לכם ואתם תחרשון". כי הוא ית'
+
+> *Both inclinations answer "holy, holy"; "מה תצעק אלי" read עת קץ; the journeys and ויסע ויבא ויט.*
 
 <sub>L41967</sub> צדי"ק כאומרו יהו"ה ילח"ם לכ"ם והוא יחדש לכם נשמו"ת אחרו"ת כאומרו ואת"ם תחרשו"ן. וכל זה בשביל שתקבלו עליכם התורה עד ששני היצרים של כל אחד ואחד מכם ידוהו ויענו לו שניהם יחד ויאמרו קדוש קדוש, כמספר כלל כל הפסוק אשר אותיותיו כמספר שם אהיה ועם תיבותיו עולה כמספר שם יהו"ה ובשניהם נתבשרו, והיה מן הדין שבשניהם ינצלו. וזהו סוד קדוש קדוש שאמרתי מה תצע"ק אלי ע"ת ק"ץ לפי הנסיעה מ"ה אל"י אלימה אלהים, מם הא מה. ויסעו מכאן יודע סוד המסעות עם ויסעו מסכת שהיא הנסיעה הראשונה ואחריהם סוד ויסע ויבא ויט שכבר אמרנו מקצת ענייניו.
 
@@ -2801,15 +3402,21 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **52.** The breastplate and the names on Aaron's heart: their secret is given only "לצנועים פרחי כהונה", mouth to mouth.
 
+> *The Tabernacle holds the form of all being; the lamp and the oil, "נר ה' נשמת אדם" (Prov 20:27); the priestly garments as powers clothed in Names. "ונשא אהרן את שמותם" (Ex 28:12): Aaron carries the names, and so "לא תשא את שם ה' לשוא".*
+
 <sub>L42458</sub> ומה שבא בפרשת ויקחו לי הוא כולו עניין המשכן שבו נודעה צורת המציאות כולו בכללו. ואם יודע עניינו כראוי הנה יודע כל היצור שבנמצאים ומה צורך לחכמת חוקרים או למחשבת חוזים במקום שאפשר להשיג כוונת השם וסתרי המציאות על פי התורה המאירה כל מחשך שבלבותיהם של בני אדם. ועדיין אני אומר יותר מזה שדברי הנביאים והכתובים ברוח הקדש, ודברי המשנה והתלמוד וההגדות הכל מפורש בתורה ליודעה ומכירה באמת וגם בה כל הלשונות כמו שכל זה בכ"ב אותיות כן הכל בתורה.
 
 ועניין המשכן הכולל הכל לעד נאמן (....) על דבר השם במקדש (..) כתיב "ונועדתי לך שם ודברתי אתך אשר אצוה אותך אל בני ישראל" (שמות כה כב). והשלחן (..) והמשכן והאהל והקרשים והפרכת והמנורה (.) והחצר ושאר הכלים ותקונם כל אלה הם מצד אחד כללים ומצד אחר פרטים, ומצד אחר כללי הכללים, ומצד אחר פרטי הפרטים. וצריך לדקדק עליהם מהם על דרך כללית ופרטית עד שיודע הכל. ומה שבא בפרשת ואתה תצוה הוא עניין המאורות וכחותם, להודיע סוד "נר יהוה נשמת אדם חופש כל חדרי בטן" (משלי כ כז) חופש כל חדרי בטנה של תורה.
 
 ובגדי כהונה לעניין הכחות המתלבשות עם המלבשות השבעות הרוחות בשמות. ועל כן נרמז בסוד "שתי אבני שהם ופתחת עליהם שמות בני ישראל: ששה משמתם על האבן האחת ואת שמות הששה הנותרים על האבן השנית כתולדתם" (שמות כח ט-י). היא התולדה הפנימית וחר"ש וחש"ב לעדים. והנה ושמת שמות "אבני זכרון לבני ישראל" מדת הגבורה. "ונשא אהרן את שמותם" חסד מכאן, וכן סוד "לא תשא את שם יהוה אלהיך לשוא" מן ונשא בחשן המשפט ומעשהו וארבעה טורי אבן ושמותם.
 
+> *The place. Twelve stones with twelve names on the breastplate "על לבו לזכרון"; the Urim and Tummim "on Aaron's heart": the powers of the prophetic heart, "revealed only to the modest young kohanim, mouth to mouth" (צנועים, Kiddushin 71a).*
+
 <sub>L42502</sub> על שמתם פתוחי חותם איש על שמו תהיין לשני עשר שבט" (שמות כח כא). והנמשך עם החשן יודיע מהות הכחות המקטרגים המונעות ההשגה בטבע. ועל כן יעמדו כנגדם בהפכם, והנה "אבני שהם ואבני מלואים לאפד ולחשן". והם י"ב אבנים והשמות נכתבים עליהם (...) באמת הרי א"ו א"ו ו"א (...) אחת עד י"ב שמות לי"ב אבנים (...) לאוי"ב ידע זה וישמר ממונע (...) כח שמות ב"י אשר על לבו של הכהן "לזכרון לפני יהוה תמיד".
 
 ונאמר "ונתת אל חשן המשפט את האורים ואת התמים והיו על לב אהרן בבאו לפני יהוה ונשא אהרן את משפט בני ישראל על לבו לפני יהוה תמיד" (שמות כח ל). והכתוב המעולה מורה נפלאות תמים דעות לאישים והנה מגלה סוד כחות הלב בעל הנבואה משפט רוחותי ואין מגלים סודם אלא ל**צנועים** פרחי כהונה פה אל פה והציץ מפתח "פתוחי חותם קדש ליהוה".
+
+> *The frontlet, "קדש ליהוה": קדש ל above, יהוה below (Shabbat 63b). The book ends; the last pages of the manuscript are damaged (the editor's note).*
 
 <sub>L42518</sub> קדש ל מלמעלה יהוה מלמטה הנה בעלי הצירופים מכירים סוד זה בתחלת מחשבה ואינו צריך ביאור, ושאר הבגדים יודעו מאלה. והקרבנות יתגלו בספר ויקרא מל ל אבי שהוא מפתח הקרבנות ויום הכפורים מכללם. ואשר בא בפרשת כי תשא לפי הפרטים הקשה שבה הוא ענין מעשה העגל, גם הוא נקרא ולא מתרגם. ואשר בא בפרשת ויקהל ואלה פקודי כבר נודע ממה שעבר בפרשת התרומה והכל כוונה אחת, אלא שנכתב ונכפל לעורר בו הלבבות אל סוד המצוה תחלה ואל סוד המעשה אחר כן.
 
@@ -2827,9 +3434,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **53.** Chayei Sarah, Abraham's oath: "וסודה כה תברכו בשלשת הספירות".
 
+> *אנכי = אני + כ, "I am the tenth": the flow passes from the first sefirah (thought) to the tenth (צדק), through חכמה, בינה, חסד, גבורה, to אמת, Jacob's trait; יה"ו squared = 441 = אמת.*
+
 <sub>L42815</sub> והעניין השני הוא כי סוד אנכ"י אנ"י כ' כלומר אנ"י יו"ד והוא כאילו אמר לנו אני עשירי. ואמנם קבלנו עוד שסוד נ"כ הוא מ"ל ויהיה הסוד שזה השפע הנשפע מהסופר נכלל ועובר מא' לי" כלומר מן הראשונה שבספירות אל העשירית לה. פי' מן המחשבה אל צדק ובהן תהיה מחשבת האדם צדקת כלומר כשתולד מהמחשבה חכמה, וממחשבת החכמה תולד בינה וממחשבת החכמה והבינה גדולה שהיא מדת החסד ויתגדל החושב בם ומכולן גבורה ויגבר כח החושב שהוא החושב שהוא הסופר הספירות ותולד מהן האמת.
 
 מיד התפארת מתגלה בחזקה ומביאה את האיש המשיגה להתפאר בה ולהתפאר בנבואה על פי האמת, אלא שהנבואה היא מדרגת השגה בעצמה ועל כן המשיג באמת דומה ליעקב אבינו שנאמר "תתן אמת ליעקב" (מיכה ז כ). ונמצאו י"ב מזלות מתנהגים תחתיו שכן כתוב "קרוב יהוה לכל קראיו לכל אשר יקראהו באמת" (תהלים קמה יח). ולפיכך נאמר ששמו של הקב"ה אמת שנאמר כי "אלהים אמת" (ירמיה י י). והוא יוצא מסוד יה"ו מרובעים תמ"א והוא הוא. ואם כן האמת עם ה"א הידיעה הוא שוה אל שם הקדש מלא שהוא יהו"ה.
+
+> *The place (53). The one who speaks to the prophets is the Name, the seal on all; man is the seal of all creatures, אדם on the throne. נצח and הוד; the right hand and leg, "ימינך ה'" (Ex 15:6); the ninth sefirah, יסוד, the covenant, the source of blessing: "וה' ברך את אברהם בכל" (Gen 24:1), Abraham's daughter named בכל (Bava Batra 16b); "שים נא ידך תחת ירכי".*
 
 <sub>L42840</sub> ואחר שהוא כן כבר תדע מי הוא המדבר לנביאים בשם והוא השם, לא לפי קריאת השם בשם כשאר הקרואים אלא בשם החותם החתום על הכל. ודומה לו האדם שהוא חותם כל הנבראים בעצמו והוא האדם והוא האמת. כי ד' שהוא ארבעה הוא ארבע מאות במדרגה שלישית, ועל זה סוד אד"ם שעל הכסא הוא סוד אמת שהוא חותם אמת ויציב ואמת ואמונה הבא אחר סוד תכלת הדומה לים וים דומה לרקיע ורקיע דומה לכסא הכבוד.
 
@@ -2843,6 +3454,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ומפני שהנבואה נחלקת אל מדרגות, רצה השם יתע' שבעל המדרגה העליונה שבם לפי דורו של הנביא יהיה אומה מתחת אומה במצותו לגרש אחת מפני אחרת ולפעמים יזדמן שהאומה האחת תכלול אומות רבות כשבעה עממים הנכללים תחת שם כנען. ועל כן שם כלל כל ארצם זכרתו התורה תמיד בשם ארץ כנען.
 
+> *The redeemer frees Israel from four kingdoms; the tenth sefirah, מלכות, governs through four living creatures; providence shared by watcher and watched, withdrawn only on the side of the body.*
+
 <sub>L42896</sub> ומזה תבין שהגואל יוציא את ישראל מתחת ידי ארבע מלכיות שהם אדום וישמעאל ויוון ובבל. ואמנם בבל כולל אומות רבות "כי שם בלל יהוה שפת כל הארץ". וההשגחה האלהית הארציית היא על ידי הספירה העשירית ושמה צדק והיא המלכות והיא הכל והיא המנהגת כל מן האדם על דמות ד' חיות שכנגדן ד' מלכיות וכנגדן ד' כוסות בזמן החירות. וזהו סוד מעשה מרכבה שמהן יתחייבו כל המרכבות. וארבע חיות הקדש הם אדם אריה שור נשר וארבע פנים לאחד וארבע כנפים לאחת מהן.
 
 והפנים והכנפים שמות משותפים כמו שבאר לנו מורה צדק ז"ל ונאמר על ארבעתם "ודמות פניהם פני אדם" (יחזקאל א י). ומזה תבין סוד ההשגחה וסוד המשגיח וסוד המושגח ותדע שההשגחה משותפת בין המשגיח והמושגח, והסתלקותה מבדלת ביניהן. וישוב בעד הסלקותה המושגח מושגח בכח, אם קרוב ואם רחוק, ויראה שכך יקרה למשגיח בעצמו. והוא כן בלא ספק בהיות שניהם גופים, אבל בהיות זה גוף וזה בלתי גוף לא יקרה העניין ההוא למשגיח שהוא כלי גוף מפני שאפשר להיות שם מניעה מצדו אבל המניעה היא מצד הגוף לבד.
@@ -2853,7 +3466,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **21.** Parashat Naso, at length: after סוטה (the kohen tests her by the שם המפורש) and נזיר the Torah set ברכת כהנים "בשם המיוחד"; one cannot bless without knowing the Name, nor know it without the ways of ספר יצירה; the blessing's letters and words (נביא יה), the 12-letter Name, its sum; "ושמו את שמי" is the explaining of the שם המפורש; blessing and curse are seals of the Name; the twelve princes' offerings after the blessing.
 
+> *Numbers: the order of the banners and of the princes as an order of combining letters.*
+
 <sub>L43401</sub> וסדר הדגלים עוד יהודה יששכר זבולון ראובן שמעון גד ולוי תוכם אפרים מנשה בנימין דן אשר נפתלי. וזה צרוף השמות הוא רמז לסדר צירוף האותיות ג"כ. וזה סדר הנשיאים השני יהודה יששכר זבולן ראובן שמעון גד אפרים מנשה בנימין דן אשר נפתלי. והנה סדר הקרבנות כסדר הדגלים בעצמו וסדר הנשיאים הראשון שהם הפקודים הראשונים אינו כסדר אחר מהם. והנה עוד דגל מחנה דן צפונה ונקרא מאסף לכל המחנות כי "לאחרונה יסעו לדגליהם". ועליו ג"כ אשר נפתלי, ודן הוא בן בלהה ואשר בן זלפה ונפתלי עוד בן בלהה ויהיו בני יעקב שנים עשר שהכל הם בניו וזה סוד גדול ומופלא ומכוסה.
+
+> *Descent by the fathers (form); the Levites' three families and their service; "ולא יבאו לראות כבלע את הקדש ומתו" (Num 4:20): how much more in nearness of the spirit.*
 
 <sub>L43421</sub> והנה עניין ייחוס התולדות לאבות בלבד יורה על זה על היות תולדות הנפעלים לפי מה שהם מיוחסים אל הצורות המעמידות החמרים. מפני שהם שורש ראשון למציאה ולפיכך זוכר כל בכור זכר ולא זכר הנקבות, והעד שעם היות ג"כ דינה בת יעקב לא נבדלה אל שבט מפני היות דינה כדין החומר להיותה נקבה וחותמה שקוע והיא בה נחתמת לא חותמת. ואחר זכרו עניין פקודי ישראל ופקודי בני לוי חזר לסדר עבודת הלויים וחלקם תחלה לג' חלקים, גרשון וקהת ומררי.
 
@@ -2861,7 +3478,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ראה כמה הבדלות הבדיל הבדל אחר הבדל עד שאמר אפילו על בני קהת "ולא יבאו לראות כבלע את הקדש ומתו". ופי" המתרגם 'כד מכסן ית מני קודשא ולא ימותון'.
 
+> *If bodily nearness to the holy kills the unready, how much more spiritual nearness.*
+
 <sub>L43448</sub> מפני שכתוב לפני זה "וכלה אהרן ובניו לכסות את הקדש ואת כל כלי הקדש בנסע המחנה ואחר כן יבאו בני קהת לשאת ולא יגעו אל הקדש ומתו". ואם להם כך איך לא יהיה כן לזר הקרב. וזאת ראיה נכונה על שמירת קרבת ההשגה ברוחניות והוא שאם בקרבת הגופים שנתקדשו יקרה זה כל שכן שיקרה יותר רע מזה בקרבת הרוחניות, כי כשיהיה בלתי שמירה רבה, "והמשכילים יזהירו כזוהר הרקיע ומצדיקי הרבים ככוכבים לעולם ועד" (דניאל יב ג).
+
+> *The place (21), Naso. Sending the impure from the camp; the suspected wife tested by the kohen "with the power of the שם המפורש" (the Name erased in the water): the soul that keeps faith with the intellect conceives from it and is blessed. The Nazirite. "And beside them, ברכת כהנים with the unique Name": "no blessing without knowing the Name, and no knowing it without the ways of ספר יצירה". "This blessing is combined from three" — the table that follows is the chart of the blessing, unreadable in the OCR (first on the list on the last page).*
 
 <sub>L43464</sub> פרשת נשא הנה עוד פקד אל הלויים איש איש על עבודתו ועל משאו, ומפני שהמחנה כולו קדוש וטהור צוה לשלוח ממנו "כל צרוע וכל זב וכל טמא לנפש". ונתן טעם לשילוחם באמרו "ולא יטמאו את מחניהם אשר אני שוכן בתוכם". והכונה בכל להורות על רוב אזהרה על התקדשות וטהרה. ועוד מפני צורך מזון הלויים צוה לתת האשם וחמישתו לכהן שגם הוא כן לוי וכן התרומות הקדושות. ומפני היות הצורה המיוחדת לחומר מיוחד ראויה לו לבדו ולא לזולתו הגיד השם דרך הבחינה, אם זנתה אשה עם איש "ונעלם מעיני אישה ונסתרה והיא נטמאה ועד אין בה והיא לא נתפשה".
 
@@ -2870,6 +3491,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 ואם תטה מן האמת ותשטה- ותמעול הדבר מתהפך בה. והרמז על זה אמרו "והעמיד את האשה לפני יהוה ועשה לה הכהן את כל התורה הזאת". ואחר השוטה הורה עוד על פרשיות חוקה בעניין הנזיר והפרשו מן היין ומכל ענייניו והודיענו קרבנו והורה דרכו ואיך ישתה הנזיר יין אחר עשותו מה שצוה עליו לעשותו ואמר "זאת תורת הנזיר" וגו'. וסמך לפרשיות **ברכת כהנים** בשם המיוחד וזכר ענין הברכה ומהותה ואמר "דבר אל אהרן ואל בניו לאמר **כה תברכו** את בני ישראל **אמור להם**".
 
 ואין צורך פה להשיב עניין צירוף האותיות בברכה שכבר הודעתיך שאי אפשר לברך לבלתי ידיעת השם ואי אפשר לדעתה כי אם אחר ידיעת דרכי ספר יצירה ונסתריו. וזאת הברכה היא מצרפת משלוש, [טבלה: ה-OCR אינו קריא; לתעתק מן הסריקה]
+
+> *Its counts: 60 letters (נ"י) and 3 verses, together נביא (63); 15 words (י"ה); with the Name of 12, היה הוה ויהיה. The sum of its letters is 2,718 (the editor's figure, which checks). "ושמו את שמי": את שמי = 751 = השמות; the verse = 2,136, 28 letters, 8 words. Blessing and curse are seals of the שם המפורש: Gerizim and Ebal, six tribes and six.*
 
 <sub>L43511</sub> הנה זאת הברכה היא בעלת נ"י אותיות ובעלת א"ב פסוקים וסימנם נבי"א ותיבות י"ה הרי נבי"א י"ה של הברכה שמצאו חזון מיי" והכל החכמה שהיא הברכה בעצמה עם ידיעת שם בן י"ב אותיות שכך מספר השם המיוחד משולש על דרך היה והוה ויהיה בשכמל"ו. וסכום חשבון ס' אותיות שבה עולה יחד אלפים א' ב' ושבע מאות ושנים עשר (מחשבון האותיות עולה 2718) סימן להם ב' שבתי סוד להם בית האוצר.
 
@@ -2889,6 +3512,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 **מפתח הספירות · בהעלחד**
 
+> *Behaalotecha: the seven lamps as the seven planets, the sun in the middle; the Tabernacle holds the world; the Torah shows us today what astronomy and physics showed the philosophers.*
+
 <sub>L43603</sub> פרשת בהעלתך צוה השם יתעלה להדליק ז' נרות המנורה, רמז לז' כוכבי לכת ג' נרות מפה כנגד שבתי וצדק ומאדים, וג' נרות מפה כנגד לבנה כוכב נוגה, ונר אחד בין כולם כנגד חמה שהוא תוך הכוכבים הששה הנזכרים. ואלו הז' כוכבים הם שערי העולם בראם השם מקשה כמנורה וכנגדם בשנה מתגלגלים ז' ימי בראשית וכנגדם בנפש פועלים שבעה שערים בראש ומתפעלים זה מזה לפי קבלת כל אחד מהם מחוץ ומחבריו.
 
 ודע כי המשכן מלא בעולם והכל מצוייר בו, ומערכת השולחן בו כמערכת המזלות בגלגלים, שש מערכות מלחם הפנים מפה ושש מפה. וכן כל דבר על כלל מערכת המחנה הנסיעה כולה "על פי יהוה יחנו ועל פי יהוה יסעו". והחנייה בעליונים היא על דרך הסתלקות השגחתם מהמושגח ונסיעתם היא התנועה אל החזרתה חלילה אל העניין. ושאר פרטי המשכן כבר בארוהו הרבה מהמפרשים אל מה נתדמה בו כל דבר ודבר עד שמי שהיה מעיין בתבנית המשכן ובתבנית כל כליו לא היה צריך חכמת שמים כי ממנו היה יודעה.
@@ -2896,6 +3521,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 והיום החוקרים שאינם משגיחים בדת אין להם דרך להשגה האלוהית כי אם אחר עיונם בחכמת שמים על חכמת הלמודים אשר אחריה חכמת הטבע ואחריה חכמת האלהות. כי מלאכת ההגיון אינם מכללם אך היא כלי להכנס באלה החכמות בדבור עם שמירת הטעות והשגיאה מפני הנגדיית הנמצאות במחשבות הדמיוניות ובנביאות בפה ובנכתבות בספרים. ואמנם אנחנו היום משכן מצוייר לפנינו ולא חכמת שמים ולא טבעית ולא אלוהית, והרחיקונו חכמינו ז"ל מחכמת ההגיון ודרכיה וקראוה חכמת יונית, ואמרו מנעו בניכם מן ההגיון והמפרש בניכם על עצמכם טעות הוא בידו מצד אחד.
 
 הנה אנחנו עם כל זה לולי מציאות התורה התמימה אבדנו כולנו אבדנו. ואמנם עם רחמי השם בה הנה התורה מורה לנו היום הכל מצוייר לפנינו עליונים ותחתונים וכולם ניכרים לנו על פיה כשנרצה להמשך בה אחר הכוונה האלהית הנבואית ונעמיק בה כראוי כמו שאו' 'הפוך בה והפך בה דכולא בה וכולה בך וכולך בה ובה תחזי ומינה לא תזוע' (אנות ה' כב'). וזה כי בעיונינו בנסתרות היא תעריך לנו אור נרותיה.
+
+> *The lamps are the Torah; "were it not for the Lord of hosts leaving us a remnant" (Isa 1:9); the menorah beaten from one piece: no body lives by itself; wick, oil and fire make the light.*
 
 <sub>L43649</sub> וזה כי הנרו"ת ה"ם התור"ה בעצמה כי היא מאירה לכל רוח משש קצוות ומד' פינות העולם והיא האמצעי"ת בין הכל בגימט'. ובעניין לולי הקבלה מה אנו מה חיינו, וע"כ נאמר ברוך המקדים רפואה למכה. וזהו מה שרמז אליו הנביא באמרו "לולי יהוה צבאות הותיר לנו שריד כמעט כסדום היינו ולעמרה דמינו" (ישעיה א ט). וסוד הותיר לנו שריד כדבר התורה והלשון ולפיכך צריך לעיין בהבנת התורה על דרך שיכיר אדם עצמו בה כמי שמעיין במראה לראות פניו ועצמו וזולתו בה, ומשם יעלה הרואה בה בעיון אל הכרת קונו ית'.
 
@@ -2911,6 +3538,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **54.** The red heifer: כה תברכו, "בכ"ג תברכו", the small Sanhedrin of 23.
 
+> *The red heifer and Edom: Esau "אדמוני", the red lentils; פרה spelled out (פ"ה ר"ש ה"א) gives ש"ם המפורש; "תמימה אשר אין בה מום ... על": מום + על = מעולם; Eleazar the kohen.*
+
 <sub>L44944</sub> וזהו הרמז עליו שעל פיו יתכן שיבין המעיין בו כראוי הסוד שנגלה לי בה ואין מונע של זה לא יסבול סתרים אחרים רבים. ואומר ברמזו זה שלי כי הפרה שהצריכנו השם להיות צבעה מיוחד בעורה וקראה אדומה, ובזה נגלה לנו סודה. מאמרו על עשו "ויצא הראשון אדמוני כלו כאדרת שער ויקראו שמו עשו". והנה יצח"ק ורבק"ה כשתחברם עם הלבנ"ה תמצא סודם בסוד מספר מחזור הירח בשאריתו והוא בי"ו תקצ"ה, וכללם תרי"ג מצות.
 
 ורמזם "עם לבן גרתי ואחר עד עתה". והוא הדבר שצוה יעקב לאמרו לעשו על פי המלאכים אשר שלח לו ארצה שעיר שדה אדום. ואמנם פרה אדמה תדענו מפדן ארם. ונאמר "והנה תומים בבטנה" ומן "האדום האדום הזה" עוד שנאמר "על כן קרא שמו אדום". הנה עשו הוא אדום, והנזיד נזיד עדשים. הנה שם פרה מגלהו שם המפרש, גם אמרו תמימה רמז לאיש תם ולתורה תמימה, שכן כתיב "ישב אהלים" ותרגומו משמש בית אולפנא.
@@ -2918,6 +3547,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 ואם כן הנה ש"ם המפור"ש, משמש"ו פר"ה פ"ה ר"ש ה"א, אשה פרה. האש רפה. "ושרף את הפרה לעיניו את עורה ואת בשרה ואת דמה על פרשה ישרף". והנה אם כן פרה היא אם העגל שהוא השור והוא פר בן בקר, וכן בקר רמז לבן רבקה. ואם כן הנה פרה אדומה רמז בה שתוף הדם עם האפ"ר. "תמימה אשר אין בה מום אשר לא עלה עליה על". חבר מו"ם עם ע"ל ותמצא מעול"ם, רמז לאמרו "מקו"ם טהור".
 
 והסוד מורה שלא קרה לה אחד משני המקרים הנזכרים מעול"ם, לא מו"ם ולא ע"ל. ורמז אלעזר הכהן, א"ש לבנ"ה, טב"ע וצור"ה אשר בו החפ"ץ הקדמו"ן והוא חמ"ר הקה"ל. ואמרו "ושחט אותה לפניו" כאמרו "ושרף את הפרה לעיניו". ואמרו "מדמה באצבעו והזה אל נכח פני אהל מועד מדמה שבע פעמים".
+
+> *The place (54): "אמר אברהם המחבר". דמה seven times; the heifer's power in 23, the small Sanhedrin: "a hint to כה תברכו, read בכ"ג תברכו" — in twenty-three, a court. Seventy sprinklings for the great Sanhedrin, the sprinkler the seventy-first who decides; three courts for three worlds; burning, ash, cedar, hyssop and scarlet.*
 
 <sub>L44979</sub> אמר אברהם המחבר על זה כי פנה עולם האדם דמה, ולפיכך אם תמנה דמ"ה ז' פעמים מיד תקח כל כח הפרה. כי כח הפרה תלוי בכ"ג שהוא מספר סנהדרין קטנה והוא רמז **כ"ה תברכו**, בכ"ג תברכו בסנהדרין קטנה, והוא רמז באמרו והז"ה. וסוד שב"ע פעמי"ם בסוד שבעי"ם פע"ם רמז לשבעים זקנים שהם סנהדרין גדולה, והמזה הוא המשלים לשבעים ואחד והוא המכריע. והשוחט הפרה והשורף אותה והאוסף את אפרה שלשתם רמזו לבית דין ראשון.
 
@@ -2927,7 +3558,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 וראה אמרו על הנוגע במת אם לא יתחטא "את משכן יהוה טמא ונכרתה הנפש ההיא מישראל". ונתן טעם באמרו "כי מי נדה לא זורק עליו טמא יהיה עוד טמאתו בו".
 
+> *Why Miriam's death follows the heifer: then "there was no water".*
+
 <sub>L45013</sub> ואמנם אמרו "וזאת התורה אדם כי ימות באהל". כבר ידעת מה שדרשו בו ומספיק כי הוא העיקר. והשאר נודע מעתה ממה שקדם למי שהבין כוונתי בו. אבל המביט יבין ממנו מיד למה נסמכה פרשת מיתת מרים אל שחיטת הפר"ה ומי הנדה מטהרים. וכשמתה מרים מיד נאמר "ולא היה מים לעדה".
+
+> *For want of water Moses and Aaron died too: speaking to the rock was a test of the two brothers, and the leaders were punished in the people's stead.*
 
 <sub>L45026</sub> ובסבת העדרם מתו משה ואהרן ג"כ. ואלה הם מי מריבה השניים והשם רצה לנסות שני האחים בהבדל הדבור למרה. ואע"פ שרמזנו קצת עניין זה בסוף ספר הקרבנות ושתפנוהו עם עניין אדם נשלים עניינו פה שזהו מקומו. ונאמר כי אמרו ית' למשה "קח את המטה והקהל את העדה אתה ואהרן אחיך ודברתם אל הסלע לעיניהם ונתן מימיו והוצאת להם מים מן הסלע" וכו'. זה כולו הוא ביאור כוונת השם והודאה שלא כעס השם על ישראל בפעם הזאת כמו שכעס עליהם על כיוצא בו פעמים אחרות, שהרי לא הענישם אבל העניש את המנהיגים במקום.
 
@@ -2940,6 +3575,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 ### מפתח התוכחות · ואתחנן · L46592–L46657
 
 - **94.** אבגיתץ read as הראש, האש, הר אש: the first word of the 42 as head and fire (as in שומר מצוה).
+
+> *Va'etchanan: the Ten Commandments again, a little changed; Moses as the middle, "אנכי עמד בין ה' וביניכם" (Deut 5:5), for they feared the fire; "the mountain is hard, iron cuts it" (Bava Batra 10a).*
 
 <sub>L46592</sub> וכבר דמו אותם לכחות יותר נעלמות מהם לפי נושאיהם או אמור שדמום לכחות נעלמות יותר ויותר. ואמנם יש אומרים שהפנימיות הם שדמום לחיצוניות כלומר דמו הנפשיות כדמות ודומיהן לגופניות ועוד דמו הפנימיות של הפנימיות כלומר השכליות הנשואות על הנפשיות אל הנפשיות גם אל הגופניות. ואין ספק שזה העניין עמוק מאד, ואמנם ממנו תתגלה כתיבת רוח הקדש וקבלוה לנפש. ועל היות עשרת הדברים נמנים פה בקצת שנוי מעשרת הדברים הראשונים ראוי לבאר פה מקצת דרך מדרכי הנבואה.
 
@@ -2957,6 +3594,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 וסוד המזב"ח חז"ן, וסוד הע"ם הדמיו"ן. והנה חלק הדם לשני כחות בשעת כריתת הברית. וכך אמר "הנה דם הברית אשר כרת יהוה עמכם על כל הדברים האלה".
 
+> *Moses went into the cloud; the way of numbers has no end even in one letter, but its use is prophecy.*
+
 <sub>L46657</sub> ואחר זה הורנו כי משה עלה אל ההר ויבא בתוך הענן, וקרא ההקר הר האלחים:. ודע כל סוד התור"ה: הרתהו וסוד: הר האלהי"ם האר"ץ וסוד הספרי"ם השמי"ם. ולפיכך היו הזבחים זבחים שלמים לי"א פרים חשמלים זכים לכו פרים לספרין. וכן הוא אומר "כמעשה לבנת הספיר וכעצם השמים לטהר". ואם יאמר אומר הנה אם נלך על דרך זו לא נגיע אל תכלית אפילו בפסוק אחד, אומר לו לא, ואפילו לאות אחת ואפילו אם האות אלף שהרי נחשבה תשר"ק שהם אלף.
 
 והנה יכנסו תחתיה כל המספרים שאפשר לסמנם באותיות. שהרי טצ"ץ לא הגיע אל אלף כי אחד חסר מהם, ואם תמנה אלף בשלש אותיות אי אפשר מבלתי כפל אותיות כגון תת"ר או שש"ת. והנה יתגלגלו המספרים. וכבר בארתי לך שזו הדרך אין תועלתה ניכרת עד היותה חזקה מאד ביד יודעה וממנה יעלה אל עליונה מזה. וכן זו אחר זו מזו יעלה על זו. ואמנם התועלת של הגעת התכלית בה היא השגת הנבואה.
@@ -2967,6 +3606,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **111.** Peace is the perfection of the attribute that brings the holy spirit and makes peace between us and our Father in heaven; the heart is a king at war.
 - **109.** The tefillin's ten passages (with the mezuzah's) are ten sefirot five against five, against the head and against the heart.
+
+> *"והיו הדברים האלה ... על לבבך": all hangs on the heart and on study; sitting, walking, lying, rising; tefillin, frontlets, mezuzah, so as to know the Name and turn the heart from evil.*
 
 <sub>L46892</sub> לפיכך הוצרך לחזור בייחוד ולשנות העניין ולתלות הדבר כלו על הלב. כאמרו "והיו הדברים האלה אשר אנכי מצוך היום על לבבך" והורה שהכל תלוי בלמוד. ולפיכך צוה עליו ואמר אחר צותו להיות הדברים על לבו עצמו שילמדם לבניו כאמרו ושננתם לבניך. ואע"פ שצוה ללמד לבניו לא פטר את עצמו מן הדבור בם שנאמר ודברת בם. ובעבור שענייני האדם בתענוגות גופו נשלמים בארבעה מינים זכרם ארבעתם. והם הישיבה וההליכה והשכיבה והקימה.
 
@@ -3000,11 +3641,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 והנה הפרשיות ד"ד ושבמזוזה א"א הרי הכל עשר חמש א"ד וחמש א"ד אלה כנגד הראש ואלה כנגד הלב. והם מזוזות הבית שהם שערי הבינה נפתחים לעתים ונסגרים לעתים ר"ל המח והלב. כי גדפ"י כולל יחד. וקשר עניין שאלת הבן עם ההזהרה על התורה ואמר שראוי לספר לבן דרך תשובה על שאלתו כל מה שקרה לישראל בכלל עם פרעה ועם כל עמו ולהודיעו האותות והמופתים. והכוונה בצאתנו ממצרים שהיא לתת לנו את הארץ.
 
+> *"To do them today, and not today to receive their reward" (Eruvin 22a); the last reward is the world to come.*
+
 <sub>L47041</sub> והכוונה ביציאה "ויצונו יהוה לעשות את כל החקים האלה ליראה את יהוה אלהינו לטוב לנו כל הימים לחיותנו כהיום הזה". וזה כלו נתינת טעם אחר טעם, זה מפני זה וזה בעבור זה. "וצדקה תהיה לנו כי נשמר לעשות את כל המצוה הזאת לפני יהוה אלהינו כאשר צונו". וזכר שבעה עממים והיותם מנוצחים מפנינו וצוה להשמיד מפני פחד, "כי יסיר את בנך מאחרי" וכו'. ואמר "כי עם קדוש אתה" וכו' "לא מרבכם מכל העמים חשק יהוה בכם" וכו' "כי מאהבת יהוה אתכם" וכו'.
 
 וכבר דברנו בזה מה שמפסיק בעניין בזה שבא בתורה כיוצא בו פעמים רבות. ואמר "וידעת כי יהוה אלהיך הוא האלהים האל הנאמן שמר הברית והחסד לאהביו" וכו'. "ומשלם לשנאיו אל פניו להאבידו" וכו'. "ושמרת את המצוה ואת החקים ואת המשפטים אשר אני מצוך היום לעשותם". ומתוך שכבר ידעת אמרם היום לעשותם ולא היום לקבל שכרם תוכל לדעת למה אמר וידעת וכו'. ותבין כי הגמול האחרון הוא חיי העולם הבא. ותדע מזה עניין אמרם לפי דעת אחת בזה חיי בני ומזוני לאו בזכותא תליא מלתא אלא במזלא תליא מלתא. וזהו עניין כל המציאות.
 
 **מפתח התוכחות · עקב**
+
+> *Ekev: the one aim of all the mitzvot is the prophetic grasp; whoever cannot, studies wisdom, then Mishnah, then Scripture; "who does not learn deserves death" (Avot 1:13).*
 
 <sub>L47067</sub> פרשת והיה עקב תשמעון החל לברך אותם בשכר הבנת המשפטים. תבין מזכרו הנה משפטים לבד, ובמקום אחר קורא הכל מצות וכן חקים. ופעם כוללם בשם מצוה אחת, פעם בשם תורה ופעם מזכירם כלם. ומאמרו עליהם לעתים שמירה לבד, לעתים עשיה לבד ולעתים שניהם יחד, מכל זה תבין כי זה נקשר בזה. ועל הכל יש כונה מיוחדת והיא כוללת כל הכוונות יחד, מפני שהיא תכלית התכליות למציאות האדם. והתכלית ההיא האחרונה היא ההשגה השכלית הנבואית, ר"ל ההשתדלות בה להשיגה כל ימי חיי האדם.
 
@@ -3020,6 +3665,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **22.** "מדת רחמים כוללת ברכת הכהנים שהיא ברכת עין".
 
+> *Ekev: "not for your righteousness" (Deut 9:5); reward and punishment may come for another's sake; "ועתה ישראל מה ה' אלהיך שאל מעמך" (10:12); circumcise the heart; love of the stranger as love of the intellect; "ובו תדבק ובשמו תשבע".*
+
 <sub>L47274</sub> ואנו רואים היום הנצרים עובדי ע"ז ואע"פ שאינם מכירים דבר בטיבה, ואם כן אין ראוי לומר שיש קושי בעניינים אלו. כי אם מצד חסרון השגת המתנת המדות האלוהיות. כי המכירן לא יתעה ולא יבקש לשפוט את שופטיו רק יעיין בתורה כראוי והיא תתרץ לו כל קושיותיו בעניינים כאלה כמו שפירקנו לו זו הקושיא. ועל כן אמר "וידעת כי לא בצדקתך" והעד "כי עם קשה ערף אתה זכר אל תשכח את אשר הקצפת את יהוה אלהיך במדבר" וכו".
 
 ולפיכך רצה משה להודיענו כי לא בצדקתם באה להם הארץ הטובה לנחלה כי אם מפני דבר אחר. וזו ראיה שיש שם גמול לא מצד היותו ראוי לבעליו המקבלו, אבל מצד זולתו, וכמשפט הגמול כן דין הענש. וזה סוד גדול שגילתהו התורה ועם הודאת בעל הריב אין צרך לעדים. ועל כן משה מזכיר להם ההכעסה שהכעיסו וההפסקות שהקציפו. ואיך השם מבקש להשמידם לולי תפלותיו ובקשותיו על דרך סתרי המדות. ומזכיר להם בכללם עניין העגל ועניין מתן תורה ושונה והולך ומספר דרך הגדה כל מה שקרה לו ולהם עם השם.
@@ -3027,6 +3674,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 ומה שהתחייבו אצלו לולי רחמיו יתב' שמו. ועל כן כולל ואומר בסוף אחר ספורו. "ועתה ישראל מה יהוה אלהיך שואל מעמך כי אם ליראה את יהוה אלהיך" וכו'. ומודיע להם חשק השם לאבות והבחירה בנו אחריהם מכל העמים. כי זה יחייבנו לעשות רצונו תמיד. ולמול את ערלת לבבינו "כי יהוה אלהינו הוא אלהי האלהים ואדני האדנים" וכולל כל הכחות והכל תחת רשותו. וקשר עם אהבת הגר רמז לאהבת השכל אמרו "את יהוה אלהיך תירא ואתו תעבד ובו תדבק ובשמו תשבע".
 
 ואמר "הוא תהלתך והוא אלהיך" וכו'. זהו מה שמזהיר עליו "ואהבת את יהוה אלהיך ושמרת משמרתו" וכו'. כולי האי והלואי ואולי, שנקיים מצותיו. הוא שאומר "ושמרתם את כל המצוה אשר אנכי מצוך" וכו' "למען תחזקו" "ולמען תאריכו ימים וכו'. ואמר עם שבח הארץ "ארץ אשר יהוה אלהיך דרש אתה תמיד עיני יהוה אלהיך בה מרשית השנה ועד אחרית שנה". תשרי הוא רשית כתיב וזה סוד גדול בהשגחת הארץ. מיום הבחירה בה ובאבות עד יום הגלות. ואמרו תמיד הוא רמז אל מדת י' תמי"ד עינ"י יי" צדקת יי" והכל יו"ד שסודו עשרי"ם. והובא לרמז כת"ר שהוא מספר י" דברות באותיותיהם.
+
+> *"והיה אם שמע": rain hangs on loving Him; tefillin, study, mezuzah; cleaving is the end of all.*
 
 <sub>L47316</sub> "והיה אם שמע תשמעון" וכו', עניין האהבה זכרנהו והפחדת חסרון המטר. כאמרו "לא כארץ מצרים היא" וכו' "והשקית ברגליך". וחייך תלויים ביד אהבת השם בעל המטר. ואם תכעיסהו בסבת ריבוי מזונך הוא ימעיטנו וירעיבך במיעוט המים. וזה מדה אותה ממעטת התורה שהיא חיי הנפש ושמה מים. והוא ימעיטך המים שהם סבת חיי הגוף כמזון. "השמרו לכם מע"ז פן יפתה לבבכם וכו' וחרה וכו' ועצר את השמים ולא יהיה מטר והאדמה לא תתן יבולה ואבדתם מהרה וכו' ושמרתם..
 
@@ -3036,15 +3685,21 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>L47348</sub> פרשת ראה אנכי
 
+> *The place (22). "ראה אנכי נתן לפניכם היום ברכה וקללה" (Deut 11:26): אנכי as the first word of the Commandments, "אנא נפשי כתבית יהבית" (Shabbat 105a), its parts counted. "The attribute of mercy holds ברכת הכהנים, which is a blessing of the eye", spoken in the holy tongue: who reads so knows what speaks in his heart.*
+
 <sub>L47351</sub> "ראה אנכי נתן לפניכם היום ברכה וקללה את הברכה אשר תשמעו אל מצות יהוה אלהיכם אשר אנכי מצוה אתכם היום". ראה אנכי זה כמו למלה הראשונה של עשרת הדברים והוא מה שרמזתי לך בה באמרו "אנכי עמד בין יהוה וביניכם". וכן אמרו "וזה לך האות כי אנכי שלחתיך" והוציאו זאת המלה בנוטריקון וגלו בה סוד מופלא ומכוסה. באמרם על ביאורה אנ"א נפש"י כתבי"ת יהבי"ת. וסופי תיבותיהן א"י ת"ת א"ת י"ת, ותוכי תיבותיהן נפ"ש תב"י הב"י, ועולים בגימ' האמצעיים תתנ"ט ונסתרם משפ"ט נפ"ש, ש"ר שט"ן, לשו"ן הקד"ש די"ן.
 
 וסוד דין לשון הקדש, וסוד דין נבואה שר"ש זנ"ב רא"ש משי"ח ש"ר שט"ן. ורמזו על הפוך זה הנרמז במלת אנכ"י יהיב"ה כתיב"ה נעימי"ם אמרי"ה. והנה כלל המספר הראשון עולה יחד תשנ"ב וסודו אנכ"י אל"ף דל"ת נו"ן יו"ד. מדת רחמים כוללת **ברכ"ת הכהני"ם** שהיא ברכת עין והיא ברכת סופם אומרת לכל אנכי בה תהילתי בלשון הקדש. אנכי נפשי כתובה בלשון הקדש כתובה בתורה וכהנה יבינו הנשארים. ויכיר המעיין בזה מי מדבר בלבו ואי זו היא רוח הקדש השוכנת בקרבו.
 
 ובכל הלשונות מודיעה לו מה טיבו ומה הוא הכח אשר בו. וסוד הכלל הנכלל כולל תור"ה עם מצו"ה שנתנו בשתי"ם על פי משבי"ת מלחמות הכולל ן' שמו"ת שהן ה"א. ברוך הוא וברוך שמו הנותן תורה וברכה לעמו ברוך כבוד יי" ממקומו. וראה והפלא מאמרו ראה ואחריו אנכי. ואמנם כשזכר הכלל אמר "אנכי נתן לפניכם היום"
 
+> *In general "I have given" blessing and curse, life and death; in particular "I command": the blessing is the listening itself. "היום" three times, like the manna.*
+
 <sub>L47382</sub> וכלל בו ברכה וקללה. ראה מה היא זו המתנה הנתונה לפנינו מפי השם ומפי משה. וכן כתיב עוד "ראה נתתי לפניך היום את החיים ואת המות ואת הטוב ואת הרע". כעניין אמרו עוד הברכה והקללה נתתי לפניך. ועוד שינה ואמר "החיים והמות נתתי לפניך". והנה על הכל אמר "נתתי לפניך" כשכלל אותם. אבל כשפרט אותם והבדיל ביניהם אמר הדבר בשם מצוה לא בשם מתנה. כאמרו בברכה "אשר אנכי מצוה אתכם היום" וכך אמר בקללה בעצמה "אשר אנכי מצוה אתכם היום".
 
 והנה בכלל רמז סוד היום פעם אחת בכלל, ובברכה בפרט רמז היום, וכן בקללה רמז היום. והנה שלש פעמים מלת היום נזכרת. ואם תבין סוד היום הנזכר במן גם כן שלש רגלים תבין גם זה. ואמרו "את הברכה אשר תשמעו אל מצות יהוה אלהיכם" הורה עליה שהברכה בעצמה היא השמיעה בעצמה.
+
+> *The curse is conditional, "if you do not listen"; Gerizim and Ebal (גרזים: three secrets), Abraham the Hebrew, the 22 letters, טטפת.*
 
 <sub>L47397</sub> ואמנם אמרו בקללה "והקללה אם לא תשמעו" זה תנאי ואינו כראשון אם תשמעו. ומן המחויב להוסיף ידיעה עוד בזה על מה שהודענו בעניינו במקום אחר. הוא שתלה הכל בהסרה מן הדרך הידועה אשר הזהיר ללכת בה תמיד. ושבהתחלפותה תבוא הקללה עם לכתם אחרי אלהים אחרים אשר אין להם ידיעה בם מה הם ומי הם. וצוה תמיד בידיעת השם מפני שאי אפשר לסור מאחריו עם הידיעה באמתיות. ורמז "ונתת את הברכה על הר גריזים" ג' רזים כתי' " שמות הקדש רמ"ז י"ג המחז"ר י"ב חמ"ר חרב"ן.
 
@@ -3055,6 +3710,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 ### מפתח התוכחות · כי תצא · L48472–L48651
 
 - **64.** The stranger, the orphan, the widow and the Levi: the Levi has no portion, "והוא חייב לשרתו ולברך בשמו", so the people provide for him.
+
+> *Ki Tetze: do not abhor the Edomite or the Egyptian; the camp kept holy; the escaped slave as a power fled to the intellect; the ל of "לנכרי תשיך", the dragon that looks backward.*
 
 <sub>L48472</sub> "לא תתעב אדומי כי אחיך הוא לא תתעב מצרי כי גר היית בארצו בנים אשר יולדו להם דור שלישי יבא להם בקהל יהוה". הפלא בזה שצוה שלא לתעב האח המבקש מידם אחיו ושלא לתעב מצרי. והוא אמר עליהם "כי אשר ראיתם את מצרים היום לא תוסיפו לראותם עוד עד עולם". וצוה לבלתי השיב את העם מצרימה אבל עם האמת הכל צדק ויושר כי צדיק וישר הוא והטעמים יוכיחו. כי אחיך הוא כי גר היית בארצו על כי נותן הדין הישר המצדיקך עמם שלא תתעב אחד מהם.
 
@@ -3072,6 +3729,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 והנה סוד רחים ורכב רוח כרבים ועל כן אמר שלא יחבלנה כי נפש הוא חב"ל בלב"ו. כי בנפש הוא לבו, לב בנפש כמלך במלחמה וסמיך ליה גנב נפש אשר היא הלילית. "ומת הגנב ההוא ובערת הרע מקרבך השמר בנגע הצרעת לשמר מאד ולעשות" וכו'. על פי הכהנים הלוים וזכירת מרים לגלוי ענש הצרעת ותדבר מרים וכו'. לעבט עבטו לטבע טבעו בחוץ תעמד וכו" רמז לשני הכחות חיצון ופנימי. "ביומו תתן שכרו" רמז לגמול העליון שאין הקב"ה מקפח שכר שום בריה. "לא יומתו אבות על בנים ובנים לא יומתו על אבות איש בחטאו יומתו".
 
+> *The place (64). Bar mitzvah at thirteen: the age of reckoning (חשבון), "יום אחד", 13 and 13, the whole Name. The stranger, the orphan, the widow "and the Levite, who has no portion, the Lord is his inheritance, and he must serve Him and bless in His Name": four powers of the soul.*
+
 <sub>L48562</sub> כבר ידעת מאמר חכמינו ז"ל לפי עניין זה הכתוב על דרך פשטו שקימוהו לפי מה שזכר בו יחזקאל בין צדיק לרשע ובין בעל תשובה לתוהא על הראשונות, אלא שהם דקדקו במלת איש ואמרו עד שיהיה איש כלומר בר מצוה שהוא בן י"ג שלמים ושיתחיל להיכנס יום א' בשנת י"ד. וסימן להם אם ל"א יגי"ד וישא עונו שכן נאמר בכלל הכתוב ההוא קרוב לסוף פרשת ויקרא "ונפש כי תחטא ושמעה קול אלה והוא עד או ראה או ידע אם לוא יגיד ונשא עונו".
 
 לוא כתיב מלא ראה איך זכר שמיעת קול ועדות וראיה וידיעה ואין זה כלו מסור כי אם לבעלי הדעת. רמז ונשא אנוש עד שיהיה אנוש שונא עונו. ובסוד כפרתו נאמר והתודה מפני שנודע כי (אונו) [עונו] ענשו. ולולי היות האדם משכיל בכח תחלת יצירתו, ואחר י"ג שנה נכנס בחשבו"ן כלומר בהשלימו בשני"ו חצי השם וגם כן בימיו בסוד יום אח"ד שזה י"ג וזה י"ג ויהיה כולם בש"ם יהו"ה, לא היה נותן הדין הישר שיקבל גמול ועמו בעצמו לפי מעשיו הנמשכים אז אחר דעתו ומה שקורה לחיצונים בנגלה הוא בעצמו קורה לפנימיים בנעלם.
@@ -3084,9 +3743,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ועל כן הם צריכים אל חיזוק וכמוהם בעצמם הפנימיים, אבל מה שלפני לפנים הוא קל וחמר שהם צריכים אל חיזוק יותר אמיץ מכלם. והוא הכח השכלי הדומה לטפה וצריך לשמירה ולחיזוק ולגדול עד שישוב מה שהוא בה עפו"ש חידוש עניין חזק וחיזוק האבר וצרכו אל קשיו אינו צריך לביאור והיותו גר בארץ נכריה וצרכו אל מדת רח"מ י"ם הוא מבואר גם כן. ומאלה יהיו נכרים הפנימיים כי כן הכח השכלי כזר ונכרי וגר בבואו בעולם הנפש והוא שפע אשר נשפע מן העליון שבעליונים עד שקבלו התחתון מן התחתונים והדמיונות באלו העניינים קשים ומשונים. והד' לו"י וסודו שהוא כח ח"י נעלם בד"ם ומשמש בו את השם ית'.
 
+> *The forgotten sheaf, the olive and grape gleanings: "למען יברכך" (Deut 24:19): the mitzvah is the cause of the blessing; remember the slavery in Egypt.*
+
 <sub>L48631</sub> וכבר פרשתי בהם יותר מדאי למשכילים היודעים את עצמם ומכירים את קונם ואינם מתרצים בזה העולם ההבלי סופם מודיעם ומעידם על מהותם ושהוא כלו דמיונות מבית ומחוץ. ושכחת עמר הקציר בשדה ופאת הזית ועוללות הכרם על שלשתם נאמר בכל אחד ואחד מהם לגר ליתום ולאלמנה יהיה. ונתינת הטעם בעמר "למען **יברכך** יהוה אלהיך בכל מעשה ידיך", ובה גלה לנך כי עשיר המצוה היא סבת הברכה על כל פנים. ושתי המצות כלל אחריהן "וזכרת כי עבד היית בארץ מצרים" ונתן טעם בם ואמר "על כן אנכי מצוה לעשות את הדבר הזה".
 
 וזכירת יציאת מצרים מעבדות לחירות סבה לאמונת השגחת השם בנו מכל העמים. ועל כן חתם בה בזה המקום באמרו וזכרת כי עבד היית. ועתה תיבשר שבע מלכיות על אנכי מצוך לעשות את הדבר הזה. אנכי רמז לאמרו "אנכי יהוה אלהיך אשר הוצאתיך מארץ מצרים מבית עבדים". ששם רמז עניין העבדות לעשות רמז לחתימת מעשה בראשית.
+
+> *The two inclinations crowned with the holy Name, at war; "לא תחסום שור בדישו"; the levirate marriage.*
 
 <sub>L48651</sub> "אשר ברא אלהים לעשות" והוא רמז "לעשות את כל דברי התורה הזאת". ורמז אמרו הדבר ברמז אמרו "כי קרוב אליך הדבר מאד". ועל כן אמר שם בפיך ובלבבך לעשותו. ועניין משפט הצדיק והרשע בדינם והכות הרשע את הצדיק בשביל הדין והיותו מוכה ונלקה ארבעים חסר אחת. כל זה ידוע שהוא רמז לשני היצרים יצר הטוב ויצר הרע ששניהם הושם להם שם הקדש כתר על ראשם ועליו יש ביניהם מלחמה חזקה. "לא תחסום שור בדישו" רמז בדישו יצר טוב ונקרא שור מפני שהוא הראש הראשון לקרבן. "מן הבקר ומן הצאן תקריבו את קרבנכם אם עלה קרבנו מן הבקר זכר תמים יקריבנו". וסוד היבמה והיבום הנרמז בעניין יהודה ותמר כלתו באמרו לאונן הבא תחת בנו הבכור "בא אל אשת אחיך ויבם אותה והקם זרע לאחיך".
 
@@ -3098,7 +3761,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **105.** When Israel seek to know His great Name "מיד נעשה השמאל ימין": the drop written in judgment and כף חובה is erased and written again in mercy and כף זכות.
 
+> *Saturn, the highest planet, guards the land of Israel; "גבה מעל גבה שומר" (Eccl 5:7, the verse of שומר מצוה L4621).*
+
 <sub>1.89</sub> וידוע כי כח שבתי כנגדו בכוכבים שהוא גבוה מחבריו. והנה הגבוה ראוי לגבוה וישראל אומה גבוהה מכל האומות. "כי גבה מעל גבה שמר וגבהים עליהם" (קהלת ה' ז'). והגבוה הוא עפר ארץ ישראל ועליו גבוה ששומרו הוא שבתי וישראל הם גבוהים עליהם על שניהם וזה מבואר:
+
+> *Two living souls, of water and of earth; letters are natural, languages agreed, our letters and tongue divine works. שקוצית, the end of the 42, and its head אבגיתץ = בתולה ודגים, Virgo and Pisces; יה squared (225) and וה squared (121), "ה' איש מלחמה ה' שמו" (as in שומר מצוה L5480).*
 
 <sub>1.90</sub> ודע כי כשתחבר נפ"ש חי"ה מימיית עם נפ"ש חי"ה ארציית תמצא ביניהן תכלי"ת ההבד"ל. אך לשתיהן רשו"ת באות תאומים כלומר שהם אותיות בטבע כלומר אותיות טבעיות בעולם ובשנה ובנפש. אבל הלשונות הן הסכמיות, וצורות אותיותינו וחבור לשונינו לבדם פעולות אלוקיות. ושתי הנפשות סודם שבת"י צד"ק רמז שק"ו צי"ת שהוא שם בן מ"ב שראש אב"ג ית"ץ (גימ') בתולה ודגים וסודו 'בתול"ה ודגי"ם'. כי ראשו חובר בשני מזלות וסופו חובר בשני כוכבים ועושין הרקי"ע א"ש ורו"ח והמזלות עושין 'די"ו מימי"י ועפר"י'.
 
@@ -3108,9 +3775,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>1.91</sub> ודע כי סוד 'נחלת גוים' 'גבריא"ל א"ש' ומראהו 'מראה א"ש' 'וישרא"ל' 'נחתמו בכוחו', באמרו "מימינו אש דת למו" (דברים לג' ב') והוא חמ"ר פרט"י, ולפיכך על יד"ו 'תמח"ה טפה'. כי כשישראל עושין רצונו של מקום, והוא שישתדלו לדעת שמו הגדול, מיד נעשה השמאל ימין. והטפה שנכתבו ממנה הבריות במדת הדין קשה ובכף חובה נמחקת ונכתבת במקומה הפכה וחלופה והיא טפה חתומה במדת רחמים חזקה ובכף זכות חקוקה:
 
+> *Many great sages rose against him; he blames none: even one who knows kabbalah doubts it until his intellect has come into act in it.*
+
 <sub>1.92</sub> וממה שכתבתי בגלגולי עניינים רבים מדולגים ומקופצים מזה אל זה ורמוזים תבין כונתי בזו ההקדמה. ועתה אשוב אל ענייני ואומר שכבר קמו עלי אנשים רבים שהם חכמים גדולים מחכמי ישראל במקומות הרבה. ויש מהם שהיו בקיאים בראשי פרקים מדרכי הקבלה. ויש מהם שלא שמעו ממנה דבר לעולם. ויש מהם ששמעוה וגינוה, יש מי שגינה אותה מרוב מעלתה ומעוט שכלו ויש מי שגלה עדות אמונתו בה, וגנה אותה מפני שלא האמין בה וחשב שאינה אמת בשום פעם.
 
 ואני איני מגנה אחד מאלו כולם שאינו פלא שיכחישוה אותם שלא ידעוה ולא שמעוה כלל. כי אפילו היודעה והמכירה מסתפק בה מאד אם היא אמת אם לא. וזה יקרה בהכרח טבעה למי שלא הוציא שכלו מן הכח אל הפועל בה. אבל מי שיצא שכלו בה מן הכח אל הפועל הנבואי, אי אפשר לו להכחיש דבר ממנה בשום פעם בעולם לעולם לא בעת הפועל הנבואה ולא בעת מן העתים. כמו שאי אפשר לו להכחיש היותו אדם ומזרע זכר ונקבה אעפ"י שזה מורגש לו וזה מקובל ששב מושכל אצלו. מפני שרואה זה הענין טבעי נמשך שהאדם הזה הפרטי נברא מזכר ונקבה:
+
+> *Accused of believing with Aristotle in an eternal world: far from it. The work is rolling the whole Torah as His Names, letter by letter, until the holy Name sealed in his blood stirs.*
 
 <sub>1.93</sub> וכבר הקשו עלי רבים בעניין חדוש העולם וחשבו עלי שאמונתי באמונת אריסטו בקדמות וחלילה, חלילה לי מזה ומכיוצא בו. כי הוא לא השיג דבר באמיתת התורה ומהקבלה הנבואית. ועל כן שגג באמונתו וטעה במה שחשב טעות גדולה, עד שהביאו עיונו החלוש להאמין אמונת שוא בענין העולם. ואיך לא יכחישנה היודעה וכל שכן זולתו אחר שהוא רואה שצריך לגלגל בה כל התורה כולה, שהיא שמותיו של הקב"ה. וצריך לחדש בה כל אות ואות ובכל תיבה ותיבה נפלאות מחודשת מעת לעת.
 
@@ -3124,9 +3795,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **104.** The judge on two thrones, mercy and judgment, "כף זכות וכף חובה"; five motions right, five left, ten sefirot, ten fingers five against five, "אשר על כן שם ה מתחיל מן י".
 
+> *Two verses and the sages' readings: the secret of the tongues, and the Torah as a drug of life to those who know it, "ואתם הדבקים בה'" (Deut 4:4).*
+
 <sub>1.96</sub> וביאור שני הכתובים האלה הוא ביאור מופלג עם התולדות המתחייבות ממה שדרשו בהן הנזכרים ז"ל. ואין כונתי להביא דרשות והגדות בענין זה ואע"פ שכבר יגלה לכל משכיל שהם משכני סתרי התורה ואהלי סודות הנבואה וכשידעם המקובל מעניניהם אז יכיר מעלת אומריהם ומדרגת מחבריהם. ואמנם רמזתים אני פה כדי להעיר על שני עניניהם האחד על סוד הלשונות והשני על היות פירושי התורה סם חיים ליודעיו כראוי כמו שנאמר על זה "ואתם הדבקים ביי אלקיכם חיים כולכם היום" (דברים ד' ד').
 
 והדבקות בשם משותף עם הקיום הנצחי כמו שנאמר "ובו תדבק ובשמו תשבע" (שם י' כ'). והוא הקיום מצד שמו המפורש ית' וככה בא בדברי משה רבינו ע"ה "וזאת התורה אשר שם משה" וגו' (שם ד' מד'), שפירשו בו זכה סם חיים לא זכה סם המוות. וכן הנביא אומר "כי ישרים דרכי יי וצדיקים ילכו בם ופשעים יכשלו בם" (הושע יד' י'):
+
+> *Like the sun that blackens the washer's face and whitens the cloth, the Torah kills and gives life by the receiver; "מות וחיים ביד הלשון" (Prov 18:21).*
 
 <sub>1.97</sub> ואם כן הנה התורה גם כן קראוה סם המוות למי שלא זכה בה. והמשל עליה כי השמש בחמו המגיע באמצעות האש היסודית והאויר מחמם ופועל פעולות מתחלפות בגופים מתחלפים ואע"פ שהוא אינו לא חם ולא קר ולא פושר. כי אינו מורכב ממזגים אלו ולא מזולתם ואם כן הכל לפי המקבלים שהרי הוא משחיר פני הכובס ומלבין פני הבגד. וכן מתיך הדונג ומקשה הביצה או הדומה לה. וכן התורה ממיתה ומחיה לפי המקבלים וכן כתיב "מות וחיים ביד הלשון ואהביה יאכל פריה" (משלי יח כא').
 
@@ -3154,9 +3829,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>1.101</sub> ונודע לנו שסוד סיני הוא כפול והוא ק"ל, ויוצא משני שמות הקדש אדנ"י אדנ"י. ויוצא משמות חמשה מיוחדים שכל אחד סודו כב"ד, ואחד חמש שבקל, וחמשת תנועותיו מורות על חמש הויות ראשונות דרך הימין וחמש דרך השמאל, הרי עשר ספירות בלימה. מספר עשר אצבעות חמש כנגד חמש, אשר על כן שם ה' מתחיל מן י' בכלל. וכל הו"ה סודו ה', והו"ו לקשור ו"ה שנית לחלוק ההויות בין שני ההין ה' כנגד ה'. והן הפועלות על דמות שעל פועל אצבעות שתי ידים. ידוע כי מדת הידים מורה על מהות מדת הדין וי' אצבעות הרגלים מורות על מדת רחמים. והידים בעלי הפעולות והרגלים בעלי התנועות והלשון בעלת תולדות התלמידים והמילה בעלת תולדת הבנים הרי כ"ב והנה ד' סבות לכל פעל:
 
+> *אדני is sealed on sun and moon in their conjunction; two kings cannot use one crown (Chullin 60b).*
+
 <sub>1.102</sub> ולולי חכמת הקבלה איך היה זה כולו נודע באמתתו. ודע כי שם אדנ"י הוא חתום על כח השמש והירח בעת התחברם מן תקל"ב אל תקל"ב על דרך חבור י"ט שנה עם כ"ח שנה. שאמר הנביא עליהם "כ"י ט"ח מראות עיניהם מהשכיל לבתם" (ישעיה מד' יח'), והם חותם העולם בסוד "וירא אלקים כי טוב". שנתן כחו של זה בזה וכחו של זה בזה וצרפן זה עם זה וקשר זה את זה.
 
 בזה נקשר גם כן כתר מיוחד על ראש כל אחד ואחד מהם, והוא סגולה לו מצד כתרו שנבדל בו מחבירו. וזו הסגולה היא האמיתית אצלו ולכל אחד מהם הבדיל מיחד מן המיחד. והוא שבו מתעצם זולת מה שמתעצם בו חבירו. ואין השמש מין ולא איש ממין ולא הירח גם כן ואע"פ כן יחידים הם ולהם התעצמות מיוחדת משאר התעצמויות של הכוכבים הנבוכים וכל שכן מן הקיימים. ורבותינו קראום שני מלכים כאמרם על ענין מלשינות הלבנה שהלשינה על החמה אין שני מלכים יכולים להשתמש בכתר אחד:
+
+> *Nisan and Tishrei, the lamb and the scales: the Name split in two, יה squared 225 and וה squared 121.*
 
 <sub>1.103</sub> וזהו מכלל סוד העיבור שרמזוהו רז"ל על פי ר' אליעזר ור' יהושע בתקופות שהתחלתן מניסן, ובמולדות שהתחלתן מתשרי. וזאת ההתחלה מיוחדת אל ראש טלה וזאת מיוחדת לראש מאזנים. ושם הקדש נחלק בכך בחתימתו לשנים. והרמז עליהם אני אעוררך עליו "אפס קצהו תראה וכולו לא תראה" (במדבר כג יג'). והוא כי חצי השם מוכה בצורת המספר המרובע על עצמו עולה רכ"ה וחציו הנשאר מוכה על עצמו ג"כ עולה קכ"א, וזה סוד 'מזל מאזנים' וזה סוד 'מזל טלה':
 
@@ -3164,13 +3843,23 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **78.** The Name of four, of 12 and of 42 "ופירושיו": what the Rambam hinted in the Guide I:62, that knowing them brings to the שכל הפועל; and the 72, which he did not name.
 
+> *Three parts of man like three worlds: the head with what is heard, like the sphere's middle world.*
+
 <sub>1.134</sub> והמין האמצעי התלוי בעולם העליון מגוף האדם שהוא הראש והוא שוכן בצד הפנים והוא המורגש הנשמע לאזנים, דומה לעולם האמצעיי הגלגליי שהוא חי נצחי מצד צורתו המשכלת שבה משיג. ויש לו קצת מחיצה (חסרון) מדרך השגתו, מפני היות נושא צורתו דבר בלתי משיג מעצמו, עם היותו קיים. וכיוצא בענינו קוראים החוקרים לא הוה ולא הנפסד. וכשתדקדק בסוד כל הלשונות שאדם יבטא בם שפתו עם שאר מקומות הפה הארבעה הידועים, תמצא ענינים שוים ומתדמים עם ענין העולם השמימיי בכלל. וברוב הפרטים יאריך ספור עניניהם, כי יותר הוא הרבה בלי שיעור מה שנעלם ממנו מאלו הענינים, ממה שנגלה לנו מהם עם חשבונו שידענו מהם הרבה. ואינו כטפה מן הים הגדול מה שצריך, כל שכן לפי מהותו כי אין חקר לתבונה:
+
+> *The inmost, all spirit, like the upper world: handed on only mouth to mouth.*
 
 <sub>1.135</sub> והמין השלישי הפנימי אשר הוא כולו רוחני ואינו מורגש, דומה לעולם העליון אשר אין ראוי לדבר בו [ב]פה. ולא ימסר מה שנודע ממנו כי אם פה אל פה ולאישים המיוחדים לבדם. והם השרידים אשר יי קורא:
 
+> *The world before God as ספר, ספר, ספור before the שכל הפועל: heart as intellect, tongue as knower, writing as known.*
+
 <sub>1.136</sub> ואמנם דומה העולם כולו לפני השי"ת לענין ההמצאה כמו שדומים ספר וספר וספור לפני השכל הפועל הנפרד המשפיע טובו על האדם והמוציאו מן הכח אל הפועל. והלב דומה לשכל והלשון למשכיל והכתב למושכל. והעולם השפל מושכל והאמצעי משכיל והעליון שכל. ואם כן העליון שכל ומשכיל ומושכל, והאמצעי משכיל ומושכל, והשפל מושכל לבד. וכשהאדם יוצא בו עם כח שכלו מן הכח אל הפועל לעתים יקרא משכיל מושכליו וידמה לאמצעיים. וכשיצא מן הכח אל הפועל תמיד בלי הפסק שזה לא יתכן היותו אלא אחר פרידה שהיא עת מיתה לגוף ועת תחיה לנפש יקרא שכל משכיל בפועל נצחי. ויתדמה לשכל הפועל הנבדל מכל חומר ומכל נושא המוציאו מן הכח אל הפועל השלם:
 
+> *The letters help the soul out into act more easily than any other tool.*
+
 <sub>1.137</sub> ובזכות החכמות יחיה אחר מות על היות האותיות ענינים משלשים אצל האדם וכלים קרובים בהתגלגלם לסייע לנפש בקלות יותר משאר הכלים ליציאתה לפעל:
+
+> *By writing: combination, exchange, weighing.*
 
 <sub>1.138</sub> ודרכם לפי הספר היא הצירוף והתמורה והמשקל וכל מה שנמשך מאחריהם בסוד הקבלה:
 
@@ -3180,9 +3869,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 כמו שהעיר על סוד הצירוף בחלק ב' בענין הנבואה במלת בחל עם חבל. ושם בן ע"ב שלא זכרו הוא ז"ל. וכל שכן לפי מה שגלה איש האלקים גם כן משה עבד יי בפירושי התורה. הוא הנלחם מלחמות יי, הוא הנחמני חברו של המימוני. ששניהם תלמידי העמרמי שהם נשיאי העולם שלשתם ע"ה. שאמ' בראש ספרו עוד יש בידינו קבלה של אמת שכל התורה כולה שמותיו של הקב"ה. ובאר לנו שם סוד איכות זה הענין הנורא שגלה ז"ל ומהות אמתת דברו זה בראיות ברורות שאין להרהר אחריהם אצל כל משכיל מקובל. ואיני צריך לשנות פה מה שכבר זכרו הוא ע"ה מפורש:
 
+> *By speech: melt every tongue into the holy one and turn each word until its "butter" comes out (Prov 30:33); "צרופה אמרתך מאד" (Ps 119:140).*
+
 <sub>1.140</sub> ואמנם לפי הספור הוא שצריך להרגיל להתיך כל הלשונות אל לשון הקדש עד שכל דבור שיזכירהו המדבר בפיו ובשפתיו יחשבנו כאלו הוא מחובר מאותיות הקדש שהם כ"ב אותיות. ויגלגלהו עד שיוצא ממנו עם רוב גלגולו והתהפכותו אל כל צד, מיץ חלב. שממנו יצא המיץ הנקרא חמאה. ואם יחשוב להוציא חמאה ממיץ חלבו ונפת מדבשו "ותחת חטה יצא חוח ותחת שעורה באשה" (איוב לא' מ') "ומיץ אף יוציא דם ומיץ אפים יוציא ריב" (משלי ל' לג'), אל יבהל הצורף "כי יש לכסף מוצא" (איוב כח' א'). גם ישמר מפני שכבר נאמר "מצרף לכסף וכור לזהב ובוחן לבות יי" (משלי יז' ג'). ונאמר "צרופה אמרתך מאד ועבדך אהבה" (תהלים קיט' קמ'). ונאמר לפי הסוד הנסתר לרמז על זה ועל כיוצא בו "כי מנסה יי אלקיכם אתכם" (דברים יג' ד'):
 
+> *Man is made of two inclinations, father and mother, matter and form: no thought of his is without "yes" and "no".*
+
 <sub>1.141</sub> והאדם מורכב משני יצרים ראשונים משותפים, וראשיתם אביו ואמו הדומים לחמר ולצורה. ואיך תהיה מחשבה אחת מיוחדת בלתי שניות רק מחשבתו משותפת מן הן ולאו, ודע זה:
+
+> *How far the beginner is from the King's word: the city, its walls, the palace, the hall, the face of the King.*
 
 <sub>1.142</sub> וכמה צריך להוסיף על מה שרמזנו כדי לאמת למקבל המתחיל לבא בחדר החכמה. ועדין לא ראה הוא ממנה אפילו פני המדינה, כל שכן חומותיה, כל שכן בכלל בית המלך בעליה, וכל שכן חצירו וכל שכן היכלו, וקל וחומר פני המלך. ועל אחת כמה וכמה שהוא רחוק מדבורו של מלך, אלא אם כן לוקח לו הסדר הראוי לזו הדרך המופלאה:
 
@@ -3191,6 +3886,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **23.** Peace: ברכת כהנים ends "וישם לך שלום", for שלום is the name of God.
 - **24.** God made known the secret of His Name to bless us with it through the kohanim, the heads of the chosen tribe ("ושמו את שמי"), and taught the blessing's truth, nature and laws: said with the 12-letter Name in the Temple as written, in the country by its substitute. ברכת כהנים is מדת הרחמים by number; it gathers and scatters.
 - **25.** The 42-letter Name reveals it: ברכת כהנים has 60 letters and 15 words; כה תברכו - כה doubled is 50 (נ), the secret of כהן and of אמור להם; the letters of each verse.
+
+> *The letter's close: two scholars who honour each other in law (Shabbat 63a): "ארך ימים בימינה, בשמאלה עשר וכבוד" (Prov 3:16); "אז נדברו יראי ה'" (Mal 3:16).*
 
 <sub>1.152</sub> ידעתי בביאור מתוך שמועתכם הטובה הבאה אלי שלא נעלם מכם מה שאמ' לזכרון. והוא שבא בגמרא שבת, שהיא ספר מלא מרגליות דלית להון טימי. בפרק במה אשה על ענין שני ת"ח במה שראוי להיות ביניהם, מן הדרכים המעולים לפי מקצת פסוקים שנדרשו שם כאמרם ז"ל. אמר ר' ירמיה אמר ר' אלעזר שני תלמידי חכמים המהדרין זה לזה בהלכה הקב"ה מצליח להן שנא' "והדרך צלח רכב" (תהלים מה' ה'), ולא עוד אלא שעולין לגדולה שנא' "רכב", יכול אפילו שלא לשמה, ת"ל "על דבר אמת" (שם) יכול אפילו הגיס דעתו, ת"ל "וענוה צדק" (שם).
 
@@ -3202,33 +3899,51 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 אמר רב והא דידעי צורתא דשמעתא והוא דלית להו רבא למיגמר מיניה. ואמר ר' אבא אמר ר' שמעון בן לקיש אם ת"ח נחש הוא חגרהו על מתניך ואם עם הארץ חסיד הוא אל תדור בשכונתו. אלו הן המרגליות שאין להן ערך והמורות על שלימות אומרם ועל מעלתם:
 
+> *The place (23). Avot on the traits; "be of the disciples of Aaron, loving peace" (Avot 1:12); "ה' יברך את עמו בשלום"; "and at the end of ברכת כהנים, וישם לך שלום, for שלום is the Name of the Holy One: ויקרא לו ה' שלום" (Judg 6:24).*
+
 <sub>1.153</sub> וכמה מכיוצא בם באו מעורבים בתוך ספריהם כולם, עד שיחדו למעלות המדות מסכתא שלימה והיא אבות. וחברו בה גם כן רבים מדרכי מעלות השכליות. וכבר זכרו שם, 'הוי מתלמידיו של אהרן אוהב שלום ורודף שלום אוהב את הבריות ומקרבן לתורה'. והכתוב אומר "שלום רב לאוהבי תורתך ואין למו מכשול" (תהלים קיט' קסה'). ונאמר "יי עז לעמו יתן יי יברך את עמו בשלום" (תהלים כח' ח'). זו מדת הצדיקים והחכמים והחסידים, אבל על הפכם נאמר "אין שלום (לרשעים) אמר יי [לרשעים] (ישעיה מח' כב') ". ובמדת השלמים בא שלום שנאמר "שלום שלום לרחוק ולקרוב" וגו' (שם נז' יט').
 
 ונאמר בסוף **ברכת כהנים** '**וישם לך שלום**', כי שלום שמו של הקב"ה שנא' "ויקרא לו יי שלום" (שופטים ו' כד'). ובאבות נאמר 'על שלשה דברים העולם עומד על הדין ועל האמת ועל השלום'. והן מדות האבות ומדות החכמים והנביאים כולם ע"ה. והיא מדת העליונים שנאמר "עשה שלום במרומיו" (איוב כה' ב'). ומדה כזו ראוי להמשך אחריה תמיד ולהדבק בה ולברוח מהפכה אע"פ שנאמר "עת שלום". ונאמר "שלום לך ושלום לעזרך כי עזרך (יי) אלקיך" (דה"א יב' יט'). "ואמרתם כה לחי ואתה שלום וביתך שלום וכל אשר לך שלום" (שמואל א' כה' ו'):
 
+> *Study is no use without the traits: the intellect cannot dwell in an ugly palace.*
+
 <sub>1.154</sub> ומה מועיל הלמוד לאדם אם אינו מתקן בו מדותיו תחילה שהן יסודות להנהגת הנפש. שהרי אי אפשר לשכל לשכון בארמון מכוער, והוא שאין מדותיו הגונות. וידוע כי המדות הטובות הן משכנות המחשבות השכליות. והמחשבות השלמות האמיתיות הן ארמונות השכל שבם יוצא ובא על דמות רצוא ושוב. ותשובתו הרמתה כי שם ביתו" (שמואל א' ז' יז'):
+
+> *The seal of the letter: the Name sealed on the redemption, אהיה אשר אהיה.*
 
 <sub>1.155</sub> והנני מחבר אל מה שקדם ענין אחר מיוחד כולל ענינים רבים תחתיו. ואשימנו כדמות חותם לכל אגרתי זאת, והוא שכבר נודע שהשם החתום על הגאולה הוא שם:
 
 <sub>1.156</sub> אהיה אשר אהיה:
 
+> *The place (24). He told us His Name "to bless us with it by the kohanim, heads of the tribe chosen from all the tribes": "ושמו את שמי ... ואני אברכם"; its essence, measure, kinds and laws, "said with the Name of 12 in the Temple as written and outside by its substitute". "ברכת כהנים in gematria is מדת הרחמים" (both 747).*
+
 <sub>1.157</sub> יתברך ויתעלה שמו של מלך מלכי המלכים הקב"ה אשר הודיענו סוד שמו הנכבד והנורא כדי לברכנו בו על ידי הכהנים שהם ראשי השבט הנבחר מכל השבטים. וגלה לנו הסוד ואמר "**ושמו את שמי** על בני ישראל ואני אברכם" (במדבר ו' כז'). והורנו הברכה ואמתתה ומהותה וכמותה ואיכותה וסגולותיה וחוקותיה והזכרותיה וחלוקיה, להיות נאמרת בשם י"ב במקדש **ככתבו** ובמדינה **בכינויו**. והנה **ברכת כהנים** בגימטריא מדת הרחמים. והיא מקבצת מיניה והיא כמפזרת הכחות הנבראים שהם כחות מזגי החומר:
 
+> *The place (25). Hidden from the unfit; the 42 shows it. Letters 60, words 15; "כה תברכו", 25 doubled, 50; "the secret of כהן", and of להם. The verses' letters: 15 (יה), 20 (היה), 25 (יהי), as שומר מצוה L5164 counts them.*
+
 <sub>1.158</sub> ותחת זו הידיעה המופלאה, שרשום שהם כבשונו של עולם, חייב המקובל השלם מצד היותו חס על כבוד קונו להסתירם ולהעלימם ממי שאינו ראוי לדעתם, ושם בן מ"ב אותיות מגלה זאת. והנה ימצא מספר אותיות **ברכת כהנים** ס', ותיבות י"ה ובם יתגלה הסוד של **הברכה המשולשת** מדרך שלש, **כ"ה תברכו** שכפלו נ' והוא סוד כה"ן וסוד **אמור 'להם**' רמז כהן רמז 'הסוד'. והנה מנין האותיות הפסוק הא' הוא י"ה. והב' הוא הי"ה. והג' הוא יה"י. הוא העצמו כ"ה של כ' הוא אמצעי של י"ה הוא חסר ה' של כה הוא הנוסף. הנה סוד זה הוא סימן שמות שווי מגרעת ותוספות:
+
+> *One thought says "yes" (mercy), another "no" (judgment); what prevails stands: so the middle of the Shema, between two Names; so אשר between אהיה and אהיה (each אך, 21).*
 
 <sub>1.159</sub> וזו הדרך אין למעלה הימנה. ואם תאמר הנה הטוב יהפך בדרך זו לרע והשקר לאמת וכן החלוף. דע כי זאת היא הכונה במדות, שזאת המחשבה תאמר הן והיא מדת הרחמים וזאת תאמר לאו והיא מדת הדין. ודבר הנוצח מהם יקויים. וזהו מה שבאמצע קרית (קריאת) שמע, אשר בין שני שמות הקדש, ואע"פ הסוף אחד והוא חצי השם המפורש. וכן סוד אשר בין שני השמות הנזכרים הוא שני מלאכים שהם עצמים אמצעים בין שתי הוויות ראשונות שהם דבר אחד. רק מספר שלשת התיבות הוא א"כ א"ך א"כ והבן זה ודעהו. והסתכל בו מאד:
 
 <sub>1.160</sub> וזהו סוד שם בן י"ב אותיות:
 
+> *"This is the secret of the Name of 12 letters": יה יה יה וה וה וה, the Name broken in halves and tripled (as in שומר מצוה L5741), "rolled, combined, pointed and sung in its three breaths".*
+
 <sub>1.161</sub> י"ה י"ה י"ה ו"ה ו"ה ו"ה:
 
 <sub>1.162</sub> מגולגל ומצורף ומנוקד ומוטעם בנשימותיו השלש וזהו ראש וסוף של שם בן מ"ב אותיות:
+
+> *The head and end of the 42 (אבג יתץ ... שקו צית); of the 72 reversed: מום, אני, והו, מנד.*
 
 <sub>1.163</sub> אב"ג ית"ץ שק"ו צי"ת:
 
 <sub>1.164</sub> וזהו ראש ותוך וסוף של שם בן ע"ב הפוכים:
 
 <sub>1.165</sub> מו"מ אנ"י וה"ו מנ"ד:
+
+> *The attributes turn at known ends; the change is in the receiver, not the Giver. The letter's aim: to turn the quarrel among them from war to peace. "Show it to the rav whose name in gematria is חכם."*
 
 <sub>1.166</sub> ודע באמת שהמדות מתהפכות לקיצים ידועים בלי שנוי ותמורה מפני הנהגת הנבראים. והשנוי הוא לנפעל לא לפועל מצד הכרח ענין הנמצאים. וזאת היתה כונת החותם כדי להפך המדות שנמשכו ביניכם ממלחמה לשלום בכונה אחת מושכלת ומקובלת. וזה החבור הקטן הראהו בחסדך לרב הידוע ששמו בגמטריא חכ"ם. ואחריו הראהו למי שתדע שראוי לו כדי שיועיל ממנו רואהו וישמח בו המשכיל והיה זה שלום:
 
@@ -3243,27 +3958,45 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **26.** Creation is sealed "בסוד נשיאות כפים בשתי ידים ימנית ושמאלית והם כף זכות וכף חובה", the scales of the world, the year and the soul.
 - **27.** Three essences that are one: the three unique names in ברכת כהנים, the three in פרשת ואלה שמות, the threefold קדוש.
 
+> *Every creature carries the divine will in its making; man, knowing himself, has choice. All that is under the Creator is His "angel": מלאך from מלאכה, a work.*
+
 <sub>6.1</sub> זה השער אודיעך בו דעת כל חכם אוהב את קונו ואומר שאחר שהקב"ה חפץ ורצה לברוא הנבראים כולם ובראם כאשר אהב כל נברא מהם ראוי ליחס לו יחס הרצון האלהי בהבראותו ואם הוא פרטי מכללו מתעצם בעצמו ומכיר עצמו יתחייב ליחס לו הרשות לעצמו מצד השלמת עצמו מעצמו מדעתו והרשות ההיא ראוי לתלותה ברצונו מכל צד בלתי מונע משום צד . ולולי זה לא למד אדם שום למוד משלים חסרונו.
 
 וידוע כי העניינים הנקראים מלאכים בלשוננו הם נחלקים לחלקים רבים. וראוי לומר שכל נמצא מתחת הבורא הוא מלאכו ושם מלאך הוא שם משותף. והוא שם נגזר משם מלאכה שהוא ידוע לכל בענייניו. ומלאכת מחשבת נעשת שלמה או חסרה לפי אומנה וכוחו ודיעותיו וגם לפי כליו או לפי החומר המקבל צורת המלאכה באמצאות ידי האומן כאשר תהיה נעתקת מלבו עד שתצא לפועל שלם או חסר כפי הסיבות הקודמות לפועל שהוא נקרא בשם מלאכה או בשם מעשה ופעל ועשה נפעלים אבל שם מלאכה אינו נפעל אבל משתמש עם עשרת הקונים ומתחלפת בו אות ה"א לאות ת"ו בעבור שהוא לשון נקבה:
 
+> *פעל, מעשה, מלאכה; "עשייה" is the finishing of a thing: the verses of creation.*
+
 <sub>6.2</sub> ואלה השלשה שמות התחלפו מאד בלשון הקודש והם, פעל, מעשה, מלאכה. והנה התורה קראה כלל פעולות השם מלאכה ויחסה לו ית' באמרה, מלאכתו אשר עשה. ואמרו חכמים כי מלת עשייה, מורה על תיקון הדבר העשוי ובא במעשה בראשית "ויעש אלהים את הרקיע". "ויעש אלהים את שני המאורות הגדולים". "ויעש אלהים את חית הארץ למינה". "נעשה אדם בצלמנו". "מלאכתו אשר עשה". וכן גם, "ביום עשות". ועוד, "אעשה לו עזר". "חית הארץ אשר עשה". ובאשה, "מה זאת עשית". ובנחש, "כי עשית זאת". ובמלבוש, "ויעש יי אלהים לאדם ולאשתו כתנות עור וילבישם". ובקין, "מה עשית". ובבריאת אדם ותולדותיו, "ביום ברא אלהים אדם בדמות אלהים עשה אותו". ובסוף הפרשה, "וינחם יי כי עשה את האדם בארץ". ועוד, "כי נחמתי כי עשיתם":
+
+> *מעשה בראשית and מעשה מרכבה, positive and negative mitzvot, the Tabernacle; מעשה takes only plural forms.*
 
 <sub>6.3</sub> ממלת כלם וממה שבא אחריהם תבין סוד מהות המעשה ועל מהו נופל ותבין מהם סוד מעשה בראשית ומעשה מרכבה וסוד מצוות עשה ומצוות לא תעשה. ומעשה המשכן שעשה משה רע"ה ותדון כל מעשה ומעשה במקומו לפי מה שהוא. ודע כי מעשה כשיחובר לא יחובר ביחוד כי אם ברבוי כי לא יאמר מעשי מעשו מעשה אלא מעשיי בלשון רבים מעשיו גם כן מעשיה וכן השאר כאשר יחוברו אל הקונים. אבל בחוספת ה"א יאמר מעשה לבד ואין כן בזולתו מכלל י' הקונים. ואם כן כל מעשה מסודר על ריבויים אבל פעל יחובר אל אחרים פעלי פעלו פעלה והוא לשון זכר נמצא ממנו לשון נקבה נגזר משם פעלה ויתחלף בחיבור ה"א בת"ו פעלתי פעלתו פעלתה:
 
+> *Every work is a messenger from the Name, even the angel of death. Man was made with two inclinations; רע, "a quarter of an hour", the 22 letters with the 248 limbs.*
+
 <sub>6.4</sub> ורמזתי לך אלו השלשה מן הקונים שהם חתומים בשם יו"ה יה"ו. ואמנם מלאכה הוא שם מורה על נקבות מלאכתי מלאכתה מלאכתו ואינו מתפעל. הנה גיליתי לך באלה סוד שם מלאך ושהוא נגזר ממלאכה ואם כן כל מלאכה ומלאכה שתמצא תדע שהיא שלוחה לנו במקום מלאך מהשם ואפילו מלאך המוות ומלאך החיים. וכוונתי בכל זה היא להודיעך כי כשברא הקב"ה את האדם ברא עמו שני יצרים ונקרא האחד מהם בתורה יצר לב האדם רע מנעריו ואמרו מנעריו כת' ללמדנו שיש לו נערים ושמשים שמשמשים אותו והם כוחותיו הנשפעים מאתו ומלת רע רביע שעה וסודה חיבור כ"ב אותיות עם רמ"ח אברים. וכל רמ"ח הוא חמר אחד ראשון מורכב שלם:
+
+> *The place (26). Five holy Names are 130 (5 × 26 = עין): the right eye that looks forward and acquits, five more the left eye that looks back and convicts: "and the creature is sealed with them in the secret of נשיאות כפים, in two hands, right and left, and they are כף זכות and כף חובה, the scales of the world, the year and the soul" (130 = סיני = סלם, שבע נתיבות 1.101). רע by אתב"ש is ג"ז, three and seven sefirot; טוב is נפש.*
 
 <sub>6.5</sub> וראשית זאת הבריה מטב"ע זה"ב והוא חצי החשבון הנזכר והוא הכפ"ל נמצא להפ"ך. והנו עס"ה או מצ"ה. אחד הולך לפנים מן אחד עד קל"ה אשר הוא בקבוצו הק"ל קה"ל והוא סוד ה' שמות הקודש שעולים ק"ל וסודו עי"ן ימנית רואה לפנים מזכה לבעליה. גם ה' שמות הקודש שעולים ק"ל וסודו עי"ן שמאלית רואה לאחור מחייבת לבעליה. והבריה חתומה בהם בסוד **נשיאות כפים** בשתי ידים ימנית ושמאלית והם כף זכות וכף חובה והם מאזני העולם ומאזני השנה ומאזני הנפש.
 
 וכאשר מזאת חיבור מלת רע ראוי שתבקש עוד חיבור מלת טוב והוא שצריך שנבארהו לך ותדע כי מלת רע סודה בא"ת ב"ש הוא מתחלף עם ג"ז והוא סוד הספירות שלש עם שבע והוא שאמרתי על י' שמות שעולים ר"ם. והנה טוב בא"ת ב"ש הוא נפ"ש חבר הכל ויתחבר מהם סוד תהל"ה או תהלה. ותכיר מהם כי כל הכוחות העליונים יש להם בריח מבריח מן הקצה אל הקצה וכן האמצעיות וכן התחתונות. ושורש הבריח י' נחלק אל ג"ז ויעלה זה למספר ת"מ ויצא בעשרות מן ק"י ד' פעמים ומן נ"ה ח' פעמים. וזה יצא מחיבור י':
 
+> *Of the 22 letters, 18 are always sounded and four (אהוי) sometimes hidden: the letters of the Name.*
+
 <sub>6.6</sub> והנה כלל כל החיבורים בסימנם יח"ד והוא סוד כ"ב אותיות אשר י"ח מהם נזכרים תמיד בכל מקום ואל תטעה במלת יששכר ולא במלת מחצצרים לומר שאינם נזכרים כי אין זה מצד העלמתם אלא מצד קושי הזכרתם לא שהוא נמנע כי אם מנהג שנהגו בהם ובדומים להם להקל על המבטא כשהשנים ממבטא אחת. וד' מהם נעלמים בטבע הקריאה לפעמים ונזכרים לפעמים כשתוסר מהם ההעלמה הטבעית שבם והם אותיות אהו"י אשר שם השם ית' מורכב מהם. וטבע הלשון גוזר זה כולו. וזו הדרך ידועה לכל מספרי הדקדוק ואין צורך להאריך בו פה:
 
+> *The two inclinations, two points around which all turns, are called good and evil inclination, good and bad angel, "כף זכות and כף חובה": all the same.*
+
 <sub>6.7</sub> ועל כן אשוב למה שהייתי בו בעניין שני יצרים ואומר שהם שתי נקודות זו הפך זו, וזו כנגד זו שסביבם הכל מחגלגל ויתחייב מזה היות האחד בתכלית ההרכבה בסוד אלף והאחד בתכלית הפשיטות בסוד אחד. וזה העניין יושלם בסוף זה החיבור בידיעה הכללית. אבל כוונתי פה להודיעך שכל חכמינו ז"ל בעלי דעת אחת כשהאדם בעל שני יצרים ואין ביניהם חלוקה וקוראים אותם יצר הטוב ויצר הרע או מלאך טוב ומלאך רע או כף זכות וכף חובה והכל שווה:
+
+> *So the prophets gave God many names, and one that holds them all: יוד הא ואו הא in speech, יהוה in writing, 10, 5, 6, 5 in number.*
 
 <sub>6.8</sub> וכן קראום במקצת מקומות מלאך החיים ומלאך המוות. ואמנם הרבו להם שמות מתחלפים כדי להוסיף ביאור מזה על זה. וכיוצא בזה עשו הנביאים בשמותיו של הקב"ה והתחייב מזה שיהיה לו שם מיוחד שהוא סגולה לכל שמותיו והוא הכולל את כולם והוא, יו"ד ה"א ו"ו ה"א לפי מבטאו והוא יהו"ה לפי מכתבו והוא עשר"ה חמש"ה שש"ה וחמש"ה לפי חשבונו. וכן דרכי חלוקותיו כמו שהודיעך לפנים:
 
 **שער ג**
+
+> *One inclination an angel, the other a satan; "the satan is the angel of death and the evil inclination" (Bava Batra 16a, the Guide III:22). Two thoughts, from matter and form; 27 kinds of men; combination and gematria are wisdom to the sages.*
 
 <sub>7.1</sub> אחר שידעת מתוך דברי כי כל החכמים מסכימים בלתי מחלוקת שהאדם בעל שני יצרים נקראו האחד מלאך והשני ג"כ מלאך אל תפלא אם מזאת כתוב מעיד שהאחד מלאך והשני שטן או אם קראוהו חכמים שד או מזיק כמו שבא ביהושע הכהן, ובאיוב, ובלעם לעד וכן רבים. וכן בא בעלי החלום בסוף ברכות כאן על ידי מלאך, וכאן על ידי שד. אבל תבין מזה כי השטן הוא מלאך המוות והוא יצר הרע כמו שהביאו בעל המורה בדברי איוב בחלק ג' על שם ר' שמעון ואין חולק על זה.
 
@@ -3273,9 +4006,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 **חלק א**
 
+> *The place (27). No prophecy without receiving the knowledge of the Name and the secrets of combining the Names. The three verses of ויסע have no ג, "for the three are three essences that hold one essence: the secret of the three unique Names in ברכת כהנים", and thrice קדוש.*
+
 <sub>8.1</sub> באלו החלקים השלשה אכלול לך מה שכל נביאנו ע"ה מודים בו ונתאמת אצלם שהדבר כן הוא כמו שאומר. וזה שכבר נודע לכל נביא מנביאי ישראל שאי אפשר לשום אדם בעולם להגיע למעלת הנבואה אלא אם כן קבל קבלת ידיעת השם והשתדל להשיג אחר שקיבל והיה חכם גדול בחכמות המובנות להשגה הקודמות לנבואה. וידעו הנביאים כולם שדרך זו אינה ראויה אלא לשמחים בחלקם וכובשים את יצרם וחוקרים החכמות האלהיות והטבעיות והלימודיות מפני שהם בלי דעת ואם כן כל שכן אצלם שאם אינם מקובלים מסתרי דרכי הצירופים בשמות ובדומיהם שלא יתנבאו לעולם מפני שהם כלי (החכמה) המחשבה והבינה כמו שתשמע לפנים בידיעה הכללית שהיא נקראת בסוף הספר והיא עיקר כל הספר גם בעצמה היא לבדה עם אחריתה גדולה ומעולה בכמותה ואיכותה משאר מה שכולל הספר בחלוקת ענייניו התשעה מפני שכל הכוונה בחיבור זה לא (הייתה) היה כי אם בעדה ולולי היא בטל החיבור כמו שלולי אנכי בטלו תשע הדברות כי על כן אין בהם ט' כלומר אם התשעה בטלים ואפשר לקיים האחד הוא מחייב ההשארות לנפש בעצמה כי הוא כמו העצם עם המקרים התשעה שהם צריכים לקיום עצמו ואם בטל הוא יבטלו הם והם אינם כן עמו כי אם יבטלו הם הוא לא יבטל כי לא יצטרך אליהם בקיומו ובזה בעצמו קרא לג' פסוקי ויסע שאין בם ג' מפני ששלושתם שלשה עצמים שכוללים עצמות אחת בסוד ג' שמות המיוחדים ב**ברכת כהנים** וג' שבפרשת ואלה שמות וג' פעמים שלש קדוש בקדושה משולשת:
 
+> *Balaam's false copy: the three dice, three and one; חמר: חידה, משל, רמז; נחש: נידוי, חרם, שמתא.*
+
 <sub>8.2</sub> והזיוף הזה דמהו בלעם בשלוש הקוביא שהם שלשה והם אחד. כלומר שלשה עצמות שאמיתת מהותם בעצמותם אחד ולא ישתנו בדבר לא בעצם ולא במקרה כי חמרם חמר אחד וצורתם צורה אחת וכמותם כמות אחת כי כל אחד ואחד מהם ארכו ורכבו ועמקו שווים. וכיון דאתו לידן נימא בהו מילתא מפני שסודם כולל כל הקסמים וכל הנחשים וכל כישוף וזיוף והוא סוד חמ"ר, ח"ידה מ"של ר"מז. ותוכם שדי"ם. וראשם וסופם, חמ"ר לז"ה. וסוד נח"ש, נ"דוי ח"רם ש"מתא. ותוכם מרדו"ת רמז למכת מרדות. וראשם נח"ש וסופם ימ"א שצירופו מי"א והוא תרגום של ים ושל מים. והוא גם כן מיא שהוא בלשון יון כישוף:
+
+> *Prophecy is a divine flow through the שכל הפועל; its many names (the Lord's light, Shekhinah, glory, spirit, word ...) and the prophet's (seer, gazer, watcher, prophet) measure the receiver.*
 
 <sub>8.3</sub> ואין ספק כי אמיתת הנבואה ומהותה הוא שפע אלהי שכלי שופע מהשם ית' באמצעות השכל הפועל בעולם הדברי שהוא עולם האדם. ובעבור שבני הנביאים מקבלים פעלו ומתפעל מהם שכל אחד ואחד מהם במעלות מתחלפות לפי הסיבות קראו השפע ההוא האלהי בשמות מתחלפים להורות על חזקת האיש או המקבלו ועל הבדל כוחו מזולתו ובזאת הסיבה קראוהו גם כן בלשון תרגום בשמות מתחלפים. ופעם יקראוהו בלשון עברי בשמות נופלים על גופים מיוחדים ופעם על מקרים ותארים.
 
@@ -3289,6 +4028,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **28.** The Name is threefold in truth, as in the threefold blessing of ברכת כהנים and the threefold kedusha, מלך מלך ימלוך, הוה היה יהיה: three holy names combined.
 
+> *A house: six sides (roof, floor, four walls) and what each guards against; the parable of the king's house.*
+
 <sub>10.23</sub> והנה ו' צדדים הנקראים מן שש קצוות מעלה ומטה שהם רום ותחתיהם הגג והקרקע כפי מנהג המלכים וכדרך בתי בני אדם הבנויים לפי הרוב מאבנים ליסודות ומטיט וסיד וכן לקירות הבית ועצים שהם קורות ולוחות לגג ורעפים עליו וידוע כי הגג שהוא מכסה לבית ארבע זויותיו העליונות שהם סוף ארבע צלעות אחרונות של הבית שהם הזויות שבהם הקוים שבהם נשלם שטח הגג. הגג אין תכליתו להגן על בני הבית מרוח אבל להגן עליהם מגשם ומטר ושלג וברד ואבני אלגביש ודומיהם.
 
 שהם עניינים יורדים ממעלה למטה ומתהווים בקצת ימות השנה אבל ארבע רוחות הקירות שהם רוח מזרחית ורוח דרומית ורוח מערבית ורוח צפונית. שהם נקראים פנים וימין אחור ושמאל, לבניין הבית הוכנו לשמירה מרוחות רעות וקשות הנמשכות בקצת ימות השנה גם כן. וכל זה טבעי גם יש שם שמירה מחיות רעות ומאנשים רעים גנבים ולסטים. אבל קרקע הבית אינו מפני שמירה מאלה העניינים אבל הוא לבדו המקום שבעל הבית דורך עליו ומתנועע בו ומתקן בו צרכיו כולם ועל הקרקע יאמר בפרט שהוא שוכן בו אבל על החמש קצוות לא יאמר בהם שהוא שוכן בם כי אם בכלל שאנו אומרים פלוני שוכן בבית הפלוני.
@@ -3297,15 +4038,27 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ויהיה שם רואה על כלל עינו שהוא שם מיוחד לאבר הראות בכללו. ועוד תדע שעם כל זה עדיין אין שום דרך שיראה האיש הזה כי אם בחלק אחד מחלקי העין והוא החלק האמצעי הפנימי הנסבב משאר חלקיו והוא הזך הנקרא בת עין או בבת עין. ומזה תבין סוד בת קול הנשמע לאוזן גם כן:
 
+> *From the house, the palace and the throne: body, soul and intellect, three essences dwelling together. So the three Names, the unique (opening with י), the substitute (with א), and the third.*
+
 <sub>10.24</sub> וממשלי הבית הנזכר ומעניין היכל הבית ומסוד כסא המלוכה שהמלך יושב עליו לעתים תבין סוד גוף המלך ועניין נפשו וצורך שכלו הנזכרים ותבין שהם שלשה עצמים מתחלפים במהותם ושכינתם יחד. ותדע יחס זה אצל זה וערך זה לזה לפי המשל. כי אין דמיון ביניהם ולא יחס אמיתי ולא ערך צודק. וכן תבין משלשה שמות הקודש שהם מיוחד ומכונה מיוחס המיוחד ראשיתו י'. והמכונה ראשיתו א' וסופי שלשתם הי"ם. והוא שטעון בקיעה לעבור גאולים בתוכו ביבשה והמים להם חומה מימינם ומשמאלם. ואשר תוך שלשתם ה"ו ד"נ לה"י:
+
+> *The place (28). "The truth of this Name is threefold, as in the threefold blessing of ברכת כהנים, and the threefold holiness, and 'מלך, מלך, ימלוך', 'הוה, היה, יהיה'." Its forms: יה הו הו הי הו יה; יה יה יה וה וה וה; יהוה יהוה יהוה. The first is "the God of Abraham", חכמה and חסד: his two kidneys like two springs, of wisdom and of kindness.*
 
 <sub>10.25</sub> ודע כי השם הזה הנכבד אמיתתו משולש. כמו שבא ב**ברכה משולשת** של **ברכת כהנים** ובקדושה משולשת, מלך, מלך, ימלוך. הוה, והיה, ויהיה. והם שלשת שמות הקודש מצורפים יחד כזו הצורה, יה, הו, הו, הי, הו, יה. וכן היה והוה ויהיה. וכן, יה, הי, הו, הו, יה, יה. ועוד כן יהיה, והוה והיה. ועניינו, יה, יה, יה, וה, וה, וה. והנו, יהוה, יהוה, יהוה. האחד נקרא אלהי אברהם. וסודו כנגד החכמה שהיא חסד שעשה הקב"ה עם אברהם אבינו שנעשו שתי כליותיו כשתי מעיינות חכמה מן המעין האחד שתה והתחכם. ומן השני שתה והתחסד. והחכמה מושכלת והחסד גופני מורגש:
 
+> *The second, "the God of Isaac": בינה, גבורה, fear; the binding tested it. Abraham's is love, the generous man loved by all.*
+
 <sub>10.26</sub> והשני נקרא אלהי יצחק. וסודו כנגד הבינה שהיא כח הגבורה והיא מידת הפחד שהוא סוד היראה. והנה כח האהבה לאברהם כח הנדיב שהנדיב אוהב ואהוב. ומידת הנדיבות שהיא חסד נאהבת לכל שאין אדם בן דעת שלא ישמח עם הנדיב החסיד כי הכל מקבלים תועלתו וכדי לבחון מידת הגבורה התחייבה העקידה ליצחק אבינו:
+
+> *The third, "and the God of Jacob", with the ו that binds: no cutting of the shoots; דעת, תפארת, אמת, twelve offspring. The Name's three letters יה"ו sealed six times on the six edges.*
 
 <sub>10.27</sub> והשלישי אלהי יעקב בתוספת ו"ו הקשר להודיע שאין אצל שלשת האבות קצוץ נטיעות. אבל הספירות אצלם בהם. וסודו כנגד הדעת ועל כן התקיימו שכח הדעת שנים עשר תולדות. שאליהם נחלקו כל התולדות שבעולם. וזו היא מידת התפארת. המעידה על שפע הברכה כולה, ושמה אמת. וכל התולדות זכרים. ושם תולדת אחת נקבה נולדה אחר תולדת הזכרים. והיו ו"א תולדות מאם אחת. גם ו' משלש נשים שתים שתים. ונניח התולדות שהן חלוקות לפי מחלקותיהן אל דרכים ידועים בקבלה בלבד. ונשוב לומר כי מפני שהשם הוא בן ארבע אותיות ושלש מהם הוא השם מורכב מהם והן יה"ו ומתחלקים בחותם שש קצוות שש פעמים. כמו שכתוב בספר היצירה. ומהם סוד החכמה והתבונה והדעת והגדולה והגבורה והתפארת:
 
+> *"His Name is the sixth sefirah, the attribute of truth": יה"ו (21) squared = 441 = אמת (as שומר מצוה L5077); 21 is אהיה. A square of the numbers 1-6 follows.*
+
 <sub>10.28</sub> נאמר בקבלה כי שמו של הקב"ה היא ספירה ששית והיא מידת אמת. ועל כן היה מספר יה"ו בכללו בחשבון המרובע עולה כמספר אמת. והוא כ"א פעמים כ"א והוא שם אהי"ה ואם כן ארכו ורחבו יחד עולה תמ"א. והוא סוד כ"א נקודות על כ"א נקודות. והם, א' ב' ג' ד' ה' ו' על א' ב' ג' ד' ה' ו' מורכב בחשבון המרובע:
+
+> *The square: א to ו six times.*
 
 <sub>10.29</sub> א ב ג ד ה ו:
 
@@ -3319,7 +4072,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>10.34</sub> א ב ג ד ה ו:
 
+> *Its rows sum 6, 12 ... 36, together 126; "נכון כסאך מאז" (Ps 93:2). 21 × 441 cubed.*
+
 <sub>10.35</sub> בצורה זו, ו', יב', יח', כד', ל', לו'. וסימנם, נכו"ן כסא"ך מאז. וכו, כונ"ן למשפ"ט כסא"ו. ומספרם הכללי קכ"ו. והנה, מה שעלה מספר כ"א פעמים כ"א שהוא תמ"א בחשבון המרובע, עלה בחשבון המעוקב אשר ארכו ורחבו ועמקו שוים כ"א פעמים תמ"א וסימנם חתום בג' חלקים. והסוד במספרו תחי"ה בעדות הרחב תחיה בעדות העמוק:
+
+> *אהיה and אמת; seven times אמת; the odd numbers give life (תחיה), the pairs death (תמות): "what shall a man do to live? Let him die" (Tamid 32a), die over the Torah.*
 
 <sub>10.36</sub> וצריך שתדע ששורש זה המספר הראשון אהי"ה ושרש השני אמ"ת. והנה יחלק לשבעה פעמים אמ"ת והם ג' פעמים ז' והוא סוד חילוק הספירות אל שלוש ואל שבע. כי ג' על ז' ,כ"א. וכשתחבר ז' עם ז' כלומר י"ד פעמים אמ"ת ויהיה זה יוצא מד' פעמים יה"ו שהם שני חלקי התמונה של החותם וסימנם, למט"ה יהיה המתחייב ממספרם תמו"ת והנשאר מהם תחי"ה. שהוא מספר ז' פעמים אמ"ת והכל מתגלגל מז' אל ז' תמיד.
 
@@ -3331,21 +4088,33 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **29.** "סוד נשיאות כפיים בעשר אצבעות ידים שהן ידי כהן שהוא משלש"; כה is half of נ; the kohen has two faces; "ועל כן באו הפנים בברכת כהנים שהיא ברכה משלשת".
 
+> *Ibn Ezra: the Name sometimes of essence, sometimes of attribute; the Rambam on "אהיה אשר אהיה" (twelve letters): the attribute is the essence. Neither reached what the Ramban received: "the whole Torah is the Names of the Holy One".*
+
 <sub>10.69</sub> ור' אברהם בן עזרא ז"ל אמר כי השם הנכבד פעם הוא שם העצם ופעם הוא שם התואר. והרב בעל המורה ז"ל אמר בו בפירוש מה שנגלה ממנו למשה רבינו ע"ה בשלשת השמות שהם בעלי י"ב אותיות שהם אהיה אשר אהיה שהוא ביאור עניין מורה שהוא בלתי שניות באמרו שם שהתואר הוא עצם המתואר. ואמנם הפלא הגדול מאלו שני החכמים הנזכרים ז"ל הוא ששמו לנו זאת הידיעה התוריית כאלו היא תכלית מכוונת לדעת ממנה מה שהשיג אחד מקטני חכמי המחקר שאינם בעלי תורה.
 
 אבל הרב ר' משה ב"ר נחמן ז"ל גילה לנו בראש פירושי התורה שפירש כי כל התורה כולה שמותיו של הקב"ה. והקבלה בזה קיימת וחזקה והוא מה שלא השיג שום חכם מחכמי המחקר וכל שכן זולתו ממי שהשגתו למטה ממנו. ולא יושג זה בשכל האנושי ולפיכך נעלמה זאת הידיעה המקובלת מכל חכם שלא קבלה מפי נביא או מפי חכם שקבל מנביא ואפילו אחר כמה דורות. ואחר שהגענו אל זה המקום הנכבד העמוק והוא שכווננו להגיע אליו מראש הספר ועד כאן צריך שנגלה זה גלוי גמור ניכר לכל מקובל משכיל שלם ושים לבך להבין דעתי:
 
+> *The Name first of all names, mercy (and at times judgment); its holiness in ten, no fewer: ten souls, ten intellects, nine bodies led by one.*
+
 <sub>10.70</sub> דע כי זה השם הנכבד הוא הדבר הקודם במעלה לכל שם מהשמות שהאלוה יתב' נקרא בהם. ואע"פ שקבלנו שהוא שם מורה על מידת רחמים, גם על מידת הדין בקצת מקומות לפי דרכי התורה תכלית הכוונה בו כשלא נגלה לאבות ונגלה למשה רבינו ע"ה להודיע כח זה השם הגדול הגבור והנורא ולהודיע שתכלית קדושתו וכחו הוא בעשרה ולא פחות. והם עשר נפשות ועשרה שכלים מכירים הנפש העשירית של הנפש העשר והם שוכנים תוך עשרה גופים מתנועעים מרצונם ונמשכים אחד דעת מנהיג אחר מדבר ועונים לו. והמתנהגים תשעה גופים והמנהיגם אחד:
+
+> *י = 10, עשרה; reversed, הרשע: the evil inclination that rules the low world. איש and אשה hold the י and the ה (Sotah 17a); man made "with two faces" (Berachot 61a), יוד = דיו, matter and form. פנים doubled; the ל inside כפים: "על כפים ישאונך" (Ps 91:12).*
 
 <sub>10.71</sub> וידוע שאות י' שהיא הראשונה של השם מספרה עשר"ה. וידוע שבהתהפכותו ימצא הרש"ע מכתיר את הצדיק, יי לא יעזבנו בידו. וסוד עשר"ה הוא יצ"ר הר"ע והוא המנהיג את העולם השפל. והוא בתחילת הוויתו חומר בלתי בעל צורה. ובקבלו צורה יתהווה ממנו היצור הנקרא אי"ש. והנה י' תוך אש וכל צור"ה א"ש. ואמנם הצור"ה אש"ה ובהיפוך הסוף לראש תשוב ה' הידיעה ראש לאש. והנה י' עם ה' שהוא חצי השם מחובר עם איש ועם אשה בין שתי אשות אש ליו"ד ואש לה"א.
 
 והסוד הוא שהשם כשברא אדם הראשון די פרצופין בראו. כלומר בעל שני פרצופין. והם דיו פרצופין שהם שני פנים. והנה יוד הוא דיו והוא דיו הוא החומר והצורה שמהם נברא האדם. והנה י"ה לפי ערך השלם עם החצי בערך שני פנים. כי מלת שני כפל ממלת פנים. כמו שהיה י' כפל מן ה'. ואמנם סוד פני"ם בעצמו גם הוא כפלי"ם. והנה ל' תוך כפי"ם רמז על, כפים ישאונך פו תגוף באבן רגלך:
 
+> *The place (29). "That is the secret of נשיאות כפים with the ten fingers of the hands, the hands of the kohen, who is threefold"; כהן is "a man of two faces", three times פנים: "so faces come in ברכת כהנים, a threefold blessing" (Ps 91:14: "אשגבהו כי ידע שמי"). Sorcery "denies the household above" (Sanhedrin 67b); learning is the end of the child's forming.*
+
 <sub>10.72</sub> והוא למען לימוד ידיעת השם הנכבד שכן בסוף העניין אשגבהו כי ידע שמי. והוא סוד **נשיאות כפיים** בעשר **אצבעות ידים. שהן ידי כהן** שהוא משלש, בסוד השם חצי נ' כה'. והנה נ' כפלים כי כן כהן בעל שתי פנים. שהם שלש(ה) פעמים, פני"ם פני"ם פני"ם. ועל כן באו הפנים ב**ברכת כהנים** שהיא **ברכה משלשת**. וסוד שני פנים נ' פי שנים שהם שני פנים. נפשניים כשפניים בכח ל'.ואמרו ז"ל למה נקרא שמם כשפים מפני שהם מכחישים פמליא של מעלה. והיא שאות ל' מעידה עליה. כי הלימוד הוא תכלית יצירת הוולד. וידוע כי הבן הראשון הנולד מן אדם ומן חוה נקרא שמו קי"ן והשני הב"ל. והנה קין נקרא איש:
+
+> *"The world to come was made with י" (Menachot 29b), between four first names of mankind: אדם, חוה, קין, הבל.*
 
 <sub>10.73</sub> ועתה, ארמוז לך סוד אמרם, העולם הבא נברא ביו"ד והוא אמצעי לארבע שמות ראשונים ליצירת האנושות. ואלה הם:
 
 <sub>10.74</sub> א ד ם חוה קין הבל:
+
+> *אדם = 45 = 5 × 9: ה, the middle of 1-9; אדם is יה three times (15 × 3), as יה is whole (י) and half (ה).*
 
 <sub>10.75</sub> ביאור עניין זה הוא שגוף כל אחד ואחד ממנו היום מורכב בהרכבה דומה למציאות הרכבת אלה הארבעה גופים וכל איש ממנו בעל צורה ושמה המיוחד לה אד"ם והוא עיקר ברית האיש הזה הפרטי. והרמז בזה השם הוא שכולל ה' פעמים ט' גם ט' פעמים ה'. והנה ה' אמצעי בין המספר המחובר מן האחדים. מן אחד עד תשעה. והוא מתגלגל ומתהפך פנים ואחור מצד האחדים והעשרות מן אחד תשעה. ומעשרה ועד תשעים.
 
@@ -3353,7 +4122,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 והשלם רמז לרצוי בשלמים שהשם חפץ בשלם. והשלם מוסיף תמיד שלמות בהרכיבו מידותיו השלמות וחכמותיו העיוניות והמקובלות. והחסר בשברו את לבו ומוסיף שבר על שבר ישלם בריבוי השברים. והוא סוד כריתת ברית מילה לכרות הערלה שנבראת בטבע עם האדם והוא ריבוי דם ובשר שצריך לחסרם ואז יושלם החסר. והוא רמז כדי לזכור תמיד מאין נברא זה האיש. ושיזכור כי בשר ודם הוא ויכרות כחם וישפילם ויכניעם וישברם בראותו שהם מונעים שלמותו ועם שברונם יושלם:
 
+> *אדם as אי"ק, the first of each order; אלף, the first man, the master; "an inverted tree".*
+
 <sub>10.76</sub> ועוד סוד אד"ם הוא אי"ק. א' א'ב'ג'ד' י'כ'ל'מ'. והנו אל"ף והוא הראשון והנו אדם הראשון באמת וכוחותיו אלף ומתלמד ומתאלף. והוא שר ואלוף להנהיג כל המציאות הגופני והרוחני שהוא פרי להם. ושב שרש מוליד פירות ושרשים תמיד זה אחר זה בגלגול יבוא זה אחר סוד זה ועל כן נקרא אילן הפוך:
+
+> *אדם as אפר, דם, מרה; אמונה, דבור, מעשה; four times אם, the four elements, and blood like air.*
 
 <sub>10.77</sub> ועוד אד"ם פירושו בו א"פר ד"ם מ"רה. ופירשו בו עוד, שכולל, א"מונה, ד"בור, מ"עשה. אבל סודו ד' פעמים א"ם. כלומר צורה שומרת הרכבת ד' אמהות שהם ד' יסודות. ומפני שהם כולן מתנפשות על ד"ם נקרא א' ד"ם כלומר שראשיתם הוא הרוח. וכן אלף רוח גם דם רוח. הנה ב' רוחות לאדם. כי הדם חם ולח בטבעו כטבע הרוח בעצמו:
 
@@ -3361,7 +4134,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **103.** Five thoughts against five, like the fingers, "ונשקלים בשתי ידים בסוד כף זכות וכף חובה ימין ושמאל"; חשמל.
 
+> *Seed and formation, forty days; a table of letters by their units, tens and hundreds follows.*
+
 <sub>10.175</sub> ודע כי מי שאינו יור"ה כח"ץ אינו מוליד וכן מי שאינו יוד"ע סוד חצ"י הכו"ר שממנו כ"ח הציו"ר שמערב כח היוצר עם כח היצור עד ארבעי"ם שנ"ה שהם בכמות ארבעים יום ג"ד והם סוד הזרע העליון והתחתון בחבור גל"ש עם דמ"ת והם חתומים עם ת"ג שלד"ם ושמו בכ"ר והסוד בשלשתם ב'ג'ד' כ'ל'ם' ר'ש'ת' מתפשטת אל שלשה ראשים כבד לב מח וסוד הנותר ב' פעמים ד' הרי ח' שהוא מ' כמו שאמרתי ב' פעמים ח' הרי י"ו שהם פ' הרי מ"פ וכלל מספר או עילה ח"ת והנה מפת"ח שכב"ת זר"ע מן א' עד י' חתומה שת"י וער"ב והרמז ונתתי מפתח בין דויד על שכמו מ"פ שמו והבן מזה כי שני שינים של תפילין שני דברים הם והם שמרים שע"ר השמים גם יש ב"ם מפת"ח לפתוח פתחיו שהם ט"ט ופ"ת בשם טוטפת כ"ד פ"ת פתוחי חותם ווהשתכל באלה השמות ותבין דברי כולם וחנתי את אשר אח"ן ורחמתי את אשר ארח"ם א שה א יש:
+
+> *The letters set in rows by number (units, tens, hundreds).*
 
 <sub>10.176</sub> ח וה ר כן:
 
@@ -3374,6 +4151,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 <sub>10.180</sub> ג ל ש:
 
 <sub>10.181</sub> ד מ ת:
+
+> *Nine points in three orders (טצ"ץ) and the heads אי"ק; four kinds of rows.*
 
 <sub>10.182</sub> הנה אלה כולם ארכם ורחבם שווים ודע כי מספר עשר נקודות קשורו"ת נקראות עד"ן שהם עדי"ם ואלה במקום תשע נקודות לכל שלשת המינים של שלשת מעלות החשבון הראשונות שהכלל שלהם טצ"ץ. ונשארו מהם אי"ק שהם שלשה ראשים ומדריגותיהם ארבעה ראשים בדרך זו:
 
@@ -3397,15 +4176,23 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>10.191</sub> הנה אלה המספרים כולם כוללים חמש פעמים שכב"ת זר"ע לפי סוד מעשה מרכבה אשר הם ארבעה מינים שהם אדם אריה שור נשר ודמות פניהם פני אדם ועם אדם שעל הכסא הם חמשה שכוללים חמש מחשבות מתחלפות עם חמש שכנגדם. וסוד חמש מחשבות בסוד ספירות בדמות מספר חמש אצבעות שכנגד חמש ונשקלים בשתי ידים בסוד כף זכות וכף חובה ימין ושמאל. והמחשבות עם הפכיהם נודעות מחמשת שמות צורות אנשי המרכבה המערכה עם הרוכב שמדותיו שתים הפכיות ועל כן חשמל חש, מל, שותק, פוסק, מדבר. מהיר פוסק, עליון תחתון, אבל אדם, אריה, שור, נשר, הם ארבעה מלכיות. מלכות החכמים ומלכות העשירים אדם ושור מלכות הגבורים ומלכות המתגאים אריה ונשר:
 
+> *Who has left the four kingdoms and is crowned with the four passages becomes "brain, heart, liver" to them.*
+
 <sub>10.192</sub> אמנם מי שכבר נפרד מארבע מלכיות והשיג כנגדם סוד ארבע פרשיות והתכתר והתכסה בתוכם ונעשה להם מ"ח ול"ב כבד נקרא אליה"ם אלהים:
 
+> *The prophet on the Lord's throne, crowned with the crowns of circumcision (Abraham), Torah (Moses), priesthood (Aaron) and kingship (Solomon); he sees himself in a clear glass, the inner Urim and Tummim.*
+
 <sub>10.193</sub> והוא הנביא היושב על כסא יי בשלמה ומשה ואברהם ואהרן שנכתרו הם והדומים להם בכתר המילה וגלו העטרה ופרסמו מלכות היהדות ובכתר התורה במשה ובכתר כהונה באהרן ובכתר מלכות העשר והממשלה בשלמה ועל האיש הזה נאמר ועל דמות הכסא דמות כמראה אדם עליו מלמעלה והוא בדמותו מתדמה לו ומראהו הוא מראה דמות כבוד יי ורואה עצמו באספקלריאה המאירה לעינים וללב ושמה אורים ותומים פנימים כי החיצונים גם כן כך שמם אך הם אספקלריאה שאינה מאירה:
+
+> *Who knows the threefold Name knows He is in the heart: a point in the heart of the letter; דגש and רפה, כ"ה each: יה"י.*
 
 <sub>10.194</sub> ודע זה והבינהו מאד וההבדל שביניהם לא יכירו כי אם מי שהשיג אל"ה ואל"ה. והוא שהשיג ידיעת השם המשולש המיוחד על החכמ"ה והבינ"ה. וידע שהוא הויה בכל והיה בלב ויתגלה ממנו שהוא כבר בלב. והוא תוך הכל ואמצע הכל ושרש הכל וכולל הכל והוא בכל וענפיו ואמיריו ופירותיו הם הכל. וסימנו נקודה אחת בדגש בלב האות ועל כן שמו ד"ג ש' גם רפ"ה דגש מצד היותו ד"ג ב"א כולל כלל הספירות בארבע אותיות. רפה כולל בח"ה והנה שניהם כ"ה וסודם יה"י והיא המלה הראשונה ונולדה מחמש ספירות הנפרדות שהם א'ג'ה'ז'ט'. ודמות שניהם דמות קמ"ץ שסודו כדו"ר מקיף. והוא בנקודתו בדמות מפיק הנמצא עם ה"א לבדו כמו ויגבה יי צבאות במשפט:
 
 ### חלק ג · 10.212–10.219
 
 - **107.** The first verse of the Torah split, fourteen letters right and fourteen left: ten sefirot five against five, ten fingers; hand against hand (יד כנגד יד), the two tablets.
+
+> *Three root questions and three branches: why man, why the Torah on two tablets, why this nation at Sinai.*
 
 <sub>10.212</sub> אלו הם שלש שאלות ראשונות נקשרות זו בזו בידיעת השם. ועוד אלה תולדותיהם למה נברא האדם בזאת הצורה השכלית האלוהית בעולם השפל הזה. ולמה נתנה לו אחר שנברא תורה ומצוה בשני לוחות אבנים. ולמה נתנה לאומה זו שלנו המיוחדת משאר אומות בזמן מתן תורה ובהר סיני ובמדברו. ואילו הן תולדות השאלות הראשונות השלש וגם הם שלש:
 
@@ -3415,15 +4202,21 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>10.215</sub> ישראל:
 
+> *The secret of knowing the שם המפורש by the Name itself: thought is the beginning of all being.*
+
 <sub>10.216</sub> דע כי אני מגלה לך סוד ידיעת השם המפורש מה היא על פי השם המפורש בעצמו ואומר שהתורה התמימה מגלה זאת הידיעה לכל אחד ואחד מבני ישראל המשכילים באמיתת השם והוא כי כאשר ראה השם כי ראשית כל המציאות היא המחשבה והמחשבה היא המחייבת כל התולדות ותכלית כל התולדות היא ראשית כל התולדות המתחדשות:
 
 > *CLUE: the Torah's first verse, 28 letters, split fourteen right and fourteen left: ten sefirot, five against five, the ten fingers; "fourteen against fourteen", יד against יד, hand against hand, the two tablets. 10² + 4² = 116, doubled 232 = דבר יהוה.*
 
 <sub>10.217</sub> והיתה ראשית כל חכמה ובינה ודעת מחשבת התורה. רצה השם להתחיל מן התורה באות ב' ובמלת בראשית ובפסוק ראשון נחלק חצי לימין עם חצי לשמאל. והיו י"ד אותיות מימינות. גם י"ד אותיות משמאילות. והנה סוד עשר ספירות חמש כנגד חמש מספר עשר אצבעות. והיה סודם מן הצד האחד י"ד כנגד י"ד בסוד עשר"ת הדברי"ם הכתובים בשני לחות אבנים. וזה תדעהו מחשבון המרובע י' פעמים י' הרי ק' ד' פעמים ד' הרי י"ו והכל קי"ו כפלם בעבור החשבון השני הנה רל"ב הוא סוד דבר יי שהוא עשרים וששה שהוא כת"ר תור"ה והם עשר"ת הדברי"ם הרמוז למעלה:
 
+> *14 squared twice: 196 and 196 = ברכה and קללה; Genesis 1:1 with ישראל; "every verse, letter and word of the Torah divided by the Name divided between the two hands: the first letter, יוד, is יד", hand.*
+
 <sub>10.218</sub> עוד סוד שני י"ד עם י"ד בחשבון מרובע הם קצ"ו וקצ"ו וסודם ברכ"ה וקלל"ה ואם הם חמש"ה חמש"ה הם. חבר סוד בראשי"ת עם ישרא"ל. ותדע איך חבר השם בחצ"י הש"ם ריר"י הא"ש בריר"י הא"ש ותכיר שמשם נבראו האיש והאשה הנקראים זכר ונקבה והם אדם וחוה שכל התולדות בם נחתמו מאז ועד היום וכן יהיה תמיד כל עת שהעולם הזה קיים וכך צריך שתחלק כל פסוקי התורה ואותיותיה ותיבותיה על פי השם המפורש הנחלק בשתי הידים כי כן סוד האות הראשונה יוד ויד.
 
 גם ידו כחו. ותשאל ותאמר ואיך אמרת לנו כי זה השם הנכבד אין שתוף בינו ובין שם זולתו והנה כמה וכמה שמות מתחילין מן י' והנה יוסף ונקודו חלם גם ישראל גם יהודה זה חירק וזה שוא. ומה יורה יוד שלו יותר מיוד של יהודה וכמה אחרים. גם שמות אנשי האומות וכיוצא בהם אלפים ורבבות בשבעים לשונות מהם יודי שמות ומהם יודי פעולות ומהם יודי מלות. ואם כן במה יחרת לנו יוד של השם האחד או של השני או של השלישי כי הם לפי מה שכבר הודעתנו שלשה שמות מיוחדים:
+
+> *His questions deserve answers that silence all doubt.*
 
 <sub>10.219</sub> דע כי שאלותיך אלה הם שאלות מופלאות ראויות לכל חכם ונביא לשמעם ולקבלם ממך בשמחה וצריכות תשובה נצחת אחת או שתים או שלש כדי להסיר מלבך כל מבוכה בשאלות אלו לפי מה שיעדנו לגלות בזה מידיעת השם בשם:
 
@@ -3431,13 +4224,21 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **63.** "נתלו על השם המפורש הברכה והקללה" (as מפתח הספירות on Naso: blessing and curse are seals of the Name).
 
+> *Reward and punishment only as they touch the Name: the reward of who mentions it, in writing, speech and heart, and the punishment of who forgets it. Knowing Him is the highest service: "דע את אלהי אביך ועבדהו" (I Chr 28:9, the verse שומר מצוה gives the young kohen).*
+
 <sub>10.249</sub> ואני אין תכלית כוונתי לגלות סוד הגמול והעונש ומהותם לפי חלוק הדעות ולא להכריע ביניהם. כי אם בעניין השם בלבד לפי זכרונו במכתב ובפה ובלב ר"ל זכרון שם המפורש ובאומתינו בלבד כי לא נמסר לזולתה. ואבאר מהו גמול המזכירו ומהו ענש השוכחו. בין לכלל כל האומה בין לקהל מקהילה בין לרבים מהם בין לאיש האחד היחיד המיוחד. ואע"פ שאצטרך לשתף עם זה קצת חלקים מחלקי ספר המאמרות של ההגיון וגם כללים אחרים מענייני הטבע ומחכמת הגלגל מפני ההנהגה העליונה לתחתונים אבל העניין האלוהי שבין אדם למקום על צד הגמול והעונש ממנו על דרך החכמה וממנו על דרך הקבלה הוא הכרחי לי לדבר בו כי זאת היא הכוונה בכלל.
 
 ואומר תחילה כי מלת גמול בזה העניין שאנו בו מורה על שכר שהבטיח השם ליודעיו ולחושבי שמו חלף עבודתם אותו שעבדוהו העבודה שהוא חפץ בה יותר מכל העבודות האנושיות כי אין שום עבודה מעולה ממנה וכן כתי' דע את אלהי אביך ועבדהו להורות שזו היא העבודה המופלאה שאחר הידיעה באה. והיא תקות כל נביא וכל חכם ואחריתה ותוחלתם וחלקם ותמורת כל טובם בשני העולמות וזכותם ותכלית שכרם הטוב והפרס האחרון להם הוא ידיעתם את השם כי ממנה ידעו שהגיעו בעולמם אל תכלית האחרונה בכוונת בריאת האדם:
 
+> *As high the reward of remembering the Name, so low the punishment of forgetting it.*
+
 <sub>10.250</sub> ואם כן תבין מזה כי לפי מעלת הגמול והשכר הטובים היא פחיתות העונש. והחיוב והצער הגדול אשר אין פחיתות למטה ממנה. כלומר לפי גמול זכרון השם הוא עונש שכחת שמו:
 
+> *The place (63). "On the שם המפורש hang blessing and curse, good and evil, life and death": the three good ones come from the Name always; their opposites are only names for an absence.*
+
 <sub>10.251</sub> ואחר זה תדע באמת כי נתלו על השם המפורש הברכה והקללה והטוב והרע והחיים והמות ואל שלש מדות נמצאות מהשם ית' תמיד באות. והן הטוב והברכה והחיים והתורה מלאה מהם והם הייעודים שיעדום הנביאים תמיד להולכים בדרכי השם. והנה שלשת ההעררים שכנגדם אין להם מציאות כי אם בכנוי שמות בלבד והם הרע והקללה והמות ואינם נמצאים כי אם במחשבה:
+
+> *Aristotle's four kinds of opposites (Categories): relatives, contraries, privation and possession, affirmation and denial; evil is a privation and needs no maker; "He created the evil inclination".*
 
 <sub>10.252</sub> והחכם אמר בהגיון בספר המאמרות בשער השלישי כי המקבילות ארבעה מינים. שני המצורפים ושני ההפכים. וההערר והקניין. והמחייבת והשוללת. והביא משלים על פירושם ואמר. המשל למצורפים הכפל והחצי והמשל להפכיים הטוב והרע. והמשל להערר ולקניין העיורון והראות. והמשל למחייבת ולשוללת אמרך זייד יושב. זייד אינו יושב אלה הם דבריו וכבר מצאנו מי שהקשה על מקצת אלו הדברים. וכל שכן בעניין הטוב והרע שקראם הפכיים במשלו. ואע"פ שהביא ראיות נכונות לדבריו ואמנם המקשים לא הקשו עליו על דרך קראם הטוב והרע הגופנים הנמצאים הערר וקניין.
 
@@ -3448,21 +4249,29 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **30.** Five kohanim raising their hands: ten hands, fifty fingers raised like crowns looking upward; the Name of the Temple rises from the hearts to the heads and blessing and life come down.
 - **62.** The perfect ten who pray: a kohen, a levi, the chazan and seven of Israel, "ועל תנאי שיהיו כל העשרה הנזכרים יודעים את השם לשרתו ולברך בשמו".
 
+> *Thirty sefirot of world, year and soul, each written, spoken and thought: bodies are like writing (ink is matter, the letter's shape form, its vowel its soul), souls like speech.*
+
 <sub>10.283</sub> ומכאן תבין התחלפות מעלות המינים זה על זה ודרכי מדריגות המשיגים זה על זה בכל עניין ועניין. וממנו תבין סוד התחלפות הנפשות הנזכרות:
 
 <sub>10.284</sub> וקראתי הגופים נכתבים מפני שהם ככתיבות מתחלפות. והנכתב הוא גוף בעל חמר והוא הדיו ובעל צורה והיא צורת האות הנראת לעין. ונפש האות היא הנקוד המניעה. ושכלה היא הוראת הכנת חכמתה. ומקריה שחרות הדיו וארך האות ורחבו ועמקו המגלים צורתו כשיעורה:
 
 <sub>10.285</sub> וקראתי הנפשות נבטאות מפני הדמותם למבטא ואין מבטא באות כי אם, עם שתוף נפשה. והנפש אינה גוף אבל כח הגוף היא כמבטא בחמשה מקומות הפה:
 
+> *The ten thought sefirot of the world: ten separate intellects, nine for nine spheres and the tenth, the שכל הפועל, "the cantor or the king" whom the nine chose, as nine men choose a שליח ציבור: all answer amen after his blessings.*
+
 <sub>10.286</sub> ואלו הן י' ספירות שבעולם הנחשבות:
 
 <sub>10.287</sub> י' שכלים נפרדים ט' לט' גלגלים ואחד לגלגל העשירי והוא השכל הפועל. והוא הנקרא אצל התשעה שליח צבור או מלך. והוא כי כמו שיסכימו תשעה אנשים לבחור איש אחד להיותו מנהיג התשעה ומנוהו שליח צבור והוא עשירי והוא אחד מן העשרה כן תשעת השכלים מנו את השכל האחד שהוא העשירי להיותו מנהיג את הכל ותחילת הנהגתו היא בעולמו. ואחר כך כולם עונים אחר ברכותיו אמן וקדיש וברכו וקדושה ומודים כולם לסבה הראשונה ית' וית' שמו כמו שתשעת האנשים ושליח ציבור עמהם משבחים לשם. ונס ידוע שהמלך אינו מלך עד שימליכוהו העם ויקבלוהו עליהם למלך ויאמרו יחי המלך יחי המלך והמלך והעם עבדי השם ית' וקרא אלה הי' נחשבות מפני שיושגו במחשבה . הנה כבר מסרתי לך ל' ספירות שבעולם מנהיגי חלקי העולם:
+
+> *The ten written sefirot of the year: the ten days of repentance; three books opened (Rosh Hashanah 16b), against ספר, ספור, ספר; let a man see himself half guilty, half innocent (Kiddushin 40b): one mitzvah tips himself and the world to כף זכות.*
 
 <sub>10.288</sub> ואלו עשר ספירות שבשנה הנכתבות:
 
 <sub>10.289</sub> י' ימי תשובה שמראש השנה ועד יום הכפורים. ונקראו גם אלו נכתבים מפני שאמרו חכמים שהם הימים שכל באי עולם עוברין לפניו כבני מרון והם ימי הדין לכל. ויום הכפורים הוא יום חתימה לכל מכל. השאר הם ימי הכתיבה ומאז נגזרין כל הגזירות לכל השנה. ואמ' חכמה שלשה ספרים נפתחין ע"ה כנגד ספר ספור וספר וחלקום לשלש כתות של בני אדם. ואמרו צדיקים גמורים נכתבים ונחתמים לאלתר למיתה. בינוניים מצפצפין ועולים זכו נכתבים ונחתמים לאלתר לחיים לא זכו נכתבים ונחתמים לאלתר למיתה.
 
 ושם נאמר עוד לעניין יחשוב אדם עצמו חציו חייב וחציו זכאי עשה מצוה אחת הכריע את עצמו ואת כל העולם כולו לכף חובה. מכלל שהעולם כן תמיד הוא נחשב כאילו הוא חצי זכאי וחצי חייב כקטן כגדול והוא בלא ספק סוד גדול. אבל אין זה מקום ביאורו שם עלו לבארו. והיינו מעבירים הכוונה הראשונה גם אינו מה שאנחנו בו:
+
+> *The ten spoken sefirot of the year: the counting of the Omer, 49 days, the fiftieth their cantor: fifty gates of understanding, 5 × 10.*
 
 <sub>10.290</sub> ואלו הן עשר ספירות שבשנה הנבטאות:
 
@@ -3471,6 +4280,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 דע כי נ' יום הם עיקר שם הקדש בסימן יד"א שהוא יחד אדנ"י והם רמז לחמשים שערי בינה. וכך סודו נ' חמשים נחשבים בי"ה כיצד י' בה' או ה' בי' יצא לך חמשים ויחשבו כל חמשה לאחד בסימן ה' והוא הוא סוד שם אהו"ה כלומר כל חמשה לאחד ותכה חמשה בעשרה יצא החשבון חמשים ועל זה נכלל חשבון שרי עשרות ושרי מאות ושרי אלפים שכולם עשרות שלמים ונכלל עמהם חשבון חמשים להורות על החלוק הנקרא חצי מאה והנה אחד אחוז מן החמשים וכבר רמזנוהו.
 
 ועוד ה"ה מרובעים הם כ"ה עם כ"ה והם נ' ועל זה בא ברמז דברי אברהם לשם על אנשי סדום מנ' ועד י' והחסרון היה חמשה ועוד חמשה אחדים ועוד עשרה ועוד עשרה ועוד עשרה. שהיו נ' עם מ"ה ועם מ' ועם ל' ועם כ' ועם י' ולא פחת מי' כי כך היא והוא סוד הנבלמים כנגד הנבלמים. והיו אותם השמות אל"פ להורות על סוד החמשים הנזכרים. וידוע כי חמשה כהנים ב**נושאם את כפיהם** שהם חצי מניין תהיינה לכולם עשר ידות שהן חמשים אצבעות נשואות שהן כדמות תגין מסתכלין למעלה כי נשכח שם המקדש עולה מן הלבבות אל הראשים ונזכר השמות בעיות לא סתום מיד הברכות והטובות והחיים יורדים מלמעלה מכלל העליונים כולן ושוכנים במוחים ומשמיעים ללבבות וזהו וזיו ונגה מקבלים זה מהם ודע כי השמיטין והיובלות נכללין תחת זה הכלל:
+
+> *The ten thought sefirot of the year: His day of a thousand years; ששת = 1000; the hours of a divine day.*
 
 <sub>10.292</sub> ואלו הן עשר ספירות שבשנה הנחשבות:
 
@@ -3482,29 +4293,45 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ועוד למספר ב' אלפים שנה חבר אליהם ה' וקע"ג יום וי"ח שעות שהם אלפים שנה. שהם ח' שנים פחות ו' יום ויהיה הכל ת"ק שנה חסר ו' ימים . ועוד חבר אליהם קמ"ד שעות שהתקבצו מן י"ב פעמים י"ב שעות שהם ו' יום מן כ"ד שעות לכל יום ויום ויהיה המספר שלם ת"ק שנה שהם חצי יומו של הקב"ה:
 
+> *A thousand sefirot, a thousand years: the phoenix (חול) that would not eat from the tree, lives a thousand years and is renewed (Bereshit Rabbah 19:5).*
+
 <sub>10.295</sub> וצריך מזה שתתעורר לחשוב אלף ספירות שבהן תכלית ההשגה והם אלף שנים. ורמזם וכחול ארבה ימים. הוא חול הנזכר באיוב שכל העופות אכלו מעץ הדעת והוא לא אכל ממנו. ואמרו עליו בבראשית רבה הכל שמעו לה חוץ מעוף אחד ושמו חול הה"ד "ואומר עם קני אגוע וכחול ארבע ימים" (איוב כט'). ועוד חלקו בו שני חכמים ר' ינאי ור' יודן זה אומר אלף שנים הוא חי לסוף אלף שנה אש יוצאת מתוך קנו ושורפתו והוא משתייר בו כביצה והוא חוזר ומגדל אברים וחיי. וזה אומר אלף שנים הוא חיי ולסוף אלף אלף גופו כלה וכנפיו מתמרטין ומשתייר בו כביצה והוא חוזר ומגדל אברים וחיי:
 
 <sub>10.296</sub> ויש תחת זאת ההגדה פלאות תמים דעים נעלמים מאד. וכבר ידעת אמרם שאדם הראשון דינו היה לחיות אלף שנה אלא שנתן מהם ע' שנה לדוד המלך. וחיה הוא תתק"ל שנה כמו שכתוב בהגדה. ורמז חול הוא הוא אמרו לפי דרך הנסתר שבו, "אשר שמתי חול גבול לים חק עולם לא יעברנהו" (ירמיה ה' כב'). תבינהו מסוד חק עולם שסודו עמ"ק חו"ל. וסוד חק העולם הוא סוד להט החרב המתהפכת בסוד הים המתהפך מהשכל כאשר יתהפך וילון הספינה מכח הרוח המרחפת על פני המים. ובהתהפך הוילון מפני הרוח תתהפך הספינה במים ובסיבת הרוח ההוא המשתנה המחלף המתחדש ישתנו ויתחלפו הלבבות של אנשי הספינה. אם לטובה אם לרעה אם למות אם לחיים:
+
+> *A hundred blessings a day (Menachot 43b), ten hundreds: a thousand thoughts.*
 
 <sub>10.297</sub> וכן ימי החול שיש מהם שש"ת ימי בראשית והם אלף כל מאה אחת. ורמז לאלף שב"ע ברכו"ת ורמז למאה מאה ברכות שחייב אדם לברך בכל יום ומפני שהם עשר מאות נקראו עשר ספירות. וכן ספירות מחשבות. והם אלף מחשבות נחשבות מן אחד ועד אלף. והנה ימים הם שנים. והחול קיים על חול לא חלקו על זמנו כי דעתם שווה בשאלף שנים הוא חי. ולא חלקו על כמות מה שישאר ממנו כי שניהם אמרו כביצה והוא שיעור חזרו אל הטבע הראשון.
 
 שכל עוף נברא ממנו כלומר מן הביצה וגם לו חלקו על טבע גדולו כי טבע כל עוף לגדל אברים וחיות. אבל חלקו על איכות הפסד צורתו והתהפכותו מטבע שלם בפעל אל טבעו שבכח. והוא שזה אמר אש יוצאה מתוך קנו ושורפתו כעניין האומר, "רוחכם אש תאכלכם" (ישעיה לג' יא'). ואמרו ולהט אותם היום הבא מלמד שתצא אש מגופן של רשעים ושורפתן. וזהו אמרם גופו כלה וכנפיו מתמרטין כעניין האומר, "ועסותם רשעים כי יהיו אפר תחת כפות רגליכם" (מלאכי ג' כא'). אשר גופן כלה וכחותיהם נושרים מאליהן. והבן המשל והנמשל. ותדע דעת הממשל בזה וממנו תבין תועלתו גם כן:
 
+> *The place (30). The ten written sefirot of the soul: the Ten Commandments on the tablets, "and the ten fingers of the hands, five against five, also among the written", and the ten toes.*
+
 <sub>10.298</sub> ואלו הן י' ספירות שבנפש הנכתבות:
 
 <sub>10.299</sub> עשרת הדברים הנכתבים בלוחות ומהן התפשטו כל העשרות שבתורה בין לטובה בין לרעה. כי לב בנפש כמלך במלחמה. גם עשר אצבעות הידים חמש כנגד חמש גם הם מכלל הנכתבות כי כל האברים דומים לכתיבות בעלות צורות מתחלפות. ולפיכך אין ראוי להאריך בביאור דברים אחרים נגלים . גם עשר אצבעות הרגלים מכלל הנכתבות הן:
+
+> *The ten spoken sefirot of the soul: "the ten Names the high priest said on Yom Kippur" (Yoma 39b), the ten pronouns, the ten categories.*
 
 <sub>10.300</sub> ואלו י' ספירות שבנפש הנבטאות:
 
 <sub>10.301</sub> עשרה שמות שהיה כהן גדול מזכיר ביום הכפורים. וכל עשרה כנגד עשרה הקונים נמשכים אחריהם. וכן עשרה שהם עצם אחד. ותשעה מקרים במאמרות הפילוסופיות. ורבו העשרות בזה המין והם ידועים. גם כל העשרות הנמדדות והנשקלות נכנסין תחת זה הכלל. כגון המספרים מאחד עד עשרה ומעשרה עד מאה וממאה עד אלף ומאלף עד רבבה וכן השאר כולן עד אין קץ:
 
+> *The place (62). The ten thought sefirot of the soul, "roots of roots": ten Jews praying, nine led by a cantor, but only a ten that holds "a kohen, a levi, a cantor and seven Israelites", better all Levites or kohanim with the high priest as cantor, "and on condition that all ten know the Name, to serve Him and to bless in His Name".*
+
 <sub>10.302</sub> ואלו הן י' ספירות שבנפש הנחשבות:
 
 <sub>10.303</sub> והן שרשי השרשים. והם עשר נפשות יהודיות של עשרה אנשים מתפללים לשם יתברך תמיד במניין שלם תשעה מתנהגים ואחד חזן מנהיג אותם כי על פיהם הכל מתגלגל אבל לא כל עשרה משלימים הכוונה הזאת כי אם עשרה שיש בהם כהן לוי וחזן ושבעה מישראל כל שכן אם כולם לויים או כולם כהנים וכהן גדול חזן. כי זה תכלית השלמות ועל תנאי שיהיו כל העשרה הנזכרים יודעים את השם לשרתו ולברך בשמו. ועל כל תנאי צריך שיהיה החזן יודע את השם בשם. הנה כבר התבארו לך תשעים ספירות המתגלגלים במציאות מעשר לעשר ושים לבך להבינם יפה:
 
+> *All from the ten sefirot of ספר יצירה: a hundred with their branches.*
+
 <sub>10.304</sub> ואחר שביארתי לך דעת חכמי הקבלה בספירות אומר לך שהכל התחייב מעשר ספירות בלימה ונמנו עמהם הכל מאה. ואין צורך פה לדבר בראשונים ודי במה שספרנו בענפיהם:
 
+> *Now the ways of combining letters; ספר יצירה and his own commentary on it.*
+
 <sub>10.305</sub> ומכאן ואילך אחבר אל מה שקדם דרכי צירוף האותיות וכבר נכתב בספר היצירה גם על שכתוב בו אסמוך בפירוש דבריו ועל כן לא אכתוב פה דבר בפירושו ולא עוד אלא שכבר פירשתים גם אני בפירוש מיוחד לעצמו גם פירשוהו רבים ולולי תועלת צירוף האותיות והיותו הכרחי לדעת סדריו ומועיל מאד בידיעת השם לא הייתי כותב בו דבר ממנו ועל כן לא אכתוב ממנו כי אם ההכרחי והמועיל והצריך להודיעו לחכמים בלבד והשאר יבוקש במקומותיו וימצא כמו שהוא להעמיק בעניין זה אחר דברי אלה הרשות בידו וישר כחו:
+
+> *צירוף is the first thing a kabbalist teaches another, once he has the traits: fear of Heaven, modesty, love of learning, "שומר מצוה", seeking the Name for its own sake.*
 
 <sub>10.306</sub> דע כי צירוף האותיות הוא הדבר הראשון שהמקובל מלמד למקובל אחר מכיון שהוא בעל מדות טובות ירא שמים שונא בצע אוהב האמת רודף לשם צנוע נדיב לב שפל רוח נוהר מעבירה שומר מצוה חכם מבין משכיל אוהב הלמוד זריז משתדל לדעת התורה לשמה. שמח בשמעו דבר חכמה מפי כל אדם מתחבר אל החכמים אוהב הספרים ומכבדם אוהב את אוהביהם ומכבד את יודעיהם דעתו תמיד עם החכמים ואפילו בעת העלמם ממנו חושק לדעת את השם בשם לא מצד הגמול שיהיה לו ממנו ולא מפני פחד ענשו אם לא ידענו אלא מפני שנתאמת לו סוד המציאות בהויה ובהפסד ונגלה לו סתר מתן תורה וידע כי עץ חיים היא למחזיקים בה ותומכיה מאושר והכיר כי האמת ואפילו אם היא כנגד מחשבתו היא ראויה שתאמן מצד היותה אמת ובקש אחר כל אלו המדות הטובות ודומיהן להיותו מכלל אותם השלמים שהוציאו שכלם מן הכח אל הפעל וחתר לדעת באיזה דרך ישיג זה אם על פי רוב למוד מקרא או משנה או התלמוד או החכמה או הקבלה.
 
@@ -3514,6 +4341,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **93.** The alphabet in its triples, from אבג to רשת, sixty letters; the first word of the Name of 42, אבג יתץ, "הוא הראש והוא שם עליון", and its last, שקוצית.
 
+> *The great combination in threes, for Hebrew roots are three letters (פעל); some names have two letters, some words one (the ה of "הלה'").*
+
 <sub>10.509</sub> ומהנה אתחיל ואומר כי סדר הצירוף הגדול הכללי הראשון הוא בעל השלש אותיות מפני שהוא השלם וזה מפני שהשרשים השלמים הם כוללים בלשון הקדש שלש אותיות יסודיות באותיות פעל שעליהם שקלו כל השרשים ואמרו, פה הפעל עין הפעל למד הפעל. והשמות יש מהם בעלי שתי אותיות כשם נח חם גד דן וכן רבים. והמלות יש מהם בעלי אות אחת כמלך ואנכי שהוו קשר עם המלה ובאה במקום מלה ולא מצאנו אות לבדה במקום מלה כי אם אות של ה' ליי חגמלו זאת כי ההא לבדה לפי הקבלה לסוד גדול אין זה מקום ביאורו.
 
 ויש פעל בין שתי אותיות לפי השרש כגון קם שב אבל עם כל זה חשבום שלש ושמו י' או ו' תוכם. וכן יש פעלים שאין בם מכל השרש כי אם אות אחת מורה על מהות השורש כמו, הכה, הטה. הזה, במלות ויט, ויך, ויז, כי ט' כ' ז' הם לבדם נמצאים בשלשת השרשים האלה. ויש שם בן שלש אותיות כגון, משה, לוי, קין, הבל, אדם, חוה. ויש בן ארבע כגון, יצחק, יעקב.
@@ -3522,13 +4351,19 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 י', י"ה, יה"ו, יהו"ה. י', י"ה, יה"ו, יהו"ה. י', י"ה, יה"ו, יהו"ה. הרי כולם יר"ו שלם סימן ג"ל עד וכבר רמזנוהו למעלה. אבל הכוונה פה היא להודיע סדר החכמה האלוהית בצירוף השלם שהוא מצורף בספר היצירה שפירשתי בגלגול צירוף אותיות ראשונות כוללות סוף תוך ראש שהוא סתר גלגולם. ואציירם לך פה במפתח ראשון לבד שהוא ג"ל ג"ל ראשון:
 
+> *The alphabet in three rows, each turned one place.*
+
 <sub>10.510</sub> א ב ג ד ה ו ז ח ט י כ ל מ נ ס ע פ צ ק ר ש ת:
 
 <sub>10.511</sub> ב ג ד ה ו ז ח ט י כ ל מ נ ס ע פ צ ק ר ש ת א:
 
 <sub>10.512</sub> ג ד ה ו ז ח ט י כ ל מ נ ס ע פ צ ק ר ש ת א ב:
 
+> *"The key to every gate": read straight it gives the overlapping triples (in his ספר יצירה commentary closed).*
+
 <sub>10.513</sub> זהו המפתח לכל השערים לדעת הסדר האלוהי המופלא ואתה רואה סתרו המשלש ויקרא בשווי בארכו ברחבו אך בספר יצירה פירשתי מסודר סתום גם דרכו ישרה:
+
+> *The 22 triples: אבג, בגד ... שתא, תאב.*
 
 <sub>10.514</sub> אבג בגד גדה דהו הוז וזח זחט חטי טיכ יכל כלמ:
 
@@ -3548,6 +4383,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 כי ה"א ראש הראשים ואינה נמצאת כי אם לבדה בזה הסדר. וה"ה סוף הסופים וגם היא יחידה בזה הסדר. וכן קרה לכל ראש הראשים עם כל סוף הסופים בזה הסדר משנים ועד עשרים כלומר מן א'ב'ג' ועד ר'ש'ת' כי א' ראש הראשים. גם ת' סוף הסופים. והם ששים אותיות ושניהם מיוחדים והשאר כולם כפולים ומשולשים. הכפולים הם ב"ש ב"ש. והשאר משלשים בזה הסדר. ומפני שהיו אלה בצורת א'ב'ג' שהיא הצורה אשר קדמה לכל נכללה בשם ה"א. והיה מספר הנשאר הנשארים י"נ. והיה סימן הכל האי"ן. וזאת הצורה כך שמ"ה אינ"ה וממנה המציא ה' יתברך תה"ו הנקרא י"ש מאי"ן, באח"ת:
 
+> *"אני יהוה הוא שמי" (Isa 42:8): the Atbash pairs in sixes, face and back: fire, air, water.*
+
 <sub>10.518</sub> וכבר רמזתי למעלה סוד אמרו ית' אנ"י יהו"ה הו"א שמ"י. והיה זה הסדר כך. א"ת, ב"ש, ב"ש, ג"ר, ג"ר, ג"ר. וסודם ששה ששה פנים ואחור. וסוד ששה, א"ש רו"ח מי"ם. וכדי להשלים הכל באו אחר כן שת"א עם תא"ב שהם א"ת, א"ת, ב"ש. והיו הכל משולשים:
 
 > *אבג + בגד + גדה = 6 + 9 + 12 = 27 = טובי: "I will pass all My goodness (טובי) before you" (Ex 33:19).*
@@ -3564,7 +4401,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>10.522</sub> והנה המספר כ"ב פעמים תפ"ד תיבות. וכן מספר האותיות ס"ו פעמים תפ"ד אותיות. וכל עלה ועלה בו כ"ב פעמים ס"ו אותיות שהם כ"ב פעמים כ"ב תיבות וסוד כ"ב תפ"ד הוא א'ב'ג' י'ת'ץ' והוא מכתב ד"ם או כת"ב מד"ם. והוא הרא"ש והוא ש"ם עליו"ן. ומן א'ב'ג' עד ר'ש'ת' שהם ס' אותיות והם ב' תיבות. סודם יחד שניהם מסוף וכללם שקוצי"ת ושניהם ברי"ת קש"ת ומאלה תבין כל הנשארים כולם ותדע ותשכל מן מוצא דבר כי צירוף האותיות הוא שורש לידיעת סדרי כל החכמות אשר גלם השם לבני אדם ולא עוד אלא שזה כולו עולה בלי נקוד אבל עם הנקוד עולה לחשבון אין חקר לו:
 
+> *This world is dark of itself; its lights are lent from outside, like a deposit.*
+
 <sub>10.523</sub> וצריך שתעורר משנת העולם הזה אשר כולו חשך עם כל אור יומו ואשו ואור אבניו היקרות ולפידיו. ואור שמשו ואורירחו ואור כוכביו. שהם אורים באים ומתפשטים בו ומשפיעים עליו מחוץ ממנו כי בהעדרם שב חשכו על עצמו ובבואם עליו יחשב אורם כאלו הוא אור שהוא שלו ואינו שלו בשום פנים כי בבוא מונע בין שניהם בין המשפיע והמקבל אין קיום קבול למקבל מכל מה שנחשב שקבלו. אם כן לא היה אצלו כי אם בדמות דבר מופקד ביד אדם מיד בעליו שבכל עת שבעליו רוצה פקדונו לוקחו ונשאר מי שהופקד אצלו הפקדון ריקם ממנו. ואם לא נהנה ממנו הנו כשומר חנם. ואם יהנה ממנו הנו כשומר שכר . ואם נתן לו על מנת שיהנה בהשתמשו ממנו הנו כנושא שכר. ואם פעל בו כרצונו די ספקו הנו כפועל:
+
+> *Being and passing, father and son: a father is a father in act only once he begets.*
 
 <sub>10.524</sub> ואשר המשלתי לך באור היומי והחשך הלילי ודומיהם אל הפקדון ושהם יורו סוד ההויה וסוד ההפסד ושזה סבת זה וזה נמשך אחר זה בבוא זה אחר סוד זה הוא סתר כל התולדות והבנים דוחין את האבות. והבן הוא המתחדש והוא בעצמו האב בעת שהוליד בן. נמצא שהאב אב לבן והבן בן לאב והאב בן בפעל תמיד והבן בן בפועל תמיד. והאב טרם שיוליד אב בכח וכשיוליד שב אב בפועל. וכשהוליד אז הוא אב ובן בפועל אב בערך אל בנו בן בערך אביו. והבן אב בכח לפני הולידו והוא שקראנוהו בשם אב וכשהוליד נקרא אב מצד התולדת שהוליד. ומזה תבין שהנפשות אחר שהם כולן פקדונות ואחר שאינם מכלל עצמי העולם השפל החשוך הזה כפי השתמשותם בעצמם ובכליהם יהיה גמולם וענשם:
 
@@ -3576,11 +4417,17 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **72.** Not Abulafia: Gross's preface to מצרף השכל quotes chapter 8 of R. Yehuda Albotini's סולם העליה (L61900-62139). Combining the letters in thought, "על הדרך שהיה עושה הכהן הגדול בהזכרתו השם המפורש ביום הכפורים" (the Temple service, not the blessing).
 
+> *Gross's preface to the volume, quoting R. Yehudah Albotini's סולם העליה (not Abulafia): the letters themselves, combined and moved by their vowels, teach knowledge; "Bezalel knew how to combine the letters with which heaven and earth were made" (Berachot 55a); Rava made a man (Sanhedrin 65b).*
+
 <sub>L62074</sub> אח"כ בשיטה היו"ד חזרנו לצרף הגימטריא על דרך חלוק וחיבור הנזכר לעיל, כדי להשלים המאמר בו בהודעה שמהשכינה יבא כח לשכל האדם, והכל צריך שיהיה בחכמה, שאם לא יעשה אלו הצירופים והדלוגים בחכמה ובבינה ובדעת ובדקות המוח והפשטת השכל מהכוחות הגשמיות, ובחשק רב ללמוד החכמה, לא יגיע לו מהשלמות מה שראוי לבוא. אבל כאשר יתן אל לבו להתבודד ולהעמיק ולהבין עומק העניין ושורשו בדרכים אלו, ידע בודאי שטבע האותיות בעצמם וגלגולם וצירופם עם תנועתם בנקודתם, שאני עתיד לפרש בפרק הבא, הם הם המלמדים לאדם דעת ותבונה, ומגלים לו רזי תורה, וסתרי החכמה, והם הם המלאכים הנדמים אל הנביאים במראה הנבואה.
 
 כי מכ"ב אותיות וצירופם וגלגולם נבראו המלאכים, ונעשו כל היצורים. וכמו שיש בטבע האש לחמם, ובמים לקרר, כך יש בטבע האותיות עצמם לעשות כל מיני היצור, והבקשה למזכירים אותם בחכמה ובדעת. ועל דרך זו אמרו רז"ל "יודע היה בצלאל לצרף אותיות שבהם נבראו שמים וארץ". וכן שאר כל הנביאים והחסידים שבכל דור ודור, באמצעות צירוף האותיות וגלגולם ותנועתם היו עושים ניסים ונפלאות, ומהפכים סדרי בראשית. וכמו שמצינו מבואר בתלמודינו הקדוש שרבא ברא גברא ושדריה לר' זירא וכו'.
 
+> *Albotini on skipping (דילוג): taking letters from heads, middles and ends, or spelling them out, to build new words.*
+
 <sub>L62100</sub> ונשוב לכלול עניין זה הפרק בביאור הדילוג בקיצור, ואומר שכאשר תעיין היטב במה שנתחדש בזה הפרק בעניין הדילוג והקפיצה, תמצא זה הדילוג כלול ונחלק בב' פנים. הא' הוא לקחת אותיות כמו שהם מר"ת או מתוכם או מסופם, או מעירוב ראשם עם תוכן, או תוכן עם סופן, או סופן עם ראשן, ולבנות מאותם האותיות עצמם שמות ומלות אחרות וצירופים אחרים מגימטריא, אם בדרך הצירוף ההכרחי או בדרך החילוק והחיבור או בדרך החילוף והתמורה והחציבה והמשקל. והאופן הב' הוא לקיחה אות א' או ב' או יותר מתיבה אחת, או מתיבות רבות, ולמלאות אותם האותיות במבטא, הן כולם או קצתם, ולבנות ולצרף מהאותיות ההם אשר לקח והמציא וחידש, תיבות ושמות אחרים, ולדלג מהם מדרך אל דרך מהדרכים הנזכרות באמצעות אות או מלה מתחדשת ממילוי מבטא של כל האותיות, או מקצתם.
+
+> *The place (72), still Albotini: practise until the combinations run in the mind without pen, "as the high priest did when he said the שם המפורש on Yom Kippur, combining and rolling it in his mind and thought, his mouth and tongue outside, needing neither to write it nor to read it from a book".*
 
 <sub>L62115</sub> ומהכללים האלו יכול מי שחננו ה' חכמה ודעת, להרחיב שכלו, ולשוט בים החכמה לעשות ספרים הרבה אין קץ בשכלו הרחב, ולהגיע אל השלמות כפי כוחו והשתדלותו, ואע"ג שעניין זה הפרק מאופני הדילוג הוא עמוק וקשה לעשותו בתחילת המחשבה, דע בודאי שכאשר יהיה אדם זריז ומהיר ורגיל מאד בעשיית הדרכים הקודמים הנזכרים בפרקים הקודמים נקל מאד מאד יהיה עליו לעשות דרכי הדילוג. וירגיל עצמו בו ובשאר הדרכים בכותבו אותם על ספר בדיו פעמים רבות כ"כ זמן, עד שיהיו משוננים בפיו ולשונו ובשכלו כמו שרגיל לקרוא במהירות פסוק ק"ש אשר למדו והורגל בו מנעוריו.
 
@@ -3588,9 +4435,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>L62142</sub> ואסיים בהבטחת זכריה הנביא, "ועמדו רגליו ביום ההוא", "ולא יהיה כנעני עוד בבית יהוה צבאות ביום ההוא".
 
+> *The editor's words end here; Abulafia's commentary on his own prophetic books begins.*
+
 <sub>L62146</sub> עד כאן דברי העורך.
 
 <sub>L62152</sub> במראה אליך נודעתי למען תספר לעמי כי יהוה שמי, בחלום אדבר בך למען תגיד לעמי כי אהיה [...]
+
+> *"I, Abraham the small, studied before Raziel my master thirteen years": Raziel (= אברהם, 248) is Abulafia's own prophetic name; seven books of prophecy, and a dream commanding him to explain them by their hidden sense (Job 33:14-18).*
 
 <sub>L62158</sub> דע כי אני אברהם הקטן למדתי לפני רזיאל רבי י"ג שנה ועדיין לא יכולתי להבין דבר מכוונת ספריו. ואחר כן נתברר לי קצת עניין מסתרי ספרי נבואותיו אשר הם שבעה ספרים. ששה מהם ספרים שלמים ואחד מהם קראו "הפטרה" והוא חצי ספר. ושמות ששת ספריו הם: "ספר מליץ", ו"ספר איש אדם", ו"ספר הברית החדשה", ו"ספר העדות", ו"ספר חיים", ו"ספר הישר". ואני בהיותי מחשב בנבואות ההם, ובהיותי מדבר בם ומעריכם על דברי הנביאים הראשונים ע"ה ובכתבי מהם קצת לקצת אהבי ומכירי ורעי, ראיתי בחלומי והנה בשעפים ישיבוני בחזיוני הלילות אחר נפול תרדמה על אברי, ופחד קראני ורעדה ורוב עצמותי הפחיד, ורוח על פני יחלוף תסמר שערת בשרי, ויעמוד כדמות נמצא לפני ולא הכרתי מראהו תמונה עם תנומה לנגד עיני ודממה וקול שמעתי.
 
@@ -3603,6 +4454,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **55.** The names straight and reversed, "ככתוב ושמו את שמי על בני ישראל ואני אברכם".
 - **56.** "אמור להם" as an acrostic; "והשם רצה לברך הקהל".
 
+> *ספר איש אדם explained: איש אדם rearranged is אשמדאי; the small Name יה, father and mother; "לך דומיה תהלה"; "ותמונת ה' יביט" (Num 12:8): he gazed at the letters of the Name and they told him every hidden thing.*
+
 <sub>L63544</sub> איש אדם לדה מרויה אשת הכבשטיאל הזקן לו לעת זקנתו במדינת קרססטה אשר במלכות נגורא אחרי מלאת מספר ימי הגולה. פעמים רבות אכתוב לך ביאור כל עניין ועניין אות באות תיבה בתיבה, ופעמים רבות אודיעך מכלל העניין צירוף תיבה מן התיבות, ופעמים אדלג זה וזה כי אסמוך על מה שכבר רמזתיו, או על מה שאני עתיד לרמזו. או בספר ההוא בעצמו שאני מדבר עליו או במי שקדם לו או במי שיבוא אחריו אם הוא מן האמצעיים.
 
 ומזה כי איש אדם נודע שהוא אשמדאי מצורף והוא סוד גדול. והנה מרויה הוא סוד השם הקטן והוא אמו וסודו י"ה אב ואם הוד האדם. והם בזה מולידים בן אחד ושמו גם כן בן בהו. אמנם זנבו חזן והוא מזיח דונה: נודה והדן. כי שם אדני נודה.. והוא. "לך דומיה תהלה אלהים" (תהלים סה ב). הם כי לא, והנה אלהים, אהב החכמה, ועל כן הוא מדבר בחלום בחולם. כמו שנאמר "בחלום אדבר בו" (במדבר יב ו).
@@ -3610,6 +4463,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 והנה נקרא זה החזיון, אמנם אדני הוא המחזה באדם וידבר בנביא, ובנביא העלה ה' את ישראל ממצרים ובנביא נשמר. ואמנם יהו"ה הוא חזהו חוזה חזוה. וזהו "ותמונת יהוה יביט" (שם ח) כלומר היה משתכל באותיות השם הזה ובדרכיהם והיו מגידים לו כל נעלם. והעד כי ותמונת יהו"ה יביט בגימטריא בשם יהו"ה יביט, כי מספר ם' סתומה של השם עולה ת"ר. ועוד שני כי ראשי שלשת התיבות הם השם הפוך מן סופי תיבות של "כי שמי בקרבו" (שמות כג כא).
 
 והנה זה מקריב כבשיו וסוד ראשיו כש"ב כי אם תדע סודו הוא ישימך בקרבו גם ישיבך במקור ואליו יקריבך בשמו. וזה יעשה על יד מיכאל שר של ישראל שהוא שרש לישראל גם לקהלות. ועוד שלישי סופי תיבות שהם תה"ט וסודם שמו המיוחד מקור חיים או סיר נפוח לרשעים, שהוא חרון סיף ולצדיקים ירח נוסף ומרשעים חסר פניו. וכפי זו הדרך הם כל הסודות.
+
+> *The place (55). "The key to the treasuries of the chariot": good and evil in every word; the names in the book (places, people) are reversed on purpose: "all the Torah and all speech is straight and reversed ... the knowledge of the Name is above all wisdom, and on it hangs the blessing", "ושמו את שמי על בני ישראל ואני אברכם".*
 
 <sub>L63580</sub> ודע שזה מפתח גנזי חדרי המרכבה ושמח בו מאד על שאני מוסרו בידיך ושמרהו מאד כבבת עיניך. והוא שכל דבור ודבור אתה מוצא בו טוב ורע בהכרח פעמים, כלומר רעות רבות וצרות גם טובות רבות וסודות וחכמות נפלאות ועמקות נוראות. ואמנם שמר בם סימן סמו"ט ולעולם לא תמוט. ודע שסופי תיבות זה הרמז רעה"ב וסודם סם הרע טוב סם הטוב רע, מסרו הטבע ואתה סור מהטבע. "סור מרע ועשה טוב בקש שלום ורדפהו" (תהלים לד טו).
 
@@ -3619,13 +4474,19 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ועל כן ידיעת השם היא למעלה מכל החכמות במעלה ובמערכה, ועליה תלויה הברכה, ובעדה תשוב לנו המלוכה, ואם היא ישרה והפוכה. ואלה השמות הראשונים הפכתים וישרתים לך וכן תעשה אתה לנשארים במקום שתמצאם כאלה הפכם ובדרך זו משכם. ככתוב "**ושמו את שמי** על בני ישראל ואני אברכם" (במדבר ו כז). וסוד א"ת שמ"י יש"ר והפו"ך מעי"ד עדי"ם עת השפיע בדורנו השמות.
 
+> *כה and לה combined, in heaven and on earth: the כה of "כה תברכו" and the לה of "להם" (a line damaged in the OCR).*
+
 <sub>L63619</sub> הכה בשמים והכה בארץ כה בארץ ולה בשמים כה בשמים ולה בארץ לה בארץ וכה בשמים לה בשמים וכה בארץ [שורה משובשת ב-OCR; לבדוק מול הסריקה]
+
+> *The place (56). "And the witness, אמור להם": ברכה, קהל, לבקר, הלכה rearranged; "the Name wanted to bless the congregation". Hoshea became Yehoshua at fifty (נ"ן): "שלום שלום לרחוק ולקרוב"; six times שלום in the chariot, for six edges.*
 
 <sub>L63629</sub> והעד **אמור לה"ם** ראשי תיבות שכל סימן היה להם, וידוע שהי"ה לה"ם כ"ל סימיך והוא: ב"ל כהך היה סלם לשמל לקהל קל לה הכבד ברכה. והשם רצה לברך הקהל לבקר הלכה ואתה יהיה לך הכרה לקבל כל בזה התברך וישר [הפך]. ודע כל משלל הבבלים אשר זכר רזיאל הורה בהם כי עד היותו בן נו"ן לא יקרא שמו בשם יהושע משרת משה. והיו"ד רמז לי' "ויקרא משה להושע בן נון יהושע" (במדבר יג טז).
 
 חבר ל"ה י"ה הרי נ' והנה כ"ל ונשאר שו"ע שו"ע. וסודם "שלום שלום לרחוק ולקרוב אמר יהוה ורפאתיו" (ישעיה נז יט). כי אז יהיה קרוב לשם אחר היותו רחוק, וידע שמו לשלום, נ' קם ברית. והנה סוד שמאל שמאל בני שלשים, כלי מעשה מרכבה, משמש ללב, מדת הרחמים, שלום שלום, מדת רחמני, מדת רחמין, בשתים, והנה שש פעמים שלום במרכבה, בשלש סבובים, ביסוד משלש, והם לשש קצוות, ועל כן עש"ו גם כן, שסודו שת"י, שהם שני יצרים, וער"ב, שהם ארבעה, הרי שש"ה, כוללים אש רוח מים, לפאות ששה.
 
 ואלה הם הנשמרים ר"ל השמרין אשר עליהם יה"ן שמר שם סהר. שר עלה, הקרש, שנים נהפכים, י"ה מתהפכים, מפני כי י"ה שמרים ששה. ועל כן סוד החותם י"ה ששה. כת"ר עשרים שערים, מפרש, והנה עשרים עשרים עשרים, סודם ראש השנה גם בית המקדש.
+
+> *The book's names decoded: נטרוביאל = 26 + מצפ"ץ, "the spirit of the Lord God"; ברדהואל is Raziel son of Shmuel, Abulafia himself; the four powers; a molad and Metatron.*
 
 <sub>L63659</sub> והנה תדע כי נטרוביאל הוא נטרוני לפי פשטו וסודו כ"ו מצפ"ץ. והנה הוא רוח יהו"ה אלהים, כוש, כורק, יריקו, יקירו, נערו, מעירו, וכן היה מבית ומחוץ. ברדהואל בן דבש מאל הוא רזיאל בן שמואל הוא דבר לשמאלו ודעהו. זכריהו בן שלהיאל, אברהם בן שלום, ענאל בן חקיאל, נתן בן סעדיהו, חקיאל בן פינחס, סעדיה בן יצחק, אפסיאל בן זכריהו, יעקב בן אברהם, ופשוטם ידוע. וסודם ארבע כוחות מושכלות, רוממית, צמחית, חיונית, דברית.
 
@@ -3635,6 +4496,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **98.** "קח השם באת בש ויצא מצפצ והוא יצר וסודו רוח אלהים".
 
+> *The power of knowing the Name, rolled from אחד; five Names complete in tens (סיני, 130); a table of divisions of numbers.*
+
 <sub>L64456</sub> ועוד חוזר ומשבח כח ידיעת השם ורוב תועלתה וריבוי שמו המתגלגל מן אח"ד מיוחד. ומורה כי חמשה שמות יושלמו בעשרות בסוד סינ"י בתוספת ג' על י", ו' על כ', שהם א' על כ"ה שהם עשרות וחמישיות והם שווים לאחדים בכל מספר, ושווים לזוגות. וב' יתרים על המשלשים שהם כ"ד וה' יתרים על השביעיות, והשלישיות כרביעיות כ"ד. וא' יתר על חמשיות והששיות כ"ד וכן השמיניות כ"ד. והנה ח' תשאר מן התשיעיות גם ו' מהעשרות והנה שווים לאחדים ולזוגות כמשפט כל זוג שאחד אחד לבדו.
 
 ואם יתחברו יזדווגו ויפרדו בשווי ואפילו בכל ריבוי אך זה לאחדיו וזה לזוגיו. וכן השלוש יחלק לשלשיו והרבוע לרבועיו והחמוש לחמושיו וכן כולם. כל מה שממנו הורכב מספר אליו ישוב בשווי, אבל יש מספרים שיתגלגלו אלו עם אלו כעניין כ"ו שהוא ב' פעמים י"ג וזהו החלוק הראשון לחלק הזוג לזוגיו מפני שהאחד הוא ראשית לכולם וכולם שבים אליו. אך יש מספר שלא ישוב לזוג כשלשה והדומים לו. אך כל מספר שב אל זוג ואל אחד כי חמשה ד' מהם זוג א' נפרד וכן כולם.
@@ -3642,6 +4505,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 ועל כן כל מספר הוא זוג או נפרד. וד הורכב מן בי ושי מך גי גם ז"י מך ביוחי מך כ'אם מך די ול מן ה' גם מן ב'. נמצאו ג' ה' ז' בלתי מורכבים משווי ונמצאו ב' ד' ו' ח' ט' " מורכבים משווי. והכל מורכב מן א' ואין א' מורכב מדבר, ועל כן הכל צריכין אל אחד ולא ימצאו מבלעדיו. ואמנם אחד אינו צריך אל אחד מבלעדיו מן המורכבים כי הוא כלם ונמצא מבלעדי המורכבים כולם.
 
 והיות השם מורכב מן אחד אחד הוא לסוד גדול. וכל אחד בא אחד יורה על אהבה הבאה מאתו יתע'. הב הב הא הא, והרמז על זה נורא ונשגב מאד ושים לבך להבינו כי לבי רותח בדמי לגלותו לכבוד השם ולאהבתו.
+
+> *The Name asks of man, and man asks of the Name: "מה ה' אלהיך שואל מעמך" (Deut 10:12); He says "give, give" (הב הב) and man answers "here, here" (הא הא).*
 
 <sub>L64492</sub> דע כי זה השם המורה על אמיתת השם ית' מורה שהשם מבקש מן האדם שיתן לו דבר לטובת האדם. וצריך שהאדם השלם לא ימנע מהשם מה ששואל ממנו. וכמו שהשם שואל מן האדם דבר לטובתו כן האדם שואל מהשם דבר לצורך עצמו ולתועלתו. ואם האדם לא ימנע מהשם שאלתו גם השם לא ימנע מן האדם שאלתו. והכתוב אומר "ועתה ישראל מה יהוה שואל מעמך כי אם ליראה את יהוה אלהיך" (דברים י יב) ולאהבה אותו ולדבקה בו.
 
@@ -3652,6 +4517,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 <sub>L64512</sub> ועתה בני השתכל פלאי פלאות בשם וראה הנסתר כולו בנוי מפה ומפה על השם הנכבד והנורא שהוא ט"ד ה"ד והוא השלישי הקודם לפני השם לאחורי כוז"ו וסודו חט"ה שהם יוה"א. וכפל כוז"ו לח"ם וסוד חטה חו"ח ותחת חטה יצא חוח למי שאינו ראוי ולראוי חטה טוב"ה. והנה הסוד כ"ו כוכב זו לחטם למבטו בפה מבטלו במילה מטבלו. קח השם בא"ת ב"ש ויצא מצפ"צ והוא יצ"ר וסודו רוח אלהים. והנם כולם יחד במספרם הכללי ש' מצד קצורם אבל מצד ארכם מספרם במאות על דרך מספרם באחדים.
 
 והם מצד אחד ד"ט ח"ט וסודם יי" ל' ומצד אחר הם ו"ט ח"ט ויהו"ה לעד והנם ל"ב. והנם עוד בר"א חבר ארבעה מספרים ותצרפם ותבין מהם פליאות. והנם התקי"ן החמר והצורה הנקדות קטנות וכל זו הוי"ה נמצאת מיהו"ה. קח מה שלפני השם בא"ת ב"ש ותמצא נקצ"ק וסודו ש"ם ינ"ק כינ"ק חברם ויצא שמש יצר מיצר ציר מציר. והנו עוד שם החמר והצורה הינקת שם קטנות. עייץ בכל אלה ותמצא "כי יהוה יתן חכמה מפיו דעת ותבונה" (משלי ב ו).
+
+> *אהיה, יהוה, יה: "צור עולמים" (Isa 26:4); the rolling of the Names, all from Him and back to Him; how blessing or its reverse comes "by a sign" (אות); a run of combinations.*
 
 <sub>L64540</sub> אהי"ה שמו יהו"ה שמו י"ה שמו והוא "צור עולמים" (ישעיה כוי ד). באר עתה גלגול השמות, ושיוצאים זה מזה וחוזרים זה אל זה. מורה שהכל בא מהשם והכל שב אליו. כעניין "הכל היה מן העפר והכל שב אל העפר" (קהלת ג כ). ונסתרו הכל היה מן השכל והכל שב אל השכל. וכן "וישב העפר אל הארץ כשהיה והרוח תשוב אל האלהים אשר נתנה" (קהלת ב' ז). ומגיד היותו מנצח הכל ואיך באה ממנו הברכה או הפכה באות, אינו מלשון ביאה אלה מלשון אות.
 
@@ -3666,19 +4533,27 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **31.** Raziel is called ברכיהו בן שלויאל, having received blessing and peace, "בעניין ראש ברכת כהנים וסופה".
 - **32.** "ולזה כתב תחילה ברכת כהנים": the blessing written first, then the ways of His Name.
 
+> *The Name pointed above and below; ה, half of י (5 of 10), as the scales; the last ה divided as א"ד leaves יה"ו; "the שם המפורש is the Name that rises up", the soul of Israel.*
+
 <sub>L65174</sub> ועתה אשוב לדבר במה שאמרתי מהשם. דע כי השם המנוקד מעלה ומטה הוא העצם הקדמון ועליו נתלו המינים הקדומים וגם כל המינים וכן כל המנין. והוא שראוי שתחשוב ה' שהוא חצי " על דרך מאזנ"י י"ה שהוא שלש חמישיות וגם חמש שלישיות. שניהם שניהם, השנים שניהם, חמר הראשון, נשימה מהשני, קשתי, תתי, ה"ה שש כנפים, " שרש, י"ה לשון הקדש, ה"י לשון הקדש, שדי נשתמש, ששי נשתמד, והסוד דם רע נשתמש, שם רע נשתמד.
 
 ודע כי ה"א שהוא שני או רביעי לשם המיוחד הוא נחלק לשנים בראש שם אדנ"י. וסודו ה"א נו"ן יו"ד, והנו בכפל, והנו אדני, וסודו אדני באדני, סו סו, קבל, עונו, בעדנו, ונעבד, בכלל ים, מגלה יגלהו, "יגלו שמים עונו וארץ מתקוממה לו" (איוב כ כז). ודע כי השם המפורש הוא שם המתקומם, והוא נפש ישראל, ראש לתלי, ראש לנפשי, והוא שכינת המקום, וסודו נשיקות פיהו, נשיקות פי י"ה, הא סמך, סוס, סמוך, נכון, כסא מה, כסוס, כמוס.
 
 וכן אתה רואה כי הא אחרונה של שם נחלקת ל א"ד ונשאר ממנו יה"ו, והנה יוד הא. וכן צריך שתחלק עוד י' אל אל"ף ט"ת ויהיה סודו עם זה מות וחיים, ויעלו יו"ד שמות " ספירות והנה י"ו חתומים, יום חי ומת, גלגל חתום, סו חתום, בזה סתום, ראש היד, ראש הזהב, נותן יד, נתן ידו, ימות הזנב, א' ראש חי, היו"ד זנב מת, כל הזנבות, עתים, חוה ראש, ה' זגב ימות, ה' רוח אש, איש אחר, ה' אש רוח, יצר ורוח, "ויצר רוח אדם בקרבו" (זכריה יב א).
 
+> *He will explain the Names, and the Name of 12, at the seal of ספר ההפטרה. Now ספר הישר.*
+
 <sub>L65206</sub> ודע כל אלה אם תוכל, ומפני שכוונתי לפרש השמות אחר כל דברי בסוף חותם ההפטרה לא אאריך בם יותר. וגם שם אפרש שם בן י"ב עם זה בעצמו שאשלימהו לך שם בע"ה. ואחר שהוא כן אפסוק פה בזה הספר כי אין צורך גם כן שאדבר בו אחר מה שכתבתי כי היה כפל דברים לבד. וידוע שכל הספרים יובנו ממה שקדם ולא אלה לבד אלא רבים עמם ממינם. ועל כן אתחיל בספר הישר בעזרת הבורא.
 
 **מצרף השכל · ספר הישר**
 
+> *"Raziel said: in the thirty-ninth year ... there came to me, I Berachiyahu son of Shalviel, the angel of God": the first book Abulafia wrote in the form of prophecy.*
+
 <sub>L65221</sub> אמר רזיאל בשנת שלשים ותשע לתשובת דבר אדני יהו"ה בפי נביאיו בא אלי אני ברכיהו בן שלויאל מלאך האלהים ודבר הודיעני. כבר הודעתיך שזה היה הספר הראשון שכתב רזיאל בצורת נבואה ר"ל שזכר בו כה אמר ה' שזאת היא צורת דבר נבואה אלוהית וצריכה עיון גדול מה עניינה ומה דרכה. ודע כי מפני שזה הספר הוא הראשון לספריו בעניין הנבואה והוא הששי לפירושי כלומר האחרון. כי עניין ההפטרה הוא לעניין נוסף כדמות חותם לששת ספריו ואינו חותם לאחרון לבד אבל לכל אחד ואחד מהם.
 
 לפיכך אני רוצה לדבר בו בסופו בסוד הנבואה בע"ה. וזה הספר לא אדבר בו כי אם בקצת מקומות ולא אעיין בשום סדר בו רק בדילוגים, כי אין פירושי זה כדמות שאר הפירושים ולא בצלמם. כי לא כצורינו צורם ואין מקורנו זר ממקורם אבל דברנו בדמם ובבשרם ודברם בגידם ובעורם וימנע מרשעים אורם. והמבקשים עלינו בחדרם ודברינו יחשבו לסתרם הלא צורם מכרם וי" הסגירם. ועל כן צריך לך לעיין על אמיתת הנפשות מכל השמות עד שתדע כלל הספירות לכל המחשבות הנחשבות במיוחד. ועליו תבנה כל מחשבותיך ובו תדבק ובשמו תשבע.
+
+> *The place (31): "Raziel is called ברכיהו בן שלויאל in this book, for he received blessing from the Name, and peace (שלום, שלוה): the head of ברכת כהנים and its end". Blessing is flow, the opposite of curse; peace good, the opposite of evil. A garbled drawing follows (on the list).*
 
 <sub>L65245</sub> וצריך שתדע כי רזיאל נקרא ברכיהו בן שלויאל בזה הספר בשמו הראשון והוא מפני שנודע שקבל ברכה מהשם ושלום ושלוה בעניין ראש **ברכת כהנים** וסופה. וכל ברכה שפע והיא הפך הקללה וכל שלום טוב והוא הפך רע. והנה טוב זכר, ברכה היתה נקבה ושבה זכר. חיים טוב וברכה יחד וברכה עץ החיים וטוב החי חיה ואין חיים וברכה וטוב, כי אם ברכת ה' וחכמתו והשגחתו. ואם האדם מתברך באלהי אמן, אשרהו ואשרי חלקו בזה ובבא.
 
@@ -3688,15 +4563,23 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ודע כי כמו שמלת חסד נאמרת על הפלגת הטוב באמרו "בחסד עולם רחמתיך" (ישעיה נד' ח), ונאמרת על הפלגת הרע באמרו חסד עשו דמיהם בם. כן מלת חסר נאמרת על חסרון ועל יתרון אבל במעט הפוך. כי חסר יורה על חסרון, אך סרח יורה על יתרון. שנאמר "וסרח העדף" (שמות כו יב). וחשך מישר חסר ו"ו כזב ספר הישר.
 
+> *The people of "Dibon" (Abulafia's code-name for a city) lost the divine help: the attribute reversed; the tree of knowledge.*
+
 <sub>L65302</sub> וכך עשו בני עיר דיבונה ועל כן נהפכה להם המדה האלוהית והיה הנוסף להם בחכמה לחסרון. ותחת עניין ונוחל שני עולמים הפסידום כי המקנא נוקם מן ההמון אחר אשר ידע והאמין כל מצוי מכל ההמון. ועוד מוסיף הודו בעל חכמה והעוזבים ארחת ישר שבו לאחור והפסידו העזר הסובב החכמה בחללה. והיה שמו עזרה והוא הזרע הנקרא עזר לו לעזרו ועליהם היתה ה' חסרה שהיא חותם השם והוא ראש אד"ם ותוכו, וסוף חו"ה.
 
 והם שנים והם אחד והאחרים עדים והאחד מעידים. ולמכחישי השם הגיע להם עברה תחת עזרה ונתנה לאלה זין רעה שהיא זנה ומפרנסת. וסודה עין רואה ועיר נאה ונתנה לאלה בית רעה כלומר תאוה רעה ארורה. ודע כי סוד בי"ת זי"ן כוללת הדע"ת. והנה הוא עץ הדעת טוב ורע שסודו רש טבועו עין טבורו טבעו עצמו. והנה עץ הדעת בעת ובנקדה בעת הצבע הצבע בעת העת בצבע. וכולם הם האלהות והחטה והקמח, וסודם לזכות החובה וההפסד, והכוונה לזכות עץ החובה, עץ הדעת, הורג הנפש, הרג במשפט, הויה הרגתיהו. ואל תחוש לתוספת או לגרעון כי יש לכל אחד עניין בפני עצמו ודקדק ואז תבין יראת ה' ודעת אלהים תמצא.
 
+> *A string of letters; "שמע ישראל ... הוא תהלתך והוא אלהיך" (Deut 10:21).*
+
 <sub>L65330</sub> חיר פ"ת ר"ו ס' סודו ספר תורה ודעהו ואמור שמע ישראל כי הוא תהלתך והוא אלהיך והבינם.
+
+> *Lands named in ספר הישר; their hidden meaning: the body's limbs, some helping the soul and some against it.*
 
 <sub>L65337</sub> צרפת - וספרד - ואשכנז - ותוגרמה - ופרס - ומדי . ובבל - ומצרים - וכוש - ובני הנגב - וישבי האיים : ובני קטלונייא - ופרובינצא - ופול - ויון - ודיבון - ועכו .
 
 <sub>L65343</sub> אלה המקומות כולם ידועים לכל אדם בקבלה ובשמועה. ורזיאל רמז בפשוטם עניינים ניכרים מתוך ספריו אבל הכוונה בם הנסתרת שאיברי הגוף יש מהם שיש בם יכולת וכוחות והרגל ודרכים ושמושים ועניינים שהם זכים וטהורים ועוזרים לנפש בעבודת השם ובידיעתו ובאהבתו. ויש מהם שהם כנגד להכעיס, מהם בטבע ומהם ברצון ומהם בהכרח ומהם בלתי כוונת המניע, והיא על דרך שגיאה. ועל כן ייחס רזיאל לקצתם דרכים טובים ולקצתם להפך. וזאת היתה תכלית כוונת כל ספריו, וכן תכלית כוונת כל חכם ונביא. ומין האיש האחד תלקח ראייה על כל אישי המין כמו שבאר החכם בעל מורה צדק.
+
+> *The place (32). Raziel's vision in the sixth year after leaving Spain, Tevet: the angel showed him "the ways of His Name": ten sights, ten words in one voice, seven tongues each; "and for this he wrote ברכת כהנים first", to understand אמון and אמן. Three worlds, three by three, nine sights and one.*
 
 <sub>L65364</sub> ואחרי כן ראה רזיאל מראה שבה השיג סוד השם וסוד הנבואה ומהות אמתתה. ואמר שבזמן ה' לבואו לדיבון אשר היא שנת ו' לצאתו מספרד ב"י שהוא החדש הנקרא טבת בה' ימים בו הרי גלה סוד השם. גם פתרוס ספרות שמות והמשיך זה והזכיר הברכה. ואז החל בשם, אמר רזיאל וי" אלהי שלח מלאכו לפני והראני דרכי שמו ואראה מתוכו מראות אלהים עשרה, והמראה העשירי כמראה הראשון וקול שדי מבין שניהם יוצא ואירא מאד בשמעי הקול.
 
@@ -3706,9 +4589,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 וזה סוד גמולו עמנו ועם עמוסי בטן ודעהו. ומספר זה יובן מן כ"ח י"ט והרמז "כי טח מראות עיניהם מהשכיל לבותם" (ישעיה מד יח). וכל חותם מעשה בראשית בם נחתם בסוד כי טוב. וראש התורה וסופה עדים במספריהם אותיות ותיבות.
 
+> *The Torah's first verse and its last (Deut 34:12).*
+
 <sub>L65403</sub> "בראשית ברא אלהים את השמים ואת הארץ" (תחילת התורה).
 
 <sub>L65406</sub> "ולכל היד החזקה ולכל המורא הגדול אשר עשה משה לעיני כל ישראל" (סוף התורה).
+
+> *28 and 47 letters (= 28 + 19); 7 words and 12: seven planets and twelve signs; a drawing of the letters in two directions (see the list); "אחור וקדם צרתני ותשת עלי כפכה" (Ps 139:5).*
 
 <sub>L65410</sub> אותיות בראשית הם כ"ח, אבל אותיות ולכל הם מ"ז שהם כ"ח י"ט וסודם אהי"ה יהו"ה, יה הוא היה, והוא יהיה, מ"מ ז"ז מזל טוב לטב ולטוב הגופ. עמוסי בטן, נסע ומביט, סם עין טוב, מעין מביטיו, מביט מעיניו, מביט עיונים, ודעם.
 
@@ -3716,9 +4603,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 <sub>L65434</sub> [ציור, כפי שקרא אותו ה-OCR:] צראהתאו מימשהת א בראשיתב ראהאלהים וזה סוד מהלכם [ציור, כפי שקרא אותו ה-OCR:] שלשה אבות אמיר מא צבאם תראה יראה של מעלה הולך ישר ושל מטה הולך הפוך בסדר, אך התיבות ישרות. וזהו "אחור וקדם צרתני ותשת עלי כפכה" (תהלים קלט ה) מנה כ"ח פעמים י"ט תמצא תקל"ב.
 
+> *Whoever knows the secret of this poem inherits the honour of two kings.*
+
 <sub>L65463</sub> ואם תרצה תקבל רכושו ושכרו דמפתח הוא לבשר, לבשר העין והלשון. ודע כי היודע סוד שירי זה הוא יירש כבוד שני מלכים ודעם שסודם מלכי תבל.
 
 <sub>L65468</sub> [ציור: ה-OCR אינו קריא; לתעתק מן הסריקה]
+
+> *The book ends with four words headed by יהוה; then prophecy in brief: wisdom raises a man in this world and the next; its grasp has a beginning and no end.*
 
 <sub>L65478</sub> ועל זה הסוד חתם רזיאל ספרו בארבע תיבות ובראשם יהו"ה ובסופם תחלת, וסודו [ציור, כפי שקרא אותו ה-OCR:] "דיעת ה'משיח ו"חכמת הג'ואל תחלת הויה אגו חכם שמי עדי ואחר שהודעתיך כוונת ספר הישר בכלל והשלמתיו שבח לאל אדבר לך פה מעט בסוד הנבואה בקצור גדול וברמזים, מפני שכוונתי עוד להשלים זה העניין בחותם ההפטרה, ושים לבך להבין דברי. דע כי החכמים הקדמונים שעברו היו תמיד רודפים זה אחר זה למצוא דבר חכמה זה מזה מפני שני דברים.
 
@@ -3728,7 +4619,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **76.** The three rolling Names, of 72, 42 and 12 ("כי לי בני ישראל עבדים"): the 72 engraved in man's brain, the sun, חכמה; the 42 in the heart, the moon, בינה; the 12 in the liver, the star, דעת.
 
+> *ספר ההפטרה explained: what he reveals concerns the שם המפורש, man, the world, or the Torah's secrets, which are hidden from fools for two reasons.*
+
 <sub>L65924</sub> כל דבר שתראני מדבר בו לגלות לך סודו הוא מפני הודעת שם המפורש או מה שמביא אל ידיעתו והוא הקדמה לו. או הוא מעניין הגוף והנפש והשכל האנושיים. או הוא מעניין גוף העולם וכוחותיו הנפשיות והרוחניות. או הוא עניין גלוי מסתרי התורה שהיה כפשוטו לעניין נגלה הכרחי, ובנסתרו לעניין אמיתי, ראוי להעלימו מכל סכל מפני שני דברים. מפני שהעניין הנכבד אין ראוי שימצא כי אם לנכבדים והסגולות, ומפני שאם יודע כלל דבר קטן או גדול לסכל יהיה נבזה בעיניו כי לא יכיר מעלתו ולא יבינהו, וכל מה שתעלהו לפניו יתבזה בעיניו. ומה שתגלה למשכיל מזה יתכבד בפניו וישמח בו.
+
+> *What he will reveal (the Name as אדם on the throne) and what he will cover (אנכי ה' אלהיך, the "old man", the hidden letters אהוי, head, middle, end).*
 
 <sub>L65936</sub> ועל כן אני שמח במה שאגלה למשכילים מזה על דרך שיבינוהו וישמחו בו, ואשמר ממה שיראה נבזה לסכל שלא אגלהו. ואמנם היות שם מורכב שהוא יו"ד ה"א וא"ו ה"א, אד"ם שעל הכסא הנה זה אגלה"ו. אבל סוד אנכי י" אלהיך והכסא אכסה"ו, וסוד הזק"ן הנקרא הנקב"ה מפני פחד הנז"ק אעלימה"ו. גם סת"ר אהו"י שהם אותיות העלמה על דרך ראש"י תוכ"י סופ"י, ראש"ו תוכ"ו סופ"ו, ראש"ה תוכ"ה סופ"ה, הרא"ש התו"ך הסו"ף, כל זה אסתירה"ו.
 
@@ -3744,6 +4639,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ואמר שהם רצים להבין מאמר, ואומר שהשרף שומע מאמרים שלשה, והחשמל מבין שלשה, והאראל יודע שלשה. ועל זה השלש הנזכר אמר ובצאת הקול העשירי מיוחד ומפורש בכל אדם להשמיעו ולהבינו ולהודיעו לו. והסוד שמע מבין ידע דרך יי". ואמר כי דרך יי" נודע מהר סיני מתוך עשרת הדברים. והנה סודם כתר תורה, שהם עשרי"ם ושש"ה, בצירוף עשר"ת הדברי"ם, שהם שער"י המדבר"ת, במד"ת ש"ר העי"ר. ואמר עוד בשני דרכים שסודם שלו"ש, מתנוע"ע, יש"ן וע"ר, ורמזם "ויהי ערב ויהי בקר", הוא תריכ"ו, וש"י ודש"י, חקר"י חקר"י, תארה על טעם, ענג על חשק, והנחלק תענוגים דגים, תענוג מגידים, וכל תענוג בעלי הבית, החתן והכלה. והנה סוד תה"ו, ת'ענוג ה'חתן ו"הכלה, אבל סוד בה"ו, ב'עלי ה'בית ו"הרגישה. ואם תעיין בם כראוי חי ראשי תבין סודם ותדע ששניהם אחים.
 
+> *Ten utterances heard from one voice, "and from there the blessing flows"; the Name's orders by tens, its arrangements letter by letter; יה squared and וה squared, "male and female".*
+
 <sub>L66003</sub> ואמנם זכר רזיאל ההדבקות בם שזכרם אחד אחד ואמר שכל אחד אחוז זה בזה בסוד השם. ואמר כי עשרה מאמרות נשמעות מהקול האחד המיוחד ומשם הברכה נשפעת. והורנו שהשם סדוריו עשרות כלומר מתגלגל מעשר לעשר ספירות ומערכיו מאות כלומר מן אות לאות והיא מערכת צירוף האותיות. וסתריו אלפים ורבבות כלומר מן אלף ועד יוד. ועוד כ"ו פעמים כ"ן עולים סתרי"ו, והנה: י"הּ פעמים י"ה מחוכרים עם ו"ה פעמים ו"ה עולים מערכיו, גם ו"ה פעמים יהו"ה עולים סדורי"ו, ושלשתם פו"ר שמו משולש ומפורש.
 
 וכן י"ה פעמים י"ה שעולים רכ"ה, גם י"ה פעמים ו"ה שעולים קס"ה, הכל אנדרוגינוס והם זכר ונקבה. ועוד " פעמים " הם קו"פ, ה' פעמים ה' הם כ"ף ה"א, סודם הרופא וזה דבר אלהים. בפרי, עולם עולם, עלול מעמו. ועוד ו' פעמים ו' הם למ"ד ו"ו והם פ"ו, ועוד ה' פעמים ה' הם כ"ף ה"א. והנה סוד כולם קפ"ו כפ"ו פ"ו כפ"ו, וזה סתרם קוכין כוכין כוין כוכין. וסוד כל אחד נקודה מחוברת אל אחרת.
@@ -3755,7 +4652,11 @@ Every place in places.md, with the text before and after it. Typed works from he
 - **75.** The Name of 12 as twelve whole Names rolled, 48 letters, "ומספרו חדש": the key to the opening of ספר המלמד.
 - **77.** "כשתדע את שם בן יב קל הוא עליך מאז לדעת שם בן מב", and from the 42 the 72.
 
+> *Man is made in the image of אלהים, never of the unique Name; "ותמונת ה' יביט" was Moses' alone. "שופך דם האדם": how much more who kills his own true self.*
+
 <sub>L66106</sub> והנני מחל לדבר בשם השם ית' ויתע'. תחילת מה שצריך שתדעהו שהתורה הקדושה אמרה "ויאמר אלהים נעשה אדם בצלמינו כדמותינו". ואמרה שהאדם נעשה ונברא בצלם אלהים ובדמות אלהים, ולא זכרה שישנו נברא בצלם שם המיוחד ולא בדמותו, ולא זכר לו לאדם צלם ולא דמות. ועניין "ותמונת יהוה יביט" (במדבר יב ח) אינו מזה המין, כי אותה היתה אמיתתה נבואה למשה לבדו ואינו עניין כולל המין בזה. וזה סוד המצאת האדם והוראה על מהותו. ומאמר "שפך דם האדם באדם דמו ישפך" ונתינת טעמו מפני שנברא בצלם אלהים, עניינו לפי הנסתר שאם ההורג גוף זולתו ומפריד צלמו האלוהי ממנו הוא חייב מיתה, קל וחומר ההורג עצם אמתתו ואינו משלים עצמו שהוא חייב עונש של שופכי דמים. ועל זה רמז באמרו "שפך דם האדם באדם".
+
+> *אלהים is יה spelled out; a long list of its combinations (the OCR of this list is damaged; check against the scan).*
 
 <sub>L66127</sub> ואמנם סוד אלהי"ם הוא י"ה מל"א. וסוד א"ל מי"ה, י"ה מא"ל, והנו מל"א הו"ד, באד"ם ובא"ל. והנה אלהי"ם, בד"ם ובל"ב, אבל נבד"ל, והוא מבדי"ל.. מ"ח ולי"ב, ומחלי'ב, ומחב"ל, ועליו באמר הללך ה :הל הי הרה הרה להי ה והנר בפ"ל. לבייבּ, ונקרא הכס"א, גם הטב"ע, ולמו"ד, ומול"ד, כו"ס, פ"ו, פא"ה, ממא ה.- מ"מ ה"א, -מרים,. ההכה" 1 והליליה. - יסוד"ך. גבו"ל אד"ם, אלהי"ם. בלל ד" ם.-מבדי"ל, הכוב חכנ ל כל ן. ועור אלהל"ם, אללמה.
 
@@ -3769,13 +4670,19 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 הפולבים המרי נבוא"ה,י מראיה בנבוא"ה, גלג"ל מדב"ר, גלג"ל פוס"ק. וחבר שי"ב שסודו חד"ש, ש'שת ימי בראש י"ת עם מ"ח תמצא סוד מחשב"י, ח"ם יב"ש, במשי"ח, שנ"י, חבר אליהם עוד י"ב הרי מחשב"י ב"י שד"י מח"י, חיי"ם ורחמי"ם,. שב"ע, ספירות לים ב"ה, שבעים ספירות הלב, ספירת העמ"ר, ספיר"ת החש"ב, ספ"ר החש"ק חד"ש, ש"ם המיוח"ד ש"ם חד"ש, ספ"ר חד"ש ספ"ר החיי"ם, וקורא לך שם חדש.
 
+> *Learn the Name's rolling without vowels, then with them; do not point it with שוא; "the Name pointed in the Name of 12 hides the secret of its pointing".*
+
 <sub>L66191</sub> עיין ושמור וקבל בשעה שמכנסין פז"ר מאמר"ו כי נוריא"ל מאמרי"ו ממורי"א רצו"א ארמו"ן רמז"ן רמז כל רמזים. והוא הרב"ץ במהר"ן פורי"ה בפרי"ה .ושוב סדרן בחד"ש ארבע"י א"ל. ואחר שתגלגל השם ותכיר דרכיו בלא נקוד השתדל להבין בנקודיו ובגלגולים. ועיין במה שנקוד בו השם בספר חיים בשלש צורות ואל תנקדהו בשוא. ודע שהמנוקד שם בשם בן י"ב הוא לכסות סוד נקודו. וגם בשם הנקבל הנחלק לד' חלקים הכתוב שם בחציי השמות צריך מעט קבלה להדריך השכל ידיעת סתריו.
 
 ואמנם נקודו שלם בתכלית השלמות לפי הראוי לשני שמות ישרים והפוכים ואין בם לא תוספת ולא חסרון, והם חמשה נקודים שהם במקום חמשה צלמים הבאים מן כצמנ"ש. ורמזם "יהוה קנני ר'ד'ק'מ'מ'" (ראשית דרכו קדם מ'פעליו מ'אז) (משלי ח' כב'). ונשאר מן הנקוד פ"ס כנגד ל"ח והם לפס"ח לקמ"ח לנצ"ח. חלקם לחציים למאזני"ם ובפל"ס ובניס"ן ויעלו סודיו פ"ט פ"ט, גו"ף גו"ף, מדמ"ה מהד"ם. וסודם מקוב"ל, פ"ו ופ"ך. צליים חי עי ץח" בס ףחי פס כח"ל, מנר"ך חי"י,.
 
 חפ"ץ, קע"ח, חצ"י סבו"ב.. יסב"ב חו"ץ,. מסב"ב סבי"ב, לג ל. לגרל לטל גל ל למסבי יב עד סבי"ב: חציין; ע"ד לע"ד, היד"ע העי"ד, החול'"מ: החלו"ם,. - גו ף: החלו"ם;- - הגו" ף: לוח"ם,. המדמ"ה מוח"ל,. התכמ"ה. והגו"ף, והבינה והמדמ"ה; כ"ח במאזני"ם, ובפל"ס, כ"ח בפס"ח, ובניס"ן טי"ט בקמ"ח, ובענ"ן.
 
+> *Where the Names are in his prophetic books: ספר החיים many, ספר העדות the 42 in the initials of its verses, ספר איש אדם the great Name.*
+
 <sub>L66224</sub> וידוע שאין בספר הישר שמות מצורפים אבל יש שם רמזים עליהם ועל דרכם. ויש בספר החיים רבים מהם. ויש גם כן בספר עדות שם בן מ"ב רמוז בראשי פסוקים. גם יש רמזים בספר הברית עליהם. ויש בספר איש אדם השם הגדול מצורף ורמזים רבים שם גם כן עוד וגם גלגולים. ובספר המליץ אין שם שם קבוע מצורף שלם רק רמזים.
+
+> *In all of them the שם המפורש combined and pointed many ways: His ways, attributes and separations (holy and profane, light and dark, Israel and the nations, the seventh day).*
 
 <sub>L66232</sub> ובכולם תמצא שם הקדש שהוא שם המפורש שהוא שם המיוחד מצורף ומורמז ומנוקד בשינויים רבים והם כולם יורו על ענייני דרכי השם ועל פעולותיו הנפלאות ועל מדותיו הנעלמות ועל חקותיו המבדילים בין קדש לחול ובין אור לחשך ובין ישראל לגוים ובין יום השביעי לששת ימי המעשה שהורו על האומרים כי סדר הבדלות הוא אמונה ובאמת כך הוא סדרם הטוב קדש נלחם עם חול שהוא חוש דלק, קול חדש, דל חושק, וסודם ד"ת ד"ם, חתם, דרך דרך, רוחי רוחי, יטהר יטהר, טירה טירה, ארך וארך, היראה והיראה, הראיה והראיה, וסודם הלראה והגבורה:
 
@@ -3785,11 +4692,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 וידוע שאין כוונתי בזה הספר לכתוב ענייני השמות לפי דעת כל אחד ואחד מהעניינים, אבל כוונתי לרמוז קצת ענייני שמות שחשבום לשם כפי מה שהם. ואין ספק שלא ימצא אדם בדור הזה מאנשי דורנו מן חכמי התלמוד שיודה בדברנו, אך יקשו עלינו על מה שהוא מפורש, וישאלונו כמה הוא נסתר ונעלם ויורה כל מאמין מקובל. ועוד ראוי שתדע כי השמות דומים בענייני הרכבתם לעניינים ההווים והנפסדים מצד אחד. ואמנם הקיימים קראום החכמים מעשה מרכבה והאחרים קראום מעשה בראשית. וסוד זה תרפ"ב עברי"ת וסוד זה שב"ט על הדרך ואני עברתי על הדרך ומצאתי. והנה הדריכני הדרך האחד בזה אל קריאת הספרים והשני אל חכמת הספירות והשלישי אל מערכת הספור. ועל זה כשתדע את שם בן י"ב קל הוא עליך מאז לדעת שם בן מ"ב, וכשתדע שם בן מ"ב קל הוא עליך לדעת שם בן ע"ב. ואין צורך לדבר בו בגלמי הצירופים הנה כי הם סבה לאשר יבואו ויהיו לסמנים בכל מקום. ועתה שים דעתך להכין מערכות חמשה שמות הקדש הנכתבים בספרי הקדש שאינן נמחקים אבל הם נחקקים, כלומר לאופניהם מתגלגלים השמות הידועים הקדושים והטהורים הנכתבים בספרים. אין לי צורך לכפלם פה. אמנם מה שצריך להודיעך מאמיתת דרכיהם ומערכתם הוא זה ודעהו אם תרצה.
 
+> *Take a Name of one word and break it down to a smaller one: צבאות to שדי, and see what is left over: אל.*
+
 <sub>L66345</sub> כל שם שתמצא כתוב מן השמות הקדושים שהם בעלי תיבה אחת חלק חלקיו והפשט הרכבותיו בכל מה שתוכל עד שתביאהו אל שם שמספרו פחות ממנו, ואחר כך ראה מה נוסף מזה על זה דמיון זה, שם צבאות קח כללו
 
 <sub>L66354</sub> והנו ש"ר של"ט רא"ש לח"ש ש"ר אשל"ח תש"ק ט"ל נפ"ש אח"ת שו"ב לרא"ש
 
 <sub>L66359</sub> רחמי"ם לרא"ש.
+
+> *A compound returns to its elements and is rolled again, as numbers return to units; כף זכות and כף חובה, עת קץ.*
 
 <sub>L66368</sub> וכך חלק עד שתמצא ממנו שם שדי הוצא שם בשם וראה כמה נשאר מזה על זה ותמצא תוספת צבאות על שדי הוא אל"פ למ"ד. ותוספתו על אל שדי יפסד אבל תוספתו על שדי שהוא אל עם דם לא יפסד. כי הוא מדע מאל מלא העגול ובהיות שדי על פה הקף הפנים לא יפסד. ההויה סודה א"ל וחותמה ויה"י והנה א"ל מורכב מן ההוי"ה הפשוטה המיוחדת. כי כל מורכב, אחר שחוזר אל היסודות אשר מהם הורכב הנה נשאר אתם ועוד מתגלגל מהם וחוזר אליהם תמיד חללה בסבוב ובעגול ובגלגול, וחמרו הראשון קיים תמיד וצורותיו וחותמיו מתהפכין מעת לעת.
 
@@ -3803,6 +4714,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **33.** Opening אוצר חלק א: ספר יצירה is divided as the ten fingers; the hands open (scatter) and close (gather), so they were set between God and Israel to bless the congregation through the kohanim בנשיאות כפים, five against five. The kohen who blesses must first be blessed by God himself - know the 12-letter Name; "אם אין בידו ברכת כהנים איך יתננה הוא לזולתו".
 - **90.** Man, year and world, ten sefirot each, thirty: "ועל זה קבלנו לכתוב השם בשלשה יודים". And the one covenant set in the middle, in the tongue and in the flesh, "דהא בהא תליא".
+
+> *Why he writes: let readers judge him to the side of merit; the leaders of his day mend bodies and leave the root of faith; we must first redeem our own souls ("אך אלהים יפדה נפשי", Ps 49:16), the firstborn is the intellect; shepherds "after My heart" (Jer 3:15).*
 
 <sub>2.2</sub> ואחר שהדבר כן ואני כוונתי בו התועלת למעיינים בו עם השלמות, כמו שעשה [שלמה הע"ה] ספר חכמה מכל הקודמים, וכמו שיעשה [כל חכם], מן הדין הוא לרואיו שידינוני לכף זכות בכל [ענין ומקרה] שימצא בו. ומפני היותי מקנא לכבוד השם במה [שזכרתי ולא] כחכמי דורנו המנהיגים המון ישראל כשהם משתדלים להשלים תקוני הגופים וצרכיהם, [ועזבו] עקר האמונה ושורש הדעת ולא השגחו להציל [בני ישראל] אשר נשבו ביד ממית עולמית, ולא פדאום [מיד המשחית] שבפדיון שבויי בני אדם יפדו גם הם.
 
@@ -3822,13 +4735,19 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 **אוצר חלק א' י' ספירות בלימה**
 
+> *The place (33), the clearest word on the hands. ספר יצירה is divided "like the ten fingers in man, that work by motion, tools of the two hands, which open and close, give and take, gather and scatter: so they were set as the means between the Name and Israel His people, to bless the congregation through the kohanim in נשיאות כפים, for they are five against five". The kohen must first be blessed himself, "and his blessing is that he know the Name of twelve letters", or how can he give what he does not hold? The blessing's letters, words and verses (60, 15, 3) add up "as the three Names". ("ונשאר הגלם": the body that receives through the heart.)*
+
 <sub>3.1</sub> דע כי בעל ספר יצירה חלק אותו בחכמתו ובינתו לשני חלקים כדמות חלוק עשר אצבעות שהם באדם לפעול בהם באמצעות התנועות. והם כלים לשתי הידים שהם הנפתחים והנסגרים והנושאים והנותנים והמורים על קבוץ ועל פירוד. כי בפתיחה יפזרו ובסגירה יקבצו ועל כן הושמו אמצעים בין השם ובין ישראל עמו לברך בהם את הקהל על ידי הכהנים ב**נשיאות כפים**, מפני שהן חמש כנגד חמש. וצריך כהן המברך את העם, אם הוא ראוי לברכם, שיהיה הוא תחילה מבורך מהשם, וברכתו היא שידע שם בין שתים עשרה אותיות אשר נזכרהו בסוף הספר בע"ה.
 
 ואז יוכל גם הוא לתת להם ממה שקבל. אבל אם אין בידו **ברכת כהנים** איך יתננה הוא לזולתו. היוכל אדם לתת ממה שאינו תחת רשותו לאחרים. והנה בזה די הערה למשכילים שצריכים שיקבלו ויתברכו מהשם הברכה אשר היא חיים עד עולם. ואז יתנוה לבניהם ולתלמ**ידיהם כדי לחיותם. והנה ברכת כהנים** ידועה לכל, אלא שמספר אותיותיה מכוון לדבר גדול. וכן תיבותיה גם פסוקיה וסימנם, י"ה כ' כ"ה, י"ה, ג' (אותיות תיבות פסוקים) וכשתספרם יחד יהיו כשלשת השמות.
 
 וזהו סוד 'הגל"ם' אשר הוא 'מגל"ה' 'החכמה' 'למ"ח' ועדיו מגיע 'גבול הלב' אשר ממנו שפע הברכה באה לכל הגוף, עם היותו צריך גם הוא לקבל ברכה תחילה ואז נותן ממה שקבל ממנה לזולתו:
 
+> *The sefirot as numbers: the odd ones (1, 3, 5, 7, 9) are 25, "the secret of the blessing", כה; the even (2 ... 10) are 30, כי: "כי כה אמר ה'". The calendar's half-hour (540 parts) and half the Name.*
+
 <sub>3.2</sub> והנה הספירות הן המחשבות והחשבונות והמספרים המושכלים ונחלקים לשני חלקים. חמש מהם נפרדים באחדים ואלה הם א'ג'ה'ז'ט'. וחמש מהם זוגות והם ב'ד'ו'ח'י'. והנפרדים מספרם כ"ה והוא סוד הברכה, והזוגות מספרם כ"י. ושניהם רמז מאמרי הנביאים שחלקום באמרם "כ"י כ"ה אמר יהו"ה". וסודם "הכ"ל הל"ך אל מקום אחד הכ"ל היה מן העפר והכל שב אל העפר" (קהלת ג' כ'). ודע כי זה הוא רמז לסוד חלקי השעה הנותרים על הימים והשעות. סימן המספר ההולך לפנים במחזור הירח שהן בסימן תקצ"ה הנותרים על בי"ו. והנה תקצ"ה הוא השר"ץ ומותר הי"ם אשר הוא הכ"ל. כי חצי השעה 'תק"ם' חלקים שסודם 'הכ"ל בחצ"י שע"ה' רמז לחצי השם אשר הכל בו:
+
+> *Half the Name in the flesh (מילה) as half the Name in the mouth (פה); ה, half of י; five against five, one Name against one Name; three and seven sefirot; "אבי אבי רכב ישראל" (II Kings 2:12) as the meaning of the שם המפורש.*
 
 <sub>3.3</sub> ואמנם זה הוא סודו כי חצי השם 'במיל"ה' כאשר חצי השם 'בפ"ה'. גם המילה בחצי השם והוא חצי שם הלבנה. וכאשר תחשוב חצ"י ה' פעמים ותחבר המלה העולה תמצא חצ"י השע"ה בכ"ל, והם תק"ם חלקים. וכן עוד חצ"י חשבם ה' פעמים ויעלו תק"ם, והכל יחד שעה אחת שלמה. וזהו ענין היות ה' חצי י' של השם. ועוד תפ"ה עם ר"ז הם סוד מחזור הירח לאחור וחסר מחלקיהם הכ"ל להשלים חצי שעה, והוא נתלה בחצי שעה.
 
@@ -3864,9 +4783,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ואל האזנים כי ערלה אזנם מלשמוע. ואל הלב ואל הבשר, ערלי לב וערלי בשר. ונאמר "כי כל הגוים ערלים וכל בית ישראל ערלי לב" (ירמיה ט' כה'). אם כן המילה הזאת ובריתה לא תתקיים עד שיהיו ארבעה אברים אלה ואטום מלדבר בלשון הקדש. ואחריה פתיחת הלב בתנועת קבלת הבנת המושכלות, כי זו היא כריתת ברית מילתו. ולא ישוטט במחשבתו בלבו כי אם בספירות השם ובספריו ואז יתכן שתושג הכוונה הראויה בהמצאתו באמת:
 
+> *Ten, not nine and not eleven: the ways of dividing nine (3-3-3, 2-3-4, 1-4-4 ...) give seven sefirot; מטה, "הוד והדר לבושה".*
+
 <sub>3.8</sub> ואמרי זה בספירות שיעיין בם וידע כי הראוי למנות אותם במנין שלם קיים והוא בהיותם עשר ספירות ולא תשע גם עשר ולא אחת עשרה. מפני שתשע ספירות נמנות ג'ג'ג' וכולם מתדמים ונמנות ב'ג'ד' ואין זו דומה לזו. ונמנות א'ד'ד' והשתים מתדמות, ונמנות א'ב'ו' והם בלתי דומות. וכן א'ג'ה' בלתי דומות, אבל ב'ב'ה' הן דומות כמו ד'ד'א' בשתי אותיותיהן, וכן א'א'ז'. והנה אלה הם ז' ספירות לבד ויתחייב מצירוף א'ב'ו' בהכרח ו' תיבות וכלל מספריהם ו' פעמים ט' והיא המד"ה הראשונה ושמה מט"ה.
 
 ומצורף מטה הו"ד כי "הו"ד והד"ר לבושה ותורת חס"ד על לשונה". מפני שהיא טוה הדם ומכינה אותו לקבל השזירה והפתול והבשול והלבון והצבעים והאריגה. כי הוא החוטים והגידים והמוחים והליחות כולם בכח, ובמדה ההיא יוצאים לפועל להיות כל אחד במקומו כפי מה שהוא לפי הראוי לו בשלמות ובתמימות. והשניה היא א'ג'ה' ויתחייבו מצירופה ג"כ ו' תיבות הרי ט"ו עם ט"ו לפי הרמז הנזכר במספר הראשון. והנה מספרם מטה, הנה מט"ה מט"ה בשניהם וכללם חצ"י ויצא מן ט"ו ט"ו והם ו' פעמים ח"י והאותיות האלה הם מחיי"ם ללח"ם שהוא דומ"ם ח"י. ועליהם נסתם כ"ח למו"ד. ועל כן הי"ה לבו"ן ויקרא מנהי"ג (..) על עג"לה שקראוה מנהי"ג ובידו ח"ק ידוע ותחתיו דם החולות שהוא דם הזנב:
+
+> *Man made in the image with three Names; "יהי אור", יה"י = כה, ויה"י = וכה: "ויפן כה וכה" (Ex 2:12). Nine sefirot together are 45 = אדם; Tammuz and Tishrei.*
 
 <sub>3.9</sub> ועוד ב'ג'ד' הינו ט"ו עם ט"ו כמו באחדים. חברם ותמצא כאלה ד"ק נ"ח מ"ה. והנה נברא אדם בצל"ם בזה הסוד בשלשה שמות השם והוא כולל העול"ם כולו והוא המין הנחמד מכל המינים ר"ל ממין בני אדם וסודו אור. ורמזו "ויאמר אלהים יהי או"ר ויהי או"ר" חברם ותמצא זמן מיני דמיון זמן. ואמנם סוד יה"י הוא כ"ה, וסוד ויה"י הוא וכ"ה ורמזם ויפן כ"ה וכ"ה. וסוד ויפ"ן חכמ"ה ובינ"ה שהם מנהיגי חמ"ה ולבנ"ה והכל יו"ם שהוא כל"ו שבת ליהו"ה.
 
@@ -3878,9 +4801,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **97.** צפיה, the prophet's gaze, is the combining of letters; צפ by Atbash is הו: "ואם כן אין הפרש בין צפיה ובין הויה"; מצפצ threefold like קקק.
 
+> *ספר יצירה's five depths: "depth" because none of them has an end. The depth of the beginning is the work of creation, of the end the Sabbath (man, made last, keeps it); good and evil are the tree of knowledge; the six directions are the sky's motions and times.*
+
 <sub>3.12</sub> ועוד זכר העמקות באמרו עמק ראשית ועמק אחרית עמק טוב ועמק רע ולא אמר ראשית ואחרית וטוב ורע לבד כי אז נראה שהגבילם. ואמנם זכר עמקיהם אשר אין ספק שאין להם סוף, וראשית יורה על סוד מעשה בראשית, ואחרית יורה על סוד ויכולו השמים והארץ. והוא סוד האדם שהוא האחרון לכל הבריות והוא השומר השבת מחללו. החלול הידוע שעליו נאמר שאפילו עובד ע"ז כאנוש מחול לו ואם היה כ... היה שקר גמור.
 
 ואפילו עם התשובה ההמונית שהיה אפשר שעם הע"ז יהיה נמחל ענין עובדיה בעבור שמירת שבת. שהנה נאמר בדבריהם כל המודה בע"ז ככופר בכל התורה כולה וכל הכופר בע"ז מודה בכל התורה כולה ודי בזה למשכילים. ואמנם שמירת השבת וזכירתה ידועות מהשמטות והיובל הנודעים עם הספירות. ואמרו טוב ורע רמז על סוד עץ הדעת טוב ורע ועל עמקי עניניו ועמקי השש קצוות גם כן כשזכר הם מורים על כל חכמת התכונה ועל מציאות הזמנים והתנועות בם לפי מקומם המשוער אל מושבות הארץ, שאם תסיר הארץ במחשבתך לא תמצא אחד מהם. והנה רמזנום בשם עין בראשי תיבות:
+
+> *"Lord alone", whose secret is אדני; "אל מלך נאמן", whose initials are אמן (91, the Name and its substitute together), ruling by the attribute of peace.*
 
 <sub>3.13</sub> והשלים מאמרו הנכבד באמרו אחרי זה, ואדון יחיד שסודו ויחודו אדנ"י אל מלך נאמן שהוא אמן לכל אמן מושל בכולם במדת שלום ממעון קדשו ועד עדי עד, ר"ל לעולם ולעולמי עולמים ולנצח נצחים. ובאות מ' של מלת ממעון קדשו מורה על היות ההתחלת הכל מאתו ועוד אמר ועד שתורה בו על ממשלה נצחית אבל מתגלגלת לקצים לפי הנמצאים שבם סדרי הממשלות ומערכיהם משתנים בזמנים:
 
@@ -3904,6 +4831,8 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 כי כמו שהלב רץ ורואה ושמח ורוצה לקבל, עוד תפרד הנשמה ממנה וימות הרואה והצופה אם לא ילוה אליו עזר אלהי או ישתגע או יצא לתרבות רעה בצאתו. ואם ירצה לקבל סיעתא דשמיא כמו שנכנס בשלום יצא לשלום כר' עקיבא. אבל חבריו נכשלו ועל כן שם השם הזה הכח על דרך שירוץ וישוב מעט מעט עד שלא ילאה. כי חמר כל אדם חלוש על זה, כל שכן החלוש בטבע:
 
+> *צפון (north) from צפיה, gazing: touch is the first sense to meet the one who gazes, and the lowest. The tower-builders' "lest we scatter" (פן נפוץ) against the Name hidden in two houses (צפון צפון); the heart (לב, בבל) that hardens or waters the body, like the mist that rose from the earth.*
+
 <sub>3.16</sub> והנה נקרא צפון בסוד מלשון צפיה, כי הוא ראש הצפיות והוא הראשון שפוגע באדם בעיינו בצפיה ההיא. מפני שממנו התחיבה מציאות הקרובה לאדם והוא באמת חוש המשוש, שהוא מביא הפועל לידי תאוה ולידי הרהור ועדון ושמחה וששון ומשוש וגילה, אלא שכולם גופנים ועדונים מאוסים כלים לשעתם והשם צפן צפון בשני בתי"ם וקרא שמם צפו"ן צפו"ן, והוא רמז למאמר אנשי המבול בדור הפלגה שאמרו ונעשה לנו שם פן נפו"ץ. והענין 'ונעשה לנו שם' 'מלשון שעונה' ועל כן 'נענשו משלוה' לשם זה אשר ממנו מדת השלו"ם באה, ונפל ביניהם בלבול ונפוצו והבלבול היה 'בלב' שהוא 'בבל' והוא שנער וסוד שניהם לב בן רשע.
 
 כלומר בן יצר רע "כי יצר לב האדם רע מנעוריו" מנעריו כתיב חסר כי הוא רע מכל שמשיו ועליו נאמר בהיותו רשע "מושל מקשי"ב על דבר שקר כל משרתיו רשעים" (משלי כט' יב'). כי לא יתחייב פועל רע אלא מלב רע וממחשבה רעה שהוא משכנה וכשהוא משכנה וכשהוא מקשי"ב בלי הקשה יקשה הלב. והנה הוא מצויר באד מקשה ועל כן משקה באד כמו שנאמר "ואד יעלה מן הארץ והשקה את כל פני האדמה" (בראשית ב'), אל תקרי והשקה אלא והקשה כשהוא רע, וכשהוא טוב אמור והשקה, והוא הרהור משקה הגוף או מקשה אותו.
@@ -3914,58 +4843,96 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **34.** "והנה שלש הויות לברכת כהנים והם שמות היצור".
 
-<sub>3.28</sub> ובספר הבהיר גלה לנו מחברו ע"ה סוד חי העולמים. כי מימיו אנחנו שותים כשאנו צמאים, כי מימיו מן המקדש המה יוצאים. באמרו שם שנאמר וצדיק יסוד עולם. ואמר ששני כחות הם, והם אצלו אחד מימינו ואחד משמאלו. ואמר צדיק יסוד עולם באמצע והוא יוצא ממקומו של עולם והוא שר על אלה השנים, גם בידו נפש כל חי שהוא חי העולמים, וכל לשון [בריאה] בדידיה עבידא. ועליו נאמר "שבת וינפש" (שמות לא' יז') והוא מדת יום השבת.
+> *He copies the Bahir on "צדיק יסוד עולם": two powers, right and left, and one in the middle over both, "חי העולמים", who holds the life of every living thing. Keep that middle in mind: 3.31-3.33 come back to it as the breath between voice and speech.*
 
-ועליו נאמר "זכור את יום השבת לקדשו" (שם כ' ח'), והא ג"כ [כתיב] "שמור", ההיא במדה שביעית, כאמר דכתיב "את שבתתי תשמרו ומקדשי תיראו" (ויקרא יט' ל'), ומאי ניהו מדה שביעית, זו מדת טובו של הקב"ה. ומאי טעמה אמר את שבתותי תשמורו ולא אמר את שבת"י תשמורו, אלא משל למלך שהיתה לו כלה נאה וכל שבוע ושבוע מזמינה יום אחד להיות עמו. והמלך יש לו בנים נאים ואוהבם, אמר להם הואיל וכן היא, שמחו איתה גם כן ביום שמחתי כי בשלכם אני משתדל ואתם גם כן הדרו אותי.
+<sub>3.28</sub> ובספר הבהיר גלה לנו מחברו ע"ה סוד חי העולמים. כי מימיו אנחנו שותים כשאנו צמאים, כי מימיו מן המקדש המה יוצאים. באמרו שם שנאמר וצדיק יסוד עולם. ואמר ששני כחות הם, והם אצלו אחד מימינו ואחד משמאלו. ואמר צדיק יסוד עולם באמצע והוא יוצא ממקומו של עולם והוא שר על אלה השנים, גם בידו נפש כל חי שהוא חי העולמים, וכל לשון [בריאה] בדידיה עבידא.
 
-ואחר זה אמר בדמות שואל, ומאי טעמה זכור את יום השבת ושמור, זכור לזכר ושמור לכלה. ומאי טעמה ומקדשי תיראו, שמרו עצמכם מהרהור, שנאמר כי מקדשי קדוש הוא. ולמה, כי אני יי [מקדשכם] בכל צד. ומאי טעמה אמרינן על כל מה שברא [וכו'] חי העולמים, ולא אמרינן מה שבראת, אלא אנו מברכין להקב"ה שמשפיע חכמתו לחי העולמים זה והוא נותן הכל. ומאי טעמה אמרינן אשר קדשנו במצותיו וצונו ולא אמרינן וקדשתנו וצויתנו, מלמד שחי העולמים כלולים בו כל המצות כולן, וברחמיו עלינו נותנם לנו כדי לקדשנו בהם ואולי נזכה.
+> *The middle one is the Sabbath. זכור and שמור are two sides of one day: the remembering for the male, the keeping for the bride the king invites once a week.*
+
+ועליו נאמר "שבת וינפש" (שמות לא' יז') והוא מדת יום השבת. ועליו נאמר "זכור את יום השבת לקדשו" (שם כ' ח'), והא ג"כ [כתיב] "שמור", ההיא במדה שביעית, כאמר דכתיב "את שבתתי תשמרו ומקדשי תיראו" (ויקרא יט' ל'), ומאי ניהו מדה שביעית, זו מדת טובו של הקב"ה. ומאי טעמה אמר את שבתותי תשמורו ולא אמר את שבת"י תשמורו, אלא משל למלך שהיתה לו כלה נאה וכל שבוע ושבוע מזמינה יום אחד להיות עמו. והמלך יש לו בנים נאים ואוהבם, אמר להם הואיל וכן היא, שמחו איתה גם כן ביום שמחתי כי בשלכם אני משתדל ואתם גם כן הדרו אותי. ואחר זה אמר בדמות שואל, ומאי טעמה זכור את יום השבת ושמור, זכור לזכר ושמור לכלה. ומאי טעמה ומקדשי תיראו, שמרו עצמכם מהרהור, שנאמר כי מקדשי קדוש הוא. ולמה, כי אני יי [מקדשכם] בכל צד.
+
+> *Why the blessings are worded as they are: we bless the One who pours His wisdom into this middle, and it gives everything; all the commandments are held in it, and given to us from it.*
+
+ומאי טעמה אמרינן על כל מה שברא [וכו'] חי העולמים, ולא אמרינן מה שבראת, אלא אנו מברכין להקב"ה שמשפיע חכמתו לחי העולמים זה והוא נותן הכל. ומאי טעמה אמרינן אשר קדשנו במצותיו וצונו ולא אמרינן וקדשתנו וצויתנו, מלמד שחי העולמים כלולים בו כל המצות כולן, וברחמיו עלינו נותנם לנו כדי לקדשנו בהם ואולי נזכה.
+
+> *The treasury of souls is in its hand: when Israel are good, new souls go out into the world, and the Messiah's soul is born new among them.*
 
 ומאי טעמה, כי בשעה שאנו נזכה בעולם הזה לעולם הבא שהוא גדול ובידו אוצרות הנשמות, ובשעה שישראל טובים הנשמות זוכות לצאת ולבוא לעולם הזה, ואם אינם טובים לא יצאו, והינו דאמרינן אין בן דוד בא עד שיכלו כל הנשמות שבגוף, מאי כל הנשמות שבגוף הוי אומר כל הנשמות שבגוף האדם ויזכו החדשות לצאת ואז בן דוד זוכה להולד. היאך, כי נשמתו תצא חדשה בכלל האחרים. משל למלך שהיה לו חילות, והשלים המשל בענין "כי לא על הלחם לבדו יחיה האדם כ'ע'כ'מ'פ'י'י'ה' (כי על כל מוצא פי יהוה יחיה האדם)" (דברים ח' ג'). ואמר שם ומאי ניהו מוצא פי יי, הוי אומר יחיה בתורה דהיינו מוצא פי יי:
+
+> *The Bahir goes on: whoever studies Torah does kindness to his Maker and helps Him "ride the heavens". The fear of God is the treasury of Torah, so fear comes first: the vessel before the honey.*
 
 <sub>3.29</sub> אמרו מכאן ולא עם הארץ חסיד, אם עליו (על הקב"ה) אינו גומל חסד איך אפשר לו להקרא חסיד. ואע"פ שמתחסד עם הבריות והוא עם הארץ לא חסיד יהיה. ובמה מתחסד עם קונו בתלמוד תורה, שכל הלומד תורה גומל חסד לקונו דכתיב "רוכב שמים בעזרך" (דברים לג' כו'), הוי אומר כשאתם לומדים תורה לשמה אזי אתם עוזרים לי ואני רוכב שמים ואז "ובגאותו שחקים" (שם) ומאי שחקים הוי אומר בחדרי חדרים כדמתרגמינן ומימריה בשמי שמיא, הילכך לא על הלחם לבדו יחיה האדם אלא על כל מוצא פי יי שהיא תורה שיצאה מפי יי עליה יחיה האדם.
 
 ועוד אמר שם מאי דכתיב "החכם יענה דעת רוח" (איוב טו' ב'), ומאי ניהו דעת רוח אלא דעת שקרוב לרוח, דכתיב "ונחה עליו רוח יהוה רוח חכמה ובינה" (ישעיה יא ב'), חכמה ואחריו בינה ובבינה עצה וגבורה ודעת ויראת יי. והאמרת לן שעצה זו גמילות חסדים גבורה זו מידת הדין דעת זו אמת וכן הדעת שבכחה יודע האדם האמת יראת יי היא אוצרה של תורה והיינו דאמרית אנא אלא שזו למעלה דאמר ר' עקיבא כל מה שברא הקב"ה ברא לנגד שנאמר "גם את זה לעומת זה עשה האלהים" (קהלת ז' יד') ומאי ניהו אוצרה של תורה דכתיב "יראת יהוה היא אוצרו" (ישעיה לג' ו'). לפיכך צריך אדם להיות ירא שמים ואח"כ ילמוד תורה, משל לאדם שבא לקנות דבש תמרים ולא הוליך כלי להביאם וכו':
 
+> *What he wanted from the Bahir: three secrets (the living middle, the Messiah's soul among the souls, life by the word of God). The second is opened in numbers in the next paragraph.*
+
 <sub>3.30</sub> הנה כבר גלגלתי לך מה שכתוב בספר הבהיר מענין זה שאנו בו, והורתי לך שגלה לנו בדבריו אלו, סוד חי העולמים ומהותו וסוד משיח בן דוד נתגלגל בעיבור בסוד הנשמות. ולא עוד אלא שגילה סוד החיים הנצחיים, ואמר שבסתם מוצא פי יי שהיא תורה שיצאה מפי יי, וגלגל עלינו עוד סוד דעת רוח עם שאר המדות עד יראת יי שהיא אוצרה של תורה. ואחר זה אינך צריך להערה אחרת בענין זה עם מה שקדם לך מידיעת אמתת זה כולו:
 
-<sub>3.31</sub> ואל תשגיח בפתאים החושבים שאלה הדרשות והמשלים אין תועלת בם. אבל ראוי שתדע שהם מגלים רוב סתרי תורה בביאור למשכילים השלמים שהם חכמי הקבלה הנבואית ואוהביה. אלא שצריך לחקור סתריהם ופתרונם, ודעתי זאת הביאני להזכיר מהם זה כולו והדומה לו בכל מה שזכרתי מהם בחבורי או מה שאזכור עוד. ואם לא אפרש הכוונה בהם במקומם די בהזכירי אותם על ענין ידוע, שמתוך הענין ההוא יובן מה שכתוב בם במקומם. כמו זה הנזכר מסוד חי העולמים ומסוד הרוח האחת והשנית שגם היא רוח אלא שהיא רוח מרוח הקדש.
+> *The derashot are not idle: they hide secrets, and he will often cite one without explaining it, trusting the context to explain it.*
 
-ולפיכך היה ראוי פה להגיד לנו מה שהגיד כשאמר שתים רוח מרוח חקק וחצב בה עשרים ושתים אותיות שלש אמות שבע כפולות וי"ב פשוטות ורוח אחת מהן. והנה זכר בספירה הזאת חקיקה וחציבה וכן בשלישית וכן ברביעית בלבד, אבל בראשונה ובחברותיה מחמש ועד עשר לא זכר בהם לא חקיקה ולא חציבה. ואמנם אמר כי הראשונה שהיא אחת היא רוח הקדש וקראה ספירה אחת, ועם השנית היה סימנם א"ב. ומן הג' ועד הי' היה סימנם ב"ן שסימנם אדנ"י בכלל, ומי שחושב זולת זה מקצץ בנטיעות והוא עתיד ליתן את הדין מפני שקצץ גלגל ונטיות.
+<sub>3.31</sub> ואל תשגיח בפתאים החושבים שאלה הדרשות והמשלים אין תועלת בם. אבל ראוי שתדע שהם מגלים רוב סתרי תורה בביאור למשכילים השלמים שהם חכמי הקבלה הנבואית ואוהביה. אלא שצריך לחקור סתריהם ופתרונם, ודעתי זאת הביאני להזכיר מהם זה כולו והדומה לו בכל מה שזכרתי מהם בחבורי או מה שאזכור עוד. ואם לא אפרש הכוונה בהם במקומם די בהזכירי אותם על ענין ידוע, שמתוך הענין ההוא יובן מה שכתוב בם במקומם.
 
-שהנה הנטיות בגלגל הן נטועות והוא שרשם. והסוד ה' א"ב ה' ב"ן והנה רמז ב"ן דו"ד ב"א והביא בידו הנבוא"ה. ובאמת הוא הב"ן, ואם כן הא"ב הנ"ו ורמז לזה ש'למה ד'וד י'שי, תוכם שלו"ם ראשם שד"י סופם הד"י והוא סוד היום הב"א. וכל הוי"ה מאב היא חוי"ה בא"ם של שלש אמות שהם שק"ר ואמ"ת בכ"ח. והם שלשה שמות ובהם א"ש רו"ח מי"ם בכ"ח השמו"ת כמחשבו"ת גם הם י' ספירות שלימו"ת שהם שעו"ת לשמו"ת, והנה שלש הויות ל**ברכת כהנים** והם שמות היצו"ר:
+> *In ספר יצירה only the second, third and fourth sefirot are "engraved and hewn"; the first, and five to ten, are not.*
+
+כמו זה הנזכר מסוד חי העולמים ומסוד הרוח האחת והשנית שגם היא רוח אלא שהיא רוח מרוח הקדש. ולפיכך היה ראוי פה להגיד לנו מה שהגיד כשאמר שתים רוח מרוח חקק וחצב בה עשרים ושתים אותיות שלש אמות שבע כפולות וי"ב פשוטות ורוח אחת מהן. והנה זכר בספירה הזאת חקיקה וחציבה וכן בשלישית וכן ברביעית בלבד, אבל בראשונה ובחברותיה מחמש ועד עשר לא זכר בהם לא חקיקה ולא חציבה.
+
+> *Father and son in numbers: the first two sefirot are 1 and 2, the letters א and ב, אב; three to ten add up to 52, בן. Whoever counts them otherwise "cuts the shoots".*
+
+ואמנם אמר כי הראשונה שהיא אחת היא רוח הקדש וקראה ספירה אחת, ועם השנית היה סימנם א"ב. ומן הג' ועד הי' היה סימנם ב"ן שסימנם אדנ"י בכלל, ומי שחושב זולת זה מקצץ בנטיעות והוא עתיד ליתן את הדין מפני שקצץ גלגל ונטיות. שהנה הנטיות בגלגל הן נטועות והוא שרשם.
+
+> *"The son of David comes": in שלמה, דוד, ישי the first letters spell שדי, the middle letters שלום, the last letters הדי.*
+
+והסוד ה' א"ב ה' ב"ן והנה רמז ב"ן דו"ד ב"א והביא בידו הנבוא"ה. ובאמת הוא הב"ן, ואם כן הא"ב הנ"ו ורמז לזה ש'למה ד'וד י'שי, תוכם שלו"ם ראשם שד"י סופם הד"י והוא סוד היום הב"א.
+
+> *Back to the blessing. Every הויה from the father is a living one in the mother, the three mothers (אש, רוח, מים) as three Names. So the blessing's three times יהוה are "the names of יצירה": the three mothers of ספר יצירה (the place, 34).*
+
+וכל הוי"ה מאב היא חוי"ה בא"ם של שלש אמות שהם שק"ר ואמ"ת בכ"ח. והם שלשה שמות ובהם א"ש רו"ח מי"ם בכ"ח השמו"ת כמחשבו"ת גם הם י' ספירות שלימו"ת שהם שעו"ת לשמו"ת, והנה שלש הויות ל**ברכת כהנים** והם שמות היצו"ר:
+
+> *Why the first is not counted: the first cause is under no number. He is known only through His Name: the 22 letters are His general Name (יחד = 22) and four of them His particular Name, and through the Name we know Him as a maker is known by what he made.*
 
 <sub>3.32</sub> וכבר הודעתיך שהסבה הראשונה אינה נקראת ספירה כי אינו נופל תחת המספר בשום פנים, כי אם על דרך שמו לבד הנכלל עם כ"ב אותיות יחד, והנבדל מהם והוא עמהם ומניע את כולם. ואמנם מידיעת דרכיו ומדותיו ופעולותיו שנדעם מתוך שמו, נדע מציאותו המחוייבת. כמו שנכיר הפועל מתוך פעולותיו ואם לא נראהו, כי הן יורונו עליו. וכמו שנכיר בעל המדות מן המתנהגים מהם וכמו שנכיר בעל הדרכים כולן מן ההולכים בם. וזה כולו נדעהו מתוך כ"ב אותיות שהן שמו הכללי יתע' ומתוך ד' אותיות מהן שהן שמו הפרטי ית'. והנה כולם יח"ד הם אותיות ההעלמה והם יהו"א וחלוקם יתגלה לפנים במקומו בע"ה:
 
-<sub>3.33</sub> וסוד 'חקק וחצב', 'שד"י'. וענין חקיקה כענין כתיבה קיימת כמו כתיבת החותם המחקק צורתו בזולתו. וענין חציבה תקון הצורה כראוי. ומאמרו חקק תחלה ואחריו אמר וחצב ידענו שאין חציבה בלי חקיקה, אבל אפשר להיות חקיקה בלי חציבה. וכן הורנו במה שעבר בענין קול ורוח ודבור בענין רוח הקדש. שהקול קודם לרוח והרוח לדבור, ועד שישתתפו שלשתם אינו רוח הקדש. ולמה לא אמר קול קדוש או דבור כמו שאמר רוח הקדש, מפני שהרוח האמצעי מכריע בין הקול שהוא קול אלהים חיים מדבר מתוך האש, שהיא מדת הדין קשה ולא מתוך המים שהיא מדת רחמים חזקה.
+> *"חקק וחצב" is 314, שדי. Engraving is writing that stays, like a seal pressed into wax; hewing finishes the form.*
 
-וכל מכרי"ע ש"ם וכל ש"ם מצי"ר ועל פי הש"ם יודע כל דב"ר. חבר ש"ם ורו"ח ותמצא רא"ש מחוב"ר עם זנ"ב. ובדעתך אמתת היות שמו רוחו והיות רוחו שמו תכיר סוד חבור רא"ש וזנ"ב ותתחד"ש לך בו אוז"ן בש"ר ותשמע קול מדבר מתוך או"ר בן א"ש או אמו"ר מתוך א"ש בן או"ר והוא א"ב ראשו"ן אשר אש"ו נבר"א:
+<sub>3.33</sub> וסוד 'חקק וחצב', 'שד"י'. וענין חקיקה כענין כתיבה קיימת כמו כתיבת החותם המחקק צורתו בזולתו. וענין חציבה תקון הצורה כראוי. ומאמרו חקק תחלה ואחריו אמר וחצב ידענו שאין חציבה בלי חקיקה, אבל אפשר להיות חקיקה בלי חציבה.
 
-<sub>3.34</sub> ודע שאני מגלגל לך דברים אלה בתוך דברי מפני שכבר נודע לי מבואר שמה שאמרו רוב חכמי ספר יצירה בדורנו זה, ובמה שעבר מחכמי הגלות, לא בארו בו מה שצריך. מפני שקצתם לא הורונו דבריהם שהיו מקובלים ממנו, וקצתם הורונו שהיו מקובלים ממנו ומסתרי תורה, וקצתם פירשוהו על דרך פילוסופית. ואלה בקשו לעוור עיני פקחים אבל המקובלים האירו עיני העברים העורים. ואלה שמות מפרשי ספר יצירה אשר ראיתי פירושיהם ובחנתי דעותם בו כפי שנויים והם י"ב פירושים.
+> *Voice, breath, speech: the breath in the middle decides, as air between fire (judgment) and water (mercy) in ספר יצירה, and the tongue between the pans. In numbers: מכריע = שם = מציר = 340; "שם ורוח" = 560 = ראש + זנב. His Name is His breath.*
 
-א. פירוש ספר יצירה של ר' סעדיה גאון זצ"ל שחברו בערבי והועתק לעברי ודבריו בו הם משותפים קצתם על דרך המדות לפי התורה וקצתם על דרך פילוסופית. ב. פירוש רבי אברהם בן עזרא ז"ל ורובו פילוסופיאה וקצתו קבלה קצרה. ג. רוטש בן תמים וכולו פילוסופיאה. ד. ר' שבתי הרופא והוא משותף משני הענינים. ה. הרב ר' יעקב משגוביא ז"ל וכולו קבלות. ו. הרב ר' עזרא וקבלותיו נכונות ומעטות. ז. הרב ר' עזריאל וקבלותיו נסתרות ורבות.
+וכן הורנו במה שעבר בענין קול ורוח ודבור בענין רוח הקדש. שהקול קודם לרוח והרוח לדבור, ועד שישתתפו שלשתם אינו רוח הקדש. ולמה לא אמר קול קדוש או דבור כמו שאמר רוח הקדש, מפני שהרוח האמצעי מכריע בין הקול שהוא קול אלהים חיים מדבר מתוך האש, שהיא מדת הדין קשה ולא מתוך המים שהיא מדת רחמים חזקה. וכל מכרי"ע ש"ם וכל ש"ם מצי"ר ועל פי הש"ם יודע כל דב"ר. חבר ש"ם ורו"ח ותמצא רא"ש מחוב"ר עם זנ"ב. ובדעתך אמתת היות שמו רוחו והיות רוחו שמו תכיר סוד חבור רא"ש וזנ"ב ותתחד"ש לך בו אוז"ן בש"ר ותשמע קול מדבר מתוך או"ר בן א"ש או אמו"ר מתוך א"ש בן או"ר והוא א"ב ראשו"ן אשר אש"ו נבר"א:
 
-ח. הרב ר' יהודה החסיד האשכנזי זצ"ל ונמשך קצת אחר דברי ר' שבתי הרופא. ט. הרב ר' אלעזר האשכנזי ז"ל ורובו קבלות נעלמות. י. הרב ר' משה בן נחמן זצ"ל ורובו הוריות ועם היותו בקי בפילוסופיאה לא המשיכו על דרכה. יא. הרב ר' יצחק מבדרש זצ"ל ופירושו מעולה מכל הפירושים בגלוי רל"א שערים שסדר כל האלפא ביתות לפי דרך בעל ספר יצירה והוציאם לאור באלפא ביתא שלמה כראוי ישרה ובחציה אחריה.
+> *Why he says all this: the commentators on ספר יצירה did not explain what was needed; some wrote received teaching, some philosophy. He lists the twelve he read.*
 
-והיא א'ג'ה'ז'ט'כ'מ'ס'פ'ק'ש' עד שהשלים בהתחלת האלף כ"א אלפא ביתות, והאמצעית בת שתי אותיות כמו שחייב הדילוג והצירוף הישר והוא א"ל ובו החל בעל הספר. ואם צירוף הבית בחצי אלפא ביתא ב'ד'ו'ח'י'ל'נ'ע'צ'ר'ת'. וכשיתחברו שני החצאים יעלה מהם אלפא ביתא שלם. וכשתקח מהם א"ל ותשימהו לראש ואחר כך תחבר הראש והסוף של החצי השני ותעשה תיבה יהיה ב"ת, ועוד תעשה כן לראשון יהיה ג"ש. וכך תקח תמיד תיבה מזה ותיבה מזה, וא"כ יהיה הסוף כ"מ הנה הראש עם הסוף ותמצא מלא"ך, וסודו המופלא מאכ"ל, וזה המהלך יתבאר ענינו במקומו.
+<sub>3.34</sub> ודע שאני מגלגל לך דברים אלה בתוך דברי מפני שכבר נודע לי מבואר שמה שאמרו רוב חכמי ספר יצירה בדורנו זה, ובמה שעבר מחכמי הגלות, לא בארו בו מה שצריך. מפני שקצתם לא הורונו דבריהם שהיו מקובלים ממנו, וקצתם הורונו שהיו מקובלים ממנו ומסתרי תורה, וקצתם פירשוהו על דרך פילוסופית. ואלה בקשו לעוור עיני פקחים אבל המקובלים האירו עיני העברים העורים. ואלה שמות מפרשי ספר יצירה אשר ראיתי פירושיהם ובחנתי דעותם בו כפי שנויים והם י"ב פירושים. א. פירוש ספר יצירה של ר' סעדיה גאון זצ"ל שחברו בערבי והועתק לעברי ודבריו בו הם משותפים קצתם על דרך המדות לפי התורה וקצתם על דרך פילוסופית. ב. פירוש רבי אברהם בן עזרא ז"ל ורובו פילוסופיאה וקצתו קבלה קצרה. ג. רוטש בן תמים וכולו פילוסופיאה. ד. ר' שבתי הרופא והוא משותף משני הענינים. ה. הרב ר' יעקב משגוביא ז"ל וכולו קבלות. ו. הרב ר' עזרא וקבלותיו נכונות ומעטות. ז. הרב ר' עזריאל וקבלותיו נסתרות ורבות. ח. הרב ר' יהודה החסיד האשכנזי זצ"ל ונמשך קצת אחר דברי ר' שבתי הרופא. ט. הרב ר' אלעזר האשכנזי ז"ל ורובו קבלות נעלמות. י. הרב ר' משה בן נחמן זצ"ל ורובו הוריות ועם היותו בקי בפילוסופיאה לא המשיכו על דרכה.
 
-יב. הרב ר' ברוך מורי ורבי אשר פירושו גם הוא כולו מגומטר ומנוטרק ומצורף ומומר עם כל דרכיו. וגם שמעתי שהרב ר' אלעזר הדרשן אשכנזי פירש בו פליאות מקובלות אך לא הגיע לידי עד היום. ואשר אמרו לי, לא ידע להגיד לי מה כולל רק אמר שקורין אותו מקובל:
+> *The best, he says, is R. Isaac of Bedersh: the 231 gates (every pair of the 22 letters) laid out as whole alphabets read with a step, א ג ה ... and ב ד ו ..., joined into pairs from both ends. The method of the gates is his own way into the Names.*
+
+יא. הרב ר' יצחק מבדרש זצ"ל ופירושו מעולה מכל הפירושים בגלוי רל"א שערים שסדר כל האלפא ביתות לפי דרך בעל ספר יצירה והוציאם לאור באלפא ביתא שלמה כראוי ישרה ובחציה אחריה. והיא א'ג'ה'ז'ט'כ'מ'ס'פ'ק'ש' עד שהשלים בהתחלת האלף כ"א אלפא ביתות, והאמצעית בת שתי אותיות כמו שחייב הדילוג והצירוף הישר והוא א"ל ובו החל בעל הספר. ואם צירוף הבית בחצי אלפא ביתא ב'ד'ו'ח'י'ל'נ'ע'צ'ר'ת'. וכשיתחברו שני החצאים יעלה מהם אלפא ביתא שלם. וכשתקח מהם א"ל ותשימהו לראש ואחר כך תחבר הראש והסוף של החצי השני ותעשה תיבה יהיה ב"ת, ועוד תעשה כן לראשון יהיה ג"ש. וכך תקח תמיד תיבה מזה ותיבה מזה, וא"כ יהיה הסוף כ"מ הנה הראש עם הסוף ותמצא מלא"ך, וסודו המופלא מאכ"ל, וזה המהלך יתבאר ענינו במקומו. יב. הרב ר' ברוך מורי ורבי אשר פירושו גם הוא כולו מגומטר ומנוטרק ומצורף ומומר עם כל דרכיו. וגם שמעתי שהרב ר' אלעזר הדרשן אשכנזי פירש בו פליאות מקובלות אך לא הגיע לידי עד היום. ואשר אמרו לי, לא ידע להגיד לי מה כולל רק אמר שקורין אותו מקובל:
 
 ### אוצר חלק ב' עשרים ושתים אותיות יסוד · 4.3–4.10
 
 - **35.** In a list of what each book of the Torah holds: in במדבר "וענין ברכת כהנים בשם המפורש".
 - **36.** Two angels contend: one says the generation does not merit the Name as written, only its substitute; the other that it does. The three blessings are in three verses: threefold blessing, threefold holiness, threefold Shabbat rest.
 
-<sub>4.3</sub> וזו השלישית היא שנאמר בעבורה שנבראת אלפים שנה קודם שנברא העולם, והיא שנאמר עליה עוד שטרם שנתנה היתה כתובה באש שחורה על גבי אש לבנה. ואין ספק אצלי שאם עיינת בספר הנקרא "פירושי התורה" שחברו הרב הגדול רבי משה בר נחמן זצו"ל, וידעת הבנת חכמתו במה שאמר בתחלת ספרו הנכבד בענין התורה הטהורה, לפני שהתחילו בפרשיות ובסדרים במה שזכר בדברו בכלל על חמשה חומשי תורה. איך כתבם משה רבינו ומתי כתבם ואנה כתבם, באמרו על כל זה טעמים ידועים שלא יקשה עליך מה שאומרים מגלי הסוד המכוסה.
+> *The ground for reading the blessing's words as Names: the Torah written in black fire on white before the world, and the Ramban's preface, that everything is written in it, in its words, numbers, letter shapes and crowns.*
 
-וכל שכן בזכרך תמיד מקצת דבריו שאמר שם על כלל מה שיובן מכל החכמות, ממעשה בראשית וממעשה מרכבה, והמקובל בהם לחכמים, ומחמישים שערי בינה. שהכל נכתב בתורה בפירוש או ברמזים או בתיבות או בגימטריאות או בצורת האותיות כהלכתן או המשתנות בצורה כגון הלפופות והעקומות וזולתן או בקוצי האותיות ובכתריהם. כמו שאמרו (מנחות כט ע"ב) כשעלה משה למרום מצאו להקב"ה שהיה קושר כתרים לאותיות. אמר לו אלו למה, אמר לו עתיד אדם אחד לדרוש בהן תלי תלים של הלכות...
+<sub>4.3</sub> וזו השלישית היא שנאמר בעבורה שנבראת אלפים שנה קודם שנברא העולם, והיא שנאמר עליה עוד שטרם שנתנה היתה כתובה באש שחורה על גבי אש לבנה. ואין ספק אצלי שאם עיינת בספר הנקרא "פירושי התורה" שחברו הרב הגדול רבי משה בר נחמן זצו"ל, וידעת הבנת חכמתו במה שאמר בתחלת ספרו הנכבד בענין התורה הטהורה, לפני שהתחילו בפרשיות ובסדרים במה שזכר בדברו בכלל על חמשה חומשי תורה. איך כתבם משה רבינו ומתי כתבם ואנה כתבם, באמרו על כל זה טעמים ידועים שלא יקשה עליך מה שאומרים מגלי הסוד המכוסה. וכל שכן בזכרך תמיד מקצת דבריו שאמר שם על כלל מה שיובן מכל החכמות, ממעשה בראשית וממעשה מרכבה, והמקובל בהם לחכמים, ומחמישים שערי בינה. שהכל נכתב בתורה בפירוש או ברמזים או בתיבות או בגימטריאות או בצורת האותיות כהלכתן או המשתנות בצורה כגון הלפופות והעקומות וזולתן או בקוצי האותיות ובכתריהם. כמו שאמרו (מנחות כט ע"ב) כשעלה משה למרום מצאו להקב"ה שהיה קושר כתרים לאותיות. אמר לו אלו למה, אמר לו עתיד אדם אחד לדרוש בהן תלי תלים של הלכות... עד, ...זו מנין לך, אמר להם הלכה למשה מסיני. ואמר שם כי אלו הרמזים לא יתבוננו אלא מפה אל פה עד משה מסיני.
 
-עד, ...זו מנין לך, אמר להם הלכה למשה מסיני. ואמר שם כי אלו הרמזים לא יתבוננו אלא מפה אל פה עד משה מסיני. וזהו מה שאמרתי לך שזו באמת היא שנקראת תור"ה שבע"ל פ"ה. שסודו התור"ה שבפע"ל הנמצאת בראשי"ת הפע"ל שממנה הטפה, שיכול היודעה להפ"ר שבועת"ה גם להשבו"ת עפר"ה מפני שאחר כן יוכל להרבו"ת שפע"ה ברשו"ת הפעל"ה. וכבר הפליג הרב המקובל השלם ז"ל ואמר עוד, עוד יש בידינו קבלה של אמת שכל התורה כולה שמותיו של הקב"ה.
+> *The oral Torah is "the Torah in act" (the same letters, תורה שבעל פה / תורה שבפעל).*
 
-שהתיבות מתחלקות לשמות בענין אחר, כאלו תחשוב על דרך משל כי פסוק בראשית יתחלק לתיבות אחרות כגון, בראש יתב רא אל הים. וכל התורה כן מלבד צירופם וגימטריאותיהם של השמות:
+וזהו מה שאמרתי לך שזו באמת היא שנקראת תור"ה שבע"ל פ"ה. שסודו התור"ה שבפע"ל הנמצאת בראשי"ת הפע"ל שממנה הטפה, שיכול היודעה להפ"ר שבועת"ה גם להשבו"ת עפר"ה מפני שאחר כן יוכל להרבו"ת שפע"ה ברשו"ת הפעל"ה.
+
+> *The Ramban's tradition: the whole Torah is Names of God, its words divided otherwise (בראש יתב רא אלהים).*
+
+וכבר הפליג הרב המקובל השלם ז"ל ואמר עוד, עוד יש בידינו קבלה של אמת שכל התורה כולה שמותיו של הקב"ה. שהתיבות מתחלקות לשמות בענין אחר, כאלו תחשוב על דרך משל כי פסוק בראשית יתחלק לתיבות אחרות כגון, בראש יתב רא אל הים. וכל התורה כן מלבד צירופם וגימטריאותיהם של השמות:
+
+> *Rashi on the Name of 72 from the three verses of ויסע: the Torah was written without breaks between words, so it could be read as Names or as we read it; Moshe was given the reading as commandments, and the reading as Names by word of mouth. That reading, not the Talmud, is the oral Torah. (The Moreh: בחל and חבל, one root turned.)*
 
 <sub>4.4</sub> ועוד אמר שם שרבי שלמה (רש"י) כתב בפירושיו בתלמוד ענין השם הגדול של שבעים ושתים, באי זה ענין הוא בשלשה פסוקי ויסע. והביא ראיה על היות התורה בעבור זה צריכה להיות מסודרת בשלמות בלי תוספת ובלי מגרעת, ואמר שנראה לו שהתורה הכתובה באש שחורה על גבי אש לבנה בענין זה היה. כלומר שהיתה הכתיבה רצופה בלא הפסק תיבות. והיה אפשר בקריאתה שתקרא על דרך השמות, ותקרא על דרך קריאתנו, בענין התורה והמצוה.
 
 ונתנה למשה רבינו על דרך חלוק קריאת המצות, ונמסר לו על פה קריאתה בשמות. וכן יכתבו השם הגדול שהזכרתי בלי רצוף, ויתחלק לתיבות של שלש שלש אותיות, ולחלוקים אחרים רבים כפי השמוש לבעלי הקבלה. אלה הם דבריו ז"ל. וראה איך הסכים ענין האמינו סוד התורה שבעל פה שהיא ידיעת השמות, למה שאמרתי לך. ואינה לא תלמוד בבלי ולא ירושלמי ולא משניות. ועוד נאמר בספר הנכבד "מורה הנבוכים" רמז גדול על זו הדרך לבד בצירוף אותיות בענין בחל שהפכו השם אותיות חבל, והוא דבור מיוחד ורם, להעיר על דרכי סתרי הדבור הבא מהשם לנביאים בנבואה:
+
+> *The rabbis knew combination: Bezalel joined the letters by which heaven and earth were made; the tablets read from both sides; the writing on the wall read in permutations.*
 
 <sub>4.5</sub> ואמנם באמת כי זו הקבלה מיוחדת וסגולה לנביאינו וחכמינו שהם סגולת הסגולות. ואחר שהודעתיך זה עוד אעוררך עליו ואביא ראיה מדברי רבותינו שנאמרו בשני מקומות, במסכת שבת ובמסכת ברכות. והוא שבא בברכות בענין בצלאל, צירוף תיבות ארון ומשכן וכלים. ונאמר שם יודע היה בצלאל לצרף אותיות שבהם נבראו שמים וארץ. ובא בשבת בפרק הבונה, אמר רב חסדא כתב שבלוחות נקרא מבפנים ונקרא מבחוץ, נבוב בובן, בהר רהב, סרו ורס וכו'.
 
@@ -3973,49 +4940,67 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ואחר שרמזתי לך זה אשוב לגלות לך הסוד המופלג המופלא המכוסה אשר יעדתיך עליו. ושים דעתך לקבצו כפי כוונתי כולה ותשמח בו שמחת עולם והשתדל להשיג דרכיו:
 
-<sub>4.6</sub> דע בני חמודי ענף נפשי ופרי שכלי. ישמורך השם ויזכך הצור לחיי העולם הבא, ויורה שכלך להשכיל באמתו עם ידיעת שמו בעולם הזה. כי על מה שצוה השם בתורה משס"ה מצות לא תעשה, ומרמ"ח מצות עשה, וכל מה שבא כתוב בספר בראשית מפעולות השם בכל, ומהשגחתו באוהביו להיות עמם בכל מקום, ולעמוד כנגד החולקים עליהם ולהכותם ולהשמידם. וענין הטובות והרעות הבאות על הצדיקים ועל הרשעים, לעתים קרובים או רחוקים פעמים רבות או מעטות.
+> *The whole Torah surveyed, book by book, to show in 4.7 that it has one aim. In the book of Numbers he names "ברכת כהנים בשם המפורש": the blessing said with the Name itself (the place, 35).*
 
-והיות הרשעים נזכרים בעניניהם ובמעשיהם בקצור דברים להודיע מה סופם על פעולתם, ומשותפים עם קצת הצדיקים כענין אדם וחוה, ונחש עם היותו מן החיות. וקין ולמך הרוצחים וחנוך עם שת ונח עם שם וחם ויפת וענין דור המבול ודור הפלגה. וסוד האבות וענין סדום ועמרה וסוד לוט ועניני זווג האבות ותולדותיהן. ומה שקרה להם בחייהם ובמותם עד שגלו בניהם במצרים. וכל הנזכר בספר ואלה שמות מתולדות המושיע את ישראל ממצרים ומיד פרעה.
+<sub>4.6</sub> דע בני חמודי ענף נפשי ופרי שכלי. ישמורך השם ויזכך הצור לחיי העולם הבא, ויורה שכלך להשכיל באמתו עם ידיעת שמו בעולם הזה. כי על מה שצוה השם בתורה משס"ה מצות לא תעשה, ומרמ"ח מצות עשה, וכל מה שבא כתוב בספר בראשית מפעולות השם בכל, ומהשגחתו באוהביו להיות עמם בכל מקום, ולעמוד כנגד החולקים עליהם ולהכותם ולהשמידם. וענין הטובות והרעות הבאות על הצדיקים ועל הרשעים, לעתים קרובים או רחוקים פעמים רבות או מעטות. והיות הרשעים נזכרים בעניניהם ובמעשיהם בקצור דברים להודיע מה סופם על פעולתם, ומשותפים עם קצת הצדיקים כענין אדם וחוה, ונחש עם היותו מן החיות. וקין ולמך הרוצחים וחנוך עם שת ונח עם שם וחם ויפת וענין דור המבול ודור הפלגה. וסוד האבות וענין סדום ועמרה וסוד לוט ועניני זווג האבות ותולדותיהן. ומה שקרה להם בחייהם ובמותם עד שגלו בניהם במצרים.
 
-ושקיעת שונאיהם בים אשר עברו בו הם ביבשה. ומציאות מי מרה לפני נתינת התורה. והיות הכונה כולה בחפשיות הגופים להוציא הנפשות לחירות עם מתן תורה. והיות צורך לעשות ארון ומשכן וכלים כדי שתלך שכינה עמהם במדבר ותפרנסם מן המ"ן, אש"ר הו"א הלח"ם אשר אמר יי לא כשאר הלחם היוצא מן האדמה והוא פרי האדמה. אבל פרי השמים שטוחנים אותו השחקים לצדיקים, וממנו צנצנת במשמרת לדורות. והיות שבעה ענני כבוד עמהם בזכות אהרן.
+וכל הנזכר בספר ואלה שמות מתולדות המושיע את ישראל ממצרים ומיד פרעה. ושקיעת שונאיהם בים אשר עברו בו הם ביבשה. ומציאות מי מרה לפני נתינת התורה. והיות הכונה כולה בחפשיות הגופים להוציא הנפשות לחירות עם מתן תורה. והיות צורך לעשות ארון ומשכן וכלים כדי שתלך שכינה עמהם במדבר ותפרנסם מן המ"ן, אש"ר הו"א הלח"ם אשר אמר יי לא כשאר הלחם היוצא מן האדמה והוא פרי האדמה. אבל פרי השמים שטוחנים אותו השחקים לצדיקים, וממנו צנצנת במשמרת לדורות. והיות שבעה ענני כבוד עמהם בזכות אהרן. כמו שהמן בזכות משה, והבאר בזכות מרים. והעדות שפסק כל אחד מהם במות בעל הזכות, וכך הדין נותן. והיות כל מה שבא מאברהם ועד משה נאמר באריכות ידועה מועלת מאד למה שתשמע.
 
-כמו שהמן בזכות משה, והבאר בזכות מרים. והעדות שפסק כל אחד מהם במות בעל הזכות, וכך הדין נותן. והיות כל מה שבא מאברהם ועד משה נאמר באריכות ידועה מועלת מאד למה שתשמע. והיות בני אדם צריכין להביא קרבנות להתקרב בם אל השם, כמו שבא בכל ספר ויקרא הנקרא תורת כהנים. וכל הנמשך בספר ההוא ממיני המצות והדומה להם. וכן בספר וידבר (במדבר), בפקידת מספר העם ונתינת כופר נפש מחצית השקל בשקל הקדש, אשר עשרים גרה השקל.
+והיות בני אדם צריכין להביא קרבנות להתקרב בם אל השם, כמו שבא בכל ספר ויקרא הנקרא תורת כהנים. וכל הנמשך בספר ההוא ממיני המצות והדומה להם.
 
-וענין **ברכת כהנים** בשם המפורש. ונסיעת הארון וענין הדגלים והמסעות והנמשך להם, וענין בלעם ובלק בברכה שברכם ברצותו לקללם לולי פי יי. והענינים ההם כולם הנזכרים בארבעה ספרים שחברנו. ועוד כל מה שבא בספר אלה הדברים הנקרא משנה תורה, שהתווכח בעליו עם ישראל בו על מה שעשו לשם ולו ולנמשכים אחריו כולם. והיותו מעיד להם בעדות השמים והארץ הקללה אם לא ישמעו ולא יעשו מה שצוו לשמעו ולעשותו, והברכה אם ישמעו ועדות השירה והברכה:
+וכן בספר וידבר (במדבר), בפקידת מספר העם ונתינת כופר נפש מחצית השקל בשקל הקדש, אשר עשרים גרה השקל. וענין **ברכת כהנים** בשם המפורש. ונסיעת הארון וענין הדגלים והמסעות והנמשך להם, וענין בלעם ובלק בברכה שברכם ברצותו לקללם לולי פי יי. והענינים ההם כולם הנזכרים בארבעה ספרים שחברנו.
 
-<sub>4.7</sub> הנה כל זה שזכרתי לך מכלל התורה ומקצת פרטיה, וכן כל מה שבא בשאר הספרים, בין מה שבא בספרי הנבואה וברוח הקדש ובחכמת הקבלה הכללי ממנו והפרטי להורות הדרך אשר ילכו בה הפרטים גם הכללים המיוחדים. הכל נמשך מראשו ועד סופו בכל אחר תכלית אחת מיוחדת מכוונת מהשם כוונה אחת מיוחדת. והוא שיגיע האדם למעלת המלאכים הנקראים אישים, ולהדבק בם לחיי עד. עד שישובו בני אדם מלאכים נפרדים גם כן אחר היותם לפני המצאם בני אדם בכח ומלאכים בפעל, אבל במדרגה שפלה.
+ועוד כל מה שבא בספר אלה הדברים הנקרא משנה תורה, שהתווכח בעליו עם ישראל בו על מה שעשו לשם ולו ולנמשכים אחריו כולם. והיותו מעיד להם בעדות השמים והארץ הקללה אם לא ישמעו ולא יעשו מה שצוו לשמעו ולעשותו, והברכה אם ישמעו ועדות השירה והברכה:
 
-ובהמצא הכונה להיותם אדם בפעל נמשך אחר מציאותם שהם בני השטן בפעל גם כן. ובני השטן הם שטנים ושדים ומזיקים בלא ספק כעדות שטן אביהם וכעדות לילית אמם והם רוחות רעות. וכבר קראת בתלמוד ובמורה הנבוכים מאמר ר' שמעון בן לקיש בענין זה שאמר, הוא שטן הוא מלאך המות הוא יצר הרע. וסימנך "ויהוה ש"ם הי"ה" (יחזקאל לה' י') וזה סודו (ודעתו) [ודעהו] שהוא שי"ן והוא שנ"י אל מעשה בראשית והוא מושל שליש שעה.
+> *The one aim of it all: that man rise to the rank of the angels called אישים and cleave to them. Against it stand the sons of the satan.*
 
-ואז הוא פועל ואדון והוא פעולה שליש שעה, ואז הוא מעשה בשעת מעשה, ואז הוא חמר מקבל כל צורה שיתנו בו. והוא אז קר"י וד"ם, ד"ם ירו"ק, ימי"ן דרו"ם. והוא אמצעי בין הפועל והנפעל ובין הבועל והנבעל אשר על פיהם מקבל צורה מתוך שניהם, ובאמת ברצון המרכיבם שחברם הנקרא שלי"ח צבו"ר. כי חצ"י הל"ב רא"ש, גם חצ"י הרא"ש ל"ב, וזה סוד גדול. והוא קשר בד"ם זיו ורו"ח ומי"ם וא"ש, ונהיה מהם גוף ראש ושמו שליח צבור, והוא ברוח רוח ברוח והוא פעו"ל שליש שעה, כלומר עשו"י והוא ישו"ע פו"ש אור לשו"ן.
+<sub>4.7</sub> הנה כל זה שזכרתי לך מכלל התורה ומקצת פרטיה, וכן כל מה שבא בשאר הספרים, בין מה שבא בספרי הנבואה וברוח הקדש ובחכמת הקבלה הכללי ממנו והפרטי להורות הדרך אשר ילכו בה הפרטים גם הכללים המיוחדים. הכל נמשך מראשו ועד סופו בכל אחר תכלית אחת מיוחדת מכוונת מהשם כוונה אחת מיוחדת. והוא שיגיע האדם למעלת המלאכים הנקראים אישים, ולהדבק בם לחיי עד. עד שישובו בני אדם מלאכים נפרדים גם כן אחר היותם לפני המצאם בני אדם בכח ומלאכים בפעל, אבל במדרגה שפלה. ובהמצא הכונה להיותם אדם בפעל נמשך אחר מציאותם שהם בני השטן בפעל גם כן. ובני השטן הם שטנים ושדים ומזיקים בלא ספק כעדות שטן אביהם וכעדות לילית אמם והם רוחות רעות.
 
-ואז הוא עבד נמכר ליו"ד הנכתבת בתוך שי"ן אשר ראשיתה א' ט'. כלומר פעם א' שט"ן ופעם א' שט"ן ופעם א' שט"ן הרי ג' פעמים שט"ן משלימים שעה אחת:
+> *Satan, the angel of death and the evil drive are one. In numbers: שטן 359, and one more is 360, שין and שני, a third of the hour of 1080 parts; three times "one and satan" make the hour. He is the matter between the maker and the made, that takes any form.*
 
-<sub>4.8</sub> וכשתחבר שנ"י עם שנ"י ועם שנ"י יעלו שש מאות, והנם שקר ואמת. כן עוד כשתחבר זי"ו אשר הושמו שבע"ה לימינ"ו, שהוא שמאל"ו של אדם, מפני שעומד לפניו ומביט לפניו. והושמו שש"ה לשמאלו שהוא ימינו של אדם ונחה י' בנתים, וסביב זכות וחובה. תמצאם בסוד שבע"ה ושש"ה שת"י וער"ב וביניהם הקש"ר החשמ"ל, והוא קשר של החמה. וזהו סוד הקשר, ובשת"י וער"ב שבוע"ה בתור"ה. וכמו כן כשתחבר שליש שעה עם שליש שעה ועם שליש שעה יתחייב ממחברתם זו"ג זו"ג זו"ג.
+וכבר קראת בתלמוד ובמורה הנבוכים מאמר ר' שמעון בן לקיש בענין זה שאמר, הוא שטן הוא מלאך המות הוא יצר הרע. וסימנך "ויהוה ש"ם הי"ה" (יחזקאל לה' י') וזה סודו (ודעתו) [ודעהו] שהוא שי"ן והוא שנ"י אל מעשה בראשית והוא מושל שליש שעה. ואז הוא פועל ואדון והוא פעולה שליש שעה, ואז הוא מעשה בשעת מעשה, ואז הוא חמר מקבל כל צורה שיתנו בו. והוא אז קר"י וד"ם, ד"ם ירו"ק, ימי"ן דרו"ם. והוא אמצעי בין הפועל והנפעל ובין הבועל והנבעל אשר על פיהם מקבל צורה מתוך שניהם, ובאמת ברצון המרכיבם שחברם הנקרא שלי"ח צבו"ר. כי חצ"י הל"ב רא"ש, גם חצ"י הרא"ש ל"ב, וזה סוד גדול. והוא קשר בד"ם זיו ורו"ח ומי"ם וא"ש, ונהיה מהם גוף ראש ושמו שליח צבור, והוא ברוח רוח ברוח והוא פעו"ל שליש שעה, כלומר עשו"י והוא ישו"ע פו"ש אור לשו"ן. ואז הוא עבד נמכר ליו"ד הנכתבת בתוך שי"ן אשר ראשיתה א' ט'. כלומר פעם א' שט"ן ופעם א' שט"ן ופעם א' שט"ן הרי ג' פעמים שט"ן משלימים שעה אחת:
 
-וגם סודם שקר ואמת, ורמזם "קדם מפעליו מאז" (משלי ח' כב') ונהיה א' בתוך מ"ז והנה מ"ז והנה כוכ"ב, יוב"ל, חי"ל, כ"ו כ"ב. כ"ו הוא השם, כ"ב הם האותיות. והנה השם כתר לאותיות הנקראות תורה והנו כת"ר תור"ה. וסוד כת"ר עשרי"ם ושש"ה הם תור"ה. והנה עשר"ת הדברים שגם הם כת"ר תורה, ואם הקש"ר מפור"ש הנה השק"ר מופר"ש. וסוד הקש"ר הת"ר, והוא א"ש רו"ח מי"ם, ובעדם אי"ש נרד"ם. כי הם נ"ר אשמד"י, והרמז "נר יהוה נשמת אדם חפש כל חדרי בטן" (משלי כ' כז'), כל חדרי בטנה של תורה.
+> *He builds a scale. שקר is 600; זיו (23) is seven on one side, six on the other and the י between, with merit and guilt around: the pans and the tongue again.*
 
-ואחר שהוא כן, כל מה שנכתב לשעבר בין ממה שהיה כפשוטו בין ממה שהיה כנסתרו בין ממה שנאמר על דרך משל וחידה, ואפילו כללי המופתים, בין בהיות כל התורה כולה שמות, גם כל הדבור וכל היצור בהיותם שמות הקדש, תועלתו ואמתתו ותכליתו נשלמים עם היותנו נמשכים אחר הכונה האלוהית המיוחדת לבד שהיא באמת כונת אמת. והוא דבר אפשר לנו לעשותו ואין מונע לנו כי אם רצון השטן לבד וכחו ודעתו בעת התגברו על דעתנו וכחנו ורצוננו.
+<sub>4.8</sub> וכשתחבר שנ"י עם שנ"י ועם שנ"י יעלו שש מאות, והנם שקר ואמת. כן עוד כשתחבר זי"ו אשר הושמו שבע"ה לימינ"ו, שהוא שמאל"ו של אדם, מפני שעומד לפניו ומביט לפניו. והושמו שש"ה לשמאלו שהוא ימינו של אדם ונחה י' בנתים, וסביב זכות וחובה. תמצאם בסוד שבע"ה ושש"ה שת"י וער"ב וביניהם הקש"ר החשמ"ל, והוא קשר של החמה. וזהו סוד הקשר, ובשת"י וער"ב שבוע"ה בתור"ה.
 
-שבשלשתם ברכנו השם בטבע שהטביע בנו מה שהטביע בו בשטן בעצמו, ושקל דעתנו וכחנו ורצוננו במשקל שוה עם רצונו וכחו ודעתו, ושמהו כנגד עצמותינו להלחם בנו, ושם אותנו כנגד עצמותיו להלחם בו, וכלי מלחמתו בידינו. והם כ"ב אותיות לחות דקות חקוקות וחצובות ברוח מצורפות בעולם, ומצורפות בנפש כנגדם בדם בדלת לחויות, ומצורפות בשנה להכריע בין העולם ובין הנפש בד' תקופות השנה. וביד השנה מא"זני"ם להשוות בין יום ולילה בתקופת תשרי.
+> *מאז is 48: כוכב, יובל, חיל, and 26 + 22, the Name over the 22 letters, the crown of the Torah. (48 is also the letters of the Name of twelve, places 74-75.)*
 
-וביד השנה פל"ס להשוות בין לילה ויום בתקופת ניסן. והקו השוה הוא לשניהם יחד, זה ראשו של זה, וזה זנבו של זה. זה זנבו של זה, וזה ראשו של זה. ובתקופת טבת היא תקופת תה"ו שהיום בו בתכלית המיעוט והקיצור שאפשר לו להיות, וחלש האור. והלילה בו בתכלית הרבוי והארך שאפשר לו להיות, וגבר החשך. והתרדמה והשנה בו רבה. ותקופת תמוז היא תקופת ההתחל"ה, והנה היא בל"י תה"ו. וסוד טב"ת, יו"ם הכפרי"ם, שהוא י"ש מאי"ן וסודו ש"ם מל"א.
+וכמו כן כשתחבר שליש שעה עם שליש שעה ועם שליש שעה יתחייב ממחברתם זו"ג זו"ג זו"ג. וגם סודם שקר ואמת, ורמזם "קדם מפעליו מאז" (משלי ח' כב') ונהיה א' בתוך מ"ז והנה מ"ז והנה כוכ"ב, יוב"ל, חי"ל, כ"ו כ"ב. כ"ו הוא השם, כ"ב הם האותיות. והנה השם כתר לאותיות הנקראות תורה והנו כת"ר תור"ה. וסוד כת"ר עשרי"ם ושש"ה הם תור"ה. והנה עשר"ת הדברים שגם הם כת"ר תורה, ואם הקש"ר מפור"ש הנה השק"ר מופר"ש.
 
-וסוד תמו"ז יו"ם השביע"י שהוא י"ש מבל"י אי"ן וסודו חצ"י הש"ם. וזמנו הוא שהיום בו בתכלית הרבוי והארך שאפשר לו להיות, וגבר האור. והיקיצה וההתעוררות בו רבה, והלילה בו בתכלית המיעוט והקיצור שאפשר לו להיות, וחלש החשך. ואמנם ניסן עם תשרי הוא זמן שני"י נסת"ר, והנה מקיפם יש"ר שהוא תני"ן, ותוך זה הראש עם חסרון ה"א ותוך זה הזנב עם יתרון ה"א. והנה החסרון והתוספת שבין תמו"ז לטב"ת הוא יו"ד וי"ו, ואם כן השם חקוק על ארבעתם.
+> *The knot is the release: הקשר = התר = 605 = אש רוח מים = איש נרדם. "נר יהוה נשמת אדם".*
 
-וכך הוא חקוק בנפש, וכך הוא חקוק בעולם והוא ד"ן לכל. ניסן עם תשרי כללו שע"ה, וסודם שת"י של"ם, וחצים ער"ב חס"ר. ואם תכפול ער"ב חס"ר ישוב שת"י של"ם. ומכאן תבין שיש לש"ם שנ"י צירי"ם לעשות שליחות, והם הנלחמים תמיד זה [בזה]. זה אומר לזה די בכנויו כי אין הדור זכאי להזכירו **ככתבו**, ויזכר שם תארו לבד, וזה יצר הרע. ואם יגבר כחו מלאך טוב עונה אמן בעל כרחו, ומתקיימים שלשת עניניו כחו ורצונו ודעתו.
+וסוד הקש"ר הת"ר, והוא א"ש רו"ח מי"ם, ובעדם אי"ש נרד"ם. כי הם נ"ר אשמד"י, והרמז "נר יהוה נשמת אדם חפש כל חדרי בטן" (משלי כ' כז'), כל חדרי בטנה של תורה.
 
-וזה אומר לזה אין די בכנויו כי הנה יש בדור זכאי שראוי להזכירו **ככתבו**, ויזכר שם עצמו וזה יצר הטוב. ואם יגבר כחו מלאך רע עונה אמן בעל כרחו ומתקיימים שלשת הברכות באדם עם דעתו וכחו ורצונו. וזו היא דרך יהו"ה באמת. והברכות הם בשלשה פסוקים שבם **ברכה משולשת** וקדושה משולשת ומנוחת שבת משולשת. יום הזכרון והמועדים שדינם דין חציו ליי וחציו לכם וקצתם חול וקצתם קדש. ויום הכפורים שכולו ליי.
+> *Whatever is read in the Torah, plainly or as Names, serves the one intention; only the satan's will stands in the way. He was given our measure of will, power and knowledge, and we his.*
 
-ויום שבת עם כל שבתות השנה שהוא מכריע בנתיים קצתו לנו מצד המזון וקצתו לשם מצד השביתה מכל מלאכה, אבל כולו קדש ואין בו חול, כי אם גלגולי ימיו פנים ואחור. וכבר נרמזו בחתימת המעשים אלו השלש ברכות. באמרו שם וישבות, ויברך, ויקדש, וכן בא בו אלהי"ם משולש, ובא בו יום השביעי משולש, ובא בו מלאכתו משולשת. ואם כן הנה הנהגת בני אדם כולם וההשגחה בם והגמול והעונש תלויים כולם בהמצאת זה האיש המזכיר את השם בכל זמן שיתחדש רחוק או קרוב.
+ואחר שהוא כן, כל מה שנכתב לשעבר בין ממה שהיה כפשוטו בין ממה שהיה כנסתרו בין ממה שנאמר על דרך משל וחידה, ואפילו כללי המופתים, בין בהיות כל התורה כולה שמות, גם כל הדבור וכל היצור בהיותם שמות הקדש, תועלתו ואמתתו ותכליתו נשלמים עם היותנו נמשכים אחר הכונה האלוהית המיוחדת לבד שהיא באמת כונת אמת. והוא דבר אפשר לנו לעשותו ואין מונע לנו כי אם רצון השטן לבד וכחו ודעתו בעת התגברו על דעתנו וכחנו ורצוננו. שבשלשתם ברכנו השם בטבע שהטביע בנו מה שהטביע בו בשטן בעצמו, ושקל דעתנו וכחנו ורצוננו במשקל שוה עם רצונו וכחו ודעתו, ושמהו כנגד עצמותינו להלחם בנו, ושם אותנו כנגד עצמותיו להלחם בו, וכלי מלחמתו בידינו.
 
-ועל כן שם שד"י שם רחו"ק וקרו"ב. ושם אלהי"ם מ"ח ול"ב. ושם אדנ"י מזוז"ה, כז"ו כז"ה, ז"ו מז"ה, ז"ה מז"ו, כז"ה ז"ו א"ו ז"ו, כז"ו ז"ה א"ו ז"ו. ושם יהו"ה קשורים ז"ה בז"ה, כלומר ז"ה והב"א. וזה הקשר האחרון הוא מורה שכמו שהעולם הז"ה הוא אח"ד כולו נקשר זה בזה, כן העולם [הבא] הוא אחד כולו נקשר יחד. והמיחד את זה מיחד את זה, וסתרי השם יתגלו לפנים במקומו בע"ה ית' שמו:
+> *Our weapons are the 22 letters, set in the world, the soul and the year; the year decides between world and soul with its scales at Tishrei and Nisan.*
+
+והם כ"ב אותיות לחות דקות חקוקות וחצובות ברוח מצורפות בעולם, ומצורפות בנפש כנגדם בדם בדלת לחויות, ומצורפות בשנה להכריע בין העולם ובין הנפש בד' תקופות השנה. וביד השנה מא"זני"ם להשוות בין יום ולילה בתקופת תשרי. וביד השנה פל"ס להשוות בין לילה ויום בתקופת ניסן. והקו השוה הוא לשניהם יחד, זה ראשו של זה, וזה זנבו של זה. זה זנבו של זה, וזה ראשו של זה.
+
+> *The four seasons in numbers: טבת = יום הכפרים = שם מלא = 411; תמוז = יום השביעי = חצי השם = 453; the gap is 42 = יוד + ויו, so the Name is engraved on the four. ניסן + תשרי = 1080, the hour, = שתי + שלם; half is ערב + חסר.*
+
+ובתקופת טבת היא תקופת תה"ו שהיום בו בתכלית המיעוט והקיצור שאפשר לו להיות, וחלש האור. והלילה בו בתכלית הרבוי והארך שאפשר לו להיות, וגבר החשך. והתרדמה והשנה בו רבה. ותקופת תמוז היא תקופת ההתחל"ה, והנה היא בל"י תה"ו. וסוד טב"ת, יו"ם הכפרי"ם, שהוא י"ש מאי"ן וסודו ש"ם מל"א. וסוד תמו"ז יו"ם השביע"י שהוא י"ש מבל"י אי"ן וסודו חצ"י הש"ם. וזמנו הוא שהיום בו בתכלית הרבוי והארך שאפשר לו להיות, וגבר האור. והיקיצה וההתעוררות בו רבה, והלילה בו בתכלית המיעוט והקיצור שאפשר לו להיות, וחלש החשך. ואמנם ניסן עם תשרי הוא זמן שני"י נסת"ר, והנה מקיפם יש"ר שהוא תני"ן, ותוך זה הראש עם חסרון ה"א ותוך זה הזנב עם יתרון ה"א. והנה החסרון והתוספת שבין תמו"ז לטב"ת הוא יו"ד וי"ו, ואם כן השם חקוק על ארבעתם. וכך הוא חקוק בנפש, וכך הוא חקוק בעולם והוא ד"ן לכל. ניסן עם תשרי כללו שע"ה, וסודם שת"י של"ם, וחצים ער"ב חס"ר. ואם תכפול ער"ב חס"ר ישוב שת"י של"ם.
+
+> *The place (36): the Name has two messengers who fight. One says the generation is not worthy: enough with the substitute. The other says there are worthy ones: let the Name be said as written. Whichever wins, the other answers אמן against its will. The blessing's three verses are threefold, like the holiness and the Sabbath rest (ויברך, ויקדש, וישבות).*
+
+ומכאן תבין שיש לש"ם שנ"י צירי"ם לעשות שליחות, והם הנלחמים תמיד זה [בזה]. זה אומר לזה די בכנויו כי אין הדור זכאי להזכירו **ככתבו**, ויזכר שם תארו לבד, וזה יצר הרע. ואם יגבר כחו מלאך טוב עונה אמן בעל כרחו, ומתקיימים שלשת עניניו כחו ורצונו ודעתו. וזה אומר לזה אין די בכנויו כי הנה יש בדור זכאי שראוי להזכירו **ככתבו**, ויזכר שם עצמו וזה יצר הטוב. ואם יגבר כחו מלאך רע עונה אמן בעל כרחו ומתקיימים שלשת הברכות באדם עם דעתו וכחו ורצונו. וזו היא דרך יהו"ה באמת. והברכות הם בשלשה פסוקים שבם **ברכה משולשת** וקדושה משולשת ומנוחת שבת משולשת. יום הזכרון והמועדים שדינם דין חציו ליי וחציו לכם וקצתם חול וקצתם קדש. ויום הכפורים שכולו ליי. ויום שבת עם כל שבתות השנה שהוא מכריע בנתיים קצתו לנו מצד המזון וקצתו לשם מצד השביתה מכל מלאכה, אבל כולו קדש ואין בו חול, כי אם גלגולי ימיו פנים ואחור. וכבר נרמזו בחתימת המעשים אלו השלש ברכות. באמרו שם וישבות, ויברך, ויקדש, וכן בא בו אלהי"ם משולש, ובא בו יום השביעי משולש, ובא בו מלאכתו משולשת.
+
+> *Everything hangs on the man who says the Name. The Names in numbers: שדי = רחוק = 314; אלהים = מח ולב = 86; אדני = מזוזה = כזו + כזה = 65; יהוה = זה והבא = 26, this world and the next bound as one.*
+
+ואם כן הנה הנהגת בני אדם כולם וההשגחה בם והגמול והעונש תלויים כולם בהמצאת זה האיש המזכיר את השם בכל זמן שיתחדש רחוק או קרוב. ועל כן שם שד"י שם רחו"ק וקרו"ב. ושם אלהי"ם מ"ח ול"ב. ושם אדנ"י מזוז"ה, כז"ו כז"ה, ז"ו מז"ה, ז"ה מז"ו, כז"ה ז"ו א"ו ז"ו, כז"ו ז"ה א"ו ז"ו. ושם יהו"ה קשורים ז"ה בז"ה, כלומר ז"ה והב"א. וזה הקשר האחרון הוא מורה שכמו שהעולם הז"ה הוא אח"ד כולו נקשר זה בזה, כן העולם [הבא] הוא אחד כולו נקשר יחד. והמיחד את זה מיחד את זה, וסתרי השם יתגלו לפנים במקומו בע"ה ית' שמו:
+
+> *On the side of guilt they forget the Name itself and use a title instead: עת, עצם or תאר. Of the 22 letters, eleven are essence and eleven title; in the Name, יה and וה each serve as both.*
 
 <sub>4.9</sub> ואחר שזו היא דרך בני אדם עם הזכרת השם, הנה ישיבו המזכירים את יי, אחד או רבים העולם והשנה והנפש מכף חובה לכף זכות. לכף חובה הם משכחים הזכרת שם העצם וממירים אותו לשם התואר. ויש לי עדים ברורים על זה מקובלים מדברי תורה שבכתב ותורה שבעל פה. וזהו סוד ע"ת, ע'צם או ת'אר ולשון הקדש לעד נאמן. אע"פ שהשם מעיד על עצמו ואומר בכח סימן אות"יות עצמי בתארי תארי בעצמי, והעצם והתאר כ"ב אותיות.
 
 יא' מהם עצ"ם ויא' מהם תא"ר, ועל כן ד' אותיות י"ה עצ"ם ו"ה תא"ר, ו"ה עצם י"ה תאר. ו'התואר ה'עצמי ו'העצם ה'תארי בם יתעצם הרוא"ה ויכיר הפועל בו ויראה המתעצם בהתעצמו עם תאריו, ובלכתו בדרכיו ובדעתו פעולותיו בדבור וביצור על פי אותיות הקדש כולם. אם כן נמצאת אומר שכל מה שעבר עם מה שאנחנו בו וכל מה שעתיד לבא הוא כדמות משל לשמירת זאת התכלית, ועם [כן] הנה יתחדש הדבור והיצור.
 
 הנה כבר גליתי לך מה שכבר יעדתיך לגלותו לך מן הסוד המופלא. ולפנים יבואו לך במקומות רבות ראיות ברורות פילוסופיות מושכלות אנושיות וקבלות תוריות אלוהיות על כל זה:
+
+> *Now the gates are open, if he will. ספר יצירה says more of the 22 letters than of the three (weighed, exchanged, combined). First a small preface: the trials in the Torah do not befall those who turn and combine the Names, nor those who know the war of the twin drives.*
 
 <sub>4.10</sub> ומעתה קורא אני עליך אחר זה, אם חכמת חכמת לך. כי אני פותח לך שערי השמים והארץ להאיר לך מהשם עד שתהנה מזיו השכינה ותראה מראות אלהים אם תרצה ותוכל ותדע כי אין לך מונע טבעי מזה. ומעתה אחל להודיעך מה תחת אמרו על כ"ב אותיות חקקן חצבן, כמו שאמר בהם על רוח ומים ואש שהן שלש ספירות, והוסיף בם שקלן המירן צרפן. ועוד הוסיף לומר וצר בהן נכ"י וה"ל (נראה לי, אכ"י וה"ל את כל יצור ואת העתיד לצור).
 
@@ -4027,11 +5012,15 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 - **99.** On ספר יצירה's line on the three mothers, "יסודן כף זכות וכף חובה ולשון חק מכריע בנתים": the source of the two palms of the blessing; three mothers, three hundred, three Names.
 
-<sub>4.224</sub> והנה ענין השמע והראות שנאמר במקומות, "וישמע יי" "וירא יי", יורו גם כן על הקרבה ועל הריחוק בהשגחות והמדות הנזכרות במסכת אבות, והנרמזות במבחר הפנינים והנרמזות במה שכתבנו מדברי ר' שלמה בן גבריאל ז"ל, ומה שבא בחמשים שערים שחבר בם בן כרשפין, ומה שנכתב בספר חובת הלבבות, ומה שנאמר מהם בחבור ספר האמונות לר' סעדיה גאון ז"ל. והוא שהכל נלקח מן התורה ומן הנביאים ומן הכתובים וממה שנמשך אחריהם. כל אלה הורונו להכיר עצמנו ולהכיר קוננו.
+> *Hearing and seeing in God mean nearness and distance in His providence (the books of traits). Touch spreads through the whole body, "though it is ascribed to the hands, at the fingertips", and needs body against body; the spiritual hangs on the soul's pictures.*
 
-ואמנם חוש המשוש שהוא המתפשט בכל, עם היותו מיוחס אל הידים בראשי האצבעות, צריך בהשגתו אל דבוק גמור כולו לנגיעת גוף לגוף. והמבדילים האלה שמבדילים בהשגחתם הדברים אלה מאלה הם גופנים. אבל הרוחיים תלויים בציורי הנפש. ועל כן מגלגל האותיות המתחיל מן א'ב'ג' ראוי שידע שהגלגול הישר הוא שיבוא אחריו ב'ג'ד' ואחריו ג'ד'ה' עד שישלים הגילגול במלת ת'א'ב' ותחזור חלילה שהוא גלגל חוזר חלילה. ועל כן צריך להתחיל עוד באלפא ביתא השנית מן מלת א'ג'ד' ולהשלים במלת ת'א'ב' ת'ב'ג'.
+<sub>4.224</sub> והנה ענין השמע והראות שנאמר במקומות, "וישמע יי" "וירא יי", יורו גם כן על הקרבה ועל הריחוק בהשגחות והמדות הנזכרות במסכת אבות, והנרמזות במבחר הפנינים והנרמזות במה שכתבנו מדברי ר' שלמה בן גבריאל ז"ל, ומה שבא בחמשים שערים שחבר בם בן כרשפין, ומה שנכתב בספר חובת הלבבות, ומה שנאמר מהם בחבור ספר האמונות לר' סעדיה גאון ז"ל. והוא שהכל נלקח מן התורה ומן הנביאים ומן הכתובים וממה שנמשך אחריהם. כל אלה הורונו להכיר עצמנו ולהכיר קוננו. ואמנם חוש המשוש שהוא המתפשט בכל, עם היותו מיוחס אל הידים בראשי האצבעות, צריך בהשגתו אל דבוק גמור כולו לנגיעת גוף לגוף. והמבדילים האלה שמבדילים בהשגחתם הדברים אלה מאלה הם גופנים. אבל הרוחיים תלויים בציורי הנפש.
 
-ובדרך הזה לכולם כמו שכתבנו למעלה בצירופיהם, והשלמנו בספר הראשון באלפא ביתא שראשיתה א'א'ב' וסופה ת'ת'א'. והנה סוד זו הדרך ראש תוך סוף שהראשים לעולם שווים באלפא ביתות ישרות לכולם, והתוכים גם כן ישרים. אלא שמתחילין מן בי"ת, והראשונים מתחילים מן אל"ף תמיד בכל הגלגול. ואם כן הנה התחלת הראשים לכולם מן א"ב לעולם. והשלישיות משתנות ומתהפכות וזהו דמיון לעולם העליון שהוא הראש הראשון בלי שנוי והשניים דמיון לעולם השני שיש בו קצת שנוי ואינן שנוי גמור. והשלישיים דומין לעולם השפל שהוא מלא שנויים וכל ענייניו משתנים ואין לעצמות הפרטים הנמצאים בו קיום אלא על דרך הויה והפסד:
+> *So the letters are rolled in triples, אבג, בגד, גדה ... תאב, alphabet after alphabet. The first letters never change, the second change a little, the third change always: the upper world, the middle one, and ours, full of change.*
+
+ועל כן מגלגל האותיות המתחיל מן א'ב'ג' ראוי שידע שהגלגול הישר הוא שיבוא אחריו ב'ג'ד' ואחריו ג'ד'ה' עד שישלים הגילגול במלת ת'א'ב' ותחזור חלילה שהוא גלגל חוזר חלילה. ועל כן צריך להתחיל עוד באלפא ביתא השנית מן מלת א'ג'ד' ולהשלים במלת ת'א'ב' ת'ב'ג'. ובדרך הזה לכולם כמו שכתבנו למעלה בצירופיהם, והשלמנו בספר הראשון באלפא ביתא שראשיתה א'א'ב' וסופה ת'ת'א'. והנה סוד זו הדרך ראש תוך סוף שהראשים לעולם שווים באלפא ביתות ישרות לכולם, והתוכים גם כן ישרים. אלא שמתחילין מן בי"ת, והראשונים מתחילים מן אל"ף תמיד בכל הגלגול. ואם כן הנה התחלת הראשים לכולם מן א"ב לעולם. והשלישיות משתנות ומתהפכות וזהו דמיון לעולם העליון שהוא הראש הראשון בלי שנוי והשניים דמיון לעולם השני שיש בו קצת שנוי ואינן שנוי גמור. והשלישיים דומין לעולם השפל שהוא מלא שנויים וכל ענייניו משתנים ואין לעצמות הפרטים הנמצאים בו קיום אלא על דרך הויה והפסד:
+
+> *The 22 letters "a body of 22 things". He has written at length in the first two parts and briefly in what follows, the reverse of the Torah, which is brief at the start: the start is for the many, what follows for the few.*
 
 <sub>4.225</sub> ועתה אפסוק דברי כ"ב אותיות פה, ואומר שהוא רמז בסודו צופה וממיר עושה את כל היצור ואת כל הדבור שם אחד וסימן לדבר עשרים ושנים חפצים בגוף אחד. מורה על גלוי מה שבחננוהו וגילינוהו מכל דרך היצירה באותיות התלויה בצפיה ובהמרה בכ"ב אותיות של התורה, שבהם נבראו עשרים ושנים חפצים ונעשה מכללם גוף אחד שלם. ואני הארכתי הרבה בשני החלקים שהם הא' והב' במה שדברתי בם בענין עשר ספירות ובענין כ"ב אותיות.
 
@@ -4057,11 +5046,13 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 והקושיא בין חול ובין קדש כלומר בין ד"ש ובין ד"ת, ועל כן ולשון היא לשון חול או לשון קדש. וזה הוא סוד ח"ק חו"ל הוא ד"ם קד"ש הוא ד"ת. ועוד ד"ם יו"ד ה"א ו"ו ה"א, ועוד ד"ת תג"א והוא שם המפורש כי הוא כת"ר תור"ה שסודו עשרי"ם ושש"ה:
 
-<sub>5.3</sub> הא למדת שהכל תלוי בשמות. והנה מכרי"ע ש"ם כמו שאמרנו, וסוד בנתי"ם ב"ך ואמתתם כ"ב אותיות שסודם אהו"י, חברם והנה ש"ם אהו"י. וזהו סוד שתוף אמ"ש עם יה"ו, והרמז עליו "אני יהוה הו"א שמ"י" (ישעיה מב' ח'). ואם כן בכל צד שיתגלגל מורה על שהכל ברא לכבודו, והכל עובדים את השם על כל פנים. וכך השלים באמרו "וכבודי לאחר לא אתן ותהילתי לפסילים" (שם). וכן כתוב "כל הנקרא בשמי ולכבודי בראתיו יצרתיו אף עשיתיו" (שם מג' ז').
+> *All hangs on the Names: the one who decides is the Name (מכריע = שם); "בנתים", 22 letters, whose secret is the four hidden letters אהוי. אמש joined with יהו.*
 
-ועוד כתיב "כל פעל יהוה למענהו וגם רשע ליום רעה" (משלי טז' ג'). נמצא שהכל בעבורו, ולכבודו נמצא כל נמצא. והנה על זה אמר עוד שלש אמות אמ"ש סוד גדול מופלא ומכוסה וחתום בשש טבעות, והן הנרמזות בשש קצוות. והעד על זה כי ש"ש טבעו"ת בגימטריא ש"ש פאו"ת והתחיבו מש"ש מאו"ת, כלומר משק"ר ואמ"ת וכל קש"ר שק"ר וכל אמ"ת תלי"א והנפ"ש אמ"ת. והנעלם בסופי תיבות מן שקר שהוא מלא (שקר שק"ר) הנהו נפש ובתוכם יו"י שהם (ע') [כ"ו] והכל כו קשר נפש, ומהם תמצא האמ"ת שקר"י, כאשר תמצא השק"ר אמת"י.
+<sub>5.3</sub> הא למדת שהכל תלוי בשמות. והנה מכרי"ע ש"ם כמו שאמרנו, וסוד בנתי"ם ב"ך ואמתתם כ"ב אותיות שסודם אהו"י, חברם והנה ש"ם אהו"י. וזהו סוד שתוף אמ"ש עם יה"ו, והרמז עליו "אני יהוה הו"א שמ"י" (ישעיה מב' ח'). ואם כן בכל צד שיתגלגל מורה על שהכל ברא לכבודו, והכל עובדים את השם על כל פנים. וכך השלים באמרו "וכבודי לאחר לא אתן ותהילתי לפסילים" (שם). וכן כתוב "כל הנקרא בשמי ולכבודי בראתיו יצרתיו אף עשיתיו" (שם מג' ז'). ועוד כתיב "כל פעל יהוה למענהו וגם רשע ליום רעה" (משלי טז' ג'). נמצא שהכל בעבורו, ולכבודו נמצא כל נמצא.
 
-והנה המשכיל בכח שכלו יאמ"ת השק"ר גם ישק"ר האמ"ת, כלומר האמת היא נחלקת לשלשה חלקים בסוד אמ"ש, א"מת מ"כריע ש"קר, א"מת ש"קר מ"כריע, וכן כולם. אמ"ש אש"ם מש"א מא"ש שא"ם שמ"א יה"ו יו"ה הו"י הי"ו וי"ה וה"י:
+> *"Sealed with six rings" are the six directions: שש טבעות = שש פאות = 1087. Truth and falsehood: the mind can make the false true and the true false, and truth parts in three as אמש does, one deciding between the other two; the six orders of אמש are the six of יהו.*
+
+והנה על זה אמר עוד שלש אמות אמ"ש סוד גדול מופלא ומכוסה וחתום בשש טבעות, והן הנרמזות בשש קצוות. והעד על זה כי ש"ש טבעו"ת בגימטריא ש"ש פאו"ת והתחיבו מש"ש מאו"ת, כלומר משק"ר ואמ"ת וכל קש"ר שק"ר וכל אמ"ת תלי"א והנפ"ש אמ"ת. והנעלם בסופי תיבות מן שקר שהוא מלא (שקר שק"ר) הנהו נפש ובתוכם יו"י שהם (ע') [כ"ו] והכל כו קשר נפש, ומהם תמצא האמ"ת שקר"י, כאשר תמצא השק"ר אמת"י. והנה המשכיל בכח שכלו יאמ"ת השק"ר גם ישק"ר האמ"ת, כלומר האמת היא נחלקת לשלשה חלקים בסוד אמ"ש, א"מת מ"כריע ש"קר, א"מת ש"קר מ"כריע, וכן כולם. אמ"ש אש"ם מש"א מא"ש שא"ם שמ"א יה"ו יו"ה הו"י הי"ו וי"ה וה"י:
 
 ### אוצר חלק ג' שלש אמות אמ"ש · 5.11–5.13
 

@@ -24,6 +24,10 @@ with, once in the paragraph) and/or `note:` (a short note, printed in small type
 piece; with no `at`, before the paragraph). A long paragraph with no `at` of its own is broken
 at sentence ends into pieces of about AUTO_PIECE words. Only what prints changes.
 
+<discourse>/reading-summary.yaml (optional) prints after the contents: the threads that run
+through the works and each work's main ideas, each with its places and their pages (--check: every
+place of a work is in one of its concepts).
+
 Writes <discourse>/reading-pack.md (the same text, for reading in the repository),
 output/reading/<discourse>.pdf and its HTML under output/reading/html/. Rendering: Chrome's
 headless print-to-PDF, templates/reading-pack.css (A4, Frank Ruhl Libre). The contents page's
@@ -278,6 +282,94 @@ def gist(p: dict) -> str:
     return re.sub(r"\s+", " ", p["gist"]).strip()
 
 
+# --- the sources at a glance: after the contents, each work's main ideas and their places ---------
+
+PAGE_STANDIN = "תתת"            # printed until the pages are known: as wide as any page number
+
+
+def load_summary(folder: Path) -> dict:
+    f = folder / "reading-summary.yaml"
+    return (yaml.safe_load(f.read_text(encoding="utf-8")) or {}) if f.exists() else {}
+
+
+def check_summary(summary: dict, works: list, problems: list[str]) -> None:
+    """Every work in the pack has its entry, every place of a work is in one of its concepts, and
+    every number named is a place of that work (a thread may name any place)."""
+    if not summary:
+        return
+    owner = {n: st.sid for st, spans in works for s in spans for n, _ in s["places"]}
+    sw = summary.get("works") or {}
+    for wid in sw:
+        if wid not in {st.sid for st, _ in works}:
+            problems.append(f"reading-summary.yaml: {wid} is not a work of the pack")
+    for t in summary.get("threads") or []:
+        for n in t.get("places") or []:
+            if n not in owner:
+                problems.append(f"reading-summary.yaml: thread names place {n}, which is not in the pack")
+    for st, spans in works:
+        entry = sw.get(st.sid)
+        if not entry:
+            problems.append(f"reading-summary.yaml: no entry for {st.sid}")
+            continue
+        named = {n for c in entry.get("concepts") or [] for n in c.get("places") or []}
+        for n in sorted(named):
+            if owner.get(n) != st.sid:
+                problems.append(f"reading-summary.yaml: {st.sid} names place {n}, which is not in it")
+        for n in sorted({n for s in spans for n, _ in s["places"]} - named):
+            problems.append(f"reading-summary.yaml: place {n} ({st.sid}) is in no concept")
+
+
+def summary_html(summary: dict, works: list, pages: dict | None) -> tuple[list[str], list[str]]:
+    if not summary:
+        return [], []
+    pages = pages or {}
+
+    def pg(key) -> str:
+        return heb_num(pages[key]) if key in pages else PAGE_STANDIN
+
+    def refs(nums: list[int]) -> tuple[str, str]:
+        h = " ".join(f'<span class="pr">{n}&nbsp;<bdi dir="rtl">{pg(n)}</bdi></span>' for n in nums)
+        return h, ", ".join(f"{n} ({pg(n)})" for n in nums)
+
+    def item(c: dict) -> tuple[str, str]:
+        text = re.sub(r"\s+", " ", c["text"]).strip()
+        rh, rm = refs(c.get("places") or [])
+        return f'<li>{mixed(text)} <span class="refs">{rh}</span></li>', f"- {text} — {rm}"
+
+    h = ['<section class="glance" dir="ltr">', '<h2 dir="rtl">המקורות במבט אחד</h2>',
+         '<p class="gsub">Each work\'s main ideas, and the places that hold them: the number of the place, '
+         'then its page.</p>']
+    md = ["## The sources at a glance", ""]
+    if summary.get("threads"):
+        h += ['<h3 class="th">The threads that run through the works</h3>', '<ul class="threads">']
+        md += ["### The threads that run through the works", ""]
+        for c in summary["threads"]:
+            a, b = item(c)
+            h.append(a)
+            md.append(b)
+        h.append("</ul>")
+        md.append("")
+    sw = summary.get("works") or {}
+    for st, _ in works:
+        entry = sw.get(st.sid) or {}
+        h += ['<div class="gw">', f'<p class="gt" dir="rtl"><span class="w">{html.escape(st.title)}</span>'
+              f'<span class="pg">{pg(st.sid)}</span></p>']
+        md += [f"### {st.title} ({pg(st.sid)})", ""]
+        if entry.get("about"):
+            about = re.sub(r"\s+", " ", entry["about"]).strip()
+            h.append(f'<p class="ga">{mixed(about)}</p>')
+            md += [f"*{about}*", ""]
+        h.append("<ul>")
+        for c in entry.get("concepts") or []:
+            a, b = item(c)
+            h.append(a)
+            md.append(b)
+        h += ["</ul>", "</div>"]
+        md.append("")
+    h.append("</section>")
+    return h, md
+
+
 _HEB_IN = r"(?:[\u0590-\u05FF\s'״׳,\-0-9]|(?<=[\u0590-\u05FF])\"(?=[\u0590-\u05FF]))*"   # " only as gershayim
 HEB_RUN = re.compile(r"\"[\u0590-\u05FF]" + _HEB_IN + r"[\u0590-\u05FF'׳]\"(?![A-Za-z])"      # a quoted Hebrew phrase
                      r"|[\u0590-\u05FF](?:" + _HEB_IN + r"[\u0590-\u05FF])?(?:['׳](?![A-Za-z]))?")
@@ -317,6 +409,11 @@ def render(folder: Path, cfg: dict, works: list, pages: dict[str, int] | None,
         h.append(f'<li><span class="w">{html.escape(st.title)}</span>'
                  f'<span class="cnt">{"מקום אחד" if nplaces == 1 else f"{nplaces} מקומות"}</span>{pg}</li>')
     h.append("</ol></section>")
+    summary = load_summary(folder)
+    check_summary(summary, works, problems)
+    sh, smd = summary_html(summary, works, pages)
+    h += sh
+    md += smd
     for st, spans in works:
         h += [f'<section class="work" id="{st.sid}">', f'<h2 class="wt">{html.escape(st.title)}</h2>',
               f'<p class="wsrc" dir="ltr">{html.escape(st.src)} · <span class="key">{st.sid}</span></p>']
@@ -380,12 +477,20 @@ def page_of_works(pdf: Path, works: list) -> dict[str, int]:
     txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
     pages = txt.split("\f")
     found: dict[str, int] = {}
-    for st, _ in works:
+    for st, spans in works:
         key = st.sid
         for i, pg in enumerate(pages, 1):
             if key in pg.replace(" ", "") and i > 2:
                 found[st.sid] = i
                 break
+        last = found.get(st.sid, 1)                 # each stretch: the page its heading falls on
+        for s in spans:
+            head = f'{st.rows[s["from"]][0]}–{st.rows[s["to"]][0]}'
+            i = next((i for i in range(last, len(pages) + 1) if head in pages[i - 1]), None)
+            if i:
+                last = i
+                for n, _ in s["places"]:
+                    found.setdefault(n, i)
     return found
 
 
@@ -429,9 +534,19 @@ def main(argv: list[str]) -> int:
     html_path.write_text(page_html, encoding="utf-8")
     R.print_pdf(html_path, pdf_path)
     pages = page_of_works(pdf_path, works)
-    page_html, md = render(folder, cfg, works, pages)
-    html_path.write_text(page_html, encoding="utf-8")
-    R.print_pdf(html_path, pdf_path)
+    for _ in range(3):                            # until the pages printed are the pages found
+        page_html, md = render(folder, cfg, works, pages)
+        html_path.write_text(page_html, encoding="utf-8")
+        R.print_pdf(html_path, pdf_path)
+        found = page_of_works(pdf_path, works)
+        if found == pages:
+            break
+        pages = found
+    else:
+        print("✗ pages: the contents and the summary did not settle on their page numbers")
+    missing = [n for st, spans in works for s in spans for n, _ in s["places"] if n not in pages]
+    if missing:
+        print(f"✗ pages: no page found for places {missing}")
     (folder / "reading-pack.md").write_text(md, encoding="utf-8")
     n = subprocess.run(["pdfinfo", str(pdf_path)], capture_output=True, text=True).stdout
     print(f"{pdf_path.relative_to(ROOT)}: {re.search(r'Pages:\s+(\d+)', n).group(1)} pages; "

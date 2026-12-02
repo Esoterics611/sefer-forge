@@ -1,0 +1,359 @@
+# The sources at a glance: printed after the contents of the reading pack
+# (scripts/build-reading-pack.py), to choose what to read closely. `threads:` are the ideas that
+# run through several works; then, work by work (in the pack's order), `about:` what the work is
+# and `concepts:` its main ideas, each with the places (numbers as in places.md) that hold it.
+# The build prints each place's page beside it, and --check fails if a place of a work is in no
+# concept of that work. Hebrew terms stay in Hebrew; English otherwise.
+
+threads:
+  - text: >-
+      One Name said three times: the three verses with three times יהוה are one Name threefold, the
+      Name of twelve letters (three times four, היה הוה ויהיה, יהוה מלך יהוה מלך יהוה ימלוך).
+    places: [6, 17, 18, 27, 28, 38, 49, 66, 82, 86, 95]
+  - text: >-
+      The order of the Names, 12, 42, 72 (and 22), and the blessing's own numbers: 60 letters, 15
+      words, 3 verses; 216 = 3 × 72; the Name of 12 as 48 letters, 312 = חדש.
+    places: [19, 20, 25, 41, 73, 74, 75, 76, 77, 78, 79, 80, 81, 87, 92, 93, 94]
+  - text: >-
+      The hands: ten fingers as ten sefirot, five against five; how the fingers are parted; the
+      kohen's hands as the shape of שדי and as a posture for the Names.
+    places: [8, 9, 11, 16, 29, 30, 33, 37, 40, 46, 61, 107, 108, 109]
+  - text: >-
+      כף זכות וכף חובה and the tongue that decides: ספר יצירה's scale (the three mothers) as the two
+      palms of the blessing, judgment and mercy, with the covenant of the tongue between.
+    places: [26, 96, 99, 100, 101, 102, 103, 104, 105, 106]
+  - text: >-
+      The Name as written or by its substitute: in the Temple and outside it, the three yuds (ייי),
+      who may say it, and the high priest on Yom Kippur.
+    places: [4, 12, 24, 36, 47, 48, 71, 72, 88, 89, 90, 91]
+  - text: >-
+      The kohen is כהן, לוי and ישראל in one; he must first be blessed himself; who is fit to bless.
+    places: [39, 40, 43, 58, 62, 64, 67, 68, 69, 70]
+  - text: >-
+      The words of the frame: כה תברכו, אמור להם, ושמו את שמי, and שלום as the Name.
+    places: [13, 23, 45, 50, 51, 53, 54, 55, 56, 57, 59, 60, 110, 111]
+
+works:
+  shomer-mitzvah:
+    about: >-
+      His book on the blessing (1287), for a young kohen, so that he know what he does when he
+      blesses. Three gates, one for each verse. Printed whole.
+    concepts:
+      - text: >-
+          Three ways of reading (פשט, חכמה, קבלה) are Israel, Levi and the kohanim; the four causes of
+          the blessing; the blessing hangs on the Name ("כה" means with the שם המפורש).
+        places: [1]
+      - text: >-
+          Gate one: the training (צירוף האותיות), the counts of the three verses (15, 20, 25 letters;
+          3, 5, 7 words), the Name of 42 and the conditions for receiving it (Kiddushin 71a).
+        places: [1]
+      - text: >-
+          Gate two, light; gate three, peace (תם, שלם; the pronouns and tenses as theology).
+        places: [1]
+      - text: >-
+          The practice at the moment of blessing: three sefirot holding seven in the raised hands,
+          twelve Names, five fingers against five; tallit, tefillin, ציצית with a drawn figure.
+        places: [1]
+  ner-elohim:
+    about: >-
+      Opens with "סוד ברכת כהנים", a commentary on the three verses word by word. Printed whole
+      (its authorship by Abulafia is uncertain).
+    concepts:
+      - text: >-
+          The commentary on the words, יברכך to ושמו את שמי, and on the names נשיאות כפים and ברכת
+          כהנים.
+        places: [2]
+      - text: >-
+          Three Names threefold: 26, 65, 86 in the three verses; the Name of 42 is threefold too; the
+          Name of 12 "שסודו חדש".
+        places: [66, 95, 87]
+      - text: >-
+          The hands: fingers as sefirot, the kohen's eight fingers in four parts and the thumbs apart;
+          five against five with the covenant in the middle make אהיה.
+        places: [46, 108]
+      - text: >-
+          The palms as כף זכות וכף חובה with the tongue between; the covenant of the mouth and of the
+          flesh.
+        places: [96, 100]
+      - text: >-
+          כה תברכו and the three yods; blessing "in His Name"; the kohen who is levi and yisrael.
+        places: [45, 65, 69]
+  hamelamed:
+    about: >-
+      On the שם המפורש of the Guide I:61-70, chapter by chapter; the copyist calls it "the first part
+      of ברכת כהנים". Printed whole, with the treatise on the alphabet copied after it.
+    concepts:
+      - text: >-
+          The Name of 12: twelve arrangements of יהוה, 48 letters, 312 = חדש, half 156 = "אינו גוף".
+          The three yuds are the heads of the three verses.
+        places: [3]
+      - text: >-
+          The Guide I:62, "we were commanded in ברכת כהנים, and in it the Name as written": how it is
+          said and what it means; against amulets; to whom the secret is given.
+        places: [3]
+      - text: >-
+          Prophecy, the tablets, the finger of God (ten fingers, two attributes), the chain of being,
+          light; then the alphabet as number (אתב"ש, 613 from the Name).
+        places: [3]
+  or-hasechel:
+    about: >-
+      His book of the letters and the Names, in ten parts.
+    concepts:
+      - text: >-
+          Why the Name as written was kept to the Temple: the breaches multiplied, so outside it the
+          blessing was said by the substitute.
+        places: [4]
+      - text: >-
+          A unique Name, a unique tribe, a unique people: a blessing threefold as the Name is one and
+          threefold.
+        places: [5]
+      - text: >-
+          The root of the Name of 12 in היה הוה ויהיה; the Name rolled twelve times, אני והו; the
+          Yom Kippur Name.
+        places: [82, 83, 48]
+  chayei-hanefesh:
+    about: >-
+      His commentary on the Guide of the Perplexed.
+    concepts:
+      - text: >-
+          The Name three times in one verse, as יברכך יהוה, יאר יהוה, ישא יהוה: twelve names from
+          one, the thirteen attributes; read as three holy names, not combined.
+        places: [6, 49]
+      - text: >-
+          The three yuds as the substitute: אל over three parts of being, ten sefirot each.
+        places: [89]
+      - text: >-
+          The scale: מדת הדין ומדת הרחמים above are כף זכות וכף חובה with us.
+        places: [101, 102]
+      - text: >-
+          The 12 letters threefold and 12 words combined: the attribute is the essence.
+        places: [86]
+      - text: >-
+          He blesses the reader with the three verses, one for each step of keeping a command.
+        places: [7]
+  matzref-lakesef:
+    about: >-
+      A short work, from Gross's edition.
+    concepts:
+      - text: >-
+          The hand at the blessing: second finger joined to the thumb, the palms as merit and guilt;
+          three Names for body, soul and intellect.
+        places: [8]
+      - text: >-
+          The kohen who offers is kohen, levi and yisrael.
+        places: [68]
+  vezot-lihuda:
+    about: >-
+      A letter, on the way of the Names.
+    concepts:
+      - text: >-
+          The blessing threefold, six blessings with the general one seven, with the threefold ten,
+          as the sefirot: so the kohanim part their fingers.
+        places: [9]
+      - text: >-
+          The letters added from verse to verse spell יהו; inside them רכ רכ רכ, ברכה three times.
+        places: [10]
+      - text: >-
+          Moses' hands against Amalek; the Name said as written in the Temple with the hands.
+        places: [11]
+  chayei-haolam-haba:
+    about: >-
+      His handbook of the practice of the Names, with circles of letters.
+    concepts:
+      - text: >-
+          The chain of the Names: 72 explains 42, 42 explains 12, 12 explains four; how each is
+          drawn out.
+        places: [73, 80, 81]
+      - text: >-
+          The Mashiach as high priest, blessing with the Name as written in the Temple, in ten
+          combinations, five against five.
+        places: [12]
+      - text: >-
+          The three yuds as three verses of 72 letters each; י יה יהו יהוה = 72; כף זכות כף חובה.
+        places: [88]
+      - text: >-
+          Who is fit to be blessed: one who says the Name for nothing is not; "בכל מקום אשר אזכיר את
+          שמי"; names are souls; the blessing of the one who hides and reveals as told.
+        places: [13, 50, 15]
+      - text: >-
+          The five fingers of the left hand; ברכת כהנים by number in the circles.
+        places: [61, 14]
+  sefer-hacheshek:
+    about: >-
+      His book of the practice, to the student who desires.
+    concepts:
+      - text: >-
+          The posture for the Name of 72: eyes and hands raised as the kohen's, the fingers parted as
+          at the blessing, the tongue between them as the tongue of a balance.
+        places: [16]
+      - text: >-
+          The kinds of Names defined (4, 12, 42, 72), and the Name of 12 built letter by letter three
+          times.
+        places: [74, 79]
+  mafteach-haraayon:
+    about: >-
+      One of his keys (מפתח) books, from Gross's edition.
+    concepts:
+      - text: >-
+          The two covenants, of the flesh and of the tongue; the head of fire holds the tongue's.
+        places: [106]
+  mafteach-hashemot:
+    about: >-
+      His commentary on the Torah's parashiot by the Names.
+    concepts:
+      - text: >-
+          The Name of four written three times in the blessing is the Name of 12: three names called
+          one; hinted in אני והו.
+        places: [17, 18, 85]
+      - text: >-
+          The numbers: the letters count 216; 60 letters and 15 words; the Name of 72 holds the whole
+          secret of the blessing; the 22, then 42, then 72.
+        places: [19, 20, 92]
+      - text: >-
+          The Name of 12 as the cry to the One who begins, sustains and ends all.
+        places: [84]
+      - text: >-
+          Abulafia a kohen by his wife, a levi by his mother, a yisrael by his father; the breastplate's
+          names given only to the modest.
+        places: [67, 52]
+      - text: >-
+          שלום as His name; "בכח כה תברכו" and the end of days.
+        places: [110, 51]
+  mafteach-hasefirot:
+    about: >-
+      His commentary on the Torah's parashiot by the sefirot.
+    concepts:
+      - text: >-
+          Naso at length: after סוטה and נזיר, the blessing with the unique Name; no blessing without
+          knowing the Name, no Name without ספר יצירה.
+        places: [21]
+      - text: >-
+          כה תברכו "בשלשת הספירות"; "בכ"ג תברכו", the Sanhedrin of 23.
+        places: [53, 54]
+  mafteach-hatochachot:
+    about: >-
+      His commentary on the Torah's parashiot, of rebukes.
+    concepts:
+      - text: >-
+          The blessing is "ברכת עין", held in the attribute of mercy.
+        places: [22]
+      - text: >-
+          אבגיתץ as הראש, האש: the head of the 42.
+        places: [94]
+      - text: >-
+          The tefillin's ten passages as ten sefirot five against five, against head and heart.
+        places: [109]
+      - text: >-
+          The Levi who serves and blesses in His Name; peace as the attribute of the holy spirit.
+        places: [64, 111]
+  gan-naul:
+    about: >-
+      His commentary on ספר יצירה.
+    concepts:
+      - text: >-
+          When Israel seek the Name the left becomes right: the drop written in guilt is rewritten in
+          merit.
+        places: [105]
+  sheva-netivot-hatorah:
+    about: >-
+      A letter on the seven paths of reading the Torah.
+    concepts:
+      - text: >-
+          The secret of the Name made known to bless us by it, through the kohanim: in the Temple as
+          written, outside by the substitute; peace as the name of God.
+        places: [24, 23]
+      - text: >-
+          The 42 reveals the blessing: 60 letters, 15 words; כה doubled is 50; the Names the Rambam
+          hinted in the Guide I:62.
+        places: [25, 78]
+      - text: >-
+          The judge on two thrones, ten motions five against five, ten fingers; "שם ה מתחיל מן י".
+        places: [104]
+  imrei-shefer:
+    about: >-
+      His book of the Names and the letters, in many parts.
+    concepts:
+      - text: >-
+          Creation sealed in נשיאות כפים, two hands as merit and guilt, the scales of world, year and
+          soul; five thoughts against five; the first verse split fourteen and fourteen.
+        places: [26, 103, 107]
+      - text: >-
+          Three that are one: the three Names of the blessing, of ואלה שמות, the threefold holiness.
+        places: [27, 28]
+      - text: >-
+          Ten fingers of a threefold kohen, כה half of נ; five kohanim's fifty fingers as crowns.
+        places: [29, 30]
+      - text: >-
+          Blessing and curse hang on the Name; the minyan who know the Name to bless by it.
+        places: [63, 62]
+      - text: >-
+          The alphabet in triples, sixty letters; אבג יתץ the head and the highest Name.
+        places: [93]
+  matzref-hasechel:
+    about: >-
+      Gross's volume of short works (ספר המליץ, איש אדם, ספר העדות, ספר החיים, ספר הישר, ספר
+      ההפטרה) with his preface; place 72 is Albotini quoted in it, not Abulafia.
+    concepts:
+      - text: >-
+          The three rolling Names, 72, 42, 12, in brain, heart and liver; the Name of 12 as 48
+          letters; the order of learning, 12 then 42 then 72.
+        places: [76, 75, 77]
+      - text: >-
+          Raziel called ברכיהו בן שלויאל, the blessing's head and end; the blessing written first.
+        places: [31, 32]
+      - text: >-
+          ושמו את שמי, the Names straight and reversed; אמור להם as an acrostic; מצפצ.
+        places: [55, 56, 98]
+      - text: >-
+          Combining the letters as the high priest did on Yom Kippur (Albotini).
+        places: [72]
+  otzar-eden-haganuz:
+    about: >-
+      His commentary on ספר יצירה: after the works printed whole, the richest source.
+    concepts:
+      - text: >-
+          ספר יצירה divided as the ten fingers: the hands set between the Name and Israel; the kohen
+          must first be blessed, by knowing the Name of 12.
+        places: [33, 39]
+      - text: >-
+          The three הויות of the blessing are the names of יצירה, the three mothers; the scale with
+          the tongue deciding; the three yuds of man, year and world.
+        places: [34, 99, 90]
+      - text: >-
+          The whole Torah as Names; two angels contend over the Name as written or its substitute;
+          the threefold blessing, holiness and Sabbath.
+        places: [35, 36]
+      - text: >-
+          The kohanim draw שדי with their fingers, as at the covenant; the kohen is kohen, levi and
+          yisrael, holy three times; his raised palms straighten the attributes.
+        places: [37, 40, 58, 70]
+      - text: >-
+          R. Ahilai: יהוה מלך three times is the Name of 12 of the blessing; the Name of 22 joined to
+          the blessing.
+        places: [38, 41]
+      - text: >-
+          צפיה is הויה; ירא + שמר = שיר אמר; אמור להם, speech in the heart.
+        places: [97, 57, 59]
+  sitrei-torah:
+    about: >-
+      His commentary on the secrets of the Guide, a second one.
+    concepts:
+      - text: >-
+          Man threefold by nature: so the threefold holiness and the threefold blessing; the three
+          yuds of three worlds.
+        places: [42, 91]
+      - text: >-
+          A kohen who does not bless is not blessed; the hands and the lulav for all, the palms for
+          the kohanim alone.
+        places: [43, 44]
+      - text: >-
+          ושמו את שמי: join שמי with אני.
+        places: [60]
+  get-hashemot:
+    about: >-
+      His book of the Names.
+    concepts:
+      - text: >-
+          The high priest blessed by the Name; כה is the whole שם המפורש by number; said ten times on
+          Yom Kippur, answered aloud.
+        places: [47, 71]
