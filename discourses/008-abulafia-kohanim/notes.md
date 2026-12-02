@@ -48,6 +48,21 @@ three verses and the written substitute of the Name (30, with א = אל), each o
 זכות and כף חובה are ספר יצירה's two pans of the scale with the tongue deciding between, the ten
 fingers five against five with the Name between, = 660 = עת קץ; אבגית"ץ = 506 = הראש = מכתב דם.
 
+Then (2026-12-02) every place 4-72 got its note, with the paragraphs around it, and Ronnie asked
+for "a summary after the table of contents with the main concepts of each of the stated sources, so
+I can easily review and decide which ones to dig deeper into" → `reading-summary.yaml`, printed
+after the contents: seven threads that run through the works (one Name said three times; the order
+of the Names and the blessing's numbers; the hands; the scale; the Name as written or by its
+substitute; the kohen who is three; the words of the frame), then each work's main ideas, every
+concept with its places and their pages (`--check` holds every place to a concept). Among what the
+notes found: אוצר עדן הגנוז 3.31, the three הויות are the three mothers (אש, רוח, מים) and "the
+names of יצירה"; 4.8, the two messengers who contend over the Name as written or its substitute,
+and the Names in numbers (שדי = רחוק = 314; אלהים = מח ולב; אדני = מזוזה; יהוה = זה והבא);
+5.23, the kohanim draw שדי with their fingers as the mohel does; 29.13, the Names of 12, 42, 22,
+48, 72 out of the Name of four (42 = יהו יהו; 22 = אהוי); סתרי תורה, תקיעות שופר = פירוש השם
+המפורש and "join שמי with אני"; גט השמות, אמת taken out of the three rows of the alphabet leaves
+בגד, כלי, שקר.
+
 ## How the search was made (two passes)
 Every work searched, ignoring niqqud and quote marks, for: ברכת (ה)כהנים, ברכה משולשת, נשיאות /
 נשיאת כפים, נושאים כפיהם, the words of the three verses (יברכך, יאר .. פניו, ישא .. פניו, וישם לך
@@ -65,8 +80,8 @@ hands (נשיאה, כפיו, כפים), or a blessing within a few words of the 
 not in hand: none (`sources/abulafia/README.md`).
 
 ## Open
-- Guide notes for the remaining stretches (the passages and allusions, places 4-72): broken up at
-  sentence ends already, notes still to write.
+- A few context paragraphs (mostly short headings and verses) still have no note of their own;
+  long ones are broken at sentence ends.
 - The charts to transcribe from the scans (the pack's last page).
 - Authorship of נר אלהים (Gross prints it as Abulafia's; it is often counted a work of his
   school) and of ספר הצירוף, to check before either is quoted as his.
