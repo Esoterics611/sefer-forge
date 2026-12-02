@@ -1,0 +1,14 @@
+# The reading pack of the sources (scripts/build-reading-pack.py): every place in places.yaml with
+# a large stretch before and after it, work by work, in large type, to review and record over.
+title: "ברכת כהנים בכתבי ר' אברהם אבולעפיה"
+subtitle: "המקורות, כל מקום עם הכתוב שלפניו ושאחריו"
+about: >-
+  Every place in places.md, with the text before and after it. Typed works from hebrew.grimoar.cz;
+  the rest from Amnon Gross's edition (archive.org OCR, corrected by reading; not checked against
+  the printed page). Numbers are those of places.md; marked words are what the search looked for.
+context:          # words of text added before and after a place (at least; whole paragraphs)
+  direct: 350
+  related: 150
+  names: 200
+whole: [shomer-mitzvah, ner-elohim, hamelamed]   # printed whole: every part listed in places.yaml
+order: [shomer-mitzvah, ner-elohim, hamelamed]   # first; the rest in the order of Gross's volumes

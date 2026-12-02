@@ -1,0 +1,12 @@
+discourse: 008
+slug: abulafia-kohanim
+title: "ברכת כהנים בכתבי ר' אברהם אבולעפיה"
+status: draft
+type: images+voice
+chapter: null
+
+# R. Abraham Abulafia's teaching on ברכת כהנים: the Name the priests bless with, the raised
+# hands, the three verses. First step (2026-12-01): every place in his writings that speaks of
+# it, found and captured - places.yaml → places.md (python scripts/build-places.py <this folder>).
+# The texts: sources/abulafia/README.md. The title is a working title; the kind of discourse
+# (sessions, a ביאור) is decided once the texts are read.

@@ -1,0 +1,999 @@
+# Every place in R. Abraham Abulafia's writings that speaks of ברכת כהנים (נשיאת כפים, the three
+# verses, the Name the priests bless with), found by search and read one by one (2026-12-01).
+# scripts/build-places.py builds places.md from this file: the index, then each passage in full,
+# copied from the source (never typed here).
+#
+# Sources (sources/abulafia/README.md):
+#   grimoar: "<work> <address>"  a work from hebrew.grimoar.cz, in sources/ (typed, clean)
+#   gross:   "L<from>-<to>"       lines of the OCR of Amnon Gross's edition (archive.org), in
+#                                 sources/abulafia/gross/ (scripts/abulafia-gross.py). Not proofread.
+#   Where a work is in both, the passage is printed from grimoar and the Gross lines are given.
+#
+# kind:  work     a work or a section of one given to ברכת כהנים (its parts, and every line in it
+#                 that names the blessing, listed with a few words around it)
+#        direct   names the blessing, its verses, the priests' raised hands or the Name they bless with
+#        related  an allusion: a play on the verses (ושמו את שמי, כה תברכו, אמור להם), the priests and
+#                 the Name outside the blessing
+# excluded: hits of the search that are not about the blessing, kept so they are not looked at again.
+# The second, wider pass (152 paragraphs: every כהן/כהונה, אצבע, raised hands, blessing near the
+# Name) kept the places under "found by the second, wider pass"; the rest use the words otherwise
+# (כהן מדין, the Temple's laws, fingers in counting or writing) and are not listed.
+
+title: "ברכת כהנים בכתבי ר' אברהם אבולעפיה"
+terms:      # what the search looked for (niqqud and quote marks ignored); also bolded in the passages
+  - 'ברכ[תה] ה?כה[נן]'
+  - 'ברכה משו?לשת'
+  - 'הברכה המשו?לשת'
+  - 'נשיא[ותה]* ה?כפ'
+  - 'נושא\S* (את )?כפי'
+  - 'יברכך'
+  - 'יאר \S{1,6} פניו'
+  - 'ישא \S{1,6} פניו'
+  - 'וישם לך שלום'
+  - 'ושמו את שמי'
+  - 'כה תברכו'
+  - 'אמור להם'
+  - 'ככתבו'
+  - 'בכינויו'
+  - 'צנועי'
+  - 'אנקתם'
+  - 'כה[נן]\S* .{0,25}מברכ'
+  - 'מברכ\S* .{0,25}כה[נן]\S*'
+  - 'כה[נן]\S* .{0,40}(ידיה|אצבע)'
+  - '(ידיה|אצבע)\S* .{0,40}כה[נן]'
+
+places:
+
+  # ---- works given to the blessing ------------------------------------------------------------
+
+  - id: shomer-mitzvah
+    kind: work
+    work: שומר מצוה
+    gross: L4391-6217
+    gist: >-
+      His book on ברכת כהנים, in three gates, each opening with one of the three verses. Written for
+      a young kohen, R. Shlomo HaKohen b. R. Moshe HaKohen HaGalili, "שיהיה יודע ומכיר מה שהוא עושה
+      בשעה שיברך את העם" and know right from left in נשיאות כפים, "הנקראים כף זכות וכף חובה"
+      (L4669-4691). Finished, by its colophon, on the night of Thursday 25 Adar 5047 (1287). Gross
+      prints it after אור השכל, from a manuscript whose first page is missing.
+    parts:
+      - [הקדמה, L4391-4617]
+      - ['השער הראשון: יברכך יהוה וישמרך', L4618-5207]
+      - ['השער השני: יאר יהוה פניו אליך ויחנך', L5208-5688]
+      - ['השער השלישי: ישא יהוה פניו אליך וישם לך שלום', L5689-6199]
+      - [the colophon, L6200-6217]
+
+  - id: ner-elohim
+    kind: work
+    work: נר אלהים
+    gross: L98988-99581
+    gist: >-
+      The book opens with "עניין סוד ברכת כהנים", a commentary on the three verses word by word
+      (יברכך, וישמרך, יאר, ויחנך, ישא, וישם לך שלום, ושמו את שמי, the names נשיאות כפים and ברכת כהנים),
+      to "ואני המחבר ראיתי על ככה אחרי השלימי ברכת כהנים לפי הקבלה" (L99564). Gross prints the book
+      among Abulafia's; its authorship is to be checked (it is often counted a work of his school).
+      Two later passages of the book are below (ner-elohim-kh-tvarchu, ner-elohim-fingers).
+    parts:
+      - ['עניין סוד ברכת כהנים', L98988-99561]
+      - [the turn to the next subject, L99564-99581]
+
+  - id: hamelamed
+    kind: work
+    work: ספר המלמד
+    gross: L31957-33270
+    gist: >-
+      On the שם המפורש of the Guide I:61-64 ("ציוונו בברכת כהנים ובה שם יי ככתבו", L32436), its
+      opening lost. The copyist who wrote it out calls it "חלק הראשון מברכת כהנים הנקרא מלמד"
+      (L33265). Gross's list of the works (in his גן נעול volume, L49840) dates it to [50]36 (1276)
+      and says it deals with the שם המפורש, ברכת כהנים and the alphabets.
+    parts:
+      - [ספר המלמד, L31957-33262]
+      - ["the copyist's note, and the treatise on the alphabet he copies after it", L33265-33429]
+
+  # ---- passages ---------------------------------------------------------------------------------
+
+  - id: or-hasechel-fence
+    kind: direct
+    work: אור השכל
+    grimoar: or-hasechel 2.2
+    gross: L393-413
+    gist: >-
+      When the breaches multiplied the priests were kept from blessing with the Name as written; it
+      was agreed that they bless with it as written in the Temple and by its substitute in the
+      country. Those who broke through had the secret of the Name and broke the fence of the Torah.
+
+  - id: or-hasechel-unique
+    kind: direct
+    work: אור השכל
+    grimoar: or-hasechel 7.7
+    gross: L2646-2657
+    gist: >-
+      He chose four letters for His unique Name, "וצוה את משרתיו הכהנים לברך בו את עמו המיוחד", a
+      unique people as the Name is unique; the blessing comes through a unique tribe; "בחר ברכה
+      מיוחדת, ואם היא משולשת כמו ששמו אחד משולש", as His people is one and threefold: כהנים לוים
+      וישראל.
+
+  - id: or-hasechel-yom-kippur
+    kind: related
+    work: אור השכל
+    grimoar: or-hasechel 7.27
+    gross: L3083-3098
+    gist: >-
+      The 12-letter Name, which the kohen mentioned ten times on Yom Kippur (the Temple service, not
+      the blessing).
+
+  - id: chayei-hanefesh-three-names
+    kind: direct
+    work: חיי הנפש
+    gross: L8786-8813
+    gist: >-
+      On the Guide: the Name comes three times in one verse (יהוה מלך..., היכל יהוה...), and so
+      "יברכך יהוה.. יאר יהוה.. ישא יהוה"; combined they are twelve names from the one, the secret of
+      the thirteen attributes.
+
+  - id: chayei-hanefesh-12
+    kind: related
+    work: חיי הנפש
+    gross: L8819-8830
+    gist: >-
+      The 12-letter Name, "קדוש ומקודש", what the Talmud says of it and the Guide I:61 hints: read
+      as three holy names as they are, without combining, reversing or changing them.
+
+  - id: chayei-hanefesh-blessing
+    kind: direct
+    work: חיי הנפש
+    gross: L10520-10529
+    gist: >-
+      He blesses the reader with the three verses, one for each step: keep this command in your
+      heart - יברכך; love it - יאר; ask mercy for it - ישא.
+
+  - id: matzref-lakesef-hands
+    kind: direct
+    work: מצרף לכסף וכור לזהב
+    gross: L12773-12788
+    gist: >-
+      ברכת כהנים בנשיאות כפים joins the second finger to the thumb; the parted fingers; the two palms
+      are כף זכות וכף חובה, judgement and mercy; the kohen raises them at the blessing, which is
+      threefold by three holy names, completing body, soul and intellect.
+
+  - id: vezot-lihuda-threefold
+    kind: direct
+    work: וזאת ליהודה
+    grimoar: vezot-lihuda 1.7
+    gross: L14001-14056
+    gist: >-
+      Mentioning the Name draws blessing from above; ברכת הכהנים is threefold (ברכה three times);
+      the words of each verse; six blessings and the general one are seven, with the threefold one
+      ten, as the sefirot: "ולפיכך הכהנים נושאים את כפיהם ומחלקין אצבעותיהם" in ways known in
+      Kabbalah, to receive from all the sefirot at once.
+
+  - id: vezot-lihuda-letters
+    kind: direct
+    work: וזאת ליהודה
+    grimoar: vezot-lihuda 1.8
+    gross: L14072-14087
+    gist: >-
+      Each verse adds to the one before (15 letters, then 5 more and 5 more; two words each time):
+      the additions spell יהו; inside them רכ רכ רכ, ברכה three times.
+
+  - id: vezot-lihuda-hands
+    kind: direct
+    work: וזאת ליהודה
+    grimoar: vezot-lihuda 1.9
+    gist: >-
+      The hands that bless; Moses' raised hands against Amalek; "בהזכרת השם ככתבו במקדש עם הידים".
+
+  - id: chayei-haolam-haba-mashiach
+    kind: direct
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.99-1.100
+    gross: L15201-15214
+    gist: >-
+      Israel, Levi, kohen, and the most honoured of the kohanim, the Mashiach: the high priest who
+      knows the Name and blesses Israel with the שם המפורש, as written in the Temple and by its
+      substitute in the country, by the Name written in ten combinations, five against five.
+
+  - id: chayei-haolam-haba-mitbarech
+    kind: direct
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.181
+    gross: L18020-18026
+    gist: >-
+      If the mentioning of the Name brought nothing, return in repentance: one who mentions it for
+      no purpose is not fit for blessing, for He promised to bless us with His Name, "בכל מקום אשר
+      אזכיר את שמי אבוא אליך וברכתיך" - where you mention My Name, with the movements of the head.
+      "והכהן מברך את העם בשם ומתברך מהשם. וכל כהן שאינו מברך אינו מתברך".
+
+  - id: chayei-haolam-haba-gematria
+    kind: direct
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.213
+    gross: L18923-18938
+    gist: >-
+      The circles of the book: "והסוד כהנים", their count is ברכת כהנים by number.
+
+  - id: chayei-haolam-haba-names
+    kind: related
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.217
+    gross: L19201-19211
+    gist: >-
+      "ושמו את שמי": the names (שמות) are the souls (נשמות).
+
+  - id: chayei-haolam-haba-end
+    kind: direct
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.243-1.245
+    gross: L19686-19699
+    gist: >-
+      The end of the book: one who reveals what he was told to reveal and hides what he was told to
+      hide is blessed by God, "ויתקיים בו ברכה המשולשת בתורה על פי כהנים", by Moses and by the
+      Almighty - then the three verses and ושמו את שמי.
+
+  - id: hacheshek-hands
+    kind: direct
+    work: ספר החשק
+    grimoar: sefer-hacheshek 3.3-3.4
+    gross: L22383-22568
+    gist: >-
+      Before mentioning the 72-letter Name: raise your eyes and both hands "כדמות נשיאות כפים של
+      הכהן": five fingers each side, the two small ones together, the two next together, a gap in
+      the middle, the thumb alone; the tongue between them as the tongue of a balance. After the
+      Name, "תוריד ידיך בנחת אשר נשאת אותם לפני השם בדמות עשר ספירות חמש כנגד חמש", right for
+      merit and left for guilt; then the left hand on the heart and the right over it. Gross prints
+      the opening twice (L22383, L22449) and adds the figure from the Chida's manuscript of שערי
+      קדושה (L22463).
+
+  - id: mafteach-hashemot-written-three
+    kind: direct
+    work: מפתח השמות
+    gross: L37955-37987
+    gist: >-
+      The unique Name of four letters is the שם המפורש, written three times in ברכת כהנים, of which
+      "ושמו את שמי"; the cause of the general blessing, through the kohanim; three times four = the
+      12-letter Name, three names called one (the 4-, 12- and 42-letter Names of the Talmud).
+
+  - id: mafteach-hashemot-12
+    kind: direct
+    work: מפתח השמות
+    gross: L38649-38656
+    gist: >-
+      "וכן בברכת כהנים בשלשת השמות שזה השם הוא שם בן שתים עשרה אותיות", hinted in אני והו.
+
+  - id: mafteach-hashemot-216
+    kind: direct
+    work: מפתח השמות
+    gross: L39376-39390
+    gist: >-
+      The letters count 216 (ריו), "שמהם סוד התחלת ברכת כהנים".
+
+  - id: mafteach-hashemot-ketz
+    kind: related
+    work: מפתח השמות
+    gross: L40732-40754
+    gist: >-
+      "בכח כה תברכו", a hint at the time of the end.
+
+  - id: mafteach-hashemot-72
+    kind: direct
+    work: מפתח השמות
+    gross: L41290-41299
+    gist: >-
+      Closing parashat Shemot: the Name of 72 words from three verses holds the whole secret of
+      ברכת כהנים, which is also threefold: 60 letters, 15 words, "והכל כהן"; כה כה כה תברכו.
+
+  - id: mafteach-hashemot-tzenuim
+    kind: related
+    work: מפתח השמות
+    gross: L42502-42515
+    gist: >-
+      The breastplate and the names on Aaron's heart: their secret is given only "לצנועים פרחי
+      כהונה", mouth to mouth.
+
+  - id: mafteach-hasefirot-chayei-sarah
+    kind: related
+    work: מפתח הספירות
+    gross: L42867-42890
+    gist: >-
+      Chayei Sarah, Abraham's oath: "וסודה כה תברכו בשלשת הספירות".
+
+  - id: mafteach-hasefirot-naso
+    kind: direct
+    work: מפתח הספירות
+    gross: L43467-43586
+    gist: >-
+      Parashat Naso, at length: after סוטה (the kohen tests her by the שם המפורש) and נזיר the
+      Torah set ברכת כהנים "בשם המיוחד"; one cannot bless without knowing the Name, nor know it
+      without the ways of ספר יצירה; the blessing's letters and words (נביא יה), the 12-letter Name,
+      its sum; "ושמו את שמי" is the explaining of the שם המפורש; blessing and curse are seals of the
+      Name; the twelve princes' offerings after the blessing.
+
+  - id: mafteach-hasefirot-para
+    kind: related
+    work: מפתח הספירות
+    gross: L44979-44986
+    gist: >-
+      The red heifer: כה תברכו, "בכ"ג תברכו", the small Sanhedrin of 23.
+
+  - id: mafteach-hatochachot-rachamim
+    kind: direct
+    work: מפתח התוכחות
+    gross: L47351-47373
+    gist: >-
+      "מדת רחמים כוללת ברכת הכהנים שהיא ברכת עין".
+
+  - id: sheva-netivot-shalom
+    kind: direct
+    work: שבע נתיבות התורה
+    grimoar: sheva-netivot-hatorah 1.153
+    gross: L54367-54385
+    gist: >-
+      Peace: ברכת כהנים ends "וישם לך שלום", for שלום is the name of God.
+
+  - id: sheva-netivot-name
+    kind: direct
+    work: שבע נתיבות התורה
+    grimoar: sheva-netivot-hatorah 1.157
+    gross: L54414-54422
+    gist: >-
+      God made known the secret of His Name to bless us with it through the kohanim, the heads of
+      the chosen tribe ("ושמו את שמי"), and taught the blessing's truth, nature and laws: said with
+      the 12-letter Name in the Temple as written, in the country by its substitute. ברכת כהנים is
+      מדת הרחמים by number; it gathers and scatters.
+
+  - id: sheva-netivot-letters
+    kind: direct
+    work: שבע נתיבות התורה
+    grimoar: sheva-netivot-hatorah 1.158
+    gross: L54435-54442
+    gist: >-
+      The 42-letter Name reveals it: ברכת כהנים has 60 letters and 15 words; כה תברכו - כה doubled is
+      50 (נ), the secret of כהן and of אמור להם; the letters of each verse.
+
+  - id: imrei-shefer-kaf-zechut
+    kind: direct
+    work: אמרי שפר
+    grimoar: imrei-shefer 6.5
+    gross: L55319-55332
+    gist: >-
+      Creation is sealed "בסוד נשיאות כפים בשתי ידים ימנית ושמאלית והם כף זכות וכף חובה", the scales
+      of the world, the year and the soul.
+
+  - id: imrei-shefer-three-names
+    kind: direct
+    work: אמרי שפר
+    grimoar: imrei-shefer 8.1
+    gross: L55465-55467
+    gist: >-
+      Three essences that are one: the three unique names in ברכת כהנים, the three in פרשת ואלה
+      שמות, the threefold קדוש.
+
+  - id: imrei-shefer-threefold
+    kind: direct
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.25
+    gross: L56208-56217
+    gist: >-
+      The Name is threefold in truth, as in the threefold blessing of ברכת כהנים and the threefold
+      kedusha, מלך מלך ימלוך, הוה היה יהיה: three holy names combined.
+
+  - id: imrei-shefer-ten-fingers
+    kind: direct
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.72
+    gross: L56498-56508
+    gist: >-
+      "סוד נשיאות כפיים בעשר אצבעות ידים שהן ידי כהן שהוא משלש"; כה is half of נ; the kohen has two
+      faces; "ועל כן באו הפנים בברכת כהנים שהיא ברכה משלשת".
+
+  - id: imrei-shefer-fifty-fingers
+    kind: direct
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.291
+    gross: L59259-59279
+    gist: >-
+      Five kohanim raising their hands: ten hands, fifty fingers raised like crowns looking upward;
+      the Name of the Temple rises from the hearts to the heads and blessing and life come down.
+
+  - id: matzref-hasechel-ish-adam-names
+    kind: related
+    work: מצרף השכל (איש אדם)
+    gross: L63607-63616
+    gist: >-
+      The names straight and reversed, "ככתוב ושמו את שמי על בני ישראל ואני אברכם".
+
+  - id: matzref-hasechel-ish-adam-emor
+    kind: related
+    work: מצרף השכל (איש אדם)
+    gross: L63629-63634
+    gist: >-
+      "אמור להם" as an acrostic; "והשם רצה לברך הקהל".
+
+  - id: matzref-hasechel-hayashar-barchiyahu
+    kind: direct
+    work: מצרף השכל (ספר הישר)
+    gross: L65245-65248
+    gist: >-
+      Raziel is called ברכיהו בן שלויאל, having received blessing and peace, "בעניין ראש ברכת כהנים
+      וסופה".
+
+  - id: matzref-hasechel-hayashar-first
+    kind: direct
+    work: מצרף השכל (ספר הישר)
+    gross: L65364-65382
+    gist: >-
+      "ולזה כתב תחילה ברכת כהנים": the blessing written first, then the ways of His Name.
+
+  - id: otzar-eden-fingers
+    kind: direct
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 3.1
+    gross: L74390-74408
+    gist: >-
+      Opening אוצר חלק א: ספר יצירה is divided as the ten fingers; the hands open (scatter) and close
+      (gather), so they were set between God and Israel to bless the congregation through the kohanim
+      בנשיאות כפים, five against five. The kohen who blesses must first be blessed by God himself -
+      know the 12-letter Name; "אם אין בידו ברכת כהנים איך יתננה הוא לזולתו".
+
+  - id: otzar-eden-three-hawayot
+    kind: direct
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 3.31
+    gross: L75345-75360
+    gist: >-
+      "והנה שלש הויות לברכת כהנים והם שמות היצור".
+
+  - id: otzar-eden-bamidbar
+    kind: direct
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 4.6
+    gross: L76290-76317
+    gist: >-
+      In a list of what each book of the Torah holds: in במדבר "וענין ברכת כהנים בשם המפורש".
+
+  - id: otzar-eden-two-angels
+    kind: direct
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 4.8
+    gross: L76425-76438
+    gist: >-
+      Two angels contend: one says the generation does not merit the Name as written, only its
+      substitute; the other that it does. The three blessings are in three verses: threefold blessing,
+      threefold holiness, threefold Shabbat rest.
+
+  - id: otzar-eden-yare-shamar
+    kind: related
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 5.12
+    gross: L79519-79535
+    gist: >-
+      ירא + שמר = שיר אמר, "והרמז ושמו את שמי".
+
+  - id: otzar-eden-shaddai
+    kind: direct
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 5.23
+    gross: L79736-79782
+    gist: >-
+      As the mohel draws שדי with his fingers at the covenant, "בברכת כהנים מציירין הכהנים צורת שדי
+      באצבעותיהן בשעה שנושאין את כפיהם".
+
+  - id: otzar-eden-meshulash
+    kind: related
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 5.25
+    gross: L79833-79860
+    gist: >-
+      The few who go from potential to act become threefold, "מקודשים בקדושה משולשת ומבורכים בברכה
+      משולשת".
+
+  - id: otzar-eden-ahilai
+    kind: direct
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 29.12
+    gross: L87234-87259
+    gist: >-
+      R. Ahilai: "יהוה מלך יהוה מלך יהוה ימלוך" is the שם המפורש one may combine and mention ("ושמו את
+      שמי"), the 12-letter Name "בשם שבברכת כהנים", three times four; one who keeps it in purity is
+      answered; it is the Name written on Aaron's forehead.
+
+  - id: otzar-eden-levi
+    kind: direct
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 31.3-31.4
+    gross: L87692-87721
+    gist: >-
+      Levi, the third tribe, given the covenant of peace, "כסוד ברכת כהנים המשולשת" (the verses); the
+      Name is threefold in it. The kohen who blesses must first be blessed with the blessings of
+      ברכת כהנים: six blessings from three names; the blessing is the wisdom of knowing the first
+      Name, the keeping its completion, the raising the inner flow of the intellect.
+
+  - id: otzar-eden-raising
+    kind: direct
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 31.7
+    gross: L87736-87751
+    gist: >-
+      The blessing comes through the kohen "שהוא כהן לוי וישראל והוא הכל"; "ונשיאות כפיו לישר המדות
+      בכח הספירות"; the fingers hint at the sefirot.
+
+  - id: otzar-eden-22
+    kind: direct
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 31.14
+    gross: L88114-88161
+    gist: >-
+      The 22-letter Name (אנקתם פסתם פספסים דיונסים): "ועל כן הכהן סמן ידיו"; "ועל כן זה השם חובר על
+      ברכת כהנים"; then the 42- and 72-letter Names.
+
+  - id: otzar-eden-emor
+    kind: related
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 31.76
+    gross: L88861-88890
+    gist: >-
+      "כענין אמור להם והוא דבור בלב".
+
+  - id: sitrei-torah-ani
+    kind: related
+    work: סתרי תורה
+    gross: L91087-91097
+    gist: >-
+      "סוד ושמו את שמי על בני ישראל ואני אברכם": join שמי with אני.
+
+  - id: sitrei-torah-threefold
+    kind: direct
+    work: סתרי תורה
+    gross: L93303-93321
+    gist: >-
+      Man is made threefold by nature, "ועל כן אנו מקדשין את השם בקדושה משולשת, ומברכין את העם על פי
+      הכהנים בברכה משולשת".
+
+  - id: sitrei-torah-prayer
+    kind: direct
+    work: סתרי תורה
+    gross: L94371-94395
+    gist: >-
+      On prayer: one who prays is blessed and his curse turned to blessing, "וזה אמרוהו ברמז הכהן
+      באמרם כל כהן שאינו מברך אינו מתברך".
+
+  - id: sitrei-torah-kapayim
+    kind: direct
+    work: סתרי תורה
+    gross: L95783-95807
+    gist: >-
+      Praising the Name by movements and raisings: the lulav is taken, the hands washed (נטילה),
+      "ובכפים נשיאה. והידים והלולב כלליים ונמסרו לכל, אבל הכפים לכהנים לבד".
+
+  - id: ner-elohim-kh-tvarchu
+    kind: direct
+    work: נר אלהים
+    gross: L100568-100577
+    gist: >-
+      "וסוד הברכה כה תברכו"; the three yods of ישא יאר יבר(כך).
+
+  - id: ner-elohim-fingers
+    kind: direct
+    work: נר אלהים
+    gross: L102346-102371
+    gist: >-
+      The fingers as the sefirot: "ולפי זה נחלקו ידי הכהן בשמונה אצבעות לד' חלקים בברכת כהנים", the
+      thumbs alone; the fingers set as the letters of the Name.
+
+  - id: get-hashemot-kohen-gadol
+    kind: direct
+    work: גט השמות
+    grimoar: get-hashemot 1.32
+    gross: L103938-103951
+    gist: >-
+      The Name "ובו היה כהן גדול מברך את ישראל"; "כה תברכו": כה is the whole שם המפורש by number.
+
+  # ---- found by the second, wider pass (2026-12-01): every כהן / כהונה, raised hands and
+  # fingers, and blessing with the Name, in every work (152 paragraphs read) ----------------
+
+  - id: chayei-haolam-haba-five-fingers
+    kind: related
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.202
+    gross: L18553-18559
+    gist: >-
+      A combination read as "לכהן", five names "כנגד חמש אצבעות השמאל", and "ליהודים הכהנים".
+
+  - id: imrei-shefer-minyan
+    kind: related
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.303
+    gross: L59418-59427
+    gist: >-
+      The perfect ten who pray: a kohen, a levi, the chazan and seven of Israel, "ועל תנאי שיהיו כל
+      העשרה הנזכרים יודעים את השם לשרתו ולברך בשמו".
+
+  - id: imrei-shefer-blessing-curse
+    kind: related
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.251
+    gross: L58724-58730
+    gist: >-
+      "נתלו על השם המפורש הברכה והקללה" (as מפתח הספירות on Naso: blessing and curse are seals of
+      the Name).
+
+  - id: mafteach-hatochachot-levi
+    kind: related
+    work: מפתח התוכחות
+    gross: L48587-48611
+    gist: >-
+      The stranger, the orphan, the widow and the Levi: the Levi has no portion, "והוא חייב לשרתו
+      ולברך בשמו", so the people provide for him.
+
+  - id: ner-elohim-lvarech-bishmo
+    kind: related
+    work: נר אלהים
+    gross: L100818-100834
+    gist: >-
+      To serve and bless in His Name (the OCR garbled at "ולשרתו ולברך"); one who mentions his
+      Master's Name is blessed and receives the flow from it, as Moses, Joshua, Samuel, Elijah.
+
+  - id: ner-elohim-three-names
+    kind: related
+    work: נר אלהים
+    gross: L99845-99858
+    gist: >-
+      Three holy names in a threefold square (24 letters, 12 words); "מספר או או אי עולה כה, ועליהם
+      הברכה".
+
+  - id: mafteach-hashemot-kohen-ishti
+    kind: related
+    work: מפתח השמות
+    gross: L41906-41924
+    gist: >-
+      Abulafia of himself: "שאני כהן מצד אשתי ואני לוי מצד אמי ואני ישראל מצד אבי"; Malki-tzedek
+      was "כהן לאל עליון" before Aaron.
+
+  - id: matzref-lakesef-kohen-levi-yisrael
+    kind: related
+    work: מצרף לכסף וכור לזהב
+    gross: L12478-12494
+    gist: >-
+      "והכהן המקריב הוא כהן והוא לוי והוא ישראל": the three levels gathered in him (cf. אוצר עדן
+      הגנוז 31.7, the blessing by the kohen who is all three).
+
+  - id: ner-elohim-kohen-levi-yisrael
+    kind: related
+    work: נר אלהים
+    gross: L102080-102090
+    gist: >-
+      "שהכהן, כהן לוי ישראל"; "אם כן הכהן הוא אחד והוא שלשתם".
+
+  - id: otzar-eden-kadosh
+    kind: related
+    work: אוצר עדן הגנוז
+    grimoar: otzar-eden-haganuz 13.5
+    gross: L82323-82329
+    gist: >-
+      Israel holy, the Levi holy twice, "והנה הכהן קדוש קדוש קדוש", having three degrees: יהודי,
+      לוי, כהן.
+
+  - id: get-hashemot-yom-kippur
+    kind: related
+    work: גט השמות
+    grimoar: get-hashemot 1.42
+    gross: L104177-104189
+    gist: >-
+      The Name said only in the Temple, by the high priest, ten times on Yom Kippur, answered by
+      בשכמל"ו aloud (the Temple service, not the blessing).
+
+  - id: matzref-hasechel-kohen-gadol
+    kind: related
+    work: "סולם העליה, ר' יהודה אלבוטיני (בהקדמת גרוס למצרף השכל)"
+    gross: L62124-62136
+    gist: >-
+      Not Abulafia: Gross's preface to מצרף השכל quotes chapter 8 of R. Yehuda Albotini's סולם העליה
+      (L61900-62139). Combining the letters in thought, "על הדרך שהיה עושה הכהן הגדול בהזכרתו השם
+      המפורש ביום הכפורים" (the Temple service, not the blessing).
+
+  # ---- the Names in the blessing's words, and clues to the passages above (2026-12-01, the full
+  # ---- read: every work searched for each Name, number and figure the three works above use) -----
+
+  # how the Names explain one another
+  - id: names-chain
+    kind: names
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.18-1.20
+    gist: >-
+      The order of the Names: the Name of 72 explains the 42, "וגם שם בן מב אותיות, הוא פירוש שם בן
+      יב אותיות", and the 12 explains the Name of four, "אשר הוא השורש והעיקר". Then the 72 opened
+      first, "הנה אנכי בא אליך בעב הענן".
+  - id: names-kinds
+    kind: names
+    work: ספר החשק
+    grimoar: sefer-hacheshek 2.42
+    gist: >-
+      The kinds of Names defined: the Name of four with all its vowels; the Name of 12, "משולש
+      המרובע", three times the Name of four, or twelve whole Names combined; the Name of 42, "משולש
+      יד"; the Name of 72, out of 26 by addition.
+  - id: names-twelve-48
+    kind: names
+    work: מצרף השכל
+    gross: L66148-66190
+    gist: >-
+      The Name of 12 as twelve whole Names rolled, 48 letters, "ומספרו חדש": the key to the opening
+      of ספר המלמד.
+  - id: names-three-rolling
+    kind: names
+    work: מצרף השכל
+    gross: L65958-66002
+    gist: >-
+      The three rolling Names, of 72, 42 and 12 ("כי לי בני ישראל עבדים"): the 72 engraved in man's
+      brain, the sun, חכמה; the 42 in the heart, the moon, בינה; the 12 in the liver, the star, דעת.
+  - id: names-order-of-learning
+    kind: names
+    work: מצרף השכל
+    gross: L66244-66344
+    gist: >-
+      "כשתדע את שם בן יב קל הוא עליך מאז לדעת שם בן מב", and from the 42 the 72.
+  - id: names-guide-162
+    kind: names
+    work: שבע נתיבות התורה
+    grimoar: sheva-netivot-hatorah 1.139
+    gist: >-
+      The Name of four, of 12 and of 42 "ופירושיו": what the Rambam hinted in the Guide I:62, that
+      knowing them brings to the שכל הפועל; and the 72, which he did not name.
+
+  # the Name of 12
+  - id: twelve-derivation
+    kind: names
+    work: ספר החשק
+    grimoar: sefer-hacheshek 3.36-3.39
+    gist: >-
+      How the Name of 12 is drawn out: "זה השם המשולש, יצא מכח המשולש": the Name built up letter by
+      letter (י, יה, יהו, יהוה) three times over.
+  - id: twelve-words
+    kind: names
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.32-1.35
+    gist: >-
+      From the Name of four the Name of 12 "רצה לומר יב תיבות", with its combination; the 42 from the
+      first verse of the Torah, from the ב of בראשית to the ב of בהו; the 72 from ויסע (straight),
+      ויבא (reversed), ויט (straight).
+  - id: twelve-tenses
+    kind: names
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.160-1.161
+    gist: >-
+      Seeking the Name: its four letters are the hidden letters (אהוי); the first, the last and the
+      middle are היה, הוה, and יה יה: "וזה סוד שם בן יב".
+  - id: twelve-root
+    kind: names
+    work: אור השכל
+    grimoar: or-hasechel 7.19-7.21
+    gist: >-
+      The three Names היה הוה ויהיה, "שהם עקר שם בן יב"; the Name turning face and back with ו
+      deciding between, ten sefirot five against five; the Name of 12 whose halves are אינו גוף and
+      ולא כח בגוף.
+  - id: twelve-rolled
+    kind: names
+    work: אור השכל
+    grimoar: or-hasechel 10.7
+    gist: >-
+      Binding and loosing in six; the Name rolled twelve times, "שהוא שם בן יב וסודו מרבע", and אני
+      והו, אנא יהוה, הושיעה נא.
+  - id: twelve-cry
+    kind: names
+    work: מפתח השמות
+    gross: L38783-38806
+    gist: >-
+      The Name of 12 shows that He is the beginning, the sustainer and the end of all; who is in pain
+      cries out to Him by His Name, by nature: אי, אה, יה, וה.
+  - id: ani-vaho
+    kind: names
+    work: מפתח השמות
+    gross: L39831-39962
+    gist: >-
+      אני and והו, the first Names of the 72 (60 myriads of angels, 1000), "אני והו הושיעה נא": the
+      Name sought in every place; the half of the Name.
+  - id: twelve-tripled
+    kind: names
+    work: חיי הנפש
+    gross: L8626-8659
+    gist: >-
+      He is neither body nor a power in a body, and the two are equal in number; His witnesses, "יב
+      אותיות בשלושו, גם יב תיבות בצירופו": the attribute is the essence.
+  - id: twelve-chadash
+    kind: names
+    work: נר אלהים
+    gross: L102002-102047
+    gist: >-
+      Those who did not know "שם בן יב שסודו חדש" are judged twelve months; כף זכות rises from below,
+      from water, חסד, the moon; כף חובה comes down from above, fire from fire, judgment.
+
+  # the three yuds
+  - id: yuds-three-verses
+    kind: names
+    work: חיי העולם הבא
+    grimoar: chayei-haolam-haba 1.164-1.165
+    gist: >-
+      The three points that witness the unique Name in the form ייי, "צורת ג פסוקים שווים במספר
+      אותיותיהם", 72 each; "וסתרו ראשו וידיו". And י יה יהו יהוה together are 72; היה הוה ויהיה are 72
+      three times; "כף זכות כף חובה".
+  - id: yuds-substitute
+    kind: names
+    work: חיי הנפש
+    gross: L8443-8468
+    gist: >-
+      The Name אל, power over the three parts of being, each of ten sefirot: so "כנויו ית לפי הקבלה
+      ייי ג יודין".
+  - id: yuds-thirty
+    kind: names
+    work: אוצר עדן גנוז
+    grimoar: otzar-eden-haganuz 3.4-3.7
+    gist: >-
+      Man, year and world, ten sefirot each, thirty: "ועל זה קבלנו לכתוב השם בשלשה יודים". And the
+      one covenant set in the middle, in the tongue and in the flesh, "דהא בהא תליא".
+  - id: yuds-worlds
+    kind: names
+    work: סתרי תורה
+    gross: L91302-91317
+    gist: >-
+      The goats of Yom Kippur, right to merit and left to guilt; the three yuds of the three worlds,
+      the threefold holiness.
+
+  # the Names of 22 and 42
+  - id: name-22-42-72
+    kind: names
+    work: מפתח השמות
+    gross: L39216-39239
+    gist: >-
+      "סוד שם בן כב ואחריו יבוא שם בן מב ואחריו שם בן עב": the Name of 22 opened first (a gap in the
+      manuscript).
+  - id: name-42-alphabet
+    kind: names
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.517-10.522
+    gist: >-
+      The alphabet in its triples, from אבג to רשת, sixty letters; the first word of the Name of 42,
+      אבג יתץ, "הוא הראש והוא שם עליון", and its last, שקוצית.
+  - id: name-42-head
+    kind: names
+    work: מפתח התוכחות
+    gross: L46632-46656
+    gist: >-
+      אבגיתץ read as הראש, האש, הר אש: the first word of the 42 as head and fire (as in שומר מצוה).
+  - id: name-42-threefold
+    kind: names
+    work: נר אלהים
+    gross: L100047-100071
+    gist: >-
+      26, 65, 86 (יהוה, אדני, אלהים), three levels; the three Names in the three verses, וי וי וי: "על
+      כן תדע כי שם בן מב גם הוא שמותיו משולשים".
+  - id: name-42-palms
+    kind: names
+    work: נר אלהים
+    gross: L101902-101916
+    gist: >-
+      Everything made through the Names engraved on it; the 42 joined to the unique Name in the shape
+      of six wings; "והסוד כף זכות וכף חובה ולשון חק מכריע בנתים, ועל כן חמש כנגד חמש".
+
+  # מצפ"צ
+  - id: mtzptz-hayah
+    kind: names
+    work: אוצר עדן גנוז
+    grimoar: otzar-eden-haganuz 3.14-3.15
+    gist: >-
+      צפיה, the prophet's gaze, is the combining of letters; צפ by Atbash is הו: "ואם כן אין הפרש בין
+      צפיה ובין הויה"; מצפצ threefold like קקק.
+  - id: mtzptz-ruach
+    kind: names
+    work: מצרף השכל
+    gross: L64512-64539
+    gist: >-
+      "קח השם באת בש ויצא מצפצ והוא יצר וסודו רוח אלהים".
+
+  # the palms: כף זכות and כף חובה
+  - id: palms-yetzirah
+    kind: names
+    work: אוצר עדן גנוז
+    grimoar: otzar-eden-haganuz 5.1-5.2
+    gist: >-
+      On ספר יצירה's line on the three mothers, "יסודן כף זכות וכף חובה ולשון חק מכריע בנתים": the source of the
+      two palms of the blessing; three mothers, three hundred, three Names.
+  - id: palms-yetzirah-ner
+    kind: names
+    work: נר אלהים
+    gross: L102712-102884
+    gist: >-
+      The same line of ספר יצירה in נר אלהים: two palms, "ב מדות אלוהיות"; one covenant in the mouth
+      and one in the flesh, and the tongue the true judge between them.
+  - id: palms-upper-soul
+    kind: names
+    work: חיי הנפש
+    gross: L9423-9505
+    gist: >-
+      "ונקראו אצל הנשמה העליונה מדת הדין ומדת הרחמים, ואצלנו נקראו כף זכות וכף חובה".
+  - id: palms-scales
+    kind: names
+    work: חיי הנפש
+    gross: L7583-7605
+    gist: >-
+      Judgment as a scale: "על כן אמש יסודו כף זכות וכף חובה, ולשון חק מכריע בינתים".
+  - id: palms-thoughts
+    kind: names
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.191
+    gist: >-
+      Five thoughts against five, like the fingers, "ונשקלים בשתי ידים בסוד כף זכות וכף חובה ימין
+      ושמאל"; חשמל.
+  - id: palms-two-thrones
+    kind: names
+    work: שבע נתיבות התורה
+    grimoar: sheva-netivot-hatorah 1.98-1.101
+    gist: >-
+      The judge on two thrones, mercy and judgment, "כף זכות וכף חובה"; five motions right, five left,
+      ten sefirot, ten fingers five against five, "אשר על כן שם ה מתחיל מן י".
+  - id: palms-left-right
+    kind: names
+    work: גן נעול
+    grimoar: gan-naul 1.91
+    gist: >-
+      When Israel seek to know His great Name "מיד נעשה השמאל ימין": the drop written in judgment and
+      כף חובה is erased and written again in mercy and כף זכות.
+  - id: covenants-two
+    kind: names
+    work: מפתח הרעיון
+    gross: L29853-29926
+    gist: >-
+      Two covenants: of the flesh, completed through Abraham, and of the tongue, through Moses; the
+      head made of fire holds the covenant of the tongue.
+  - id: fingers-genesis
+    kind: names
+    work: אמרי שפר
+    grimoar: imrei-shefer 10.217
+    gist: >-
+      The first verse of the Torah split, fourteen letters right and fourteen left: ten sefirot five
+      against five, ten fingers; hand against hand (יד כנגד יד), the two tablets.
+  - id: fingers-ehyeh
+    kind: names
+    work: נר אלהים
+    gross: L100391-100409
+    gist: >-
+      Ten divided five against five, "ובהשימך ברית יחיד מכוונת באמצע תמצא סוד אהיה": י split into ה and
+      ה with א between.
+  - id: fingers-tefillin
+    kind: names
+    work: מפתח התוכחות
+    gross: L47007-47040
+    gist: >-
+      The tefillin's ten passages (with the mezuzah's) are ten sefirot five against five, against the
+      head and against the heart.
+
+  # peace
+  - id: shalom-name
+    kind: names
+    work: מפתח השמות
+    gross: L40207-40247
+    gist: >-
+      "שלום שלום לרחוק ולקרוב", divided into parts; "ועל כן נאמר שלום שמו של הקבה".
+  - id: shalom-attribute
+    kind: names
+    work: מפתח התוכחות
+    gross: L46928-47006
+    gist: >-
+      Peace is the perfection of the attribute that brings the holy spirit and makes peace between us
+      and our Father in heaven; the heart is a king at war.
+
+excluded:
+  - {work: אור השכל, gross: L139-141, why: "the editor's preface: he adds שומר מצוה to the volume"}
+  - {work: חיי הנפש, gross: L7473-7489, why: "Moses' hands against Amalek (נושא כפיו)"}
+  - {work: חיי הנפש, gross: L7653-7681, why: "'יברכך יהוה אלהיך בכל מעשך' (Deut 15:10)"}
+  - {work: חיי העולם הבא, grimoar: chayei-haolam-haba 1.118, why: "the Name read 'בכינויו' (אדני), not the blessing"}
+  - {work: מפתח הרעיון, gross: L31943-31953, why: "Onkelos 'ככתבו'"}
+  - {work: מפתח השמות, gross: L38807-38820, why: "calling a person 'בשמו ובכינויו'"}
+  - {work: מפתח התוכחות, gross: L47983-47990, why: "'למען יברכך' (Deut 14:29)"}
+  - {work: מפתח התוכחות, gross: L48513-48517, why: "'למען יברכך' (Deut 23:21)"}
+  - {work: מפתח התוכחות, gross: L48631-48645, why: "'למען יברכך' (Deut 24:19)"}
+  - {work: מפתח התוכחות, gross: L49359-49362, why: "'אמור להם' in a count of letters, not the blessing"}
+  - {work: גן נעול, gross: L49840-49841, why: "the editor's list of the works (quoted under ספר המלמד)"}
+  - {work: גן נעול, gross: L49944-49948, why: "the editor's list of the works: 'שומר מצוה פירוש על ברכת כהנים נכתב בשנת מ\"ט'"}
+  - {work: אמרי שפר, grimoar: imrei-shefer 10.517, why: "sixty letters of three alphabets"}
+  - {work: אמרי שפר, grimoar: imrei-shefer 10.522, why: "sixty letters of the alphabets"}
+  - {work: סתרי תורה, gross: L89502-89504, why: "the Guide's chapter list ('פרק ס\"א צונו בברכת כהנים')"}
+  - {work: מחשבת חושב, gross: L110753-110760, why: "the editor's own book, quoting חיי העולם הבא 1.99-1.100"}

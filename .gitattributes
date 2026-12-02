@@ -26,4 +26,7 @@
 # The website's files are served as they are (GitHub Pages, scripts/deploy-site.sh): never LFS
 site/**/*.pdf -filter -diff -merge -text
 site/**/*.jpg -filter -diff -merge -text
+# The charts cropped from the scan of Gross's edition (a few KB each; the reading pack prints them): never LFS
+sources/abulafia/gross/figures/*.png -filter -diff -merge -text
 sources/sharabi/*.grimoar.htm binary
+sources/abulafia/*.grimoar.htm binary

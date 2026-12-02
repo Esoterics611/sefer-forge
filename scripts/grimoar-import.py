@@ -47,10 +47,57 @@ def paragraphs_of(chunk: str) -> list[str]:
     return out
 
 
+HEADING_TAGS = re.compile(r"(?is)<(b|h\d|u|big)\b[^>]*>.*?</\1>")
+AUTHOR_LINE = "רבי אברהם אבולעפיא"
+
+
+def flat(chunk: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", chunk)).replace("\xa0", " ")).strip()
+
+
+def build_headings(work: str, entry: dict, raw: str) -> dict:
+    """A work the site does not mark by printed page (Abulafia's books): split at its
+    headings, a block of the page that is all bold. Address = section.paragraph,
+    section N being the Nth heading ("4.12" = the twelfth paragraph after the fourth
+    heading). Headings with nothing between them are one heading; the author's
+    line and the book's own title are dropped from it."""
+    sections: list[tuple[str, list[str]]] = []
+    pending: list[str] = []
+    for chunk in re.split(r"(?i)<p[^>]*>|<br\s*/?>", raw):
+        text = flat(chunk)
+        if not text:
+            continue
+        if not flat(HEADING_TAGS.sub(" ", chunk)):            # nothing outside bold: a heading
+            pending.append(text)
+            continue
+        if pending or not sections:
+            head = " — ".join(pending)
+            head = head.replace(AUTHOR_LINE, "").strip(" —")
+            for t in (entry["title"], "ספר " + entry["title"]):
+                if head.startswith(t):
+                    head = head[len(t):].strip(" —")
+            sections.append((head.rstrip(":") or entry["title"], []))
+            pending = []
+        sections[-1][1].append(text)
+    return {
+        "title": entry.get("en_title", work),
+        "heTitle": entry["title"],
+        "language": "he",
+        "versionTitle": entry.get("version", ""),
+        "versionSource": entry.get("from", ""),
+        "generated_by": "scripts/grimoar-import.py (do not edit; rerun the script)",
+        "generated_from": entry["raw"],
+        "schema": {"nodes": [{"enTitle": str(i), "heTitle": h} for i, (h, _) in enumerate(sections, 1)]},
+        "text": {str(i): paras for i, (_, paras) in enumerate(sections, 1)},
+    }
+
+
 def build(work: str) -> dict:
     entry = S.catalog()[work]
     raw = (S.ROOT / entry["raw"]).read_bytes().decode(entry.get("encoding", "windows-1255"))
     raw = re.split(r"(?i)</body>", raw)[0]
+    if entry.get("layout") == "headings":
+        return build_headings(work, entry, raw)
     marks = list(PAGE.finditer(raw))
     if not marks:
         raise SystemExit(f"{work}: no page marks found in {entry['raw']}")
@@ -92,9 +139,11 @@ def main(argv: list[str]) -> int:
                 print(f"stale or missing: {path.relative_to(S.ROOT)}")
                 bad += 1
             continue
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(out, encoding="utf-8")
         paras = sum(len(v) for v in data["text"].values())
-        print(f"{work}: {len(data['text'])} pages, {paras} paragraphs → {path.relative_to(S.ROOT)}")
+        unit = "sections" if S.catalog()[work].get("layout") == "headings" else "pages"
+        print(f"{work}: {len(data['text'])} {unit}, {paras} paragraphs → {path.relative_to(S.ROOT)}")
     return 1 if bad else 0
 
 
