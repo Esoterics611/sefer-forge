@@ -38,7 +38,8 @@ parallel series one item to a line (`lines:` at, breaks or sep, end; `grid: N` f
 columns) and put beside the text a small framed display of its own (`show:` after words, a `rows:` table
 with `head:`, or `eq:` lines of a reckoning, with an optional `title:`). `back:` is the back cover, the
 last page, unnumbered: the text's best lines in its own words, never a question headline or words about the
-author or the book: `headline` and `subheading` (each a quotation {work, at, text}, checked, or plain words)
+author or the book: a `lead` (the author's own words to his reader, above the heading; words left out
+marked [...], each piece checked in order), `headline` and `subheading` (each a quotation {work, at, text}, checked, or plain words)
 with a `source:` line, `blocks` (a `quote:` checked like the cover's, or a `p:` whose every ״...״ is found in
 a paragraph its `from:` names), `brand`, `tagline` and a `qr:` code from templates/ (scripts/make-qr.py)
 with its `qrcap`. `bw: true`
@@ -423,8 +424,13 @@ def quoted(q: dict, what: str, problems: list[str]) -> str:
     except (KeyError, IndexError):
         problems.append(f"{what}: no paragraph {q.get('work')} {q.get('at')}")
         return text
-    if text not in clean(para):
-        problems.append(f"{what}: not the words of {q['work']} {q['at']}: {text}")
+    rest = clean(para)                       # words left out are marked [...]: each piece in order
+    for piece in (x.strip() for x in text.split("[...]")):
+        i = rest.find(piece)
+        if i < 0:
+            problems.append(f"{what}: not the words of {q['work']} {q['at']}: {piece}")
+            break
+        rest = rest[i + len(piece):]
     return text
 
 
@@ -482,9 +488,17 @@ def back_html(sel: dict, problems: list[str]) -> tuple[list[str], list[str]]:
     def line(x, what: str) -> str:
         return f"״{quoted(x, what, problems)}״" if isinstance(x, dict) else clean(x)
 
+    h, md = ['<section class="back">'], []
+    if bk.get("lead"):                       # the opening, above the heading: the author's own words
+        q = bk["lead"]
+        text = quoted(q, "back lead", problems)
+        lead = html.escape(text).replace("[...]", '<span class="om">[...]</span>')
+        h.append(f'<blockquote class="bklead"><p>״{lead}״</p>'
+                 f'<p class="bkqs">{html.escape(q.get("source", ""))}</p></blockquote>')
+        md += [f"> {text}", ">", f"> — {q.get('source', '')}", ""]
     head = line(bk["headline"], "back headline")
-    h = ['<section class="back">', '<div class="bkhead">', f'<h2 class="bkh">{html.escape(head)}</h2>']
-    md = [f"## {head}", ""]
+    h += ['<div class="bkhead">', f'<h2 class="bkh">{html.escape(head)}</h2>']
+    md += [f"## {head}", ""]
     if bk.get("subheading"):
         sub = line(bk["subheading"], "back subheading")
         h.append(f'<p class="bks">{html.escape(sub)}</p>')

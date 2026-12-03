@@ -274,7 +274,10 @@ span.om { font-size: 12.5pt; font-weight: 400; letter-spacing: 0.05em; }
 @page back { @bottom-center { content: none; } }
 .back { page: back; break-before: page; height: 257mm; display: flex; flex-direction: column;
   justify-content: space-between; text-align: center; }
-.back .bkhead { padding-top: 4mm; padding-bottom: 6mm; border-bottom: 1.6pt solid #000000; }
+.back .bklead { margin: 0 6mm; padding-top: 2mm; }
+.back .bklead p { margin: 0; font-size: 17.5pt; line-height: 1.65; text-wrap: balance; }
+.back .bklead p.bkqs { font-size: 11.5pt; margin-top: 1.5mm; }
+.back .bkhead { padding-bottom: 6mm; border-bottom: 1.6pt solid #000000; }
 .back h2.bkh { font-size: 38pt; line-height: 1.25; margin: 0 0 4mm; }
 .back .bks { font-size: 20pt; line-height: 1.5; margin: 0 6mm; text-wrap: balance; }
 .back .bksrc { font-size: 12pt; margin: 3mm 0 0; }

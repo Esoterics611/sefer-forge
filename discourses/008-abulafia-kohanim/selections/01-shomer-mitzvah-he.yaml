@@ -128,25 +128,26 @@ after:
 # abulafia, give me the best inner pearls on this back page that will make me want to open the book ...
 # make sure this is how you always approach this." So: the text's own lines only, every one printed in the
 # booklet and checked against its paragraph; my words only in the line that says where they are from.
+# Then: "the first paragraph should be brief and based on the first passage where abulafia says he wrote
+# this to his student so he knows how to bless - this is what i want on the top, in the voice of Abulafia
+# inviting the reader who is the student mentioned in a way." The student's name is left out ([...]), so
+# ״הבחור הנחמד המשכיל״ is whoever holds the booklet. The order after it: what the hands do, what the mind
+# does at that moment, what it makes of the one who keeps it.
 back:
+  lead:
+    work: shomer-mitzvah
+    at: L4669
+    text: >-
+      כוונתי בה למלאת רצון הבחור הנחמד המשכיל [...] שחלה פני לחבר לו חבור על דרכי ברכת כהנים כדי שיהיה
+      יודע ומכיר מה שהוא עושה בשעה שיברך את העם
+    source: "שומר מצוה, מדברי ההקדשה"
   headline: {work: shomer-mitzvah, at: L5962, text: "ותהיינה עשר ספירות בשתי ידיך"}
   subheading:
     work: shomer-mitzvah
     at: L5962
     text: "ובאלה הציורים הרבים יצירו היות העולם כולו אחד ומלכו אחד"
-  source: "שומר מצוה, השער השלישי · אל הכהן הנושא את כפיו"
+  source: "שומר מצוה, השער השלישי"
   blocks:
-    - quote:
-        work: shomer-mitzvah
-        at: L4621
-        text: >-
-          מי ששומר המצוה הזאת לא יפול תחת המקרה שהוא רע לכל, אבל יהיה אצלו כל המציאות טוב מפני היותו אמת
-        source: "שומר מצוה, השער הראשון"
-    - quote:
-        work: shomer-mitzvah
-        at: L5211
-        text: "ולפי שהצדיקים רואים אותו בעל פנים רבים נקרא האור ההוא בעצמו פנים"
-        source: "שומר מצוה, השער השני"
     - quote:
         work: shomer-mitzvah
         at: L5211
@@ -154,6 +155,12 @@ back:
           ורוח הכהן המברך צריכה להתפשט במחשבה בכל המציאות אל שש פאותיו עד שיקבץ כל הרוחות וכל הכוחות
           יחד ברגע הברכה, ולהשרות כוחם הכללי המנהיג המציאות על פני ישראל
         source: "שומר מצוה, השער השני"
+    - quote:
+        work: shomer-mitzvah
+        at: L4621
+        text: >-
+          מי ששומר המצוה הזאת לא יפול תחת המקרה שהוא רע לכל, אבל יהיה אצלו כל המציאות טוב מפני היותו אמת
+        source: "שומר מצוה, השער הראשון"
   brand: "ספר פורג׳"
   tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"
   qr: qr-sefer-forge-he.svg
