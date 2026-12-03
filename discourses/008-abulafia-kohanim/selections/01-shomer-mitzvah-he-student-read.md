@@ -43,3 +43,24 @@ text before it was applied.
 
 To keep the parts from ending on near-empty pages, some of the added Hebrew was shortened (notes in §§5, 8, 9; bullets in §§6, 7, 9, 14; the closing note of §15, which repeated its last bullet). Abulafia's text was not shortened.
 Result: 53 pages, proof 0 errors and 0 warnings, every changed spread reread.
+
+## The back page (2026-12-03)
+
+Read as the reader who picks the booklet up and turns it over: knows Hebrew, has not opened it. Every line on
+the page is Abulafia's (or the sages' words as he explains them), checked by the build against the source
+and printed inside; my words are only the source lines and the foot.
+
+| Where | What stopped the reader | Fix |
+|---|---|---|
+| lead | "כוונתי בה": on the back nothing for "בה" to point to (inside, a gloss says) | From "למלאת רצון": a dedication's opening; his voice stays in "שחלה פני" |
+| lead | Lines broke inside phrases ("על / דרכי", "דרכי / ברכת כהנים") | `breaks:` a line per phrase (for whom, what he asked, why); a word that opens a phrase (על, כי, אם...) never ends a display line |
+| list | "[...] והיא חכמה": after the cut "היא" has no noun (in the text it is השגת השכל הפועל) | "[...] חכמה שאי אפשר לשכחה לעולם" |
+| list | "והקשר הקושר אלה החמשה": the five may be the parts of the saying, not the five rewards | Quoted from "השיתוף" only: no count claimed |
+| subheading | "ובאלה הציורים הרבים": the reader asks which figures; the page shows none | The same paragraph's end: "תבוא הברכה מיוחדת מאתו לעמו המיוחד לו בשם המיוחד לו" |
+| rule | The heavy rule cut the last promise ("אם יקבל ויחשק באמת...") off from his other words and set it with the brand and QR: read as a pitch | The rule now stands above the brand: all of Abulafia above it, Sefer Forge below |
+| list | A list of rewards could read as an advertisement | Kept: the sages' saying in his explanation (chapter 9 inside), named "בפירוש מאמר חכמים"; the form of "וזוכה לדברים הרבה" (אבות ו, א) |
+| foot | The tagline is the one line not from the text | Kept: the brand's own line, small, under the rule |
+
+Result: 52 pages, the back on one page; textbook register throughout; it speaks to the reader as the student
+(the lead, "בשתי ידיך", "אם יקבל ויחשק באמת"); "התחלתו" in the last line stays figurative (in the text: the
+beginning of what he received from his teacher).

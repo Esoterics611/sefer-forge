@@ -39,7 +39,8 @@ columns) and put beside the text a small framed display of its own (`show:` afte
 with `head:`, or `eq:` lines of a reckoning, with an optional `title:`). `back:` is the back cover, the
 last page, unnumbered: the text's best lines in its own words, never a question headline or words about the
 author or the book: a `lead` (the author's own words to his reader, above the heading; words left out
-marked [...], each piece checked in order), `headline` and `subheading` (each a quotation {work, at, text}, checked, or plain words)
+marked [...], each piece checked in order; `breaks:` the words that open a new line), a `list` after it (what the text says the reader gains: a
+`title`, `items` and a `close`, each a quotation found at the list's `work` and `at`, and a `source`), `headline` and `subheading` (each a quotation {work, at, text}, checked, or plain words)
 with a `source:` line, `blocks` (a `quote:` checked like the cover's, or a `p:` whose every ״...״ is found in
 a paragraph its `from:` names), `brand`, `tagline` and a `qr:` code from templates/ (scripts/make-qr.py)
 with its `qrcap`. `bw: true`
@@ -482,26 +483,63 @@ def back_html(sel: dict, problems: list[str]) -> tuple[list[str], list[str]]:
     open it (Ronnie, 2026-12-03: "give me the best inner pearls"). A heading and subheading, each a
     quotation (`{work, at, text}`, checked) or plain words, with a `source:` line under them; `blocks`, each
     a `quote:` displayed (checked) or a `p:` whose every ״...״ is found in a paragraph its `from:` names;
-    and the brand with the QR code to the site."""
+    a `list` after the lead (`title`, `items`, `close`, `source`; an item a quotation or plain words found at
+    the list's own `work` and `at`); and the brand with the QR code to the site."""
     bk = sel["back"]
 
     def line(x, what: str) -> str:
         return f"״{quoted(x, what, problems)}״" if isinstance(x, dict) else clean(x)
 
+    def om(t: str, breaks: list | None = None) -> str:   # displayed: a word that opens a phrase never
+        t = html.escape(t)                                # ends a line; `breaks:` words open a new line
+        for b in breaks or []:
+            if " " + html.escape(b) not in t:
+                problems.append(f"back: no break before {b}")
+            t = t.replace(" " + html.escape(b), "<br>" + html.escape(b), 1)
+        t = re.sub(r"(^|\s|>)(על|אל|את|עם|מן|כי|אם|לא|או|גם|כל|כדי) ", "\\1\\2\u00a0", t)
+        return t.replace("[...]", '<span class="om">[...]</span>')
+
     h, md = ['<section class="back">'], []
     if bk.get("lead"):                       # the opening, above the heading: the author's own words
         q = bk["lead"]
         text = quoted(q, "back lead", problems)
-        lead = html.escape(text).replace("[...]", '<span class="om">[...]</span>')
+        lead = om(text, q.get("breaks"))
         h.append(f'<blockquote class="bklead"><p>״{lead}״</p>'
                  f'<p class="bkqs">{html.escape(q.get("source", ""))}</p></blockquote>')
         md += [f"> {text}", ">", f"> — {q.get('source', '')}", ""]
+    if bk.get("list"):                       # after the lead: what the text says the one who knows gains
+        lst = bk["list"]
+
+        def item(x, what: str) -> str:       # a plain string takes the list's own work and address
+            q = x if isinstance(x, dict) else {"work": lst["work"], "at": lst["at"], "text": x}
+            return quoted(q, what, problems)
+
+        h.append('<div class="bklist">')
+        if lst.get("title"):
+            t = item(lst["title"], "back list title")
+            h.append(f'<p class="bklt">״{om(t)}״</p>')
+            md += [f"**{t}**", ""]
+        h.append('<ul class="bkl">')
+        for x in lst.get("items") or []:
+            t = item(x, "back list item")
+            h.append(f"<li>{om(t)}</li>")
+            md.append(f"- {t}")
+        h.append("</ul>")
+        md.append("")
+        if lst.get("close"):
+            t = item(lst["close"], "back list close")
+            h.append(f'<p class="bklc">״{om(t)}״</p>')
+            md += [f"> {t}", ""]
+        if lst.get("source"):
+            h.append(f'<p class="bkqs">{html.escape(lst["source"])}</p>')
+            md += [f"— {lst['source']}", ""]
+        h.append("</div>")
     head = line(bk["headline"], "back headline")
-    h += ['<div class="bkhead">', f'<h2 class="bkh">{html.escape(head)}</h2>']
+    h += ['<div class="bkhead">', f'<h2 class="bkh">{om(head)}</h2>']
     md += [f"## {head}", ""]
     if bk.get("subheading"):
         sub = line(bk["subheading"], "back subheading")
-        h.append(f'<p class="bks">{html.escape(sub)}</p>')
+        h.append(f'<p class="bks">{om(sub)}</p>')
         md += [f"*{sub}*", ""]
     if bk.get("source"):
         h.append(f'<p class="bksrc">{html.escape(bk["source"])}</p>')
@@ -525,7 +563,7 @@ def back_html(sel: dict, problems: list[str]) -> tuple[list[str], list[str]]:
         if block.get("quote"):
             q = block["quote"]
             text = quoted(q, "back quote", problems)
-            h.append(f'<blockquote class="bkq"><p>״{html.escape(text)}״</p>'
+            h.append(f'<blockquote class="bkq"><p>״{om(text, q.get("breaks"))}״</p>'
                      f'<p class="bkqs">{html.escape(q.get("source", ""))}</p></blockquote>')
             md += [f"> {text}", ">", f"> — {q.get('source', '')}", ""]
     h += ["</div>", '<div class="bkfoot">']

@@ -275,20 +275,27 @@ span.om { font-size: 12.5pt; font-weight: 400; letter-spacing: 0.05em; }
 .back { page: back; break-before: page; height: 257mm; display: flex; flex-direction: column;
   justify-content: space-between; text-align: center; }
 .back .bklead { margin: 0 6mm; padding-top: 2mm; }
-.back .bklead p { margin: 0; font-size: 17.5pt; line-height: 1.65; text-wrap: balance; }
+.back .bklead p { margin: 0; font-size: 16pt; line-height: 1.6; text-wrap: balance; }
 .back .bklead p.bkqs { font-size: 11.5pt; margin-top: 1.5mm; }
-.back .bkhead { padding-bottom: 6mm; border-bottom: 1.6pt solid #000000; }
-.back h2.bkh { font-size: 38pt; line-height: 1.25; margin: 0 0 4mm; }
-.back .bks { font-size: 20pt; line-height: 1.5; margin: 0 6mm; text-wrap: balance; }
+.back .bkhead { }
+.back h2.bkh { font-size: 34pt; line-height: 1.25; margin: 0 0 3mm; }
+.back .bks { font-size: 18pt; line-height: 1.45; margin: 0 6mm; text-wrap: balance; }
 .back .bksrc { font-size: 12pt; margin: 3mm 0 0; }
 .back .bkbody { padding: 0 8mm; }
 .back .bkp { font-size: 16.5pt; line-height: 1.75; text-align: justify; margin: 0 0 7mm; }
 .back .bkq { margin: 0; }
 .back .bkq + .bkq::before { content: ""; display: block; width: 28mm; margin: 5mm auto; border-top: 0.8pt solid #000000; }
-.back .bkq p { margin: 0; font-size: 17.5pt; line-height: 1.6; font-weight: 700; text-wrap: balance; }
+.back .bkq p { margin: 0; font-size: 16pt; line-height: 1.55; font-weight: 700; text-wrap: balance; }
 .back .bkq p.bkqs { font-size: 11.5pt; font-weight: 400; margin-top: 1.5mm; }
-.back .bkfoot { padding-top: 6mm; }
+.back .bkfoot { padding-top: 5mm; border-top: 1.6pt solid #000000; }
 .back .bkbrand { font-size: 17pt; font-weight: 700; margin: 0; }
 .back .bktag { font-size: 12.5pt; margin: 0.5mm 0 4mm; }
-.back img.bkqr { width: 32mm; height: 32mm; display: block; margin: 0 auto 1.5mm; }
+.back img.bkqr { width: 28mm; height: 28mm; display: block; margin: 0 auto 1.5mm; }
 .back .bkcap { font-size: 11.5pt; margin: 0; }
+.back .bklist { margin: 0 8mm; }
+.back .bklt { font-size: 15pt; font-weight: 700; margin: 0 0 2.5mm; }
+.back .bklist p.bkqs { font-size: 11.5pt; margin: 1.5mm 0 0; }
+.back ul.bkl { list-style: none; display: inline-block; text-align: right; margin: 0; padding: 0; }
+.back ul.bkl li { position: relative; font-size: 15.5pt; font-weight: 700; line-height: 1.45; padding-right: 6.5mm; margin: 0 0 0.6mm; }
+.back ul.bkl li::before { content: ""; position: absolute; right: 0; top: 0.6em; width: 2.1mm; height: 2.1mm; background: #000000; }
+.back .bklc { font-size: 15.5pt; line-height: 1.55; margin: 3mm 0 0; text-wrap: balance; }
