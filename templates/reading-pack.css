@@ -124,3 +124,60 @@ span.rg { position: relative; }
 span.rg::after { content: "°"; position: absolute; top: -0.62em; left: 50%; transform: translateX(-50%); font-size: 0.75em; }
 .chart.rows .cr span { text-align: center; }
 table.chart td { line-height: 1.45; }
+
+/* A selection from a pack (scripts/build-reading-selection.py): its own cover, contents by parts, an
+   opening page, a page per section with an English lead, the source of each piece and its page in the
+   full pack. */
+.selcover { padding-top: 0; height: 257mm; display: flex; flex-direction: column; align-items: center;
+  justify-content: space-between; }
+.selcover .ctop { align-self: stretch; display: flex; justify-content: space-between; align-items: flex-start; }
+.selcover .bsd { font-size: 12pt; font-weight: 700; }
+.selcover .stamp { font-size: 15pt; font-weight: 700; letter-spacing: 0.32em; color: var(--rule);
+  border: 1.6pt solid var(--rule); padding: 1mm 2.2mm 1mm 3mm; transform: rotate(-6deg); margin: 2mm 4mm 0 4mm; }
+/* (rotated, the stamp must stay inside the page: overflow on the left shifts a right-to-left page) */
+.selcover .chead { margin-top: -6mm; }
+.selcover h1 { font-size: 66pt; line-height: 1.05; margin: 0 0 5mm; letter-spacing: 0.02em; }
+.selcover .sub { font-size: 23pt; line-height: 1.35; color: var(--ink); margin: 0; }
+.selcover .byline { font-size: 15pt; color: var(--soft); margin: 2mm 0 0; }
+.selcover .cfig { margin: 0; padding: 7mm 6mm 3mm; border-top: 0.8pt solid var(--rule);
+  border-bottom: 0.8pt solid var(--rule); width: 166mm; box-sizing: border-box; }
+.selcover .cfig img { width: 150mm; display: block; margin: 0 auto; }
+.selcover figcaption { font-size: 10.5pt; color: var(--soft); margin-top: 3mm; }
+.selcover .cq { margin: 0 0 7mm; }
+.selcover .cq p { margin: 0; font-size: 18pt; line-height: 1.5; font-weight: 700; }
+.selcover .cq p.cqs { font-size: 11pt; font-weight: 400; color: var(--soft); margin-top: 1.5mm; }
+.selcover .cline { font-size: 13pt; line-height: 1.6; color: var(--soft); margin: 0; white-space: nowrap; }
+.selcover .kedusha { font-size: 10.5pt; color: var(--soft); letter-spacing: 0.04em; margin: 0; }
+
+.sel .contents .cpart { font-size: 15pt; font-weight: 700; margin: 5mm 0 1mm; color: var(--soft); }
+.sel .contents li { font-size: 15pt; line-height: 1.75; }
+.sel .contents .n { min-width: 8mm; color: var(--soft); }
+.sel .contents .cnt { font-size: 10.5pt; }
+.sel .contents li::after { order: 3; }
+.sel .contents .pg { order: 4; }
+
+.opening { break-before: page; break-after: page; padding-top: 30mm; }
+.opening .about, .opening .order { direction: ltr; text-align: left; font-size: 11.5pt; line-height: 1.55;
+  color: var(--soft); max-width: 150mm; margin: 0 auto 5mm; }
+blockquote.epi { text-wrap: balance; margin: 0 12mm 18mm; text-align: center; }
+blockquote.epi p { font-size: 19pt; line-height: 1.6; font-weight: 700; margin: 0; }
+blockquote.epi p.epis { font-size: 11pt; font-weight: 400; color: var(--soft); margin-top: 2mm; }
+
+.part > h2.pt { font-size: 28pt; text-align: center; margin: 0 0 1mm; line-height: 1.3; }
+.part { break-before: page; }
+.part > .pts { font-size: 16pt; text-align: center; color: var(--soft); margin: 0 0 3mm; }
+.part > .pti { direction: ltr; text-align: center; font-size: 11pt; line-height: 1.45; color: var(--soft);
+  max-width: 150mm; margin: 0 auto 9mm; }
+.ssec { break-before: page; }
+.part > .ssec:first-of-type { break-before: auto; }
+h2.st { font-size: 23pt; text-align: center; margin: 0 0 3mm; line-height: 1.3; }
+h2.st .sn { display: inline-block; font-size: 13pt; color: var(--soft); border: 0.8pt solid var(--rule);
+  border-radius: 50%; min-width: 9mm; line-height: 9mm; margin-inline-end: 3mm; vertical-align: 0.25em; }
+p.lead { background: var(--box-fill); border-left: 2.5pt solid var(--rule); margin: 0 0 5mm;
+  padding: 2mm 4mm; font-size: 11pt; line-height: 1.45; text-align: left; break-after: avoid; }
+p.lead .key { font-size: 8pt; color: var(--soft); white-space: nowrap; }
+.sel .where { display: flex; align-items: baseline; gap: 3mm; }
+.sel .where .pp { margin-inline-start: auto; font-size: 10pt; font-weight: 400; }
+p.t.hd { font-weight: 700; break-after: avoid; }
+.opening .about { font-size: 10pt; margin-top: 10mm; padding-top: 3mm; border-top: 0.6pt solid var(--rule); }
+p.gap { text-align: center; color: var(--rule); font-size: 14pt; margin: 2mm 0 3mm; break-after: avoid; }

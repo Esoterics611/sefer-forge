@@ -1,0 +1,257 @@
+# A shorter booklet drawn from the reading pack (reading-pack.yaml): chosen sections only, in an order
+# made for a reader, printed in the pack's type with its guide notes, charts and drawings, by
+#     python scripts/build-reading-selection.py discourses/008-abulafia-kohanim/selections/01-shomer-mitzvah.yaml
+# → output/reading/008-abulafia-kohanim-01-shomer-mitzvah.pdf
+#
+# Ronnie, 2026-12-03: "a shorter, 50 page booklet, focusing on the material from שומר מצוה ... just the
+# really good inspiring and enlightening sections, to inspire the reader on the power and meaning of
+# ברכת כהנים. 10-15 sections in total ... in an enticing way from the beginning to end"; then: "not
+# just from שומר מצוה ... the bulk and beginning שומר מצוה, but then bring in the more kabbalistic
+# stuff with cool pictures or diagrams", longer if the content calls for it.
+# Why these sections and this order, the full list of candidates, and what could come next:
+# selections/01-shomer-mitzvah-notes.md.
+#
+# A section: `title` (Hebrew), `lead` (English, what the section holds, printed under the title), and
+# its `pieces`, each a stretch of one work: `work` (a source id), `from` and `to` (paragraph addresses,
+# as in the pack; `to` defaults to `from`), and optionally `start` (the words, once in the first
+# paragraph, it begins with) and `end` (the words, once in the last paragraph, it ends with). The
+# guide notes of reading-guide.yaml print with the pieces they belong to; a piece cut in the middle of
+# a guided piece loses that note unless `note:` gives one for it. `epigraph` must be the source's
+# exact words.
+
+title: "כה תברכו"
+subtitle: "כוחה וסודה של ברכת כהנים בכתבי ר' אברהם אבולעפיה"
+cover:            # Ronnie, 2026-12-03: בס"ד, נא לשמור על קדושת הגליון, DRAFT, a drawing to entice,
+  top: "בס״ד"     # a headline and subheading that describe the contents (the choice: the notes file)
+  stamp: DRAFT
+  headline: "כה תברכו"
+  subheading: "כוחה וסודה של ברכת כהנים"
+  byline: "בכתבי ר׳ אברהם אבולעפיה"
+  figure: ner-elohim-hands
+  caption: "ידי הכהן, ואותיות השם על אצבעותיו (נר אלהים)"
+  quote:
+    work: shomer-mitzvah
+    at: L4669
+    text: "כדי שיהיה יודע ומכיר מה שהוא עושה בשעה שיברך את העם"
+    source: "שומר מצוה, מפתיחת הספר"
+  contents:       # one line each
+    - "מבחר מספר שומר מצוה, שחיבר לכהן צעיר בשנת ה׳מ״ז,"
+    - "ומספריו האחרים: אותיות השם על אצבעות הכהן, ששים אותיות הברכה,"
+    - "שלשה היודי״ן ושם בן שתים עשרה"
+  footer: "נא לשמור על קדושת הגליון"
+about: >-
+  Fifteen sections chosen from the reading pack of 008: nine from שומר מצוה, Abulafia's book on the
+  blessing (1287), set in an order for a reader; five from his other works, where the blessing is drawn
+  as hands, letters, numbers and Names, with the drawings and charts of Gross's edition; and the
+  book's own last words to close. Gross's edition is OCR, corrected by reading and not yet checked
+  against the printed page; אור השכל is from hebrew.grimoar.cz. Each section names its source and its
+  page in the full pack.
+epigraph:
+  work: shomer-mitzvah
+  at: L5211
+  text: >-
+    ורוח הכהן המברך צריכה להתפשט במחשבה בכל המציאות אל שש פאותיו עד שיקבץ כל הרוחות וכל הכוחות יחד
+    ברגע הברכה, ולהשרות כוחם הכללי המנהיג המציאות על פני ישראל
+order: >-
+  The booklet opens where the book itself was born: a young kohen asks to know what he is doing when
+  he raises his hands. From there it goes from the outside in: what the blessing hangs on (the Name,
+  "כה"), how it looked in the Temple, what it truly is (a flow from above, which Abulafia calls
+  prophecy), and that the one who gives it is blessed too. Then the three verses as he reads them:
+  the light of the face, and peace, the last of the blessings. Then the moment itself, the ten
+  fingers in the two hands; and who may carry the Name, and his reward. The second part opens the
+  same blessing in his other works, picture by picture: the Name written on the kohen's fingers, the
+  sixty letters in three rows, the three yuds that head the verses, the one Name threefold and
+  twelve, and the angel who is called after the blessing. It closes with the last words of שומר
+  מצוה: how to walk this way, and his signature.
+
+parts:
+  - title: "חלק ראשון · שומר מצוה"
+    subtitle: "מה עושה הכהן כשהוא נושא את כפיו"
+    intro: >-
+      Abulafia's book on the blessing, written for one young kohen. Nine sections, from why the book
+      was written to the moment of the blessing and the one who is fit for it.
+    sections:
+
+      - title: "כדי שיהיה יודע מה הוא עושה"
+        lead: >-
+          Why the book was written: a young kohen, Shlomo son of Moshe HaKohen, asked to know what he
+          does when he blesses, to tell right from left, כף זכות from כף חובה. Then the name of the
+          book: one mitzvah that weighs as the whole Torah, held in the mouth, the heart and the hands.
+        pieces:
+          - {work: shomer-mitzvah, from: L4669, to: L4697, start: "וגם כוונתי בה למלאת"}
+          - {work: shomer-mitzvah, from: L4621, end: "כי אי אפשר לחשוב זולת זה."}
+
+      - title: "כה תברכו: בשם המפורש"
+        lead: >-
+          The blessing hangs on the Name: "כה" means with the שם המפורש. Its causes, three times over:
+          the mouth that blesses, the heart that thinks the Name, the hands that form known shapes;
+          ten fingers, five against five, and the one Name deciding between them. The kohen is the
+          first to act; the end is that all receive the blessing through the Name.
+        pieces:
+          - {work: shomer-mitzvah, from: L4700, to: L4754, end: "כך הן מתגלגלות."}
+
+      - title: "במקדש, ככתבו"
+        lead: >-
+          Three ways of reading, for Israel, the Levites and the kohanim. The plain way: the Temple, the
+          hands raised above the head, the Name said as written. The way of wisdom: as a man attends to
+          the Name, the Name attends to him. The way of kabbalah: its end is the flow from above, and
+          the blessing brought down through the Name.
+        pieces:
+          - {work: shomer-mitzvah, from: L4754, to: L4847, start: "ואמנם ממה שראוי לדבר בו",
+             end: "על דרך התחלות ורמזים קרובים לביאור בע\"ה."}
+
+      - title: "הברכה האמיתית"
+        lead: >-
+          The kohen holds all three, kohen, levi and yisrael, as the mind is knower, knowing and known;
+          a chain of threes. Then the strongest objection to the Names, and his answer: knowing, saying
+          and writing them brings a man to prophecy, "and this is the true blessing called ברכת כהנים".
+          The training: pen, mouth, heart; and receive it as a child receives his letters.
+        pieces:
+          - {work: shomer-mitzvah, from: L4887, to: L4972}
+
+      - title: "כל כהן המברך מתברך"
+        lead: >-
+          The Name shows what parts us from God and what joins us; the kohanim, who include all, bring
+          the blessing down. The Name of 22 letters opened: פס, the palm; סימן ידו, the sign of his
+          hand. Curse turned into blessing; the kohanim turn only to the right; the left becomes right.
+          Five fingers against five: 5 × 5 = כה, 5 × 25 = כהנים.
+        pieces:
+          - {work: shomer-mitzvah, from: L5001, to: L5043}
+
+      - title: "אור הפנים"
+        lead: >-
+          The first verse opens with the Name and closes with Man, and its blessing is in the self, not
+          in what one owns. The second verse: the hidden light, called פנים; and what the kohen does in
+          the instant of the blessing: his spirit spreads to the six sides of being, gathers every power
+          and rests it on Israel.
+        pieces:
+          - {work: shomer-mitzvah, from: L5138, end: "הנה אד\"ם."}
+          - {work: shomer-mitzvah, from: L5138, start: "ואם כן הברכה קדמה לכל"}
+          - {work: shomer-mitzvah, from: L5208, to: L5211}
+
+      - title: "וישם לך שלום"
+        lead: >-
+          The third gate. Peace is the trait of Aaron; the mitzvot were given to refine; the first of
+          them is "אנכי", and one letter is shared between "I" and "your God". The kohanim set apart
+          as Israel is set apart, so the blessing comes through the set-apart kohen, with the set-apart
+          Name, in the set-apart place; and peace, the last of the attributes, is the last of the
+          blessings.
+        pieces:
+          - {work: shomer-mitzvah, from: L5689, to: L5693}
+          - {work: shomer-mitzvah, from: L5929}
+
+      - title: "ברגע הברכה"
+        lead: >-
+          The practice, the heart of the book: ten sefirot in the two raised hands, twelve Names, five
+          fingers bound in each hand; the fingers parted 1-4, 1-2-2, 3-2, "and set their heart on them";
+          the one attribute of judgment in the covenant of the tongue. All these shapes picture one
+          world and one King. The kohen blesses wrapped in his tallit and crowned with his tefillin.
+        pieces:
+          - {work: shomer-mitzvah, from: L5962}
+          - work: shomer-mitzvah
+            from: L5996
+            start: "ועם כל זה ראוי המברך"
+            end: "מפני שיזכור מהשם יותר ויותר."
+            note: >-
+              The kohen should bless wrapped in his tallit and crowned with tefillin, so that he remembers
+              the Name all the more.
+
+      - title: "אהוב למעלה ונחמד למטה"
+        lead: >-
+          Who may receive the Name (Kiddushin 71a): the modest, to whom it is passed in a whisper; one
+          in the strength of his days; not angry; not drunk, for "wine goes in, the secret comes out".
+          Who knows it does not question His ways. His reward: beloved above, dear below, his learning
+          never forgotten; and the knot of it all, the partnership of man with God through knowing the
+          Name.
+        pieces:
+          - {work: shomer-mitzvah, from: L5523, start: "ועתה נאמר למה זכרו"}
+          - {work: shomer-mitzvah, from: L5635, to: L5651, end: "אחר פרידת נפשו המשכלת מגופו."}
+
+  - title: "חלק שני · השם על הידיים"
+    subtitle: "אותיות, מספרים וציורים מספריו האחרים"
+    intro: >-
+      The same blessing in his other works, where it is drawn: the letters of the Name on the kohen's
+      fingers, the sixty letters set in three rows, the three yuds over the Name, the twelve orders of
+      the Name, and a diagram of the elements under "כה". Five sections, each around its picture.
+    sections:
+
+      - title: "ידי הכהן ואותיות השם"
+        lead: >-
+          נר אלהים (its authorship by Abulafia is still to be checked). The attributes come in shades,
+          like the fingers, the thumb strongest; so the kohen's hands are parted, eight fingers in four
+          parts, each thumb alone; and the letters of the Name are set on the fingers, as the drawing
+          shows. Fourteen joints in each hand; the covenant of the tongue and the covenant of the flesh.
+        pieces:
+          - {work: ner-elohim, from: L102346, to: L102377, end: "ואות ברית חתום לזה.", join: [L102364],
+             notes: {L102364: "The letters of the Name on the fingers, as the drawing shows: on the right hand the
+               thumb א and the little finger ה, on the left the little finger ו and the thumb י."}}
+
+      - title: "ששים אותיות"
+        lead: >-
+          The blessing is itself "this holy Name" of sixty letters: כה, twenty-five, turned around is
+          fifty and ten. Its letters grow 15, 20, 25 (יה, היה, יהי), its words 3, 5, 7. In מפתח הספירות
+          the sixty letters are set in three rows of twenty, and counted: sixty letters and three verses
+          spell נביא.
+        pieces:
+          - {work: ner-elohim, from: L98994, to: L98997, end: "שכל דבר שבקדושה אינו פחות מעשרה."}
+          - {work: shomer-mitzvah, from: L5164, end: "והנה עלו ה' שמות מן יה."}
+          - work: mafteach-hasefirot
+            from: L43464
+            start: "ואין צורך פה להשיב"
+            note: >-
+              Parashat Naso: after the suspected wife and the Nazirite, the Torah set ברכת כהנים "with
+              the unique Name". No blessing without knowing the Name, and no knowing it without the ways
+              of ספר יצירה. "This blessing is combined from three": its sixty letters in three rows of
+              twenty, the verses running on from row to row.
+          - {work: mafteach-hasefirot, from: L43511, end: "וגרעון כחה."}
+
+      - title: "שלשה יודי\"ן"
+        lead: >-
+          ספר המלמד: the Name begins with ten, which is five and five; it is written as three yuds,
+          drawn in two wheels; and the three yuds are ברכת כהנים, the heads of its three verses: bless
+          what was, light what is, raise what will be. חיי הנפש: three times the Name, twelve Names
+          from one, the secret of the thirteen attributes; the chart of the three yuds over the Name.
+        pieces:
+          - {work: hamelamed, from: L32196, to: L32236, start: "והנה שם זה התחלתו מן תכלית המספר",
+             end: "שהוא ברא את הזמן."}
+          - {work: chayei-hanefesh, from: L8725, to: L8840, start: "וכן באו בו ב' שמות יחד",
+             end: "כי אם גלגול הגלגל."}
+
+      - title: "אחד ומשולש"
+        lead: >-
+          אור השכל: of twenty-two letters He chose four for His unique Name, a unique tribe to bless with
+          it, and a unique blessing, "threefold, as His Name is one and threefold". מפתח השמות: the three
+          Names of the blessing are the Name of twelve letters, drawn out as the twelve orders of יהוה,
+          and the twelve of אהיה.
+        pieces:
+          - {work: or-hasechel, from: "7.7"}
+          - {work: mafteach-hashemot, from: L38599, to: L38696, start: "וכן בברכת כהנים בשלשת השמות",
+             end: "ביד תשלח\".",
+             notes: {L38696: "Each arrangement differs by ה: twelve times five, which equals six times ten,
+               \"כי בי\"ה יהוה צור עולמים\" (Isa 26:4). The whole Name in both comes to sixty, נ\"י, the
+               sixty letters of the blessing (§11), twelve times א\"ד: \"בי אדני שלח נא ביד תשלח\" (Ex 4:13)."}}
+
+      - title: "ברכיהו בן שלויאל"
+        lead: >-
+          מצרף השכל, Abulafia on his own first book of prophecy, ספר הישר, which he wrote as Raziel
+          (רזיאל = אברהם, 248). There Raziel is called ברכיהו בן שלויאל, for he received blessing and
+          peace, the head of ברכת כהנים and its end. The diagram: the four elements, כה four times, the
+          Name, ספר הישר לרזיאל.
+        pieces:
+          - {work: matzref-hasechel, from: L65221, end: "ואינו חותם לאחרון לבד אבל לכל אחד ואחד מהם."}
+          - {work: matzref-hasechel, from: L65245}
+
+  - title: "חתימה"
+    subtitle: "סוף שומר מצוה"
+    sections:
+
+      - title: "הדרך הזאת"
+        lead: >-
+          The blessing hangs on the heart's remembering with the eyes' seeing. How to learn the way: lay
+          the foundations, then build; begin as a child begins with letters, from the easy to what is
+          near it; "this is the way that brings those who know it to the levels of prophecy". Then the
+          signature: the night of Thursday, 25 Adar 5047, "I, Abraham the prophet".
+        pieces:
+          - {work: shomer-mitzvah, from: L6154, end: "עם ראיית העיניים.",
+             notes: {L6154: "The blessing rests on the heart's remembering with the eyes' seeing."}}
+          - {work: shomer-mitzvah, from: L6154, to: L6200, start: "אבל צריך תחילה להשתדל"}
