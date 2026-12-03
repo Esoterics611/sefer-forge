@@ -123,18 +123,30 @@ after:
 
 # The back cover, the last page (52, the outside of the folded booklet). Ronnie, 2026-12-03: "a back page
 # with a QR code pointing to the sefer-forge home page ... you are enticing the reader to open the booklet
-# and you do it by bringing powerful quotes or explanations sharing the light of this discourse". Every
-# ״...״ is Abulafia's words, checked against the paragraph `from:` names.
+# and you do it by bringing powerful quotes or explanations sharing the light of this discourse"; then, of a
+# question headline and a paragraph about Abulafia: "i dont like this, it's cheap. dont tell me about rabbi
+# abulafia, give me the best inner pearls on this back page that will make me want to open the book ...
+# make sure this is how you always approach this." So: the text's own lines only, every one printed in the
+# booklet and checked against its paragraph; my words only in the line that says where they are from.
 back:
-  headline: "מה עושה הכהן כשהוא נושא את כפיו?"
-  subheading: "שלושה פסוקים, שישים אותיות, עשר אצבעות"
+  headline: {work: shomer-mitzvah, at: L5962, text: "ותהיינה עשר ספירות בשתי ידיך"}
+  subheading:
+    work: shomer-mitzvah
+    at: L5962
+    text: "ובאלה הציורים הרבים יצירו היות העולם כולו אחד ומלכו אחד"
+  source: "שומר מצוה, השער השלישי · אל הכהן הנושא את כפיו"
   blocks:
-    - p: >-
-        ר׳ אברהם אבולעפיה כתב על ברכת כהנים ספר שלם, ״לגלות בו קצת סתרי תורה בעניין ידיעת השם״.
-        הברכה נעשית בשלושה: ״הפה לברך בו את העם, והלב לחשוב בשם שמאתו באה הברכה לנו, והמעשה לצייר
-        צורות ידועות בידים״. הצורות הן חלוקת האצבעות, עשר כמניין הספירות; והמחשבה, ברגע הברכה, מקיפה
-        את העולם כולו:
-      from: [{work: shomer-mitzvah, at: L4700}]
+    - quote:
+        work: shomer-mitzvah
+        at: L4621
+        text: >-
+          מי ששומר המצוה הזאת לא יפול תחת המקרה שהוא רע לכל, אבל יהיה אצלו כל המציאות טוב מפני היותו אמת
+        source: "שומר מצוה, השער הראשון"
+    - quote:
+        work: shomer-mitzvah
+        at: L5211
+        text: "ולפי שהצדיקים רואים אותו בעל פנים רבים נקרא האור ההוא בעצמו פנים"
+        source: "שומר מצוה, השער השני"
     - quote:
         work: shomer-mitzvah
         at: L5211

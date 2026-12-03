@@ -37,9 +37,11 @@ loses the reader (`skip:` {from, to} words, `to` included; marked [...] where th
 parallel series one item to a line (`lines:` at, breaks or sep, end; `grid: N` for short phrases in N
 columns) and put beside the text a small framed display of its own (`show:` after words, a `rows:` table
 with `head:`, or `eq:` lines of a reckoning, with an optional `title:`). `back:` is the back cover, the
-last page, unnumbered: `headline`, `subheading`, `blocks` (`p:` whose every ״...״ is found in a paragraph
-its `from:` names, or a `quote:` checked like the cover's), `brand`, `tagline` and a `qr:` code from
-templates/ (scripts/make-qr.py) with its `qrcap`. `bw: true`
+last page, unnumbered: the text's best lines in its own words, never a question headline or words about the
+author or the book: `headline` and `subheading` (each a quotation {work, at, text}, checked, or plain words)
+with a `source:` line, `blocks` (a `quote:` checked like the cover's, or a `p:` whose every ״...״ is found in
+a paragraph its `from:` names), `brand`, `tagline` and a `qr:` code from templates/ (scripts/make-qr.py)
+with its `qrcap`. `bw: true`
 sets the black-and-white look (body class `bw` in the stylesheet). `--plan` lists every passage of a
 section with its first words, its Hebrew note and where the English guide had one.
 
@@ -470,16 +472,26 @@ QUOTE_RX = re.compile(r"(?:(?<=\s)|^)״([^״]+)״")
 
 
 def back_html(sel: dict, problems: list[str]) -> tuple[list[str], list[str]]:
-    """The back cover, its own page at the end: a heading and subheading, paragraphs that open the text
-    with its own words (each ״...״ in a paragraph found in a paragraph its `from:` names), a quotation
-    displayed (checked), and the brand with the QR code to the site."""
+    """The back cover, its own page at the end: the text's best lines in its own words, to make the reader
+    open it (Ronnie, 2026-12-03: "give me the best inner pearls"). A heading and subheading, each a
+    quotation (`{work, at, text}`, checked) or plain words, with a `source:` line under them; `blocks`, each
+    a `quote:` displayed (checked) or a `p:` whose every ״...״ is found in a paragraph its `from:` names;
+    and the brand with the QR code to the site."""
     bk = sel["back"]
-    h = ['<section class="back">', '<div class="bkhead">',
-         f'<h2 class="bkh">{html.escape(bk["headline"])}</h2>']
-    md = [f"## {bk['headline']}", ""]
+
+    def line(x, what: str) -> str:
+        return f"״{quoted(x, what, problems)}״" if isinstance(x, dict) else clean(x)
+
+    head = line(bk["headline"], "back headline")
+    h = ['<section class="back">', '<div class="bkhead">', f'<h2 class="bkh">{html.escape(head)}</h2>']
+    md = [f"## {head}", ""]
     if bk.get("subheading"):
-        h.append(f'<p class="bks">{html.escape(bk["subheading"])}</p>')
-        md += [f"*{bk['subheading']}*", ""]
+        sub = line(bk["subheading"], "back subheading")
+        h.append(f'<p class="bks">{html.escape(sub)}</p>')
+        md += [f"*{sub}*", ""]
+    if bk.get("source"):
+        h.append(f'<p class="bksrc">{html.escape(bk["source"])}</p>')
+        md += [bk["source"], ""]
     h += ["</div>", '<div class="bkbody">']
     for block in bk.get("blocks") or []:
         if block.get("p"):
