@@ -249,3 +249,22 @@ body.he p.gn { direction: rtl; text-align: justify; font-size: 13.5pt; line-heig
 /* a gloss inside the text: what connects, in brackets, smaller */
 span.gl { font-size: 12.5pt; font-weight: 400; }
 body.bw p.gap { color: #000000; }
+
+/* A list or parallel series in the source, one item to a line (`lines:`): set in from the text, a
+   black rule on the right holding the items together; `grid:` short phrases in columns. */
+body.he .ls { margin: -0.5mm 4mm 3.5mm 0; padding: 0.5mm 4mm 0.5mm 0; border-right: 1.2pt solid #000000; }
+body.he .ls p.t.ln { margin: 0 0 1.6mm; text-align: right; padding-right: 5mm; text-indent: -5mm; }
+body.he .ls.grid { column-gap: 6mm; padding-top: 1mm; padding-bottom: 1mm; }
+body.he .ls.grid p.t.ln { margin: 0 0 0.8mm; padding-right: 0; text-indent: 0; break-inside: avoid; }
+/* A display of the booklet's own (`show:`): what Abulafia counts or sets side by side, framed, small. */
+body.he .show { font-family: "David Libre", "Frank Ruhl Libre", serif; border: 0.8pt solid #000000;
+  margin: 1mm auto 4.5mm; padding: 2mm 5mm 1.5mm; width: fit-content; max-width: 100%; break-inside: avoid; }
+body.he .show .sht { font-size: 12pt; font-weight: 700; text-align: center; margin: 0 0 1.5mm; }
+body.he .show table { border-collapse: collapse; margin: 0 auto; direction: rtl; }
+body.he .show th { font-size: 12.5pt; font-weight: 700; padding: 0.4mm 3.5mm 1mm; border-bottom: 0.8pt solid #000000; }
+body.he .show td { font-size: 13pt; line-height: 1.4; padding: 0.7mm 3.5mm; text-align: center; }
+body.he .show tr + tr td { border-top: 0.4pt solid #000000; }
+body.he .show th + th, body.he .show td + td { border-right: 0.4pt solid #000000; }
+body.he .show p.eq { font-size: 13.5pt; line-height: 1.5; text-align: center; margin: 0.6mm 0; }
+/* words of the source left out */
+span.om { font-size: 12.5pt; font-weight: 400; letter-spacing: 0.05em; }

@@ -32,7 +32,11 @@ printed before the passage) and `glosses` (each `after:` words found once in the
 parts of a work by the address they start at (שומר מצוה's gates); `before:` is a page of headings and
 paragraphs printed after the contents (how to read the booklet), and `after:` the same printed at the end
 (its abbreviations and terms), listed in the contents with their page; `{page:<title>}` in a paragraph
-prints the page an `after:` page with that title starts on. `bw: true`
+prints the page an `after:` page with that title starts on. A section may also leave out what
+loses the reader (`skip:` {from, to} words, `to` included; marked [...] where they were), set a list or a
+parallel series one item to a line (`lines:` at, breaks or sep, end; `grid: N` for short phrases in N
+columns) and put beside the text a small framed display of its own (`show:` after words, a `rows:` table
+with `head:`, or `eq:` lines of a reckoning, with an optional `title:`). `bw: true`
 sets the black-and-white look (body class `bw` in the stylesheet). `--plan` lists every passage of a
 section with its first words, its Hebrew note and where the English guide had one.
 
@@ -158,16 +162,145 @@ def join_broken(cs: list[dict], join: list[str]) -> list[dict]:
 
 
 GL_OPEN, GL_CLOSE = "\ue000", "\ue001"      # a gloss's place in the text, until it is rendered
+OMIT = "\ue002"                              # words of the source left out, until it is rendered
 
 
 def norm(t: str) -> str:
     return re.sub(r"\s+", " ", t).strip()
 
 
+def words_rx(w: str) -> re.Pattern:
+    return re.compile(r"\s+".join(map(re.escape, norm(w).split(" "))))
+
+
+def find_once(pcs: list, w: str, what: str, problems: list[str]):
+    """The one place in a section's text where the words `w` are: (chunks, index, chunk, match)."""
+    rx = words_rx(w)
+    hits = [(cs, i, c, m) for _, _, cs in pcs for i, c in enumerate(cs) for m in rx.finditer(c["text"])]
+    if len(hits) != 1:
+        problems.append(f"{what} «{norm(w)}» found {len(hits)} times")
+        return None
+    return hits[0]
+
+
+def omit(sec: dict, pcs: list, problems: list[str]) -> None:
+    """`skip:` stretches of the source the booklet leaves out ({from: words, to: words}, `to` included;
+    without `from` from the start of its paragraph, without `to` to its end), marked [...] where they were."""
+    name = sec.get("title", "?")
+    for sk in sec.get("skip") or []:
+        if not isinstance(sk, dict) or not (sk.get("from") or sk.get("to")):
+            problems.append(f"{name}: a skip without from: or to: {sk}")
+            continue
+        a = find_once(pcs, sk["from"], f"{name}: skip from", problems) if sk.get("from") else None
+        b = find_once(pcs, sk["to"], f"{name}: skip to", problems) if sk.get("to") else None
+        if (sk.get("from") and not a) or (sk.get("to") and not b):
+            continue
+        a = a or (b[0], b[1], b[2], None)
+        b = b or (a[0], a[1], a[2], None)
+        cs, i, ci, ma = a
+        cs2, j, cj, mb = b
+        if cs is not cs2 or j < i or (i == j and ma and mb and mb.end() < ma.start()):
+            problems.append(f"{name}: skip «{sk.get('from') or sk.get('to')}»: its end is not after its start")
+            continue
+        head = ci["text"][:ma.start()].rstrip() if ma else ""
+        tail = cj["text"][mb.end():].lstrip() if mb else ""
+        if i == j:
+            ci["text"] = f"{head} {OMIT} {tail}".strip()
+            continue
+        del cs[i + 1:j]
+        if head:
+            ci["text"] = f"{head} {OMIT}"
+            cj["text"] = tail
+        else:
+            ci["text"] = ""
+            cj["text"] = f"{OMIT} {tail}".strip()
+    for _, _, cs in pcs:                    # a paragraph left out whole: its mark opens the next one
+        out = []
+        carry = False
+        for c in cs:
+            if not c["text"].replace(OMIT, "").strip():
+                if c["text"]:
+                    carry = True
+                continue
+            if carry and not c["text"].startswith(OMIT) and not c["text"].startswith("⟦"):
+                c["text"] = f"{OMIT} {c['text']}"
+            carry = False
+            out.append(c)
+        if carry and out and not out[-1]["text"].endswith(OMIT):
+            out[-1]["text"] += f" {OMIT}"
+        cs[:] = out
+
+
+def place_lines(sec: dict, pcs: list, problems: list[str]) -> None:
+    """`lines:` a list or a parallel series in the source set one item to a line: from the words `at:`, a
+    new line at each of `breaks:` (or after each `sep:`), until the words `end:` (or the end of the
+    paragraph). `grid: N` sets the lines in N columns (a list of short phrases)."""
+    name = sec.get("title", "?")
+    for k, item in enumerate(sec.get("lines") or []):
+        hit = find_once(pcs, item["at"], f"{name}: lines at", problems)
+        if not hit:
+            continue
+        cs, i, c, m = hit
+        t = c["text"]
+        e = len(t)
+        if item.get("end"):
+            me = list(words_rx(item["end"]).finditer(t))
+            me = [x for x in me if x.start() > m.start()]
+            if len(me) != 1:
+                problems.append(f"{name}: lines end «{item['end']}» found {len(me)} times after its start")
+                continue
+            e = me[0].start()
+        body = t[m.start():e]
+        if item.get("sep"):
+            sep = item["sep"]
+            parts = [x.strip() for x in body.split(sep)]
+            items = [x + (sep if n < len(parts) - 1 and not item.get("grid") else "") for n, x in enumerate(parts)]
+            items = [x for x in items if x.strip(sep + " ")]
+        else:
+            cuts = [0]
+            for w in item.get("breaks") or []:
+                mb = [x for x in words_rx(w).finditer(body) if x.start() > cuts[-1]]
+                if not mb:
+                    problems.append(f"{name}: lines break «{w}» not found after the one before it")
+                    break
+                cuts.append(mb[0].start())
+            cuts.append(len(body))
+            items = [body[x:y].strip() for x, y in zip(cuts, cuts[1:])]
+        before, after = t[:m.start()].rstrip(), t[e:].lstrip()
+        if before and not before.replace(OMIT, "").strip():        # only the mark of an omission: it opens the list
+            body, before = f"{OMIT} {body}", ""
+            items[0] = f"{OMIT} {items[0]}"
+        new = []
+        if before:
+            c["text"] = before
+            new.append(c)
+        group = f"{name}#{k}"
+        for n, x in enumerate(items):
+            d = c if (not before and n == 0) else {"addr": c["addr"], "notes": [], "cut": [], "en": [], "first": False,
+                                                   "brk": True}
+            d.update({"text": x, "ln": group, "grid": item.get("grid")})
+            new.append(d)
+        if after:
+            new.append({"addr": c["addr"], "text": after, "notes": [], "cut": [], "en": [], "first": False, "brk": True})
+        cs[i:i + 1] = new
+
+
+def place_shows(sec: dict, pcs: list, problems: list[str]) -> None:
+    """`show:` a small display of the booklet's own beside the text, after the paragraph (or the list) with
+    the words `after:`: `rows:` (with `head:`) a table, `eq:` lines of a reckoning, `title:` above it."""
+    name = sec.get("title", "?")
+    for item in sec.get("show") or []:
+        hit = find_once(pcs, item["after"], f"{name}: show after", problems)
+        if hit:
+            hit[2].setdefault("shows", []).append(item)
+
+
 def place_hebrew(sec: dict, pcs: list, problems: list[str]) -> None:
     """A Hebrew section's notes (before the passage that starts with `at:`, splitting a paragraph there)
-    and glosses (after the words `after:`), each found exactly once in the section's text."""
+    and glosses (after the words `after:`), each found exactly once in the section's text; before them
+    its omissions, and after the notes its lists and displays."""
     name = sec.get("title", "?")
+    omit(sec, pcs, problems)
     for item in sec.get("notes") or []:
         at = norm(item["at"])
         rx = re.compile(r"\s+".join(map(re.escape, at.split(" "))))
@@ -179,7 +312,7 @@ def place_hebrew(sec: dict, pcs: list, problems: list[str]) -> None:
         t = c["text"]
         before, after = t[:m.start()].rstrip(), t[m.start():].lstrip()
         note = [norm(item["note"])] if item.get("note") else []      # no note: only a break in the text
-        if not before:
+        if not before.replace(OMIT, "").strip():
             c["notes"] += note
             continue
         if "⟦" in before and "⟧" not in before.split("⟦")[-1]:
@@ -188,6 +321,8 @@ def place_hebrew(sec: dict, pcs: list, problems: list[str]) -> None:
         c["text"] = before
         cs.insert(i + 1, {"addr": c["addr"], "text": after, "notes": note, "cut": [], "en": [], "first": False,
                           "brk": True})
+    place_lines(sec, pcs, problems)
+    place_shows(sec, pcs, problems)
     for g in sec.get("glosses") or []:
         w = norm(g["after"])
         rx = re.compile(r"\s+".join(map(re.escape, w.split(" "))))
@@ -206,7 +341,34 @@ def with_glosses(s: str, c: dict, md: bool = False) -> str:
     def rep(m):
         g = c.get("glosses", [])[int(m.group(1))]
         return f" [{g}]" if md else f' <span class="gl">[{html.escape(g)}]</span>'
-    return re.sub(GL_OPEN + r"(\d+)" + GL_CLOSE, rep, s)
+    s = re.sub(GL_OPEN + r"(\d+)" + GL_CLOSE, rep, s)
+    if not md:                             # the mark never stands alone on a line
+        s = s.replace(" " + OMIT, "\u00a0" + OMIT).replace(OMIT + " ", OMIT + "\u00a0")
+    return s.replace(OMIT, "[...]" if md else '<span class="om">[...]</span>')
+
+
+def show_html(item: dict) -> tuple[list[str], list[str]]:
+    """A display of the booklet's own: a small table or the lines of a reckoning, framed."""
+    h = ['<div class="show">']
+    md = []
+    if item.get("title"):
+        h.append(f'<p class="sht">{html.escape(item["title"])}</p>')
+        md.append(f"**{item['title']}**")
+    if item.get("rows"):
+        h.append("<table>")
+        if item.get("head"):
+            h.append("<tr>" + "".join(f"<th>{html.escape(str(x))}</th>" for x in item["head"]) + "</tr>")
+            md += ["| " + " | ".join(map(str, item["head"])) + " |", "|" + "---|" * len(item["head"])]
+        for r in item["rows"]:
+            h.append("<tr>" + "".join(f"<td>{html.escape(str(x)).replace(chr(10), '<br>')}</td>" for x in r)
+                     + "</tr>")
+            md.append("| " + " | ".join(str(x).replace("\n", " ") for x in r) + " |")
+        h.append("</table>")
+    for line in item.get("eq") or []:
+        h.append(f'<p class="eq">{html.escape(clean(line))}</p>')
+        md += [clean(line), ""]
+    h.append("</div>")
+    return h, md + [""]
 
 
 def words(cs: list[dict]) -> int:
@@ -437,23 +599,50 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
                     where = html.escape(st.title) + f' · <span dir="ltr">{rng}</span>'
                     if ppage:
                         where += f'<span class="pp">בחבילה המלאה עמ׳ {RP.heb_num(ppage)}</span>'
-                if k > 0:
+                same = he and k > 0 and (st.sid, where) == prev_where
+                if k > 0 and (same or not he):    # a skip within one gate: the mark alone; else the new heading
                     h.append('<p class="gap">*  *  *</p>')
-                if not (he and k > 0 and (st.sid, where) == prev_where):   # a skip within one gate: the mark alone
+                if not same:
                     h.append(f'<p class="where">{where}</p>')
                 prev_where = (st.sid, where)
                 md += [f"**{st.title} · {rng}**" + (f" (full pack p. {ppage})" if ppage else ""), ""]
+                group, waiting = None, []          # an open list of lines, and displays waiting for its end
+
+                def close_group():
+                    nonlocal group, waiting
+                    if group:
+                        h.append("</div>")
+                    group = None
+                    for item in waiting:
+                        sh, smd = show_html(item)
+                        h.extend(sh)
+                        md.extend(smd)
+                    waiting = []
                 for c in cs:
+                    if c.get("ln") != group:
+                        close_group()
                     for note in c["notes"]:
                         h.append(prose(note, "gn"))
                         md += [f"> *{note}*", ""]
+                    if c.get("ln") and c["ln"] != group:
+                        group = c["ln"]
+                        cols = c.get("grid")
+                        h.append(f'<div class="ls{" grid" if cols else ""}"'
+                                 + (f' style="column-count:{int(cols)}"' if cols else "") + ">")
                     lead = f'<span class="ad" dir="ltr">{c["addr"]}</span> ' if c["first"] and not he else ""
                     ph, pmd = RP.piece_html(c["text"], pats, lead, not c["first"] and not c.get("brk"), problems,
                                             f"{st.sid} {c['addr']}")
                     if len(c["text"].split()) <= 12 and c["text"].startswith("השער"):   # a gate's heading
                         ph = [x.replace('<p class="t', '<p class="t hd', 1) for x in ph]
+                    if c.get("ln"):
+                        ph = [x.replace('<p class="t cont"', '<p class="t ln"', 1) for x in ph]
+                        pmd = [("- " + x) if x.strip() else x for x in pmd]
                     h += [with_glosses(x, c) for x in ph]
                     md += [with_glosses(x, c, md=True) for x in pmd]
+                    waiting += c.get("shows") or []
+                    if not group:
+                        close_group()
+                close_group()
             h += ['<div class="end"></div>', "</section>"]
         h.append("</section>")
     extra_pages(sel.get("after") or [], "before after")
@@ -567,7 +756,7 @@ def main(argv: list[str]) -> int:
                     for c in cs:
                         if sel.get("lang") == "he":
                             mark = "■" if c["notes"] else ("□" if c.get("en") else " ")
-                            t = re.sub(GL_OPEN + r"\d+" + GL_CLOSE, "†", c["text"])
+                            t = re.sub(GL_OPEN + r"\d+" + GL_CLOSE, "†", c["text"]).replace(OMIT, "[...]")
                             print(f"          {mark} {len(t.split()):3d}w  {t[:70]}")
                             continue
                         for d in c["cut"]:
