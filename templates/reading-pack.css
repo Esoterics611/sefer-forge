@@ -268,3 +268,21 @@ body.he .show th + th, body.he .show td + td { border-right: 0.4pt solid #000000
 body.he .show p.eq { font-size: 13.5pt; line-height: 1.5; text-align: center; margin: 0.6mm 0; }
 /* words of the source left out */
 span.om { font-size: 12.5pt; font-weight: 400; letter-spacing: 0.05em; }
+
+/* The back cover of a selection (`back:`, the last page): no page number; the heading and subheading at
+   the top, a paragraph and a quotation of the text in the middle, the brand and the QR code at the foot. */
+@page back { @bottom-center { content: none; } }
+.back { page: back; break-before: page; height: 257mm; display: flex; flex-direction: column;
+  justify-content: space-between; text-align: center; }
+.back .bkhead { padding-top: 12mm; }
+.back h2.bkh { font-size: 34pt; line-height: 1.25; margin: 0 0 5mm; }
+.back .bks { font-size: 19pt; line-height: 1.4; margin: 0; padding-bottom: 7mm; border-bottom: 1.6pt solid #000000; }
+.back .bkbody { padding: 0 4mm; }
+.back .bkp { font-size: 16.5pt; line-height: 1.75; text-align: justify; margin: 0 0 7mm; }
+.back .bkq { margin: 0; padding: 6mm 6mm 5mm; border-top: 0.8pt solid #000000; border-bottom: 0.8pt solid #000000; }
+.back .bkq p { margin: 0; font-size: 19.5pt; line-height: 1.6; font-weight: 700; text-wrap: balance; }
+.back .bkq p.bkqs { font-size: 12pt; font-weight: 400; margin-top: 2mm; }
+.back .bkbrand { font-size: 17pt; font-weight: 700; margin: 0; }
+.back .bktag { font-size: 12.5pt; margin: 0.5mm 0 4mm; }
+.back img.bkqr { width: 32mm; height: 32mm; display: block; margin: 0 auto 1.5mm; }
+.back .bkcap { font-size: 11.5pt; margin: 0; }

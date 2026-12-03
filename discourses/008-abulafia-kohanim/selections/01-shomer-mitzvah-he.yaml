@@ -121,6 +121,32 @@ after:
           - ["הגלגלים", "השמים המסתובבים, שבתפיסת ימי הביניים נושאים את הכוכבים ומניעים את הזמן; ״העולם האמצעי״, בין עולם המלאכים ובין עולמנו, ״העולם השפל״."]
           - ["שם בן י״ב, בן מ״ב, בן כ״ב אותיות", "שמות קדושים ארוכים שנמסרו בסוד ונזכרים בדברי חז״ל ובקבלה. על שלושתם מדובר בחוברת."]
 
+# The back cover, the last page (52, the outside of the folded booklet). Ronnie, 2026-12-03: "a back page
+# with a QR code pointing to the sefer-forge home page ... you are enticing the reader to open the booklet
+# and you do it by bringing powerful quotes or explanations sharing the light of this discourse". Every
+# ״...״ is Abulafia's words, checked against the paragraph `from:` names.
+back:
+  headline: "מה עושה הכהן כשהוא נושא את כפיו?"
+  subheading: "שלושה פסוקים, שישים אותיות, עשר אצבעות"
+  blocks:
+    - p: >-
+        ר׳ אברהם אבולעפיה כתב על ברכת כהנים ספר שלם, ״לגלות בו קצת סתרי תורה בעניין ידיעת השם״.
+        הברכה נעשית בשלושה: ״הפה לברך בו את העם, והלב לחשוב בשם שמאתו באה הברכה לנו, והמעשה לצייר
+        צורות ידועות בידים״. הצורות הן חלוקת האצבעות, עשר כמניין הספירות; והמחשבה, ברגע הברכה, מקיפה
+        את העולם כולו:
+      from: [{work: shomer-mitzvah, at: L4700}]
+    - quote:
+        work: shomer-mitzvah
+        at: L5211
+        text: >-
+          ורוח הכהן המברך צריכה להתפשט במחשבה בכל המציאות אל שש פאותיו עד שיקבץ כל הרוחות וכל הכוחות
+          יחד ברגע הברכה, ולהשרות כוחם הכללי המנהיג המציאות על פני ישראל
+        source: "שומר מצוה, השער השני"
+  brand: "ספר פורג׳"
+  tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"
+  qr: qr-sefer-forge-he.svg
+  qrcap: "חוברות, ביאורים ושיעורים נוספים: סרקו את הקוד"
+
 epigraph:
   work: shomer-mitzvah
   at: L5211

@@ -36,7 +36,10 @@ prints the page an `after:` page with that title starts on. A section may also l
 loses the reader (`skip:` {from, to} words, `to` included; marked [...] where they were), set a list or a
 parallel series one item to a line (`lines:` at, breaks or sep, end; `grid: N` for short phrases in N
 columns) and put beside the text a small framed display of its own (`show:` after words, a `rows:` table
-with `head:`, or `eq:` lines of a reckoning, with an optional `title:`). `bw: true`
+with `head:`, or `eq:` lines of a reckoning, with an optional `title:`). `back:` is the back cover, the
+last page, unnumbered: `headline`, `subheading`, `blocks` (`p:` whose every ״...״ is found in a paragraph
+its `from:` names, or a `quote:` checked like the cover's), `brand`, `tagline` and a `qr:` code from
+templates/ (scripts/make-qr.py) with its `qrcap`. `bw: true`
 sets the black-and-white look (body class `bw` in the stylesheet). `--plan` lists every passage of a
 section with its first words, its Hebrew note and where the English guide had one.
 
@@ -463,6 +466,61 @@ def cover_html(sel: dict, problems: list[str]) -> list[str]:
     return h
 
 
+QUOTE_RX = re.compile(r"(?:(?<=\s)|^)״([^״]+)״")
+
+
+def back_html(sel: dict, problems: list[str]) -> tuple[list[str], list[str]]:
+    """The back cover, its own page at the end: a heading and subheading, paragraphs that open the text
+    with its own words (each ״...״ in a paragraph found in a paragraph its `from:` names), a quotation
+    displayed (checked), and the brand with the QR code to the site."""
+    bk = sel["back"]
+    h = ['<section class="back">', '<div class="bkhead">',
+         f'<h2 class="bkh">{html.escape(bk["headline"])}</h2>']
+    md = [f"## {bk['headline']}", ""]
+    if bk.get("subheading"):
+        h.append(f'<p class="bks">{html.escape(bk["subheading"])}</p>')
+        md += [f"*{bk['subheading']}*", ""]
+    h += ["</div>", '<div class="bkbody">']
+    for block in bk.get("blocks") or []:
+        if block.get("p"):
+            t = clean(block["p"])
+            paras = []
+            for ref in block.get("from") or []:
+                try:
+                    st = stream_for(ref["work"])
+                    paras.append(clean(tidy(st.rows[st.index[str(ref["at"])]][1])))
+                except (KeyError, IndexError):
+                    problems.append(f"back: no paragraph {ref.get('work')} {ref.get('at')}")
+            for m in QUOTE_RX.finditer(t):
+                if not any(m.group(1) in p for p in paras):
+                    problems.append(f"back: not the words of its sources: {m.group(1)}")
+            h.append(f'<p class="bkp">{html.escape(t)}</p>')
+            md += [t, ""]
+        if block.get("quote"):
+            q = block["quote"]
+            text = quoted(q, "back quote", problems)
+            h.append(f'<blockquote class="bkq"><p>״{html.escape(text)}״</p>'
+                     f'<p class="bkqs">{html.escape(q.get("source", ""))}</p></blockquote>')
+            md += [f"> {text}", ">", f"> — {q.get('source', '')}", ""]
+    h += ["</div>", '<div class="bkfoot">']
+    if bk.get("brand"):
+        h.append(f'<p class="bkbrand">{html.escape(bk["brand"])}</p>')
+        md += [bk["brand"], ""]
+    if bk.get("tagline"):
+        h.append(f'<p class="bktag">{html.escape(bk["tagline"])}</p>')
+        md += [bk["tagline"], ""]
+    if bk.get("qr"):
+        f = ROOT / "templates" / bk["qr"]
+        if not f.exists():
+            problems.append(f"back: no QR code {f.relative_to(ROOT)}")
+        h.append(f'<img class="bkqr" src="{Path("../../..") / f.relative_to(ROOT)}" alt="">')
+    if bk.get("qrcap"):
+        h.append(f'<p class="bkcap">{html.escape(bk["qrcap"])}</p>')
+        md += [bk["qrcap"], ""]
+    h += ["</div>", "</section>"]
+    return h, md
+
+
 def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
            pack: list[str] | None, problems: list[str]) -> tuple[str, str]:
     css = Path("../../../templates/reading-pack.css")
@@ -646,6 +704,10 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
             h += ['<div class="end"></div>', "</section>"]
         h.append("</section>")
     extra_pages(sel.get("after") or [], "before after")
+    if sel.get("back"):
+        bh, bmd = back_html(sel, problems)
+        h += bh
+        md += bmd
     h.append("</body></html>")
     return "\n".join(h), "\n".join(md) + "\n"
 
