@@ -30,7 +30,9 @@ English plan prints: no line addresses, no English notes. Its sections give a He
 printed before the passage) and `glosses` (each `after:` words found once in the section's text, and
 `gloss:`, a short explanation printed in brackets in smaller type right after them). `where:` names the
 parts of a work by the address they start at (שומר מצוה's gates); `before:` is a page of headings and
-paragraphs printed after the contents (how to read the booklet, its abbreviations and terms). `bw: true`
+paragraphs printed after the contents (how to read the booklet), and `after:` the same printed at the end
+(its abbreviations and terms), listed in the contents with their page; `{page:<title>}` in a paragraph
+prints the page an `after:` page with that title starts on. `bw: true`
 sets the black-and-white look (body class `bw` in the stylesheet). `--plan` lists every passage of a
 section with its first words, its Hebrew note and where the English guide had one.
 
@@ -340,28 +342,46 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
             md.append(f"{sec['n']}. {sec['title']} ({sec['sources']})")
         h.append("</ol>")
         md.append("")
+    ends = [pa for pa in sel.get("after") or [] if pa.get("title")]
+    if ends:
+        h.append('<ol class="ends">')
+        for pa in ends:
+            h.append(f'<li><span class="n"></span><span class="w">{html.escape(pa["title"])}</span>'
+                     f'<span class="cnt"></span><span class="pg">{pg("after:" + pa["title"])}</span></li>')
+            md.append(f"{pa['title']}")
+        h.append("</ol>")
+        md.append("")
     h.append("</section>")
 
-    for page in sel.get("before") or []:        # a page before the text: how to read it, its terms
-        h.append('<section class="before">')
-        if page.get("title"):
-            h.append(f'<h2 class="bt">{html.escape(page["title"])}</h2>')
-            md += [f"## {page['title']}", ""]
-        for block in page.get("blocks") or []:
-            if block.get("h"):
-                h.append(f'<h3 class="bh">{html.escape(block["h"])}</h3>')
-                md += [f"### {block['h']}", ""]
-            if block.get("p"):
-                h.append(prose(block["p"], "bp"))
-                md += [clean(block["p"]), ""]
-            if block.get("terms"):
-                h.append('<dl class="terms">')
-                for term, expl in block["terms"]:
-                    h.append(f'<div><dt>{html.escape(term)}</dt><dd>{html.escape(clean(expl))}</dd></div>')
-                    md.append(f"- **{term}**: {clean(expl)}")
-                h.append("</dl>")
-                md.append("")
-        h.append("</section>")
+    def at_page(t: str) -> str:
+        """`{page:<title>}`: the page an `after:` page starts on (blank on the first pass)."""
+        return re.sub(r"\{page:([^}]*)\}", lambda m: pg("after:" + m.group(1).strip()), t)
+
+    def extra_pages(plan_pages: list, cls: str) -> None:
+        """Pages of the booklet's own, before the text (how to read it) or after it (its terms)."""
+        nonlocal md
+        for page in plan_pages:
+            h.append(f'<section class="{cls}">')
+            if page.get("title"):
+                h.append(f'<h2 class="bt">{html.escape(page["title"])}</h2>')
+                md += [f"## {page['title']}", ""]
+            for block in page.get("blocks") or []:
+                if block.get("h"):
+                    h.append(f'<h3 class="bh">{html.escape(block["h"])}</h3>')
+                    md += [f"### {block['h']}", ""]
+                if block.get("p"):
+                    h.append(prose(at_page(block["p"]), "bp"))
+                    md += [clean(at_page(block["p"])), ""]
+                if block.get("terms"):
+                    h.append('<dl class="terms">')
+                    for term, expl in block["terms"]:
+                        h.append(f'<div><dt>{html.escape(term)}</dt><dd>{html.escape(clean(expl))}</dd></div>')
+                        md.append(f"- **{term}**: {clean(expl)}")
+                    h.append("</dl>")
+                    md.append("")
+            h.append("</section>")
+
+    extra_pages(sel.get("before") or [], "before")
 
     h.append('<section class="opening">')
     if sel.get("epigraph"):
@@ -436,11 +456,12 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
                     md += [with_glosses(x, c, md=True) for x in pmd]
             h += ['<div class="end"></div>', "</section>"]
         h.append("</section>")
+    extra_pages(sel.get("after") or [], "before after")
     h.append("</body></html>")
     return "\n".join(h), "\n".join(md) + "\n"
 
 
-def page_of_sections(pdf: Path, built: list, he: bool = False) -> dict[str, int]:
+def page_of_sections(pdf: Path, built: list, he: bool = False, ends: tuple = ()) -> dict[str, int]:
     if he:          # no key prints in a Hebrew edition: find each section's title among the headings
         import fitz
         doc, found = fitz.open(str(pdf)), {}
@@ -455,6 +476,11 @@ def page_of_sections(pdf: Path, built: list, he: bool = False) -> dict[str, int]
                 i = next((i for i, hd in heads if i > 3 and t in hd), None)
                 if i:
                     found[sec["key"]] = i
+        for title in ends:                      # an `after:` page: its title's last place among the headings
+            t = re.sub(r"\s+", "", title)
+            i = next((i for i, hd in reversed(heads) if i > 3 and t in hd), None)
+            if i:
+                found["after:" + title] = i
         return found
     txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
     pages = txt.split("\f")
@@ -566,12 +592,13 @@ def main(argv: list[str]) -> int:
     html_path.write_text(page_html, encoding="utf-8")
     R.print_pdf(html_path, pdf_path)
     he = sel.get("lang") == "he"
-    pages = page_of_sections(pdf_path, built, he)
+    ends = tuple(pa["title"] for pa in sel.get("after") or [] if pa.get("title"))
+    pages = page_of_sections(pdf_path, built, he, ends)
     for _ in range(3):
         page_html, md = render(folder, sel, built, pats, pages, pack, [])
         html_path.write_text(page_html, encoding="utf-8")
         R.print_pdf(html_path, pdf_path)
-        found = page_of_sections(pdf_path, built, he)
+        found = page_of_sections(pdf_path, built, he, ends)
         if found == pages:
             break
         pages = found

@@ -155,6 +155,7 @@ table.chart td { line-height: 1.45; }
 .sel .contents .cnt { font-size: 10.5pt; }
 .sel .contents li::after { order: 3; }
 .sel .contents .pg { order: 4; }
+.sel .contents ol.ends { margin-top: 6mm; }
 
 .opening { break-before: page; break-after: page; padding-top: 30mm; }
 .opening .about, .opening .order { direction: ltr; text-align: left; font-size: 11.5pt; line-height: 1.55;
