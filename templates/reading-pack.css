@@ -181,3 +181,70 @@ p.lead .key { font-size: 8pt; color: var(--soft); white-space: nowrap; }
 p.t.hd { font-weight: 700; break-after: avoid; }
 .opening .about { font-size: 10pt; margin-top: 10mm; padding-top: 3mm; border-top: 0.6pt solid var(--rule); }
 p.gap { text-align: center; color: var(--rule); font-size: 14pt; margin: 2mm 0 3mm; break-after: avoid; }
+
+/* A selection's Hebrew edition printed in black and white (body.he.bw; scripts/build-reading-selection.py,
+   the plan's `lang: he` and `bw: true`). Black on white only (skill booklet-typography): no tint, no fill,
+   no colour; the structure comes from weight, size, rules and space. Abulafia's words stay in Frank Ruhl
+   Libre at the pack's size; everything the booklet adds (the points, the notes, the bracketed glosses,
+   the sources) is in David Libre, smaller, so the reader always knows whose words he is reading. */
+body.bw { --ink: #000000; --soft: #000000; --rule: #000000; --box-fill: #ffffff; --mark: transparent; color: #000000; }
+body.bw mark { background: none; padding: 0; }
+body.he .gn, body.he .sum, body.he .pti, body.he .order, body.he .about, body.he .bp, body.he .terms,
+body.he .where, body.he span.gl, body.he .cline, body.he figcaption, body.he .kedusha, body.he .cqs,
+body.he .byline, body.he .contents .cnt { font-family: "David Libre", "Frank Ruhl Libre", serif; }
+
+/* the cover */
+body.bw .selcover .stamp { letter-spacing: 0.12em; border-width: 1.6pt; padding: 0.6mm 4mm 1mm; font-size: 17pt; }
+body.bw .selcover .cfig { border-top-width: 1.4pt; border-bottom-width: 1.4pt; }
+body.he .selcover figcaption { font-size: 12pt; }
+body.he .selcover .cline { font-size: 14pt; }
+body.he .selcover .kedusha { font-size: 12pt; letter-spacing: 0; }
+
+/* contents: part names in bold over a thin rule */
+body.bw .contents .cpart { border-bottom: 0.6pt solid #000000; padding-bottom: 1mm; }
+body.he .contents .cnt { font-size: 12pt; }
+
+/* the page before the text: how to read the booklet, its abbreviations and terms */
+.before { break-before: page; }
+.before h2.bt { font-size: 24pt; text-align: center; margin: 0 0 5mm; padding-bottom: 2mm; border-bottom: 1.6pt solid #000000; }
+.before h3.bh { font-size: 15pt; margin: 5mm 0 2mm; padding-bottom: 1mm; border-bottom: 0.6pt solid #000000; break-after: avoid; }
+.before .bp { font-size: 14pt; line-height: 1.6; text-align: justify; margin: 0 0 2.5mm; }
+.before dl.terms { margin: 0; columns: 2; column-gap: 8mm; }
+.before dl.terms div { break-inside: avoid; font-size: 13pt; line-height: 1.5; margin: 0 0 1.6mm; }
+.before dl.terms dt { display: inline; font-weight: 700; }
+.before dl.terms dt::after { content: ": "; }
+.before dl.terms dd { display: inline; margin: 0; }
+
+/* the opening page in Hebrew */
+body.he .opening .order, body.he .opening .about { direction: rtl; text-align: justify; color: #000000; max-width: 160mm; }
+body.he .opening .order { font-size: 14pt; line-height: 1.65; }
+body.he .opening .about { font-size: 12pt; line-height: 1.55; }
+
+/* parts and sections: the number a large bold letter (no circle), a heavy rule under the title */
+body.he .part > .pti { direction: rtl; font-size: 14pt; line-height: 1.55; color: #000000; max-width: 160mm; }
+body.bw .part > h2.pt { padding-bottom: 2mm; border-bottom: 1.6pt solid #000000; }
+body.bw h2.st { padding-bottom: 1mm; border-bottom: none; margin-bottom: 2mm; }
+/* the Hebrew edition: a section follows on the page where the last one ended (its title kept with its
+   points), so no section leaves a page of two lines; a part still opens a page */
+body.he .ssec { break-before: auto; padding-top: 9mm; }
+body.he .part > .ssec:first-of-type { padding-top: 0; }
+body.he h2.st { break-after: avoid; }
+body.he .sum { break-inside: avoid; break-before: avoid; }
+body.bw h2.st .sn { border: none; border-radius: 0; font-size: 30pt; font-weight: 700; color: #000000;
+  min-width: 0; line-height: 1; margin-inline-end: 4mm; vertical-align: -0.04em; }
+
+/* the points before the text: what the section says, in plain words */
+.sum { border-top: 1.6pt solid #000000; border-bottom: 0.6pt solid #000000; padding: 2mm 1mm 1.5mm; margin: 0 0 6mm; }
+.sum .suml { font-size: 12pt; font-weight: 700; letter-spacing: 0.04em; margin: 0 0 1.5mm; }
+.sum ul { list-style: square; margin: 0; padding: 0 6mm 0 0; }
+.sum li { font-size: 14pt; line-height: 1.5; margin: 0 0 1.6mm; text-align: justify; }
+
+/* where a passage is from */
+body.he .sel .where, body.he .where { font-size: 12.5pt; }
+
+/* the notes before a passage: smaller, a black rule on the right, never grey */
+body.he p.gn { direction: rtl; text-align: justify; font-size: 13.5pt; line-height: 1.5; color: #000000;
+  border-left: none; border-right: 2pt solid #000000; padding: 0.3mm 3mm 0.3mm 0; margin: 3mm 0 2.5mm; }
+/* a gloss inside the text: what connects, in brackets, smaller */
+span.gl { font-size: 12.5pt; font-weight: 400; }
+body.bw p.gap { color: #000000; }

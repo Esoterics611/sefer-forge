@@ -23,6 +23,17 @@ reading-guide.yaml breaks it and gives the notes; the words of places.yaml's `te
 piece names its source and, when output/reading/<discourse>.pdf has been built, the page of the full
 pack it is on.
 
+A Hebrew edition (`lang: he`, the first: 01-shomer-mitzvah-he.yaml) names a `base:` selection and takes its
+parts and pieces from it, in the same order; it gives every word that prints in Hebrew. Nothing of the
+English plan prints: no line addresses, no English notes. Its sections give a Hebrew `lead`, `notes`
+(each `at:` the words a passage starts with, split there if they fall inside a paragraph, and `note:`,
+printed before the passage) and `glosses` (each `after:` words found once in the section's text, and
+`gloss:`, a short explanation printed in brackets in smaller type right after them). `where:` names the
+parts of a work by the address they start at (שומר מצוה's gates); `before:` is a page of headings and
+paragraphs printed after the contents (how to read the booklet, its abbreviations and terms). `bw: true`
+sets the black-and-white look (body class `bw` in the stylesheet). `--plan` lists every passage of a
+section with its first words, its Hebrew note and where the English guide had one.
+
 Writes <discourse>/selections/<name>.md, output/reading/<discourse>-<name>.pdf and its HTML under
 output/reading/html/. Rendering: Chrome's headless print-to-PDF, templates/reading-pack.css (the
 selection's own rules at its end). Proof with scripts/proof-pdf.py --profile reading.
@@ -73,7 +84,7 @@ def span_of(text: str, words: str, where: str, problems: list[str]) -> int | Non
     return text.index(words)
 
 
-def chunks(st, piece: dict, guide: dict, problems: list[str]) -> list[dict]:
+def chunks(st, piece: dict, guide: dict, problems: list[str], he: bool = False) -> list[dict]:
     """A piece as the chunks it prints: {addr, text, notes, first (of its paragraph), cut (dropped notes)}."""
     a0, a1 = str(piece["from"]), str(piece.get("to", piece["from"]))
     where = f"{st.sid} {a0}"
@@ -106,6 +117,10 @@ def chunks(st, piece: dict, guide: dict, problems: list[str]) -> list[dict]:
             kept = notes if b >= s else []
             out.append({"addr": a, "text": t[lo:hi].strip(), "notes": kept,
                         "cut": notes if b < s else [], "first": not any(c["addr"] == a for c in out)})
+    if he:                                    # a Hebrew edition prints only its own notes
+        for c in out:
+            c["en"], c["notes"] = c["notes"], []
+        return join_broken([c for c in out if c["text"]], [str(a) for a in piece.get("join") or []])
     for addr, note in (piece.get("notes") or {}).items():     # a guide note replaced where the cut leaves part of it
         hit = [c for c in out if c["addr"] == str(addr)]
         if not hit:
@@ -132,11 +147,64 @@ def join_broken(cs: list[dict], join: list[str]) -> list[dict]:
                 and re.match(r"[(\"א-ת]", c["text"])):
             prev["text"] = f'{prev["text"]} {c["text"]}'
             prev["notes"] = prev["notes"] + c["notes"]
+            prev["en"] = prev.get("en", []) + c.get("en", [])
             prev["cut"] = prev["cut"] + c["cut"]
             prev.setdefault("joined", []).append(c["addr"])
             continue
         out.append(c)
     return out
+
+
+GL_OPEN, GL_CLOSE = "\ue000", "\ue001"      # a gloss's place in the text, until it is rendered
+
+
+def norm(t: str) -> str:
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def place_hebrew(sec: dict, pcs: list, problems: list[str]) -> None:
+    """A Hebrew section's notes (before the passage that starts with `at:`, splitting a paragraph there)
+    and glosses (after the words `after:`), each found exactly once in the section's text."""
+    name = sec.get("title", "?")
+    for item in sec.get("notes") or []:
+        at = norm(item["at"])
+        rx = re.compile(r"\s+".join(map(re.escape, at.split(" "))))
+        hits = [(cs, i, c, m) for _, _, cs in pcs for i, c in enumerate(cs) for m in rx.finditer(c["text"])]
+        if len(hits) != 1:
+            problems.append(f"{name}: note at «{at}» found {len(hits)} times")
+            continue
+        cs, i, c, m = hits[0]
+        t = c["text"]
+        before, after = t[:m.start()].rstrip(), t[m.start():].lstrip()
+        note = [norm(item["note"])] if item.get("note") else []      # no note: only a break in the text
+        if not before:
+            c["notes"] += note
+            continue
+        if "⟦" in before and "⟧" not in before.split("⟦")[-1]:
+            problems.append(f"{name}: note at «{at}» falls inside a chart")
+            continue
+        c["text"] = before
+        cs.insert(i + 1, {"addr": c["addr"], "text": after, "notes": note, "cut": [], "en": [], "first": False,
+                          "brk": True})
+    for g in sec.get("glosses") or []:
+        w = norm(g["after"])
+        rx = re.compile(r"\s+".join(map(re.escape, w.split(" "))))
+        hits = [(c, m) for _, _, cs in pcs for c in cs for m in rx.finditer(c["text"])]
+        if len(hits) != 1:
+            problems.append(f"{name}: gloss after «{w}» found {len(hits)} times")
+            continue
+        c, m = hits[0]
+        c.setdefault("glosses", []).append(norm(g["gloss"]))
+        n = len(c["glosses"]) - 1
+        i = m.end()
+        c["text"] = c["text"][:i] + f"{GL_OPEN}{n}{GL_CLOSE}" + c["text"][i:]
+
+
+def with_glosses(s: str, c: dict, md: bool = False) -> str:
+    def rep(m):
+        g = c.get("glosses", [])[int(m.group(1))]
+        return f" [{g}]" if md else f' <span class="gl">[{html.escape(g)}]</span>'
+    return re.sub(GL_OPEN + r"(\d+)" + GL_CLOSE, rep, s)
 
 
 def words(cs: list[dict]) -> int:
@@ -198,7 +266,7 @@ def cover_html(sel: dict, problems: list[str]) -> list[str]:
     h = ['<section class="cover selcover">', '<div class="ctop">',
          f'<span class="bsd">{html.escape(cv.get("top", "בס״ד"))}</span>']
     if cv.get("stamp"):
-        h.append(f'<span class="stamp" dir="ltr">{html.escape(cv["stamp"])}</span>')
+        h.append(f'<span class="stamp">{html.escape(cv["stamp"])}</span>')
     h.append("</div>")
     h.append('<div class="chead">')
     if cv.get("eyebrow"):
@@ -234,12 +302,29 @@ def cover_html(sel: dict, problems: list[str]) -> list[str]:
 def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
            pack: list[str] | None, problems: list[str]) -> tuple[str, str]:
     css = Path("../../../templates/reading-pack.css")
+    he = sel.get("lang") == "he"
+    body = "sel" + (" he" if he else "") + (" bw" if sel.get("bw") else "")
     h = ['<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">',
-         f'<title>{html.escape(sel["title"])}</title><link rel="stylesheet" href="{css}"></head><body class="sel">']
+         f'<title>{html.escape(sel["title"])}</title><link rel="stylesheet" href="{css}"></head><body class="{body}">']
+
+    def prose(t: str, cls: str) -> str:
+        """A paragraph of the booklet's own: Hebrew as it is, English set left to right."""
+        return f'<p class="{cls}">{html.escape(clean(t))}</p>' if he else \
+            f'<p class="{cls}" dir="ltr">{RP.mixed(clean(t))}</p>'
+
+    def part_of(st, addr: str) -> str:
+        """The part of a work a passage is in (שומר מצוה's gates), from the plan's `where:`."""
+        marks = (sel.get("where") or {}).get(st.sid) or []
+        num = lambda a: float(re.sub(r"[^\d.]", "", str(a)) or 0)
+        name = ""
+        for a, label in marks:
+            if num(addr) >= num(a):
+                name = label
+        return name
     h += cover_html(sel, problems)
     md = ["---", f'title: "{sel["title"]}"', f'subtitle: "{sel["subtitle"]}"',
           "generated_by: scripts/build-reading-selection.py (do not edit; edit the selection's yaml and rerun)",
-          "---", "", f"# {sel['title']}", "", sel["subtitle"], "", clean(sel["about"]), ""]
+          "---", "", f"# {sel['title']}", "", sel["subtitle"], "", clean(sel.get("about")), ""]
 
     def pg(key) -> str:
         return RP.heb_num(pages[key]) if pages and key in pages else ""
@@ -257,6 +342,27 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
         md.append("")
     h.append("</section>")
 
+    for page in sel.get("before") or []:        # a page before the text: how to read it, its terms
+        h.append('<section class="before">')
+        if page.get("title"):
+            h.append(f'<h2 class="bt">{html.escape(page["title"])}</h2>')
+            md += [f"## {page['title']}", ""]
+        for block in page.get("blocks") or []:
+            if block.get("h"):
+                h.append(f'<h3 class="bh">{html.escape(block["h"])}</h3>')
+                md += [f"### {block['h']}", ""]
+            if block.get("p"):
+                h.append(prose(block["p"], "bp"))
+                md += [clean(block["p"]), ""]
+            if block.get("terms"):
+                h.append('<dl class="terms">')
+                for term, expl in block["terms"]:
+                    h.append(f'<div><dt>{html.escape(term)}</dt><dd>{html.escape(clean(expl))}</dd></div>')
+                    md.append(f"- **{term}**: {clean(expl)}")
+                h.append("</dl>")
+                md.append("")
+        h.append("</section>")
+
     h.append('<section class="opening">')
     if sel.get("epigraph"):
         ep = sel["epigraph"]
@@ -266,10 +372,10 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
               f'<p class="epis">{html.escape(st.title)}</p></blockquote>']
         md += [f"> {text}", ">", f"> — {st.title}", ""]
     if sel.get("order"):
-        h.append(f'<p class="order" dir="ltr">{RP.mixed(clean(sel["order"]))}</p>')
+        h.append(prose(sel["order"], "order"))
         md += [clean(sel["order"]), ""]
     if sel.get("about"):
-        h.append(f'<p class="about" dir="ltr">{RP.mixed(clean(sel["about"]))}</p>')
+        h.append(prose(sel["about"], "about"))
     h.append("</section>")
 
     for part in built:
@@ -279,43 +385,77 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
             h.append(f'<p class="pts">{html.escape(part["subtitle"])}</p>')
             md += [f"*{part['subtitle']}*", ""]
         if part.get("intro"):
-            h.append(f'<p class="pti" dir="ltr">{RP.mixed(clean(part["intro"]))}</p>')
+            h.append(prose(part["intro"], "pti"))
             md += [clean(part["intro"]), ""]
         for sec in part["sections"]:
             h += [f'<section class="ssec" id="s{sec["n"]}">',
-                  f'<h2 class="st"><span class="sn">{RP.heb_num(sec["n"])}</span>{html.escape(sec["title"])}</h2>',
-                  f'<p class="lead" dir="ltr">{RP.mixed(clean(sec["lead"]))} <span class="key">{sec["key"]}</span></p>']
-            md += [f"### {sec['n']}. {sec['title']}", "", f"*{clean(sec['lead'])}*", ""]
+                  f'<h2 class="st"><span class="sn">{RP.heb_num(sec["n"])}</span>{html.escape(sec["title"])}</h2>']
+            md += [f"### {sec['n']}. {sec['title']}", ""]
+            if sec.get("points"):                  # the bottom line, in points, before the text
+                h.append('<div class="sum">' + (f'<p class="suml">{html.escape(sel.get("points_label", ""))}</p>'
+                                                 if sel.get("points_label") else "") + '<ul>')
+                for pt in sec["points"]:
+                    h.append(f"<li>{html.escape(clean(pt))}</li>")
+                    md.append(f"- {clean(pt)}")
+                h.append("</ul></div>")
+                md.append("")
+            if sec.get("lead"):
+                key = "" if he else f' <span class="key">{sec["key"]}</span>'
+                h.append(prose(sec["lead"], "lead").replace("</p>", f"{key}</p>"))
+                md += [f"*{clean(sec['lead'])}*", ""]
+            prev_where = None
             for k, (st, piece, cs) in enumerate(sec["pieces"]):
                 if not cs:
                     continue
                 last = (cs[-1].get("joined") or [cs[-1]["addr"]])[-1]     # a joined paragraph ends the range
                 rng = cs[0]["addr"] + ("" if last == cs[0]["addr"] else f"–{last}")
                 ppage = page_in_pack(pack, st, cs[0]["addr"])
-                where = html.escape(st.title) + f' · <span dir="ltr">{rng}</span>'
-                if ppage:
-                    where += f'<span class="pp">בחבילה המלאה עמ׳ {RP.heb_num(ppage)}</span>'
+                if he:
+                    gate = part_of(st, cs[0]["addr"])
+                    where = "מתוך " + html.escape(st.title) + (f" · {html.escape(gate)}" if gate else "")
+                else:
+                    where = html.escape(st.title) + f' · <span dir="ltr">{rng}</span>'
+                    if ppage:
+                        where += f'<span class="pp">בחבילה המלאה עמ׳ {RP.heb_num(ppage)}</span>'
                 if k > 0:
                     h.append('<p class="gap">*  *  *</p>')
-                h.append(f'<p class="where">{where}</p>')
+                if not (he and k > 0 and (st.sid, where) == prev_where):   # a skip within one gate: the mark alone
+                    h.append(f'<p class="where">{where}</p>')
+                prev_where = (st.sid, where)
                 md += [f"**{st.title} · {rng}**" + (f" (full pack p. {ppage})" if ppage else ""), ""]
                 for c in cs:
                     for note in c["notes"]:
-                        h.append(f'<p class="gn" dir="ltr">{RP.mixed(note)}</p>')
+                        h.append(prose(note, "gn"))
                         md += [f"> *{note}*", ""]
-                    lead = f'<span class="ad" dir="ltr">{c["addr"]}</span> ' if c["first"] else ""
-                    ph, pmd = RP.piece_html(c["text"], pats, lead, not c["first"], problems, f"{st.sid} {c['addr']}")
+                    lead = f'<span class="ad" dir="ltr">{c["addr"]}</span> ' if c["first"] and not he else ""
+                    ph, pmd = RP.piece_html(c["text"], pats, lead, not c["first"] and not c.get("brk"), problems,
+                                            f"{st.sid} {c['addr']}")
                     if len(c["text"].split()) <= 12 and c["text"].startswith("השער"):   # a gate's heading
                         ph = [x.replace('<p class="t', '<p class="t hd', 1) for x in ph]
-                    h += ph
-                    md += pmd
+                    h += [with_glosses(x, c) for x in ph]
+                    md += [with_glosses(x, c, md=True) for x in pmd]
             h += ['<div class="end"></div>', "</section>"]
         h.append("</section>")
     h.append("</body></html>")
     return "\n".join(h), "\n".join(md) + "\n"
 
 
-def page_of_sections(pdf: Path, built: list) -> dict[str, int]:
+def page_of_sections(pdf: Path, built: list, he: bool = False) -> dict[str, int]:
+    if he:          # no key prints in a Hebrew edition: find each section's title among the headings
+        import fitz
+        doc, found = fitz.open(str(pdf)), {}
+        heads = []
+        for i, page in enumerate(doc, 1):
+            spans = [sp["text"] for b in page.get_text("dict")["blocks"] for ln in b.get("lines", [])
+                     for sp in ln["spans"] if sp["size"] >= 20]
+            heads.append((i, re.sub(r"\s+", "", "".join(spans))))
+        for part in built:
+            for sec in part["sections"]:
+                t = re.sub(r"\s+", "", sec["title"])
+                i = next((i for i, hd in heads if i > 3 and t in hd), None)
+                if i:
+                    found[sec["key"]] = i
+        return found
     txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
     pages = txt.split("\f")
     found = {}
@@ -327,11 +467,31 @@ def page_of_sections(pdf: Path, built: list) -> dict[str, int]:
     return found
 
 
+def load_plan(sel_path: Path, problems: list[str]) -> dict:
+    """A selection; a Hebrew edition takes its base's pieces, part by part and section by section."""
+    sel = yaml.safe_load(sel_path.read_text(encoding="utf-8"))
+    if not sel.get("base"):
+        return sel
+    base = yaml.safe_load((sel_path.parent / sel["base"]).read_text(encoding="utf-8"))
+    parts = sel.get("parts") or []
+    if len(parts) != len(base["parts"]):
+        problems.append(f"{sel_path.name}: {len(parts)} parts, the base has {len(base['parts'])}")
+    for bpart, part in zip(base["parts"], parts):
+        secs = part.get("sections") or []
+        if len(secs) != len(bpart["sections"]):
+            problems.append(f"{part.get('title')}: {len(secs)} sections, the base has {len(bpart['sections'])}")
+        for bsec, sec in zip(bpart["sections"], secs):
+            sec.setdefault("title", bsec["title"])
+            sec["pieces"] = bsec["pieces"]
+    return sel
+
+
 def build(sel_path: Path) -> tuple[Path, dict, list, list[str]]:
     folder = sel_path.parent.parent
-    sel = yaml.safe_load(sel_path.read_text(encoding="utf-8"))
-    guide = RP.load_guide(folder)
     problems: list[str] = []
+    sel = load_plan(sel_path, problems)
+    he = sel.get("lang") == "he"
+    guide = RP.load_guide(folder)
     built, n = [], 0
     for part in sel["parts"]:
         bp = {k: part.get(k) for k in ("title", "subtitle", "intro")}
@@ -345,13 +505,15 @@ def build(sel_path: Path) -> tuple[Path, dict, list, list[str]]:
                 except KeyError as e:
                     problems.append(str(e))
                     continue
-                pcs.append((st, piece, chunks(st, piece, guide, problems)))
+                pcs.append((st, piece, chunks(st, piece, guide, problems, he)))
+            if he:
+                place_hebrew(sec, pcs, problems)
             titles = []
             for st, _, _ in pcs:
                 if st.title not in titles:
                     titles.append(st.title)
-            bp["sections"].append({"n": n, "key": section_key(n), "title": sec["title"], "lead": sec["lead"],
-                                   "pieces": pcs, "sources": ", ".join(titles)})
+            bp["sections"].append({"n": n, "key": section_key(n), "title": sec["title"], "lead": sec.get("lead"),
+                                   "points": sec.get("points"), "pieces": pcs, "sources": ", ".join(titles)})
         built.append(bp)
     return folder, sel, built, problems
 
@@ -363,6 +525,8 @@ def main(argv: list[str]) -> int:
         return 2
     sel_path = (ROOT / args[0]).resolve()
     folder, sel, built, problems = build(sel_path)
+    if sel.get("lang") == "he" and "--plan" in argv:
+        print("■ a Hebrew note before it, □ the English guide had one there, † a gloss")
     if "--plan" in argv:
         total = 0
         for part in built:
@@ -375,6 +539,11 @@ def main(argv: list[str]) -> int:
                     rng = f"{cs[0]['addr']}–{cs[-1]['addr']}" if cs else "?"
                     print(f"        {st.sid:20s} {rng:20s} {words(cs):5d} words, {sum(len(c['notes']) for c in cs)} notes")
                     for c in cs:
+                        if sel.get("lang") == "he":
+                            mark = "■" if c["notes"] else ("□" if c.get("en") else " ")
+                            t = re.sub(GL_OPEN + r"\d+" + GL_CLOSE, "†", c["text"])
+                            print(f"          {mark} {len(t.split()):3d}w  {t[:70]}")
+                            continue
                         for d in c["cut"]:
                             print(f"          note dropped at {c['addr']}: {d[:90]}")
         print(f"total {total} words")
@@ -396,12 +565,13 @@ def main(argv: list[str]) -> int:
     html_path, pdf_path = OUT / "html" / f"{name}.html", OUT / f"{name}.pdf"
     html_path.write_text(page_html, encoding="utf-8")
     R.print_pdf(html_path, pdf_path)
-    pages = page_of_sections(pdf_path, built)
+    he = sel.get("lang") == "he"
+    pages = page_of_sections(pdf_path, built, he)
     for _ in range(3):
         page_html, md = render(folder, sel, built, pats, pages, pack, [])
         html_path.write_text(page_html, encoding="utf-8")
         R.print_pdf(html_path, pdf_path)
-        found = page_of_sections(pdf_path, built)
+        found = page_of_sections(pdf_path, built, he)
         if found == pages:
             break
         pages = found

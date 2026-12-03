@@ -79,7 +79,9 @@ PROFILES = {
     # Reading packs of sources (scripts/build-reading-pack.py): A4, large type, a cover and a contents page.
     "reading": {"css": "templates/reading-pack.css", "script": "scripts/build-reading-pack.py", "page": "A4",
                 "numerals": "hebrew", "running_header": False, "cover": True, "margin_slack": 3.0,
-                "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold"}, "heading": 20.0},
+                # a selection's Hebrew edition sets what it adds to the text in David Libre
+                "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"},
+                "heading": 20.0},
     # Study explanations (scripts/build-biur.py): A4, numbered from p.1, no cover, no running header.
     "biur": {"css": "templates/biur.css", "script": "scripts/build-biur.py", "page": "A4",
              "numerals": "hebrew", "running_header": False, "cover": False,
