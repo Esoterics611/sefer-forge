@@ -585,13 +585,28 @@ def back_html(sel: dict, problems: list[str]) -> tuple[list[str], list[str]]:
     return h, md
 
 
+def a5_style(sel: dict) -> str:
+    """`page: A5`: the booklet's own page, so that it prints 1:1 on A4 sheets folded in half and stapled
+    (as פדה בשלום, templates/biur-booklet.css) instead of an A4 page shrunk by the printer's booklet mode.
+    The whole A4 design is scaled by `zoom:` (default 0.765: the 17pt body prints at 13pt); the margins
+    and the page number are A5's own."""
+    z = float(sel.get("zoom", 0.765))
+    return ('<style>@page { size: A5; margin: 15mm 14mm 16mm 14mm; '
+            '@bottom-center { font-size: 10.5pt; } } '
+            f'html {{ zoom: {z}; }} '
+            # the cover and the back fill one page: A5's height in the zoomed units, less a hair
+            f'.selcover {{ height: {(210 - 31) / z - 2:.0f}mm; }} .opening {{ padding-top: 10mm; }} '
+            f'.back {{ zoom: 0.93; height: {((210 - 31) / z - 2) / 0.93:.0f}mm; }}</style>')
+
+
 def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
            pack: list[str] | None, problems: list[str]) -> tuple[str, str]:
     css = Path("../../../templates/reading-pack.css")
     he = sel.get("lang") == "he"
     body = "sel" + (" he" if he else "") + (" bw" if sel.get("bw") else "")
     h = ['<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">',
-         f'<title>{html.escape(sel["title"])}</title><link rel="stylesheet" href="{css}"></head><body class="{body}">']
+         f'<title>{html.escape(sel["title"])}</title><link rel="stylesheet" href="{css}">'
+         + (a5_style(sel) if sel.get("page") == "A5" else "") + f'</head><body class="{body}">']
 
     def prose(t: str, cls: str) -> str:
         """A paragraph of the booklet's own: Hebrew as it is, English set left to right."""
@@ -667,7 +682,8 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
 
     extra_pages(sel.get("before") or [], "before")
 
-    h.append('<section class="opening">')
+    if any(sel.get(k) for k in ("epigraph", "order", "about")):
+        h.append('<section class="opening">')
     if sel.get("epigraph"):
         ep = sel["epigraph"]
         st = stream_for(ep["work"])
@@ -680,7 +696,8 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
         md += [clean(sel["order"]), ""]
     if sel.get("about"):
         h.append(prose(sel["about"], "about"))
-    h.append("</section>")
+    if any(sel.get(k) for k in ("epigraph", "order", "about")):
+        h.append("</section>")
 
     for part in built:
         h += ['<section class="part">', f'<h2 class="pt">{html.escape(part["title"])}</h2>']
@@ -781,14 +798,15 @@ def page_of_sections(pdf: Path, built: list, he: bool = False, ends: tuple = ())
         import fitz
         doc, found = fitz.open(str(pdf)), {}
         heads = []
+        lim = 20 * (0.765 if doc[0].rect.width < 500 else 1)     # an A5 page (`page: A5`) is zoomed down
         for i, page in enumerate(doc, 1):
             spans = [sp["text"] for b in page.get_text("dict")["blocks"] for ln in b.get("lines", [])
-                     for sp in ln["spans"] if sp["size"] >= 20]
+                     for sp in ln["spans"] if sp["size"] >= lim]
             heads.append((i, re.sub(r"\s+", "", "".join(spans))))
         for part in built:
             for sec in part["sections"]:
                 t = re.sub(r"\s+", "", sec["title"])
-                i = next((i for i, hd in heads if i > 3 and t in hd), None)
+                i = next((i for i, hd in heads if i > 2 and t in hd), None)
                 if i:
                     found[sec["key"]] = i
         for title in ends:                      # an `after:` page: its title's last place among the headings
@@ -824,6 +842,7 @@ def load_plan(sel_path: Path, problems: list[str]) -> dict:
         for bsec, sec in zip(bpart["sections"], secs):
             sec.setdefault("title", bsec["title"])
             sec["pieces"] = bsec["pieces"]
+        part["sections"] = [s for s in secs if not s.get("drop")]   # `drop: true`: left out of this edition
     return sel
 
 

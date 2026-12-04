@@ -192,3 +192,11 @@ scans; and, for readers outside the study, the English leads and guide notes rep
   and 11 say so in their leads.
 - The leads and guide notes are working notes in English, written for this study; they are not Abulafia's words.
 - The cover says DRAFT and the booklet is one: nothing in it has been seen by anyone but Ronnie.
+
+## The A5 edition (Ronnie, 2026-12-04)
+
+"Move it to A5, it's important that it prints big", at 52 pages "no matter what". `page: A5`, `zoom: 0.78` in the
+Hebrew plan: the A4 design scaled onto an A5 page, printed 1:1 on folded A4 sheets like פדה בשלום. To fit: the
+`before:` page and the opening page (epigraph, `about:`) left out ("rather get right down to business",
+"unnecessary"); ששים אותיות `drop: true` (the letter count over three works; אחד ומשולש, first proposed, Ronnie
+kept: "that's an awesome part"). Fourteen chapters, the back cover page 52.
