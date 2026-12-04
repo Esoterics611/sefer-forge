@@ -64,3 +64,12 @@ and printed inside; my words are only the source lines and the foot.
 Result: 52 pages, the back on one page; textbook register throughout; it speaks to the reader as the student
 (the lead, "בשתי ידיך", "אם יקבל ויחשק באמת"); "התחלתו" in the last line stays figurative (in the text: the
 beginning of what he received from his teacher).
+
+## 2026-12-04: the A5 edition
+
+Read again after the move to A5 (52 pages), the front page, the opening page and ששים אותיות left out:
+- The booklet now opens cover, contents, chapter א. Chapter א's points say who the book was written for and why, so
+  nothing the removed front page said is missing at the start; the contents lists ראשי תיבות ומושגים for the terms.
+- Part two runs ידי הכהן → שלשה יודי"ן → אחד ומשולש without a reference to the dropped chapter. One point said
+  "מוביל שוב אל שישים", "again" pointing at ששים אותיות: now "מוביל אל שישים, מספר אותיות הברכה".
+- The type prints at its size, nothing smaller than about 9pt: the text 13.3pt, notes 10.5pt, glosses 9.75pt.
