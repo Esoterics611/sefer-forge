@@ -91,6 +91,16 @@ three yuds over the Name (חיי הנפש); אבגית"ץ one by one up to one w
 ספר המלמד; the triangles of שומר מצוה; the diagrams of מצרף השכל; the teruah; and the six tables of
 72 in מפתח השמות, the first the 72 Names in order. How they are set: `sources/abulafia/README.md`.
 
+## The first booklet: כה תברכו (2026-12-03)
+Ronnie asked for a shorter booklet of about 50 pages from the pack: only the inspiring sections, on the power and meaning
+of the blessing, the bulk and the opening from שומר מצוה, then the kabbalistic passages with the drawings; a cover with
+בס"ד, נא לשמור על קדושת הגליון and DRAFT. Made: `selections/01-shomer-mitzvah.yaml`, printed by
+`scripts/build-reading-selection.py` (the pack's type and notes, cut to the sections a plan names) to
+`output/reading/008-abulafia-kohanim-01-shomer-mitzvah.pdf`, 48 pages, fifteen sections: nine of שומר מצוה, five of
+נר אלהים, מפתח הספירות, ספר המלמד, חיי הנפש, אור השכל, מפתח השמות, מצרף השכל, and its colophon. The reasoning, the
+cover's choices, every candidate not used (for the next booklets) and six suggested booklets:
+`selections/01-shomer-mitzvah-notes.md`.
+
 ## Open
 - A few context paragraphs (mostly short headings and verses) still have no note of their own;
   long ones are broken at sentence ends.
