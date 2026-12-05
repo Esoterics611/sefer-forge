@@ -200,3 +200,11 @@ Hebrew plan: the A4 design scaled onto an A5 page, printed 1:1 on folded A4 shee
 `before:` page and the opening page (epigraph, `about:`) left out ("rather get right down to business",
 "unnecessary"); ששים אותיות `drop: true` (the letter count over three works; אחד ומשולש, first proposed, Ronnie
 kept: "that's an awesome part"). Fourteen chapters, the back cover page 52.
+
+## The print file (Ronnie, 2026-12-05)
+
+The PDF built in the cloud is the one sent to the printer ("I don't want to rebuild the PDF at home ... need your
+pdf to be the version that will be emailed to the printer"). The booklet's stylesheet (templates/reading-pack.css)
+names Frank Ruhl Libre (from templates/fonts/) and David Libre, so the cloud build uses the design's own fonts, all
+embedded; proof-pdf's "outside the house fonts" is the house fonts' file names (David-Libre, Frank-Ruhl-Libre at home),
+not another typeface. A5, 52 pages, black only, margins 16/15/17/15mm as פדה בשלום.
