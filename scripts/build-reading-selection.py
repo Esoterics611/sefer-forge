@@ -591,12 +591,17 @@ def a5_style(sel: dict) -> str:
     The whole A4 design is scaled by `zoom:` (default 0.765: the 17pt body prints at 13pt); the margins
     and the page number are A5's own."""
     z = float(sel.get("zoom", 0.765))
-    return ('<style>@page { size: A5; margin: 15mm 14mm 16mm 14mm; '
-            '@bottom-center { font-size: 10.5pt; } } '
-            f'html {{ zoom: {z}; }} '
+    # The zoom is on <body>, so that the @page margins and the page number stay as given: פדה בשלום's own
+    # (templates/biur-booklet.css: 16mm 15mm 17mm 15mm, the number 10.5pt). Zooming <html> scaled the
+    # margins too. Chrome sets the text column 2.8mm left of centre on this page (measured from the ink,
+    # 2026-12-05), so the sides are given 2.8mm apart to print the column at 15mm and 15mm.
+    t, sd, bt = 16, 15, 17
+    return ('<style>@page { size: A5; '
+            f'margin: {t}mm {sd - 2.8}mm {bt}mm {sd + 2.8}mm; @bottom-center {{ font-size: 10.5pt; }} }} '
+            f'body {{ zoom: {z}; }} '
             # the cover and the back fill one page: A5's height in the zoomed units, less a hair
-            f'.selcover {{ height: {(210 - 31) / z - 2:.0f}mm; }} .opening {{ padding-top: 10mm; }} '
-            f'.back {{ zoom: 0.93; height: {((210 - 31) / z - 2) / 0.93:.0f}mm; }}</style>')
+            f'.selcover {{ height: {(210 - t - bt) / z - 2:.0f}mm; }} .opening {{ padding-top: 10mm; }} '
+            f'.back {{ zoom: 0.93; height: {((210 - t - bt) / z - 2) / 0.93:.0f}mm; }}</style>')
 
 
 def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
