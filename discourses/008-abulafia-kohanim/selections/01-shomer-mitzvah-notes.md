@@ -267,5 +267,11 @@ rebuild"):
   made it "וכן רבים". Restored.
 
 Also confirmed on the scan: the chart of the three Names (page 40, leaf n250), Gross's own segol in "הנהגֶה"
-(leaf n138), and the closing blessing of חיי הנפש (page 49, leaf n296). The check goes on for the paragraphs the
-first pass did not reach.
+(leaf n138), and the closing blessing of חיי הנפש (page 49, leaf n296).
+
+The whole booklet, finished the same day: all 148 paragraphs of Abulafia's text it prints (the cover and back-cover
+quotations among them), each found on its page by archive.org's search inside the book, 48 leaves in all; 5,657
+printed words aligned with the second reading, 97.7% the same, and every place they differ looked at on the page.
+Apart from the three above, every difference was the second reading's (the small verse references, running heads,
+the finger letters "א'ד'ד'א'", "א'ב'ב' ב'ב'א'"). The drawings (pages 1, 31, 33, 46) are cut from these pages
+themselves. Nothing else to correct.
