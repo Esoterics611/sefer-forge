@@ -51,6 +51,11 @@ cover:
 
 points_label: "עיקרי הדברים"
 
+# The elements under כה (chapter יג, מצרף השכל) alone on its page, larger (Ronnie, 2026-12-06: "page 46 now
+# stands with the holy names by itself ... let's fix it if we can to make it flow the best. although i like
+# having the holy names stand out on their own page").
+plates: [matzref-hasechel-elements]
+
 where:
   shomer-mitzvah: [[L4391, "ההקדמה"], [L4618, "השער הראשון"], [L5208, "השער השני"], [L5689, "השער השלישי"]]
 
@@ -812,8 +817,8 @@ parts:
           - at: "ובבא ג' הויות יחד"
           - at: "⟦טבלה: | י | י / הויה"
             note: >-
-              בטבלה: בשורה התחתונה שלוש פעמים יהו״ה; מעל השני ומעל השלישי שלוש היודי״ן, אחת מעל שתיים;
-              ומעל הראשון המילה ״הויה״.
+              הטבלה מציירת את ״ג׳ הויות״: השם שלוש פעמים, ״כמו שהם בעצמם בלא צרוף״; מעל הראשון ״הויה״,
+              אותיות השם בסדר אחר, ומעל השניים שאחריו כינויו בשלוש יודי״ן. מהי כל הויה, אומר הקטע שאחריה.
           - at: "אבל עניינם הוא יהו\"ה בעולם המלאכים"
           - at: "ומפני שאינו נופל תחת הזמן"
         glosses:

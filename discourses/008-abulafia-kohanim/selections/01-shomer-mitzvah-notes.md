@@ -232,3 +232,19 @@ Aleppo, יְהוָה in Leningrad; the Aleppo pointing printed. Keter YG (Culmus
 The stylesheet's Frank Ruhl Libre @font-face points outside the repo (url relative to templates/), so the booklet's
 Frank Ruhl Libre is the one installed on the machine (scripts/setup-cloud.sh); Keter YG's url is relative to the
 stylesheet and loads from templates/fonts.
+
+## Page 40's chart and page 46's plate (Ronnie, 2026-12-06)
+
+"this highlighted section doesn't say anything [the note before the chart of the three Names in chapter יב] - just
+describing what you see - can you fix it to actually explain it based on the Abulafia text? if not leave it alone":
+the note now prepares the chart from the text around it: the line before it calls the three Names "ג' הויות" read
+"כמו שהם בעצמם בלא צרוף"; "הויה" over the first is the Name's letters in another order; the three yuds over the
+others are its כינוי (the chapter's own note on "ואמנם היות זה השם מכונה"); what each הויה is, the passage after it
+says (the angels, the spheres, the lower world). Why the first carries הויה and the others the yuds the text does
+not say, and the note does not guess.
+
+"page 46 now stands with the holy names by itself ... let's fix it if we can to make it flow the best. although i
+like having the holy names stand out on their own page": `plates: [matzref-hasechel-elements]`, the drawing of the
+elements under כה set alone, as wide as the text, in the middle of page 46, without the chapter's closing rule
+under it (it had sat at the top of the page with half the page empty below). Page 45 ends chapter יג a quarter of
+a page short, before the plate. 52 pages.

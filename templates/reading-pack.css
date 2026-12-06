@@ -118,6 +118,11 @@ table.chart.wide td { padding: 0.6mm 1.3mm; }
 .chart.rows.wide .cr { justify-content: space-around; }
 figure.chart { margin: 2mm auto 5mm; text-align: center; break-inside: avoid; }
 figure.chart img { max-width: 100%; max-height: 95mm; }
+/* `plates:` a drawing alone on its page, as wide as the text, in the middle of the page (A5 zoomed: the page
+   is about 237mm high in these units); the section's closing rule after it is left out. */
+figure.chart.plate { break-before: page; height: 228mm; margin: 0; display: flex; align-items: center; justify-content: center; }
+figure.chart.plate img { width: 100%; max-height: 200mm; object-fit: contain; }
+figure.chart.plate + .end { display: none; }
 svg.sym { display: inline-block; vertical-align: -0.05em; height: 0.75em; }
 svg.sym.wave { height: 0.55em; width: 2.2em; vertical-align: 0.05em; }
 span.rg { position: relative; }

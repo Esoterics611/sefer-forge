@@ -47,7 +47,8 @@ with its `qrcap`. `close:` prints under the last section, on its page, its parts
 (checked; `breaks:`, `bold: quoted`) and `verses:` a verse set as a picture, a line to each with its vowels
 and cantillation, its words and letters counted by the script, their sum `equals:` a word (its gematria
 checked) and a `note:` quotation under it. `end:` takes the same parts and prints them under the end
-pages, on the last of them. `bw: true`
+pages, on the last of them. `plates:` names drawings each set alone, larger, in the middle of its own page.
+`bw: true`
 sets the black-and-white look (body class `bw` in the stylesheet). `--plan` lists every passage of a
 section with its first words, its Hebrew note and where the English guide had one.
 
@@ -887,7 +888,13 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
         h += bh
         md += bmd
     h.append("</body></html>")
-    return "\n".join(h), "\n".join(md) + "\n"
+    page = "\n".join(h)
+    for name in sel.get("plates") or []:     # a drawing set alone, centred, on its own page
+        tag = f'<figure class="chart"><img src="../../../sources/abulafia/gross/figures/{name}.png"'
+        if page.count(tag) != 1:
+            problems.append(f"plates: {name} found {page.count(tag)} times")
+        page = page.replace(tag, tag.replace('class="chart"', 'class="chart plate"'))
+    return page, "\n".join(md) + "\n"
 
 
 def page_of_sections(pdf: Path, built: list, he: bool = False, ends: tuple = ()) -> dict[str, int]:
