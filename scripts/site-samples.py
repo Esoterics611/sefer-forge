@@ -29,6 +29,11 @@ The samples (2026-11-17):
 - yichud-01: שער היחוד, chapter 1 with its ביאור (007), every page and the PDF:
   python scripts/build-biur.py discourses/007-shaar-hayichud-perushim/biur-perek-01 --pdf
   python scripts/proof-pdf.py output/biur/007-shaar-hayichud-perek-01.pdf --profile biur-woven
+- ko-tevarchu: the booklet כה תברכו (008), 15 chosen pages and the PDF (Ronnie, 2026-12-06),
+  featured at the top of both home pages:
+  python scripts/build-reading-selection.py discourses/008-abulafia-kohanim/selections/01-shomer-mitzvah-he.yaml
+  python scripts/proof-pdf.py output/reading/008-abulafia-kohanim-01-shomer-mitzvah-he.pdf
+  Its pages are fixed while the booklet stays 52 pages; if it moves, check them against its contents.
 
 Build and proof the PDFs first (CLAUDE.md: no PDF goes out unproofed):
 
@@ -84,6 +89,11 @@ SAMPLES = {
               [1, 2, 4, 5, 8, 15, 19, 35, 57, 67, 68, 72], 1240, "padah-beshalom.pdf"),
     "yichud-01": (ROOT / "output/biur/007-shaar-hayichud-perek-01.pdf", "shaar-hayichud", "perek-01",
                   None, 1240, "shaar-hayichud-perek-01.pdf"),
+    # Published at Ronnie's word, 2026-12-06 ("put it on the website, prominently"): the booklet
+    # כה תברכו (008), chosen pages and the whole PDF, featured at the top of the home pages.
+    "ko-tevarchu": (ROOT / "output/reading/008-abulafia-kohanim-01-shomer-mitzvah-he.pdf", "ko-tevarchu",
+                    "booklet", [1, 2, 3, 6, 22, 23, 26, 36, 40, 41, 43, 46, 49, 51, 52], 1240,
+                    "ko-tevarchu.pdf"),
 }
 
 
