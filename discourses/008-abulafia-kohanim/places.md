@@ -36,7 +36,7 @@ generated_by: scripts/build-places.py (do not edit; edit places.yaml and rerun)
 | [17](#17) | מפתח השמות | Gross L37955-37987 (מפתח השמות · ואלה השמות) | The unique Name of four letters is the שם המפורש, written three times in ברכת כהנים, of which "ושמו את שמי"; the cause of the general blessing, through the kohanim; three times four = the 12-letter Name, three names called one (the 4-, 12- and 42-letter Names of the Talmud). |
 | [18](#18) | מפתח השמות | Gross L38649-38656 (מפתח השמות · ואלה השמות) | "וכן בברכת כהנים בשלשת השמות שזה השם הוא שם בן שתים עשרה אותיות", hinted in אני והו. |
 | [19](#19) | מפתח השמות | Gross L39376-39390 (מפתח השמות · ואלה השמות) | The letters count 216 (ריו), "שמהם סוד התחלת ברכת כהנים". |
-| [20](#20) | מפתח השמות | Gross L41290-41299 | Closing parashat Shemot: the Name of 72 words from three verses holds the whole secret of ברכת כהנים, which is also threefold: 60 letters, 15 words, "והכל כהן"; כה כה כה תברכו. |
+| [20](#20) | מפתח השמות | Gross L41290-41299 | Closing parashat Bo: the Name of 72 words from three verses holds the whole secret of ברכת כהנים, which is also threefold: 60 letters, 15 words, "והכל כהן"; כה כה כה תברכו. |
 | [21](#21) | מפתח הספירות | Gross L43467-43586 (מפתח הספירות · במדבר סיני) | Parashat Naso, at length: after סוטה (the kohen tests her by the שם המפורש) and נזיר the Torah set ברכת כהנים "בשם המיוחד"; one cannot bless without knowing the Name, nor know it without the ways of ספר יצירה; the blessing's letters and words (נביא יה), the 12-letter Name, its sum; "ושמו את שמי" is the explaining of the שם המפורש; blessing and curse are seals of the Name; the twelve princes' offerings after the blessing. |
 | [22](#22) | מפתח התוכחות | Gross L47351-47373 (מפתח התוכחות · ראה אנכי) | "מדת רחמים כוללת ברכת הכהנים שהיא ברכת עין". |
 | [23](#23) | שבע נתיבות התורה | `sheva-netivot-hatorah 1.153` (אגרת שבע נתיבות התורה) · Gross L54367-54385 | Peace: ברכת כהנים ends "וישם לך שלום", for שלום is the name of God. |
@@ -428,7 +428,7 @@ The whole text: `sources/md/hamelamed/hamelamed.md`.
 
 ### 20. מפתח השמות — Gross L41290-41299
 
-*Closing parashat Shemot: the Name of 72 words from three verses holds the whole secret of ברכת כהנים, which is also threefold: 60 letters, 15 words, "והכל כהן"; כה כה כה תברכו.*
+*Closing parashat Bo: the Name of 72 words from three verses holds the whole secret of ברכת כהנים, which is also threefold: 60 letters, 15 words, "והכל כהן"; כה כה כה תברכו.*
 
 > **[L41290-41299]** הנה כבר השלמנו מה שעלה בדעתנו להזכירו בזאת הפרשה ואע"פ שרחקנו בה מן הדרך של הפרשה הראשונה מפני סבות רבות, מספיק מה שאמרנו בה לפי כוונתי. ואמנם נחתום אותה במה שהוא עיקרה והוא בצירופי השם הנכבד בן ע"ב תיבות ובן ג' פסוקים שהוא כולל סוד כל **ברכת כהנים** שגם היא משולשת ומספר אותיותיה ס' ותיבותיה י"ה והכל כה"ן. והיא כ"ה כ"ה **כ"ה תברכו** את בני ישראל **אמור להם**, והנה ע"ה ועם ג' פסוקים שבה הנה ע"ח. וזאת היא אמתת שלש אמות שהן שלש הויות וסודם שלש מאות הרי ח"ש מ"ל פת"א מאמ"ת דברי אלה.
 

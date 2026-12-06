@@ -43,9 +43,12 @@ marked [...], each piece checked in order; `breaks:` the words that open a new l
 `title`, `items` and a `close`, each a quotation found at the list's `work` and `at`, and a `source`), `headline` and `subheading` (each a quotation {work, at, text}, checked, or plain words)
 with a `source:` line, `blocks` (a `quote:` checked like the cover's, or a `p:` whose every ״...״ is found in
 a paragraph its `from:` names), `brand`, `tagline` and a `qr:` code from templates/ (scripts/make-qr.py)
-with its `qrcap`. `close:` prints under the last section, on its page: `verses:` a verse set as a picture,
-a line to each (`lines:`, `source:`), its words and letters counted by the script; then a `quote:` (checked)
-with its `source`. `bw: true`
+with its `qrcap`. `close:` prints under the last section, on its page, its parts in the plan's order: a `quote:`
+(checked; `breaks:`, `bold: quoted`) and `verses:` a verse set as a picture, a line to each with its vowels
+and cantillation, its words and letters counted by the script, their sum `equals:` a word (its gematria
+checked) and a `note:` quotation under it. `end:` takes the same parts and prints them under the end
+pages, on the last of them. `plates:` names drawings each set alone, larger, in the middle of its own page.
+`bw: true`
 sets the black-and-white look (body class `bw` in the stylesheet). `--plan` lists every passage of a
 section with its first words, its Hebrew note and where the English guide had one.
 
@@ -588,47 +591,81 @@ def back_html(sel: dict, problems: list[str]) -> tuple[list[str], list[str]]:
 
 
 HEB_LETTER = re.compile(r"[א-ת]")
+GEMATRIA = dict(zip("אבגדהוזחטיכלמנסעפצקרשתךםןףץ",
+                    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300, 400,
+                     20, 40, 50, 80, 90]))
 
 
-def close_html(sel: dict, problems: list[str]) -> tuple[list[str], list[str]]:
-    """`close:` the booklet's last words, under the last section on its own page, before the end pages:
-    `verses:` a verse set as a picture, a line to a verse (`lines:`, with its `source:`), under each line its
-    words and letters as the script counts them (the vowel points are not letters; a maqaf parts two words)
-    and their sum after the last; then a `quote:` checked like the cover's, with its `source`."""
-    cl = sel.get("close") or {}
-    h, md = ['<section class="close">'], []
-    vs = cl.get("verses")
-    if vs:
-        h.append('<div class="cv">')
-        tw = tl = 0
-        for line in vs.get("lines") or []:
-            line = clean(line)
-            w = len([x for x in re.split(r"[\s־]+", line) if HEB_LETTER.search(x)])
-            n = len(HEB_LETTER.findall(line))
-            tw, tl = tw + w, tl + n
-            h += [f'<p class="cvl">{html.escape(line)}</p>', f'<p class="cvn">{w} תיבות · {n} אותיות</p>']
-            md += [f"**{line}**", "", f"{w} תיבות · {n} אותיות", ""]
-        if vs.get("count", True) and len(vs.get("lines") or []) > 1:
-            h.append(f'<p class="cvt">{tw} תיבות · {tl} אותיות</p>')
-            md += [f"{tw} תיבות · {tl} אותיות", ""]
-        if vs.get("source"):
-            h.append(f'<p class="cvs">{html.escape(vs["source"])}</p>')
-            md += [f"({vs['source']})", ""]
-        h.append("</div>")
-    if cl.get("quote"):
-        q = cl["quote"]
-        text = quoted(q, "close quote", problems)
+def gershayim(t: str) -> str:
+    """A number or abbreviation in letters displayed with ׳ and ״ (ס' → ס׳, כה"ן → כה״ן), not quote marks."""
+    t = re.sub(r'(?<=[א-ת])"(?=[א-ת])', "״", t)
+    return re.sub(r"(?<=[א-ת])'(?![א-ת])", "׳", t)
+
+
+def close_html(cl: dict, problems: list[str], cls: str = "close") -> tuple[list[str], list[str]]:
+    """`close:` the booklet's last words, under the last section on its own page, before the end pages,
+    its parts in the order the plan gives them. `quote:` a passage of the text, checked like the cover's,
+    `breaks:` the words that open a new line, `bold: quoted` its ״...״ verses in bold, with its `source`.
+    `verses:` a verse set as a picture, a line to a verse (`lines:`, as the Masoretic text prints them, vowels
+    and cantillation), under each line its words and letters as the script counts them (the points and marks
+    are not letters, a maqaf parts two words, a paseq is no word) and their sum after the last; `equals:` a
+    word whose gematria the script checks against words + letters, printed at the end of the sum; `note:` a
+    quotation under it (checked, with its `source`); `source:` the verses' place. `end:` takes the same parts
+    and prints them after the end pages, on the last of them (class `cls`)."""
+    h, md = [f'<section class="{cls}">'], []
+
+    def quote_html(q: dict, cls: str, what: str) -> None:
+        nonlocal md
+        text = quoted(q, what, problems)
         lines = [text]                       # `breaks:` the words that open a new line, each found once
         for b in q.get("breaks") or []:
             last = lines[-1]
             if last.count(" " + b) != 1:
-                problems.append(f"close quote: break before «{b}» found {last.count(' ' + b)} times")
+                problems.append(f"{what}: break before «{b}» found {last.count(' ' + b)} times")
                 continue
             i = last.index(" " + b)
             lines[-1:] = [last[:i], last[i + 1:]]
-        h.append('<blockquote class="cq">' + "".join(f'<p>{html.escape(x)}</p>' for x in lines)
+
+        def show(x: str) -> str:
+            x = html.escape(gershayim(x))
+            if q.get("bold") == "quoted":    # the verses the passage quotes, in bold
+                x = re.sub(r"&quot;([^&]+?)&quot;", r'<b>"\1"</b>', x)
+            return x
+        h.append(f'<blockquote class="{cls}">' + "".join(f"<p>{show(x)}</p>" for x in lines)
                  + f'<p class="cqs">{html.escape(q.get("source", ""))}</p></blockquote>')
-        md += [f"> {x}" for x in lines] + [">", f"> — {q.get('source', '')}", ""]
+        md += [f"> {gershayim(x)}" for x in lines] + [">", f"> — {q.get('source', '')}", ""]
+
+    for key, item in cl.items():
+        if key == "quote":
+            quote_html(item, "cq", "close quote")
+        elif key == "verses":
+            h.append('<div class="cv">')
+            tw = tl = 0
+            for line in item.get("lines") or []:
+                line = clean(line)
+                w = len([x for x in re.split(r"[\s־]+", line) if HEB_LETTER.search(x)])
+                n = len(HEB_LETTER.findall(line))
+                tw, tl = tw + w, tl + n
+                h += [f'<p class="cvl">{html.escape(line)}</p>', f'<p class="cvn">{w} תיבות · {n} אותיות</p>']
+                md += [f"**{line}**", "", f"{w} תיבות · {n} אותיות", ""]
+            if item.get("count", True) and len(item.get("lines") or []) > 1:
+                total = f"{tw} תיבות + {tl} אותיות" if item.get("equals") else f"{tw} תיבות · {tl} אותיות"
+                if item.get("equals"):
+                    word = item["equals"]
+                    val = sum(GEMATRIA.get(c, 0) for c in word)
+                    if val != tw + tl:
+                        problems.append(f"close verses: {word} is {val}, not {tw} + {tl} = {tw + tl}")
+                    total += f" = {tw + tl} = {word}"
+                h.append(f'<p class="cvt">{html.escape(total)}</p>')
+                md += [total, ""]
+            if item.get("note"):
+                quote_html(item["note"], "cvq", "close verses note")
+            if item.get("source"):
+                h.append(f'<p class="cvs">{html.escape(item["source"])}</p>')
+                md += [f"({item['source']})", ""]
+            h.append("</div>")
+        else:
+            problems.append(f"close: unknown part {key}")
     h.append("</section>")
     return h, md
 
@@ -838,16 +875,26 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
             h += ['<div class="end"></div>', "</section>"]
         h.append("</section>")
     if sel.get("close"):                     # under the last section, on its page
-        ch, cmd = close_html(sel, problems)
+        ch, cmd = close_html(sel["close"], problems)
         h += ch
         md += cmd
     extra_pages(sel.get("after") or [], "before after")
+    if sel.get("end"):                       # under the end pages, on the last of them
+        ch, cmd = close_html(sel["end"], problems, "close tail")
+        h += ch
+        md += cmd
     if sel.get("back"):
         bh, bmd = back_html(sel, problems)
         h += bh
         md += bmd
     h.append("</body></html>")
-    return "\n".join(h), "\n".join(md) + "\n"
+    page = "\n".join(h)
+    for name in sel.get("plates") or []:     # a drawing set alone, centred, on its own page
+        tag = f'<figure class="chart"><img src="../../../sources/abulafia/gross/figures/{name}.png"'
+        if page.count(tag) != 1:
+            problems.append(f"plates: {name} found {page.count(tag)} times")
+        page = page.replace(tag, tag.replace('class="chart"', 'class="chart plate"'))
+    return page, "\n".join(md) + "\n"
 
 
 def page_of_sections(pdf: Path, built: list, he: bool = False, ends: tuple = ()) -> dict[str, int]:
