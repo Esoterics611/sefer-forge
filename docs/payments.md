@@ -7,7 +7,9 @@ no accounts for Israeli residents.
 The site is ready: `dedications/dedications.yaml` has a `pay:` block with an empty slot for each link.
 While both are empty the dedications page looks as it did, every button an email. Once a link is in:
 
-- a **"Give any amount"** band opens the dedications page, with a button for each service;
+- a **"Print booklets to give out"** band opens the dedications page: the suggested amounts
+  (`suggest:` and `suggest_line:`, from ₪10 a booklet, always "or any amount you want"), each a PayPal
+  link with its amount, and a button for each service;
 - every item **with a price** shows "Pay with PayBox" and "Pay with PayPal" (the PayPal.me link carries
   the item's amount), and under them "Send us the wording" (an email with the item named in the subject);
 - an item **"by arrangement"** (price `null`) keeps its "Write to us" button.

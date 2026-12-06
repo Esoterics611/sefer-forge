@@ -10,7 +10,10 @@ its price (or "by arrangement") and its buttons: PayBox (from Israel) and PayPal
 then an email with the dedication's wording; an item by arrangement, or any
 item while no link is set, an email to the project's address. With a link set,
 a "give any amount" band opens the page. A dedication already taken shows
-instead of the buttons. Publish with scripts/deploy-site.sh. The money never
+instead of the buttons. The same buttons go into a band near the top of the
+home pages (site/index.html, site/he/index.html, between the give-band
+markers), so a reader who comes from a booklet sees them first. Publish with
+scripts/deploy-site.sh. The money never
 passes through Chayolei, which takes none.
 """
 from __future__ import annotations
@@ -28,17 +31,22 @@ DATA = ROOT / "dedications" / "dedications.yaml"
 T = {
     "he": {
         "dir": "rtl", "locale": "he_IL",
-        "title": "להקדיש חלק · ספר פורג'",
+        "title": "לתמוך בעבודה · ספר פורג'",
         "desc": "כל חלק מעבודת ספר פורג' אפשר להקדיש לכבוד אדם יקר, לזכותו או לעילוי נשמת: חוברת, פרק, תרגום, סדרת שיעורים, כרך או שנה.",
-        "h1": "להקדיש חלק מן העבודה",
-        "lead": "כל חלק אפשר להקדיש לכבוד אדם יקר, לזכותו או לעילוי נשמת. ההקדשה מודפסת בחלק שהקדשתם, ומופיעה כאן.",
+        "h1": "לתמוך בעבודה",
+        "lead": "אפשר לתרום בכל סכום, או להקדיש חלק מן העבודה לכבוד אדם יקר, לזכותו או לעילוי נשמת. ההקדשה מודפסת בחלק שהקדשתם, ומופיעה כאן.",
+        "ded_h": "להקדיש חלק",
         "steps": ["בוחרים חלק.", "כותבים את נוסח ההקדשה: לכבוד, לזכות או לעילוי נשמת.", "ההקדשה מודפסת עם החלק, ומופיעה בדף הזה."],
         "steps_pay": ["בוחרים חלק.", "משלמים ב‑PayBox (מישראל) או ב‑PayPal (מכל מקום).", "שולחים לנו את נוסח ההקדשה: לכבוד, לזכות או לעילוי נשמת.", "ההקדשה מודפסת עם החלק, ומופיעה בדף הזה."],
         "paybox": "תשלום ב‑PayBox",
         "paypal": "תשלום ב‑PayPal",
         "wording": "שלחו לנו את נוסח ההקדשה",
-        "any_h": "תרומה בכל סכום",
-        "any_p": "לא לחלק מסוים אלא לעבודה כולה: לכתיבה, לדפוס ולתרגום.",
+        "any_h": "להדפיס חוברות לחלוקה",
+        "any_p": "החוברות נמסרות ללומדים, לשיעורים ולבתי הכנסת. ואפשר לתת כל סכום לעבודה כולה: לכתיבה, לדפוס ולתרגום.",
+        "band_h": "לתמוך בעבודה",
+        "band_p": "עוד חוברות בדפוס, ביאור התפילה עד סופו, והתרגומים. אפשר להקדיש חלק לכבוד אדם יקר, לזכותו או לעילוי נשמת.",
+        "band_ded": "להקדיש חלק",
+        "sugg_label": "סכומים מוצעים",
         "kinds": {"edition": "מהדורה", "part": "חלק", "translation": "תרגום", "series": "שיעורים", "volume": "כרך", "year": "שנה"},
         "arrange": "המחיר בתיאום",
         "write": "כתבו לנו",
@@ -60,17 +68,22 @@ T = {
     },
     "en": {
         "dir": "ltr", "locale": "en_US",
-        "title": "Dedicate a part · Sefer Forge",
+        "title": "Support the work · Sefer Forge",
         "desc": "Any part of Sefer Forge's work can be dedicated in honour of someone dear, for their merit or in memory: a booklet, a chapter, a translation, a lesson series, a volume or a year.",
-        "h1": "Dedicate a part of the work",
-        "lead": "Any part can be dedicated in honour of someone dear, for their merit, or in memory. The dedication prints in the part you dedicated, and shows here.",
+        "h1": "Support the work",
+        "lead": "Give any amount, or dedicate a part of the work in honour of someone dear, for their merit, or in memory. The dedication prints in the part you dedicated, and shows here.",
+        "ded_h": "Dedicate a part",
         "steps": ["Choose a part.", "Write the dedication: in honour of, for the merit of, or in memory of.", "The dedication prints with the part, and shows on this page."],
         "steps_pay": ["Choose a part.", "Pay with PayBox (from Israel) or PayPal (from anywhere).", "Send us the dedication: in honour of, for the merit of, or in memory of.", "The dedication prints with the part, and shows on this page."],
         "paybox": "Pay with PayBox",
         "paypal": "Pay with PayPal",
         "wording": "Send us the wording",
-        "any_h": "Give any amount",
-        "any_p": "Not for one part but for the work as a whole: the writing, the print and the translations.",
+        "any_h": "Print booklets to give out",
+        "any_p": "The booklets go to learners, classes and synagogues. Or give any amount to the work as a whole: the writing, the print and the translations.",
+        "band_h": "Support the work",
+        "band_p": "More booklets in print, the morning prayer explained to its end, and the translations. Dedicate a part in honour of someone dear, for their merit or in memory.",
+        "band_ded": "Dedicate a part",
+        "sugg_label": "Suggested amounts",
         "kinds": {"edition": "Edition", "part": "Part", "translation": "Translation", "series": "Lessons", "volume": "Volume", "year": "Year"},
         "arrange": "Price by arrangement",
         "write": "Write to us",
@@ -114,6 +127,15 @@ def amount(p, cur: str, lang: str) -> tuple[int, str]:
 def price(p, cur: str, lang: str) -> str:
     n, c = amount(p, cur, lang)
     return f"{SYMBOL.get(c, c + ' ')}{n:,}"
+
+
+def suggestions(data: dict, lang: str) -> list[tuple[str, str, dict]]:
+    """The suggested amounts for one page: (shown amount, label, the price mapping)."""
+    out = []
+    for sg in data.get("suggest") or []:
+        amt = {c: n for c, n in sg.items() if c in SYMBOL}
+        out.append((price(amt, data.get("currency", "USD"), lang), sg.get(lang) or "", amt))
+    return out
 
 
 def paypal_link(base: str, p, cur: str, lang: str) -> str:
@@ -172,16 +194,37 @@ def page(data: dict, lang: str) -> str:
     w(f'    <a class="lang-toggle" href="{lh}" lang="{ll}" hreflang="{ll}">{lt}</a>\n')
     w(f'    <a class="nav-give" href="dedicate.html" aria-current="page">{e(t["give"])}</a>\n  </nav>\n</header>\n\n<main>\n')
     w(f'  <h1 class="tagline">{e(t["h1"])}</h1>\n  <p class="lead">{e(t["lead"])}</p>\n')
-    if pay_on:
-        w(f'  <div class="cta-band ded-any" id="any">\n    <h3>{e(t["any_h"])}</h3>\n    <p>{e(t["any_p"])}</p>\n    <div class="ded-buy">\n')
+    sugg = suggestions(data, lang)
+    if pay_on or sugg:
+        line = (data.get("suggest_line") or {}).get(lang)
+        w(f'  <div class="cta-band ded-any" id="any">\n    <h3>{e(t["any_h"])}</h3>\n')
+        if line:
+            w(f'    <p class="sugg-lead">{e(line)}</p>\n')
+        if sugg:
+            w(f'    <ul class="sugg" aria-label="{e(t["sugg_label"])}">\n')
+            for shown, label, amt in sugg:
+                inner = f'<b>{e(shown)}</b><span>{e(label)}</span>'
+                if paypal and "paypal.me" in urlparse(paypal).netloc:
+                    w(f'      <li><a href="{e(paypal_link(paypal, amt, cur, lang))}">{inner}</a></li>\n')
+                else:
+                    w(f'      <li>{inner}</li>\n')
+            w('    </ul>\n')
+        w(f'    <p>{e(t["any_p"])}</p>\n')
+        w('    <div class="ded-buy">\n')
         if paybox:
             w(f'      <a class="btn primary" href="{e(paybox)}">{e(t["paybox"])}</a>\n')
         if paypal:
             w(f'      <a class="btn primary" href="{e(paypal)}">{e(t["paypal"])}</a>\n')
-        w("    </div>\n  </div>\n")
+        if not pay_on:
+            subj = t["subject"].format(d=t["name"], i=t["any_h"])
+            w(f'      <a class="btn primary" href="{e(mailto(contact, subj))}">{e(t["write"])}</a>\n')
+        w(f'    </div>\n    <p class="small ded-how">{e(t["pay_on"] if pay_on else t["pay_mail"])}</p>\n  </div>\n')
+    w(f'  <h2 class="ded-h">{e(t["ded_h"])}</h2>\n')
     steps = t["steps_pay"] if pay_on else t["steps"]
     w('  <ol class="ded-steps">\n' + "".join(f"    <li>{e(s)}</li>\n" for s in steps) + "  </ol>\n")
-    w('  <nav class="ded-jump" aria-label="' + e(t["h1"]) + '">\n')
+    if not pay_on and not sugg:
+        w(f'  <p class="small ded-how">{e(t["pay_mail"])}</p>\n')
+    w('  <nav class="ded-jump" aria-label="' + e(t["ded_h"]) + '">\n')
     for d in data["discourses"]:
         w(f'    <a href="#{e(d["id"])}">{e(d[lang]["title"])}</a>\n')
     w("  </nav>\n")
@@ -218,7 +261,6 @@ def page(data: dict, lang: str) -> str:
             w("      </article>\n")
         w("    </div>\n  </section>\n")
 
-    w(f'\n  <p class="small ded-pay">{e(t["pay_on"] if pay_on else t["pay_mail"])}</p>\n')
     w(f'  <div class="cta-band">\n    <h3>{e(t["other_h"])}</h3>\n    <p>{e(t["other_p"])}</p>\n'
       f'    <a class="btn primary" href="{e(mailto(contact, t["subject"].format(d=t["name"], i=t["other_h"])))}">{e(t["write"])}</a>\n  </div>\n</main>\n\n<footer>\n')
     for href, label in t["foot"]:
@@ -228,8 +270,52 @@ def page(data: dict, lang: str) -> str:
     return "".join(out)
 
 
+def band(data: dict, lang: str) -> str:
+    """The support band near the top of a home page: the pay buttons once their
+    links are set, and the way to the dedications page."""
+    t = T[lang]
+    pay = data.get("pay") or {}
+    paybox, paypal = (pay.get("paybox") or "").strip(), (pay.get("paypal") or "").strip()
+    out = [f'  <section class="give-band" id="support" aria-label="{e(t["band_h"])}">\n',
+           f'    <p class="gb-text"><b>{e(t["band_h"])}</b> {e(t["band_p"])}'
+           + (f'<span class="gb-sugg">{e(data["suggest_line"][lang])}</span>' if (data.get("suggest_line") or {}).get(lang) else "")
+           + '</p>\n',
+           '    <div class="gb-btns">\n']
+    if paybox:
+        out.append(f'      <a class="btn primary" href="{e(paybox)}">{e(t["paybox"])}</a>\n')
+    if paypal:
+        out.append(f'      <a class="btn primary" href="{e(paypal)}">{e(t["paypal"])}</a>\n')
+    if paybox or paypal:
+        out.append(f'      <a class="btn" href="dedicate.html">{e(t["band_ded"])}</a>\n')
+    else:
+        out.append(f'      <a class="btn primary" href="dedicate.html">{e(t["band_ded"])}</a>\n')
+        subj = t["subject"].format(d=t["name"], i=t["band_h"])
+        out.append(f'      <a class="btn" href="{e(mailto(data["contact"], subj))}">{e(t["write"])}</a>\n')
+    out.append("    </div>\n  </section>\n")
+    return "".join(out)
+
+
+START, END = "<!-- give-band:start", "<!-- give-band:end -->"
+
+
+def put_band(path: Path, html_band: str) -> None:
+    s = path.read_text(encoding="utf-8")
+    i, j = s.find(START), s.find(END)
+    if i < 0 or j < i:
+        raise SystemExit(f"{path}: the give-band markers are missing")
+    i = s.index("-->", i) + len("-->\n")
+    path.write_text(s[:i] + html_band + "  " + s[j:], encoding="utf-8")
+
+
 def check(data: dict) -> list[str]:
     errs, seen = [], set()
+    for lang in ("he", "en"):
+        if data.get("suggest") and not (data.get("suggest_line") or {}).get(lang):
+            errs.append(f"suggest_line: the {lang} line is missing")
+    for sg in data.get("suggest") or []:
+        amts = {c: n for c, n in sg.items() if c in SYMBOL}
+        if not amts or any(not isinstance(n, int) or n <= 0 for n in amts.values()) or not sg.get("he") or not sg.get("en"):
+            errs.append(f"suggest: each needs whole amounts ({'/'.join(SYMBOL)}) and he / en labels: {sg}")
     pay = data.get("pay") or {}
     for key, hosts in (("paybox", ("paybox",)), ("paypal", ("paypal.me", "paypal.com"))):
         url = (pay.get(key) or "").strip()
@@ -269,8 +355,10 @@ def main() -> int:
         return 1
     (ROOT / "site" / "he" / "dedicate.html").write_text(page(data, "he"), encoding="utf-8")
     (ROOT / "site" / "dedicate.html").write_text(page(data, "en"), encoding="utf-8")
+    put_band(ROOT / "site" / "he" / "index.html", band(data, "he"))
+    put_band(ROOT / "site" / "index.html", band(data, "en"))
     n = sum(len(d["items"]) for d in data["discourses"])
-    print(f"dedications: {n} items in {len(data['discourses'])} groups -> site/he/dedicate.html, site/dedicate.html")
+    print(f"dedications: {n} items in {len(data['discourses'])} groups -> site/he/dedicate.html, site/dedicate.html; the band on both home pages")
     return 0
 
 

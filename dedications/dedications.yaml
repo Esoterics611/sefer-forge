@@ -23,7 +23,8 @@
 #               item then shows it and takes no more.
 #   repeat      true: many can take it (a chapter of 54, a note of 5), never "taken"
 #
-# Prices are the owner's to set: none is invented here.
+# Prices are the owner's to set. The ones below are suggestions Claude made at Ronnie's word
+# (2026-12-06), from ₪10 a booklet: change any of them here.
 
 contact: esoterics611@gmail.com
 currency: USD
@@ -31,6 +32,20 @@ currency: USD
 pay:
   paybox: ''
   paypal: ''
+
+# Suggested support (Ronnie, 2026-12-06: "10 NIS per pamphlet ... 10 per print - so if you sponsor
+# 10 booklets to give out that's 100 NIS ... always or whatever you want to give").
+# Shown on the dedications page and the home pages, always with "or any amount you want".
+# ILS on the Hebrew pages, USD on the English; with a PayPal.me link each one pays its amount.
+suggest_line:
+  he: 'כל ₪10 מדפיסים חוברת אחת לחלוקה: 10 חוברות הן ₪100. או כל סכום שתרצו.'
+  en: 'Every $3 prints one booklet to give out: ten booklets are $30. Or any amount you want.'
+suggest:
+  - { ILS: 10, USD: 3, he: 'חוברת אחת לחלוקה', en: 'One booklet to give out' }
+  - { ILS: 100, USD: 30, he: '10 חוברות לחלוקה', en: 'Ten booklets to give out' }
+  - { ILS: 180, USD: 50, he: 'ח"י חוברות, לבית הכנסת', en: 'Eighteen booklets, for a shul' }
+  - { ILS: 360, USD: 100, he: 'ל"ו חוברות, לכיתה שלמה', en: 'Thirty-six booklets, for a whole class' }
+  - { ILS: 1000, USD: 280, he: '100 חוברות לחלוקה', en: 'A hundred booklets to give out' }
 
 discourses:
   - id: padah-beshalom
@@ -41,13 +56,13 @@ discourses:
         kind: edition
         he: { title: 'הדפסת החוברת', about: 'מהדורת הדפוס של החוברת, מקופלת ומהודקת, ללומדים, לשיעורים ולבתי הכנסת. ההקדשה מודפסת בראשה.' }
         en: { title: 'Printing the booklet', about: 'The printed edition of the booklet, folded and stapled, for learners, classes and synagogues. The dedication prints at its opening.' }
-        price: null
+        price: {ILS: 1800, USD: 500}
         dedicated: ''
       - id: padah-translation
         kind: translation
         he: { title: 'תרגום החוברת לאנגלית', about: 'החוברת כולה, המאמר והביאור, באנגלית, מודפסת ומוקלטת.' }
         en: { title: 'Translating the booklet into English', about: 'The whole booklet, the discourse and its explanation, in English, printed and narrated.' }
-        price: null
+        price: {ILS: 3600, USD: 1000}
         dedicated: ''
 
   - id: kavanot-shacharit
@@ -58,25 +73,25 @@ discourses:
         kind: part
         he: { title: 'הציצית', about: 'חלק הציצית בביאור, עד הדפוס.' }
         en: { title: 'The tzitzit', about: 'The tzitzit section of the explanation, carried through to print.' }
-        price: null
+        price: {ILS: 1800, USD: 500}
         dedicated: ''
       - id: shacharit-tefillin
         kind: part
         he: { title: 'התפילין', about: 'חלק התפילין בביאור, עד הדפוס.' }
         en: { title: 'The tefillin', about: 'The tefillin section of the explanation, carried through to print.' }
-        price: null
+        price: {ILS: 1800, USD: 500}
         dedicated: ''
       - id: shacharit-shema
         kind: part
         he: { title: 'קריאת שמע', about: 'חלק קריאת שמע בביאור, עד הדפוס.' }
         en: { title: 'Kriat Shema', about: 'The Kriat Shema section of the explanation, carried through to print.' }
-        price: null
+        price: {ILS: 1800, USD: 500}
         dedicated: ''
       - id: shacharit-volume
         kind: volume
         he: { title: 'הכרך כולו', about: 'ביאור תפילת השחר כולו: השלמת הפרקים, הדפוס, והתרגום לאנגלית ולצרפתית.' }
         en: { title: 'The whole volume', about: 'The whole morning prayer explained: the chapters still to write, the print, and the English and French translations.' }
-        price: null
+        price: {ILS: 18000, USD: 5000}
         dedicated: ''
 
   - id: shaar-hayichud
@@ -88,19 +103,19 @@ discourses:
         repeat: true
         he: { title: 'פרק מן הביאור', about: 'אחד מ־54 הפרקים, לבחירתכם. ההקדשה מודפסת בראש הפרק.' }
         en: { title: 'A chapter of the explanation', about: 'One of the 54 chapters, your choice. The dedication prints at the chapter’s head.' }
-        price: null
+        price: {ILS: 180, USD: 50}
         dedicated: ''
       - id: yichud-series
         kind: series
         he: { title: 'סדרת השיעורים המוקלטים', about: 'השיעורים על שער היחוד, עם כתוביות, לכיתות ולמי שלומד לבד.' }
         en: { title: 'The recorded lessons', about: 'The lessons on Shaar HaYichud, with subtitles, for classes and for those who learn alone.' }
-        price: null
+        price: {ILS: 1800, USD: 500}
         dedicated: ''
       - id: yichud-volume
         kind: volume
         he: { title: 'הכרך כולו', about: 'שער היחוד עם הביאור, כספר אחד מודפס.' }
         en: { title: 'The whole volume', about: 'Shaar HaYichud with its explanation, as one printed book.' }
-        price: null
+        price: {ILS: 10000, USD: 2800}
         dedicated: ''
 
   - id: levushei-haneshama
@@ -112,13 +127,13 @@ discourses:
         repeat: true
         he: { title: 'הערה או שיעור', about: 'הערה אחת או שיעור אחד, עד הדפוס.' }
         en: { title: 'A note or a lesson', about: 'One note or one lesson, carried through to print.' }
-        price: null
+        price: {ILS: 360, USD: 100}
         dedicated: ''
       - id: levushim-translation
         kind: translation
         he: { title: 'התרגום לאנגלית', about: 'החוברת ודף הלימוד באנגלית.' }
         en: { title: 'The English translation', about: 'The pamphlet and the class handout in English.' }
-        price: null
+        price: {ILS: 1800, USD: 500}
         dedicated: ''
 
   - id: program
@@ -129,5 +144,5 @@ discourses:
         kind: year
         he: { title: 'שנה של התוכנית', about: 'שנה שלמה של עבודה: מאמרים חדשים, חוברות, תרגומים ושיעורים. ההקדשה מודפסת בכל מה שיוצא באותה שנה.' }
         en: { title: 'A year of the program', about: 'A whole year of work: new discourses, booklets, translations and lessons. The dedication prints in everything published that year.' }
-        price: null
+        price: {ILS: 36000, USD: 10000}
         dedicated: ''

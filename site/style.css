@@ -500,7 +500,31 @@ header nav a[aria-current="page"] { font-weight: 700; color: var(--text); }
 .ded-price { margin-top: auto !important; padding-top: 10px; font-weight: 700; color: var(--text) !important; font-size: 17px !important; }
 .card.ded .btn { align-self: flex-start; margin-top: 6px; }
 .ded-taken { margin-top: auto !important; padding-top: 10px; color: var(--ins) !important; }
-.ded-pay { margin-top: 32px; }
+.ded-how { margin: 12px 0 0; }
+.ded-h { margin: 32px 0 0; }
+.sugg { list-style: none; padding: 0; margin: 14px 0 6px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.sugg li > *, .sugg li { display: block; }
+.sugg li > a, .sugg li:not(:has(a)) { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; text-decoration: none; color: var(--text); height: 100%; }
+.sugg li > a:hover { border-color: var(--accent); }
+.sugg b { display: block; font-size: 22px; color: var(--accent); }
+.sugg span { display: block; font-size: 14px; color: var(--muted); line-height: 1.4; margin-top: 2px; }
+.sugg-lead { font-weight: 600; font-size: 17px; }
+.ded-any .sugg + p { margin-top: 10px; }
+.give-band .gb-sugg { display: block; margin-top: 4px; font-weight: 600; color: var(--text); }
+.ded-how + .ded-jump { margin-top: 16px; }
+@media (max-width: 600px) {
+  .ded-buy .btn, .give-band .gb-btns .btn { flex: 1 1 120px; text-align: center; white-space: nowrap; padding-left: 12px; padding-right: 12px; }
+  .give-band .gb-btns { flex: 1 1 100%; }
+}
+.ded-any .ded-how { margin-top: 12px; }
+
+/* ── The support band near the top of the home pages (scripts/build-dedications.py) ── */
+.give-band { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px;
+  margin: 20px 0 0; padding: 16px 20px; border-radius: 14px; background: var(--accent-soft);
+  border: 1px solid var(--border); scroll-margin-top: 16px; }
+.give-band .gb-text { margin: 0; font-size: 16px; line-height: 1.55; flex: 1 1 320px; }
+.give-band .gb-text b { display: block; font-size: 18px; margin-bottom: 2px; }
+.give-band .gb-btns { display: flex; flex-wrap: wrap; gap: 8px; flex: 0 1 auto; min-width: 0; }
 .ded-buy { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
 .card.ded .ded-buy .btn, .cta-band .ded-buy .btn { margin: 0; }
 .ded-wording { font-size: 14px; align-self: flex-start; }
