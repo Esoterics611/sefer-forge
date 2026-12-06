@@ -147,6 +147,32 @@ back:
 
 # epigraph: and about: removed (Ronnie, 2026-12-04: "unnecessary"); the booklet opens on its first chapter
 
+# Under the חתימה, on its page (49, three quarters empty). Ronnie, 2026-12-06: "page 49 is mostly empty ...
+# either a cool image, a message, something"; of the ideas, "do 1 and 2 together": the blessing set as its
+# own picture, three verses growing 3, 5, 7 words, 15, 20, 25 letters, sixty in all (the count chapter 13
+# gives, now seen; the script counts it), then Abulafia blessing his reader with the same three verses, one
+# for each step, at the end of part two of חיי הנפש. After the signature to his student, the author blesses
+# whoever holds the booklet. The verses as the Masoretic text spells them (Sefaria, "Miqra according to the
+# Masorah", Numbers 6:24-26), vowels without cantillation; ויחנך without vav. The quotation keeps its own
+# spelling (ויחונך), as Gross prints it.
+close:
+  verses:
+    lines:
+      - "יְבָרֶכְךָ יְהֹוָה וְיִשְׁמְרֶךָ"
+      - "יָאֵר יְהֹוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ"
+      - "יִשָּׂא יְהֹוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם"
+    source: "במדבר ו כד–כו"
+  quote:
+    work: chayei-hanefesh
+    at: L10504                              # the paragraph; the words are on Gross's line L10520
+    text: >-
+      ואם תשמור מצותי זאת בלבבך, "יברכך יהוה וישמרך". ואם תאהבה בכל לבבך ויצרך "יאר יהוה פניו אליך
+      ויחונך". ואם תבקש רחמים עליה בכל מאדך לעולם, "ישא יהוה פניו אליך וישם לך שלום". ואם תשכיל ותצליח
+      את דרכיך, ינחך ה' תמיד והשביע בצחצחות נפשך, וישכילך ה' ברוב רחמיו וישפיע טובה עליך עושה שלום,
+      והיית כגן רוה וכמוצא מים אשר לא יכזבו מימיו.
+    breaks: ["ואם תאהבה", "ואם תבקש", "ואם תשכיל"]   # a line to each step, as the verses above
+    source: "חיי הנפש, סוף החלק השני"
+
 parts:
   - title: "חלק ראשון · שומר מצוה"
     subtitle: "מה עושה הכהן כשהוא נושא את כפיו"
