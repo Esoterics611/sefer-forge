@@ -5,17 +5,20 @@ dedications/dedications.yaml.
     python scripts/build-dedications.py
 
 Every part of the work a supporter can dedicate, discourse by discourse, with
-its price (or "by arrangement") and a button: the item's Stripe Payment Link
-once the owner has made one, until then an email to the project's address.
-A dedication already taken shows instead of the button. Publish with
-scripts/deploy-site.sh. The money never passes through Chayolei, which takes none.
+its price (or "by arrangement") and its buttons: PayBox (from Israel) and PayPal
+(from anywhere) once `pay:` in the data holds their links (docs/payments.md),
+then an email with the dedication's wording; an item by arrangement, or any
+item while no link is set, an email to the project's address. With a link set,
+a "give any amount" band opens the page. A dedication already taken shows
+instead of the buttons. Publish with scripts/deploy-site.sh. The money never
+passes through Chayolei, which takes none.
 """
 from __future__ import annotations
 
 import html
 import sys
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 import yaml
 
@@ -30,14 +33,19 @@ T = {
         "h1": "להקדיש חלק מן העבודה",
         "lead": "כל חלק אפשר להקדיש לכבוד אדם יקר, לזכותו או לעילוי נשמת. ההקדשה מודפסת בחלק שהקדשתם, ומופיעה כאן.",
         "steps": ["בוחרים חלק.", "כותבים את נוסח ההקדשה: לכבוד, לזכות או לעילוי נשמת.", "ההקדשה מודפסת עם החלק, ומופיעה בדף הזה."],
+        "steps_pay": ["בוחרים חלק.", "משלמים ב‑PayBox (מישראל) או ב‑PayPal (מכל מקום).", "שולחים לנו את נוסח ההקדשה: לכבוד, לזכות או לעילוי נשמת.", "ההקדשה מודפסת עם החלק, ומופיעה בדף הזה."],
+        "paybox": "תשלום ב‑PayBox",
+        "paypal": "תשלום ב‑PayPal",
+        "wording": "שלחו לנו את נוסח ההקדשה",
+        "any_h": "תרומה בכל סכום",
+        "any_p": "לא לחלק מסוים אלא לעבודה כולה: לכתיבה, לדפוס ולתרגום.",
         "kinds": {"edition": "מהדורה", "part": "חלק", "translation": "תרגום", "series": "שיעורים", "volume": "כרך", "year": "שנה"},
         "arrange": "המחיר בתיאום",
-        "dedicate": "להקדיש",
         "write": "כתבו לנו",
         "repeat": "אפשר להקדיש כמה",
         "taken": "הוקדש",
         "subject": "הקדשה: {d} · {i}",
-        "pay_stripe": "התשלום מאובטח ונעשה דרך Stripe. בטופס התשלום כותבים את נוסח ההקדשה.",
+        "pay_on": "PayBox: תשלום מישראל, באפליקציה; כותבים בה את הסכום. PayPal: בכרטיס אשראי או בחשבון PayPal, מכל מקום. אחרי התשלום שלחו לנו את נוסח ההקדשה כפי שיודפס.",
         "pay_mail": "התשלום באתר ייפתח בקרוב. עד אז כתבו לנו: נשלח את הדפים המתאימים, את נוסח ההקדשה כפי שיודפס, ואת דרך התשלום.",
         "other_h": "חלק אחר, או משהו גדול יותר",
         "other_p": "מלמדים, מוסדות, חוקרים והוצאות לאור, ומי שרוצה להקדיש חלק שאינו ברשימה: ספרו לנו מה מדבר אליכם.",
@@ -57,14 +65,19 @@ T = {
         "h1": "Dedicate a part of the work",
         "lead": "Any part can be dedicated in honour of someone dear, for their merit, or in memory. The dedication prints in the part you dedicated, and shows here.",
         "steps": ["Choose a part.", "Write the dedication: in honour of, for the merit of, or in memory of.", "The dedication prints with the part, and shows on this page."],
+        "steps_pay": ["Choose a part.", "Pay with PayBox (from Israel) or PayPal (from anywhere).", "Send us the dedication: in honour of, for the merit of, or in memory of.", "The dedication prints with the part, and shows on this page."],
+        "paybox": "Pay with PayBox",
+        "paypal": "Pay with PayPal",
+        "wording": "Send us the wording",
+        "any_h": "Give any amount",
+        "any_p": "Not for one part but for the work as a whole: the writing, the print and the translations.",
         "kinds": {"edition": "Edition", "part": "Part", "translation": "Translation", "series": "Lessons", "volume": "Volume", "year": "Year"},
         "arrange": "Price by arrangement",
-        "dedicate": "Dedicate",
         "write": "Write to us",
         "repeat": "Several can dedicate",
         "taken": "Dedicated",
         "subject": "Dedication: {d} · {i}",
-        "pay_stripe": "Payment is secure, through Stripe. The payment form asks for the dedication's wording.",
+        "pay_on": "PayBox is for paying from Israel, in the PayBox app, where you type the amount. PayPal takes a card or a PayPal account, from anywhere. After paying, send us the dedication's wording as it should print.",
         "pay_mail": "Paying on the site opens soon. Until then, write to us: we'll send the pages that fit, the dedication as it will print, and how to pay.",
         "other_h": "Another part, or something larger",
         "other_p": "Teachers, institutions, scholars and publishers, and anyone who wants to dedicate a part not listed here: tell us what speaks to you.",
@@ -86,8 +99,30 @@ def e(s: str) -> str:
     return html.escape(s or "", quote=True)
 
 
-def price(p, cur: str) -> str:
-    return f"{SYMBOL.get(cur, cur + ' ')}{int(p):,}"
+def amount(p, cur: str, lang: str) -> tuple[int, str]:
+    """An item's price for one page: (amount, currency). A price per currency
+    shows ILS on the Hebrew page and USD on the English one, each falling back
+    to the other, then to the first given."""
+    if not isinstance(p, dict):
+        return int(p), cur
+    for c in (("ILS", "USD") if lang == "he" else ("USD", "ILS")) + tuple(p):
+        if c in p:
+            return int(p[c]), c
+    raise ValueError(p)
+
+
+def price(p, cur: str, lang: str) -> str:
+    n, c = amount(p, cur, lang)
+    return f"{SYMBOL.get(c, c + ' ')}{n:,}"
+
+
+def paypal_link(base: str, p, cur: str, lang: str) -> str:
+    """A PayPal.me link carries the amount (paypal.me/<name>/180USD); a PayPal
+    payment link is used as it is."""
+    if p is None or "paypal.me" not in urlparse(base).netloc:
+        return base
+    n, c = amount(p, cur, lang)
+    return f"{base.rstrip('/')}/{n}{c}"
 
 
 def mailto(addr: str, subject: str) -> str:
@@ -97,7 +132,9 @@ def mailto(addr: str, subject: str) -> str:
 def page(data: dict, lang: str) -> str:
     t = T[lang]
     contact, cur = data["contact"], data.get("currency", "USD")
-    any_stripe = any(i.get("stripe") for d in data["discourses"] for i in d["items"])
+    pay = data.get("pay") or {}
+    paybox, paypal = (pay.get("paybox") or "").strip(), (pay.get("paypal") or "").strip()
+    pay_on = bool(paybox or paypal)
     canon = "https://esoterics611.github.io/" + ("he/" if lang == "he" else "") + "dedicate.html"
     out: list[str] = []
     w = out.append
@@ -135,7 +172,15 @@ def page(data: dict, lang: str) -> str:
     w(f'    <a class="lang-toggle" href="{lh}" lang="{ll}" hreflang="{ll}">{lt}</a>\n')
     w(f'    <a class="nav-give" href="dedicate.html" aria-current="page">{e(t["give"])}</a>\n  </nav>\n</header>\n\n<main>\n')
     w(f'  <h1 class="tagline">{e(t["h1"])}</h1>\n  <p class="lead">{e(t["lead"])}</p>\n')
-    w('  <ol class="ded-steps">\n' + "".join(f"    <li>{e(s)}</li>\n" for s in t["steps"]) + "  </ol>\n")
+    if pay_on:
+        w(f'  <div class="cta-band ded-any" id="any">\n    <h3>{e(t["any_h"])}</h3>\n    <p>{e(t["any_p"])}</p>\n    <div class="ded-buy">\n')
+        if paybox:
+            w(f'      <a class="btn primary" href="{e(paybox)}">{e(t["paybox"])}</a>\n')
+        if paypal:
+            w(f'      <a class="btn primary" href="{e(paypal)}">{e(t["paypal"])}</a>\n')
+        w("    </div>\n  </div>\n")
+    steps = t["steps_pay"] if pay_on else t["steps"]
+    w('  <ol class="ded-steps">\n' + "".join(f"    <li>{e(s)}</li>\n" for s in steps) + "  </ol>\n")
     w('  <nav class="ded-jump" aria-label="' + e(t["h1"]) + '">\n')
     for d in data["discourses"]:
         w(f'    <a href="#{e(d["id"])}">{e(d[lang]["title"])}</a>\n')
@@ -158,16 +203,22 @@ def page(data: dict, lang: str) -> str:
                 w(f'        <p class="ded-taken"><b>{e(t["taken"])}:</b> <span dir="auto">{e(it["dedicated"])}</span></p>\n')
             else:
                 p = it.get("price")
-                w(f'        <p class="ded-price">{price(p, cur) if p is not None else e(t["arrange"])}</p>\n')
-                if it.get("stripe"):
-                    w(f'        <a class="btn primary" href="{e(it["stripe"])}">{e(t["dedicate"])}</a>\n')
+                w(f'        <p class="ded-price">{price(p, cur, lang) if p is not None else e(t["arrange"])}</p>\n')
+                subj = t["subject"].format(d=dl["title"], i=il["title"])
+                if pay_on and p is not None:
+                    w('        <div class="ded-buy">\n')
+                    if paybox:
+                        w(f'          <a class="btn primary" href="{e(paybox)}">{e(t["paybox"])}</a>\n')
+                    if paypal:
+                        w(f'          <a class="btn primary" href="{e(paypal_link(paypal, p, cur, lang))}">{e(t["paypal"])}</a>\n')
+                    w("        </div>\n")
+                    w(f'        <a class="ded-wording" href="{e(mailto(contact, subj))}">{e(t["wording"])}</a>\n')
                 else:
-                    subj = t["subject"].format(d=dl["title"], i=il["title"])
                     w(f'        <a class="btn" href="{e(mailto(contact, subj))}">{e(t["write"])}</a>\n')
             w("      </article>\n")
         w("    </div>\n  </section>\n")
 
-    w(f'\n  <p class="small ded-pay">{e(t["pay_stripe"] if any_stripe else t["pay_mail"])}</p>\n')
+    w(f'\n  <p class="small ded-pay">{e(t["pay_on"] if pay_on else t["pay_mail"])}</p>\n')
     w(f'  <div class="cta-band">\n    <h3>{e(t["other_h"])}</h3>\n    <p>{e(t["other_p"])}</p>\n'
       f'    <a class="btn primary" href="{e(mailto(contact, t["subject"].format(d=t["name"], i=t["other_h"])))}">{e(t["write"])}</a>\n  </div>\n</main>\n\n<footer>\n')
     for href, label in t["foot"]:
@@ -179,6 +230,14 @@ def page(data: dict, lang: str) -> str:
 
 def check(data: dict) -> list[str]:
     errs, seen = [], set()
+    pay = data.get("pay") or {}
+    for key, hosts in (("paybox", ("paybox",)), ("paypal", ("paypal.me", "paypal.com"))):
+        url = (pay.get(key) or "").strip()
+        if not url:
+            continue
+        host = urlparse(url).netloc.lower()
+        if not url.startswith("https://") or not any(h in host for h in hosts):
+            errs.append(f"pay.{key}: not a {key} link: {url}")
     for d in data.get("discourses", []):
         for it in d.get("items", []):
             iid = it.get("id", "?")
@@ -190,10 +249,15 @@ def check(data: dict) -> list[str]:
                     errs.append(f"{iid}: {lang} title or about missing")
             if it.get("kind") not in T["en"]["kinds"]:
                 errs.append(f"{iid}: unknown kind {it.get('kind')!r}")
-            if it.get("price") is not None and not (isinstance(it["price"], int) and it["price"] > 0):
-                errs.append(f"{iid}: price must be a whole number above 0, or null")
-            if it.get("stripe") and not str(it["stripe"]).startswith("https://buy.stripe.com/"):
-                errs.append(f"{iid}: stripe must be a Stripe Payment Link (https://buy.stripe.com/...)")
+            p = it.get("price")
+            ok = lambda n: isinstance(n, int) and not isinstance(n, bool) and n > 0
+            if isinstance(p, dict):
+                if not p or any(c not in SYMBOL or not ok(n) for c, n in p.items()):
+                    errs.append(f"{iid}: price per currency must map {'/'.join(SYMBOL)} to whole numbers above 0")
+            elif p is not None and not ok(p):
+                errs.append(f"{iid}: price must be a whole number above 0, a price per currency, or null")
+            if "stripe" in it:
+                errs.append(f"{iid}: `stripe` is gone; payment links go in `pay:` at the top")
     return errs
 
 

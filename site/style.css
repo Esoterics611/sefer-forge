@@ -501,6 +501,10 @@ header nav a[aria-current="page"] { font-weight: 700; color: var(--text); }
 .card.ded .btn { align-self: flex-start; margin-top: 6px; }
 .ded-taken { margin-top: auto !important; padding-top: 10px; color: var(--ins) !important; }
 .ded-pay { margin-top: 32px; }
+.ded-buy { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.card.ded .ded-buy .btn, .cta-band .ded-buy .btn { margin: 0; }
+.ded-wording { font-size: 14px; align-self: flex-start; }
+.ded-any { margin-top: 20px; }
 
 /* ── "Join the conversation": the booklet's readers, first thing on the Give page ── */
 .join-band { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px;
