@@ -509,3 +509,38 @@ header nav a[aria-current="page"] { font-weight: 700; color: var(--text); }
 .join-band:hover { border-color: var(--accent); }
 .join-band .jb-text { font-size: 17px; line-height: 1.5; flex: 1 1 260px; }
 .join-band .btn { flex: none; }
+
+/* ── A featured work at the top of the Give page (site/index.html, site/he/index.html) ──
+   The cover, the text's own words to its reader, three lines of the text (each with its
+   source), a few lines on what is inside, and two buttons: the pages, the PDF. */
+.feature { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 28px; align-items: start;
+  margin: 26px 0 0; padding: 24px 26px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-top: 4px solid var(--gold); border-radius: 14px; box-shadow: var(--shadow); scroll-margin-top: 16px; }
+.feature-cover { display: block; }
+.feature-cover img { display: block; width: 100%; height: auto; background: #fff; border-radius: 4px;
+  box-shadow: var(--shadow); }
+.feature-cover:hover img { outline: 2px solid var(--accent); }
+.feature-kicker { margin: 0; color: var(--gold); font-weight: 700; font-size: 13px; letter-spacing: .08em;
+  text-transform: uppercase; }
+[dir="rtl"] .feature-kicker { letter-spacing: 0; text-transform: none; font-size: 14px; }
+.feature h2 { margin: 4px 0 2px; font-size: 26px; line-height: 1.25; }
+.feature h2 .he-big { font-family: "Frank Ruhl Libre", serif; font-size: 40px; font-weight: 700; }
+.feature .feature-sub { margin: 0 0 14px; color: var(--muted); font-size: 17px; }
+.feature .he { font-family: "Frank Ruhl Libre", serif; direction: rtl; unicode-bidi: isolate; }
+.feature .dedication { margin: 0 0 4px; padding: 12px 16px; background: var(--paper); border-radius: 10px; }
+.feature .dedication .he { display: block; font-size: 20px; line-height: 1.6; text-align: right; }
+.feature .dedication .tr { display: block; margin-top: 6px; color: var(--muted); font-size: 15px; font-style: italic; }
+.feature cite { display: block; margin-top: 4px; font-style: normal; font-size: 13px; color: var(--gold); }
+.feature .tr bdi { font-size: 1.2em; font-style: normal; line-height: 1; }
+.pearls { list-style: none; padding: 0; margin: 14px 0 0; display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.pearls li { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+.pearls .he { display: block; font-size: 19px; line-height: 1.5; text-align: right; }
+.pearls .tr { display: block; margin-top: 4px; font-size: 14px; color: var(--muted); }
+.feature .inside { margin: 14px 0 0; line-height: 1.6; }
+.feature .actions { margin-top: 16px; }
+@media (max-width: 760px) {
+  .feature { grid-template-columns: 1fr; padding: 18px 16px; gap: 16px; }
+  .feature-cover { max-width: 210px; margin: 0 auto; }
+  .feature h2 .he-big { font-size: 34px; }
+}

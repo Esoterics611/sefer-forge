@@ -43,6 +43,15 @@
   <!-- ───────────────────────── The works ───────────────────────── -->
   <section id="works" class="block">
     <div class="works">
+      <div class="work" id="ko-tevarchu"><h3>Ko Tevarchu, “Thus shall you bless”</h3>
+        <p lang="he" dir="rtl" class="he-title">כה תברכו · כוחה וסודה של ברכת כהנים בכתבי ר' אברהם אבולעפיה</p>
+        <p>The Priestly Blessing in Abulafia’s writings: nine chapters from <i>Shomer Mitzvah</i>,
+        the book he wrote on it for a young kohen, then the Name on the kohen’s hands, from
+        <i>Ner Elohim</i>, attributed to him, and from five more of his works. A 52-page Hebrew
+        booklet: each chapter opens with its bottom line in plain Hebrew, short notes go with the
+        text, and every word of it was read against the printed page of the edition.</p>
+        <p class="work-links"><a href="#pages" data-open="koTevarchu">15 chosen pages</a> ·
+        <a href="samples/ko-tevarchu/ko-tevarchu.pdf">The whole booklet (PDF)</a></p></div>
       <div class="work" id="padah"><h3>Padah Beshalom Nafshi</h3>
         <p lang="he" dir="rtl" class="he-title">פדה בשלום נפשי · מאמר כ"ק אדמו"ר האמצעי</p>
         <p>The Mitteler Rebbe's discourse written after the redemption of 19 Kislev, explaining
@@ -95,7 +104,8 @@
     <h2>Page by page</h2>
     <div class="viewer" id="viewer" tabindex="0" aria-label="Page viewer">
       <div class="tabs" role="tablist">
-        <button role="tab" aria-selected="true" data-doc="biur">The morning prayer <span>A4 · 8 of 67 pages</span></button>
+        <button role="tab" aria-selected="true" data-doc="koTevarchu">Ko Tevarchu <span>A5 · 15 of 52 pages</span></button>
+        <button role="tab" aria-selected="false" data-doc="biur">The morning prayer <span>A4 · 8 of 67 pages</span></button>
         <button role="tab" aria-selected="false" data-doc="pamphlet">The pamphlet <span>A5 · 8 of 24 pages</span></button>
         <button role="tab" aria-selected="false" data-doc="pack">The reading pack <span>A4 · 13 pages</span></button>
         <button role="tab" aria-selected="false" data-doc="handoutEn">The garments of the soul <span>English · 4 pages</span></button>
@@ -106,16 +116,16 @@
       <div class="stage">
         <div class="frame">
           <button class="turn prev" aria-label="Previous page">‹</button>
-          <a class="sheet" href="samples/kavanot-shacharit/biur-01.webp" target="_blank" rel="noopener">
-            <img id="page-img" src="samples/kavanot-shacharit/biur-01.webp" width="1240" height="1754"
-                 alt="Page 1 of the explanation of the morning prayer: the title and the introduction">
+          <a class="sheet" href="samples/ko-tevarchu/booklet-01.webp" target="_blank" rel="noopener">
+            <img id="page-img" src="samples/ko-tevarchu/booklet-01.webp" width="1240" height="1754"
+                 alt="Page 1 of the Ko Tevarchu booklet: the cover">
           </a>
           <button class="turn next" aria-label="Next page">›</button>
         </div>
         <aside class="info" aria-live="polite">
-          <p class="count" id="page-count">Page 1 of 8</p>
-          <h4 id="page-title">Title and introduction (p. 1)</h4>
-          <p id="page-desc">The morning prayer after the Arizal: one order from beginning to end, through the four worlds up to the highest union and back down. Set apart, under בנפש האדם, what it is in the soul of the one who prays.</p>
+          <p class="count" id="page-count">Page 1 of 15</p>
+          <h4 id="page-title">Cover (p. 1)</h4>
+          <p id="page-desc">The kohen’s hands, the letters of the Name on the fingers, as Ner Elohim draws them; and why the book was written, in its own words: “so that he would know and recognize what he is doing at the moment he blesses the people.”</p>
           <div class="info-actions">
             <button class="btn small-btn" id="zoom">View full size</button>
             <a class="btn small-btn" id="pdf-link" href="#" target="_blank" rel="noopener" style="display:none">Open the PDF</a>
@@ -191,9 +201,31 @@
 
 <script>
 window.SF_VIEWER = {
-  start: 'biur',
+  start: 'koTevarchu',
   t: { page: 'Page', of: 'of', ofDoc: 'of' },
   docs: {
+    koTevarchu: {
+      name: 'the Ko Tevarchu booklet', label: 'Ko Tevarchu',
+      dir: 'samples/ko-tevarchu/', prefix: 'booklet',
+      pdf: 'samples/ko-tevarchu/ko-tevarchu.pdf',
+      pages: [
+        ["Cover (p. 1)", "The kohen’s hands, the letters of the Name on the fingers, as Ner Elohim draws them; and why the book was written, in its own words: “so that he would know and recognize what he is doing at the moment he blesses the people.”"],
+        ["Contents (p. 2)", "Fourteen chapters: nine from Shomer Mitzvah; then “the Name on the hands”, from Ner Elohim, attributed to him, and from other works of his (Sefer HaMelamed, Chayei HaNefesh, Or HaSechel, Mafteach HaShemot, Matzref HaSechel); and the close."],
+        ["1. So that he knows what he is doing (p. 3)", "Each chapter opens with its bottom line in plain Hebrew; then the text, with short notes in small type. Here the dedication: the book was written at the request of a young kohen of the Galilee."],
+        ["2. Ko tevarchu: in the Name as it is written (p. 6)", "The blessing hangs on the Name. Abulafia examines it by the four questions of the philosophers: its matter, its form, who makes it, and for what."],
+        ["כ״ה and כהנים (p. 22)", "The secret of the raising of the hands in the ten fingers, five against five; five times five comes to כ״ה, five times כ״ה to כהנים. The reckoning set out in a frame beside the text."],
+        ["6. The light of the face (p. 23)", "The first verse read in its letters: its first letters add up to 26, as the Name; its last letters to 45, as the Name spelled out, and as אדם."],
+        ["7. And give you peace (p. 26)", "The third gate: peace, the last of the attributes, and so the end of every blessing; after the Priestly Blessing comes “Sim Shalom”."],
+        ["The kohen’s hands (p. 36)", "From Ner Elohim: the fingers parted in the blessing, two pairs on each hand and the thumbs alone; the letters א, ה, ו, י set on them, and the drawing as the edition prints it."],
+        ["Three times the Name (p. 40)", "From Chayei HaNefesh: אח״ד, one, and the twelve that flow from it; and the Name said three times, a name of twelve letters, “as they are in themselves, without combining”, drawn in a chart."],
+        ["The three times (p. 41)", "He was before man, is with man, and will be after man. The three verses face past, present and future: יברכך “to bless what has passed”, יאר “to light what stands”, ישא “to carry the future”."],
+        ["One and threefold (p. 43)", "As His Name is one and threefold, so is His people: kohanim, levites and Israel. Then, from Mafteach HaShemot, the twelve orders of the letters of the Name, six in a row, as the edition prints them."],
+        ["The elements under כה (p. 46)", "From Matzref HaSechel, on his own book of prophecy: fire, wind, water and earth, כה under each, and at the foot the three times. A page to itself."],
+        ["His blessing to his reader (p. 49)", "The end of Shomer Mitzvah, to the young kohen it was written for; then, from the end of Chayei HaNefesh, his blessing woven into the three verses: “and if you keep this commandment of mine in your heart…”"],
+        ["The three verses, counted (p. 51)", "After the last terms of the glossary, the three verses with the vowels and cantillation of the Masoretic text, their words and letters counted: 15 words and 60 letters, 75, “and the whole of it כה״ן”."],
+        ["Back cover (p. 52)", "The text’s own words: why it was written, the reward of those who know the Name in its own count, and “the ten sefirot in your two hands”."]
+      ]
+    },
     biur: {
       name: 'the explanation of the morning prayer', label: 'The morning prayer',
       dir: 'samples/kavanot-shacharit/', prefix: 'biur', pdf: null,
