@@ -73,3 +73,23 @@ Read again after the move to A5 (52 pages), the front page, the opening page and
 - Part two runs ידי הכהן → שלשה יודי"ן → אחד ומשולש without a reference to the dropped chapter. One point said
   "מוביל שוב אל שישים", "again" pointing at ששים אותיות: now "מוביל אל שישים, מספר אותיות הברכה".
 - The type prints at its size, nothing smaller than about 9pt: the text 13.3pt, notes 10.5pt, glosses 9.75pt.
+
+## 2026-12-06: page 49, the blessing under the חתימה
+
+Read as the student who has just finished the חתימה and turns to page 49 (`close:` in the plan): the
+חתימה's last five lines, its rule, the three verses with their counts, a rule, and Abulafia's blessing to his reader.
+
+| Where | What might stop the reader | Decision |
+|---|---|---|
+| verses | Why count them? | The total, 60 letters, is the number chapter 13 names ("מספר אותיות הברכה"); the growth 3, 5, 7 is seen before it is read. No words added: the counts are labelled and nothing more |
+| verses | Pointed, while the booklet is not | The verses as they are said, the blessing as a picture of its own; kept |
+| blessing | Read as more of the colophon? | The חתימה's rule, the verses between them, a rule, and the source line under it: a new passage of the same author. Kept without a heading |
+| blessing | "מצותי זאת": which command? | In חיי הנפש, the practice taught before it; here, after the חתימה of שומר מצוה, the reader takes it as what the booklet taught. Nothing on the page points off it. Kept |
+| blessing | "ויחונך" with a vav, under "וִיחֻנֶּךָּ" | Gross's spelling; the quotation is checked against it. Left |
+| blessing | "בכל לבבך ויצרך" | Abulafia's words; the sense is plain (the heart and its inclination). Left, no gloss |
+| blessing | One paragraph hid the three steps | A line to each step (`breaks:`), as the verses above: one line, one, two, three |
+| type | The counts and source lines | Raised: verses 16pt, the blessing 12.4pt, counts 9.5pt, total 10.2pt, source lines 9.1pt (the glosses' size) |
+
+The spread 48–49: the חתימה's "אז תצליח את דרכיך ואז תשכיל" on 48 faces the blessing's last step, "ואם תשכיל
+ותצליח את דרכיך", on 49. Result: 52 pages; glossary 50–51, back cover 52; proof (`reading-a5`) clean but for p.46
+(the chart of §14 is an image, read as blank) and the back cover's missing number, both by design.

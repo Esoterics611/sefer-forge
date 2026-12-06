@@ -43,7 +43,9 @@ marked [...], each piece checked in order; `breaks:` the words that open a new l
 `title`, `items` and a `close`, each a quotation found at the list's `work` and `at`, and a `source`), `headline` and `subheading` (each a quotation {work, at, text}, checked, or plain words)
 with a `source:` line, `blocks` (a `quote:` checked like the cover's, or a `p:` whose every ״...״ is found in
 a paragraph its `from:` names), `brand`, `tagline` and a `qr:` code from templates/ (scripts/make-qr.py)
-with its `qrcap`. `bw: true`
+with its `qrcap`. `close:` prints under the last section, on its page: `verses:` a verse set as a picture,
+a line to each (`lines:`, `source:`), its words and letters counted by the script; then a `quote:` (checked)
+with its `source`. `bw: true`
 sets the black-and-white look (body class `bw` in the stylesheet). `--plan` lists every passage of a
 section with its first words, its Hebrew note and where the English guide had one.
 
@@ -585,6 +587,52 @@ def back_html(sel: dict, problems: list[str]) -> tuple[list[str], list[str]]:
     return h, md
 
 
+HEB_LETTER = re.compile(r"[א-ת]")
+
+
+def close_html(sel: dict, problems: list[str]) -> tuple[list[str], list[str]]:
+    """`close:` the booklet's last words, under the last section on its own page, before the end pages:
+    `verses:` a verse set as a picture, a line to a verse (`lines:`, with its `source:`), under each line its
+    words and letters as the script counts them (the vowel points are not letters; a maqaf parts two words)
+    and their sum after the last; then a `quote:` checked like the cover's, with its `source`."""
+    cl = sel.get("close") or {}
+    h, md = ['<section class="close">'], []
+    vs = cl.get("verses")
+    if vs:
+        h.append('<div class="cv">')
+        tw = tl = 0
+        for line in vs.get("lines") or []:
+            line = clean(line)
+            w = len([x for x in re.split(r"[\s־]+", line) if HEB_LETTER.search(x)])
+            n = len(HEB_LETTER.findall(line))
+            tw, tl = tw + w, tl + n
+            h += [f'<p class="cvl">{html.escape(line)}</p>', f'<p class="cvn">{w} תיבות · {n} אותיות</p>']
+            md += [f"**{line}**", "", f"{w} תיבות · {n} אותיות", ""]
+        if vs.get("count", True) and len(vs.get("lines") or []) > 1:
+            h.append(f'<p class="cvt">{tw} תיבות · {tl} אותיות</p>')
+            md += [f"{tw} תיבות · {tl} אותיות", ""]
+        if vs.get("source"):
+            h.append(f'<p class="cvs">{html.escape(vs["source"])}</p>')
+            md += [f"({vs['source']})", ""]
+        h.append("</div>")
+    if cl.get("quote"):
+        q = cl["quote"]
+        text = quoted(q, "close quote", problems)
+        lines = [text]                       # `breaks:` the words that open a new line, each found once
+        for b in q.get("breaks") or []:
+            last = lines[-1]
+            if last.count(" " + b) != 1:
+                problems.append(f"close quote: break before «{b}» found {last.count(' ' + b)} times")
+                continue
+            i = last.index(" " + b)
+            lines[-1:] = [last[:i], last[i + 1:]]
+        h.append('<blockquote class="cq">' + "".join(f'<p>{html.escape(x)}</p>' for x in lines)
+                 + f'<p class="cqs">{html.escape(q.get("source", ""))}</p></blockquote>')
+        md += [f"> {x}" for x in lines] + [">", f"> — {q.get('source', '')}", ""]
+    h.append("</section>")
+    return h, md
+
+
 def a5_style(sel: dict) -> str:
     """`page: A5`: the booklet's own page, so that it prints 1:1 on A4 sheets folded in half and stapled
     (as פדה בשלום, templates/biur-booklet.css) instead of an A4 page shrunk by the printer's booklet mode.
@@ -789,6 +837,10 @@ def render(folder: Path, sel: dict, built: list, pats: list, pages: dict | None,
                 close_group()
             h += ['<div class="end"></div>', "</section>"]
         h.append("</section>")
+    if sel.get("close"):                     # under the last section, on its page
+        ch, cmd = close_html(sel, problems)
+        h += ch
+        md += cmd
     extra_pages(sel.get("after") or [], "before after")
     if sel.get("back"):
         bh, bmd = back_html(sel, problems)

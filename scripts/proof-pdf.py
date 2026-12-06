@@ -82,6 +82,14 @@ PROFILES = {
                 # a selection's Hebrew edition sets what it adds to the text in David Libre
                 "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"},
                 "heading": 20.0},
+    # A selection printed as a folded booklet (`page: A5` in its plan, scripts/build-reading-selection.py): the
+    # same design zoomed onto A5, with A5's own margins (a5_style: 16 15 17 15 mm, the column measured at 15/15).
+    "reading-a5": {"css": "templates/reading-pack.css",
+                   "script": ["scripts/build-reading-pack.py", "scripts/build-reading-selection.py"], "page": "A5",
+                   "margins_mm": (16, 15, 17, 15),
+                   "numerals": "hebrew", "running_header": False, "cover": True, "margin_slack": 3.0,
+                   "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"},
+                   "heading": 15.0},
     # Study explanations (scripts/build-biur.py): A4, numbered from p.1, no cover, no running header.
     "biur": {"css": "templates/biur.css", "script": "scripts/build-biur.py", "page": "A4",
              "numerals": "hebrew", "running_header": False, "cover": False,
@@ -237,8 +245,8 @@ def proof(pdf: Path, profile_name: str) -> tuple[list, list, dict]:
     extra = "".join(Path(s).read_text(encoding="utf-8") for s in scripts)
     extra += " ".join(prof.get("palette", []))
     palette = css_palette(css + extra) if (css or extra) else None
-    margins = css_margins(css) if css else \
-        (tuple(m * MM for m in prof["margins_mm"]) if prof.get("margins_mm") else None)
+    margins = tuple(m * MM for m in prof["margins_mm"]) if prof.get("margins_mm") else \
+        (css_margins(css) if css else None)    # a profile's own margins first: an A5 edition of an A4 sheet
     doc = pymupdf.open(pdf)
     errors: list[str] = []
     warns: list[str] = []
@@ -415,12 +423,15 @@ def main(argv: list[str]) -> int:
     else:
         profile = None
     if len(args) != 1:
-        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|biur|handout|handout-latin|book] [--no-images]")
+        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|reading-a5|biur|handout|handout-latin|book] [--no-images]")
         return 1
     pdf = Path(args[0])
     if not pdf.exists():
         print(f"No such PDF: {pdf}")
         return 1
+    if not profile and "reading" in pdf.parts:     # a selection's A5 booklet, or the A4 pack
+        with pymupdf.open(pdf) as d:
+            profile = "reading-a5" if abs(d[0].rect.width - SIZES["A5"][0]) < 2 else "reading"
     profile = profile or ("reading" if "reading" in pdf.parts else "pamphlet" if "pamphlets" in pdf.parts else
                           "references" if "references" in pdf.parts else
                           ("handout-latin" if pdf.stem.endswith(("-en", "-fr")) else "handout") if "handouts" in pdf.parts else

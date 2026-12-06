@@ -208,3 +208,15 @@ pdf to be the version that will be emailed to the printer"). The booklet's style
 names Frank Ruhl Libre (from templates/fonts/) and David Libre, so the cloud build uses the design's own fonts, all
 embedded; proof-pdf's "outside the house fonts" is the house fonts' file names (David-Libre, Frank-Ruhl-Libre at home),
 not another typeface. A5, 52 pages, black only, margins 16/15/17/15mm as פדה בשלום.
+
+## Page 49: the blessing (Ronnie, 2026-12-06)
+
+"page 49 is mostly empty - give me ideas of what we should put here, either a cool image, a message, something";
+of five ideas, "do 1 and 2 together". `close:` in the Hebrew plan, printed under the חתימה on its page: the three
+verses (Numbers 6:24–26, checked against Sefaria's "Miqra according to the Masorah", vowels without cantillation),
+their words and letters counted by the script (3/15, 5/20, 7/25; 15 words, 60 letters, the number chapter 13
+names), then Abulafia blessing his reader with the same verses, one for each step: חיי הנפש, the end of part two
+(Gross L10520, in the paragraph L10504; `places.yaml` chayei-hanefesh-blessing, list A8 above, "a closing for a
+booklet"). Not used: a dedication (needs a name), a notes page, a second drawing (the cover has the hands), the
+glossary moved up (the gap moves to p.51). Proof: profile `reading-a5` (A5 page, a5_style's margins), now chosen
+by itself for an A5 PDF under output/reading.
