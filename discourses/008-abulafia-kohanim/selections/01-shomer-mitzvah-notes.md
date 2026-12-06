@@ -248,3 +248,30 @@ like having the holy names stand out on their own page": `plates: [matzref-hasec
 elements under כה set alone, as wide as the text, in the middle of page 46, without the chapter's closing rule
 under it (it had sat at the top of the page with half the page empty below). Page 45 ends chapter יג a quarter of
 a page short, before the plate. 52 pages.
+
+## Checked against the scan (Ronnie, 2026-12-06)
+
+"start checking against the scan": the pages of Gross's edition (archive.org, `abulafiacompletewritingshebrew`,
+local only in `sources/scans/gross/`) read a second time by Tesseract and aligned word by word with the text the
+booklet prints; every disagreement looked at on the page. The two readings agree on 98% of the words; nearly all
+the rest are Tesseract's slips in the small verse references. Three were ours, and fixed ("fix all three and
+rebuild"):
+
+- **Page 4, the opening verse** (קהלת ח ה): Gross points it fully; the OCR had broken the pointing
+  ("שומָר מִצָוֶה ... דְּבֶר ... וְעַת ... חָכֶם"). Now "שׁוֹמֵר מִצְוָה לֹא יֵדַע דָּבָר רָע וְעֵת וּמִשְׁפָּט יֵדַע לֵב
+  חָכָם", the scan's pointing, which is the Masoretic text's letter for letter (Sefaria, "Miqra according to the
+  Masorah"); the shin dots, which Gross's type does not show, as in the Masoretic text and the verses on page 51.
+- **Page 43, the twelve orders of the Name**: the scan (leaf n922) prints "וההי"; our transcription of the chart
+  had "והוי", and the note blamed the book for it. The chart corrected, the sentence out of the note.
+- **Page 20**: the scan has "וכן מרבים" (and so from many more, after "ומן ... ומן ..."); an earlier correction had
+  made it "וכן רבים". Restored.
+
+Also confirmed on the scan: the chart of the three Names (page 40, leaf n250), Gross's own segol in "הנהגֶה"
+(leaf n138), and the closing blessing of חיי הנפש (page 49, leaf n296).
+
+The whole booklet, finished the same day: all 148 paragraphs of Abulafia's text it prints (the cover and back-cover
+quotations among them), each found on its page by archive.org's search inside the book, 48 leaves in all; 5,657
+printed words aligned with the second reading, 97.7% the same, and every place they differ looked at on the page.
+Apart from the three above, every difference was the second reading's (the small verse references, running heads,
+the finger letters "א'ד'ד'א'", "א'ב'ב' ב'ב'א'"). The drawings (pages 1, 36, 38, 46) are cut from these pages
+themselves. Nothing else to correct.

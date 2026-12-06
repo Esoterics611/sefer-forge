@@ -8,7 +8,7 @@ text before it was applied.
 
 | § | What stopped the reader | Fix |
 |---|---|---|
-| 13 | The table's "והוי" is not an arrangement of י־ה־ו־ה (the twelve need "וההי"), and the note invites checking | Note: "״והוי״ ... צריך לומר ״וההי״". Not corrected in `corrections.yaml`: without the page image it is not known whether the print or the transcription has it |
+| 13 | The table's "והוי" is not an arrangement of י־ה־ו־ה (the twelve need "וההי"), and the note invites checking | First a note ("״והוי״ ... צריך לומר ״וההי״"). The scan (2026-12-06, archive.org leaf n922) prints "וההי": the slip was our transcription of the chart, not the book's. Corrected in `corrections.yaml` (L38659), and the sentence taken out of the note |
 | 7 | Bullet: "one letter shared by אנכי and אלהיך" misstates the split מ | Bullet rewritten: the מ of אלהים splits into כ and ך, making אנכי and אלהיך |
 | 11 | "(מחשבון האותיות עולה 2718)" is Gross's, printed as Abulafia's (the sum, 2718, is right) | Gloss "הסוגריים: הערת המהדיר"; "הנוסח" now says verse references and a few notes in parentheses are the editors' |
 | 15 | "באלו המצוות השלש": the reader knows of one mitzvah | Gloss "ברכת כהנים, תפילין וציצית" (L6154, the sentence before) |

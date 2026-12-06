@@ -282,7 +282,7 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 > *Why "שומר מצוה" (Eccl 8:5): one mitzvah weighs as the whole Torah. Deut 30:11-14 places it in the mouth, the heart and the hands.*
 
-<sub>L4621</sub> כתוב "שומָר מִצָוֶה לא ידע דְּבֶר רָע וְעַת וּמִשָפָט ידע לב חָכֶם" (קהלת ח ה). זה הכתוב שבו התחלתי זה החיבור כוונתי בו היתה להודיע שמצוה אחת מיוחדת שבתורה היא נחשבת ככל התורה כולה. וכן כתוב בתורה על כל אלה יחד "כי המצוה הזאת אשר אנכי מצוך היום לא נפלאת היא ממך ולא רחוקה היא" (דברים ל יא) וכל מה שנמשך לזה. וסוף העניין תלה השם זו המצוה בדבר ידוע, ושנה שם מצוה לשם דבר באמרו יתעלה "כי קרוב אליך הדבר מאד בפיך ובלבבך לעשותו" (שם יד). והורנו בזאת כי זאת המצוה תלויה בפה לדבר בה, ובלב לחשוב בה, ובידים לעשותה.
+<sub>L4621</sub> כתוב "שׁוֹמֵר מִצְוָה לֹא יֵדַע דָּבָר רָע וְעֵת וּמִשְׁפָּט יֵדַע לֵב חָכָם" (קהלת ח ה). זה הכתוב שבו התחלתי זה החיבור כוונתי בו היתה להודיע שמצוה אחת מיוחדת שבתורה היא נחשבת ככל התורה כולה. וכן כתוב בתורה על כל אלה יחד "כי המצוה הזאת אשר אנכי מצוך היום לא נפלאת היא ממך ולא רחוקה היא" (דברים ל יא) וכל מה שנמשך לזה. וסוף העניין תלה השם זו המצוה בדבר ידוע, ושנה שם מצוה לשם דבר באמרו יתעלה "כי קרוב אליך הדבר מאד בפיך ובלבבך לעשותו" (שם יד). והורנו בזאת כי זאת המצוה תלויה בפה לדבר בה, ובלב לחשוב בה, ובידים לעשותה.
 
 > *Mouth, heart, hands are ספר, ספור, ספר (written, spoken, counted), the three of ספר יצירה 1:1, and the three ways of prophecy in knowing the Name. They are exactly the three acts of the blessing: words, the Name in thought, the hands.*
 
@@ -402,7 +402,7 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ותבין מעניין זה שאמרנו מה שזכרוהו רז"ל באמרם כל כהן שאינו מברך אינו מתברך וכל כהן המברך מתברך, שנאמר "ואברכה מברכיך" (בראשית יב' ג). והנה זה השם יוצא **מברכת כהנים** ר"ל שיורה על עניין הרכבות המדע מצד הרכבות העיגול. ולפיכך יודע עניינם מתוך דרכים רבים, הם שרש לכל מדע שאפשר לדעתו. ואם כן סוד **אנקתם** מצורף מתקנא. וסוד פסתם מצורף סם פת. וסוד פספסים מצורף פס פסים. וסוד דיונסים מצורף סימן דיו וסימן ידו. ויתבאר זה מעניין "פס ידא די כתבה" "מנא מנא תקל ופרסין"
 
-<sub>L5027</sub> (דניאל ה) ומן מסת היד ("מסת נדבת ידך") ומן "פסת בר" וכן רבים.
+<sub>L5027</sub> (דניאל ה) ומן מסת היד ("מסת נדבת ידך") ומן "פסת בר" וכן מרבים.
 
 > *Now their numbers. אנקתם = 591, and every phrase in the list is 591: תקופה, חמר בלי צורה, קיום הנפש, השורף, והשרף, והשעיר, שר מלאך, ראש מלך, כל ישראל, מורה שם, השכל פועל האדם, תם העולם, מכשף העולם, קץ פנים ואחור, רוח אופנים פנימי. Opposites stand side by side (the seraph and the goat, the angel and the sorcerer): one number, both sides.*
 
@@ -3026,7 +3026,7 @@ Every place in places.md, with the text before and after it. Typed works from he
 וכן ב**ברכת כהנים** בשלשת השמות שזה השם הוא שם בן שתים עשרה אותיות והוא נרמז בשם אני והו הושיעה נא. גם החכמה מגלה הגלם שסודו לחם ורמזו "ולא תשבית מלח ברית אלהיך מעל מנחתך על כל קרבנך תקריב מלח". סוד האב מגלה סוד הבא. אב הסובב הגלם הכולל החכמה והבינה. והנה השם כולו מצורף כזה:
 
     יהוה   יההו   יוהה   הוהי   הויה   ההיו
-    והיה   והוי   ויהה   היהו   היוה   ההוי
+    והיה   וההי   ויהה   היהו   היוה   ההוי
 
 > *How the Name of 12 is drawn: in threes, then reversed, then from the fifth Name forward, the seventh backward: "the Name of 12 letters, meaning words in a full combination".*
 
@@ -3306,7 +3306,7 @@ Every place in places.md, with the text before and after it. Typed works from he
 
 ### L41222–L41305
 
-- **20.** Closing parashat Shemot: the Name of 72 words from three verses holds the whole secret of ברכת כהנים, which is also threefold: 60 letters, 15 words, "והכל כהן"; כה כה כה תברכו.
+- **20.** Closing parashat Bo: the Name of 72 words from three verses holds the whole secret of ברכת כהנים, which is also threefold: 60 letters, 15 words, "והכל כהן"; כה כה כה תברכו.
 
 > *Jacob blessed through the garments, the birthright through the red dish; "ליל שמרים" (Ex 12:42) as the time of the end; the fasts of Tevet and Tammuz.*
 
