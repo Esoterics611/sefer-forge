@@ -266,19 +266,29 @@ body.he .show td { font-size: 13pt; line-height: 1.4; padding: 0.7mm 3.5mm; text
 body.he .show tr + tr td { border-top: 0.4pt solid #000000; }
 body.he .show th + th, body.he .show td + td { border-right: 0.4pt solid #000000; }
 body.he .show p.eq { font-size: 13.5pt; line-height: 1.5; text-align: center; margin: 0.6mm 0; }
-/* The booklet's last words (`close:`), under the last section on its page: the verse set as a picture, a
-   line to each verse with its words and letters under it, then the text's own blessing. Kept whole. */
-.close { break-inside: avoid; text-align: center; margin: 9mm 0 0; }
-.close .cv { margin: 0 0 9mm; }
-.close p.cvl { font-size: 22pt; font-weight: 700; line-height: 1.35; margin: 0; }
-.close p.cvn { font-family: "David Libre", "Frank Ruhl Libre", serif; font-size: 13pt; line-height: 1.3; margin: 0.5mm 0 3.5mm; }
-.close p.cvt { font-family: "David Libre", "Frank Ruhl Libre", serif; font-size: 14pt; font-weight: 700; line-height: 1.3;
-  display: inline-block; margin: 0; padding: 1.2mm 6mm 0; border-top: 0.8pt solid #000000; }
-.close p.cvs { font-size: 12.5pt; margin: 1mm 0 0; }
-.close .cq { margin: 0 6mm; }
-.close .cq::before { content: ""; display: block; width: 28mm; margin: 0 auto 8mm; border-top: 0.8pt solid #000000; }
-.close .cq p { font-size: 16.5pt; line-height: 1.55; margin: 0 0 1.5mm; text-wrap: balance; }
-.close .cq p.cqs { font-size: 12.5pt; margin-top: 2mm; }
+/* The booklet's last words. `close:`, under the last section on its page: the text's own blessing, a step
+   to a line, its verses in bold, with room around it. `end:` (class tail), under the glossary on its last
+   page: the verses themselves as a picture, with their vowels and cantillation in Keter YG (Frank Ruhl Libre
+   has no cantillation), each with its words and letters, the sum, and the text's word on it. Each kept whole. */
+@font-face {
+  font-family: "Keter YG";
+  src: url("fonts/KeterYG-Medium.ttf") format("truetype");   /* beside this stylesheet: templates/fonts */
+  font-weight: 400;
+}
+.close { break-inside: avoid; text-align: center; margin: 36mm 0 0; }   /* the blessing in the middle of the page's open space */
+.close .cq { margin: 0 4mm; }
+.close .cq p { font-size: 19pt; line-height: 1.7; margin: 0 0 4mm; text-wrap: balance; }
+.close .cq p b { font-weight: 700; }
+.close p.cqs { font-family: "David Libre", "Frank Ruhl Libre", serif; font-size: 13pt; line-height: 1.3; margin: 6mm 0 0; }
+.close.tail { margin: 9mm 0 0; }
+.close .cv::before { content: ""; display: block; width: 28mm; margin: 0 auto 6mm; border-top: 0.8pt solid #000000; }
+.close p.cvl { font-family: "Keter YG", "Frank Ruhl Libre", serif; font-weight: 400; font-size: 28pt; line-height: 1.5; margin: 0; }
+.close p.cvn { font-family: "David Libre", "Frank Ruhl Libre", serif; font-size: 12.5pt; line-height: 1.2; letter-spacing: 0.02em; margin: 0 0 2.5mm; }
+.close p.cvt { font-family: "David Libre", "Frank Ruhl Libre", serif; font-size: 15pt; font-weight: 700; line-height: 1.3;
+  display: inline-block; margin: 0.5mm 0 0; padding: 1.8mm 5mm 0; border-top: 0.8pt solid #000000; }
+.close .cvq { margin: 2mm 6mm 0; }
+.close .cvq p { font-size: 16pt; line-height: 1.45; margin: 0; }
+.close .cvq p.cqs { font-size: 13pt; margin-top: 1.5mm; }
 /* words of the source left out */
 span.om { font-size: 12.5pt; font-weight: 400; letter-spacing: 0.05em; }
 

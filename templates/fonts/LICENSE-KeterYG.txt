@@ -1,0 +1,19 @@
+Keter YG (KeterYG-Medium.ttf), from the Culmus project (Debian package culmus 0.133-1).
+Used for verses printed with their vowels and cantillation (טעמים): Frank Ruhl Libre has the vowels but no
+cantillation marks. The Bold weight is not used: it does not draw the cantillation.
+
+Copyright: 2009 Yoram Gnat (yoram.gnat@gmail.com)
+Hebrew OpenType Layout logic copyright (c) 2003 & 2007, Ralph Hancock & John Hudson. This layout logic for
+Biblical Hebrew is open source software under the MIT License; for details contact copyright holders at
+<license@tiro.com>.
+
+License: GPL-2 with the fonts exception
+ This package is distributed under the terms of GNU General Public License version 2
+ (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
+
+ As a special exception, if you create a document which uses this font, and embed this font or unaltered
+ portions of this font into the document, this font does not by itself cause the resulting document to be
+ covered by the GNU General Public License. This exception does not however invalidate any other reasons why
+ the document might be covered by the GNU General Public License. If you modify this font, you may extend this
+ exception to your version of the font, but you are not obligated to do so. If you do not wish to do so,
+ delete this exception statement from your version.

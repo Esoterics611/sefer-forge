@@ -93,3 +93,19 @@ Read as the student who has just finished the חתימה and turns to page 49 (`
 The spread 48–49: the חתימה's "אז תצליח את דרכיך ואז תשכיל" on 48 faces the blessing's last step, "ואם תשכיל
 ותצליח את דרכיך", on 49. Result: 52 pages; glossary 50–51, back cover 52; proof (`reading-a5`) clean but for p.46
 (the chart of §14 is an image, read as blank) and the back cover's missing number, both by design.
+
+## 2026-12-06, later: the blessing on 49, the verses on 51
+
+Ronnie: Abulafia's blessing alone on page 49, with room; the verses with their cantillation, their counts and
+the sum (15 + 60 = 75 = כה״ן, in מפתח השמות's words) under the glossary on page 51; the verse source line out.
+
+| Where | What might stop the reader | Decision |
+|---|---|---|
+| 49 | Without the verses beneath it, is the tie to the blessing still seen? | Its three verses are in bold: the blessing is read inside his words |
+| 49 | The page could look emptied | The blessing set in the middle of the open space, a step to a line, larger (14pt), the source line under it |
+| 51 | Verses after a glossary: do they belong? | The last page before the back: the blessing itself closes the booklet, under a rule, apart from the terms |
+| 51 | ס׳, י״ה, כה״ן as numbers | The sum line gives them in digits (15 + 60 = 75); the facing page explains גימטריא and numbers between gershayim |
+| 51 | "מספר אותיותיה": whose letters? | Printed under the verses and their counts: the blessing's. Kept |
+| 51 | The טעמים must be exact | The verses as the Aleppo-based edition prints them, copied by script, the same as the Leningrad Codex but for the Name's חולם; the PDF's text compared with the source character by character; set in Keter YG, which draws every mark (Frank Ruhl Libre has none) |
+
+Result: 52 pages; proof (`reading-a5`) as before: p.46's chart image read as blank, the back cover unnumbered.

@@ -148,20 +148,20 @@ back:
 # epigraph: and about: removed (Ronnie, 2026-12-04: "unnecessary"); the booklet opens on its first chapter
 
 # Under the חתימה, on its page (49, three quarters empty). Ronnie, 2026-12-06: "page 49 is mostly empty ...
-# either a cool image, a message, something"; of the ideas, "do 1 and 2 together": the blessing set as its
-# own picture, three verses growing 3, 5, 7 words, 15, 20, 25 letters, sixty in all (the count chapter 13
-# gives, now seen; the script counts it), then Abulafia blessing his reader with the same three verses, one
-# for each step, at the end of part two of חיי הנפש. After the signature to his student, the author blesses
-# whoever holds the booklet. The verses as the Masoretic text spells them (Sefaria, "Miqra according to the
-# Masorah", Numbers 6:24-26), vowels without cantillation; ויחנך without vav. The quotation keeps its own
-# spelling (ויחונך), as Gross prints it.
+# either a cool image, a message, something"; of the ideas, "do 1 and 2 together"; then "switch the 2 sections,
+# blessing letters on the bottom and the bottom put on top. also take out the line with the verse source -
+# instead write the significance of the 15 60 (together 75 = kohen) - bring it from the book"; "include the
+# Torah tropes and check the nikud is correct. Kabbalistically it's very important the nekudot and tropes."
+# Abulafia blessing his reader with the three verses, one for each step, at the end of part two of חיי
+# הנפש (after the signature to his student, the author blesses whoever holds the booklet); and under the
+# glossary (`end:`), the blessing itself as a picture, three verses growing 3, 5, 7 words, 15, 20, 25 letters, and the sum, 15 + 60 = 75 =
+# כה"ן, in Abulafia's own words at the end of פרשת בא in מפתח השמות. The script counts and checks the sum.
+# The verses as מקרא על פי המסורה prints them (the Aleppo Codex; Sefaria "Miqra according to the Masorah",
+# Numbers 6:24-26), vowels and cantillation, copied by script; checked mark by mark against the Leningrad
+# Codex (tanach.us): the same in every vowel, dagesh, meteg, cantillation mark, paseq and sof pasuq, but the
+# Name, which Leningrad points יְהוָה without the holam. Printed in Keter YG (templates/fonts): Frank Ruhl
+# Libre has no cantillation. The quotation keeps its own spelling (ויחונך), as Gross prints it.
 close:
-  verses:
-    lines:
-      - "יְבָרֶכְךָ יְהֹוָה וְיִשְׁמְרֶךָ"
-      - "יָאֵר יְהֹוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ"
-      - "יִשָּׂא יְהֹוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם"
-    source: "במדבר ו כד–כו"
   quote:
     work: chayei-hanefesh
     at: L10504                              # the paragraph; the words are on Gross's line L10520
@@ -170,8 +170,25 @@ close:
       ויחונך". ואם תבקש רחמים עליה בכל מאדך לעולם, "ישא יהוה פניו אליך וישם לך שלום". ואם תשכיל ותצליח
       את דרכיך, ינחך ה' תמיד והשביע בצחצחות נפשך, וישכילך ה' ברוב רחמיו וישפיע טובה עליך עושה שלום,
       והיית כגן רוה וכמוצא מים אשר לא יכזבו מימיו.
-    breaks: ["ואם תאהבה", "ואם תבקש", "ואם תשכיל"]   # a line to each step, as the verses above
+    breaks: ["ואם תאהבה", "ואם תבקש", "ואם תשכיל"]   # a line to each step, as the verses below
+    bold: quoted                            # the three verses inside it
     source: "חיי הנפש, סוף החלק השני"
+
+# Under the glossary, at the foot of page 51 (Ronnie, 2026-12-06: "there's also free space at the bottom of 51 -
+# let's keep our 49 new part without the blessings, lay it out spacially and nicely, then the letters of the
+# blessing we're working on now - put it on the bottom of 51").
+end:
+  verses:
+    lines:
+      - "יְבָרֶכְךָ֥ יְהֹוָ֖ה וְיִשְׁמְרֶֽךָ׃"
+      - "יָאֵ֨ר יְהֹוָ֧ה ׀ פָּנָ֛יו אֵלֶ֖יךָ וִֽיחֻנֶּֽךָּ׃"
+      - "יִשָּׂ֨א יְהֹוָ֤ה ׀ פָּנָיו֙ אֵלֶ֔יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃"
+    equals: "כה״ן"
+    note:
+      work: mafteach-hashemot
+      at: L41290                            # the end of פרשת בא (its heading at L40630)
+      text: 'מספר אותיותיה ס'' ותיבותיה י"ה והכל כה"ן'
+      source: "מפתח השמות, סוף פרשת בא"
 
 parts:
   - title: "חלק ראשון · שומר מצוה"

@@ -220,3 +220,15 @@ names), then Abulafia blessing his reader with the same verses, one for each ste
 booklet"). Not used: a dedication (needs a name), a notes page, a second drawing (the cover has the hands), the
 glossary moved up (the gap moves to p.51). Proof: profile `reading-a5` (A5 page, a5_style's margins), now chosen
 by itself for an A5 PDF under output/reading.
+
+Then, the same day: "switch the 2 sections ... take out the line with the verse source - instead write the significance
+of the 15 60 (together 75 = kohen) - bring it from the book"; "include the Torah tropes and check the nikud is correct";
+"there's also free space at the bottom of 51 ... put it on the bottom of 51". Page 49 holds the blessing alone (`close:`);
+under the glossary on page 51 (`end:`) the verses with their cantillation, their counts, the sum 15 + 60 = 75 = כה״ן
+(checked by the script) and מפתח השמות at the end of פרשת בא (Gross L41290): "מספר אותיותיה ס' ותיבותיה י"ה והכל
+כה"ן" (the same paragraph goes on "והיא כ"ה כ"ה כ"ה תברכו ... והנה ע"ה": three times כ"ה, 75 again; not printed). The
+verses from מקרא על פי המסורה (Aleppo) and compared with the Leningrad Codex: identical but the Name, יְהֹוָה in
+Aleppo, יְהוָה in Leningrad; the Aleppo pointing printed. Keter YG (Culmus) for the cantillation; its Bold draws none.
+The stylesheet's Frank Ruhl Libre @font-face points outside the repo (url relative to templates/), so the booklet's
+Frank Ruhl Libre is the one installed on the machine (scripts/setup-cloud.sh); Keter YG's url is relative to the
+stylesheet and loads from templates/fonts.

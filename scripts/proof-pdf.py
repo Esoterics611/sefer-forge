@@ -88,7 +88,9 @@ PROFILES = {
                    "script": ["scripts/build-reading-pack.py", "scripts/build-reading-selection.py"], "page": "A5",
                    "margins_mm": (16, 15, 17, 15),
                    "numerals": "hebrew", "running_header": False, "cover": True, "margin_slack": 3.0,
-                   "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"},
+                   # Keter YG: verses printed with their cantillation (templates/fonts, `close:` / `end:`)
+                   "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold",
+                             "KeterYG-Medium"},
                    "heading": 15.0},
     # Study explanations (scripts/build-biur.py): A4, numbered from p.1, no cover, no running header.
     "biur": {"css": "templates/biur.css", "script": "scripts/build-biur.py", "page": "A4",
