@@ -2,7 +2,9 @@
 
 Taken in for discourse 008 (`discourses/008-abulafia-kohanim/`, ברכת כהנים in his writings),
 2026-12-01, for study (nothing here is reprinted). Two copies of his works: nine typed and
-clean, and all twenty-three as OCR.
+clean, and all twenty-three as OCR. For discourse 009 (the course on the Name, `docs/name-course.md`),
+2026-12-07, Gross's later editions of four of them and of his school's שערי צדק and סולם העליה, read
+from their PDFs (section 3).
 
 ## 1. hebrew.grimoar.cz — nine works, typed
 
@@ -74,6 +76,43 @@ doubtful cell checked close up.
 break at a page, and tables of letters come out as noise. Where a work is also in part 1, quote
 it from there; otherwise check a quotation against the scan before it prints. The archive.org
 data servers that serve the PDF are not reachable from the cloud sessions; the full-text page is.
+
+## 3. Gross's later editions, read from their PDFs (`pdf/`, `school/`) — discourse 009, 2026-12-07
+
+Amnon Gross also set four of the works again, vocalized and corrected, and printed שערי צדק with
+סולם העליה. archive.org item `AbrahamAbulafiaAStarterKit` holds them (and שערי קדושה ח"ד) as
+born-digital PDFs whose fonts carry no Unicode (each subset its own cipher), or an old Mac Hebrew
+code page, so their text copies out as gibberish. `scripts/pdf-font-decode.py` reads them back
+from the type itself (skill `decode-pdf-edition`). The PDFs are in `sources/scans/abulafia-pdf/`
+(local only); the text read from each is the raw copy, never edited:
+
+| Raw copy | Works (id) | PDF pages |
+|---|---|---|
+| `pdf/sefer-hatzeruf.decoded.txt` | ספר הצירוף (`sefer-hatzeruf-pdf`): הקדמה; דרך א' (הצירוף) חלקים א-ה; דרך ב' (החשבון) חלקים א-י | 3-156 |
+| `pdf/otzar-eden-haganuz.decoded.txt` | אוצר עדן גנוז (`otzar-eden-haganuz-pdf`): הקדמה; אוצר, עדן, גנוז, חלקים א-י each | 5-377 |
+| `pdf/mafteach-hachochmot-hashemot.decoded.txt` | מפתח החכמות (`mafteach-hachochmot-pdf`), by the parashiyot of בראשית; מפתח השמות (`mafteach-hashemot-pdf`), שמות to בשלח and the rest | 8-110; 111-276 |
+| `school/shaarei-tzedek-sulam-haaliyah.decoded.txt` | שערי צדק (`shaarei-tzedek`): הקדמה, שער היוד; part 2, שער האותיות and the ten ways; סולם העליה (`sulam-haaliyah`, R. Yehuda Albotini): הקדמה and eleven chapters | 7-72; 76-188 |
+| `../arizal/shaarei-kedusha.decoded.txt` | שערי קדושה, the fourth part (`shaarei-kedusha-4`), with Gross's notes | 129-185 |
+
+`scripts/edition-import.py` makes the JSON from each work's `edition:` block in `sources.yaml`:
+- the running heads and page numbers are dropped;
+- a paragraph the page cut off is joined to its continuation;
+- sections come from the headings, so the address is **section.paragraph** (`sulam-haaliyah 7.2`);
+- the printed page is marked (⟦עמ' נה⟧ in the markdown);
+- column tables become ⟦טבלה⟧, rows of letter groups ⟦שורות⟧.
+
+Corrections, each read against the page image, are in `<raw name>.corrections.yaml`, keyed by the
+raw line a paragraph starts on.
+
+These copies are far cleaner than the OCR of section 2: quote these works from here. Still to
+correct against the page images:
+- the drop caps;
+- the three verses and the table of the 72 names with their angels in שערי קדושה ח"ד (pages
+  קלב-קלו);
+- headings set on two lines, read as two paragraphs.
+
+The decoded text of parts 1-3 of שערי קדושה is poor and not imported; Sefaria has them
+(`shaarei-kedusha`). Gross prints his own notes in the text, in parentheses or after "הערות".
 
 ## Looked for and not found (2026-12-01)
 

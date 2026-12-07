@@ -1,0 +1,110 @@
+TURNED page 128: read as set (rotation undone, crop box opened)
+codes mapped: 261; thin or split votes: 93; glyphs never read: 15 (8 codes)
+
+THIN  g1000:00a0b286a061  {'ר': 2}
+THIN  g1000:06a9f9edc776  {'ץ': 1}
+THIN  g1000:073e78a8f1fb  {'ח': 1}
+THIN  g1000:0e312bcc2542  {'ת': 1}
+THIN  g1000:1355836a9391  {'ק': 1}
+THIN  g1000:17f41bd8bf38  {',': 2}
+THIN  g1000:1f9f918aff61  {'ת': 18, 'ח': 8, 'ה': 5}
+THIN  g1000:224c412bacc8  {'ץ': 2}
+THIN  g1000:247bda7201f5  {'ל': 2, '2': 1}
+THIN  g1000:24f2b931f889  {'ה': 1}
+THIN  g1000:2bc9e24ca462  {'ז': 1, 'ו': 1}
+THIN  g1000:30e6bb70e08b  {'ד': 1}
+THIN  g1000:3161e3314ff3  {'כ': 2}
+THIN  g1000:3c2e4d908a4b  {'ז': 1}
+THIN  g1000:3ea3eacbe836  {'ן': 1}
+THIN  g1000:402d2daad7aa  {'י': 1}
+THIN  g1000:404e5c9e56ba  {'"': 9, "'": 2, 'י': 1}
+THIN  g1000:40a24b60c094  {'ג': 35, '₪': 4, 'א': 3, '6': 1}
+THIN  g1000:4141b5734ad8  {'ת': 39, 'ש': 15, '2': 1}
+THIN  g1000:45e097679bbd  {'ע': 1}
+THIN  g1000:46710097651a  {'0': 3, 'ס': 2}
+THIN  g1000:4d3200f4ee88  {'ז': 2}
+THIN  g1000:5463f6be24ba  {',': 2}
+THIN  g1000:55b80e2a44b7  {'ט': 1}
+THIN  g1000:5a01dbab749b  {'י': 2}
+THIN  g1000:5a6bc52fd207  {'ץ': 2}
+THIN  g1000:5b13a1bc6e25  {'ד': 1}
+THIN  g1000:6e648a8ef47f  {'צ': 1}
+THIN  g1000:781d109fad8d  {'ו': 1}
+THIN  g1000:7d9effa650a5  {'י': 1}
+THIN  g1000:7e40233fcf77  {'י': 4, "'": 2}
+THIN  g1000:7f75a089a9dc  {'ס': 1}
+THIN  g1000:8802fbec1dd3  {'ל': 1}
+THIN  g1000:88b8d8a3780b  {'ש': 1}
+THIN  g1000:9057b53747a5  {'ן': 1}
+THIN  g1000:905c0396d317  {'ן': 1}
+THIN  g1000:9b6c305f25ef  {'ל': 2}
+THIN  g1000:9cf35183e952  {"'": 2}
+THIN  g1000:9dc037710ea5  {'ף': 1}
+THIN  g1000:a5296ce7784d  {'ע': 2}
+THIN  g1000:a5ce1d351a57  {'נ': 1}
+THIN  g1000:a8f15b5e159d  {'ע': 1}
+THIN  g1000:b103c8fdcc32  {'.': 2}
+THIN  g1000:b556c18b6c40  {'6': 2}
+THIN  g1000:b87d85eb0a96  {'5': 2}
+THIN  g1000:bae855dc86f1  {'ש': 1}
+THIN  g1000:bc0cc0255f3b  {'ס': 2}
+THIN  g1000:bc12a89a978e  {')': 1}
+THIN  g1000:bdc651a454d5  {'ז': 15, '0': 5, '8': 2}
+THIN  g1000:c1f0c936d9db  {'ט': 28, '0': 8, 'ש': 1, 'ה': 1}
+THIN  g1000:c83c1ca34986  {'פ': 2}
+THIN  g1000:c9c7b2e72f9d  {'ם': 2}
+THIN  g1000:ca75d8183a48  {'7': 1}
+THIN  g1000:cf7612af2e0a  {'י': 1}
+THIN  g1000:d3092ca0342b  {'ק': 1}
+THIN  g1000:d3490f975441  {'ק': 1}
+THIN  g1000:d8abf819fe4c  {'ס': 6, 'ק': 2}
+THIN  g1000:da9d5193b3ba  {'צ': 1}
+THIN  g1000:dbdd1b6615f4  {'ר': 2}
+THIN  g1000:e98acfdbcc23  {'צ': 1}
+THIN  g1000:e9cf969aa422  {'כ': 2}
+THIN  g1000:e9d7407107be  {'א': 1}
+THIN  g1000:ea5cfa8f6bd3  {'ס': 1, 'ק': 1}
+THIN  g1000:eac80aaecc77  {'(': 1}
+THIN  g1000:eac9ea5bf362  {'ם': 1}
+THIN  g1000:ebcc12ce8247  {'ף': 1}
+THIN  g1000:f15e301b5e33  {'ל': 1}
+THIN  g1000:f2af6b51f14a  {'מ': 1}
+THIN  g1000:f2cb78ae0bf4  {'ר': 1}
+THIN  g1000:f3448811da7d  {'ן': 2}
+THIN  g1000:f7a11bfb8161  {'ם': 1}
+THIN  g1000:f7cce72fc948  {'נ': 1}
+THIN  g1000:fbb0943f3a2c  {'4': 1}
+THIN  g1000:fd46817a766a  {'ר': 2}
+THIN  g2048:0c206f6a76fd  {'י': 1}
+THIN  g2048:1bf9c45a5f5c  {'ב': 1}
+THIN  g2048:1c713181a2a6  {'"': 1}
+THIN  g2048:3f019fe7e8e2  {'ק': 1}
+THIN  g2048:46f2aefe88b5  {'1': 2}
+THIN  g2048:4f9ac7058b35  {'5': 1}
+THIN  g2048:50160a791685  {'0': 2}
+THIN  g2048:6f81daa4fa56  {'פ': 1}
+THIN  g2048:779554721c10  {'ג': 2}
+THIN  g2048:794e2fec2768  {'ע': 1}
+THIN  g2048:7960269d8463  {'ט': 1}
+THIN  g2048:8016e7c7bfff  {'א': 2}
+THIN  g2048:91085dc6fa53  {'ס': 2}
+THIN  g2048:99cf05e61f72  {'-': 1}
+THIN  g2048:bd8bcf92f26e  {'3': 1}
+THIN  g2048:d6efd82667ae  {'9': 1}
+THIN  g2048:de6acd3bbbdb  {':': 2, '.': 1, '8': 1}
+THIN  g2048:e8d4a4743204  {'ס': 1}
+THIN  g2048:fb5edad8f0d7  {'2': 1}
+ALONE g1000:54af23eb06d3  ל   (read as a single glyph: check against the page)
+ALONE g1000:5edcabe331ac  9   (read as a single glyph: check against the page)
+ALONE g1000:d118f130a7c8  ,   (read as a single glyph: check against the page)
+ALONE g1000:d3adcbb7991f  4   (read as a single glyph: check against the page)
+ALONE g2048:b9e25285840c  6   (read as a single glyph: check against the page)
+ALONE g2048:f0b456b08c84  2   (read as a single glyph: check against the page)
+UNREAD g1000:90d45cf7ed17  x4
+UNREAD g1000:aea3ab9937c2  x3
+UNREAD g1000:7972b083180f  x2
+UNREAD g1000:b43b2f6d49cb  x2
+UNREAD g1000:1d420aff71d6  x1
+UNREAD g1000:cb45d80a0386  x1
+UNREAD g1000:a42cdf4b3141  x1
+UNREAD g1000:11add73aaaba  x1

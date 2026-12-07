@@ -1,0 +1,74 @@
+codes mapped: 211; thin or split votes: 61; glyphs never read: 11 (4 codes)
+
+THIN  HGTYRM+TTE18A3908t00:0x5d0  {'א': 1}
+THIN  HGTYRM+TTE18A3908t00:0x5d1  {'ב': 2}
+THIN  HGTYRM+TTE18A3908t00:0x5d4  {'ה': 1}
+THIN  HGTYRM+TTE18A3908t00:0x5d6  {'ז': 1}
+THIN  HGTYRM+TTE18A3908t00:0x5d9  {'י': 1}
+THIN  HGTYRM+TTE18A3908t00:0x5df  {'ן': 1}
+THIN  HGTYRM+TTE18A3908t00:0x5e0  {'נ': 2}
+THIN  HGTYRM+TTE18A3908t00:0x5e8  {'ר': 2}
+THIN  IPVHQJ+TTE16FC900t00:0x27  {"'": 1}
+THIN  IPVHQJ+TTE16FC900t00:0x2c  {',': 1}
+THIN  IPVHQJ+TTE16FC900t00:0x2e  {'.': 1}
+THIN  IPVHQJ+TTE16FC900t00:0x30  {'0': 2}
+THIN  IPVHQJ+TTE16FC900t00:0x31  {'1': 2}
+THIN  IPVHQJ+TTE16FC900t00:0x32  {'2': 2}
+THIN  IPVHQJ+TTE16FC900t00:0x34  {'4': 1}
+THIN  IPVHQJ+TTE16FC900t00:0x35  {'5': 2}
+THIN  IPVHQJ+TTE16FC900t00:0x36  {'6': 2}
+THIN  IPVHQJ+TTE16FC900t00:0x5d6  {'ז': 2}
+THIN  IPVHQJ+TTE16FC900t00:0x5da  {'ך': 1}
+THIN  IPVHQJ+TTE16FC900t00:0x5df  {'ן': 2}
+THIN  ODNMDG+TTE18A16E8t00:0xf8e9  {'9': 1}
+THIN  RFHCWV+TTE1F4A4A0t00:0x5d4  {'ה': 1}
+THIN  RFHCWV+TTE1F4A4A0t00:0x5d5  {'ו': 1}
+THIN  RFHCWV+TTE1F4A4A0t00:0x5d7  {'ח': 1}
+THIN  RFHCWV+TTE1F4A4A0t00:0x5db  {'כ': 1}
+THIN  RFHCWV+TTE1F4A4A0t00:0x5de  {'מ': 1}
+THIN  RFHCWV+TTE1F4A4A0t00:0x5ea  {'ת': 1}
+THIN  g1000:01496cbb05f1  {'ד': 1}
+THIN  g1000:26293219bb76  {'ש': 2}
+THIN  g1000:290caaf492ee  {'ע': 2}
+THIN  g1000:2a353000b09d  {'כ': 2}
+THIN  g1000:473f014d88b9  {'ק': 2}
+THIN  g1000:62376fc398d0  {'ם': 1}
+THIN  g1000:7b0d0a88f1b4  {'ל': 1}
+THIN  g1000:90744cee682b  {'נ': 1}
+THIN  g1000:9649b083219a  {'ס': 1}
+THIN  g1000:bdc651a454d5  {'ז': 1}
+THIN  g1000:e02def78923b  {'ר': 2}
+THIN  g2048:01d310de2c26  {'?': 1}
+THIN  g2048:0e212c9d48ea  {'7': 1}
+THIN  g2048:226fb78b2f31  {'ב': 3, 'ד': 1}
+THIN  g2048:29af16165c23  {'!': 1}
+THIN  g2048:376add7049b0  {')': 2}
+THIN  g2048:42d0777dca28  {']': 2}
+THIN  g2048:435cc29344d5  {"'": 1}
+THIN  g2048:529e3bab5638  {'3': 1}
+THIN  g2048:5a7175bf0f1b  {'ש': 2}
+THIN  g2048:5d1d22761417  {'ת': 3, 'פ': 2}
+THIN  g2048:744cfb136d01  {'ד': 1}
+THIN  g2048:8889623d3830  {'[': 2}
+THIN  g2048:8c3b5733ffec  {'כ': 1}
+THIN  g2048:958c88c4c123  {'י': 3, 'פ': 1, 'ו': 1, 'ב': 1}
+THIN  g2048:a44b69e4c6dc  {'פ': 2}
+THIN  g2048:a7c983341dea  {'א': 1}
+THIN  g2048:ab7ab4e5774d  {'(': 1}
+THIN  g2048:b5eec0fd6c4f  {'ה': 1}
+THIN  g2048:b831c6da28f7  {'-': 1}
+THIN  g2048:c1979d461200  {'ס': 1, '9': 1}
+THIN  g2048:d6449e0a1625  {'ש': 2}
+THIN  g2048:dad493a6eb1c  {"'": 2}
+THIN  g2048:fdc02dad449c  {'ס': 1}
+ALONE HGTYRM+TTE18A3908t00:0x20  2   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE16FC900t00:0x20  ן   (read as a single glyph: check against the page)
+ALONE g2048:37c23acda9ee  א   (read as a single glyph: check against the page)
+ALONE g2048:7046a4766fa5  2   (read as a single glyph: check against the page)
+ALONE g2048:7f970ec98fcc  א   (read as a single glyph: check against the page)
+ALONE g2048:a919d7d80e3a  a   (read as a single glyph: check against the page)
+ALONE g2048:b0495bba0a4d  7   (read as a single glyph: check against the page)
+UNREAD g2048:7667a8517cd3  x4
+UNREAD RFHCWV+TTE1F4A4A0t00:0x20  x3
+UNREAD IPVHQJ+TTE16FC900t00:0x39  x3
+UNREAD RFHCWV+TTE1F4A4A0t00:0x5e4  x1

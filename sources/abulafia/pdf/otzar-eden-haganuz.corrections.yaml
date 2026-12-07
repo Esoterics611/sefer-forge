@@ -1,0 +1,6 @@
+# Corrections to otzar-eden-haganuz.decoded.txt (never edited), by the raw line a paragraph
+# starts on; see sources/abulafia/school/shaarei-tzedek-sulam-haaliyah.corrections.yaml.
+
+# The title of the third part ("י' חלקי גנוז", page 294, set in a Windows-1255 font) was joined
+# to the last paragraph of עדן; the section גנוז חלק א' opens after it.
+L10231: [[" é' çì÷\"é âðå\"æ", ""]]

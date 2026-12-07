@@ -43,9 +43,14 @@ def page_label(mark: str) -> str:
     return f"דף {heb(int(mark[:-1]))} ע\"{'א' if mark[-1] == 'a' else 'ב'}"
 
 
+EDITION_PAGE = re.compile(r'<i data-overlay="Pages" data-value="([^"]+)"></i>')
+
+
 def body(raw: str) -> str:
-    """A paragraph as markdown text: page marks kept as ⟦דף …⟧, other tags dropped."""
+    """A paragraph as markdown text: page marks kept as ⟦דף …⟧ (the Zohar's) or ⟦עמ' …⟧ (a
+    printed edition's, scripts/edition-import.py), other tags dropped."""
     raw = S.PAGE_MARK.sub(lambda m: f" ⟦{page_label(m.group(1))}⟧ ", raw)
+    raw = EDITION_PAGE.sub(lambda m: f" ⟦עמ' {m.group(1)}⟧ ", raw)
     return S.clean(raw)
 
 

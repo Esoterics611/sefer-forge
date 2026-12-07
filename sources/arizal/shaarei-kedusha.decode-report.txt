@@ -1,0 +1,1350 @@
+codes mapped: 1064; thin or split votes: 271; glyphs never read: 21207 (704 codes)
+
+THIN  ATRTHG+TTE1FB9398t00:0x16  {'ם': 2}
+THIN  ATRTHG+TTE1FB9398t00:0x29  {'כ': 2}
+THIN  ATRTHG+TTE1FB9398t00:0x2c  {',': 1}
+THIN  ATRTHG+TTE1FB9398t00:0x5d0  {'א': 1}
+THIN  ATRTHG+TTE1FB9398t00:0x5d3  {'ד': 1}
+THIN  ATRTHG+TTE1FB9398t00:0x5de  {'מ': 1}
+THIN  ATRTHG+TTE1FB9398t00:0x5e2  {'ע': 1}
+THIN  CIYRPL+TTE1FB9398t00:0x1d  {'כ': 1}
+THIN  CIYRPL+TTE1FB9398t00:0x22  {'י': 4, '"': 2}
+THIN  CIYRPL+TTE1FB9398t00:0x26  {'ג': 1}
+THIN  CIYRPL+TTE1FB9398t00:0x28  {'ו': 1}
+THIN  CIYRPL+TTE1FB9398t00:0x2a  {'ג': 1}
+THIN  CIYRPL+TTE1FB9398t00:0x2b  {'א': 1}
+THIN  CIYRPL+TTE1FB9398t00:0x2c  {'ם': 4, ',': 3, 'ס': 1}
+THIN  CIYRPL+TTE1FB9398t00:0x39  {'י': 1}
+THIN  CIYRPL+TTE1FB9398t00:0x3b  {'ץ': 1}
+THIN  CIYRPL+TTE1FB9398t00:0x42  {'ף': 2}
+THIN  CIYRPL+TTE1FB9398t00:0x5b7  {'י': 1}
+THIN  CIYRPL+TTE1FB9398t00:0x5d6  {'ז': 2}
+THIN  CIYRPL+TTE1FB9398t00:0x5de  {'מ': 1}
+THIN  CIYRPL+TTE1FB9398t00:0x5e1  {'ס': 2}
+THIN  CIYRPL+TTE1FB9398t00:0x5e6  {'צ': 1}
+THIN  CIYRPL+TTE1FB9398t00:0xc  {'ש': 2}
+THIN  GCCBBY+TTE20DFF48t00:0x3a  {':': 2}
+THIN  HGTYRM+TTE20734C0t00:0x5d0  {'א': 1}
+THIN  HGTYRM+TTE20734C0t00:0x5d9  {'"': 3, 'י': 1}
+THIN  JFTFGG+TTE20734C0t00:0x5d3  {'ד': 3, 'ר': 1}
+THIN  JFTFGG+TTE20734C0t00:0x5d9  {'"': 1}
+THIN  JFTFGG+TTE20734C0t00:0x5e8  {'ר': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x14  {'א': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x16  {'ו': 5, 'א': 5}
+THIN  JOJJAH+TTE1FB9398t00:0x17  {'ם': 10, 'ו': 8, 'ב': 3, 'ק': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x1a  {'ף': 4, 'א': 3, 'ת': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x1b  {'א': 2}
+THIN  JOJJAH+TTE1FB9398t00:0x1c  {'ו': 9, 'ן': 5, 'ג': 4}
+THIN  JOJJAH+TTE1FB9398t00:0x1d  {'ש': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x21  {'ש': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x22  {'"': 105, 'י': 63, "'": 1, 'צ': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x24  {'ד': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x28  {')': 33, 'ו': 8, 'ם': 1, 'ב': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x29  {'ם': 9, '(': 8, 'י': 1, 'פ': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x2c  {',': 31, 'ו': 13, 'ן': 12, '\u200f': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x2d  {'פ': 1, 'ו': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x30  {'ף': 4, 'ת': 2}
+THIN  JOJJAH+TTE1FB9398t00:0x37  {'ץ': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x39  {'ך': 8, 'א': 7}
+THIN  JOJJAH+TTE1FB9398t00:0x3c  {'ף': 3, '-': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x40  {'ף': 1, 'א': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x43  {'-': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x46  {'ץ': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x47  {'-': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x5b4  {'ל': 1, 'ן': 1}
+THIN  JOJJAH+TTE1FB9398t00:0x5b9  {'ל': 1}
+THIN  KDGXKF+TTE1FB9398t00:0x13  {'ם': 1}
+THIN  KDGXKF+TTE1FB9398t00:0x1a  {'ש': 1}
+THIN  KDGXKF+TTE1FB9398t00:0x1e  {'ב': 1}
+THIN  KDGXKF+TTE1FB9398t00:0x1f  {'ב': 7, '3': 1, 'ן': 1, 'א': 1}
+THIN  KDGXKF+TTE1FB9398t00:0x22  {'"': 25, 'י': 20, 'ו': 5, "'": 1}
+THIN  KDGXKF+TTE1FB9398t00:0x24  {'א': 2}
+THIN  KDGXKF+TTE1FB9398t00:0x26  {'ת': 1}
+THIN  KDGXKF+TTE1FB9398t00:0x27  {"'": 34, 'י': 14, 'ך': 3, 'ר': 1}
+THIN  KDGXKF+TTE1FB9398t00:0x2c  {'ו': 14, ',': 12}
+THIN  KDGXKF+TTE1FB9398t00:0x2f  {'כ': 1, 'ש': 1}
+THIN  KDGXKF+TTE1FB9398t00:0x30  {'א': 2}
+THIN  KDGXKF+TTE1FB9398t00:0x34  {'ן': 1}
+THIN  KDGXKF+TTE1FB9398t00:0x36  {'ג': 2}
+THIN  KDGXKF+TTE1FB9398t00:0x38  {'ף': 2}
+THIN  KDGXKF+TTE1FB9398t00:0x3a  {':': 5, 'ן': 3}
+THIN  KDGXKF+TTE1FB9398t00:0x43  {'ץ': 1}
+THIN  KDGXKF+TTE1FB9398t00:0x45  {'ף': 2}
+THIN  KDGXKF+TTE1FB9398t00:0x5b0  {'ס': 1}
+THIN  KDGXKF+TTE1FB9398t00:0x5e0  {'נ': 2, 'ג': 1}
+THIN  KDGXKF+TTE1FB9398t00:0xb  {'ם': 2}
+THIN  KUCEWB+TTE20DFF48t00:0x3a  {':': 1}
+THIN  LBPQCR+TTE1FB9398t00:0x18  {'א': 2}
+THIN  LBPQCR+TTE1FB9398t00:0x1d  {'ד': 1}
+THIN  LBPQCR+TTE1FB9398t00:0x22  {'"': 14, 'י': 6, "'": 1}
+THIN  LBPQCR+TTE1FB9398t00:0x23  {'ת': 2}
+THIN  LBPQCR+TTE1FB9398t00:0x29  {'ג': 2}
+THIN  LBPQCR+TTE1FB9398t00:0x32  {'ף': 1}
+THIN  LBPQCR+TTE1FB9398t00:0x33  {'א': 1}
+THIN  LBPQCR+TTE1FB9398t00:0x37  {'ך': 2}
+THIN  LBPQCR+TTE1FB9398t00:0x3b  {'ן': 2}
+THIN  LBPQCR+TTE1FB9398t00:0x44  {'ה': 1}
+THIN  LBPQCR+TTE1FB9398t00:0x5b  {']': 1}
+THIN  LBPQCR+TTE1FB9398t00:0x5b7  {'"': 1}
+THIN  LBPQCR+TTE1FB9398t00:0x5b8  {')': 1}
+THIN  LBPQCR+TTE1FB9398t00:0x5d3  {'ד': 2}
+THIN  LBPQCR+TTE1FB9398t00:0x5e1  {'ס': 2}
+THIN  LBPQCR+TTE1FB9398t00:0x5e4  {'פ': 1}
+THIN  LBPQCR+TTE1FB9398t00:0x5e6  {'צ': 2}
+THIN  LKOLOK+TTE20734C0t00:0x5d2  {'ג': 1, 'נ': 1}
+THIN  LKOLOK+TTE20734C0t00:0x5d6  {'ו': 1, 'ן': 1}
+THIN  LKOLOK+TTE20734C0t00:0x5e6  {'צ': 1}
+THIN  LWMNYZ+TTE20DFF48t00:0x3a  {':': 1}
+THIN  LYBKVP+TTE20734C0t00:0x5d2  {'ג': 2}
+THIN  LYBKVP+TTE20734C0t00:0x5d6  {'ו': 2, 'ז': 1}
+THIN  LYBKVP+TTE20734C0t00:0x5d9  {'י': 9, '"': 8}
+THIN  LYLLGS+TTE20734C0t00:0x5d0  {'א': 2}
+THIN  LYLLGS+TTE20734C0t00:0x5d1  {'ב': 2}
+THIN  LYLLGS+TTE20734C0t00:0x5d2  {'ג': 1}
+THIN  LYLLGS+TTE20734C0t00:0x5d8  {'ט': 1}
+THIN  LYLLGS+TTE20734C0t00:0x5de  {'מ': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x14  {'ו': 1, 'ש': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x18  {'ו': 13, 'ב': 8}
+THIN  MHZYFC+TTE1FB9398t00:0x19  {'ן': 1, 'כ': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x1b  {'ב': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x1c  {'פ': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x1d  {'ש': 2, 'מ': 2}
+THIN  MHZYFC+TTE1FB9398t00:0x1f  {'ם': 4, 'ו': 2}
+THIN  MHZYFC+TTE1FB9398t00:0x23  {'ו': 6, 'ש': 3}
+THIN  MHZYFC+TTE1FB9398t00:0x30  {'ש': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x33  {'ך': 1, 'ד': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x34  {'ג': 2}
+THIN  MHZYFC+TTE1FB9398t00:0x38  {'א': 2}
+THIN  MHZYFC+TTE1FB9398t00:0x3a  {':': 14, 'ף': 9, '-': 1, '.': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x3d  {'ף': 6, 'פ': 2}
+THIN  MHZYFC+TTE1FB9398t00:0x3e  {'ץ': 2}
+THIN  MHZYFC+TTE1FB9398t00:0x40  {'ג': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x45  {'ץ': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x5b0  {'ה': 1, 'א': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x5b4  {'ד': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x5b5  {'ש': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x5b7  {'ה': 1}
+THIN  MHZYFC+TTE1FB9398t00:0x5b8  {' ': 1}
+THIN  MHZYFC+TTE1FB9398t00:0xe  {'ש': 1}
+THIN  NBKGOK+TTE20DFF48t00:0x3a  {':': 1}
+THIN  NXBBUP+TTE20DFF48t00:0x3a  {':': 1}
+THIN  PESMKN+TTE20734C0t00:0x5d6  {'ז': 1}
+THIN  PESMKN+TTE20734C0t00:0x5d7  {'ז': 1}
+THIN  PESMKN+TTE20734C0t00:0x5d8  {'ט': 1}
+THIN  PESMKN+TTE20734C0t00:0x5d9  {'"': 2, 'ו': 1}
+THIN  PESMKN+TTE20734C0t00:0x5e2  {'ע': 2}
+THIN  PESMKN+TTE20734C0t00:0x5e8  {'ר': 2}
+THIN  RLSXZU+TTE20DFF48t00:0x3a  {':': 1}
+THIN  SBWBZQ+TTE1A49338t00:0x28  {')': 2}
+THIN  TFNFTN+TTE1FB9398t00:0x15  {'כ': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x1c  {'!': 1, 'ן': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x1d  {'א': 2}
+THIN  TFNFTN+TTE1FB9398t00:0x22  {'"': 69, 'י': 52}
+THIN  TFNFTN+TTE1FB9398t00:0x25  {'ת': 1, 'כ': 1, 'ל': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x27  {"'": 57, 'י': 13, '"': 1, 'ר': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x29  {'(': 8, 'ו': 2, 'ת': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x2a  {'ד': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x2b  {'א': 2}
+THIN  TFNFTN+TTE1FB9398t00:0x2d  {'ת': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x2e  {'.': 27, 'ך': 7}
+THIN  TFNFTN+TTE1FB9398t00:0x39  {'ג': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x3e  {'ץ': 2}
+THIN  TFNFTN+TTE1FB9398t00:0x40  {'פ': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x42  {'ך': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x46  {'-': 2}
+THIN  TFNFTN+TTE1FB9398t00:0x5b2  {'ב': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x5b6  {'כ': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x5b7  {'מ': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x5b8  {'ע': 2, 'ו': 1}
+THIN  TFNFTN+TTE1FB9398t00:0x5d6  {'ז': 31, 'ד': 8, 'ו': 1}
+THIN  URZKJY+TTE1FB9398t00:0x13  {'ם': 2}
+THIN  URZKJY+TTE1FB9398t00:0x16  {'א': 2}
+THIN  URZKJY+TTE1FB9398t00:0x17  {'א': 2}
+THIN  URZKJY+TTE1FB9398t00:0x1a  {'ו': 2}
+THIN  URZKJY+TTE1FB9398t00:0x1f  {'ם': 1}
+THIN  URZKJY+TTE1FB9398t00:0x22  {'"': 22, 'י': 11, 'ג': 1, 'ב': 1}
+THIN  URZKJY+TTE1FB9398t00:0x23  {'ב': 2, 'ת': 1}
+THIN  URZKJY+TTE1FB9398t00:0x28  {')': 6, 'ו': 2, 'י': 1}
+THIN  URZKJY+TTE1FB9398t00:0x2a  {'א': 1}
+THIN  URZKJY+TTE1FB9398t00:0x2d  {'ש': 1}
+THIN  URZKJY+TTE1FB9398t00:0x2e  {'.': 2, 'פ': 1}
+THIN  URZKJY+TTE1FB9398t00:0x35  {'ף': 2, 'ך': 1}
+THIN  URZKJY+TTE1FB9398t00:0x39  {'ם': 1}
+THIN  URZKJY+TTE1FB9398t00:0x3a  {':': 3, 'א': 1}
+THIN  URZKJY+TTE1FB9398t00:0x3f  {'ג': 1}
+THIN  URZKJY+TTE1FB9398t00:0x40  {'ף': 1}
+THIN  URZKJY+TTE1FB9398t00:0x5e0  {'נ': 1}
+THIN  URZKJY+TTE1FB9398t00:0x5e4  {'פ': 2}
+THIN  URZKJY+TTE1FB9398t00:0x5e6  {'צ': 1}
+THIN  URZKJY+TTE1FB9398t00:0xc  {'ו': 6, 'נ': 1, 'ב': 1}
+THIN  VLRFWH+TTE20734C0t00:0x5d0  {'א': 2}
+THIN  VLRFWH+TTE20734C0t00:0x5d1  {'ב': 2}
+THIN  VLRFWH+TTE20734C0t00:0x5d2  {'נ': 1, 'ג': 1}
+THIN  VLRFWH+TTE20734C0t00:0x5d6  {'ו': 2, 'ז': 1}
+THIN  VLRFWH+TTE20734C0t00:0x5d7  {'ז': 1}
+THIN  VLRFWH+TTE20734C0t00:0x5d8  {'ט': 2}
+THIN  VRCBAT+TTE20DFF48t00:0x3a  {':': 1}
+THIN  VRYKAP+TTE20734C0t00:0x5d0  {'א': 1}
+THIN  VRYKAP+TTE20734C0t00:0x5d1  {'ב': 1}
+THIN  VRYKAP+TTE20734C0t00:0x5d2  {':': 1}
+THIN  VRYKAP+TTE20734C0t00:0x5d6  {'ו': 2, 'ז': 1}
+THIN  VRYKAP+TTE20734C0t00:0x5d7  {'ז': 1}
+THIN  VRYKAP+TTE20734C0t00:0x5d8  {'ט': 2}
+THIN  VRYKAP+TTE20734C0t00:0x5d9  {'"': 2, '/': 1}
+THIN  VRYKAP+TTE20734C0t00:0x5dc  {'ל': 1}
+THIN  VRYKAP+TTE20734C0t00:0x5e2  {'ע': 2}
+THIN  VRYKAP+TTE20734C0t00:0x5e8  {'ר': 2}
+THIN  WQJOPO+TTE1FB9398t00:0x22  {'"': 1}
+THIN  WQJOPO+TTE1FB9398t00:0x27  {"'": 5, 'ב': 2}
+THIN  WQJOPO+TTE1FB9398t00:0x28  {'א': 1}
+THIN  WQJOPO+TTE1FB9398t00:0x2c  {',': 2}
+THIN  WQJOPO+TTE1FB9398t00:0x3a  {':': 1}
+THIN  WQJOPO+TTE1FB9398t00:0x5b7  {'ע': 1}
+THIN  WQJOPO+TTE1FB9398t00:0x5d1  {'ב': 1}
+THIN  WQJOPO+TTE1FB9398t00:0x5d2  {'ג': 2}
+THIN  WQJOPO+TTE1FB9398t00:0x5d3  {'ד': 2}
+THIN  WQJOPO+TTE1FB9398t00:0x5d5  {'ו': 2}
+THIN  WQJOPO+TTE1FB9398t00:0x5d6  {'ז': 1}
+THIN  WQJOPO+TTE1FB9398t00:0x5d8  {'ט': 1}
+THIN  WQJOPO+TTE1FB9398t00:0x5db  {'כ': 1}
+THIN  WQJOPO+TTE1FB9398t00:0x5de  {'מ': 1}
+THIN  WQJOPO+TTE1FB9398t00:0x5e4  {'פ': 1}
+THIN  WQJOPO+TTE1FB9398t00:0x5e9  {'ש': 2}
+THIN  XIMJKA+TTE1A4EA70t00:0x5  {'א': 1}
+THIN  XIMJKA+TTE1A4EA70t00:0x5d1  {'ב': 1}
+THIN  XIMJKA+TTE1A4EA70t00:0x5d3  {'ד': 1}
+THIN  XIMJKA+TTE1A4EA70t00:0x5da  {'ך': 1}
+THIN  XIMJKA+TTE1A4EA70t00:0x5e2  {'ע': 1}
+THIN  XIMJKA+TTE1A4EA70t00:0xfb35  {'ו': 1}
+THIN  XIMJKA+TTE1A4EA70t00:0xfb4b  {'ו': 2}
+THIN  g1000:073032dd3852  {'1': 1}
+THIN  g1000:07bb7fc0fa4a  {'ג': 1}
+THIN  g1000:0e312bcc2542  {'ת': 1}
+THIN  g1000:1425ac549142  {'פ': 1}
+THIN  g1000:26293219bb76  {'ש': 1}
+THIN  g1000:2a353000b09d  {'כ': 1}
+THIN  g1000:36a844256cb0  {'י': 191, '"': 54, 'ז': 1, '*': 1}
+THIN  g1000:40a24b60c094  {'ג': 2}
+THIN  g1000:473f014d88b9  {'ק': 2}
+THIN  g1000:59328d9b4685  {'ן': 2}
+THIN  g1000:5aade11ab13f  {'.': 2}
+THIN  g1000:5e2a35b1b591  {'י': 2}
+THIN  g1000:5e4734cf839e  {'"': 1}
+THIN  g1000:6280d4bda6f2  {'7': 1}
+THIN  g1000:66c33be5e988  {'פ': 1}
+THIN  g1000:66d1583bc03e  {'ך': 1}
+THIN  g1000:79a009a7e429  {'ו': 10, 'ז': 3}
+THIN  g1000:9057b53747a5  {'ן': 3, 'ץ': 1}
+THIN  g1000:90744cee682b  {'נ': 1}
+THIN  g1000:90d77f136790  {'9': 1}
+THIN  g1000:9649b083219a  {'ס': 1}
+THIN  g1000:982d7198e7a2  {'5': 1}
+THIN  g1000:9b4ea5265f9b  {'ח': 2}
+THIN  g1000:a4c21f3a1f57  {'6': 1}
+THIN  g1000:a8d4c30450f2  {'ג': 7, 'נ': 5, 'ו': 1}
+THIN  g1000:ae3521467147  {"'": 2}
+THIN  g1000:aea3ab9937c2  {'ו': 5, 'ז': 4, 'ה': 1}
+THIN  g1000:bdc651a454d5  {'ז': 1}
+THIN  g1000:ca474fc74b7e  {'ך': 2}
+THIN  g1000:cb82d4bafca1  {'4': 1}
+THIN  g1000:cbd48dcc9c7f  {':': 2}
+THIN  g1000:d3092ca0342b  {'ק': 2}
+THIN  g1000:d3adcbb7991f  {':': 1}
+THIN  g1000:df93a0aa6e00  {'ש': 1}
+THIN  g1000:dff020bce342  {'מ': 2}
+THIN  g1000:ec1a54b03f71  {'מ': 1}
+THIN  g1000:ecf0d331f56a  {'ש': 1}
+THIN  g1000:f807a60cb5c4  {'8': 1}
+THIN  g2048:0293b7d33eda  {'ן': 1}
+THIN  g2048:08b2908e426a  {'!': 1}
+THIN  g2048:181b5a60b876  {'ם': 1}
+THIN  g2048:34167a28408d  {'(': 1}
+THIN  g2048:3bb18bbabcf4  {'ד': 2}
+THIN  g2048:4327bcc2f721  {')': 1}
+THIN  g2048:5fa87360b7d4  {'א': 1}
+THIN  g2048:7b9c579a21a7  {'ת': 354, 'פ': 128, 'מ': 4, 'ס': 2}
+THIN  g2048:7e002bf8830f  {'ש': 1}
+THIN  g2048:aa73d02d4a90  {'א': 2}
+THIN  g2048:ab9d5252032c  {'ח': 1}
+THIN  g2048:b99550378836  {'מ': 1}
+THIN  g2048:d87fd40ed150  {'מ': 2}
+THIN  g2048:e1923ef82c62  {'ת': 2}
+THIN  g2048:f0b456b08c84  {';': 1}
+THIN  g2048:ff1104561ddf  {'ג': 1}
+ALONE ATRTHG+TTE1FB9398t00:0x14  ה   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x15  ב   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x1d  4   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x22  מ   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x25  ?   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x28  2   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x2b  ח   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x5b0  4   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x5b2  2   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x5b4  %   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x5b5  2   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x5b7  1   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x5b8  :   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x5b9  %   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x5d4  ה   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x5d8  0   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x5db  כ   (read as a single glyph: check against the page)
+ALONE ATRTHG+TTE1FB9398t00:0x5e8  a   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x11  א   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x1f  7   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x20  0   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x29  0   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x32  פ   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x35  2   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x40  2   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x5b0  1   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x5b1  2   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x5b5  2   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x5b8  1   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0x5b9  1   (read as a single glyph: check against the page)
+ALONE CIYRPL+TTE1FB9398t00:0xa  r   (read as a single glyph: check against the page)
+ALONE FVGQKW+TTE20DFF48t00:0x192  7   (read as a single glyph: check against the page)
+ALONE FVGQKW+TTE20DFF48t00:0x20  /   (read as a single glyph: check against the page)
+ALONE FVGQKW+TTE20DFF48t00:0x201e  7   (read as a single glyph: check against the page)
+ALONE FVGQKW+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE FVGQKW+TTE20DFF48t00:0x61  ב   (read as a single glyph: check against the page)
+ALONE FVGQKW+TTE20DFF48t00:0x7a  ת   (read as a single glyph: check against the page)
+ALONE FVGQKW+TTE20DFF48t00:0xab  ה   (read as a single glyph: check against the page)
+ALONE FVGQKW+TTE20DFF48t00:0xaf  1   (read as a single glyph: check against the page)
+ALONE FVGQKW+TTE20DFF48t00:0xc2  2   (read as a single glyph: check against the page)
+ALONE FVGQKW+TTE20DFF48t00:0xcc  א   (read as a single glyph: check against the page)
+ALONE FVGQKW+TTE20DFF48t00:0xcd  ך   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0x2021  א   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0x2c  ,   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0x2c6  ו   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0x3  -   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0x61  ב   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0x63  7   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0xaf  ר   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0xc2  2   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0xc8  2   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0xca  7   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0xcc  ם   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0xcd  ד   (read as a single glyph: check against the page)
+ALONE GCCBBY+TTE20DFF48t00:0xcf  ל   (read as a single glyph: check against the page)
+ALONE HGTYRM+TTE20734C0t00:0x20  ,   (read as a single glyph: check against the page)
+ALONE HUECVP+TTE20DFF48t00:0x2021  א   (read as a single glyph: check against the page)
+ALONE HUECVP+TTE20DFF48t00:0x2dc  :   (read as a single glyph: check against the page)
+ALONE HUECVP+TTE20DFF48t00:0x65  2   (read as a single glyph: check against the page)
+ALONE HUECVP+TTE20DFF48t00:0x70  2   (read as a single glyph: check against the page)
+ALONE HUECVP+TTE20DFF48t00:0xaf  ר   (read as a single glyph: check against the page)
+ALONE HUECVP+TTE20DFF48t00:0xc8  כ   (read as a single glyph: check against the page)
+ALONE HUECVP+TTE20DFF48t00:0xca  7   (read as a single glyph: check against the page)
+ALONE HUECVP+TTE20DFF48t00:0xce  =   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0x201a  ב   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0x201e  5   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0x2021  א   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0x2206  ו   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0x65  2   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0x69  1   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0x6b  2   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0x6e  2   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0x74  פ   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0xaf  ר   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0xc2  1   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0xcf  ל   (read as a single glyph: check against the page)
+ALONE IHNXBU+TTE20DFF48t00:0xd9  ו   (read as a single glyph: check against the page)
+ALONE INMMRW+TTE20DFF48t00:0x2021  א   (read as a single glyph: check against the page)
+ALONE INMMRW+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE INMMRW+TTE20DFF48t00:0x2206  ו   (read as a single glyph: check against the page)
+ALONE INMMRW+TTE20DFF48t00:0x61  2   (read as a single glyph: check against the page)
+ALONE INMMRW+TTE20DFF48t00:0x66  ד   (read as a single glyph: check against the page)
+ALONE INMMRW+TTE20DFF48t00:0x74  5   (read as a single glyph: check against the page)
+ALONE INMMRW+TTE20DFF48t00:0xab  ה   (read as a single glyph: check against the page)
+ALONE INMMRW+TTE20DFF48t00:0xaf  ר   (read as a single glyph: check against the page)
+ALONE INMMRW+TTE20DFF48t00:0xb7  2   (read as a single glyph: check against the page)
+ALONE INMMRW+TTE20DFF48t00:0xbb  ה   (read as a single glyph: check against the page)
+ALONE INMMRW+TTE20DFF48t00:0xd9  ו   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0x201e  ”   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0x61  ב   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0x63  7   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0x6e  כ   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0x74  פ   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0xab  ה   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0xc0  ל   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0xc1  3   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0xc2  2   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0xc8  2   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0xcd  ך   (read as a single glyph: check against the page)
+ALONE IPVHQJ+TTE20DFF48t00:0xcf  2   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x13  א   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x20  2   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x5b0  1   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x5b4  1   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x5b7  2   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x5d1  ב   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x5d2  ג   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x5d4  ה   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x5dc  3   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x5df  7   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x5e0  1   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0x5e6  1   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0xfb31  ב   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0xfb38  1   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0xfb3e  2   (read as a single glyph: check against the page)
+ALONE JDAHFL+TTE1A4EA70t00:0xfb44  ג   (read as a single glyph: check against the page)
+ALONE JFTFGG+TTE20734C0t00:0x20  ,   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x25  ה   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x36  כ   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x3b  7   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x3e  1   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x42  ה   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x5b  0   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x5b0  2   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x5b1  2   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x5b2  2   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x5b3  1   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x5b6  1   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x5b7  1   (read as a single glyph: check against the page)
+ALONE JOJJAH+TTE1FB9398t00:0x5d  ג   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x10  ?   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x12  2   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x15  ו   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x16  ד   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x18  א   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x3b  ל   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x3e  ד   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x42  ה   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x5b1  2   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x5b2  2   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x5b3  M   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x5b5  8   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x5b6  1   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0x5b8  2   (read as a single glyph: check against the page)
+ALONE KDGXKF+TTE1FB9398t00:0xf  ז   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0x201a  2   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0x201e  ד   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0x2206  ד   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0x2e  /   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0x61  ב   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0x69  ₪   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0x76  2   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0xab  ה   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0xc2  ו   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0xc8  2   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0xcd  ך   (read as a single glyph: check against the page)
+ALONE KUCEWB+TTE20DFF48t00:0xcf  ל   (read as a single glyph: check against the page)
+ALONE LBPQCR+TTE1FB9398t00:0x1f  ₪   (read as a single glyph: check against the page)
+ALONE LBPQCR+TTE1FB9398t00:0x43  1   (read as a single glyph: check against the page)
+ALONE LBPQCR+TTE1FB9398t00:0x45  7   (read as a single glyph: check against the page)
+ALONE LBPQCR+TTE1FB9398t00:0x48  -   (read as a single glyph: check against the page)
+ALONE LBPQCR+TTE1FB9398t00:0x5b0  1   (read as a single glyph: check against the page)
+ALONE LBPQCR+TTE1FB9398t00:0x5b1  2   (read as a single glyph: check against the page)
+ALONE LBPQCR+TTE1FB9398t00:0x5b2  2   (read as a single glyph: check against the page)
+ALONE LBPQCR+TTE1FB9398t00:0x5b4  1   (read as a single glyph: check against the page)
+ALONE LBPQCR+TTE1FB9398t00:0x5b6  2   (read as a single glyph: check against the page)
+ALONE LBPQCR+TTE1FB9398t00:0x5b9  %   (read as a single glyph: check against the page)
+ALONE LBPQCR+TTE1FB9398t00:0x5d  [   (read as a single glyph: check against the page)
+ALONE LKOLOK+TTE20734C0t00:0x20  ,   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0x201e  ד   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0x2206  ש   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0x2248  2   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0x2c  ,   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0x62  0   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0x65  ב   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0x70  2   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0x77  2   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0xab  ה   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0xca  7   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0xce  2   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0xcf  ל   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0xd4  r   (read as a single glyph: check against the page)
+ALONE LPDJRV+TTE20DFF48t00:0xda  a   (read as a single glyph: check against the page)
+ALONE LWMNYZ+TTE20DFF48t00:0x20  /   (read as a single glyph: check against the page)
+ALONE LWMNYZ+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE LWMNYZ+TTE20DFF48t00:0x61  ב   (read as a single glyph: check against the page)
+ALONE LWMNYZ+TTE20DFF48t00:0x65  ב   (read as a single glyph: check against the page)
+ALONE LWMNYZ+TTE20DFF48t00:0x6b  כ   (read as a single glyph: check against the page)
+ALONE LWMNYZ+TTE20DFF48t00:0xab  ה   (read as a single glyph: check against the page)
+ALONE LWMNYZ+TTE20DFF48t00:0xaf  ר   (read as a single glyph: check against the page)
+ALONE LWMNYZ+TTE20DFF48t00:0xd3  כ   (read as a single glyph: check against the page)
+ALONE LYBKVP+TTE20734C0t00:0x20  /   (read as a single glyph: check against the page)
+ALONE LYLLGS+TTE20734C0t00:0x20  ,   (read as a single glyph: check against the page)
+ALONE MFSRWP+TTE1A4EA70t00:0x5b8  2   (read as a single glyph: check against the page)
+ALONE MHZYFC+TTE1FB9398t00:0x21  2   (read as a single glyph: check against the page)
+ALONE MHZYFC+TTE1FB9398t00:0x32  א   (read as a single glyph: check against the page)
+ALONE MHZYFC+TTE1FB9398t00:0x3c  ב   (read as a single glyph: check against the page)
+ALONE MHZYFC+TTE1FB9398t00:0x42  7   (read as a single glyph: check against the page)
+ALONE MHZYFC+TTE1FB9398t00:0x5b1  2   (read as a single glyph: check against the page)
+ALONE MHZYFC+TTE1FB9398t00:0x5b2  2   (read as a single glyph: check against the page)
+ALONE MHZYFC+TTE1FB9398t00:0x5b6  [   (read as a single glyph: check against the page)
+ALONE MHZYFC+TTE1FB9398t00:0x5b9  1   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0x2c6  ו   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0x61  ב   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0x63  2   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0x65  1   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0x70  ג   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0xab  ה   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0xbf  ב   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0xc8  ”   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0xca  4   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0xcc  ם   (read as a single glyph: check against the page)
+ALONE NBKGOK+TTE20DFF48t00:0xcf  ל   (read as a single glyph: check against the page)
+ALONE NXBBUP+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE NXBBUP+TTE20DFF48t00:0x2248  2   (read as a single glyph: check against the page)
+ALONE NXBBUP+TTE20DFF48t00:0x61  ב   (read as a single glyph: check against the page)
+ALONE NXBBUP+TTE20DFF48t00:0x65  2   (read as a single glyph: check against the page)
+ALONE NXBBUP+TTE20DFF48t00:0x70  2   (read as a single glyph: check against the page)
+ALONE NXBBUP+TTE20DFF48t00:0xc2  2   (read as a single glyph: check against the page)
+ALONE NXBBUP+TTE20DFF48t00:0xc8  2   (read as a single glyph: check against the page)
+ALONE NXBBUP+TTE20DFF48t00:0xca  7   (read as a single glyph: check against the page)
+ALONE ODNMDG+TTE1A49338t00:0x20  /   (read as a single glyph: check against the page)
+ALONE ODNMDG+TTE1FC9450t00:0x20  /   (read as a single glyph: check against the page)
+ALONE PESMKN+TTE20734C0t00:0x20  /   (read as a single glyph: check against the page)
+ALONE QHLBEE+TTE20DFF48t00:0x201e  ד   (read as a single glyph: check against the page)
+ALONE QHLBEE+TTE20DFF48t00:0x2dc  :   (read as a single glyph: check against the page)
+ALONE QHLBEE+TTE20DFF48t00:0x2e  .   (read as a single glyph: check against the page)
+ALONE QHLBEE+TTE20DFF48t00:0x63  "   (read as a single glyph: check against the page)
+ALONE QHLBEE+TTE20DFF48t00:0x65  ₪   (read as a single glyph: check against the page)
+ALONE QHLBEE+TTE20DFF48t00:0xac  1   (read as a single glyph: check against the page)
+ALONE QHLBEE+TTE20DFF48t00:0xc0  ד   (read as a single glyph: check against the page)
+ALONE QHLBEE+TTE20DFF48t00:0xcd  ד   (read as a single glyph: check against the page)
+ALONE QHLBEE+TTE20DFF48t00:0xd2  0   (read as a single glyph: check against the page)
+ALONE RLSXZU+TTE20DFF48t00:0x201a  ו   (read as a single glyph: check against the page)
+ALONE RLSXZU+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE RLSXZU+TTE20DFF48t00:0x2248  2   (read as a single glyph: check against the page)
+ALONE RLSXZU+TTE20DFF48t00:0x70  2   (read as a single glyph: check against the page)
+ALONE RLSXZU+TTE20DFF48t00:0x77  2   (read as a single glyph: check against the page)
+ALONE RLSXZU+TTE20DFF48t00:0xab  ה   (read as a single glyph: check against the page)
+ALONE RLSXZU+TTE20DFF48t00:0xc2  2   (read as a single glyph: check against the page)
+ALONE RLSXZU+TTE20DFF48t00:0xc8  2   (read as a single glyph: check against the page)
+ALONE SBWBZQ+TTE1A49338t00:0x20  ,   (read as a single glyph: check against the page)
+ALONE SBWBZQ+TTE1A49338t00:0x29  (   (read as a single glyph: check against the page)
+ALONE SBWBZQ+TTE1A49338t00:0x2e  .   (read as a single glyph: check against the page)
+ALONE TFNFTN+TTE1FB9398t00:0x1e  מ   (read as a single glyph: check against the page)
+ALONE TFNFTN+TTE1FB9398t00:0x26  ל   (read as a single glyph: check against the page)
+ALONE TFNFTN+TTE1FB9398t00:0x3f  2   (read as a single glyph: check against the page)
+ALONE TFNFTN+TTE1FB9398t00:0x45  2   (read as a single glyph: check against the page)
+ALONE TFNFTN+TTE1FB9398t00:0x5b  1   (read as a single glyph: check against the page)
+ALONE TFNFTN+TTE1FB9398t00:0x5b0  '   (read as a single glyph: check against the page)
+ALONE TFNFTN+TTE1FB9398t00:0x5b1  2   (read as a single glyph: check against the page)
+ALONE TFNFTN+TTE1FB9398t00:0x5b3  M   (read as a single glyph: check against the page)
+ALONE TFNFTN+TTE1FB9398t00:0x5b5  :   (read as a single glyph: check against the page)
+ALONE TFNFTN+TTE1FB9398t00:0x5b9  1   (read as a single glyph: check against the page)
+ALONE TFNFTN+TTE1FB9398t00:0x5d  1   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0x201e  7   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0x61  ב   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0x62  1   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0x63  י   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0x70  2   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0xa1  א   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0xaf  ר   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0xc8  2   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0xca  ו   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0xcd  ?   (read as a single glyph: check against the page)
+ALONE UNDHHB+TTE20DFF48t00:0xcf  ל   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x14  2   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x1c  ך   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x21  פ   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x30  1   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x36  4   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x3c  ת   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x43  2   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x44  2   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x5b1  2   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x5b2  2   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x5b5  2   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x5b6  1   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x5b7  ה   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x5b8  :   (read as a single glyph: check against the page)
+ALONE URZKJY+TTE1FB9398t00:0x5b9  1   (read as a single glyph: check against the page)
+ALONE VFQVYH+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE VFQVYH+TTE20DFF48t00:0x2248  1   (read as a single glyph: check against the page)
+ALONE VFQVYH+TTE20DFF48t00:0x2dc  2   (read as a single glyph: check against the page)
+ALONE VFQVYH+TTE20DFF48t00:0xab  ה   (read as a single glyph: check against the page)
+ALONE VFQVYH+TTE20DFF48t00:0xaf  ר   (read as a single glyph: check against the page)
+ALONE VFQVYH+TTE20DFF48t00:0xbb  ה   (read as a single glyph: check against the page)
+ALONE VFQVYH+TTE20DFF48t00:0xd9  <   (read as a single glyph: check against the page)
+ALONE VRCBAT+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE VRCBAT+TTE20DFF48t00:0x62  ג   (read as a single glyph: check against the page)
+ALONE VRCBAT+TTE20DFF48t00:0x6b  כ   (read as a single glyph: check against the page)
+ALONE VRCBAT+TTE20DFF48t00:0x70  2   (read as a single glyph: check against the page)
+ALONE VRCBAT+TTE20DFF48t00:0xab  ה   (read as a single glyph: check against the page)
+ALONE VRHUGW+TTE20DFF48t00:0x201a  ו   (read as a single glyph: check against the page)
+ALONE VRHUGW+TTE20DFF48t00:0x201e  ד   (read as a single glyph: check against the page)
+ALONE VRHUGW+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE VRHUGW+TTE20DFF48t00:0x63  -   (read as a single glyph: check against the page)
+ALONE VRHUGW+TTE20DFF48t00:0xab  ה   (read as a single glyph: check against the page)
+ALONE VRHUGW+TTE20DFF48t00:0xaf  3   (read as a single glyph: check against the page)
+ALONE VRHUGW+TTE20DFF48t00:0xc8  .   (read as a single glyph: check against the page)
+ALONE VRHUGW+TTE20DFF48t00:0xcf  ל   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x17  ד   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x1a  ד   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x1b  7   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x1f  ק   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x29  0   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x36  פ   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x38  7   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x3b  א   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x5b0  1   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x5b1  2   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x5b2  2   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x5b5  ק   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x5b8  1   (read as a single glyph: check against the page)
+ALONE WQJOPO+TTE1FB9398t00:0x5b9  1   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x20  /   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x2e  .   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x5b0  ו   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x5b2  1   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x5b5  1   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x5b6  2   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x5b7  2   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x5b8  1   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x5d4  ה   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x5d5  2   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x5db  2   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x5df  :   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0x5e0  5   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0xfb32  5   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0xfb33  ד   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE1A4EA70t00:0xfb3e  מ   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE20DFF48t00:0x2030  ה   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE20DFF48t00:0x2c  .   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE20DFF48t00:0x2dc  ?   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE20DFF48t00:0x3a  1   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE20DFF48t00:0x4d  ש   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE20DFF48t00:0x6e  7   (read as a single glyph: check against the page)
+ALONE XIMJKA+TTE20DFF48t00:0xd4  2   (read as a single glyph: check against the page)
+ALONE ZBPUFD+TTE20DFF48t00:0x18  2   (read as a single glyph: check against the page)
+ALONE ZBPUFD+TTE20DFF48t00:0x2248  )   (read as a single glyph: check against the page)
+ALONE ZBPUFD+TTE20DFF48t00:0x2c6  ו   (read as a single glyph: check against the page)
+ALONE ZBPUFD+TTE20DFF48t00:0x4e  2   (read as a single glyph: check against the page)
+ALONE ZBPUFD+TTE20DFF48t00:0x61  2   (read as a single glyph: check against the page)
+ALONE ZBPUFD+TTE20DFF48t00:0x7a  ת   (read as a single glyph: check against the page)
+ALONE ZBPUFD+TTE20DFF48t00:0xaf  ר   (read as a single glyph: check against the page)
+ALONE ZBPUFD+TTE20DFF48t00:0xd3  מ   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5b0  1   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5b2  ל   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5b4  מ   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5b5  מ   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5b7  ל   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5b8  :   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5d1  ב   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5d4  ה   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5d9  0   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5db  כ   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5e0  p   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0x5e6  1   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0xfb32  5   (read as a single glyph: check against the page)
+ALONE ZVBUUH+TTE1A4EA70t00:0xfb35  1   (read as a single glyph: check against the page)
+ALONE g1000:447dbad957ce  0   (read as a single glyph: check against the page)
+ALONE g1000:537e78c0c12f  3   (read as a single glyph: check against the page)
+ALONE g1000:a5a300c24a82  2   (read as a single glyph: check against the page)
+ALONE g2048:0fba3b09d7af  ד   (read as a single glyph: check against the page)
+ALONE g2048:3544f2012c74  ב   (read as a single glyph: check against the page)
+ALONE g2048:958c88c4c123  :   (read as a single glyph: check against the page)
+ALONE g2048:cd23c877a26a  כ   (read as a single glyph: check against the page)
+UNREAD URZKJY+TTE1FB9398t00:0x20  x2141
+UNREAD JOJJAH+TTE1FB9398t00:0x5b8  x1969
+UNREAD KDGXKF+TTE1FB9398t00:0x5b7  x1447
+UNREAD KDGXKF+TTE1FB9398t00:0x5b4  x1377
+UNREAD TFNFTN+TTE1FB9398t00:0x5b4  x1303
+UNREAD URZKJY+TTE1FB9398t00:0x5b0  x1107
+UNREAD LBPQCR+TTE1FB9398t00:0x20  x1073
+UNREAD JOJJAH+TTE1FB9398t00:0x5b5  x925
+UNREAD URZKJY+TTE1FB9398t00:0x5b4  x661
+UNREAD CIYRPL+TTE1FB9398t00:0x5b4  x607
+UNREAD CIYRPL+TTE1FB9398t00:0x5b6  x303
+UNREAD ATRTHG+TTE1FB9398t00:0x20  x196
+UNREAD WQJOPO+TTE1FB9398t00:0x5b4  x179
+UNREAD LBPQCR+TTE1FB9398t00:0x5b5  x172
+UNREAD WQJOPO+TTE1FB9398t00:0x5d9  x169
+UNREAD KDGXKF+TTE1FB9398t00:0x5b9  x163
+UNREAD CIYRPL+TTE1FB9398t00:0x5e0  x158
+UNREAD JOJJAH+TTE1FB9398t00:0x31  x150
+UNREAD MHZYFC+TTE1FB9398t00:0x2f  x126
+UNREAD MHZYFC+TTE1FB9398t00:0x25  x126
+UNREAD CIYRPL+TTE1FB9398t00:0x16  x121
+UNREAD VLRFWH+TTE20734C0t00:0x20  x120
+UNREAD CIYRPL+TTE1FB9398t00:0x5b2  x109
+UNREAD KDGXKF+TTE1FB9398t00:0x21  x109
+UNREAD JOJJAH+TTE1FB9398t00:0x2f  x105
+UNREAD VRYKAP+TTE20734C0t00:0x20  x102
+UNREAD KDGXKF+TTE1FB9398t00:0x35  x98
+UNREAD CIYRPL+TTE1FB9398t00:0x23  x96
+UNREAD CIYRPL+TTE1FB9398t00:0x25  x90
+UNREAD URZKJY+TTE1FB9398t00:0x32  x88
+UNREAD KDGXKF+TTE1FB9398t00:0x1c  x88
+UNREAD GCCBBY+TTE20DFF48t00:0x20  x87
+UNREAD JOJJAH+TTE1FB9398t00:0x32  x78
+UNREAD TFNFTN+TTE1FB9398t00:0x37  x76
+UNREAD MHZYFC+TTE1FB9398t00:0x31  x75
+UNREAD CIYRPL+TTE1FB9398t00:0x5e4  x73
+UNREAD GCCBBY+TTE20DFF48t00:0xbf  x72
+UNREAD WQJOPO+TTE1FB9398t00:0x5b6  x68
+UNREAD TFNFTN+TTE1FB9398t00:0x3b  x63
+UNREAD GCCBBY+TTE20DFF48t00:0xab  x62
+UNREAD URZKJY+TTE1FB9398t00:0x1e  x61
+UNREAD CIYRPL+TTE1FB9398t00:0x33  x61
+UNREAD URZKJY+TTE1FB9398t00:0x41  x54
+UNREAD TFNFTN+TTE1FB9398t00:0x36  x52
+UNREAD MHZYFC+TTE1FB9398t00:0x16  x52
+UNREAD URZKJY+TTE1FB9398t00:0x25  x51
+UNREAD WQJOPO+TTE1FB9398t00:0x1d  x51
+UNREAD GCCBBY+TTE20DFF48t00:0x192  x50
+UNREAD ATRTHG+TTE1FB9398t00:0x5dc  x50
+UNREAD KDGXKF+TTE1FB9398t00:0x41  x49
+UNREAD WQJOPO+TTE1FB9398t00:0xa  x49
+UNREAD URZKJY+TTE1FB9398t00:0x29  x48
+UNREAD KDGXKF+TTE1FB9398t00:0x33  x48
+UNREAD KDGXKF+TTE1FB9398t00:0xc  x48
+UNREAD GCCBBY+TTE20DFF48t00:0xbb  x47
+UNREAD JOJJAH+TTE1FB9398t00:0x34  x46
+UNREAD JOJJAH+TTE1FB9398t00:0x3f  x45
+UNREAD URZKJY+TTE1FB9398t00:0x31  x45
+UNREAD KDGXKF+TTE1FB9398t00:0x37  x45
+UNREAD ATRTHG+TTE1FB9398t00:0x2e  x45
+UNREAD MHZYFC+TTE1FB9398t00:0x37  x44
+UNREAD KUCEWB+TTE20DFF48t00:0x20  x42
+UNREAD ATRTHG+TTE1FB9398t00:0x5ea  x42
+UNREAD WQJOPO+TTE1FB9398t00:0x5e0  x42
+UNREAD TFNFTN+TTE1FB9398t00:0x41  x41
+UNREAD UNDHHB+TTE20DFF48t00:0x20  x40
+UNREAD URZKJY+TTE1FB9398t00:0x3b  x39
+UNREAD JOJJAH+TTE1FB9398t00:0x3d  x36
+UNREAD WQJOPO+TTE1FB9398t00:0xf  x36
+UNREAD KDGXKF+TTE1FB9398t00:0x39  x35
+UNREAD ATRTHG+TTE1FB9398t00:0x11  x34
+UNREAD ATRTHG+TTE1FB9398t00:0x5b6  x34
+UNREAD CIYRPL+TTE1FB9398t00:0x5d2  x33
+UNREAD MHZYFC+TTE1FB9398t00:0x2d  x33
+UNREAD UNDHHB+TTE20DFF48t00:0xbf  x32
+UNREAD UNDHHB+TTE20DFF48t00:0x192  x32
+UNREAD MHZYFC+TTE1FB9398t00:0x3f  x31
+UNREAD GCCBBY+TTE20DFF48t00:0x2026  x30
+UNREAD KDGXKF+TTE1FB9398t00:0x40  x30
+UNREAD LBPQCR+TTE1FB9398t00:0x10  x29
+UNREAD LBPQCR+TTE1FB9398t00:0xd  x29
+UNREAD GCCBBY+TTE20DFF48t00:0x2d9  x29
+UNREAD TFNFTN+TTE1FB9398t00:0x3c  x29
+UNREAD GCCBBY+TTE20DFF48t00:0x65  x28
+UNREAD KUCEWB+TTE20DFF48t00:0xbb  x28
+UNREAD JOJJAH+TTE1FB9398t00:0x41  x27
+UNREAD GCCBBY+TTE20DFF48t00:0x2248  x27
+UNREAD GCCBBY+TTE20DFF48t00:0x2206  x26
+UNREAD ATRTHG+TTE1FB9398t00:0x5d5  x26
+UNREAD JOJJAH+TTE1FB9398t00:0x23  x25
+UNREAD TFNFTN+TTE1FB9398t00:0x31  x25
+UNREAD QHLBEE+TTE20DFF48t00:0x20  x24
+UNREAD URZKJY+TTE1FB9398t00:0x2f  x24
+UNREAD INMMRW+TTE20DFF48t00:0xbf  x24
+UNREAD KDGXKF+TTE1FB9398t00:0x2a  x24
+UNREAD MHZYFC+TTE1FB9398t00:0xf  x23
+UNREAD GCCBBY+TTE20DFF48t00:0xd3  x23
+UNREAD GCCBBY+TTE20DFF48t00:0x4c  x23
+UNREAD KUCEWB+TTE20DFF48t00:0xbf  x23
+UNREAD URZKJY+TTE1FB9398t00:0x19  x23
+UNREAD JOJJAH+TTE1FB9398t00:0xf  x23
+UNREAD LPDJRV+TTE20DFF48t00:0xbf  x23
+UNREAD MHZYFC+TTE1FB9398t00:0x44  x21
+UNREAD UNDHHB+TTE20DFF48t00:0xab  x21
+UNREAD CIYRPL+TTE1FB9398t00:0x38  x21
+UNREAD LPDJRV+TTE20DFF48t00:0x20  x21
+UNREAD JOJJAH+TTE1FB9398t00:0x15  x20
+UNREAD VFQVYH+TTE20DFF48t00:0x192  x20
+UNREAD GCCBBY+TTE20DFF48t00:0xda  x20
+UNREAD WQJOPO+TTE1FB9398t00:0x5e6  x20
+UNREAD LBPQCR+TTE1FB9398t00:0x34  x19
+UNREAD URZKJY+TTE1FB9398t00:0x42  x18
+UNREAD LBPQCR+TTE1FB9398t00:0x39  x18
+UNREAD IHNXBU+TTE20DFF48t00:0x20  x18
+UNREAD ATRTHG+TTE1FB9398t00:0x5d7  x18
+UNREAD ATRTHG+TTE1FB9398t00:0x5d1  x18
+UNREAD IPVHQJ+TTE20DFF48t00:0xbf  x17
+UNREAD UNDHHB+TTE20DFF48t00:0xbb  x17
+UNREAD VFQVYH+TTE20DFF48t00:0xc8  x17
+UNREAD MHZYFC+TTE1FB9398t00:0x41  x17
+UNREAD URZKJY+TTE1FB9398t00:0x24  x17
+UNREAD LBPQCR+TTE1FB9398t00:0x36  x16
+UNREAD LBPQCR+TTE1FB9398t00:0x3d  x16
+UNREAD UNDHHB+TTE20DFF48t00:0x2248  x16
+UNREAD CIYRPL+TTE1FB9398t00:0x37  x16
+UNREAD ATRTHG+TTE1FB9398t00:0x27  x16
+UNREAD ATRTHG+TTE1FB9398t00:0x5e4  x16
+UNREAD VRHUGW+TTE20DFF48t00:0xbf  x16
+UNREAD JOJJAH+TTE1FB9398t00:0x33  x15
+UNREAD URZKJY+TTE1FB9398t00:0x1d  x15
+UNREAD KDGXKF+TTE1FB9398t00:0x3d  x15
+UNREAD QHLBEE+TTE20DFF48t00:0xbf  x14
+UNREAD MHZYFC+TTE1FB9398t00:0x43  x14
+UNREAD UNDHHB+TTE20DFF48t00:0xc2  x14
+UNREAD UNDHHB+TTE20DFF48t00:0xd3  x14
+UNREAD GCCBBY+TTE20DFF48t00:0xc1  x14
+UNREAD CIYRPL+TTE1FB9398t00:0x3e  x14
+UNREAD IHNXBU+TTE20DFF48t00:0xbf  x14
+UNREAD TFNFTN+TTE1FB9398t00:0x44  x14
+UNREAD ATRTHG+TTE1FB9398t00:0x5e7  x14
+UNREAD LPDJRV+TTE20DFF48t00:0xc2  x14
+UNREAD QHLBEE+TTE20DFF48t00:0x2030  x13
+UNREAD HUECVP+TTE20DFF48t00:0xbf  x13
+UNREAD UNDHHB+TTE20DFF48t00:0x2021  x13
+UNREAD KUCEWB+TTE20DFF48t00:0xaf  x13
+UNREAD CIYRPL+TTE1FB9398t00:0x3f  x13
+UNREAD INMMRW+TTE20DFF48t00:0xc2  x13
+UNREAD TFNFTN+TTE1FB9398t00:0x47  x13
+UNREAD NXBBUP+TTE20DFF48t00:0xbf  x13
+UNREAD LPDJRV+TTE20DFF48t00:0x192  x13
+UNREAD RLSXZU+TTE20DFF48t00:0x192  x13
+UNREAD LBPQCR+TTE1FB9398t00:0x3f  x12
+UNREAD GCCBBY+TTE20DFF48t00:0x201e  x12
+UNREAD GCCBBY+TTE20DFF48t00:0x2dc  x12
+UNREAD KUCEWB+TTE20DFF48t00:0x192  x12
+UNREAD CIYRPL+TTE1FB9398t00:0x3c  x12
+UNREAD IHNXBU+TTE20DFF48t00:0xab  x12
+UNREAD IHNXBU+TTE20DFF48t00:0xbb  x12
+UNREAD MHZYFC+TTE1FB9398t00:0xc  x12
+UNREAD TFNFTN+TTE1FB9398t00:0x30  x12
+UNREAD ATRTHG+TTE1FB9398t00:0x5e0  x12
+UNREAD VRHUGW+TTE20DFF48t00:0x20  x12
+UNREAD QHLBEE+TTE20DFF48t00:0xc8  x11
+UNREAD QHLBEE+TTE20DFF48t00:0x192  x11
+UNREAD HUECVP+TTE20DFF48t00:0xc2  x11
+UNREAD UNDHHB+TTE20DFF48t00:0xda  x11
+UNREAD UNDHHB+TTE20DFF48t00:0x65  x11
+UNREAD UNDHHB+TTE20DFF48t00:0xcc  x11
+UNREAD VFQVYH+TTE20DFF48t00:0xbf  x11
+UNREAD GCCBBY+TTE20DFF48t00:0x4d  x11
+UNREAD GCCBBY+TTE20DFF48t00:0xac  x11
+UNREAD GCCBBY+TTE20DFF48t00:0xb7  x11
+UNREAD NXBBUP+TTE20DFF48t00:0xab  x11
+UNREAD VRHUGW+TTE20DFF48t00:0x192  x11
+UNREAD WQJOPO+TTE1FB9398t00:0x13  x11
+UNREAD WQJOPO+TTE1FB9398t00:0x5e1  x11
+UNREAD WQJOPO+TTE1FB9398t00:0x31  x11
+UNREAD WQJOPO+TTE1FB9398t00:0x34  x11
+UNREAD QHLBEE+TTE20DFF48t00:0xbb  x10
+UNREAD QHLBEE+TTE20DFF48t00:0xab  x10
+UNREAD QHLBEE+TTE20DFF48t00:0x2206  x10
+UNREAD IPVHQJ+TTE20DFF48t00:0x20  x10
+UNREAD VFQVYH+TTE20DFF48t00:0x20  x10
+UNREAD KUCEWB+TTE20DFF48t00:0x2021  x10
+UNREAD XIMJKA+TTE1A4EA70t00:0x5b4  x10
+UNREAD NBKGOK+TTE20DFF48t00:0x20  x10
+UNREAD IHNXBU+TTE20DFF48t00:0x192  x10
+UNREAD INMMRW+TTE20DFF48t00:0x20  x10
+UNREAD ZBPUFD+TTE20DFF48t00:0x20  x10
+UNREAD NXBBUP+TTE20DFF48t00:0x192  x10
+UNREAD QHLBEE+TTE20DFF48t00:0xc2  x9
+UNREAD QHLBEE+TTE20DFF48t00:0x2248  x9
+UNREAD UNDHHB+TTE20DFF48t00:0x2dc  x9
+UNREAD XIMJKA+TTE1A4EA70t00:0x5e8  x9
+UNREAD XIMJKA+TTE20DFF48t00:0xbf  x9
+UNREAD CIYRPL+TTE1FB9398t00:0x31  x9
+UNREAD INMMRW+TTE20DFF48t00:0x65  x9
+UNREAD FVGQKW+TTE20DFF48t00:0xbb  x9
+UNREAD RLSXZU+TTE20DFF48t00:0x20  x9
+UNREAD WQJOPO+TTE1FB9398t00:0x26  x9
+UNREAD WQJOPO+TTE1FB9398t00:0x2b  x9
+UNREAD WQJOPO+TTE1FB9398t00:0x3e  x9
+UNREAD HUECVP+TTE20DFF48t00:0xbb  x8
+UNREAD IPVHQJ+TTE20DFF48t00:0x2026  x8
+UNREAD LBPQCR+TTE1FB9398t00:0x3c  x8
+UNREAD UNDHHB+TTE20DFF48t00:0xb7  x8
+UNREAD UNDHHB+TTE20DFF48t00:0x2026  x8
+UNREAD GCCBBY+TTE20DFF48t00:0x70  x8
+UNREAD CIYRPL+TTE1FB9398t00:0x2f  x8
+UNREAD XIMJKA+TTE20DFF48t00:0xc2  x8
+UNREAD URZKJY+TTE1FB9398t00:0x38  x8
+UNREAD URZKJY+TTE1FB9398t00:0x3e  x8
+UNREAD FVGQKW+TTE20DFF48t00:0xbf  x8
+UNREAD ATRTHG+TTE1FB9398t00:0x5e6  x8
+UNREAD NXBBUP+TTE20DFF48t00:0x20  x8
+UNREAD NXBBUP+TTE20DFF48t00:0xbb  x8
+UNREAD RLSXZU+TTE20DFF48t00:0xbf  x8
+UNREAD QHLBEE+TTE20DFF48t00:0xcf  x7
+UNREAD QHLBEE+TTE20DFF48t00:0xc1  x7
+UNREAD HUECVP+TTE20DFF48t00:0xab  x7
+UNREAD HUECVP+TTE20DFF48t00:0x2030  x7
+UNREAD HUECVP+TTE20DFF48t00:0x20  x7
+UNREAD UNDHHB+TTE20DFF48t00:0x2d9  x7
+UNREAD GCCBBY+TTE20DFF48t00:0x7a  x7
+UNREAD GCCBBY+TTE20DFF48t00:0xd4  x7
+UNREAD KUCEWB+TTE20DFF48t00:0xda  x7
+UNREAD XIMJKA+TTE1A4EA70t00:0xfb2a  x7
+UNREAD CIYRPL+TTE1FB9398t00:0x41  x7
+UNREAD XIMJKA+TTE1A4EA70t00:0x5d9  x7
+UNREAD XIMJKA+TTE20DFF48t00:0x20  x7
+UNREAD XIMJKA+TTE20DFF48t00:0xbb  x7
+UNREAD NBKGOK+TTE20DFF48t00:0xaf  x7
+UNREAD NBKGOK+TTE20DFF48t00:0x192  x7
+UNREAD NBKGOK+TTE20DFF48t00:0xbb  x7
+UNREAD INMMRW+TTE20DFF48t00:0x192  x7
+UNREAD INMMRW+TTE20DFF48t00:0x2d9  x7
+UNREAD TFNFTN+TTE1FB9398t00:0x33  x7
+UNREAD KDGXKF+TTE1FB9398t00:0x44  x7
+UNREAD ATRTHG+TTE1FB9398t00:0x30  x7
+UNREAD LPDJRV+TTE20DFF48t00:0xaf  x7
+UNREAD LPDJRV+TTE20DFF48t00:0xc8  x7
+UNREAD LPDJRV+TTE20DFF48t00:0xbb  x7
+UNREAD LPDJRV+TTE20DFF48t00:0xb  x7
+UNREAD VRHUGW+TTE20DFF48t00:0xbb  x7
+UNREAD QHLBEE+TTE20DFF48t00:0xaf  x6
+UNREAD URZKJY+TTE1FB9398t00:0x3d  x6
+UNREAD UNDHHB+TTE20DFF48t00:0x2c6  x6
+UNREAD UNDHHB+TTE20DFF48t00:0x7a  x6
+UNREAD VFQVYH+TTE20DFF48t00:0x2021  x6
+UNREAD VFQVYH+TTE20DFF48t00:0xc2  x6
+UNREAD VFQVYH+TTE20DFF48t00:0x4c  x6
+UNREAD JOJJAH+TTE1FB9398t00:0x44  x6
+UNREAD GCCBBY+TTE20DFF48t00:0x69  x6
+UNREAD KUCEWB+TTE20DFF48t00:0x6b  x6
+UNREAD KUCEWB+TTE20DFF48t00:0xc1  x6
+UNREAD XIMJKA+TTE1A4EA70t00:0xfb4a  x6
+UNREAD XIMJKA+TTE1A4EA70t00:0x5dc  x6
+UNREAD URZKJY+TTE1FB9398t00:0x26  x6
+UNREAD NBKGOK+TTE20DFF48t00:0xc2  x6
+UNREAD IHNXBU+TTE20DFF48t00:0xc8  x6
+UNREAD INMMRW+TTE20DFF48t00:0xda  x6
+UNREAD INMMRW+TTE20DFF48t00:0x2026  x6
+UNREAD INMMRW+TTE20DFF48t00:0x12  x6
+UNREAD TFNFTN+TTE1FB9398t00:0x35  x6
+UNREAD FVGQKW+TTE20DFF48t00:0x2021  x6
+UNREAD ATRTHG+TTE1FB9398t00:0x5d2  x6
+UNREAD VRCBAT+TTE20DFF48t00:0x20  x6
+UNREAD ATRTHG+TTE1FB9398t00:0x1a  x6
+UNREAD ATRTHG+TTE1FB9398t00:0x35  x6
+UNREAD ATRTHG+TTE1FB9398t00:0x34  x6
+UNREAD LPDJRV+TTE20DFF48t00:0x2026  x6
+UNREAD QHLBEE+TTE20DFF48t00:0x4c  x5
+UNREAD HUECVP+TTE20DFF48t00:0x192  x5
+UNREAD HUECVP+TTE20DFF48t00:0x2026  x5
+UNREAD IPVHQJ+TTE20DFF48t00:0x192  x5
+UNREAD IPVHQJ+TTE20DFF48t00:0xbb  x5
+UNREAD UNDHHB+TTE20DFF48t00:0x4c  x5
+UNREAD UNDHHB+TTE20DFF48t00:0x3a  x5
+UNREAD VFQVYH+TTE20DFF48t00:0x4d  x5
+UNREAD GCCBBY+TTE20DFF48t00:0xd2  x5
+UNREAD KUCEWB+TTE20DFF48t00:0x2026  x5
+UNREAD KUCEWB+TTE20DFF48t00:0xd3  x5
+UNREAD KUCEWB+TTE20DFF48t00:0x2248  x5
+UNREAD XIMJKA+TTE20DFF48t00:0x2248  x5
+UNREAD XIMJKA+TTE20DFF48t00:0xc8  x5
+UNREAD XIMJKA+TTE20DFF48t00:0xab  x5
+UNREAD NBKGOK+TTE20DFF48t00:0x2026  x5
+UNREAD CIYRPL+TTE1FB9398t00:0x19  x5
+UNREAD IHNXBU+TTE20DFF48t00:0x2030  x5
+UNREAD IHNXBU+TTE20DFF48t00:0xce  x5
+UNREAD INMMRW+TTE20DFF48t00:0xc8  x5
+UNREAD INMMRW+TTE20DFF48t00:0xd3  x5
+UNREAD INMMRW+TTE20DFF48t00:0xcf  x5
+UNREAD XIMJKA+TTE1A4EA70t00:0x5dd  x5
+UNREAD FVGQKW+TTE20DFF48t00:0xc1  x5
+UNREAD FVGQKW+TTE20DFF48t00:0x6b  x5
+UNREAD VRCBAT+TTE20DFF48t00:0xbb  x5
+UNREAD VRCBAT+TTE20DFF48t00:0xbf  x5
+UNREAD ATRTHG+TTE1FB9398t00:0x5e1  x5
+UNREAD NXBBUP+TTE20DFF48t00:0xd3  x5
+UNREAD NXBBUP+TTE20DFF48t00:0x2021  x5
+UNREAD LPDJRV+TTE20DFF48t00:0xd3  x5
+UNREAD LPDJRV+TTE20DFF48t00:0x2021  x5
+UNREAD LPDJRV+TTE20DFF48t00:0x4c  x5
+UNREAD WQJOPO+TTE1FB9398t00:0x2e  x5
+UNREAD WQJOPO+TTE1FB9398t00:0x32  x5
+UNREAD QHLBEE+TTE20DFF48t00:0x2021  x4
+UNREAD QHLBEE+TTE20DFF48t00:0xda  x4
+UNREAD QHLBEE+TTE20DFF48t00:0xd4  x4
+UNREAD QHLBEE+TTE20DFF48t00:0x3a  x4
+UNREAD HUECVP+TTE20DFF48t00:0x2248  x4
+UNREAD HUECVP+TTE20DFF48t00:0xcf  x4
+UNREAD HUECVP+TTE20DFF48t00:0xda  x4
+UNREAD IPVHQJ+TTE20DFF48t00:0x3  x4
+UNREAD IPVHQJ+TTE20DFF48t00:0xd3  x4
+UNREAD IPVHQJ+TTE20DFF48t00:0xd2  x4
+UNREAD UNDHHB+TTE20DFF48t00:0x4d  x4
+UNREAD UNDHHB+TTE20DFF48t00:0x6c  x4
+UNREAD UNDHHB+TTE20DFF48t00:0xd4  x4
+UNREAD LBPQCR+TTE1FB9398t00:0x42  x4
+UNREAD VFQVYH+TTE20DFF48t00:0xda  x4
+UNREAD VFQVYH+TTE20DFF48t00:0xb7  x4
+UNREAD VFQVYH+TTE20DFF48t00:0x65  x4
+UNREAD GCCBBY+TTE20DFF48t00:0x201a  x4
+UNREAD GCCBBY+TTE20DFF48t00:0x14  x4
+UNREAD KUCEWB+TTE20DFF48t00:0x4d  x4
+UNREAD KUCEWB+TTE20DFF48t00:0x65  x4
+UNREAD XIMJKA+TTE1A4EA70t00:0x5d0  x4
+UNREAD CIYRPL+TTE1FB9398t00:0x43  x4
+UNREAD XIMJKA+TTE20DFF48t00:0x2021  x4
+UNREAD NBKGOK+TTE20DFF48t00:0x2248  x4
+UNREAD NBKGOK+TTE20DFF48t00:0x2d9  x4
+UNREAD NBKGOK+TTE20DFF48t00:0x2021  x4
+UNREAD IHNXBU+TTE20DFF48t00:0x61  x4
+UNREAD IHNXBU+TTE20DFF48t00:0x2d9  x4
+UNREAD INMMRW+TTE20DFF48t00:0x2248  x4
+UNREAD GCCBBY+TTE20DFF48t00:0x1b  x4
+UNREAD ZBPUFD+TTE20DFF48t00:0xab  x4
+UNREAD LWMNYZ+TTE20DFF48t00:0xbf  x4
+UNREAD VRCBAT+TTE20DFF48t00:0xaf  x4
+UNREAD VRCBAT+TTE20DFF48t00:0x192  x4
+UNREAD ATRTHG+TTE1FB9398t00:0x37  x4
+UNREAD ATRTHG+TTE1FB9398t00:0x3a  x4
+UNREAD NXBBUP+TTE20DFF48t00:0x10  x4
+UNREAD RLSXZU+TTE20DFF48t00:0x4d  x4
+UNREAD RLSXZU+TTE20DFF48t00:0xda  x4
+UNREAD RLSXZU+TTE20DFF48t00:0xaf  x4
+UNREAD RLSXZU+TTE20DFF48t00:0xbb  x4
+UNREAD RLSXZU+TTE20DFF48t00:0xc1  x4
+UNREAD VRHUGW+TTE20DFF48t00:0xd3  x4
+UNREAD VRHUGW+TTE20DFF48t00:0x2021  x4
+UNREAD VRHUGW+TTE20DFF48t00:0xcd  x4
+UNREAD WQJOPO+TTE1FB9398t00:0x37  x4
+UNREAD QHLBEE+TTE20DFF48t00:0xd3  x3
+UNREAD QHLBEE+TTE20DFF48t00:0x4d  x3
+UNREAD QHLBEE+TTE20DFF48t00:0x2026  x3
+UNREAD QHLBEE+TTE20DFF48t00:0xb7  x3
+UNREAD HUECVP+TTE20DFF48t00:0xd4  x3
+UNREAD JDAHFL+TTE1A4EA70t00:0x5b8  x3
+UNREAD JDAHFL+TTE1A4EA70t00:0x5d9  x3
+UNREAD HUECVP+TTE20DFF48t00:0x1a  x3
+UNREAD HUECVP+TTE20DFF48t00:0xd3  x3
+UNREAD IPVHQJ+TTE20DFF48t00:0xaf  x3
+UNREAD IPVHQJ+TTE20DFF48t00:0x2248  x3
+UNREAD IPVHQJ+TTE20DFF48t00:0x70  x3
+UNREAD IPVHQJ+TTE20DFF48t00:0x65  x3
+UNREAD IPVHQJ+TTE20DFF48t00:0x2206  x3
+UNREAD IPVHQJ+TTE20DFF48t00:0xca  x3
+UNREAD LBPQCR+TTE1FB9398t00:0x3e  x3
+UNREAD UNDHHB+TTE20DFF48t00:0xcb  x3
+UNREAD UNDHHB+TTE20DFF48t00:0x69  x3
+UNREAD UNDHHB+TTE20DFF48t00:0x24  x3
+UNREAD UNDHHB+TTE20DFF48t00:0x2206  x3
+UNREAD UNDHHB+TTE20DFF48t00:0x6b  x3
+UNREAD VFQVYH+TTE20DFF48t00:0xd3  x3
+UNREAD VFQVYH+TTE20DFF48t00:0x2026  x3
+UNREAD VFQVYH+TTE20DFF48t00:0xcf  x3
+UNREAD GCCBBY+TTE20DFF48t00:0x6b  x3
+UNREAD KUCEWB+TTE20DFF48t00:0x2dc  x3
+UNREAD KUCEWB+TTE20DFF48t00:0x2c6  x3
+UNREAD KUCEWB+TTE20DFF48t00:0xca  x3
+UNREAD KUCEWB+TTE20DFF48t00:0xcc  x3
+UNREAD KUCEWB+TTE20DFF48t00:0x26  x3
+UNREAD KUCEWB+TTE20DFF48t00:0xd4  x3
+UNREAD SBWBZQ+TTE1A49338t00:0x2c  x3
+UNREAD XIMJKA+TTE1A4EA70t00:0x5ea  x3
+UNREAD XIMJKA+TTE20DFF48t00:0x2026  x3
+UNREAD NBKGOK+TTE20DFF48t00:0x3  x3
+UNREAD NBKGOK+TTE20DFF48t00:0xce  x3
+UNREAD NBKGOK+TTE20DFF48t00:0xd3  x3
+UNREAD IHNXBU+TTE20DFF48t00:0xda  x3
+UNREAD IHNXBU+TTE20DFF48t00:0x2dc  x3
+UNREAD IHNXBU+TTE20DFF48t00:0x2026  x3
+UNREAD IHNXBU+TTE20DFF48t00:0xd3  x3
+UNREAD IHNXBU+TTE20DFF48t00:0xd4  x3
+UNREAD INMMRW+TTE20DFF48t00:0x4c  x3
+UNREAD INMMRW+TTE20DFF48t00:0xd4  x3
+UNREAD INMMRW+TTE20DFF48t00:0xac  x3
+UNREAD INMMRW+TTE20DFF48t00:0xd2  x3
+UNREAD GCCBBY+TTE20DFF48t00:0xce  x3
+UNREAD GCCBBY+TTE20DFF48t00:0x4e  x3
+UNREAD GCCBBY+TTE20DFF48t00:0x6e  x3
+UNREAD ZBPUFD+TTE20DFF48t00:0x2030  x3
+UNREAD ZBPUFD+TTE20DFF48t00:0x4d  x3
+UNREAD ZBPUFD+TTE20DFF48t00:0xda  x3
+UNREAD ZBPUFD+TTE20DFF48t00:0x192  x3
+UNREAD ZBPUFD+TTE20DFF48t00:0x2026  x3
+UNREAD XIMJKA+TTE1A4EA70t00:0x5de  x3
+UNREAD UNDHHB+TTE20DFF48t00:0x12  x3
+UNREAD LKOLOK+TTE20734C0t00:0x5d7  x3
+UNREAD GCCBBY+TTE20DFF48t00:0x17  x3
+UNREAD LWMNYZ+TTE20DFF48t00:0x192  x3
+UNREAD LWMNYZ+TTE20DFF48t00:0xc8  x3
+UNREAD VRCBAT+TTE20DFF48t00:0xb7  x3
+UNREAD VRCBAT+TTE20DFF48t00:0xc8  x3
+UNREAD ATRTHG+TTE1FB9398t00:0x5d6  x3
+UNREAD ATRTHG+TTE1FB9398t00:0x32  x3
+UNREAD NXBBUP+TTE20DFF48t00:0xda  x3
+UNREAD NXBBUP+TTE20DFF48t00:0xaf  x3
+UNREAD NXBBUP+TTE20DFF48t00:0xb7  x3
+UNREAD LPDJRV+TTE20DFF48t00:0x4d  x3
+UNREAD LPDJRV+TTE20DFF48t00:0x61  x3
+UNREAD LPDJRV+TTE20DFF48t00:0x201a  x3
+UNREAD LPDJRV+TTE20DFF48t00:0x2d9  x3
+UNREAD LPDJRV+TTE20DFF48t00:0xb7  x3
+UNREAD LPDJRV+TTE20DFF48t00:0xcc  x3
+UNREAD RLSXZU+TTE20DFF48t00:0xf  x3
+UNREAD RLSXZU+TTE20DFF48t00:0x201e  x3
+UNREAD RLSXZU+TTE20DFF48t00:0x2206  x3
+UNREAD RLSXZU+TTE20DFF48t00:0x4c  x3
+UNREAD VRHUGW+TTE20DFF48t00:0xda  x3
+UNREAD VRHUGW+TTE20DFF48t00:0x3  x3
+UNREAD VRHUGW+TTE20DFF48t00:0x2248  x3
+UNREAD VRHUGW+TTE20DFF48t00:0x61  x3
+UNREAD VRHUGW+TTE20DFF48t00:0x4c  x3
+UNREAD VRHUGW+TTE20DFF48t00:0x65  x3
+UNREAD VRHUGW+TTE20DFF48t00:0x2206  x3
+UNREAD QHLBEE+TTE20DFF48t00:0xce  x2
+UNREAD QHLBEE+TTE20DFF48t00:0x6c  x2
+UNREAD QHLBEE+TTE20DFF48t00:0x7a  x2
+UNREAD QHLBEE+TTE20DFF48t00:0x1e  x2
+UNREAD QHLBEE+TTE20DFF48t00:0xca  x2
+UNREAD HUECVP+TTE20DFF48t00:0x2206  x2
+UNREAD HUECVP+TTE20DFF48t00:0x4c  x2
+UNREAD HUECVP+TTE20DFF48t00:0x3a  x2
+UNREAD JDAHFL+TTE1A4EA70t00:0x5b5  x2
+UNREAD JDAHFL+TTE1A4EA70t00:0x5d0  x2
+UNREAD JDAHFL+TTE1A4EA70t00:0x5dd  x2
+UNREAD JDAHFL+TTE1A4EA70t00:0x5e2  x2
+UNREAD JDAHFL+TTE1A4EA70t00:0x5d3  x2
+UNREAD JDAHFL+TTE1A4EA70t00:0xfb4b  x2
+UNREAD JDAHFL+TTE1A4EA70t00:0x5ea  x2
+UNREAD HUECVP+TTE20DFF48t00:0x201e  x2
+UNREAD HUECVP+TTE20DFF48t00:0xb7  x2
+UNREAD IPVHQJ+TTE20DFF48t00:0x4d  x2
+UNREAD IPVHQJ+TTE20DFF48t00:0xda  x2
+UNREAD IPVHQJ+TTE20DFF48t00:0x3a  x2
+UNREAD IPVHQJ+TTE20DFF48t00:0x201a  x2
+UNREAD IPVHQJ+TTE20DFF48t00:0xcc  x2
+UNREAD IPVHQJ+TTE20DFF48t00:0x2d9  x2
+UNREAD IPVHQJ+TTE20DFF48t00:0xb7  x2
+UNREAD IPVHQJ+TTE20DFF48t00:0x66  x2
+UNREAD IPVHQJ+TTE20DFF48t00:0x2021  x2
+UNREAD UNDHHB+TTE20DFF48t00:0xc1  x2
+UNREAD UNDHHB+TTE20DFF48t00:0xac  x2
+UNREAD UNDHHB+TTE20DFF48t00:0x4e  x2
+UNREAD LBPQCR+TTE1FB9398t00:0x41  x2
+UNREAD LBPQCR+TTE1FB9398t00:0x5b3  x2
+UNREAD VFQVYH+TTE20DFF48t00:0x3a  x2
+UNREAD VFQVYH+TTE20DFF48t00:0x61  x2
+UNREAD VFQVYH+TTE20DFF48t00:0x2d9  x2
+UNREAD VFQVYH+TTE20DFF48t00:0xd4  x2
+UNREAD VFQVYH+TTE20DFF48t00:0x1e  x2
+UNREAD VFQVYH+TTE20DFF48t00:0xc1  x2
+UNREAD VFQVYH+TTE20DFF48t00:0xac  x2
+UNREAD GCCBBY+TTE20DFF48t00:0x6c  x2
+UNREAD KUCEWB+TTE20DFF48t00:0xce  x2
+UNREAD KUCEWB+TTE20DFF48t00:0x4c  x2
+UNREAD KUCEWB+TTE20DFF48t00:0x2d9  x2
+UNREAD KUCEWB+TTE20DFF48t00:0xd2  x2
+UNREAD KUCEWB+TTE20DFF48t00:0xac  x2
+UNREAD XIMJKA+TTE1A4EA70t00:0x5d7  x2
+UNREAD XIMJKA+TTE1A4EA70t00:0xfb36  x2
+UNREAD XIMJKA+TTE1A4EA70t00:0xfb2c  x2
+UNREAD XIMJKA+TTE1A4EA70t00:0x5d2  x2
+UNREAD XIMJKA+TTE20DFF48t00:0xc1  x2
+UNREAD XIMJKA+TTE20DFF48t00:0xcf  x2
+UNREAD XIMJKA+TTE20DFF48t00:0x4c  x2
+UNREAD XIMJKA+TTE20DFF48t00:0xda  x2
+UNREAD XIMJKA+TTE20DFF48t00:0xaf  x2
+UNREAD XIMJKA+TTE20DFF48t00:0x192  x2
+UNREAD XIMJKA+TTE20DFF48t00:0x61  x2
+UNREAD XIMJKA+TTE20DFF48t00:0x2d9  x2
+UNREAD XIMJKA+TTE20DFF48t00:0xce  x2
+UNREAD XIMJKA+TTE20DFF48t00:0xcd  x2
+UNREAD NBKGOK+TTE20DFF48t00:0x4d  x2
+UNREAD NBKGOK+TTE20DFF48t00:0xb7  x2
+UNREAD NBKGOK+TTE20DFF48t00:0xd4  x2
+UNREAD IHNXBU+TTE20DFF48t00:0x4d  x2
+UNREAD IHNXBU+TTE20DFF48t00:0x3a  x2
+UNREAD IHNXBU+TTE20DFF48t00:0x2c6  x2
+UNREAD IHNXBU+TTE20DFF48t00:0x2248  x2
+UNREAD IHNXBU+TTE20DFF48t00:0xd2  x2
+UNREAD LYLLGS+TTE20734C0t00:0x5d6  x2
+UNREAD LYLLGS+TTE20734C0t00:0x5d7  x2
+UNREAD INMMRW+TTE20DFF48t00:0x3a  x2
+UNREAD INMMRW+TTE20DFF48t00:0x63  x2
+UNREAD INMMRW+TTE20DFF48t00:0x4e  x2
+UNREAD INMMRW+TTE20DFF48t00:0xce  x2
+UNREAD INMMRW+TTE20DFF48t00:0x62  x2
+UNREAD INMMRW+TTE20DFF48t00:0xcc  x2
+UNREAD INMMRW+TTE20DFF48t00:0xc1  x2
+UNREAD INMMRW+TTE20DFF48t00:0x77  x2
+UNREAD TFNFTN+TTE1FB9398t00:0x48  x2
+UNREAD ZBPUFD+TTE20DFF48t00:0x3a  x2
+UNREAD ZBPUFD+TTE20DFF48t00:0xbb  x2
+UNREAD ZBPUFD+TTE20DFF48t00:0x2206  x2
+UNREAD ZBPUFD+TTE20DFF48t00:0xc2  x2
+UNREAD UNDHHB+TTE20DFF48t00:0x201a  x2
+UNREAD UNDHHB+TTE20DFF48t00:0xd9  x2
+UNREAD GCCBBY+TTE20DFF48t00:0x77  x2
+UNREAD FVGQKW+TTE20DFF48t00:0x4d  x2
+UNREAD FVGQKW+TTE20DFF48t00:0xda  x2
+UNREAD FVGQKW+TTE20DFF48t00:0x2248  x2
+UNREAD FVGQKW+TTE20DFF48t00:0x3a  x2
+UNREAD FVGQKW+TTE20DFF48t00:0xd3  x2
+UNREAD FVGQKW+TTE20DFF48t00:0x65  x2
+UNREAD XIMJKA+TTE1A4EA70t00:0xfb40  x2
+UNREAD LWMNYZ+TTE20DFF48t00:0x4d  x2
+UNREAD LWMNYZ+TTE20DFF48t00:0xda  x2
+UNREAD LWMNYZ+TTE20DFF48t00:0xb7  x2
+UNREAD ZVBUUH+TTE1A4EA70t00:0xfb40  x2
+UNREAD ZVBUUH+TTE1A4EA70t00:0x5de  x2
+UNREAD ZVBUUH+TTE1A4EA70t00:0x5d0  x2
+UNREAD ZVBUUH+TTE1A4EA70t00:0x5e8  x2
+UNREAD ATRTHG+TTE1FB9398t00:0x5e9  x2
+UNREAD VRCBAT+TTE20DFF48t00:0xda  x2
+UNREAD VRCBAT+TTE20DFF48t00:0x61  x2
+UNREAD VRCBAT+TTE20DFF48t00:0x2021  x2
+UNREAD VRCBAT+TTE20DFF48t00:0x65  x2
+UNREAD ATRTHG+TTE1FB9398t00:0x5b1  x2
+UNREAD ATRTHG+TTE1FB9398t00:0x3b  x2
+UNREAD NXBBUP+TTE20DFF48t00:0xac  x2
+UNREAD NXBBUP+TTE20DFF48t00:0xce  x2
+UNREAD NXBBUP+TTE20DFF48t00:0x2206  x2
+UNREAD NXBBUP+TTE20DFF48t00:0xcf  x2
+UNREAD NXBBUP+TTE20DFF48t00:0xcc  x2
+UNREAD LPDJRV+TTE20DFF48t00:0x3a  x2
+UNREAD LPDJRV+TTE20DFF48t00:0x4f  x2
+UNREAD LPDJRV+TTE20DFF48t00:0xc1  x2
+UNREAD RLSXZU+TTE20DFF48t00:0xb7  x2
+UNREAD RLSXZU+TTE20DFF48t00:0x61  x2
+UNREAD RLSXZU+TTE20DFF48t00:0x65  x2
+UNREAD RLSXZU+TTE20DFF48t00:0x2026  x2
+UNREAD RLSXZU+TTE20DFF48t00:0xca  x2
+UNREAD RLSXZU+TTE20DFF48t00:0xd3  x2
+UNREAD RLSXZU+TTE20DFF48t00:0x2021  x2
+UNREAD VRHUGW+TTE20DFF48t00:0x4d  x2
+UNREAD VRHUGW+TTE20DFF48t00:0x3a  x2
+UNREAD VRHUGW+TTE20DFF48t00:0xb7  x2
+UNREAD VRHUGW+TTE20DFF48t00:0x2d9  x2
+UNREAD VRHUGW+TTE20DFF48t00:0x2dc  x2
+UNREAD VRHUGW+TTE20DFF48t00:0x2c6  x2
+UNREAD VRHUGW+TTE20DFF48t00:0x66  x2
+UNREAD VRHUGW+TTE20DFF48t00:0x6b  x2
+UNREAD WQJOPO+TTE1FB9398t00:0x5b3  x2
+UNREAD WQJOPO+TTE1FB9398t00:0x3c  x2
+UNREAD VRHUGW+TTE20DFF48t00:0xac  x2
+UNREAD WQJOPO+TTE1FB9398t00:0x3f  x2
+UNREAD VRHUGW+TTE20DFF48t00:0xc2  x2
+UNREAD QHLBEE+TTE20DFF48t00:0xa1  x1
+UNREAD QHLBEE+TTE20DFF48t00:0x2d9  x1
+UNREAD QHLBEE+TTE20DFF48t00:0x74  x1
+UNREAD QHLBEE+TTE20DFF48t00:0xcb  x1
+UNREAD QHLBEE+TTE20DFF48t00:0x61  x1
+UNREAD QHLBEE+TTE20DFF48t00:0xcc  x1
+UNREAD QHLBEE+TTE20DFF48t00:0x22  x1
+UNREAD HUECVP+TTE20DFF48t00:0xc1  x1
+UNREAD HUECVP+TTE20DFF48t00:0x4d  x1
+UNREAD JDAHFL+TTE1A4EA70t00:0xfb35  x1
+UNREAD JDAHFL+TTE1A4EA70t00:0x5e8  x1
+UNREAD JDAHFL+TTE1A4EA70t00:0x5d7  x1
+UNREAD JDAHFL+TTE1A4EA70t00:0x5d5  x1
+UNREAD HUECVP+TTE20DFF48t00:0x4e  x1
+UNREAD HUECVP+TTE20DFF48t00:0x6b  x1
+UNREAD HUECVP+TTE20DFF48t00:0xcd  x1
+UNREAD HUECVP+TTE20DFF48t00:0x2c6  x1
+UNREAD IPVHQJ+TTE20DFF48t00:0x4c  x1
+UNREAD IPVHQJ+TTE20DFF48t00:0xce  x1
+UNREAD IPVHQJ+TTE20DFF48t00:0x2c6  x1
+UNREAD UNDHHB+TTE20DFF48t00:0xd2  x1
+UNREAD LYBKVP+TTE20734C0t00:0x5d7  x1
+UNREAD UNDHHB+TTE20DFF48t00:0xce  x1
+UNREAD VFQVYH+TTE20DFF48t00:0x201e  x1
+UNREAD VFQVYH+TTE20DFF48t00:0x201a  x1
+UNREAD VFQVYH+TTE20DFF48t00:0x76  x1
+UNREAD VFQVYH+TTE20DFF48t00:0x63  x1
+UNREAD VFQVYH+TTE20DFF48t00:0xcb  x1
+UNREAD VFQVYH+TTE20DFF48t00:0x6c  x1
+UNREAD GCCBBY+TTE20DFF48t00:0x74  x1
+UNREAD KUCEWB+TTE20DFF48t00:0x70  x1
+UNREAD KUCEWB+TTE20DFF48t00:0x77  x1
+UNREAD KUCEWB+TTE20DFF48t00:0xb7  x1
+UNREAD KUCEWB+TTE20DFF48t00:0x4e  x1
+UNREAD KUCEWB+TTE20DFF48t00:0x6e  x1
+UNREAD KUCEWB+TTE20DFF48t00:0xcb  x1
+UNREAD XIMJKA+TTE1A4EA70t00:0x15  x1
+UNREAD KUCEWB+TTE20DFF48t00:0x6c  x1
+UNREAD XIMJKA+TTE20DFF48t00:0x2206  x1
+UNREAD XIMJKA+TTE20DFF48t00:0x3  x1
+UNREAD XIMJKA+TTE20DFF48t00:0x7a  x1
+UNREAD XIMJKA+TTE20DFF48t00:0xcb  x1
+UNREAD NBKGOK+TTE20DFF48t00:0xda  x1
+UNREAD NBKGOK+TTE20DFF48t00:0xc1  x1
+UNREAD NBKGOK+TTE20DFF48t00:0x201e  x1
+UNREAD NBKGOK+TTE20DFF48t00:0x6c  x1
+UNREAD IHNXBU+TTE20DFF48t00:0x4c  x1
+UNREAD IHNXBU+TTE20DFF48t00:0x4e  x1
+UNREAD IHNXBU+TTE20DFF48t00:0xcc  x1
+UNREAD IHNXBU+TTE20DFF48t00:0x7a  x1
+UNREAD IHNXBU+TTE20DFF48t00:0x22  x1
+UNREAD IHNXBU+TTE20DFF48t00:0xb7  x1
+UNREAD IHNXBU+TTE20DFF48t00:0xdb  x1
+UNREAD INMMRW+TTE20DFF48t00:0x4d  x1
+UNREAD INMMRW+TTE20DFF48t00:0x2dc  x1
+UNREAD INMMRW+TTE20DFF48t00:0x68  x1
+UNREAD INMMRW+TTE20DFF48t00:0x70  x1
+UNREAD INMMRW+TTE20DFF48t00:0x6b  x1
+UNREAD INMMRW+TTE20DFF48t00:0x201e  x1
+UNREAD INMMRW+TTE20DFF48t00:0x2c6  x1
+UNREAD INMMRW+TTE20DFF48t00:0x7a  x1
+UNREAD INMMRW+TTE20DFF48t00:0x4f  x1
+UNREAD MFSRWP+TTE1A4EA70t00:0x5d4  x1
+UNREAD MFSRWP+TTE1A4EA70t00:0xfb4b  x1
+UNREAD MFSRWP+TTE1A4EA70t00:0x5e8  x1
+UNREAD MFSRWP+TTE1A4EA70t00:0x2  x1
+UNREAD MFSRWP+TTE1A4EA70t00:0x5ea  x1
+UNREAD GCCBBY+TTE20DFF48t00:0xd9  x1
+UNREAD GCCBBY+TTE20DFF48t00:0xa1  x1
+UNREAD GCCBBY+TTE20DFF48t00:0xdb  x1
+UNREAD ZBPUFD+TTE20DFF48t00:0xc8  x1
+UNREAD ZBPUFD+TTE20DFF48t00:0x4c  x1
+UNREAD ZBPUFD+TTE20DFF48t00:0xbf  x1
+UNREAD ZBPUFD+TTE20DFF48t00:0x2d9  x1
+UNREAD ZBPUFD+TTE20DFF48t00:0xcf  x1
+UNREAD ZBPUFD+TTE20DFF48t00:0x2021  x1
+UNREAD XIMJKA+TTE1A4EA70t00:0xfb3c  x1
+UNREAD XIMJKA+TTE1A4EA70t00:0xfb31  x1
+UNREAD XIMJKA+TTE1A4EA70t00:0x5e7  x1
+UNREAD UNDHHB+TTE20DFF48t00:0x4f  x1
+UNREAD GCCBBY+TTE20DFF48t00:0x71  x1
+UNREAD GCCBBY+TTE20DFF48t00:0x4f  x1
+UNREAD GCCBBY+TTE20DFF48t00:0x76  x1
+UNREAD TFNFTN+TTE1FB9398t00:0x43  x1
+UNREAD FVGQKW+TTE20DFF48t00:0x3  x1
+UNREAD FVGQKW+TTE20DFF48t00:0xc8  x1
+UNREAD FVGQKW+TTE20DFF48t00:0x2d9  x1
+UNREAD XIMJKA+TTE1A4EA70t00:0xf  x1
+UNREAD XIMJKA+TTE1A4EA70t00:0x5d6  x1
+UNREAD FVGQKW+TTE20DFF48t00:0x64  x1
+UNREAD LWMNYZ+TTE20DFF48t00:0xcf  x1
+UNREAD LWMNYZ+TTE20DFF48t00:0x4c  x1
+UNREAD LWMNYZ+TTE20DFF48t00:0x2248  x1
+UNREAD LWMNYZ+TTE20DFF48t00:0x70  x1
+UNREAD LWMNYZ+TTE20DFF48t00:0xbb  x1
+UNREAD LWMNYZ+TTE20DFF48t00:0x2021  x1
+UNREAD ZVBUUH+TTE1A4EA70t00:0x5dd  x1
+UNREAD VRCBAT+TTE20DFF48t00:0x4d  x1
+UNREAD VRCBAT+TTE20DFF48t00:0x2d9  x1
+UNREAD VRCBAT+TTE20DFF48t00:0x19  x1
+UNREAD VRCBAT+TTE20DFF48t00:0x2248  x1
+UNREAD VRCBAT+TTE20DFF48t00:0x2dc  x1
+UNREAD VRCBAT+TTE20DFF48t00:0x76  x1
+UNREAD VRCBAT+TTE20DFF48t00:0x201e  x1
+UNREAD VRCBAT+TTE20DFF48t00:0x2026  x1
+UNREAD VRCBAT+TTE20DFF48t00:0xc2  x1
+UNREAD VRCBAT+TTE20DFF48t00:0xcf  x1
+UNREAD ATRTHG+TTE1FB9398t00:0xf  x1
+UNREAD ATRTHG+TTE1FB9398t00:0x24  x1
+UNREAD NXBBUP+TTE20DFF48t00:0x4d  x1
+UNREAD NXBBUP+TTE20DFF48t00:0xc1  x1
+UNREAD NXBBUP+TTE20DFF48t00:0x4c  x1
+UNREAD NXBBUP+TTE20DFF48t00:0x2d9  x1
+UNREAD NXBBUP+TTE20DFF48t00:0x64  x1
+UNREAD NXBBUP+TTE20DFF48t00:0x66  x1
+UNREAD NXBBUP+TTE20DFF48t00:0xd9  x1
+UNREAD NXBBUP+TTE20DFF48t00:0x2c6  x1
+UNREAD NXBBUP+TTE20DFF48t00:0x6e  x1
+UNREAD NXBBUP+TTE20DFF48t00:0xd4  x1
+UNREAD LPDJRV+TTE20DFF48t00:0xd9  x1
+UNREAD LPDJRV+TTE20DFF48t00:0x2dc  x1
+UNREAD RLSXZU+TTE20DFF48t00:0x2d9  x1
+UNREAD KDGXKF+TTE1FB9398t00:0x31  x1
+UNREAD RLSXZU+TTE20DFF48t00:0xcf  x1
+UNREAD RLSXZU+TTE20DFF48t00:0xac  x1
+UNREAD VRHUGW+TTE20DFF48t00:0xca  x1
+UNREAD VRHUGW+TTE20DFF48t00:0x70  x1
+UNREAD VRHUGW+TTE20DFF48t00:0x2026  x1
+UNREAD VRHUGW+TTE20DFF48t00:0xc1  x1
+UNREAD VRHUGW+TTE20DFF48t00:0xce  x1
+UNREAD WQJOPO+TTE1FB9398t00:0x42  x1
+UNREAD g2048:b831c6da28f7  x1
+UNREAD g2048:b16064cbe667  x1
+UNREAD g2048:b7ec782bd627  x1
