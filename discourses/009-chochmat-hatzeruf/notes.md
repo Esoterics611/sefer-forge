@@ -14,8 +14,9 @@ The name: Ronnie chose חכמת הצירוף (2026-12-07), from מפתח התו�
 זו עד שילמוד התלמיד חכמת הצירוף" (`mafteach-hatochachot L49643`).
 
 ## Where things stand
-- **The order of the book and the course:** `outline.md` (the מהלך of the whole and of each
-  part, every source by address).
+- **Two tracks:** `course/` (the main one: Abulafia, to Ronnie's mastery; `course/outline.md`,
+  `course/understanding.md`, `course/notes/`) and `survey/` (the introductory survey of all the
+  background, `survey/outline.md`, to print as a PDF; not the main deliverable).
 - **The library:** `sources/sources.yaml` (the Abulafia block; Gross's editions of שערי צדק,
   סולם העליה, ספר הצירוף, אוצר עדן גנוז, the מפתחות and שערי קדושה ח"ד read from their PDFs; ספר
   יצירה and five commentaries; פרדס רמונים; שערי אורה). Look up with

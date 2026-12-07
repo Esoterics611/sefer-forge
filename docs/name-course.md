@@ -28,6 +28,8 @@ drift from it.
   practice**, all according to a **rigorous academic textbook** that encompasses all the sources.
 - **ספר יצירה is the mother text.** The other sources elaborate and elucidate it.
 - **The goal (Ronnie, 2026-12-07):** "Your goal is to teach me and help me practice these techniques, understanding them and the Names and everything, to a mastery level. The teachings are in חיי העולם הבא and ספר הצירוף and the rest of Abulafia; סולם העליה is a handy introduction; everything else is context and more dimensions beyond the core, which is Abulafia." So the work is measured by his mastery: each technique and each Name understood, practised and checked, from Abulafia's own texts; the textbook, the apps and the figures serve that.
+- **First, understand Abulafia, and keep the understanding** (Ronnie, 2026-12-07): "First you must understand Abulafia and remember your understanding, so this is key; without it anything else is going in circles." The understanding is written as it grows in `discourses/009-chochmat-hatzeruf/course/understanding.md` (each statement at an address, what is understood apart from what is not yet), read at the start of every session on the course and added to at its end. Nothing else on the course goes ahead of it.
+- **What the course is to be like** (Ronnie, 2026-12-07): heavy on diagrams, tables, explanations, illustrations and computational models, so he can see each technique and practise it; and finding the applications of this theory in mathematics, computer science and other fields ("there are plenty of applications, I'm sure"). **Two tracks** in discourse 009: `course/`, the main one (Abulafia, to mastery); `survey/`, the introductory survey of all the background built first (to print as one PDF, not the main deliverable).
 - **The weighting (Ronnie, 2026-12-07, correcting the first outline):** "You're missing חיי העולם הבא and ספר הצירוף from Abulafia. This is the main body of knowledge we are interested in, NOT ספר יצירה, which is the mother context but not very practical. The Sulam is the key and opening, but most of the discourse is Abulafia, with all the rest as background." So: **Abulafia's works are the body** (חיי העולם הבא and ספר הצירוף first among them); **סולם העליה is the key and the opening**; ספר יצירה is the context the methods come from, cited where a method begins, not the frame of each chapter; שערי צדק, the פרדס, שערי אורה, שערי קדושה ח"ד and the commentaries are background.
 - **Images, charts and illustrations are critical.** Make a special effort and a special place for
   them. Create many as the methods are explained. Retain, mark and reuse the sources' own forms,
@@ -248,9 +250,9 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
    `knowledge/methods/`, one file per method, each statement at an address, checked by script).
 4. ◻ Read and understand every method; explain each to Ronnie, self-checked (section 5).
 5. ✅ Names proposed; **Ronnie chose חכמת הצירוף** (2026-12-07, from מפתח התוכחות).
-6. ◐ Discourse 009 created (`discourses/009-chochmat-hatzeruf/`). Its first outline (`outline.md`)
-   is to be **rebuilt around Abulafia** (Ronnie's correction, §1): the steps are at the top of
-   `outline.md`.
+6. ◐ Discourse 009 created (`discourses/009-chochmat-hatzeruf/`), in two tracks: `course/` (main:
+   Abulafia; steps in `course/outline.md`, the understanding in `course/understanding.md`) and
+   `survey/` (the first outline, kept as the introductory survey, to print as a PDF).
 7. ◻ The reading pack: every source in one PDF.
 8. ◐ The computational core and its tests from the sources' tables (`scripts/namelib.py`,
    `scripts/method-checks.py`; section 5 says what is checked and what is open).

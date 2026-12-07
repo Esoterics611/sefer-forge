@@ -5,13 +5,17 @@ description: Work on the course and textbook of the wisdom of the Name (discours
 
 Read `docs/name-course.md` first: what Ronnie asked, what the texts say about their own shape, the
 levels, the chapter form, the self-check, the figures, the apps, the steps and the rules. Then the
-order of the book and the course: `discourses/009-chochmat-hatzeruf/outline.md` (the name, חכמת
-הצירוף, is Ronnie's choice). Work on the next open step there unless he asks for another; keep
+course: `discourses/009-chochmat-hatzeruf/course/understanding.md` (what is understood of Abulafia so
+far: read it first, add to it last) and `course/outline.md` (the steps); the survey track is
+`survey/`. The name, חכמת הצירוף, is Ronnie's choice. Work on the next open step there unless he asks for another; keep
 its list of steps current, and the task list by those steps.
 
 Every time:
 
-- **The goal (Ronnie, 2026-12-07):** "Your goal is to teach me and help me practice these techniques, understanding them and the Names and everything, to a mastery level. The teachings are in חיי העולם הבא and ספר הצירוף and the rest of Abulafia; סולם העליה is a handy introduction; everything else is context and more dimensions beyond the core, which is Abulafia." So the work is measured by his mastery: each technique and each Name understood, practised and checked, from Abulafia's own texts; the textbook, the apps and the figures serve that. If `outline.md` still opens with "TO REBUILD", do that first.
+- **First, understand Abulafia, and keep the understanding** (Ronnie, 2026-12-07): "First you must understand Abulafia and remember your understanding, so this is key; without it anything else is going in circles." The understanding is written as it grows in `discourses/009-chochmat-hatzeruf/course/understanding.md` (each statement at an address, what is understood apart from what is not yet), read at the start of every session on the course and added to at its end. Nothing else on the course goes ahead of it.
+- **What the course is to be like** (Ronnie, 2026-12-07): heavy on diagrams, tables, explanations, illustrations and computational models, so he can see each technique and practise it; and finding the applications of this theory in mathematics, computer science and other fields ("there are plenty of applications, I'm sure"). **Two tracks** in discourse 009: `course/`, the main one (Abulafia, to mastery); `survey/`, the introductory survey of all the background built first (to print as one PDF, not the main deliverable).
+
+- **The goal (Ronnie, 2026-12-07):** "Your goal is to teach me and help me practice these techniques, understanding them and the Names and everything, to a mastery level. The teachings are in חיי העולם הבא and ספר הצירוף and the rest of Abulafia; סולם העליה is a handy introduction; everything else is context and more dimensions beyond the core, which is Abulafia." So the work is measured by his mastery: each technique and each Name understood, practised and checked, from Abulafia's own texts; the textbook, the apps and the figures serve that.
 - **The library**: `sources/sources.yaml` (the works on the Name: the Abulafia block, the editions
   read from PDF, ספר יצירה and its commentaries, the reference works). Look up with
   `python scripts/source-lookup.py <work> <address>` and `--find '<words>'`. Quote nothing from

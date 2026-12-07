@@ -1,33 +1,6 @@
-# חכמת הצירוף: the outline and the מהלך (discourse 009)
+# חכמת הצירוף: the introductory survey (discourse 009, survey track)
 
-> **The goal (Ronnie, 2026-12-07):** "Your goal is to teach me and help me practice these techniques, understanding them and the Names and everything, to a mastery level. The teachings are in חיי העולם הבא and ספר הצירוף and the rest of Abulafia; סולם העליה is a handy introduction; everything else is context and more dimensions beyond the core, which is Abulafia." So the work is measured by his mastery: each technique and each Name understood, practised and checked, from Abulafia's own texts; the textbook, the apps and the figures serve that.
->
-> **TO REBUILD (Ronnie, 2026-12-07).** "You're missing חיי העולם הבא and ספר הצירוף from Abulafia.
-> This is the main body of knowledge we are interested in, NOT ספר יצירה, which is the mother
-> context but not very practical. The Sulam is the key and opening, but most of the discourse is
-> Abulafia, with all the rest as background." The outline below is the first draft, built on
-> ספר יצירה; it is to be rebuilt in these steps (each one committed as it is done):
->
-> 1. **Read Abulafia's practical works whole** and list their own parts and order, by address:
->    - חיי העולם הבא (`chayei-haolam-haba`, and `chayei-haolam-haba-gross`);
->    - ספר הצירוף (`sefer-hatzeruf`, typed, and `sefer-hatzeruf-pdf`, Gross; check from the texts
->      who the library and the book name as its author before writing it);
->    - then אור השכל, אוצר עדן גנוז, ספר החשק, אמרי שפר, גט השמות, the מפתחות, and the rest of
->      `sources/abulafia/README.md`, for what each teaches of practice.
->    Write what was found in `notes/abulafia-works.md` beside this file.
-> 2. **Rebuild the parts** on Abulafia's own order of practice, as lessons Ronnie learns and
->    practises to mastery (each with its exercise and check); סולם העליה as the handy
->    introduction; the other works as context and further dimensions; ספר יצירה cited where a
->    method begins, not as the frame.
-> 3. **Re-weight the opening**: the climb in Abulafia's and the Sulam's words; ספר יצירה ו:ד
->    moves to the background.
-> 4. Check every quotation (as before), update `docs/name-course.md` §3-4 to match, commit, and
->    show Ronnie the new outline.
-
-Working outline, 2026-12-07. It sets the order of the textbook and of Ronnie's training course
-that comes before it. The plan behind it is `docs/name-course.md`. The outline is confirmed or
-changed as each part is read and checked; each part closes with what stands checked and what is
-open.
+> **The survey track** (Ronnie, 2026-12-07): "save the work you did as an introductory survey ... the background info, like a huge intro; it should be a PDF but not the main deliverable." This is that survey: the first outline, built on ספר יצירה and every source around it. The main track is `../course/` (Abulafia, to mastery).
 
 The name is Ronnie's choice, from מפתח התוכחות: "כן אי אפשר לדעת דבר מדרך זו עד שילמוד התלמיד
 חכמת הצירוף. ואמנם אין חכמת הצירוף נבואה ... אבל היא התחלת הכנסת הנבואה. ואחר זו הידיעה יעלה
