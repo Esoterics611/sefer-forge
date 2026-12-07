@@ -1,0 +1,200 @@
+# The figures of the sources: every table, wheel, diagram and form a work prints, registered so
+# that it is kept, marked and reused (Ronnie, 2026-12-07: "a special place for the images, charts
+# and illustrations ... retain, mark and reuse the many forms, tables, illustrations and
+# diagrams"). The course's own figures are drawn by code from scripts/namelib.py; these are the
+# sources' own.
+#
+#   work, at        the work (sources.yaml) and the address where the figure stands in its text
+#   page            the printed page (and pdf: the PDF page, for the editions read from a PDF)
+#   kind            table (a grid of letters), rows (groups of letters in lines), wheel, diagram,
+#                   form (a figure of the body or a letter)
+#   shows           what it is, in a line
+#   text            how the text carries it: ⟦טבלה⟧ / ⟦שורות⟧ / ⟦ציור⟧ (sources/abulafia/README.md)
+#   image           a black-and-white crop of the page, committed (the PDFs and scans stay local)
+#   computed        the code that recomputes it (scripts/namelib.py), when it can be computed
+#   checked         scripts/method-checks.py's check of it, and its result
+#   print_errors    where the print departs from the rule, each seen on the page image, kept in
+#                   the text as printed and never corrected:
+#                     {cell, printed, rule, seen}        one cell of a grid (row n, upright|inverted k)
+#                     {at, where, printed, rule, seen}   one group of a list, at an address
+#                     {at, where, pattern: [printed letter, rule letter], count, seen}
+#                                                        the same slip many times: count groups of the
+#                                                        list printed with the one letter for the other
+#                   seen: the date the page image was looked at; until then "to see", and the check
+#                   counts it as an open difference
+#   status          transcribed | checked (every cell against the rule or the image) | to do
+#
+# python scripts/method-checks.py reads print_errors, so a known slip of the print is reported
+# as known, and anything else as a new difference.
+
+figures:
+  sulam-462-gates-square:
+    work: sulam-haaliyah
+    at: "5.9"
+    page: נג
+    pdf: 128
+    kind: table
+    shows: >-
+      The 462 gates as a square, the form the author draws for ספר יצירה ב:ד-ה ("אציירם אליך
+      בצורה אחת מרובעת ... ותראה כאילו אלו הב' מיני שערים ישרים והפוכים הם עומדים על משולש אחד",
+      5.7): 21 rows, row r the gates at distance r on the wheel of the 22 letters; the 231
+      straight gates (ישרים, "למדת החסד והרחמים") upright in the right triangle, the 231 reversed
+      (הפוכים, "מדת הדין הקשה") printed upside down in the left. Row 1 is אב ... שת with את; row
+      21 is את alone upright and the 21 reversed.
+    text: "⟦טבלה⟧, a row per line, the upright cells first, after ‖ the upside-down cells as read with the book turned"
+    image: sources/abulafia/school/figures/sulam-462-gates-square.png
+    computed: namelib.gates_square()
+    checked: "method-checks.py gates_square_sulam — all 462 cells against the rule"
+    print_errors:
+      - {cell: "row 3, upright 5", printed: בח, rule: הח, seen: 2026-12-07}
+      - {cell: "row 8, upright 4", printed: של, rule: דל, seen: 2026-12-07}
+      - {cell: "row 8, upright 11", printed: כר, rule: כק, seen: 2026-12-07}
+      - {cell: "row 9, upright 11", printed: כק, rule: כר, seen: 2026-12-07}
+      - {cell: "row 13, upright 7", printed: זק, rule: זר, seen: 2026-12-07}
+    note: >-
+      The upside-down cells, set separately, are all right: the slips are the upright triangle's
+      only (כר and כק exchanged between rows 8 and 9). The PDF stores this page turned 180° and
+      cropped; read as set (pdf-font-decode.py upright()) on 2026-12-07.
+    status: checked
+
+  shaarei-tzedek-houses-abgd:
+    work: shaarei-tzedek
+    at: "5.5"
+    page: מט
+    kind: table
+    shows: "The 24 houses of אבג\"ד, a row for each head letter (ספר יצירה ד:יב, 'ארבע בונות ארבעה ועשרים בתים')."
+    text: ⟦טבלה⟧
+    image: sources/abulafia/school/figures/shaarei-tzedek-houses-abgd.png
+    computed: namelib.houses("אבגד")
+    checked: method-checks.py houses_shaarei_tzedek — all 24, in the order of the wheel
+    status: checked
+
+  shaarei-tzedek-houses-elohim:
+    work: shaarei-tzedek
+    at: "5.8-5.15"
+    page: מט-נ
+    kind: rows
+    shows: "The 120 houses of אלהי\"ם, in five groups of 24 by the head letter (א, ל, ה, י, מ)."
+    text: lines of groups, the head letter between the groups
+    computed: namelib.houses("אלהים")
+    checked: method-checks.py houses_shaarei_tzedek — 119 distinct; the order the wheel's but for the last two letters in 14 places
+    print_errors:
+      - {at: "5.8", where: "page מט, the houses headed by אמ, the fourth (the first of the row printed again)", printed: אמלה"י, rule: אמהל"י, seen: 2026-12-07}
+    order: >-
+      The heads and the second letters follow the wheel throughout; within the groups of six
+      (head and second letter alike) the last three letters keep the wheel's order in the second
+      half (from ה'א on) but not in seven groups of the first half: אי, אמ (the slip), לה, לי, למ,
+      הי, המ, where pairs or threes stand in another order. All 120 are there but the one slip.
+    status: checked
+
+  shaarei-tzedek-divisions:
+    work: shaarei-tzedek
+    at: "6.1-7.42"
+    page: נא-נה
+    kind: rows
+    shows: >-
+      Each letter divided into letters of equal number (דרך החילוק והפירוד): the units ב-י into
+      units, the tens into tens, the hundreds and the finals into hundreds.
+    text: the letter, then its divisions
+    computed: namelib.partitions(n, parts)
+    checked: method-checks.py divisions_shaarei_tzedek
+    print_errors:
+      - {at: "6.20", where: "page נב, the divisions of י', the fifth (the fourth printed again)", printed: זבא, rule: זג, seen: 2026-12-07}
+    rule: >-
+      Every letter from ב to the thousand (א' after ץ', 7.40) divided in its own rank, every way
+      but one: no division in which one letter stands four times or more. The first of each
+      rank is not divided in it ("י' לא יחלק כדמות הא' באחדים כי זה גם כן ראשית היא", 7.2) but
+      closes the rank below (י' in the units, ק' in the tens, א' = 1000 in the hundreds). So each
+      rank counts the same: 1, 2, 3, 5, 8, 11, 15, 21, 28 ways.
+    status: checked
+
+  sulam-houses-repeated:
+    work: sulam-haaliyah
+    at: "3.9-3.27"
+    page: כא-כח
+    kind: rows
+    shows: >-
+      The houses of words with a letter repeated (פרק ב'): אב"ב 3, אבג"ג 12, אבגד"ד 60, אבגדה"ה
+      360, אבדד"ד 20, אדדד"ד 5, אאב"ב 6, אבבד"ד 30, אאבבג"ג 90 — n! divided by the repeats.
+    text: ⟦טבלה⟧ / ⟦שורות⟧ / lines of groups
+    computed: namelib.distinct_houses(word)
+    checked: method-checks.py houses_repeated_sulam
+    print_errors:
+      - {at: "3.14", where: "page כא, row 1, the sixth (the first printed again)", printed: אבגדד, rule: אגבדד, seen: 2026-12-07}
+      - {at: "3.14", where: "page כא, row 7, the first", printed: דדאבד, rule: דדאבג, seen: 2026-12-07}
+      - {at: "3.16", where: "pages כד-כז, in the houses headed by ב, ד and ה", pattern: [ב, ג], count: 44, seen: 2026-12-07}
+      - {at: "3.16", where: "page כז, the last house (one printed before)", printed: הדהאגב, rule: הדגבאה, seen: 2026-12-07}
+      - {at: "3.27", where: "page כח, rows 1 and 2", pattern: [ב, ג], count: 4, seen: 2026-12-07}
+    note: >-
+      The counts the text gives are right in every case; the slips are in the lists only, and
+      but for two (a house printed twice) all are one kind: ב set where ג belongs, the two letters
+      plainly distinct on the page. Whether they come from this edition or from what it was set
+      from is not known.
+    status: checked
+
+  # --- to transcribe ------------------------------------------------------------------------
+  shaarei-kedusha-72-angels:
+    work: shaarei-kedusha-4
+    at: "2.14-2.17"
+    page: קלג-קלו
+    kind: table
+    shows: >-
+      The 72 names (each woven with יהו"ה, יוההווה = והו), and under each the three letters of
+      the three verses with the angel each letter yields (ויסע / הלילה / ויט): 216 angels.
+    text: ⟦טבלה⟧ as decoded; spaces after a dotted ש and some letters to correct
+    computed: "namelib.names72() (to write: Exodus 14:19-21 straight, reversed, straight)"
+    status: to do
+
+  shaarei-kedusha-72-in-threes:
+    work: shaarei-kedusha-4
+    at: "2.27-2.28"
+    page: קמא-קמב
+    kind: rows
+    shows: "The 72 names in threes, 'סימן לצירוף א' ט' וי\"ז': names n, n+8, n+16, nine letters to a combination."
+    text: ⟦שורות⟧
+    status: to do
+
+  shaarei-tzedek-aleph-form:
+    work: shaarei-tzedek
+    at: "4 (צורת האל\"ף הנזכרת בספירות)"
+    page: כז
+    kind: form
+    shows: "The form of the letter א drawn as the sefirot, with a figure of a man (\"חמש אצבעות רגליו\")."
+    status: to do
+
+  # --- from discourse 008 (Gross's edition, OCR; sources/abulafia/README.md) -----------------
+  hamelamed-wheels:
+    work: hamelamed
+    kind: wheel
+    image: sources/abulafia/gross/figures/hamelamed-wheels.png
+    status: transcribed
+  matzref-hasechel-elements:
+    work: matzref-hasechel
+    kind: diagram
+    image: sources/abulafia/gross/figures/matzref-hasechel-elements.png
+    status: transcribed
+  matzref-hasechel-elyon:
+    work: matzref-hasechel
+    kind: diagram
+    image: sources/abulafia/gross/figures/matzref-hasechel-elyon.png
+    status: transcribed
+  matzref-hasechel-halves:
+    work: matzref-hasechel
+    kind: diagram
+    image: sources/abulafia/gross/figures/matzref-hasechel-halves.png
+    status: transcribed
+  ner-elohim-hands:
+    work: ner-elohim
+    kind: form
+    image: sources/abulafia/gross/figures/ner-elohim-hands.png
+    status: transcribed
+  shomer-mitzvah-triangles:
+    work: shomer-mitzvah
+    kind: diagram
+    image: sources/abulafia/gross/figures/shomer-mitzvah-triangles.png
+    status: transcribed
+  mafteach-hashemot-72:
+    work: mafteach-hashemot
+    kind: table
+    shows: "The table of 72 in מפתח השמות (six tables, two to a page, n1002-n1004), read from the page cell by cell for 008."
+    status: transcribed

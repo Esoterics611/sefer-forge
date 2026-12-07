@@ -66,12 +66,27 @@ def page_range(spec: str | None, n: int) -> list[int]:
     return [i for i in out if 0 <= i < n]
 
 
+def upright(doc) -> list[int]:
+    """Pages the PDF shows turned (/Rotate) are read as they were set: turned back, and the
+    crop box opened to the whole media box, since a page turned in the PDF can also be cut by
+    its crop box (סולם העליה page נג, the square of the 462 gates: turned 180° and cropped, so
+    only 13 of its 21 rows were read). Returns the pages changed (0-based)."""
+    changed = []
+    for page in doc:
+        if page.rotation:
+            page.set_rotation(0)
+            page.set_cropbox(page.mediabox)
+            changed.append(page.number)
+    return changed
+
+
 def ocr_page(pdf: Path, i: int, dpi: int, cache: Path) -> list[dict]:
     """Tesseract words on page i (0-based): text and box in PDF points."""
     f = cache / f"p{i + 1:04}.json"
     if f.exists():
         return json.loads(f.read_text())
     doc = pymupdf.open(pdf)
+    upright(doc)
     pix = doc[i].get_pixmap(dpi=dpi)
     png = cache / f"p{i + 1:04}.png"
     pix.save(png)
@@ -538,6 +553,7 @@ def main():
     ap.add_argument("--jobs", type=int, default=4)
     a = ap.parse_args()
     doc = pymupdf.open(a.pdf)
+    turned = upright(doc)
     pages = page_range(a.pages, doc.page_count)
     cache = a.out.with_suffix(".ocr")
     cache.mkdir(parents=True, exist_ok=True)
@@ -559,6 +575,8 @@ def main():
     with rep.open("w", encoding="utf-8") as f:
         for font, cp in sorted(legacy.items()):
             f.write(f"CODEPAGE {font}  {cp}\n")
+        for i in turned:
+            f.write(f"TURNED page {i + 1}: read as set (rotation undone, crop box opened)\n")
         f.write(f"codes mapped: {len(table)}; thin or split votes: {len(thin)}; "
                 f"glyphs never read: {sum(unknown.values())} ({len(unknown)} codes)\n\n")
         for key, cnt in sorted(thin, key=str):

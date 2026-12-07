@@ -1,4 +1,5 @@
-codes mapped: 261; thin or split votes: 89; glyphs never read: 15 (8 codes)
+TURNED page 128: read as set (rotation undone, crop box opened)
+codes mapped: 261; thin or split votes: 93; glyphs never read: 15 (8 codes)
 
 THIN  g1000:00a0b286a061  {'ר': 2}
 THIN  g1000:06a9f9edc776  {'ץ': 1}
@@ -17,6 +18,8 @@ THIN  g1000:3c2e4d908a4b  {'ז': 1}
 THIN  g1000:3ea3eacbe836  {'ן': 1}
 THIN  g1000:402d2daad7aa  {'י': 1}
 THIN  g1000:404e5c9e56ba  {'"': 9, "'": 2, 'י': 1}
+THIN  g1000:40a24b60c094  {'ג': 35, '₪': 4, 'א': 3, '6': 1}
+THIN  g1000:4141b5734ad8  {'ת': 39, 'ש': 15, '2': 1}
 THIN  g1000:45e097679bbd  {'ע': 1}
 THIN  g1000:46710097651a  {'0': 3, 'ס': 2}
 THIN  g1000:4d3200f4ee88  {'ז': 2}
@@ -46,6 +49,8 @@ THIN  g1000:b87d85eb0a96  {'5': 2}
 THIN  g1000:bae855dc86f1  {'ש': 1}
 THIN  g1000:bc0cc0255f3b  {'ס': 2}
 THIN  g1000:bc12a89a978e  {')': 1}
+THIN  g1000:bdc651a454d5  {'ז': 15, '0': 5, '8': 2}
+THIN  g1000:c1f0c936d9db  {'ט': 28, '0': 8, 'ש': 1, 'ה': 1}
 THIN  g1000:c83c1ca34986  {'פ': 2}
 THIN  g1000:c9c7b2e72f9d  {'ם': 2}
 THIN  g1000:ca75d8183a48  {'7': 1}

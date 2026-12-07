@@ -148,10 +148,31 @@ mapping, to be confirmed by the reading (task: understand the methods):
   substitution alphabets, the gates, the 72 names from the three verses.
 - A difference is never smoothed over. It is a finding: an error of the print or of the decoding
   (checked against the page image), a rule not yet understood, or a different tradition.
-- Example to do first: the divisions of שערי צדק (`shaarei-tzedek` section 6) print ד' as "גא באא
-  בב" and ה' as "דא גב גאא בבא באאא". These are partitions of the number, without the number
-  itself and (so far) without the all-ones. Compute every partition, compare, and state the rule
-  the author follows.
+- **The tools.** `scripts/namelib.py` holds each operation as a function with the address where
+  it is taught (the houses in the order of the wheel, n!/k!, the gates, the divisions,
+  אי"ק / את"ב / אל"ב, gematria with the great finals, the thousands returned to units).
+  `python scripts/method-checks.py [-v] [--write]` reads each table by its address, recomputes it
+  and writes `knowledge/methods/CHECKS.md`. Every slip of the print is registered in
+  `sources/figures.yaml` (`print_errors`, with the date the page image was seen), and the checks
+  count a difference as known only if it was registered so; anything else is new. A test that
+  injects slips into the text in memory showed that each kind is caught.
+- **Checked so far (2026-12-07), all agreeing but for slips seen on the page:**
+  - the houses: ספר יצירה ד:יב and the reckoning of שערי צדק 5.1; the 24 of אבג"ד and the 120 of
+    אלהי"ם written out (5.5, 5.8-5.15), heads and second letters in the order of the wheel;
+  - the houses of words with repeated letters, סולם העליה פרק ב' (3.8-3.27): every count, and
+    every list written out (one kind of slip throughout: ב set where ג belongs, 48 times);
+  - the square of the 462 gates, סולם העליה 5.9: row r is the wheel at step r; the 231 straight in
+    the right triangle and the 231 reversed, upside down, in the left are every ordered pair once
+    (5 slips, all in the upright part);
+  - דרך החילוק, שערי צדק 6-7: every letter from ב to the thousand divided in its own rank, every
+    way but one, **no division with one letter four times or more** (the rule the author follows,
+    found by the check: 102 divisions left out, none printed); the first of each rank is divided
+    in the rank below (7.2), so every rank counts 1, 2, 3, 5, 8, 11, 15, 21, 28;
+  - the reckonings of שערי צדק 8.1 (נ"ה, 1440 → אמ"ת, 999 = טצ"ץ = מטטרו"ן ש"ר הפנ"ים = שכב"ת עז"ר)
+    and אי"ק in 9.1.
+- **Open:** the order of the last letters in seven groups of the אלהי"ם list (registered as the
+  list's order, its rule not yet found); the 72 names (שערי קדושה ח"ד) once their table is
+  corrected; the methods of the other works.
 
 ## 6. Figures: a special place for them
 
@@ -226,8 +247,9 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
 5. ◻ Names for the course and the textbook: proposed, **Ronnie chooses**.
 6. ◻ Create discourse 009; its outline and מהלך.
 7. ◻ The reading pack: every source in one PDF.
-8. ◻ The computational core and its tests from the sources' tables.
-9. ◻ The figures registry and the course's figures.
+8. ◐ The computational core and its tests from the sources' tables (`scripts/namelib.py`,
+   `scripts/method-checks.py`; section 5 says what is checked and what is open).
+9. ◐ The figures registry (`sources/figures.yaml`, begun) and the course's figures.
 10. ◻ The apps, level by level.
 11. ◻ The textbook, chapter by chapter, each with its student read and proof.
 

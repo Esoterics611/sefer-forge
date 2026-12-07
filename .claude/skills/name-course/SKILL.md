@@ -15,8 +15,14 @@ Every time:
   `python scripts/source-lookup.py <work> <address>` and `--find '<words>'`. Quote nothing from
   memory, and no authorship or date the library does not show.
 - **Understand, then check by computing.** Each method is code that must reproduce the tables the
-  sources print. A difference is a finding, settled against the page image or stated as open,
-  never smoothed over. Explain to Ronnie what was found and how it was checked.
+  sources print: `scripts/namelib.py` (each operation, with the address that teaches it) and
+  `python scripts/method-checks.py -v --write` (each table by its address → 
+  `knowledge/methods/CHECKS.md`). A difference is a finding, settled against the page image
+  (render the PDF page, crop the line at 300-500 dpi and read it) or stated as open, never
+  smoothed over. A slip of the print, once seen, is registered in `sources/figures.yaml`
+  (`print_errors`, with the date seen) and never corrected in the text; the checks count a
+  difference as known only if it is registered. Explain to Ronnie what was found and how it was
+  checked.
 - **Lineage**: for every method, every source that teaches it, by address and in its own words,
   from ספר יצירה down (`knowledge/methods/`).
 - **Figures**: the sources' tables and diagrams are registered and kept (`sources/figures.yaml`,
