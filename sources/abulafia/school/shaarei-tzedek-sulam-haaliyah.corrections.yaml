@@ -1,0 +1,11 @@
+# Corrections to shaarei-tzedek-sulam-haaliyah.decoded.txt (never edited), by the raw line a
+# paragraph starts on: L<line>: [[as decoded, as printed], ...]; [ALL, ""] drops the paragraph,
+# [ALL, text] replaces it. Each read against the page image of the PDF (sources/scans/abulafia-pdf/,
+# local only). Applied by scripts/edition-import.py.
+
+# A colon the single-glyph reading took for 4 (page 130 = סולם העליה נה)
+L3444: [["זה4", "זה:"]]
+L3509: [["זה4", "זה:"]]
+L3570: [["זה4", "זה:"]]
+# A semicolon read as 2 (page 188 = קיג)
+L5014: [["ו\"ת2", "ו\"ת;"]]

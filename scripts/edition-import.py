@@ -19,7 +19,8 @@ block saying how to read it:
         - "הקדמה"
         - {at: "החלק הב'", title: "דרך א' חלק ב'"}   # opening words, and the section's name
       drop: ["^הערות( ה?קורא)?:$"] # lines to leave out (regular expressions)
-      corrections: sources/abulafia/school/corrections.yaml
+      corrections: sources/abulafia/school/shaarei-tzedek-sulam-haaliyah.corrections.yaml
+                                   # one per raw file (its lines are the keys)
 
 The running head and the page number (a page's last line, a numeral) are left out. A
 paragraph the page cuts off (its last line ends without . or :) is joined to the first

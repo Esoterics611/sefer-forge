@@ -20,11 +20,16 @@ lesson is recorded (`prompts/references-pack.md`), and in anything printed later
 | קונטרס חסדי דוד, R. David Magar | `sharabi/chasdei-david.he.json` | the same, `sharabi/chasdei-david.grimoar.htm` |
 | R. Abraham Abulafia: חיי העולם הבא, וזאת ליהודה, אור השכל, ספר החשק, אמרי שפר, גן נעול, שבע נתיבות התורה, אוצר עדן הגנוז, גט השמות | `abulafia/<id>.he.json` | hebrew.grimoar.cz, kept as downloaded in `abulafia/<id>.grimoar.htm`; addressed by heading (`abulafia/README.md`) |
 | R. Abraham Abulafia, all 23 works in Amnon Gross's edition (שומר מצוה, נר אלהים, ספר המלמד, חיי הנפש, סתרי תורה, the מפתחות, ...) | `abulafia/gross/<id>.he.json` | archive.org's OCR of the edition, kept as downloaded in `abulafia/gross/gross-complete.djvu.txt`; JSON by `scripts/abulafia-gross.py import`; addressed by line (`abulafia/README.md`) |
+| R. Abraham Abulafia, from Gross's later PDFs: ספר הצירוף, אוצר עדן גנוז, מפתח החכמות, מפתח השמות; his school: שערי צדק, סולם העליה (R. Yehuda Albotini) | `abulafia/pdf/<id>.he.json`, `abulafia/school/<id>.he.json` | read from the PDFs' own type by `scripts/pdf-font-decode.py` (raw copy `<name>.decoded.txt`, never edited; corrections in `<name>.corrections.yaml`); JSON by `scripts/edition-import.py`; addressed by heading, printed pages marked (`abulafia/README.md`, skill `decode-pdf-edition`) |
+| שערי קדושה (R. Chaim Vital): parts 1-3; part 4 whole | `arizal/shaarei-kedusha.he.json`; `arizal/shaarei-kedusha-4.he.json` | Sefaria (hebrew.grimoar.cz), Public Domain; part 4 read from Gross's vocalized PDF like the above |
+| ספר יצירה (common recension and the Gra's) and the commentaries of רס"ג, ראב"ד, רמב"ן, הגר"א, פרי יצחק | `yetzirah/<id>.he.json` | Sefaria, Warsaw 1884, Public Domain |
+| פרדס רמונים (R. Moshe Cordovero) | `ramak/pardes-rimonim.he.json` | Sefaria (hebrew.grimoar.cz, Koretz 1780), Public Domain |
+| שערי אורה (R. Yosef Gikatilla) | `gikatilla/shaarei-orah.he.json` | Sefaria (hebrew.grimoar.cz), Public Domain |
 
 `sources.yaml` is the catalog: each work's file, how our texts abbreviate it
 (`cite_as`), where it was downloaded and when, and its `numbering:` notes.
 
-**Never edit a file here.** Each is a Sefaria export exactly as downloaded; a
+**Never edit a file here.** Each is a Sefaria export exactly as downloaded (or a raw copy: a page, an OCR, a decoded PDF); a
 correction goes in a plan's `note:`, not in the source. Errors found in a file
 (e.g. Etz Chaim 49.2.1 reads "השמ"ל" for "החשמ"ל") are noted where they are quoted.
 

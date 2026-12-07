@@ -707,7 +707,7 @@ works:
         - "דרך החציבה והחקיקה"
         - "דרך הנקוד"
         - "דרך הדלוג והקפיצה"
-      corrections: sources/abulafia/school/corrections.yaml
+      corrections: sources/abulafia/school/shaarei-tzedek-sulam-haaliyah.corrections.yaml
   sulam-haaliyah:
     title: "סולם העליה"
     en_title: "Sulam HaAliyah"
@@ -739,7 +739,7 @@ works:
         - {at: "פרק תשיעי", title: "פרק ט': הנקודות ונענועם"}
         - {at: "פרק עשירי", title: "פרק י': ההתבודדות והדבקות"}
         - {at: "פרק אחד עשר", title: "פרק י\"א: החשבונות"}
-      corrections: sources/abulafia/school/corrections.yaml
+      corrections: sources/abulafia/school/shaarei-tzedek-sulam-haaliyah.corrections.yaml
   sefer-hatzeruf-pdf:
     title: "ספר הצירוף"
     en_title: "Sefer HaTzeruf"
@@ -774,7 +774,7 @@ works:
         - {at: "החלק השמיני חשבון מרובע", title: "דרך ב' חלק ח': חשבון מרובע"}
         - {at: "החלק התשיעי והוא לכלול", title: "דרך ב' חלק ט'"}
         - {at: "החלק העשירי חשבון פרטי", title: "דרך ב' חלק י': חשבון פרטי"}
-      corrections: sources/abulafia/pdf/corrections.yaml
+      corrections: sources/abulafia/pdf/sefer-hatzeruf.corrections.yaml
   otzar-eden-haganuz-pdf:
     title: "אוצר עדן גנוז"
     en_title: "Otzar Eden Ganuz"
@@ -824,7 +824,7 @@ works:
         - {at: "גנוז חלק ח'", title: "גנוז חלק ח': יספר"}
         - {at: "גנוז חלק ט'", title: "גנוז חלק ט': יגיד"}
         - {at: "גנוז חלק י'", title: "גנוז חלק י'"}
-      corrections: sources/abulafia/pdf/corrections.yaml
+      corrections: sources/abulafia/pdf/otzar-eden-haganuz.corrections.yaml
   mafteach-hachochmot-pdf:
     title: "מפתח החכמות"
     en_title: "Mafteach HaChochmot"
@@ -856,7 +856,7 @@ works:
         - "סדר וישלח וישב"
         - "סדר מקץ ויגש"
         - "סדר ויחי יעקב"
-      corrections: sources/abulafia/pdf/corrections.yaml
+      corrections: sources/abulafia/pdf/mafteach-hachochmot-hashemot.corrections.yaml
   mafteach-hashemot-pdf:
     title: "מפתח השמות"
     en_title: "Mafteach HaShemot"
@@ -881,7 +881,7 @@ works:
         - "פרשת בא אל פרעה"
         - "פרשת ויהי בשלח פרעה"
         - "יתר הפרשיות"
-      corrections: sources/abulafia/pdf/corrections.yaml
+      corrections: sources/abulafia/pdf/mafteach-hachochmot-hashemot.corrections.yaml
   shaarei-kedusha-4:
     title: "שערי קדושה, חלק ד'"
     en_title: "Shaarei Kedusha, part 4"
@@ -906,7 +906,7 @@ works:
         - {at: "השער הראשון", title: "שער א': באופני המעשים"}
         - {at: "השער השני", title: "שער ב': באופן ההשגה"}
         - {at: "השער השלישי", title: "שער ג': בתנאי ההשגה"}
-      corrections: sources/arizal/shaarei-kedusha-4.corrections.yaml
+      corrections: sources/arizal/shaarei-kedusha.corrections.yaml
 
   # ספר יצירה, the mother text of the letters and the Name, and the works that open it
   # (discourse 009): the book itself in the common recension and in the Gra's, and its five

@@ -1,0 +1,6 @@
+# Corrections to sefer-hatzeruf.decoded.txt (never edited), by the raw line a paragraph starts
+# on; see sources/abulafia/school/shaarei-tzedek-sulam-haaliyah.corrections.yaml for the form.
+
+# Two headings set in a Windows-1255 font the decoder took for Latin-1
+L1020: [["äùòø äøàùåï", "השער הראשון"]]
+L1091: [["äùòø äùðé", "השער השני"]]
