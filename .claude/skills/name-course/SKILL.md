@@ -11,6 +11,8 @@ its list of steps current, and the task list by those steps.
 
 Every time:
 
+- **The weighting** (Ronnie, 2026-12-07): **Abulafia's works are the body** (חיי העולם הבא and ספר הצירוף first among them); **סולם העליה is the key and the opening**; ספר יצירה is the context the methods come from, cited where a method begins, not the frame of each chapter; שערי צדק, the פרדס, שערי אורה, שערי קדושה ח"ד and the commentaries are background. If `outline.md` still opens with "TO REBUILD", do that first.
+
 - **The library**: `sources/sources.yaml` (the works on the Name: the Abulafia block, the editions
   read from PDF, ספר יצירה and its commentaries, the reference works). Look up with
   `python scripts/source-lookup.py <work> <address>` and `--find '<words>'`. Quote nothing from
