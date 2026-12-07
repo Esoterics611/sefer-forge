@@ -41,7 +41,7 @@ These findings decide the course's shape. Each rests on words at an address (`py
 scripts/source-lookup.py <work> <address>`).
 
 1. **ספר יצירה ב:ב names the operations.** "עשרים ושתים אותיות חקקן חצבן שקלן והמירן צרפן וצר
-   בהם נפש כל היצור" (`sefer-yetzirah 2.2`). The later works read these five verbs as the ways of
+   בהם נפש כל כל היצור" (`sefer-yetzirah 2.2`). The later works read these five verbs as the ways of
    the wisdom:
    - Abulafia: "בספר יצירה לא מצאנו כי אם דרך אחת מבואר והוא הצירוף ... חקקן הורה על התחלת הכתיבה
      ... חצבן הורה על נתינת צורה בחומר ... וכל מי שקבל הצורה הראשונה הזאת שהיא צורת הצירוף קל
@@ -130,7 +130,8 @@ mapping, to be confirmed by the reading (task: understand the methods):
      the others);
    - ספר הצירוף, שערי צדק, סולם העליה;
    - Gikatilla (שערי אורה);
-   - פרדס רמונים (its gates 12, 13, 19-21, 25, 27-30);
+   - פרדס רמונים (its gates 12, 19-21, 27-30; gate 25, "שער התמורות", is on the shells by its
+     own index, not on exchanging letters);
    - שערי קדושה ח"ד.
 
    What each adds, in its own words.
@@ -244,8 +245,9 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
    out for every method how it comes down from ספר יצירה through each work (data:
    `knowledge/methods/`, one file per method, each statement at an address, checked by script).
 4. ◻ Read and understand every method; explain each to Ronnie, self-checked (section 5).
-5. ◻ Names for the course and the textbook: proposed, **Ronnie chooses**.
-6. ◻ Create discourse 009; its outline and מהלך.
+5. ✅ Names proposed; **Ronnie chose חכמת הצירוף** (2026-12-07, from מפתח התוכחות).
+6. ✅ Discourse 009 created (`discourses/009-chochmat-hatzeruf/`); its outline and מהלך in
+   `outline.md` there (to be confirmed part by part as the reading proceeds).
 7. ◻ The reading pack: every source in one PDF.
 8. ◐ The computational core and its tests from the sources' tables (`scripts/namelib.py`,
    `scripts/method-checks.py`; section 5 says what is checked and what is open).

@@ -4,9 +4,10 @@ description: Work on the course and textbook of the wisdom of the Name (discours
 ---
 
 Read `docs/name-course.md` first: what Ronnie asked, what the texts say about their own shape, the
-levels, the chapter form, the self-check, the figures, the apps, the steps and the rules. Work on
-the next open step there unless he asks for another; keep its list of steps current, and the task
-list by those steps.
+levels, the chapter form, the self-check, the figures, the apps, the steps and the rules. Then the
+order of the book and the course: `discourses/009-chochmat-hatzeruf/outline.md` (the name, חכמת
+הצירוף, is Ronnie's choice). Work on the next open step there unless he asks for another; keep
+its list of steps current, and the task list by those steps.
 
 Every time:
 
