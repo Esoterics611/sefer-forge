@@ -4,7 +4,7 @@ title: "פירוש הראב"ד על ספר יצירה"
 part: "Introduction"
 part_title: "הקדמה"
 from: "https://www.sefaria.org/Ra'avad_on_Sefer_Yetzirah"
-version: "Warsaw 1884 (Public Domain). Printed as the Ra'avad's; scholarship ascribes it to R. Yosef ha-Arokh (14th c.). Its introduction holds the 32 paths of wisdom."
+version: "Warsaw 1884 (Public Domain): printed as the Ra'avad's. Its authorship is disputed: check before citing it as his."
 fetched: 2026-12-07
 generated_from: sources/yetzirah/raavad-on-sefer-yetzirah.he.json
 generated_by: scripts/source-export.py (do not edit; rerun the script)
