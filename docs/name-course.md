@@ -27,6 +27,7 @@ drift from it.
 - **Mathematics and code** that show the teachings visually, and **programs (web apps) for
   practice**, all according to a **rigorous academic textbook** that encompasses all the sources.
 - **ספר יצירה is the mother text.** The other sources elaborate and elucidate it.
+- **The goal (Ronnie, 2026-12-07):** "Your goal is to teach me and help me practice these techniques, understanding them and the Names and everything, to a mastery level. The teachings are in חיי העולם הבא and ספר הצירוף and the rest of Abulafia; סולם העליה is a handy introduction; everything else is context and more dimensions beyond the core, which is Abulafia." So the work is measured by his mastery: each technique and each Name understood, practised and checked, from Abulafia's own texts; the textbook, the apps and the figures serve that.
 - **The weighting (Ronnie, 2026-12-07, correcting the first outline):** "You're missing חיי העולם הבא and ספר הצירוף from Abulafia. This is the main body of knowledge we are interested in, NOT ספר יצירה, which is the mother context but not very practical. The Sulam is the key and opening, but most of the discourse is Abulafia, with all the rest as background." So: **Abulafia's works are the body** (חיי העולם הבא and ספר הצירוף first among them); **סולם העליה is the key and the opening**; ספר יצירה is the context the methods come from, cited where a method begins, not the frame of each chapter; שערי צדק, the פרדס, שערי אורה, שערי קדושה ח"ד and the commentaries are background.
 - **Images, charts and illustrations are critical.** Make a special effort and a special place for
   them. Create many as the methods are explained. Retain, mark and reuse the sources' own forms,
@@ -259,8 +260,9 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
 
 ## 10. Rules for every session on the course
 
-- **Abulafia's works are the body of the course; סולם העליה is its key and opening; ספר יצירה
-  is the mother context, not the frame; the rest is background** (Ronnie's correction, §1).
+- **The goal is Ronnie's mastery** of the techniques and the Names, taught and practised. **The
+  core is Abulafia** (חיי העולם הבא, ספר הצירוף, the rest of his works); סולם העליה is a handy
+  introduction; everything else is context and further dimensions (§1, his words).
   Do not wander into general Kabbalah.
 - **Nothing from memory.** A claim about a text rests on its words at an address; a claim about
   authorship or dates is made only from what the library holds, or marked as not settled.

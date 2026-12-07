@@ -11,8 +11,7 @@ its list of steps current, and the task list by those steps.
 
 Every time:
 
-- **The weighting** (Ronnie, 2026-12-07): **Abulafia's works are the body** (חיי העולם הבא and ספר הצירוף first among them); **סולם העליה is the key and the opening**; ספר יצירה is the context the methods come from, cited where a method begins, not the frame of each chapter; שערי צדק, the פרדס, שערי אורה, שערי קדושה ח"ד and the commentaries are background. If `outline.md` still opens with "TO REBUILD", do that first.
-
+- **The goal (Ronnie, 2026-12-07):** "Your goal is to teach me and help me practice these techniques, understanding them and the Names and everything, to a mastery level. The teachings are in חיי העולם הבא and ספר הצירוף and the rest of Abulafia; סולם העליה is a handy introduction; everything else is context and more dimensions beyond the core, which is Abulafia." So the work is measured by his mastery: each technique and each Name understood, practised and checked, from Abulafia's own texts; the textbook, the apps and the figures serve that. If `outline.md` still opens with "TO REBUILD", do that first.
 - **The library**: `sources/sources.yaml` (the works on the Name: the Abulafia block, the editions
   read from PDF, ספר יצירה and its commentaries, the reference works). Look up with
   `python scripts/source-lookup.py <work> <address>` and `--find '<words>'`. Quote nothing from

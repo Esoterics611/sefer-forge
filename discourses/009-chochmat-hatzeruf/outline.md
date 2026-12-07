@@ -1,5 +1,7 @@
 # חכמת הצירוף: the outline and the מהלך (discourse 009)
 
+> **The goal (Ronnie, 2026-12-07):** "Your goal is to teach me and help me practice these techniques, understanding them and the Names and everything, to a mastery level. The teachings are in חיי העולם הבא and ספר הצירוף and the rest of Abulafia; סולם העליה is a handy introduction; everything else is context and more dimensions beyond the core, which is Abulafia." So the work is measured by his mastery: each technique and each Name understood, practised and checked, from Abulafia's own texts; the textbook, the apps and the figures serve that.
+>
 > **TO REBUILD (Ronnie, 2026-12-07).** "You're missing חיי העולם הבא and ספר הצירוף from Abulafia.
 > This is the main body of knowledge we are interested in, NOT ספר יצירה, which is the mother
 > context but not very practical. The Sulam is the key and opening, but most of the discourse is
@@ -13,9 +15,10 @@
 >    - then אור השכל, אוצר עדן גנוז, ספר החשק, אמרי שפר, גט השמות, the מפתחות, and the rest of
 >      `sources/abulafia/README.md`, for what each teaches of practice.
 >    Write what was found in `notes/abulafia-works.md` beside this file.
-> 2. **Rebuild the parts** on Abulafia's own order of practice, with סולם העליה as the key that
->    opens it (its chapters as the ladder into Abulafia), and the other works as background in
->    each part: ספר יצירה cited where a method begins, not as the frame.
+> 2. **Rebuild the parts** on Abulafia's own order of practice, as lessons Ronnie learns and
+>    practises to mastery (each with its exercise and check); סולם העליה as the handy
+>    introduction; the other works as context and further dimensions; ספר יצירה cited where a
+>    method begins, not as the frame.
 > 3. **Re-weight the opening**: the climb in Abulafia's and the Sulam's words; ספר יצירה ו:ד
 >    moves to the background.
 > 4. Check every quotation (as before), update `docs/name-course.md` §3-4 to match, commit, and
