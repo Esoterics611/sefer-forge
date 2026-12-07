@@ -907,3 +907,131 @@ works:
         - {at: "השער השני", title: "שער ב': באופן ההשגה"}
         - {at: "השער השלישי", title: "שער ג': בתנאי ההשגה"}
       corrections: sources/arizal/shaarei-kedusha-4.corrections.yaml
+
+  # ספר יצירה, the mother text of the letters and the Name, and the works that open it
+  # (discourse 009): the book itself in the common recension and in the Gra's, and its five
+  # classical commentaries Sefaria holds (all from the Warsaw 1884 print). Then the reference
+  # works the course sets beside Abulafia: Pardes Rimonim, Gikatilla's Shaarei Orah and the
+  # first three parts of Shaarei Kedusha (its fourth part, the methods, is shaarei-kedusha-4).
+  sefer-yetzirah:
+    title: "ספר יצירה"
+    en_title: "Sefer Yetzirah"
+    file: sources/yetzirah/sefer-yetzirah.he.json
+    cite_as: ["ספר יצירה", "ס\"י", "בספר יצירה", "ספ\"י"]
+    gates: numbered
+    from: "https://storage.googleapis.com/sefaria-export/json/Kabbalah/Sefer Yetzirah/Sefer Yetzirah/Hebrew/merged.json"
+    sefaria: https://www.sefaria.org/Sefer_Yetzirah
+    version: "Sefer Yetzirah, Warsaw 1884 (National Library of Israel scan; Public Domain): the common recension"
+    fetched: 2026-12-07
+    numbering:
+      - "Chapter.mishnah (1.1 = פרק א' משנה א'), six chapters."
+      - "The recensions differ in order and wording (Gra's below; the short and long recensions, Saadia's, are not all here): cite a mishnah by its words as well as its number."
+  sefer-yetzirah-gra:
+    title: "ספר יצירה, נוסח הגר\"א"
+    en_title: "Sefer Yetzirah, Gra version"
+    file: sources/yetzirah/sefer-yetzirah-gra.he.json
+    cite_as: ["ספר יצירה נוסח הגר\"א"]
+    gates: numbered
+    from: "https://storage.googleapis.com/sefaria-export/json/Kabbalah/Sefer Yetzirah/Sefer Yetzirah Gra Version/Hebrew/merged.json"
+    sefaria: https://www.sefaria.org/Sefer_Yetzirah_Gra_Version
+    version: "Sefer Yetzirah, Warsaw 1884 (Public Domain): the text as the Gra established it"
+    fetched: 2026-12-07
+    numbering:
+      - "Chapter.mishnah, six chapters; the Gra's and Pri Yitzhak's commentaries follow this numbering."
+  rasag-on-sefer-yetzirah:
+    title: "פירוש רס\"ג על ספר יצירה"
+    en_title: "Rasag on Sefer Yetzirah"
+    file: sources/yetzirah/rasag-on-sefer-yetzirah.he.json
+    cite_as: ["רס\"ג על ספר יצירה"]
+    gates: numbered
+    from: "https://storage.googleapis.com/sefaria-export/json/Kabbalah/Sefer Yetzirah/Commentary/Rasag on Sefer Yetzirah/Hebrew/merged.json"
+    sefaria: https://www.sefaria.org/Rasag_on_Sefer_Yetzirah
+    version: "Warsaw 1884 (Public Domain): the commentary the Warsaw edition prints under Saadia Gaon's name. Who wrote it is not settled here: check before citing it as his."
+    fetched: 2026-12-07
+    numbering:
+      - "Chapter.mishnah.comment, on the common recension."
+  raavad-on-sefer-yetzirah:
+    title: "פירוש הראב\"ד על ספר יצירה"
+    en_title: "Ra'avad on Sefer Yetzirah"
+    file: sources/yetzirah/raavad-on-sefer-yetzirah.he.json
+    cite_as: ["ראב\"ד על ספר יצירה", "פירוש הראב\"ד"]
+    gates: named
+    from: "https://storage.googleapis.com/sefaria-export/json/Kabbalah/Sefer Yetzirah/Commentary/Ra'avad on Sefer Yetzirah/Hebrew/merged.json"
+    sefaria: https://www.sefaria.org/Ra'avad_on_Sefer_Yetzirah
+    version: "Warsaw 1884 (Public Domain): printed as the Ra'avad's. Its authorship is disputed: check before citing it as his."
+    fetched: 2026-12-07
+    numbering:
+      - "Introduction.N.paragraph, then chapter.mishnah.comment (addresses without a name: 1.1.1)."
+  ramban-on-sefer-yetzirah:
+    title: "פירוש הרמב\"ן על ספר יצירה"
+    en_title: "Ramban on Sefer Yetzirah"
+    file: sources/yetzirah/ramban-on-sefer-yetzirah.he.json
+    cite_as: ["רמב\"ן על ספר יצירה"]
+    gates: numbered
+    from: "https://storage.googleapis.com/sefaria-export/json/Kabbalah/Sefer Yetzirah/Commentary/Ramban on Sefer Yetzirah/Hebrew/merged.json"
+    sefaria: https://www.sefaria.org/Ramban_on_Sefer_Yetzirah
+    version: "Warsaw 1884 (Public Domain): printed as the Ramban's (authorship disputed: check before citing it as his). Chapters 1-3 only."
+    fetched: 2026-12-07
+    numbering:
+      - "Chapter.mishnah.comment."
+  gra-on-sefer-yetzirah:
+    title: "פירוש הגר\"א על ספר יצירה"
+    en_title: "HaGra on Sefer Yetzirah"
+    file: sources/yetzirah/gra-on-sefer-yetzirah.he.json
+    cite_as: ["הגר\"א על ספר יצירה", "פירוש הגר\"א"]
+    gates: numbered
+    from: "https://storage.googleapis.com/sefaria-export/json/Kabbalah/Sefer Yetzirah/Commentary/HaGra on Sefer Yetzirah Gra Version/Hebrew/merged.json"
+    sefaria: https://www.sefaria.org/HaGra_on_Sefer_Yetzirah_Gra_Version
+    version: "R. Eliyahu of Vilna, Warsaw 1884 (Public Domain), on his own version of the text (sefer-yetzirah-gra)."
+    fetched: 2026-12-07
+    numbering:
+      - "Chapter.mishnah.comment, by the Gra's numbering of the text."
+  pri-yitzhak-on-sefer-yetzirah:
+    title: "פרי יצחק על ספר יצירה"
+    en_title: "Pri Yitzhak on Sefer Yetzirah"
+    file: sources/yetzirah/pri-yitzhak-on-sefer-yetzirah.he.json
+    cite_as: ["פרי יצחק"]
+    gates: numbered
+    from: "https://storage.googleapis.com/sefaria-export/json/Kabbalah/Sefer Yetzirah/Commentary/Pri Yitzhak on Sefer Yetzirah Gra Version/Hebrew/merged.json"
+    sefaria: https://www.sefaria.org/Pri_Yitzhak_on_Sefer_Yetzirah_Gra_Version
+    version: "R. Yitzhak Isaac of Kalisch (Haver), on the Gra's text and commentary; Warsaw 1884 (Public Domain)."
+    fetched: 2026-12-07
+    numbering:
+      - "Chapter.mishnah.comment, by the Gra's numbering."
+  pardes-rimonim:
+    title: "פרדס רמונים"
+    en_title: "Pardes Rimonim"
+    file: sources/ramak/pardes-rimonim.he.json
+    cite_as: ["פרדס רמונים", "פרדס", "בפרדס", "פרד\"ס"]
+    gates: numbered
+    from: "https://storage.googleapis.com/sefaria-export/json/Kabbalah/Ramak/Pardes Rimmonim/Hebrew/merged.json"
+    sefaria: https://www.sefaria.org/Pardes_Rimmonim
+    version: "R. Moshe Cordovero (Ramak), from hebrew.grimoar.cz and the Koretz 1780 print (Public Domain)"
+    fetched: 2026-12-07
+    numbering:
+      - "Gate.chapter.paragraph for the 32 gates (21.1.1 = שער כ\"א פרק א'); the author's introduction, the index and the prayer are named ('Author's Introduction.N')."
+      - "For the course (titles from each gate's first line): 12 הנתיבות (the 32 paths), 13 שערים (the 50 gates), 19 שם בן ד', 20 השמות, 21 פרטי השמות, 25 התמורות, 27 האותיות (its own first line says שער כ\"ו), 28 הנקודות, 29 הטעמים, 30 הצירוף."
+  shaarei-orah:
+    title: "שערי אורה"
+    en_title: "Shaarei Orah"
+    file: sources/gikatilla/shaarei-orah.he.json
+    cite_as: ["שערי אורה", "ש\"א"]
+    gates: named
+    from: "https://storage.googleapis.com/sefaria-export/json/Kabbalah/Other Kabbalah Works/Sha'arei Orah/Hebrew/merged.json"
+    sefaria: https://www.sefaria.org/Sha'arei_Orah
+    version: "R. Yosef Gikatilla, from hebrew.grimoar.cz (Public Domain)"
+    fetched: 2026-12-07
+    numbering:
+      - "Gates by name, from the tenth sefirah up ('First Gate, Tenth Sefirah.N'). Each gate is a name of God and its כינויים. Gikatilla learnt from Abulafia: 'והשני ר' יוסף ג\"ק תיל\"א ... הצליח הצלחה מופלאה במה שלמד לפני והוסיף מכחו ומדעתו הרבה' (otzar-eden-haganuz-pdf 31.20). His early work on letters and numbers, גינת אגוז, is not in the library (not needed: Ronnie, 2026-12-07)."
+  shaarei-kedusha:
+    title: "שערי קדושה"
+    en_title: "Shaarei Kedusha"
+    file: sources/arizal/shaarei-kedusha.he.json
+    cite_as: ["שערי קדושה"]
+    gates: named
+    from: "https://storage.googleapis.com/sefaria-export/json/Kabbalah/Arizal and Chaim Vital/Sha'arei Kedusha/Hebrew/merged.json"
+    sefaria: https://www.sefaria.org/Sha'arei_Kedusha
+    version: "R. Chaim Vital, from hebrew.grimoar.cz (Public Domain): parts 1-3 and the opening of part 4"
+    fetched: 2026-12-07
+    numbering:
+      - "Part N.gate.paragraph ('Part 3.6.2' = חלק ג' שער ו'). Part 4 here is only its opening: the whole fourth part is shaarei-kedusha-4."
