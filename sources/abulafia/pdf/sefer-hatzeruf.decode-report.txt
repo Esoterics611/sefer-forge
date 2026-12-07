@@ -1,0 +1,67 @@
+CODEPAGE Hadassah  mac
+codes mapped: 196; thin or split votes: 55; glyphs never read: 7 (4 codes)
+
+THIN  LPDJRV+TTE16FC900t00:0x27  {"'": 1}
+THIN  LPDJRV+TTE16FC900t00:0x2c  {',': 1}
+THIN  LPDJRV+TTE16FC900t00:0x2e  {'.': 1}
+THIN  LPDJRV+TTE16FC900t00:0x30  {'0': 2}
+THIN  LPDJRV+TTE16FC900t00:0x31  {'1': 2}
+THIN  LPDJRV+TTE16FC900t00:0x32  {'2': 2}
+THIN  LPDJRV+TTE16FC900t00:0x34  {'4': 1}
+THIN  LPDJRV+TTE16FC900t00:0x35  {'5': 2}
+THIN  LPDJRV+TTE16FC900t00:0x36  {'6': 2}
+THIN  LPDJRV+TTE16FC900t00:0x5d8  {'ט': 2}
+THIN  LPDJRV+TTE16FC900t00:0x5da  {'ך': 1}
+THIN  MFSRWP+TTE1AC75B0t00:0x5d9  {'כ': 1}
+THIN  ODNMDG+TTE18A16E8t00:0xf8e9  {'9': 1}
+THIN  RFHCWV+TTE18A3908t00:0x22  {'"': 2}
+THIN  RFHCWV+TTE18A3908t00:0x5d0  {'א': 2}
+THIN  RFHCWV+TTE18A3908t00:0x5d1  {'ב': 1}
+THIN  RFHCWV+TTE18A3908t00:0x5d5  {'ו': 1}
+THIN  RFHCWV+TTE18A3908t00:0x5dd  {'ם': 1}
+THIN  RFHCWV+TTE18A3908t00:0x5e8  {'ר': 2}
+THIN  g1000:117bc12b7b41  {'ו': 2}
+THIN  g1000:1a7a7b550569  {')': 2, 'כ': 1}
+THIN  g1000:1ef48d5eb4ec  {')': 1}
+THIN  g1000:20c3d53cebf5  {'5': 1}
+THIN  g1000:4189c69de941  {'ש': 1}
+THIN  g1000:43658d4a5180  {'כ': 5, 'ב': 2}
+THIN  g1000:533381007765  {'כ': 3, 'ז': 1}
+THIN  g1000:5344e7259355  {'9': 2}
+THIN  g1000:557d5b3e5f3e  {'ד': 2}
+THIN  g1000:6330ec42fa4f  {'ך': 1}
+THIN  g1000:692f72a7857d  {'פ': 1}
+THIN  g1000:74258f0dbe84  {'ם': 1}
+THIN  g1000:74d905e36791  {'ט': 1}
+THIN  g1000:81ed097db7f7  {'0': 1}
+THIN  g1000:83f201ebd2ec  {'[': 1}
+THIN  g1000:910cd032fa54  {'6': 2}
+THIN  g1000:98f4dec4f838  {'ק': 1}
+THIN  g1000:a45e17aa0195  {'צ': 1}
+THIN  g1000:a64cb813ecff  {':': 1}
+THIN  g1000:a7155d69d6bc  {'2': 2}
+THIN  g1000:b8acb811409e  {'(': 2, 'י': 1}
+THIN  g1000:bb4f5f5fc161  {'פ': 2}
+THIN  g1000:cc16ab9d19f6  {'ך': 2}
+THIN  g1000:cc404708d54c  {',': 96, 'י': 16, 'ו': 12, "'": 1}
+THIN  g1000:cd3c38aeddf3  {'ט': 1}
+THIN  g1000:d21b751c9441  {'ו': 1}
+THIN  g1000:d7c0ff8c64c8  {'ס': 2}
+THIN  g2048:0fba3b09d7af  {'ר': 1}
+THIN  g2048:17111cee2258  {'צ': 1}
+THIN  g2048:24191aa91e3f  {'ק': 2}
+THIN  g2048:4fa46392ee00  {',': 2}
+THIN  g2048:551384a06467  {'ח': 1}
+THIN  g2048:7ef0b4570993  {'ד': 1}
+THIN  g2048:864c2cba4147  {"'": 15, 'ג': 1, 'ז': 1, 'י': 1}
+THIN  g2048:a96ae1230bb3  {"'": 1}
+THIN  g2048:b1cd917d1b1c  {'נ': 1}
+ALONE LPDJRV+TTE16FC900t00:0x20  /   (read as a single glyph: check against the page)
+ALONE MFSRWP+TTE1AC75B0t00:0x5d4  ₪   (read as a single glyph: check against the page)
+ALONE MFSRWP+TTE1AC75B0t00:0x5d5  ₪   (read as a single glyph: check against the page)
+ALONE MFSRWP+TTE1AC75B0t00:0x5e3  a   (read as a single glyph: check against the page)
+ALONE RFHCWV+TTE18A3908t00:0x20  2   (read as a single glyph: check against the page)
+UNREAD g2048:a23e7fcf96d8  x3
+UNREAD g1000:320500558d9b  x2
+UNREAD MFSRWP+TTE1AC75B0t00:0x5e6  x1
+UNREAD MFSRWP+TTE1AC75B0t00:0x5e8  x1

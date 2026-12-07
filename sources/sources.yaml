@@ -667,3 +667,243 @@ works:
     numbering:
       - "Lines 104395-110367 of the OCR. Address = the line a paragraph starts on (L4618); running heads and page numbers left out of the JSON. python scripts/abulafia-gross.py show <line>."
       - "Anonymous; Gross prints it with Abulafia's works."
+
+  # Editions read from the PDF's own type (discourse 009). Amnon Gross's later editions were
+  # printed to PDF with fonts that carry no Unicode, or an old Mac Hebrew code page;
+  # scripts/pdf-font-decode.py reads them back into text, kept as the raw copy (*.decoded.txt,
+  # never edited; the PDFs in sources/scans/abulafia-pdf/, local only). scripts/edition-import.py
+  # makes the JSON from the `edition:` block. Addressed by heading (section.paragraph); the
+  # printed page is marked in the text. Far cleaner than the archive.org OCR of the same works.
+  shaarei-tzedek:
+    title: "שערי צדק"
+    en_title: "Shaarei Tzedek"
+    raw: sources/abulafia/school/shaarei-tzedek-sulam-haaliyah.decoded.txt
+    file: sources/abulafia/school/shaarei-tzedek.he.json
+    importer: edition
+    layout: headings
+    md: one-file
+    cite_as: ["שערי צדק", "שע\"צ"]
+    gates: named
+    from: "https://archive.org/details/AbrahamAbulafiaAStarterKit"
+    version: "שערי צדק, anonymous disciple of R. Abraham Abulafia (Gross: the author names himself נתן, by a צירוף at the end; often ascribed to R. Shem Tov of León), written in the Land of Israel, late 13th c.; first printed by R. Yosef Elazar Elimelech Porush (1989); Amnon Gross ed., Jerusalem 2008, with סולם העליה. Read from the PDF's own type (pdf-font-decode.py). Kept for study."
+    fetched: 2026-12-07
+    edition:
+      pages: 7-72
+      printed: [7, 1, hebrew]
+      head: "שערי צדק"
+      drop: ["^הערות( ה?קורא)?:$"]
+      headings:
+        - "הקדמה"
+        - "שער היוד"
+        - {at: "הקדמה", title: "הקדמה (לחלק ב')"}
+        - "שער האותיות"
+        - "דרך הצירוף"
+        - "דרך החילוק והפירוד"
+        - "דרך החילוק בעשרות"
+        - "דרך החיבור"
+        - "דרך החילוף והתמורה"
+        - "דרך המבטא"
+        - "דרך המשקל והגימטריא"
+        - "דרך החציבה והחקיקה"
+        - "דרך הנקוד"
+        - "דרך הדלוג והקפיצה"
+      corrections: sources/abulafia/school/corrections.yaml
+  sulam-haaliyah:
+    title: "סולם העליה"
+    en_title: "Sulam HaAliyah"
+    raw: sources/abulafia/school/shaarei-tzedek-sulam-haaliyah.decoded.txt
+    file: sources/abulafia/school/sulam-haaliyah.he.json
+    importer: edition
+    layout: headings
+    md: one-file
+    cite_as: ["סולם העליה", "סולם העלייה"]
+    gates: named
+    from: "https://archive.org/details/AbrahamAbulafiaAStarterKit"
+    version: "R. Yehudah b. Moshe Albotini (exiled from Portugal, in Jerusalem from 1509, head of a yeshiva there), סולם העליה; first printed by R. Porush; Amnon Gross ed., Jerusalem 2008, with שערי צדק. Read from the PDF's own type (pdf-font-decode.py). Kept for study."
+    fetched: 2026-12-07
+    edition:
+      pages: 76-188
+      printed: [76, 1, hebrew]
+      head: "סולם העליה"
+      drop: ["^הערות( ה?קורא)?:$", "^תושבל\"ע$"]
+      headings:
+        - "הקדמת המחבר"
+        - {at: "פרק ראשון", title: "פרק א': הצירוף ההכרחי מאותיות פשוטות"}
+        - {at: "הפרק הב'", title: "פרק ב': הצירוף ההכרחי מאותיות כפולות"}
+        - {at: "פרק שלישי", title: "פרק ג': הכללים והעיקרים לעשות כל צירוף"}
+        - {at: "פרק רביעי", title: "פרק ד': צירוף הא\"ב (ספר יצירה)"}
+        - {at: "פרק חמישי", title: "פרק ה': החילוק והפירוד"}
+        - {at: "פרק שישי", title: "פרק ו': חילוף האותיות ותמורתם"}
+        - {at: "פרק שביעי", title: "פרק ז': חקקן חצבן"}
+        - {at: "פרק שמיני", title: "פרק ח': הדילוג והקפיצה"}
+        - {at: "פרק תשיעי", title: "פרק ט': הנקודות ונענועם"}
+        - {at: "פרק עשירי", title: "פרק י': ההתבודדות והדבקות"}
+        - {at: "פרק אחד עשר", title: "פרק י\"א: החשבונות"}
+      corrections: sources/abulafia/school/corrections.yaml
+  sefer-hatzeruf-pdf:
+    title: "ספר הצירוף"
+    en_title: "Sefer HaTzeruf"
+    raw: sources/abulafia/pdf/sefer-hatzeruf.decoded.txt
+    file: sources/abulafia/pdf/sefer-hatzeruf-pdf.he.json
+    importer: edition
+    layout: headings
+    md: one-file
+    cite_as: ["ספר הצירוף"]
+    gates: named
+    from: "https://archive.org/details/AbrahamAbulafiaAStarterKit"
+    version: "ספר הצירוף (anonymous, of Abulafia's school; Gross prints it with his works), Amnon Gross ed., Jerusalem 2003. Read from the PDF's own type (pdf-font-decode.py; the body in a Mac Hebrew font). Gross's essay מחשבת חושב at the end of the volume (PDF pages 157-179) is not imported. Kept for study."
+    fetched: 2026-12-07
+    edition:
+      pages: 3-156
+      printed: [3, 1, hebrew]
+      head_re: "^(הקדמה|דרך [א-ב]'? ?חלק [א-ת]'?)$"
+      headings:
+        - {at: "בשם השם ואדוני האדונים", title: "הקדמה"}
+        - {at: "החלק הא' צירוף היסודי", title: "דרך א' (הצירוף) חלק א': צירוף היסודי"}
+        - {at: "החלק הב' דע אחי", title: "דרך א' חלק ב'"}
+        - {at: "החלק הג' הוא צרוף החלקי", title: "דרך א' חלק ג': צרוף החלקי"}
+        - {at: "החלק הד' הוא צרוף השתופי", title: "דרך א' חלק ד': צרוף השתופי"}
+        - {at: "החלק החמישי צרוף המחשבי", title: "דרך א' חלק ה': צרוף המחשבי"}
+        - {at: "הדרך השני חלקיו", title: "דרך ב' (החשבון) חלק א'"}
+        - {at: "החלק השני חשבון הכרחי", title: "דרך ב' חלק ב': חשבון הכרחי"}
+        - {at: "החלק השלישי חשבון צירופי", title: "דרך ב' חלק ג': חשבון צירופי"}
+        - {at: "החלק הרביעי חשבון שמיי", title: "דרך ב' חלק ד': חשבון שמיי"}
+        - {at: "החלק החמישי חשבון מספרי", title: "דרך ב' חלק ה': חשבון מספרי"}
+        - {at: "החלק הששי חשבון מוספי", title: "דרך ב' חלק ו': חשבון מוספי"}
+        - {at: "החלק השביעי הוא חשבון הקדמיי", title: "דרך ב' חלק ז': חשבון הקדמיי"}
+        - {at: "החלק השמיני חשבון מרובע", title: "דרך ב' חלק ח': חשבון מרובע"}
+        - {at: "החלק התשיעי והוא לכלול", title: "דרך ב' חלק ט'"}
+        - {at: "החלק העשירי חשבון פרטי", title: "דרך ב' חלק י': חשבון פרטי"}
+      corrections: sources/abulafia/pdf/corrections.yaml
+  otzar-eden-haganuz-pdf:
+    title: "אוצר עדן גנוז"
+    en_title: "Otzar Eden Ganuz"
+    raw: sources/abulafia/pdf/otzar-eden-haganuz.decoded.txt
+    file: sources/abulafia/pdf/otzar-eden-haganuz-pdf.he.json
+    importer: edition
+    layout: headings
+    md: one-file
+    cite_as: ["אוצר עדן גנוז", "אוצר עדן הגנוז"]
+    gates: named
+    from: "https://archive.org/details/AbrahamAbulafiaAStarterKit"
+    version: "R. Abraham Abulafia, אוצר עדן גנוז (Sicily, 1285-86), Amnon Gross ed., Jerusalem 2000. Read from the PDF's text (Unicode type; a few headings in coded fonts). Gross's דברי העורך (PDF pages 3-4) is not imported. Kept for study."
+    fetched: 2026-12-07
+    edition:
+      pages: 5-377
+      printed: [5, 1, arabic]
+      head_re: "^(אוצר|עדן|גנוז) חלק"
+      headings:
+        - {at: "זה הספר חברתי", title: "הקדמה"}
+        - {at: "אוצר", title: "אוצר חלק א': י' ספירות בלימה"}
+        - {at: "אוצר חלק ב'", title: "אוצר חלק ב': עשרים ושתים אותיות"}
+        - {at: "אוצר חלק ג'", title: "אוצר חלק ג': שלש אמות אמ\"ש"}
+        - {at: "אוצר חלק ד'", title: "אוצר חלק ד': שבע כפולות"}
+        - {at: "אוצר חלק ה'", title: "אוצר חלק ה': שתים עשרה פשוטות"}
+        - {at: "אוצר חלק ו'", title: "אוצר חלק ו': יכלול"}
+        - {at: "אוצר חלק ז'", title: "אוצר חלק ז': יכלול"}
+        - {at: "אוצר חלק ח'", title: "אוצר חלק ח': נדבר"}
+        - {at: "אוצר חלק ט'", title: "אוצר חלק ט': יכלול"}
+        - {at: "אוצר חלק י'", title: "אוצר חלק י': זה החלק העשירי"}
+        - {at: "עדן חלק א'", title: "עדן חלק א': דרכי המולדות"}
+        - {at: "עדן חלק ב'", title: "עדן חלק ב': דרכי התקופות"}
+        - {at: "עדן חלק ג'", title: "עדן חלק ג': דרכי השנים הפשוטות"}
+        - {at: "עדן חלק ד'", title: "עדן חלק ד': דרכי השנים המעוברות"}
+        - {at: "עדן חלק ה'", title: "עדן חלק ה': הקביעות והדחיות"}
+        - {at: "עדן חלק ו'", title: "עדן חלק ו': סדרי החדשים השלמים"}
+        - {at: "עדן חלק ז'", title: "עדן חלק ז': סדרי הפרשיות"}
+        - {at: "עדן חלק ח'", title: "עדן חלק ח': סדרי ראשי חדשים"}
+        - {at: "עדן חלק ט'", title: "עדן חלק ט': הער\"ת"}
+        - {at: "עדן חלק י'", title: "עדן חלק י'"}
+        - {at: "גנוז חלק א", title: "גנוז חלק א: ידבר"}
+        - {at: "גנוז חלק ב'", title: "גנוז חלק ב': ידבר"}
+        - {at: "גנוז חלק ג'", title: "גנוז חלק ג': ידבר"}
+        - {at: "גנוז חלק ד'", title: "גנוז חלק ד': ידבר"}
+        - {at: "גנוז חלק ה'", title: "גנוז חלק ה': זה החלק"}
+        - {at: "גנוז חלק ו'", title: "גנוז חלק ו': יפרש ההפרש"}
+        - {at: "גנוז חלק ז'", title: "גנוז חלק ז': זה החלק"}
+        - {at: "גנוז חלק ח'", title: "גנוז חלק ח': יספר"}
+        - {at: "גנוז חלק ט'", title: "גנוז חלק ט': יגיד"}
+        - {at: "גנוז חלק י'", title: "גנוז חלק י'"}
+      corrections: sources/abulafia/pdf/corrections.yaml
+  mafteach-hachochmot-pdf:
+    title: "מפתח החכמות"
+    en_title: "Mafteach HaChochmot"
+    raw: sources/abulafia/pdf/mafteach-hachochmot-hashemot.decoded.txt
+    file: sources/abulafia/pdf/mafteach-hachochmot-pdf.he.json
+    importer: edition
+    layout: headings
+    md: one-file
+    cite_as: ["מפתח החכמות"]
+    gates: named
+    from: "https://archive.org/details/AbrahamAbulafiaAStarterKit"
+    version: "R. Abraham Abulafia, מפתח החכמות (on בראשית, 1289), Amnon Gross ed., Jerusalem 2001, with מפתח השמות. Read from the PDF's own type (pdf-font-decode.py). Gross's פתיחה מהעורך (PDF pages 3-7) is not imported. Kept for study."
+    fetched: 2026-12-07
+    edition:
+      pages: 8-110
+      printed: [8, 1, hebrew]
+      head: "מפתח החכמות"
+      headings:
+        - {at: "בשם יי' אלהי הרוחות", title: "מבוא למפתחות"}
+        - {at: "מפתח החכמות", title: "כלליות הפרשיות"}
+        - {at: "הקדמה", title: "הקדמת המחבר"}
+        - "סדר בראשית"
+        - "סדר תולדות נח"
+        - "סדר לך לך"
+        - "סדר וירא"
+        - "סדר חיי שרה"
+        - "סדר תולדות יצחק"
+        - "סדר ויצא יעקב"
+        - "סדר וישלח וישב"
+        - "סדר מקץ ויגש"
+        - "סדר ויחי יעקב"
+      corrections: sources/abulafia/pdf/corrections.yaml
+  mafteach-hashemot-pdf:
+    title: "מפתח השמות"
+    en_title: "Mafteach HaShemot"
+    raw: sources/abulafia/pdf/mafteach-hachochmot-hashemot.decoded.txt
+    file: sources/abulafia/pdf/mafteach-hashemot-pdf.he.json
+    importer: edition
+    layout: headings
+    md: one-file
+    cite_as: ["מפתח השמות"]
+    gates: named
+    from: "https://archive.org/details/AbrahamAbulafiaAStarterKit"
+    version: "R. Abraham Abulafia, מפתח השמות (on שמות, 1291), Amnon Gross ed., Jerusalem 2001, with מפתח החכמות. Read from the PDF's own type (pdf-font-decode.py). Kept for study."
+    fetched: 2026-12-07
+    edition:
+      pages: 111-276
+      printed: [111, 1, hebrew]
+      head: "מפתח השמות"
+      headings:
+        - "פתיחה"
+        - "פרשת ואלה שמות"
+        - "פרשת וארא"
+        - "פרשת בא אל פרעה"
+        - "פרשת ויהי בשלח פרעה"
+        - "יתר הפרשיות"
+      corrections: sources/abulafia/pdf/corrections.yaml
+  shaarei-kedusha-4:
+    title: "שערי קדושה, חלק ד'"
+    en_title: "Shaarei Kedusha, part 4"
+    raw: sources/arizal/shaarei-kedusha.decoded.txt
+    file: sources/arizal/shaarei-kedusha-4.he.json
+    importer: edition
+    layout: headings
+    md: one-file
+    cite_as: ["שערי קדושה ח\"ד", "שערי קדושה חלק ד"]
+    gates: named
+    from: "https://archive.org/details/AbrahamAbulafiaAStarterKit"
+    version: "R. Chaim Vital, שערי קדושה, the fourth part (באופני השימוש בהשגת רוח הקדש), left out of the usual prints; vocalized edition prepared by Amnon Gross. Read from the PDF's own type (pdf-font-decode.py). Parts 1-3 of the same PDF decode badly and are not imported: they are in shaarei-kedusha (Sefaria), whose part 4 has only its opening. Kept for study."
+    fetched: 2026-12-07
+    numbering:
+      - "Its first gate quotes Abulafia: א' from חיי העולם הבא (the 72-letter name on ויסע ויבא ויט, its vowels and breathing), and a long passage from ספר החשק (marked 'מכאן מתחיל הצטוט' / 'ע\"כ מספר החשק')."
+    edition:
+      pages: 129-185
+      printed: [129, 129, hebrew]
+      head: "שערי קדושה"
+      headings:
+        - {at: "החלק הרביעי", title: "חלק ד': באופני השימוש בהשגת רוח הקדש"}
+        - {at: "השער הראשון", title: "שער א': באופני המעשים"}
+        - {at: "השער השני", title: "שער ב': באופן ההשגה"}
+        - {at: "השער השלישי", title: "שער ג': בתנאי ההשגה"}
+      corrections: sources/arizal/shaarei-kedusha-4.corrections.yaml
