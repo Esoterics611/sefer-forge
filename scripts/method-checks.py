@@ -485,6 +485,28 @@ def name72_letters():
 
 
 @check
+def name72_breaths():
+    r = Result("Saying the 72: six names in eighteen breaths, twelve sets", "chayei-haolam-haba 1.169-1.176")
+    N = the72()
+    first6 = "והו ילי סיט עלמ מהש ללה"
+    r.need(quoted(CHB, "1.169", first6) and quoted(CHB, "1.169", "ששה ששה שמות משמות הקדושים בשמונה-עשר נשימות")
+           and [base(x) for x in first6.split()] == N[:6] and 6 * 3 == 18,
+           "1.169: the first six names, said 'ששה ששה ... בשמונה-עשר נשימות': six names of three letters, "
+           "a breath to each letter", "1.169's words or the first six names differ")
+    second = "נת\"ה הא\"א יר\"ת שא\"ה רי\"י או\"מ לכ\"ב וש\"ר"
+    r.need(quoted(CHB, "1.170", second) and [base(x) for x in second.split()] == N[24:32],
+           "1.170: 'מפסוק שני' begins נתה … ושר, the 25th to the 32nd names: the 'verse' here is a third of the "
+           "72, the second band of three rows (1.108)", "1.170's list is not names 25-32")
+    r.need(len(N) // 6 == 12 and quoted(CHB, "1.172", "סוד י\"ב נשימות הוא ע\"ב שמות"),
+           "the 72 said six at a time are twelve sets: 'סוד י\"ב נשימות הוא ע\"ב שמות' (1.172)", "not twelve sets")
+    r.need(12 + 6 == 18 and quoted(CHB, "1.176", "ויהיה אז ח\"י נשימות"),
+           "twelve breaths and a house of six more make ח\"י, eighteen (1.176)", "1.176's words not found")
+    r.todo("what a 'breath' is in 1.172-1.176 (a letter, a set of six names, or a house) is not one thing in the "
+           "text; to settle in the practice chapter")
+    return r
+
+
+@check
 def name72_vowels():
     r = Result("The five vowels of the 72's letters", "chayei-haolam-haba 1.170")
     classes = [("ראשון", "י' ק'"), ("שני", "א ד ו ז כ ל ס ע צ ת"), ("שלישי", "ב ה ח ט מ פ ר"),
@@ -517,7 +539,7 @@ def fifty_four_entries(text: str) -> list[tuple[str, list[tuple[str, str]]]]:
 
 @check
 def fifty_four():
-    r = Result("The 54 names from the four corners of the 72", "chayei-haolam-haba 1.35, 1.37-1.90; Gross pp. יב-טו")
+    r = Result("The 54 names from the four corners of the 72", "chayei-haolam-haba 1.35, 1.37-1.90; Gross pp. יב-טז")
     r.need(quoted(CHB, "1.35", "וממנו יוצא בד' זוויותיו שם המתחיל מדתו ואחריו מהוה ואחריו המין"),
            "1.35: from the 72 'בד' זוויותיו', beginning מדתו, מהוה, המין", "1.35's words not found")
     N = the72()

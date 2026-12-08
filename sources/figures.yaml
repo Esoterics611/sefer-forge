@@ -244,12 +244,12 @@ figures:
     status: checked
   chayei-haolam-haba-54:
     work: chayei-haolam-haba
-    at: "1.37-1.90 (Gross pp. יב-טו, leaves n417-n421)"
+    at: "1.37-1.90 (Gross pp. יב-טז, leaves n417-n421)"
     kind: rows
     shows: "The 54 names 'מד' זוויותיו' of the 72 (1.35), each with the four names of the 72 it takes a letter from."
     computed: "namelib.letter_grid, name_grid"
     checked: "method-checks.py: the 54 names from the four corners of the 72"
     print_errors:
       - {at: "1.88-1.89", where: "החיה and חמרי, both copies", printed: רהם, rule: רהע,
-         seen: 2026-12-08, note: "Gross p. טו (n421) prints רה\"ם in both lines; the 72 of 1.35 and of מפתח השמות have רהע at that place (row 5, the mirror of להח); the letters taken, ה and ר, are in both"}
+         seen: 2026-12-08, note: "Gross p. טז (n421) prints רה\"ם in both lines; the 72 of 1.35 and of מפתח השמות have רהע at that place (row 5, the mirror of להח); the letters taken, ה and ר, are in both"}
     status: checked

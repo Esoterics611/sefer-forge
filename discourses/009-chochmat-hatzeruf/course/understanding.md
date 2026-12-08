@@ -29,12 +29,37 @@ text and, where it can be, computed and checked; **not yet** is said plainly.
   1.156`), the words of ספר יצירה ב:ה ("נמצא כל היצור וכל הדבור יוצא בשם אחד") taken as his
   "second beginning".
 
-## 3. חיי העולם הבא: what is read so far (headings only; the text itself not yet)
-The map is in `notes/abulafia-works.md`: the 54 names from four corners of the 72 (1.36-1.92);
-the twelve breaths, "אשר סודם ע"ב שמות" (1.174); the six seals of יה"ו, straight and inverted
-(1.198-1.209); figures the typed text points to. **Not yet understood**: how the 72 are pronounced
-in practice, the breaths, the vowels and the movements; how the 54 are taken from the 72; why each
-seal goes with its direction. These are the next reading.
+## 3. חיי העולם הבא: the Names (understood 2026-12-08; in full in `notes/chayei-haolam-haba-names.md`)
+- **The book explains one Name.** "שם בן ע"ב ... הוא פירוש שם בן מ"ב אותיות. וגם שם בן מ"ב אותיות, הוא
+  פירוש שם בן י"ב אותיות. וגם שם בן י"ב אותיות, הוא פירוש שם בן ד' אותיות, אשר הוא השורש והעיקר, ואלו
+  כולם הם הפירושים עליו, להודיע סוד יחודו" (1.19). Every Name in it opens the four letters by one
+  operation, and each is computed and checked (`python scripts/method-checks.py -v`):
+  - **12**: every order of יהוה (Gross p. יא; 1.210 "צירופם י"ב ומספרים שי"ב ואותיותיהם מ"ח").
+  - **42**: the Torah's first 42 letters, "מן ב' של בראשית עד ב' של בוהו" (1.33).
+  - **72**: three verses woven, first straight, second reversed, third straight (1.34-1.35). It has
+    216 letters = ירו, 21 kinds, no ג, and only צ and ט once (1.101, 1.164); ×5 = 1080 = אנכי, ×10 →
+    162 = בצלם (1.101-1.102). It is written 9 × 8, with 24 houses of nine letters (1.96, 1.108).
+  - **54**: the same 216 letters regrouped in fours from the grid's "four corners" (1.35-1.90). Every
+    letter is used once; 38 of the 54 take the corners of a rectangle about the centre, 5 the middle
+    row; 11 are not yet explained.
+  - **The seals**: the six orders of יהו on the six ends of space as his ספר יצירה gives them (front
+    and back exchanged against the Gra's text). Opposite ends share the first letter. The inverted form
+    swaps each axis. With ה added, they are the six orders of יהוה ending in ה.
+  - **The twelve circles**: the twelve orders of יהוה, then of אהיה. One circle has 48 letters (כוכב,
+    יובל, חיל) and the value 312 = חדש; all twelve have 576 letters.
+  - **The circles of the 72** (1.100, 1.183; מפתח השמות 4.20-4.23): the first pairs the halves; the
+    second is the houses recombined; the fourth and fifth follow the verse rule, with some names moved
+    "להעלים הבנתו" (4.23); the third is open.
+- **Technique and understanding together.** "ובצרפך ... מה שבראש עם הסוף והסוף עם הראש ... ויתחיל בנחת
+  וימהר עוד וירגיל עצמו ... כדי שיכיר מה שיבוא לו בגלגלי הצירוף" (1.92). The 54 are this exercise done
+  on the 72: opposites joined, every letter once, and the result read as words ("מדתו ואחריו מהוה ואחריו
+  המין", 1.35). This is a reading resting on the computing.
+- **Saying it** (1.167-1.176): preparation; six names in eighteen breaths, a breath to a letter (1.169);
+  five vowels dividing the 21 letters (1.170; a reading to test: each letter takes the vowel of its own
+  name); the head moving with the vowel (1.171); twelve sets of six make the 72 (1.172).
+- **Not yet understood**: the third circle; the order of letters within the 54 and the 11 that do not
+  take a rectangle; how the 42 comes from the verse; the five received ways (מפתח השמות 4.24-4.26); the
+  twelve circles' figures and signs; what one "breath" is throughout 1.172-1.176.
 
 ## 4. ספר הצירוף
 Its division only (way 1 combination in five parts, way 2 reckoning in ten, way 3 exchange lost):

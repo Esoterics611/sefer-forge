@@ -135,6 +135,16 @@ Source: `chayei-haolam-haba 1.34-1.35, 1.101-1.102, 1.164`. agrees.
 - ✓ five times 216 = 1080 = אנכי with א as a thousand (1.101 'עולה הכל אנכי פי' אלף נכ"י')
 - ✓ ten times 216 = 2160, its thousands counted as units 2+160 = 162 = בצלם (1.102 'יוד פעמים רי"ו סודם בצלם')
 
+## Saying the 72: six names in eighteen breaths, twelve sets
+
+Source: `chayei-haolam-haba 1.169-1.176`. agrees, 1 open.
+
+- ✓ 1.169: the first six names, said 'ששה ששה ... בשמונה-עשר נשימות': six names of three letters, a breath to each letter
+- ✓ 1.170: 'מפסוק שני' begins נתה … ושר, the 25th to the 32nd names: the 'verse' here is a third of the 72, the second band of three rows (1.108)
+- ✓ the 72 said six at a time are twelve sets: 'סוד י"ב נשימות הוא ע"ב שמות' (1.172)
+- ✓ twelve breaths and a house of six more make ח"י, eighteen (1.176)
+- ? open: what a 'breath' is in 1.172-1.176 (a letter, a set of six names, or a house) is not one thing in the text; to settle in the practice chapter
+
 ## The five vowels of the 72's letters
 
 Source: `chayei-haolam-haba 1.170`. agrees, 1 open.
@@ -146,7 +156,7 @@ Source: `chayei-haolam-haba 1.170`. agrees, 1 open.
 
 ## The 54 names from the four corners of the 72
 
-Source: `chayei-haolam-haba 1.35, 1.37-1.90; Gross pp. יב-טו`. agrees, 2 open.
+Source: `chayei-haolam-haba 1.35, 1.37-1.90; Gross pp. יב-טז`. agrees, 2 open.
 
 - ✓ 1.35: from the 72 'בד' זוויותיו', beginning מדתו, מהוה, המין
 - ✓ 54 names in each copy
