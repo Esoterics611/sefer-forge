@@ -34,6 +34,11 @@ The samples (2026-11-17):
   python scripts/build-reading-selection.py discourses/008-abulafia-kohanim/selections/01-shomer-mitzvah-he.yaml
   python scripts/proof-pdf.py output/reading/008-abulafia-kohanim-01-shomer-mitzvah-he.pdf
   Its pages are fixed while the booklet stays 52 pages; if it moves, check them against its contents.
+- tzeruf: the Hebrew textbook חכמת הצירוף (009), 15 chosen pages and the whole PDF (Ronnie, 2026-12-08,
+  "put the updated pdf on the site too"), in the library beside the app of the combinations:
+  python scripts/build-course-he.py
+  python scripts/proof-pdf.py output/course/009-chochmat-hatzeruf.pdf --profile course-he
+  Its pages are fixed while the book stays 243 pages; if it moves, check them against its contents.
 
 Build and proof the PDFs first (CLAUDE.md: no PDF goes out unproofed):
 
@@ -94,6 +99,11 @@ SAMPLES = {
     "ko-tevarchu": (ROOT / "output/reading/008-abulafia-kohanim-01-shomer-mitzvah-he.pdf", "ko-tevarchu",
                     "booklet", [1, 2, 3, 6, 22, 23, 26, 36, 40, 41, 43, 46, 49, 51, 52], 1240,
                     "ko-tevarchu.pdf"),
+    # Published at Ronnie's word, 2026-12-08: the Hebrew textbook of discourse 009, chosen pages
+    # (the opening, and the figures of each part) and the whole PDF.
+    "tzeruf": (ROOT / "output/course/009-chochmat-hatzeruf.pdf", "chochmat-hatzeruf", "book",
+               [1, 2, 4, 14, 56, 74, 108, 140, 142, 181, 204, 218, 219, 222, 225], 1240,
+               "chochmat-hatzeruf.pdf"),
 }
 
 
