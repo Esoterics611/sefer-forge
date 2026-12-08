@@ -25,7 +25,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sourcelib as S  # noqa: E402
-from namelib import (FINALS, FINAL_VALUE, LETTERS, VALUE, ayak, base, gematria, groups, house_count,  # noqa: E402
+from namelib import (FINALS, distinct_permutations, interleave_thirds, letter_grid, name_grid, name_houses, unweave, verse_rule, weave, FINAL_VALUE, LETTERS, VALUE, ayak, base, gematria, groups, house_count,  # noqa: E402
                      houses, distinct_houses, multiset_count, numeral, partitions, plain,
                      thousands_to_units, values_of, letters_of)
 
@@ -52,6 +52,10 @@ class Result:
         self.name, self.where = name, where
         self.agree: list[str] = []
         self.differ: list[str] = []
+        self.open: list[str] = []      # what the text says and the computing has not yet found
+
+    def todo(self, msg: str):
+        self.open.append(msg)
 
     def ok(self, msg: str):
         self.agree.append(msg)
@@ -429,6 +433,354 @@ def substitution_ayak():
     return r
 
 
+# --- the Names of חיי העולם הבא (course/notes/chayei-haolam-haba-names.md) --------------------
+
+CHB, GROSS, MAF = "chayei-haolam-haba", "chayei-haolam-haba-gross", "mafteach-hashemot-pdf"
+
+
+def the72() -> list[str]:
+    """The 72 as מפתח השמות prints them, read from the page cell by cell (figure mafteach-hashemot-72)."""
+    return [base(x) for x in S.clean(para("mafteach-hashemot", "L39298")).split()]
+
+
+def maf_table(addr: str) -> list[str]:
+    body = re.search(r"⟦טבלה: (.*?)⟧", S.clean(para(MAF, addr)), re.S).group(1)
+    return [base(c) for row in body.split(" / ") for c in row.split("|")]
+
+
+def gross_text(first: str, last: str) -> str:
+    ks = list(S.paragraphs(GROSS))
+    return " ".join(S.clean(para(GROSS, k)) for k in ks[ks.index(first):ks.index(last) + 1])
+
+
+@check
+def name72_letters():
+    r = Result("The 72-letter Name: three verses, 216 letters, 21 kinds", "chayei-haolam-haba 1.34-1.35, 1.101-1.102, 1.164")
+    N = the72()
+    r.need(quoted(CHB, "1.34", "יוצא מן הפסוק ויסע ישר ומן פסוק ויבא הפוך ומן פסוק ויט ישר"),
+           "1.34: from ויסע straight, ויבא reversed, ויט straight", "1.34's words not found")
+    a, b, c = unweave(N)
+    r.need(len(N) == 72 and len(a) == len(b) == len(c) == 72 and weave(a, b, c) == N,
+           "the 72 names unwoven give three verses of 72 letters each, and woven back give the 72 "
+           "(1.164 'ג' פסוקים שווים במספר אותיותיהם שהם ע\"ב ע\"ב ע\"ב')",
+           "the names do not unweave into three verses of 72")
+    r.ok(f"the first verse read from the heads of the names: {a[:24]}…")
+    cnt = Counter("".join(N))
+    r.need(len(cnt) == 21 and "ג" not in cnt and quoted(CHB, "1.164", "אין בכל אותיותיו אות ג' אבל יש בו כ\"א אותיות"),
+           "21 kinds of letter, no ג (1.164 'אין בכל אותיותיו אות ג' אבל יש בו כ\"א אותיות')",
+           f"{len(cnt)} kinds, ג {'in' if 'ג' in cnt else 'not in'} the Name")
+    once = sorted(k for k, v in cnt.items() if v == 1)
+    r.need(once == ["ט", "צ"] and quoted(CHB, "1.164", "ב' האותיות לבד לא נכפלו והם צ\"ט"),
+           "only ט and צ stand once (1.164 'ב' האותיות לבד לא נכפלו והם צ\"ט'); every other letter repeats",
+           f"letters standing once: {once}")
+    n = sum(cnt.values())
+    r.need(n == 216 == gematria("ירו"), "216 letters = ירו (1.101 'עולים כולם יחד רי\"ו אותיות')", f"{n} letters")
+    r.need(5 * n == 1000 + gematria("נכי") and quoted(CHB, "1.101", "ה' פעמים"),
+           "five times 216 = 1080 = אנכי with א as a thousand (1.101 'עולה הכל אנכי פי' אלף נכ\"י')",
+           f"5 × {n} = {5 * n}")
+    r.need(thousands_to_units(10 * n) == gematria("בצלם") and quoted(CHB, "1.102", "יוד פעמים רי\"ו סודם בצלם"),
+           "ten times 216 = 2160, its thousands counted as units 2+160 = 162 = בצלם (1.102 'יוד פעמים רי\"ו סודם בצלם')",
+           f"10 × 216 = {10 * n}, as units {thousands_to_units(10 * n)}, בצלם = {gematria('בצלם')}")
+    return r
+
+
+@check
+def name72_vowels():
+    r = Result("The five vowels of the 72's letters", "chayei-haolam-haba 1.170")
+    classes = [("ראשון", "י' ק'"), ("שני", "א ד ו ז כ ל ס ע צ ת"), ("שלישי", "ב ה ח ט מ פ ר"),
+               ("רביעי", "והוא ש"), ("חמישי", "והיא נ")]
+    found = [quoted(CHB, "1.170", w) for _, w in classes]
+    r.need(all(found), "the five classes are in the text as listed", f"not found: {[c for c, f in zip(classes, found) if not f]}")
+    sets = [set(base(w).replace("וה", "") if w.startswith("וה") else base(w)) for _, w in classes]
+    sets[3], sets[4] = {"ש"}, {"נ"}
+    allc = set().union(*sets)
+    r.need(sum(map(len, sets)) == 21 and allc == set("".join(the72())),
+           "2 + 10 + 7 + 1 + 1 = 21: the five classes divide the 21 letters of the Name, each letter in one",
+           f"the classes cover {sorted(allc)}")
+    r.need(quoted(CHB, "1.170", "והיא אות ג' וניקודה ג' כניקוד שין"),
+           "ג, absent from the Name, takes the fourth vowel with ש (1.170)", "ג's vowel not found")
+    r.todo("which vowel each class takes: the text's sign 'פיתחי חותם קודש לה'' and its five points "
+           "are lost in the typed copy ('א א א א א'); read on Gross's page. A reading to test: each "
+           "letter takes the vowel of its own name (יוד, קוף one; אלף, דלת … the second; בית, הא … the third; "
+           "שין with גימל the fourth; נון the fifth), which the classes fit letter for letter")
+    return r
+
+
+def fifty_four_entries(text: str) -> list[tuple[str, list[tuple[str, str]]]]:
+    """'<word> יוצא <letter> של <name> ×4' → (word, [(letter, name)])."""
+    out = []
+    for word, rest in re.findall(r"(\S+) יוצא ((?:\S+ של \S+\s*){4})", text):
+        parts = re.findall(r"(\S+) של (\S+)", rest)
+        out.append((base(word), [(base(l)[:1], base(n)) for l, n in parts]))
+    return out
+
+
+@check
+def fifty_four():
+    r = Result("The 54 names from the four corners of the 72", "chayei-haolam-haba 1.35, 1.37-1.90; Gross pp. יב-טו")
+    r.need(quoted(CHB, "1.35", "וממנו יוצא בד' זוויותיו שם המתחיל מדתו ואחריו מהוה ואחריו המין"),
+           "1.35: from the 72 'בד' זוויותיו', beginning מדתו, מהוה, המין", "1.35's words not found")
+    N = the72()
+    grid = letter_grid(N)
+    typed = fifty_four_entries(" ".join(S.clean(para(CHB, f"1.{i}")) for i in range(37, 91)))
+    gross = fifty_four_entries(gross_text("L15042", "L15096"))
+    r.need(len(typed) == len(gross) == 54, "54 names in each copy", f"typed {len(typed)}, Gross {len(gross)}")
+    names_at = {}
+    for row, names in enumerate(name_grid(N)):
+        for col, n in enumerate(names):
+            names_at.setdefault(n, []).append((row, col))
+
+    def fits(word, parts):
+        return (len(word) == 4 and "".join(l for l, _ in parts) == word
+                and all(n in names_at and l in n for l, n in parts))
+    alias = {base(e["printed"]): base(e["rule"]) for e in figure("chayei-haolam-haba-54").get("print_errors") or []
+             if seen(e)}
+    used_alias = set()
+
+    def fixed(parts):
+        out = []
+        for l, n in parts:
+            if n not in names_at and n in alias:
+                used_alias.add(n)
+                n = alias[n]
+            out.append((l, n))
+        return out
+
+    def gross_like(parts):
+        """Gross's entry with at least three of the same four names (its heading word may be damaged
+        by the OCR, so the word is taken from the letters it lists)."""
+        want, letters = Counter(n for _, n in parts), Counter(l for l, _ in parts)
+        best = max(gross, key=lambda e: (sum((Counter(n for _, n in e[1]) & want).values()),
+                                         sum((Counter(l for l, _ in e[1]) & letters).values())))
+        if sum((Counter(n for _, n in best[1]) & want).values()) >= 3:
+            return "".join(l for l, _ in best[1]), best[1]
+        return None
+    final, slips = [], []
+    for w, parts in typed:
+        parts = fixed(parts)
+        if fits(w, parts):
+            final.append((w, parts))
+            continue
+        g = gross_like(parts)
+        if g and fits(g[0], fixed(g[1])):
+            slips.append(f"{w} ← {' '.join(n for _, n in parts)} (typed); Gross: {g[0]} ← {' '.join(n for _, n in g[1])}")
+            final.append((g[0], fixed(g[1])))
+        else:
+            r.bad(f"{w}: {parts} fits the rule in neither copy")
+            final.append((w, parts))
+    r.ok(f"{len(final) - len(slips)} of 54 as the typed copy gives them: each word's four letters are "
+         "the letters it names, each in the name of the 72 it names")
+    if slips:
+        r.ok(f"{len(slips)} slips of the typed copy, read right in Gross and fitting the rule: " + "; ".join(slips))
+    for e in figure("chayei-haolam-haba-54").get("print_errors") or []:
+        if base(e["printed"]) in used_alias:
+            r.ok(f"known, seen on the page {e['seen']} (sources/figures.yaml chayei-haolam-haba-54): {e['where']} "
+                 f"name {e['printed']} where the 72 has {e['rule']}")
+    # every letter of the 216 used once: match each letter to a cell of its source name
+    slots = []
+    for w, parts in final:
+        for l, n in parts:
+            slots.append([(row, 3 * col + k) for row, col in names_at.get(n, []) for k in range(3)
+                          if grid[row][3 * col + k] == l])
+    match: dict[tuple, int] = {}
+
+    def aug(i, seen_):
+        for cell in slots[i]:
+            if cell not in seen_:
+                seen_.add(cell)
+                if cell not in match or aug(match[cell], seen_):
+                    match[cell] = i
+                    return True
+        return False
+    got = sum(aug(i, set()) for i in range(len(slots)))
+    r.need(got == 216 == len(slots),
+           "every one of the 216 letters of the 72 is taken once and once only: 54 × 4 = 216 = 72 × 3",
+           f"{got} of {len(slots)} letters placed on distinct cells")
+    # the shape: the four names of the 72 each word draws on
+    kinds = Counter()
+    other = []
+    for w, parts in final:
+        opts = [names_at[n] for _, n in parts]
+        shape = None
+        for choice in __import__("itertools").product(*opts):
+            q = set(choice)
+            rw, cl = min(q)
+            if len(q) == 4 and q == {(rw, cl), (rw, 7 - cl), (8 - rw, cl), (8 - rw, 7 - cl)}:
+                shape = "corners"
+                break
+            if len(q) == 4 and all(x[0] == 4 for x in q) and {c for _, c in q} == {cl, 7 - cl, *(7 - c for _, c in q)}:
+                shape = "middle row"
+        kinds[shape or "other"] += 1
+        if not shape:
+            other.append(w + " " + "/".join(f"{n}{names_at[n][0]}" for _, n in parts))
+    r.ok(f"{kinds['corners']} of the 54 draw on four names standing at the corners of one rectangle about "
+         "the centre of the 9 × 8 grid of 1.108 (rows r and 8−r, columns c and 7−c), the first, מדתו, on the "
+         f"grid's own four corners; {kinds['middle row']} on four names of the middle row, two and two "
+         "about its centre")
+    mirror = kinds["corners"]
+    if other:
+        r.todo(f"{len(other)} draw on names in another figure (row, column from 0): " + "; ".join(other))
+    r.todo("the order of the four letters within each word, and the order of the 54, are not yet found")
+    return r
+
+
+@check
+def twelve_word_name():
+    r = Result("The name of twelve words: the orders of יהוה", "chayei-haolam-haba 1.32-1.33, 1.210; Gross p. יא")
+    rows = figure("chayei-haolam-haba-12")["rows"]
+    words = [base(w) for row in rows for w in row]
+    r.need(quoted(CHB, "1.32", "שם בן י\"ב אותיות זה רצה לומר י\"ב תיבות"),
+           "1.32: the twelve are words ('רצה לומר י\"ב תיבות')", "1.32's words not found")
+    r.need(sorted(words) == distinct_permutations("יהוה"),
+           "the figure's twelve words are every order of יהוה, each once (4!/2! = 12): 'אלו השמות התחייבו "
+           "לפי צירופם מן השם המיוחד' (1.33)", f"the figure's words are not the twelve orders: {words}")
+    r.need(sum(map(gematria, words)) == 312 == gematria("שיב") and sum(map(len, words)) == 48
+           and quoted(CHB, "1.210", "צירופם י\"ב ומספרים שי\"ב ואותיותיהם מ\"ח"),
+           "twelve combinations, their number 12 × 26 = 312, their letters 48 (1.210 'צירופם י\"ב ומספרים "
+           "שי\"ב ואותיותיהם מ\"ח')", "1.210's reckoning does not hold")
+    return r
+
+
+@check
+def forty_two_name():
+    r = Result("The name of 42 letters: Genesis 1:1-2 from its ב to the ב of ובהו", "chayei-haolam-haba 1.33; pardes-rimonim 21.12.3; Gross p. יא")
+    r.need(quoted(CHB, "1.33", "מן ב' של בראשית עד ב' של בוהו"), "1.33: 'מן ב' של בראשית עד ב' של בוהו'",
+           "1.33's words not found")
+    w = "pardes-rimonim"
+    verse = "בראשית ברא אלה ימאת הש מימואת הארצוה ארצהית התהווב"
+    names = "אבגיתץ קרע שטן נגדיכש בטרצתג חקבטנע יגלפזק שקוצית"
+    r.need(quoted(w, "21.12.3", verse) and quoted(w, "21.12.3", names),
+           "פרדס רמונים 21.12.3 quotes the verse regrouped and the name, from the תיקונים", "the quotation was not found")
+    v = base(verse)
+    r.need(len(v) == 42 and v[0] == "ב" and v[-1] == "ב",
+           "from the ב of בראשית to the ב of ובהו is 42 letters exactly", f"{len(v)} letters")
+    heads = [base(x)[0] for row in figure("chayei-haolam-haba-42")["rows"] for x in row]
+    r.need("".join(heads) == base(names),
+           "Gross's figure is the 42 as seven rows of six, each letter the head of a word (אנא בכח גדלת ימינך "
+           "תתיר צרורה …), its heads the letters פרדס רמונים gives", f"heads {''.join(heads)}")
+    r.todo("how the 42 letters of the name come from the 42 letters of the verse: Abulafia says only "
+           "'נודע מצירופו'; פרדס רמונים 21.12 discusses it (to read)")
+    return r
+
+
+@check
+def seals_yhv():
+    r = Result("The six seals of יה\"ו, straight and inverted", "chayei-haolam-haba 1.198-1.209; Gross pp. פז-פח; sefer-yetzirah 1.13")
+    f = figure("chayei-haolam-haba-seals")["rows"]
+    st, inv, sy, full = f["straight"], f["inverted"], f["sefer-yetzirah"], f["full"]
+    axes = [("up", "down"), ("front", "back"), ("right", "left")]
+    r.need(sorted(st.values()) == distinct_permutations("יהו"), "the six seals are the six orders of יהו, each once",
+           f"seals {sorted(st.values())}")
+    r.need(all(st[x][0] == st[y][0] and st[x][1:] == st[y][:0:-1] for x, y in axes),
+           "the two ends of each axis begin with the same letter and swap the other two: up/down י, "
+           "front/back ה, right/left ו", "the axes do not pair so")
+    r.need(all(inv[x] == st[y] and inv[y] == st[x] for x, y in axes),
+           "the inverted form ('צורת ההפך') puts each seal at the other end of its axis", "the inverted form is not the swap")
+    r.need(st == sy, "the straight form is ספר יצירה as Abulafia quotes it (Gross p. פז)", "straight ≠ his ספר יצירה")
+    gra = {"up": "יהו", "down": "יוה", "front": "היו", "back": "הוי", "right": "ויה", "left": "והי"}
+    r.need(all(quoted("sefer-yetzirah", "1.13", w) for w in ["למעלה וחתמו ביה\"ו", "לפניו וחתמו בהי\"ו",
+                                                             "לאחריו וחתמו בהו\"י"]),
+           "ספר יצירה 1.13 in the library (the Gra's text): east היו, west הוי", "1.13's words not found")
+    diff = [k for k in gra if gra[k] != sy[k]]
+    r.need(diff == ["front", "back"],
+           "Abulafia's ספר יצירה agrees with the Gra's text in four directions; front and back are exchanged "
+           "(his מזרח הו\"י, מערב הי\"ו): a difference of the recensions, not a slip", f"differ in {diff}")
+    r.need(sum(map(gematria, st.values())) == gematria("עבדים") == 126 and gematria("רבים") == 252,
+           "the six seals sum 6 × 21 = 126 = עבדים, both forms 252 = רבים (Gross p. פח 'וסימן מספר אלה "
+           "עבדי\"ם ואלה עבדי\"ם ושניהם רבי\"ם')", "the reckoning does not hold")
+    r.need(all(full[k] == st[k] + "ה" for k in st) and set(full.values()) <= set(distinct_permutations("יהוה")),
+           "with ה added to each ('צייר עתה ו' פעמים ה' לפני השמות הששה להשלים שם המיוחד'), the six seals are "
+           "six of the twelve orders of יהוה, those ending in ה", "the full seals are not so")
+    typed = {k: base(S.clean(para(CHB, a)).split()[i]) for k, a, i in
+             [("up", "1.199", 2), ("down", "1.199", 6), ("front", "1.200", 2), ("back", "1.200", 6),
+              ("right", "1.201", 2), ("left", "1.201", 6)]}
+    dirs = {"מעלה": "up", "מטה": "down", "פנים": "front", "אחור": "back", "ימין": "right", "שמאל": "left"}
+    tinv = {dirs[d]: base(x) for a in range(204, 210) for d, x in re.findall(r"חותם (\S+) (\S+)", S.clean(para(CHB, f"1.{a}")))}
+    r.need(tinv == inv, "the typed copy's inverted form (1.204-1.209) is Gross's", f"the typed copy's inverted form: {tinv}")
+    if typed != st:
+        r.ok("the typed copy's straight form (1.199-1.201) has the six seals in other places "
+             f"({', '.join(f'{k} {v}' for k, v in typed.items())}): a slip of that copy; Gross's page gives the "
+             "form above")
+    r.todo("why each seal goes with its direction, beyond ספר יצירה's assignment; 1.202-1.203's reckonings "
+           "(נכה\"ל, עלה) not yet worked")
+    return r
+
+
+@check
+def twelve_circles():
+    r = Result("The twelve circles of the Name of the essence", "chayei-haolam-haba 1.213-1.216")
+    words = distinct_permutations("יהוה")
+    r.need(quoted(CHB, "1.213", "י\"ב עיגולים של שם עליון הכולל י\"ב שמות בכל עיגול"),
+           "1.213: twelve circles, twelve names in each", "1.213's words not found")
+    per = sum(map(len, words))
+    r.need(per == 48 == gematria("כוכב") == gematria("יובל") == gematria("חיל")
+           and quoted(CHB, "1.213", "מספר כל עיגול מצירוף שלם לפי אותיותיו מ\"ח וסודו כוכ\"ב והוא יוב\"ל ושמו חי\"ל"),
+           "a circle of the twelve orders of יהוה has 48 letters = כוכב = יובל = חיל (1.213)", f"{per} letters")
+    r.need(sum(map(gematria, words)) == gematria("חדש") and all(gematria(w) == 26 for w in words),
+           "each word is 26 ('ותיבותיהם מיוחדת הן כ\"ו') and a circle 312 = חדש ('כל אחד סודו י\"ב חודש')",
+           "the circle's number is not חדש")
+    r.need(12 * per == gematria("תקעו") and quoted(GROSS, "L18923", "ומספר כל האותיות הם תקע\"ו"),
+           "twelve circles × 48 = 576 letters = תקע\"ו (Gross; the typed copy breaks off before it)", "576 does not hold")
+    r.need(len(distinct_permutations("אהיה")) == 12 and quoted(CHB, "1.216", "שני שמות הקדושים האלה הם לבדם שמות העצם השלמים"),
+           "the second twelve circles are of אהיה, which also has twelve orders (1.216: יהוה and אהיה alone are "
+           "'שמות העצם השלמים')", "אהיה's orders are not twelve")
+    r.todo("1.213's other signs (ברכת כהנים, שב\"ע, ארי\"ם ותמי\"ם) not yet reckoned; the circles' figures are "
+           "lost in the typed copy ('עיין בציור בגוף הספר', 1.212, 1.215), to read on Gross's pages")
+    return r
+
+
+@check
+def five_circles():
+    r = Result("The five understood circles of the 72", "mafteach-hashemot-pdf 4.20-4.23; chayei-haolam-haba 1.100, 1.183")
+    N = the72()
+    t20, t21, t22 = maf_table("4.20"), maf_table("4.21"), maf_table("4.22")
+    first, houses_, second, third, fourth, fifth = t20[:72], t20[72:], t21[:72], t21[72:], t22[:72], t22[72:]
+    r.need(quoted(CHB, "1.100", "בעשרה צירופים חמש כנגד חמש"), "1.100: ten combinations, five against five",
+           "1.100's words not found")
+    halves = [x for i in range(36) for x in (N[36 + i], N[i])]
+    d = [(i + 1, a, b) for i, (a, b) in enumerate(zip(first, halves)) if a != b]
+    r.need(quoted(MAF, "4.23", "בשתוף ראש התחתונים שהוא אנ\"י עם ראש העליונים שהוא וה\"ו") and len(d) <= 1,
+           "first circle: the lower half's names each with the upper half's, אני with והו … מומ with מנד (4.23)",
+           f"first circle differs at {d}")
+    for i, a, b in d:
+        r.bad(f"first circle, name {i}: printed {a}, the rule gives {b} (to see on the page)")
+    r.need([x for h in name_houses(N) for x in h] == houses_,
+           "the 24 houses as 4.20 prints them: three names one under another in each column of a band (1.108)",
+           "the houses differ")
+    H = name_houses(N)
+    same = sum(sorted("".join(h)) == sorted("".join(second[3 * k:3 * k + 3])) for k, h in enumerate(H))
+    r.need(same == 24 and quoted(CHB, "1.183", "שם הא\"ל וה\"ז יו\"ו"),
+           "second circle: each house's nine letters made into three new words, 24 of 24 (its opening "
+           "הא\"ל וה\"ז יו\"ו is 1.183's first circle-name; 4.23 reads it 'האלוה זיוו כללי לי')",
+           f"{same} of 24 houses")
+    r.todo("the order in which the second circle takes each house's letters: no one order of the nine fits every house")
+    m4 = verse_rule(interleave_thirds(N))
+    d4 = [k + 1 for k in range(72) if m4[k] != fourth[k]]
+    r.need(Counter(m4) == Counter(fourth) and quoted(MAF, "4.23", "והרביעי ישר יורד עד טור ו' ומשם יפרד להעלים הבנתו"),
+           f"fourth circle: the 72 taken a name from each third in turn (1, 25, 49, 2, …) and read by the rule of "
+           f"the verses (first letters straight, middles reversed, lasts straight): {72 - len(d4)} in place, the "
+           f"same names all; {len(d4)} moved among places {d4[0]}-{d4[-1]} ('ומשם יפרד להעלים הבנתו', 4.23)",
+           "the fourth circle's names are not the rule's")
+    L = "".join(second)
+    m5 = weave(L[:72], L[72:144], L[144:])
+    d5 = [k + 1 for k in range(72) if m5[k] != fifth[k]]
+    r.need(Counter(m5) == Counter(fifth) and quoted(MAF, "4.23", "והחמישי הוא בעצמו השני"),
+           f"fifth circle: the second's 216 letters as three verses of 72 woven by the same rule: {72 - len(d5)} "
+           f"in place, the same names all; {len(d5)} moved among places {d5[0]}-{d5[-1]} ('וסדרו נשתנה במקומו "
+           "להעלימו', 4.23)", "the fifth circle's names are not the rule's")
+    r.todo("where the fourth's and fifth's moved names go: the text says only that they are moved to hide it")
+    cN, cT = Counter("".join(N)), Counter("".join(third))
+    r.need(quoted(MAF, "4.23", "והשלישי הנולד מן השני מהמילה ומהירח לילה") and quoted(CHB, "1.183", "מה\"מ יל\"ה ומ\"ה יר\"ח"),
+           "third circle: 'born from the second', opening מה\"מ יל\"ה ומ\"ה יר\"ח (1.183's last circle-name)",
+           "4.23's words on the third not found")
+    r.todo(f"how the third is born from the second; it has the 216 letters of the Name but "
+           f"{dict(cT - cN)} for {dict(cN - cT)} (a slip, or the rule; to see on the page)")
+    r.todo("1.183 names five circles by their openings; two are found here (הא\"ל וה\"ז יו\"ו, the second; "
+           "מה\"מ יל\"ה ומ\"ה יר\"ח, the third); הו\"ד מה\"ל לי\"ו, סל\"ה וו\"ז כה\"ו and סמרא\"ל יהו\"ה are not "
+           "in מפתח השמות's tables as printed")
+    return r
+
+
 # --- report -------------------------------------------------------------------------------
 
 def main(argv: list[str]) -> int:
@@ -445,15 +797,19 @@ def main(argv: list[str]) -> int:
     for fn in CHECKS:
         r = fn()
         total_bad += bool(r.differ)
-        mark = "agrees" if not r.differ else f"{len(r.differ)} difference(s)"
+        mark = ("agrees" if not r.differ else f"{len(r.differ)} difference(s)") + \
+            (f", {len(r.open)} open" if r.open else "")
         print(f"{'✓' if not r.differ else '✗'} {r.name} [{r.where}]: {mark}")
         if a.v:
             for m in r.agree:
                 print("    ✓", m)
             for m in r.differ:
                 print("    ✗", m)
+            for m in r.open:
+                print("    ?", m)
         lines += [f"## {r.name}", "", f"Source: `{r.where}`. {mark}.", ""]
-        lines += [f"- ✓ {m}" for m in r.agree] + [f"- ✗ {m}" for m in r.differ] + [""]
+        lines += ([f"- ✓ {m}" for m in r.agree] + [f"- ✗ {m}" for m in r.differ]
+                  + [f"- ? open: {m}" for m in r.open] + [""])
     if a.write:
         out = ROOT / "knowledge" / "methods" / "CHECKS.md"
         out.parent.mkdir(parents=True, exist_ok=True)

@@ -198,3 +198,58 @@ figures:
     kind: table
     shows: "The table of 72 in מפתח השמות (six tables, two to a page, n1002-n1004), read from the page cell by cell for 008."
     status: transcribed
+  chayei-haolam-haba-12:
+    work: chayei-haolam-haba-gross
+    at: "after 'וזהו צירופם' (typed copy chayei-haolam-haba 1.32, where the figure is lost)"
+    page: "Gross p. יא (archive.org leaf n416)"
+    kind: table
+    shows: "The name of twelve words (1.32 'שם בן י\"ב אותיות זה רצה לומר י\"ב תיבות'): the twelve orders of יהוה, three columns of four. Gross adds in small type '(שם של י\"ב הם י\"ב פעמים כ\"ו זהו בגי' יש\"ב ...)'."
+    text: "not in the text (the OCR misreads it); transcribed here from the page image, 2026-12-08"
+    rows: [[יהוה, יההו, יוהה], [הוהי, הויה, ההיו], [והיה, וההי, ויהה], [היהו, היוה, ההוי]]
+    image: sources/abulafia/gross/figures/chayei-haolam-haba-12.png
+    computed: "namelib.distinct_permutations('יהוה')"
+    checked: "method-checks.py: the twelve-word name"
+    status: checked
+  chayei-haolam-haba-42:
+    work: chayei-haolam-haba-gross
+    at: "after 'וזהו שם של מ\"ב אותיות וזהו צירופו' (typed copy 1.33, figure lost)"
+    page: "Gross p. יא (archive.org leaf n416)"
+    kind: table
+    shows: "The name of 42 letters as seven rows of six large letters, each the head of a word in small type: the first row אנא בכח גדלת ימינך תתיר צרורה."
+    text: "not in the text (the OCR misreads it); transcribed here from the page image, 2026-12-08"
+    rows: [[אנא, בכח, גדלת, ימינך, תתיר, צרורה], [קבל, רנת, עמך, שגבנו, טהרנו, נורא],
+           [נא, גבור, דורשי, יחודך, כבבת, שמרם], [ברכם, טהרם, רחמי, צדקתך, תמיד, גמלם],
+           [חסין, קדוש, ברוב, טובך, נהל, עדתך], [יחיד, גאה, לעמך, פנה, זוכרי, קדשתך],
+           [שועתנו, קבל, ושמע, צעקתנו, יודע, תעלומות]]
+    image: sources/abulafia/gross/figures/chayei-haolam-haba-42.png
+    checked: "method-checks.py: the name of 42 letters"
+    status: checked
+  chayei-haolam-haba-seals:
+    work: chayei-haolam-haba-gross
+    at: "the seals of יה\"ו (typed copy chayei-haolam-haba 1.198-1.209)"
+    page: "Gross pp. פז-פח (archive.org leaves n492-n493)"
+    kind: table
+    shows: "ספר יצירה's six seals as Abulafia quotes it, then 'צורתה הישרה', 'צורת ההפך', and the straight form again with ה added to each seal."
+    text: "Gross L18474 (OCR, two columns run together); the typed copy 1.199-1.209. Transcribed from the page images, 2026-12-08."
+    rows:
+      sefer-yetzirah: {up: יהו, down: יוה, front: הוי, back: היו, right: ויה, left: והי}
+      straight: {up: יהו, down: יוה, front: הוי, back: היו, right: ויה, left: והי}
+      inverted: {up: יוה, down: יהו, front: היו, back: הוי, right: והי, left: ויה}
+      full: {up: יהוה, down: יוהה, front: הויה, back: היוה, right: ויהה, left: והיה}
+    image: [sources/abulafia/gross/figures/chayei-haolam-haba-seals-sy.png,
+            sources/abulafia/gross/figures/chayei-haolam-haba-seals-straight.png,
+            sources/abulafia/gross/figures/chayei-haolam-haba-seals-inverted.png,
+            sources/abulafia/gross/figures/chayei-haolam-haba-seals-full.png]
+    checked: "method-checks.py: the seals of יה\"ו"
+    status: checked
+  chayei-haolam-haba-54:
+    work: chayei-haolam-haba
+    at: "1.37-1.90 (Gross pp. יב-טו, leaves n417-n421)"
+    kind: rows
+    shows: "The 54 names 'מד' זוויותיו' of the 72 (1.35), each with the four names of the 72 it takes a letter from."
+    computed: "namelib.letter_grid, name_grid"
+    checked: "method-checks.py: the 54 names from the four corners of the 72"
+    print_errors:
+      - {at: "1.88-1.89", where: "החיה and חמרי, both copies", printed: רהם, rule: רהע,
+         seen: 2026-12-08, note: "Gross p. טו (n421) prints רה\"ם in both lines; the 72 of 1.35 and of מפתח השמות have רהע at that place (row 5, the mirror of להח); the letters taken, ה and ר, are in both"}
+    status: checked

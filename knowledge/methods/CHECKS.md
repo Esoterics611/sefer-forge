@@ -121,3 +121,101 @@ Source: `shaarei-tzedek 9.1`. agrees.
 - ✓ the rule is in the text
 - ✓ יהוה -> קנסנ
 - ✓ אלהינו -> ישנקךס
+
+## The 72-letter Name: three verses, 216 letters, 21 kinds
+
+Source: `chayei-haolam-haba 1.34-1.35, 1.101-1.102, 1.164`. agrees.
+
+- ✓ 1.34: from ויסע straight, ויבא reversed, ויט straight
+- ✓ the 72 names unwoven give three verses of 72 letters each, and woven back give the 72 (1.164 'ג' פסוקים שווים במספר אותיותיהם שהם ע"ב ע"ב ע"ב')
+- ✓ the first verse read from the heads of the names: ויסעמלאכהאלהימההלכלפנימח…
+- ✓ 21 kinds of letter, no ג (1.164 'אין בכל אותיותיו אות ג' אבל יש בו כ"א אותיות')
+- ✓ only ט and צ stand once (1.164 'ב' האותיות לבד לא נכפלו והם צ"ט'); every other letter repeats
+- ✓ 216 letters = ירו (1.101 'עולים כולם יחד רי"ו אותיות')
+- ✓ five times 216 = 1080 = אנכי with א as a thousand (1.101 'עולה הכל אנכי פי' אלף נכ"י')
+- ✓ ten times 216 = 2160, its thousands counted as units 2+160 = 162 = בצלם (1.102 'יוד פעמים רי"ו סודם בצלם')
+
+## The five vowels of the 72's letters
+
+Source: `chayei-haolam-haba 1.170`. agrees, 1 open.
+
+- ✓ the five classes are in the text as listed
+- ✓ 2 + 10 + 7 + 1 + 1 = 21: the five classes divide the 21 letters of the Name, each letter in one
+- ✓ ג, absent from the Name, takes the fourth vowel with ש (1.170)
+- ? open: which vowel each class takes: the text's sign 'פיתחי חותם קודש לה'' and its five points are lost in the typed copy ('א א א א א'); read on Gross's page. A reading to test: each letter takes the vowel of its own name (יוד, קוף one; אלף, דלת … the second; בית, הא … the third; שין with גימל the fourth; נון the fifth), which the classes fit letter for letter
+
+## The 54 names from the four corners of the 72
+
+Source: `chayei-haolam-haba 1.35, 1.37-1.90; Gross pp. יב-טו`. agrees, 2 open.
+
+- ✓ 1.35: from the 72 'בד' זוויותיו', beginning מדתו, מהוה, המין
+- ✓ 54 names in each copy
+- ✓ 51 of 54 as the typed copy gives them: each word's four letters are the letters it names, each in the name of the 72 it names
+- ✓ 3 slips of the typed copy, read right in Gross and fitting the rule: איימ ← ארא ילי היי מנק (typed); Gross: איימ ← אכא ילי היי מנק; וחיי ← לוו החש נית והו (typed); Gross: וחיי ← לוו החש נית ייי; אעלב ← האא עשל לכד מיכ (typed); Gross: אעלכ ← האא עשל לכב מיכ
+- ✓ known, seen on the page 2026-12-08 (sources/figures.yaml chayei-haolam-haba-54): החיה and חמרי, both copies name רהם where the 72 has רהע
+- ✓ every one of the 216 letters of the 72 is taken once and once only: 54 × 4 = 216 = 72 × 3
+- ✓ 38 of the 54 draw on four names standing at the corners of one rectangle about the centre of the 9 × 8 grid of 1.108 (rows r and 8−r, columns c and 7−c), the first, מדתו, on the grid's own four corners; 5 on four names of the middle row, two and two about its centre
+- ? open: 11 draw on names in another figure (row, column from 0): שכרו עשל(5, 6)/לכב(3, 6)/ירת(3, 2)/וול(5, 2); אורי האא(3, 1)/אומ(3, 5)/ערי(5, 5)/מיכ(5, 1); שישע שאה(3, 3)/ריי(3, 4)/מהש(0, 4)/עלמ(0, 3); החיל ראה(8, 4)/חבו(8, 3)/ילה(5, 3)/סאל(5, 4); אלהי שאה(3, 3)/עלמ(0, 3)/מהש(0, 4)/ריי(3, 4); נאלמ ננא(6, 4)/סאל(5, 4)/ילה(5, 3)/עממ(6, 3); הלזה פהל(2, 3)/נלכ(2, 4)/יזל(1, 4)/ההע(1, 3); מצבא ומב(7, 4)/מצר(7, 3)/חבו(8, 3)/ראה(8, 4); רמנו מצר(7, 3)/עממ(6, 3)/ננא(6, 4)/ומב(7, 4); לעינ פהל(2, 3)/ההע(1, 3)/יזל(1, 4)/נלכ(2, 4); זיוי ייז(4, 7)/ייז(4, 7)/יחו(4, 0)/יחו(4, 0)
+- ? open: the order of the four letters within each word, and the order of the 54, are not yet found
+
+## The name of twelve words: the orders of יהוה
+
+Source: `chayei-haolam-haba 1.32-1.33, 1.210; Gross p. יא`. agrees.
+
+- ✓ 1.32: the twelve are words ('רצה לומר י"ב תיבות')
+- ✓ the figure's twelve words are every order of יהוה, each once (4!/2! = 12): 'אלו השמות התחייבו לפי צירופם מן השם המיוחד' (1.33)
+- ✓ twelve combinations, their number 12 × 26 = 312, their letters 48 (1.210 'צירופם י"ב ומספרים שי"ב ואותיותיהם מ"ח')
+
+## The name of 42 letters: Genesis 1:1-2 from its ב to the ב of ובהו
+
+Source: `chayei-haolam-haba 1.33; pardes-rimonim 21.12.3; Gross p. יא`. agrees, 1 open.
+
+- ✓ 1.33: 'מן ב' של בראשית עד ב' של בוהו'
+- ✓ פרדס רמונים 21.12.3 quotes the verse regrouped and the name, from the תיקונים
+- ✓ from the ב of בראשית to the ב of ובהו is 42 letters exactly
+- ✓ Gross's figure is the 42 as seven rows of six, each letter the head of a word (אנא בכח גדלת ימינך תתיר צרורה …), its heads the letters פרדס רמונים gives
+- ? open: how the 42 letters of the name come from the 42 letters of the verse: Abulafia says only 'נודע מצירופו'; פרדס רמונים 21.12 discusses it (to read)
+
+## The six seals of יה"ו, straight and inverted
+
+Source: `chayei-haolam-haba 1.198-1.209; Gross pp. פז-פח; sefer-yetzirah 1.13`. agrees, 1 open.
+
+- ✓ the six seals are the six orders of יהו, each once
+- ✓ the two ends of each axis begin with the same letter and swap the other two: up/down י, front/back ה, right/left ו
+- ✓ the inverted form ('צורת ההפך') puts each seal at the other end of its axis
+- ✓ the straight form is ספר יצירה as Abulafia quotes it (Gross p. פז)
+- ✓ ספר יצירה 1.13 in the library (the Gra's text): east היו, west הוי
+- ✓ Abulafia's ספר יצירה agrees with the Gra's text in four directions; front and back are exchanged (his מזרח הו"י, מערב הי"ו): a difference of the recensions, not a slip
+- ✓ the six seals sum 6 × 21 = 126 = עבדים, both forms 252 = רבים (Gross p. פח 'וסימן מספר אלה עבדי"ם ואלה עבדי"ם ושניהם רבי"ם')
+- ✓ with ה added to each ('צייר עתה ו' פעמים ה' לפני השמות הששה להשלים שם המיוחד'), the six seals are six of the twelve orders of יהוה, those ending in ה
+- ✓ the typed copy's inverted form (1.204-1.209) is Gross's
+- ✓ the typed copy's straight form (1.199-1.201) has the six seals in other places (up יוה, down היו, front ויה, back והי, right יהו, left הוי): a slip of that copy; Gross's page gives the form above
+- ? open: why each seal goes with its direction, beyond ספר יצירה's assignment; 1.202-1.203's reckonings (נכה"ל, עלה) not yet worked
+
+## The twelve circles of the Name of the essence
+
+Source: `chayei-haolam-haba 1.213-1.216`. agrees, 1 open.
+
+- ✓ 1.213: twelve circles, twelve names in each
+- ✓ a circle of the twelve orders of יהוה has 48 letters = כוכב = יובל = חיל (1.213)
+- ✓ each word is 26 ('ותיבותיהם מיוחדת הן כ"ו') and a circle 312 = חדש ('כל אחד סודו י"ב חודש')
+- ✓ twelve circles × 48 = 576 letters = תקע"ו (Gross; the typed copy breaks off before it)
+- ✓ the second twelve circles are of אהיה, which also has twelve orders (1.216: יהוה and אהיה alone are 'שמות העצם השלמים')
+- ? open: 1.213's other signs (ברכת כהנים, שב"ע, ארי"ם ותמי"ם) not yet reckoned; the circles' figures are lost in the typed copy ('עיין בציור בגוף הספר', 1.212, 1.215), to read on Gross's pages
+
+## The five understood circles of the 72
+
+Source: `mafteach-hashemot-pdf 4.20-4.23; chayei-haolam-haba 1.100, 1.183`. 1 difference(s), 4 open.
+
+- ✓ 1.100: ten combinations, five against five
+- ✓ first circle: the lower half's names each with the upper half's, אני with והו … מומ with מנד (4.23)
+- ✓ the 24 houses as 4.20 prints them: three names one under another in each column of a band (1.108)
+- ✓ second circle: each house's nine letters made into three new words, 24 of 24 (its opening הא"ל וה"ז יו"ו is 1.183's first circle-name; 4.23 reads it 'האלוה זיוו כללי לי')
+- ✓ fourth circle: the 72 taken a name from each third in turn (1, 25, 49, 2, …) and read by the rule of the verses (first letters straight, middles reversed, lasts straight): 62 in place, the same names all; 10 moved among places 12-26 ('ומשם יפרד להעלים הבנתו', 4.23)
+- ✓ fifth circle: the second's 216 letters as three verses of 72 woven by the same rule: 50 in place, the same names all; 22 moved among places 26-47 ('וסדרו נשתנה במקומו להעלימו', 4.23)
+- ✓ third circle: 'born from the second', opening מה"מ יל"ה ומ"ה יר"ח (1.183's last circle-name)
+- ✗ first circle, name 19: printed עדי, the rule gives ערי (to see on the page)
+- ? open: the order in which the second circle takes each house's letters: no one order of the nine fits every house
+- ? open: where the fourth's and fifth's moved names go: the text says only that they are moved to hide it
+- ? open: how the third is born from the second; it has the 216 letters of the Name but {'ד': 1} for {'ר': 1} (a slip, or the rule; to see on the page)
+- ? open: 1.183 names five circles by their openings; two are found here (הא"ל וה"ז יו"ו, the second; מה"מ יל"ה ומ"ה יר"ח, the third); הו"ד מה"ל לי"ו, סל"ה וו"ז כה"ו and סמרא"ל יהו"ה are not in מפתח השמות's tables as printed
