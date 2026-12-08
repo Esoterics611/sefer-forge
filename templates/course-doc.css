@@ -1,0 +1,53 @@
+/* The course documents of discourse 009 (scripts/build-course-pdf.py): notes, plans and the survey in
+   English with Hebrew quoted at length, A4, left to right; both in Frank Ruhl Libre (EB Garamond does not load in Chrome here);
+   Black and one grey, for print. Checked by scripts/proof-pdf.py --profile course-doc. */
+
+
+
+@font-face { font-family: "Frank Ruhl Libre"; src: url("../../../templates/fonts/FrankRuhlLibre-Regular.ttf") format("truetype"); }
+@font-face { font-family: "Frank Ruhl Libre"; font-weight: bold; src: url("../../../templates/fonts/FrankRuhlLibre-Bold.ttf") format("truetype"); }
+
+:root { --ink: #111; --soft: #55504a; --rule: #8a8378; --pale: #ecebe8; }
+@page {
+  size: A4;
+  margin: 20mm 21mm 20mm 21mm;
+  @bottom-center { content: counter(page); font-family: "Frank Ruhl Libre"; font-size: 10pt; color: var(--soft); }
+}
+@page :first { @bottom-center { content: none; } }
+
+body { margin: 0; font-family: "Frank Ruhl Libre", serif; font-size: 12pt; line-height: 1.5;
+       color: var(--ink); background: #fff; hyphens: auto; }
+:lang(he), [dir="rtl"] { font-family: "Frank Ruhl Libre", serif; }
+
+.cover { height: 250mm; display: flex; flex-direction: column; justify-content: center; text-align: center;
+         break-after: page; }
+.cover .t { font-family: "Frank Ruhl Libre"; font-size: 34pt; font-weight: bold; margin: 0 0 6mm; }
+.cover .s { font-size: 17pt; margin: 0 0 14mm; }
+.cover .parts { font-size: 13pt; margin: 0 auto 14mm; text-align: left; }
+.cover .proof { font-size: 10.5pt; color: var(--soft); max-width: 135mm; margin: 0 auto; }
+
+.part { break-before: page; }
+h1 { font-size: 21pt; line-height: 1.2; margin: 0 0 6mm; padding-bottom: 2mm; border-bottom: 0.6pt solid var(--rule); }
+h2 { font-size: 15pt; margin: 7mm 0 2.5mm; break-after: avoid; }
+h3 { font-size: 13pt; margin: 5mm 0 2mm; break-after: avoid; }
+p { margin: 0 0 2.6mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 3mm; padding-left: 6mm; }
+li { margin: 0 0 1.4mm; }
+li > ul { margin-top: 1.2mm; }
+strong { font-weight: bold; }
+code { font-family: "Liberation Mono", monospace; font-size: 9pt; color: var(--soft); }
+blockquote { margin: 0 0 3mm 6mm; padding-left: 3mm; border-left: 1pt solid var(--rule); }
+
+table { border-collapse: collapse; width: 100%; margin: 2mm 0 4mm; font-size: 10.5pt; line-height: 1.35;
+        break-inside: auto; }
+th { text-align: left; border-bottom: 0.8pt solid var(--ink); padding: 1.2mm 2mm; font-weight: bold; }
+td { border-bottom: 0.4pt solid var(--pale); padding: 1.2mm 2mm; vertical-align: top; }
+tr { break-inside: avoid; }
+
+figure { margin: 4mm 0 5mm; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; max-height: 120mm; }
+figcaption { font-size: 10pt; color: var(--soft); margin-top: 1.5mm; font-style: italic; }
+/* a heading keeps at least two lines of what follows it, a list's first item included */
+h2 + ol > li:first-child, h2 + ul > li:first-child, h3 + ol > li:first-child, h3 + ul > li:first-child { break-after: avoid; }
+hr { border: 0; border-top: 0.6pt solid var(--rule); margin: 4mm 0; }
+.mk { font-weight: bold; }

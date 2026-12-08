@@ -87,7 +87,12 @@ place the rule gives them, and only those (§8).
     corners: והו (first name), כהת (eighth), דמב (65th), מומ (72nd). The four names of a rectangle hold
     twelve letters, which make three words of the 54 (מדתו, מהוה, בכמו from the four corner names).
   - 5 draw on four names of the middle row, two and two about its centre.
-  - **Open**: 11 draw on another figure (the two middle names of the rows pair rows other than r and
+  - **The count.** The grid has two mirrors (top to bottom, right to left). Under them every letter
+    off the middle row has an orbit of four (192 / 4 = 48), and the middle row's 24 letters pair two by
+    two (12 pairs, which make 6 words): 48 + 6 = 54. At the level of letters, 44 of the 54 take exactly
+    such an orbit (38 rectangles, all 6 of the middle row). So the number 54 is the number the grid's
+    symmetry gives, and most of the words follow it exactly.
+  - **Open**: 11 draw on another figure (10 at the level of letters) (the two middle names of the rows pair rows other than r and
     8−r; two words pair columns c and c+4; זיוי takes two letters each from ייז and יחו). The order of
     the four letters within a word, and the order of the 54 in the list, are not yet found.
 - **The copies.** Three slips of the typed copy are read right in Gross and fit the rule: איימ from

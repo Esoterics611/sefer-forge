@@ -250,14 +250,24 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
    `knowledge/methods/`, one file per method, each statement at an address, checked by script).
 4. ◻ Read and understand every method; explain each to Ronnie, self-checked (section 5).
 5. ✅ Names proposed; **Ronnie chose חכמת הצירוף** (2026-12-07, from מפתח התוכחות).
-6. ◐ Discourse 009 created (`discourses/009-chochmat-hatzeruf/`), in two tracks: `course/` (main:
+6. ✅ Discourse 009 created (`discourses/009-chochmat-hatzeruf/`), in two tracks: `course/` (main:
    Abulafia; steps in `course/outline.md`, the understanding in `course/understanding.md`) and
-   `survey/` (the first outline, kept as the introductory survey, to print as a PDF).
-7. ◻ The reading pack: every source in one PDF.
+   `survey/` (the first outline, kept as the introductory survey, printed: `output/course/009-survey.pdf`).
+   **Refocus (Ronnie, 2026-12-08):** "we should have focused on Abulafia as the main source and teach
+   his ways of knowing the ineffable Name and the mastery of the letter techniques, with insights and
+   background from סולם העליה and other sources. Keep the stuff we did (maybe put it in a PDF I can
+   read, but it's not the deliverable)."
+7. ◐ The sources in PDF: volume 1, first proof (2026-12-08), `output/reading/009-chochmat-hatzeruf-sources.pdf`:
+   Abulafia first, then סולם העליה and שערי צדק, then ספר יצירה and שערי קדושה ח"ד
+   (`scripts/build-source-pack.py`, `discourses/009-chochmat-hatzeruf/source-pack.yaml`, proof profile
+   `source-pack`). Volume 2 (מפתח השמות and the other מפתחות, אוצר עדן גנוז, the rest of Abulafia) to come.
 8. ◐ The computational core and its tests from the sources' tables (`scripts/namelib.py`,
    `scripts/method-checks.py`; section 5 says what is checked and what is open).
-9. ◐ The figures registry (`sources/figures.yaml`, begun) and the course's figures.
-10. ◻ The apps, level by level.
+9. ◐ The figures registry (`sources/figures.yaml`, begun) and the course's figures, drawn by code
+   (`scripts/name-figures.py` → `course/figures/*.svg`; five of the Names so far).
+10. ◻ The apps, level by level: planned in `discourses/009-chochmat-hatzeruf/course/plan-tools.md`
+   (printed with the Names: `output/course/009-names-and-plan.pdf`, by `scripts/build-course-pdf.py`,
+   proof profile `course-doc`).
 11. ◻ The textbook, chapter by chapter, each with its student read and proof.
 
 ## 10. Rules for every session on the course

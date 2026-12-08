@@ -88,6 +88,12 @@ PROFILES = {
                     "numerals": "hebrew", "running_header": False, "cover": True, "margin_slack": 3.0,
                     "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "KeterYG-Medium"},
                     "heading": 14.0},
+    # The course documents of discourse 009 (scripts/build-course-pdf.py): notes, plans and the survey, English
+    # with Hebrew quoted, A4 left to right, all in Frank Ruhl Libre; the figures are SVGs drawn by code.
+    "course-doc": {"css": "templates/course-doc.css", "script": "scripts/build-course-pdf.py", "page": "A4",
+                   "numerals": "decimal", "rtl": False, "running_header": False, "cover": True, "margin_slack": 3.0,
+                   "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "LiberationMono"},
+                   "heading": 13.0},
     # A selection printed as a folded booklet (`page: A5` in its plan, scripts/build-reading-selection.py): the
     # same design zoomed onto A5, with A5's own margins (a5_style: 16 15 17 15 mm, the column measured at 15/15).
     "reading-a5": {"css": "templates/reading-pack.css",
@@ -431,7 +437,7 @@ def main(argv: list[str]) -> int:
     else:
         profile = None
     if len(args) != 1:
-        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|reading-a5|source-pack|biur|handout|handout-latin|book] [--no-images]")
+        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|reading-a5|source-pack|course-doc|biur|handout|handout-latin|book] [--no-images]")
         return 1
     pdf = Path(args[0])
     if not pdf.exists():
@@ -444,6 +450,7 @@ def main(argv: list[str]) -> int:
                           "references" if "references" in pdf.parts else
                           ("handout-latin" if pdf.stem.endswith(("-en", "-fr")) else "handout") if "handouts" in pdf.parts else
                           "biur" if "biur" in pdf.parts else
+                          "course-doc" if "course" in pdf.parts else
                           "booklet-latin" if "booklets" in pdf.parts and pdf.parent.name in ("en", "fr") else
                           "booklet" if "booklets" in pdf.parts else "book")
     errors, warns, stats = proof(pdf, profile)

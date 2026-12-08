@@ -635,6 +635,20 @@ def fifty_four():
         kinds[shape or "other"] += 1
         if not shape:
             other.append(w + " " + "/".join(f"{n}{names_at[n][0]}" for _, n in parts))
+    orbit = 0                      # the same at the level of letters: the grid's two mirrors
+    for w, parts in final:
+        opts = [[(rw, 3 * cl + k) for rw, cl in names_at[n] for k in range(3) if grid[rw][3 * cl + k] == l]
+                for l, n in parts]
+        for choice in __import__("itertools").product(*opts):
+            q = set(choice)
+            rw, j = min(q)
+            if len(q) == 4 and (q == {(rw, j), (rw, 23 - j), (8 - rw, j), (8 - rw, 23 - j)} or
+                                (all(x[0] == 4 for x in q) and {23 - x[1] for x in q} == {x[1] for x in q})):
+                orbit += 1
+                break
+    r.ok(f"{orbit} of the 54 take exactly an orbit of the grid's two mirrors at the level of letters (rows r "
+         "and 8−r, letter-columns j and 23−j; in the middle row two such pairs). The mirrors give 192 / 4 = 48 "
+         "orbits off the middle row and 12 pairs in it, which make 6 words: 48 + 6 = 54")
     r.ok(f"{kinds['corners']} of the 54 draw on four names standing at the corners of one rectangle about "
          "the centre of the 9 × 8 grid of 1.108 (rows r and 8−r, columns c and 7−c), the first, מדתו, on the "
          f"grid's own four corners; {kinds['middle row']} on four names of the middle row, two and two "

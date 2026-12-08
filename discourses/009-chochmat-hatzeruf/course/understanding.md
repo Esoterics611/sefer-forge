@@ -40,8 +40,8 @@ text and, where it can be, computed and checked; **not yet** is said plainly.
     216 letters = ירו, 21 kinds, no ג, and only צ and ט once (1.101, 1.164); ×5 = 1080 = אנכי, ×10 →
     162 = בצלם (1.101-1.102). It is written 9 × 8, with 24 houses of nine letters (1.96, 1.108).
   - **54**: the same 216 letters regrouped in fours from the grid's "four corners" (1.35-1.90). Every
-    letter is used once; 38 of the 54 take the corners of a rectangle about the centre, 5 the middle
-    row; 11 are not yet explained.
+    letter is used once. The grid's two mirrors give 48 orbits of four letters and 6 words from the
+    middle row, 54 in all; 44 of the 54 take exactly such an orbit, and 10 are not yet explained.
   - **The seals**: the six orders of יהו on the six ends of space as his ספר יצירה gives them (front
     and back exchanged against the Gra's text). Opposite ends share the first letter. The inverted form
     swaps each axis. With ה added, they are the six orders of יהוה ending in ה.
