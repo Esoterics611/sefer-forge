@@ -52,6 +52,6 @@
 <text x="242.0" y="246.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">דהואבג</text>
 <text x="166.0" y="246.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">הואבגד</text>
 <text x="90.0" y="246.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">ואבגדה</text>
-<text x="280.0" y="290.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">כל שורה: שש הרצופות באורכה; כל עמודה: סיבוב אחד שמוריד אות מראשו (4.12)</text>
-<text x="280.0" y="310.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">ובכל אחת צירופה: 2, 6, 24, 120, 720; &quot;ותשאר הו&#x27; שאין לה בניין&quot; (4.9)</text>
+<text x="280.0" y="290.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">כל שורה: שש הרצופות באורכה; כל עמודה: סיבוב אחד שמוריד אות מראשו</text>
+<text x="280.0" y="310.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">ובכל אחת צירופה: 2, 6, 24, 120, 720; &quot;ותשאר הו&#x27; שאין לה בניין&quot;</text>
 </svg>

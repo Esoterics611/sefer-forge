@@ -31,6 +31,7 @@ drift from it.
 - **First, understand Abulafia, and keep the understanding** (Ronnie, 2026-12-07): "First you must understand Abulafia and remember your understanding, so this is key; without it anything else is going in circles." The understanding is written as it grows in `discourses/009-chochmat-hatzeruf/course/understanding.md` (each statement at an address, what is understood apart from what is not yet), read at the start of every session on the course and added to at its end. Nothing else on the course goes ahead of it.
 - **What the course is to be like** (Ronnie, 2026-12-07): heavy on diagrams, tables, explanations, illustrations and computational models, so he can see each technique and practise it; and finding the applications of this theory in mathematics, computer science and other fields ("there are plenty of applications, I'm sure"). **Two tracks** in discourse 009: `course/`, the main one (Abulafia, to mastery); `survey/`, the introductory survey of all the background built first (to print as one PDF, not the main deliverable).
 - **The weighting (Ronnie, 2026-12-07, correcting the first outline):** "You're missing חיי העולם הבא and ספר הצירוף from Abulafia. This is the main body of knowledge we are interested in, NOT ספר יצירה, which is the mother context but not very practical. The Sulam is the key and opening, but most of the discourse is Abulafia, with all the rest as background." So: **Abulafia's works are the body** (חיי העולם הבא and ספר הצירוף first among them); **סולם העליה is the key and the opening**; ספר יצירה is the context the methods come from, cited where a method begins, not the frame of each chapter; שערי צדק, the פרדס, שערי אורה, שערי קדושה ח"ד and the commentaries are background.
+- **The deliverable (Ronnie, 2026-12-08):** "Your deliverables are not what I want. I want a single PDF in Hebrew, spaced and formatted, that explains to me in detail, with illustrations in Hebrew, and teaches the entire content and message of חיי העולם הבא, ספר הצירוף and סולם העליה, in Hebrew, detailed explanations; and afterwards I want you to build a website that shows all these combinations graphically." So the course is **one Hebrew book** (`course/he/`, built by `scripts/build-course-he.py` to `output/course/009-chochmat-hatzeruf.pdf`), its figures labelled in Hebrew, covering the three works whole; the English chapters (`course/chapters/`) are working material, not the deliverable. Then **the website of the combinations**.
 - **Images, charts and illustrations are critical.** Make a special effort and a special place for
   them. Create many as the methods are explained. Retain, mark and reuse the sources' own forms,
   tables, illustrations and diagrams.
@@ -273,7 +274,10 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
    `output/course/009-sefer-hatzeruf.pdf` (student read: `course/notes/student-read-sefer-hatzeruf.md`).
    A chapter on one work follows the work's own order and opens with its own words; each has the text,
    what it says, the figure, the program, practice with computed answers, beyond the book (mathematics
-   and computing), and what is checked and what is open. Next: חיי העולם הבא, then סולם העליה.
+   and computing), and what is checked and what is open. **Superseded as the deliverable (Ronnie,
+   2026-12-08, §1):** the textbook is one Hebrew book on the three works, `course/he/` →
+   `output/course/009-chochmat-hatzeruf.pdf`; the English chapters are its working material.
+12. ◻ The website of the combinations, every combination shown graphically (after the Hebrew book).
 
 ## 10. Rules for every session on the course
 

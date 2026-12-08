@@ -239,6 +239,126 @@ def gates22() -> str:
     return svg(W, H, b)
 
 
+def chiluf() -> str:
+    """סולם העליה פרק ו (sulam-haaliyah 7.1): the alphabets of exchange את"ב ש, א"ש ב"ר, א"ר ב"ק as folds
+    of the circle of the 22 letters (each letter with the one across the axis; letters on the axis
+    paired together)."""
+    W, H, R = 960, 420, 112
+    b = [text(W / 2, 28, "חילוף באלפ\"א בית\"א אחרת: כל אחת קיפול של גלגל האותיות על ציר", 17, weight="bold")]
+    for cx, sumv, name, word, cap in [(800, 21, "את\"ב ש", "שגתבמא", "הציר בין א' לת'"),
+                                      (480, 20, "א\"ש ב\"ר ג\"ק", "רבשאלכ", "הציר דרך כ' ות', והן זוג"),
+                                      (160, 19, "א\"ר ב\"ק", "קארתכש", "הציר בין י' לכ' ובין ש' לת'")]:
+        cy = 215
+        pts = ring(cx, cy, R, LETTERS)
+        b.append(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="{MARK}" stroke-width="1"/>')
+        fixed = [i for i in range(22) if (2 * i) % 22 == sumv % 22]
+        for i in range(22):
+            j = (sumv - i) % 22
+            if i < j:
+                b.append(line(*pts[i], *pts[j], sw=1.0))
+        if fixed:
+            b.append(line(*pts[fixed[0]], *pts[fixed[1]], sw=1.4, dash="5 4"))
+        a = -math.pi / 2 - 2 * math.pi * (sumv / 2) / 22
+        b.append(line(cx + (R + 20) * math.cos(a), cy + (R + 20) * math.sin(a),
+                      cx - (R + 20) * math.cos(a), cy - (R + 20) * math.sin(a), sw=0.8, stroke=MID, dash="2 3"))
+        for i, (x, y) in enumerate(pts):
+            ox, oy = (x - cx) / R * 16, (y - cy) / R * 16
+            b.append(f'<circle cx="{x + ox:.1f}" cy="{y + oy:.1f}" r="10" fill="{PALE if i in fixed else "white"}" stroke="none"/>')
+            b.append(text(x + ox, y + oy + 5, LETTERS[i], 14, weight="bold"))
+        b.append(text(cx, cy + R + 44, name, 15, weight="bold"))
+        b.append(text(cx, cy + R + 64, cap, 12, fill=MID))
+        b.append(text(cx, cy + R + 86, f"בראשית ← {word}", 14))
+    return svg(W, H, b)
+
+
+def dilug() -> str:
+    """סולם העליה פרק ח (sulam-haaliyah 9.5, 9.12-9.13): one chain of skipping and leaping, way by way."""
+    rows = [
+        [("קרני ראמים", ""), ("ק\"ר", "ראשי תיבות"), ("קו\"ף רי\"ש", "מילוי"), ("קשר פו · קו שרף", "צירוף")],
+        [("קרני ראמים", ""), ("קרים", "ראשי וסופי תיבות"), ("ק ר ה ה מ", "חילוק: י' = ה\"ה"), ("הרקמה · המקרה", "צירוף")],
+        [("המקרה", ""), ("המקרה במים עליותיו", "דילוג לפסוק"), ("הב\"ע = 77", "ראשי תיבות"), ("ע\"ז = 77", "גימטריא")],
+        [("ע\"ז", ""), ("מגדל עז שם ה'", "דילוג לפסוק: מגדל = 77"), ("מעש\"י", "ראשי תיבות"), ("ישמע", "צירוף")],
+    ]
+    W, H = 1000, 75 + len(rows) * 105
+    b = [ARROW, text(W / 2, 30, "דילוג וקפיצה: שרשרת אחת מן הסולם, דרך אחר דרך", 17, weight="bold")]
+    gap = 96
+    for r, row in enumerate(rows):
+        y = 95 + r * 105
+        widths = [max(70, 13 * len(t) + 30) for t, _ in row]
+        total = sum(widths) + gap * (len(row) - 1)
+        x = W - (W - total) / 2                     # right edge of the first box
+        prev = None
+        for (t, how), w in zip(row, widths):
+            left = x - w
+            first = prev is None
+            b.append(rect(left, y - 20, w, 36, fill=PALE if first else "white", stroke=INK, sw=1.1))
+            b.append(text(left + w / 2, y + 4, t, 15, weight="bold" if not first else "normal"))
+            if prev is not None:
+                b.append(line(prev - 4, y - 2, x + 4, y - 2, sw=1.1, arrow=True))
+                b.append(text((prev + x) / 2, y - 30, how, 11.5, fill=MID))
+            prev = left
+            x = left - gap
+        if r < len(rows) - 1:
+            b.append(text(W - 30, y + 46, "↓", 16, fill=MID, rtl=False))
+    b.append(text(W / 2, H - 14, "באפור: נקודת המוצא של כל שורה. כל חץ הוא דרך אחת מן הפרקים הקודמים, והדילוג הוא המעבר ביניהן", 12, fill=MID))
+    return svg(W, H, b)
+
+
+def ladder() -> str:
+    """סולם העליה פרק י (sulam-haaliyah 11.4, 11.10): the ladder of the qualities and the order of training."""
+    W, H = 900, 520
+    b = [text(W / 2, 30, "שני סולמות מפרק ההתבודדות", 17, weight="bold")]
+    ladders = [
+        (660, "המעלות, זו מביאה לזו", ["תיקון הגוף: הפרישות", "טהרת הכחות: ההשתוות", "התבודדות הנשמה",
+                               "רוח הקודש", "הנבואה"]),
+        (230, "סדר האימון, לפני כל הזכרה", ["בקי בצירוף ובדילוג", "התבודדות בצירוף פסוק, חדש ימים",
+                                   "שאלות בחלום", "שאלות בהקיץ", "שאלה אם נותנים רשות להזכיר"]),
+    ]
+    for cx, title, rungs in ladders:
+        top, bottom, half = 80, 470, 150
+        b.append(line(cx - half, bottom, cx - half, top, sw=2.2))
+        b.append(line(cx + half, bottom, cx + half, top, sw=2.2))
+        n = len(rungs)
+        step = (bottom - top) / n
+        for i, r in enumerate(rungs):
+            y = bottom - (i + 0.5) * step
+            b.append(rect(cx - half + 6, y - 17, 2 * half - 12, 34, fill=PALE if i == n - 1 else "white", stroke=INK, sw=1.0))
+            b.append(text(cx, y + 6, r, 14, weight="bold" if i == n - 1 else "normal"))
+            if i < n - 1:
+                b.append(text(cx + half + 18, y - step / 2 + 6, "↑", 15, fill=MID, rtl=False))
+        b.append(text(cx, bottom + 34, title, 15, weight="bold"))
+    return svg(W, H, b)
+
+
+def keter() -> str:
+    """ספר הצירוף 1.8-1.34: the six houses of כתר in the order of the wheel, each read as a step."""
+    W, H = 760, 380
+    b = [text(W / 2, 28, "כתר בששת בתיו: מן הכתר אל המרכבה", 17, weight="bold")]
+    rows = [("כ", [("כתר", "הראש, הימין"), ("כרת", "השמאל, הנגע")]),
+            ("ת", [("תרך", "תורה ותלמד"), ("תכר", "הכרה")]),
+            ("ר", [("רכת", "רכות"), ("רתך", "מרכבה")])]
+    n = 0
+    for r, (head, houses_) in enumerate(rows):
+        y = 58 + r * 96
+        b.append(text(690, y + 40, f"{head} בראש", 14, weight="bold", fill=MID))
+        for c, (h_, gloss) in enumerate(houses_):
+            n += 1
+            x = 500 - c * 170
+            b.append(rect(x, y, 140, 74, fill=PALE if h_ in ("כתר", "רתך") else "white", stroke=INK, sw=1.0))
+            b.append(text(x + 70, y + 34, h_, 24, weight="bold"))
+            b.append(text(x + 70, y + 60, gloss, 13, fill=MID))
+            b.append(text(x + 130, y + 16, str(n), 11, fill=MID, rtl=False))
+    cx, cy, R = 135, 175, 66
+    b.append(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="{MARK}" stroke-width="1"/>')
+    for (x, y), ch in zip(ring(cx, cy, R, "כתר"), "כתר"):
+        b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="17" fill="white" stroke="{INK}" stroke-width="0.9"/>')
+        b.append(text(x, y + 7, ch, 18, weight="bold"))
+    b.append(text(cx, cy + R + 42, "העיגול של התיבה", 13, weight="bold"))
+    b.append(text(cx, cy + R + 60, "אחרי האות שבראש, השאר כסדר העיגול", 11, fill=MID))
+    b.append(text(W / 2 + 60, H - 16, "הבית האחרון הוא הראשון הפוך: כתר ורתך; וכן כרת ותרך, תכר ורכת", 13, fill=MID))
+    return svg(W, H, b)
+
+
 def wheel() -> str:
     """ספר הצירוף 3.9-3.13 (and שערי צדק 5.5): the 24 houses of אבגד in the order of the wheel."""
     hs = houses("אבגד")
@@ -264,7 +384,7 @@ def wheel() -> str:
             b.append(text(x, y + 31, w, 17, weight="bold" if (first or last) else "normal"))
     b.append(text(x0 - 2.5 * cw, y0 + 4 * ch_ + 34, "אפור: ראשי השורות, סיבובי העיגול (אבגד בגדא גדאב דאבג). "
                   "במסגרת: הראשון אבגד והאחרון דגבא, הראשון הפוך", 12))
-    b.append(text(x0 - 2.5 * cw, y0 + 4 * ch_ + 54, "\"אבגדהו זכר והדגבא נקבה … אבגדהו פשוט … והדגבא מורכב מהופך\" (3.14-3.15)", 12, fill=MID))
+    b.append(text(x0 - 2.5 * cw, y0 + 4 * ch_ + 54, "\"אבגדהו זכר והדגבא נקבה … אבגדהו פשוט … והדגבא מורכב מהופך\" (ספר הצירוף)", 12, fill=MID))
     return svg(W, H, b)
 
 
@@ -293,8 +413,8 @@ def circlecut() -> str:
         for c, s_ in enumerate(row):
             x = x0 - c * 76
             b.append(text(x, y0 + r * 40 + 26, s_, 16, weight="bold" if s_ == "גדהו" else "normal"))
-    b.append(text(x0 - 190, y0 + 5 * 40 + 30, "כל שורה: שש הרצופות באורכה; כל עמודה: סיבוב אחד שמוריד אות מראשו (4.12)", 12))
-    b.append(text(x0 - 190, y0 + 5 * 40 + 50, "ובכל אחת צירופה: 2, 6, 24, 120, 720; \"ותשאר הו' שאין לה בניין\" (4.9)", 12, fill=MID))
+    b.append(text(x0 - 190, y0 + 5 * 40 + 30, "כל שורה: שש הרצופות באורכה; כל עמודה: סיבוב אחד שמוריד אות מראשו", 12))
+    b.append(text(x0 - 190, y0 + 5 * 40 + 50, "ובכל אחת צירופה: 2, 6, 24, 120, 720; \"ותשאר הו' שאין לה בניין\"", 12, fill=MID))
     return svg(W, H, b)
 
 
@@ -308,8 +428,9 @@ def chariots() -> str:
     for k, (ring_letters, mover, cap1, cap2) in enumerate(sets):
         cx, cy, R = 650 - k * 255, 175, 90
         # opposite pairs: position i and i+4 sum to the round number
-        order = [ring_letters[0], ring_letters[1], ring_letters[2], ring_letters[3],
-                 ring_letters[7], ring_letters[6], ring_letters[5], ring_letters[4]]
+        # as the book draws them (7.22-7.27): the first at the top, the second to fourth down the right
+        order = [ring_letters[0], ring_letters[4], ring_letters[5], ring_letters[6],
+                 ring_letters[7], ring_letters[3], ring_letters[2], ring_letters[1]]
         pts = ring(cx, cy, R, order)
         b.append(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="{MARK}" stroke-width="1"/>')
         for i in range(4):
@@ -321,7 +442,7 @@ def chariots() -> str:
         b.append(text(cx, cy + 7, mover, 19, weight="bold"))
         b.append(text(cx, cy + R + 40, cap1, 13, weight="bold"))
         b.append(text(cx, cy + R + 58, cap2, 12, fill=MID))
-    b.append(text(W / 2, H - 6, "המניעים הנ\"ך: \"ה' חצי י' נ' חצי ק' ך' חצי אלף\" (7.72); \"ושמר נפש\"ך מא\"ד\": נפשך 450, מאד 45", 12, fill=MID))
+    b.append(text(W / 2, H - 6, "המניעים הנ\"ך: \"ה' חצי י' נ' חצי ק' ך' חצי אלף\"; \"ושמר נפש\"ך מא\"ד\": נפשך 450, מאד 45", 12, fill=MID))
     return svg(W, H, b)
 
 
@@ -337,13 +458,13 @@ def reckonings(word: str) -> list[tuple[str, str, int]]:
     plain_ = gematria(w)
     orders = len(distinct_houses(w))
     return [
-        ("הכרחי (8)", "האותיות כפשוטן", u(plain_)),
-        ("צירופי (9)", f"המספר × {orders} הצירופים", u(plain_ * orders)),
-        ("שמיי (10)", " ".join(NAMES[c] for c in w), u(sum(gematria(NAMES[c]) for c in w))),
-        ("מספרי (11)", " ".join(NUMS[c] for c in w), u(sum(gematria(NUMS[c]) for c in w))),
-        ("מוספי (12)", f"ועוד {len(w)} אותיות ומלה אחת", plain_ + len(w) + 1),
-        ("הקדמיי (13)", "כל אות עם הקודמות לה", u(sum(sum(VALUE[x] for x in LETTERS[:LETTERS.index(c) + 1]) for c in w))),
-        ("מרובע (14)", "כל אות כפול עצמה", u(sum(u(VALUE[c] ** 2) for c in w))),
+        ("הכרחי (חלק ב')", "האותיות כפשוטן", u(plain_)),
+        ("צירופי (חלק ג')", f"המספר × {orders} הצירופים", u(plain_ * orders)),
+        ("שמיי (חלק ד')", " ".join(NAMES[c] for c in w), u(sum(gematria(NAMES[c]) for c in w))),
+        ("מספרי (חלק ה')", " ".join(NUMS[c] for c in w), u(sum(gematria(NUMS[c]) for c in w))),
+        ("מוספי (חלק ו')", f"ועוד {len(w)} אותיות ומלה אחת", plain_ + len(w) + 1),
+        ("הקדמיי (חלק ז')", "כל אות עם הקודמות לה", u(sum(sum(VALUE[x] for x in LETTERS[:LETTERS.index(c) + 1]) for c in w))),
+        ("מרובע (חלק ח')", "כל אות כפול עצמה", u(sum(u(VALUE[c] ** 2) for c in w))),
     ]
 
 
@@ -359,13 +480,176 @@ def reckon() -> str:
         b.append(text(700, y, part, 14, anchor="start", weight="bold"))
         b.append(text(560, y, how, 13, anchor="start"))
         b.append(text(110, y, str(n), 16, weight="bold", rtl=False))
-    b.append(text(W / 2, H - 14, "אפור: שניים שהספר עצמו מחשב לחיים: הקדמיי 291 = ארץ (13.2), המרובע 865 = תתס\"ה (14.2). "
+    b.append(text(W / 2, H - 14, "באפור: השניים שהספר עצמו מחשב לחיים: הקדמיי 291 = ארץ, המרובע 865 = תתס\"ה. "
                   "מעל אלף, האלפים חוזרים לאחדים", 11, fill=MID))
     return svg(W, H, b)
 
 
+# --- the Hebrew book (scripts/build-course-he.py) ---------------------------------------------------
+
+def square462() -> str:
+    """סולם העליה פרק ד (sulam-haaliyah 5.7-5.10): the 462 gates in a square cut by its diagonal, the
+    straight gates on the right, the reversed on the left; row n: 22 − n straight, n reversed."""
+    cw, ch_, x0, y0 = 30, 25, 40, 70
+    W, H = x0 * 2 + 22 * cw, y0 + 21 * ch_ + 80
+    b = [text(W / 2, 28, "תס\"ב שערים: רל\"א ישרים מימין, רל\"א הפוכים משמאל (סולם העליה, פרק ד')", 16, weight="bold"),
+         text(W / 2, 50, "בכל שורה כ\"ב שערים: כל שהימין מאריך, השמאל מקצר", 12, fill=MID)]
+    for n in range(1, 22):
+        up = [LETTERS[i] + LETTERS[i + n] for i in range(22 - n)]
+        inv = [LETTERS[j + 22 - n] + LETTERS[j] for j in range(n)]
+        y = y0 + (n - 1) * ch_
+        for k, g in enumerate(up + inv):
+            x = W - x0 - (k + 1) * cw                     # right to left
+            grey = k >= len(up)
+            b.append(rect(x, y, cw, ch_, fill=PALE if grey else "none", stroke=MARK, sw=0.6))
+            b.append(text(x + cw / 2, y + ch_ / 2 + 5, g, 12.5, fill=INK))
+    b.append(line(x0, y0, x0 + 21 * cw, y0 + 21 * ch_, sw=1.6))
+    b.append(text(W - x0 - 4 * cw, y0 + 21 * ch_ + 30, "ימין: ישרים, “פנים”, מדת הרחמים", 13, weight="bold"))
+    b.append(text(x0 + 4 * cw, y0 + 21 * ch_ + 30, "שמאל (אפור): הפוכים, “אחור”, מדת הדין", 13, weight="bold"))
+    b.append(text(W / 2, y0 + 21 * ch_ + 56, "השורה העליונה: אב בג … שת, ובסופה תא; התחתונה: את, ואחריה הפוכים בא גב … תש", 11.5, fill=MID))
+    return svg(W, H, b)
+
+
+def head() -> str:
+    """The head moves with the vowel (sulam-haaliyah 10.4-10.9; chayei-haolam-haba 1.170-1.180), seen from
+    behind, as the one who says the Name sees himself, facing east."""
+    W, H, cx, cy = 760, 560, 380, 250
+    b = [ARROW, text(W / 2, 30, "תנועת הראש עם הנקודה: המזכיר פונה למזרח (מבט מאחוריו)", 17, weight="bold")]
+    b.append(f'<circle cx="{cx}" cy="{cy}" r="62" fill="{PALE}" stroke="{INK}" stroke-width="1.4"/>')
+    b.append(f'<path d="M{cx - 58},{cy + 30} Q{cx},{cy + 110} {cx + 58},{cy + 30}" fill="none" stroke="{MID}" stroke-width="1"/>')
+    b.append(text(cx, cy + 6, "ראש", 15, fill=MID))
+    b.append(line(cx, cy - 72, cx, cy - 150, sw=2, arrow=True))
+    b.append(text(cx, cy - 160, "חולם: למעלה, כנגד השמים", 15, weight="bold"))
+    b.append(text(cx, cy - 178, "י ק", 14, fill=MID))
+    b.append(line(cx, cy + 92, cx, cy + 170, sw=2, arrow=True))
+    b.append(text(cx, cy + 192, "חיריק: למטה, כמשתחוה", 15, weight="bold"))
+    b.append(text(cx, cy + 212, "ש (וג)", 14, fill=MID))
+    b.append(line(cx - 150, cy + 34, cx + 150, cy + 34, sw=2, arrow=True))
+    b.append(text(cx - 215, cy + 64, "קמץ: משמאל לימין,", 14, weight="bold"))
+    b.append(text(cx - 215, cy + 82, "ואחר כך השתחויה", 14, weight="bold"))
+    b.append(text(cx - 215, cy + 102, "א ד ו ז כ ל ס ע צ ת", 13, fill=MID))
+    b.append(line(cx + 150, cy - 34, cx - 150, cy - 34, sw=2, arrow=True))
+    b.append(text(cx + 215, cy - 60, "צירי: מימין לשמאל", 14, weight="bold"))
+    b.append(text(cx + 215, cy - 42, "ב ה ח ט מ פ ר", 13, fill=MID))
+    b.append(text(cx - 190, cy + 6, "שמאל", 13, fill=MID))
+    b.append(text(cx + 190, cy + 6, "ימין", 13, fill=MID))
+    b.append(f'<circle cx="{cx + 215}" cy="{cy - 140}" r="16" fill="none" stroke="{INK}" stroke-width="1.6"/>')
+    b.append(f'<circle cx="{cx + 215}" cy="{cy - 140}" r="3.5" fill="{INK}"/>')
+    b.append(text(cx + 215, cy - 108, "שורק: קדימה, אל המזרח", 14, weight="bold"))
+    b.append(text(cx + 215, cy - 90, "נ", 13, fill=MID))
+    b.append(text(W / 2, H - 52, "חמש נקודות, שש קצוות: מעלה ומטה (חולם, חיריק), ימין ושמאל (קמץ, צירי), פנים ואחור (שורק)", 13))
+    b.append(text(W / 2, H - 28, "כל אות בנקודת שמה: יוֹד קוֹף, אָלֶף דָּלֶת …, בֵּית הֵא …, שִׁין גִּימֶל, נוּן (סולם העליה, פרק ט'; חיי העולם הבא, פסקה 170)", 11.5, fill=MID))
+    return svg(W, H, b)
+
+
+def hands42() -> str:
+    """The 42 letters from the ב of בראשית to the ב of ובהו in פרדס רמונים's three hands of 14 (21.12.5), and the
+    name of 42 as it prints it, seven of six (21.12.3)."""
+    verse = "בראשיתבראאלהימאתהשמימואתהארצוהארצהיתהתהווב"
+    name = "אבגיתץ קרעשטן נגדיכש בטרצתג חקבטנע יגלפזק שקוצית".split()
+    assert len(verse) == 42 and sum(map(len, name)) == 42
+    W, cw, ch_ = 760, 36, 34
+    b = [text(W / 2, 28, "מ\"ב אותיות: “מן ב' של בראשית עד ב' של בוהו”", 17, weight="bold")]
+    hands = ["יד הגדולה", "יד רמה", "יד החזקה"]
+    x_right = W - 150
+    for r in range(3):
+        y = 60 + r * (ch_ + 10)
+        b.append(text(x_right + 70, y + ch_ / 2 + 5, hands[r], 13, weight="bold"))
+        for k in range(14):
+            x = x_right - (k + 1) * cw
+            b.append(rect(x, y, cw, ch_, stroke=MARK, sw=0.6))
+            b.append(text(x + cw / 2, y + ch_ / 2 + 7, verse[r * 14 + k], 19))
+    b.append(text(W / 2, 60 + 3 * (ch_ + 10) + 18, "שלש ידות של י\"ד: 3 × 14 = 42 (פרדס רמונים שער כ\"א פרק י\"ב)", 12.5, fill=MID))
+    y0 = 60 + 3 * (ch_ + 10) + 50
+    b.append(text(W / 2, y0, "והשם: שבע שורות של שש", 15, weight="bold"))
+    for r, w_ in enumerate(name):
+        y = y0 + 18 + r * 34
+        b.append(text(W / 2, y + 16, " ".join(w_), 20, weight="bold"))
+    H = y0 + 18 + 7 * 34 + 40
+    b.append(text(W / 2, H - 16, "אין בספרייה כלל שמוציא את השם מן הפסוק אות אחר אות; עשר מאותיותיו אינן בפסוק כלל", 12, fill=MID))
+    return svg(W, H, b)
+
+
+def ten72() -> str:
+    """The ten names of 72 (chayei-haolam-haba 1.100-1.111; Gross pp. מב-נא): two steps alternate, the
+    understood (each house made into words) and the drawn (woven as the 72 from its verses)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("mc", ROOT / "scripts" / "method-checks.py")
+    mc = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mc)
+    T = mc.ten_names()
+    W, H = 780, 640
+    b = [ARROW, text(W / 2, 30, "עשרה צירופים של שם ע\"ב: “חמש כנגד חמש … וחמשה מהם מובנים” (פסקה 100)", 16, weight="bold")]
+    bw, bh = 190, 62
+    pos = {}
+    for k in range(1, 9):
+        col, row = (k - 1) % 2, (k - 1) // 2
+        pos[k] = (W - 30 - bw if col == 0 else 30, 70 + row * 112)
+    pos[9] = (W - 30 - bw, 70 + 4 * 112)
+    pos[10] = (30, 70 + 4 * 112)
+    for k, (x, y) in pos.items():
+        understood = k % 2 == 0
+        b.append(rect(x, y, bw, bh, fill=PALE if understood else "none", stroke=INK, sw=1.2))
+        b.append(text(x + bw - 12, y + 22, f"שם {k}", 13, anchor="start", weight="bold"))
+        b.append(text(x + 12, y + 22, "מובן" if understood else ("הע\"ב" if k == 1 else "נמשך"), 12, anchor="end", fill=MID))
+        b.append(text(x + bw / 2, y + 48, " ".join(T[k][:3]) + " …", 17))
+    for k in range(1, 8):
+        (x1, y1), (x2, y2) = pos[k], pos[k + 1]
+        if k % 2:      # 1→2, 3→4 …: across, the understood step
+            b.append(line(x1 - 4, y1 + bh / 2, x2 + bw + 6, y2 + bh / 2, sw=1.6, arrow=True))
+            b.append(text((x1 + x2 + bw) / 2, y1 + bh / 2 - 10, "כל בית: ט' אותיות", 12))
+            b.append(text((x1 + x2 + bw) / 2, y1 + bh / 2 + 22, "לשלש מלים", 12))
+        else:          # 2→3, 4→5 …: down and back, the drawn step
+            b.append(line(x1 + bw / 2, y1 + bh + 4, x2 + bw / 2, y2 - 6, sw=1.6, arrow=True, dash="5 3"))
+            b.append(text(W / 2, (y1 + bh + y2) / 2 + 12, "נארג כפסוקים, כמו הע\"ב", 12))
+    b.append(text(pos[9][0] + bw / 2, pos[9][1] + bh + 22, "שלשת הפסוקים ישרים, בלי אריגה", 11.5, fill=MID))
+    b.append(line(pos[9][0] - 4, pos[9][1] + bh / 2, pos[10][0] + bw + 6, pos[10][1] + bh / 2, sw=1.6, arrow=True))
+    b.append(text((pos[9][0] + pos[10][0] + bw) / 2, pos[9][1] + bh / 2 - 8, "מן הסוף", 11.5))
+    b.append(text(pos[10][0] + bw / 2, pos[10][1] + bh + 22, "“סוף תוך וראש … ונרשם מהסוף”", 11.5, fill=MID))
+    b.append(text(W / 2, H - 14, "אפור: המובנים (2, 4, 6, 8, 10); לבן: הע\"ב והנמשכים (1, 3, 5, 7, 9)", 12, fill=MID))
+    return svg(W, H, b)
+
+
+def avot() -> str:
+    """סולם העליה 4.3-4.20: the fathers (rotations), offspring and houses of בראשית, as a tree."""
+    hs = houses("בראשית")
+    assert len(hs) == 720 and hs[-1] == "בראשית"[::-1]
+    W, H = 1080, 470
+    b = [ARROW, text(W / 2, 26, "אבות ותולדות: העץ של בראשית", 17, weight="bold")]
+
+    def box(x, y, w, bold=False, fill="white", size=16, bw=78):
+        b.append(rect(x - bw / 2, y - 18, bw, 30, fill=fill, stroke=INK if bold else MID, sw=1.6 if bold else 0.8))
+        b.append(text(x, y + 3, w, size, weight="bold" if bold else "normal"))
+
+    rows = [  # (y, words, xs, count label)
+        (60, ["בראשית"], [W / 2 + 70], "720"),
+        (150, [hs[k * 120] for k in range(6)], [W - 85 - i * 150 for i in range(6)], "120"),
+        (250, [hs[k * 24] for k in range(5)], [W - 95 - i * 182 for i in range(5)], "24"),
+        (345, [hs[k * 6] for k in range(4)], [W - 120 - i * 226 for i in range(4)], "6"),
+        (430, hs[:6], [W - 80 - i * 152 for i in range(6)], ""),
+    ]
+    for lvl, (y, ws, xs, n) in enumerate(rows):
+        if lvl:
+            py, px = rows[lvl - 1][0], rows[lvl - 1][2][0]
+            for x in xs:
+                b.append(line(px, py + 12, x, y - 18, sw=0.7, stroke=MID))
+        for i, (w, x) in enumerate(zip(ws, xs)):
+            box(x, y, w, bold=(i == 0), fill=PALE if i == 0 and lvl < 4 else "white")
+    labels = ["התיבה", "6 אבות: סיבובי התיבה", "5 תולדות של האב הראשון", "4 תולדות של התולדה הראשונה",
+              "6 בתים"]
+    counts = ["", "כל אב בונה ק\"ך", "כל תולדה בונה כ\"ד", "כל אחת בונה ו'", ""]
+    for (y, *_), lab, c in zip(rows, labels, counts):
+        b.append(text(14, y - 22, lab, 12.5, anchor="end", fill=MID))
+        if c:
+            b.append(text(14, y - 6, c, 12, anchor="end", fill=MID))
+    b.append(text(W - 14, 60, "6 × 5 × 4 × 6 = 720", 13, anchor="end", fill=MID, rtl=False))
+    b.append(text(W / 2 + 70, H - 4, "האפור בכל מדרגה הוא הענף שנפתח במדרגה שתחתיו", 12, fill=MID))
+    return svg(W, H, b)
+
+
 FIGURES = {"grid72": grid72, "weave": weave_fig, "corners54": corners54, "seals": seals, "twelve": twelve,
-           "gates22": gates22, "wheel": wheel, "circlecut": circlecut, "chariots": chariots, "reckon": reckon}
+           "gates22": gates22, "wheel": wheel, "circlecut": circlecut, "chariots": chariots, "reckon": reckon,
+           "square462": square462, "head": head, "hands42": hands42, "ten72": ten72, "avot": avot, "chiluf": chiluf, "dilug": dilug, "ladder": ladder, "keter": keter}
 
 
 def main(argv: list[str]) -> int:

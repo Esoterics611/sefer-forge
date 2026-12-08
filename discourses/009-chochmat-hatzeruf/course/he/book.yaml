@@ -1,0 +1,36 @@
+# The Hebrew book of the course (discourse 009), printed by scripts/build-course-he.py.
+# Ronnie, 2026-12-08: "a single PDF in Hebrew, spaced and formatted, that explains to me in detail, with
+# illustrations in Hebrew, and teaches the entire content and message of חיי העולם הבא, ספר הצירוף and סולם
+# העליה" (docs/name-course.md §1). Each chapter: the sources' words (framed, checked at their address), the
+# explanation, the figure, the reckoning, practice with answers, and what is still open.
+title: "חכמת הצירוף"
+subtitle: "דרכי הצירוף והשמות הקדושים, מבוארים, מצויירים ומחושבים, מתוך שלשה ספרים"
+works: ["סולם העליה", "ספר הצירוף", "חיי העולם הבא"]
+motto: "ולצרף מעצמך צירופים הרבה כי זהו יסוד השכל וזהו מבין דבר מתוך דבר"
+motto_ref: "tz 4.16"
+draft: "טיוטה, 8.12.2026. כל דבר מן המקורות מובא בלשונם ובמקומו, וכל מספר ולוח חושב ונבדק בתכנה."
+parts:
+  - numbered: false
+    files: [00-petach.md]
+  - label: "חלק ראשון"
+    title: "סולם העליה"
+    intro:
+      - "המדריך למתחילים: הצירוף והמנין, השערים, החילוק והחילוף, הנקודות וההתבודדות, וחשבונות המקובלים."
+      - "ר' יהודה אלבוטיני כתבו “למתחילים ליכנס בפרד\"ס החכמה”, ובסופו הוא שולח את הלומד אל חיי העולם הבא."
+    files: [s01-hasulam.md, s02-batim.md, s03-avot.md, s04-shearim.md, s05-chiluk.md, s06-chiluf.md,
+            s07-chakikah.md, s08-dilug.md, s09-nekudot.md, s10-hitbodedut.md, s11-cheshbonot.md]
+  - label: "חלק שני"
+    title: "ספר הצירוף"
+    intro:
+      - "המלאכה במלואה: רל\"א השערים, בנין התיבות, הצירוף החלקי, השתופי והמחשבי, החשבון העגול וחשבונות התיבה."
+      - "ספר מבית מדרשו של אבולעפיה, במהדורת עמנון גרוס."
+    files: [t01-hasefer.md, t02-shearim.md, t03-binyan.md, t04-chelki.md, t05-agol.md, t06-cheshbon.md]
+  - label: "חלק שלישי"
+    title: "חיי העולם הבא"
+    intro:
+      - "השמות: שם בן ארבע ופירושיו, שם ע\"ב ושלשת פסוקיו, נ\"ד השמות מארבע הזוויות, י\"ב התיבות, החותמות והעיגולים, שם מ\"ב, עשרת השמות של ע\"ב, והזכרת השם."
+      - "ספרו של ר' אברהם אבולעפיה, “פירוש השם המפורש ושמו חיי העולם הבא”."
+    files: [c01-shem-echad.md, c02-ayin-bet.md, c03-nun-dalet.md, c04-yud-bet.md, c05-mem-bet.md,
+            c06-asarah.md, c07-hazkarah.md]
+  - numbered: false
+    files: [z01-luchot.md]

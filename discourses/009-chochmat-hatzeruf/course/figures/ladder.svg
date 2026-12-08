@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Frank Ruhl Libre, David Libre, serif">
+<text x="450.0" y="30.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">שני סולמות מפרק ההתבודדות</text>
+<line x1="510.0" y1="470.0" x2="510.0" y2="80.0" stroke="#111" stroke-width="2.2"/>
+<line x1="810.0" y1="470.0" x2="810.0" y2="80.0" stroke="#111" stroke-width="2.2"/>
+<rect x="516.0" y="414.0" width="288.0" height="34.0" fill="white" stroke="#111" stroke-width="1.0"/>
+<text x="660.0" y="437.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">תיקון הגוף: הפרישות</text>
+<text x="828.0" y="398.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#666">↑</text>
+<rect x="516.0" y="336.0" width="288.0" height="34.0" fill="white" stroke="#111" stroke-width="1.0"/>
+<text x="660.0" y="359.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">טהרת הכחות: ההשתוות</text>
+<text x="828.0" y="320.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#666">↑</text>
+<rect x="516.0" y="258.0" width="288.0" height="34.0" fill="white" stroke="#111" stroke-width="1.0"/>
+<text x="660.0" y="281.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">התבודדות הנשמה</text>
+<text x="828.0" y="242.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#666">↑</text>
+<rect x="516.0" y="180.0" width="288.0" height="34.0" fill="white" stroke="#111" stroke-width="1.0"/>
+<text x="660.0" y="203.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">רוח הקודש</text>
+<text x="828.0" y="164.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#666">↑</text>
+<rect x="516.0" y="102.0" width="288.0" height="34.0" fill="#e8e8e8" stroke="#111" stroke-width="1.0"/>
+<text x="660.0" y="125.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">הנבואה</text>
+<text x="660.0" y="504.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">המעלות, זו מביאה לזו</text>
+<line x1="80.0" y1="470.0" x2="80.0" y2="80.0" stroke="#111" stroke-width="2.2"/>
+<line x1="380.0" y1="470.0" x2="380.0" y2="80.0" stroke="#111" stroke-width="2.2"/>
+<rect x="86.0" y="414.0" width="288.0" height="34.0" fill="white" stroke="#111" stroke-width="1.0"/>
+<text x="230.0" y="437.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">בקי בצירוף ובדילוג</text>
+<text x="398.0" y="398.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#666">↑</text>
+<rect x="86.0" y="336.0" width="288.0" height="34.0" fill="white" stroke="#111" stroke-width="1.0"/>
+<text x="230.0" y="359.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">התבודדות בצירוף פסוק, חדש ימים</text>
+<text x="398.0" y="320.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#666">↑</text>
+<rect x="86.0" y="258.0" width="288.0" height="34.0" fill="white" stroke="#111" stroke-width="1.0"/>
+<text x="230.0" y="281.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">שאלות בחלום</text>
+<text x="398.0" y="242.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#666">↑</text>
+<rect x="86.0" y="180.0" width="288.0" height="34.0" fill="white" stroke="#111" stroke-width="1.0"/>
+<text x="230.0" y="203.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">שאלות בהקיץ</text>
+<text x="398.0" y="164.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#666">↑</text>
+<rect x="86.0" y="102.0" width="288.0" height="34.0" fill="#e8e8e8" stroke="#111" stroke-width="1.0"/>
+<text x="230.0" y="125.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">שאלה אם נותנים רשות להזכיר</text>
+<text x="230.0" y="504.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">סדר האימון, לפני כל הזכרה</text>
+</svg>

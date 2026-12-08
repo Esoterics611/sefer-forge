@@ -112,6 +112,21 @@ manuscript ends in the tenth part of the reckoning: "עד כאן מכתב היד
   5.5's rows headed יו (ח א ד ה); 4.7's example ובגדאה; 7.69-7.70 "אאךאא שסודם בכב"; how 7.73 reads
   each mover as one moving four; the group בד of the 120 in another order.
 
+## 4a. סולם העליה (read whole 2026-12-08; in full in `notes/sulam-haaliyah.md`)
+- **A ladder, and its aim is seclusion.** "והם ג"כ כמו סולם לעלות את המעלה ... באמצעות דרכי ההתבודדות
+  והפרישות המבוארים בסוף המאמר ... אשר הם תכלית הכוונה" (sulam-haaliyah 1.1). Ten chapters and one of
+  reckonings (1.2-1.13): counting (n!, n!/k!), the rules of fathers and offspring, the 462 gates as a
+  square cut by its diagonal, division and joining, exchange, חקקן חצבן, skipping, the vowels and the
+  head, seclusion, ten reckonings.
+- **It sends to חיי העולם הבא for the Names** (11.10, 11.15), and agrees with it on the vowels: each
+  letter's own vowel, "ניקוד השוה לאות" (10.3), the same five classes as 1.170 of חיי העולם הבא. So the
+  order of study is סולם העליה, then ספר הצירוף, then חיי העולם הבא.
+- **The order of the training** (11.10): skill in combination and skipping; a verse combined in
+  seclusion for a month or so; questions in dream, then waking; only then permission to say a Name.
+  "כי ידע שמי ... שמע מינה שידיעת השמות מציאותם ומהותם וכוונתם הוא העקר" (10.23).
+- **Not yet understood**: the second order of 2.39-2.55 is described here from its tables, not from a
+  rule the book states; the full sense of 10.15 (why א is paired with each letter of the Name).
+
 ## 5. Who he is, in his words
 - He was born in Saragossa of Aragon ("נולדתי בפרקוסטה של ארגון אשר במלכות ספרד", `otzar-eden-
   haganuz-pdf 31.20`); there he names his students, among them "ר' יוסף ג"ק תיל"א ... הצליח הצלחה
