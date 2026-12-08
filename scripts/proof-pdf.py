@@ -99,7 +99,9 @@ PROFILES = {
     "course-he": {"css": "templates/course-he.css", "script": "scripts/build-course-he.py", "page": "A4",
                   "numerals": "decimal", "running_header": False, "cover": True, "margin_slack": 3.0,
                   "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"},
-                  "heading": 14.0},
+                  # the book's text set in full (@chayei, its poems' first letters large) is a run of
+                  # heading-size lines, not a heading
+                  "heading": 14.0, "text_blocks": True},
     # A selection printed as a folded booklet (`page: A5` in its plan, scripts/build-reading-selection.py): the
     # same design zoomed onto A5, with A5's own margins (a5_style: 16 15 17 15 mm, the column measured at 15/15).
     "reading-a5": {"css": "templates/reading-pack.css",

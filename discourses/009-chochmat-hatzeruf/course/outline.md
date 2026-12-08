@@ -24,6 +24,24 @@ else is context and more dimensions beyond the core, which is Abulafia."
    העולם הבא, ספר הצירוף and סולם העליה ... and afterwards a website that shows all these combinations
    graphically." Next: סולם העליה read whole; the Hebrew book in `he/` (part 1 סולם העליה, part 2 ספר
    הצירוף, part 3 חיי העולם הבא), built by `scripts/build-course-he.py`; then the website.
+   Done (2026-12-08): the Hebrew book, `output/course/009-chochmat-hatzeruf.pdf` (241 pages), part 3
+   with חיי העולם הבא set in full (1.1-1.268, every paragraph, `book.yaml`), the ten names, the seals,
+   the circles and the nine points of the body drawn from the text and Gross's pages; quotations checked
+   by the build, student read (`notes/student-read-he-part3.md`) and proofed. **Next: the website**,
+   visual demonstrations of the work in חיי העולם הבא (Ronnie: "the web app is the visual
+   demonstrations of the work in the abulafia book").
+   Done (2026-12-08): the website, `app/` (ten stations, `index.html`, `app.js`, `app.css`, and
+   `data.js` built and checked by `python scripts/build-course-app.py`), checked in Chromium at
+   desktop and phone widths and published privately as an artifact.
+   Done (2026-12-08): the whole recitation as one animation, `app/hazkara.html` (the 72 by its three
+   verses on the vowels, breath and head, then the five circles on the nine points of the body,
+   1080 letters), checked in Chromium (playback, jumps and resume after reload). It is on the site at
+   https://esoterics611.github.io/he/tzeruf/, made by `python scripts/build-course-app.py --site`.
+   Done (2026-12-08): the Hebrew book's chapter `he/c09-chotamot.md` corrected. It had called the
+   figures of 1.183 and 1.194 lost and read 1.194 as the body; Gross prints both, the four circles of
+   יהו"ה around ל"ב ע"ב (p. עו) and the five names of the parts (p. פה), now drawn
+   (`name-figures.py banners fiveways`) and 1.193 explained by the second; Gross's readings at 1.188
+   (p. פב) and 1.192 (p. פד) given. Rebuilt (243 pages), student read, proofed.
 1. **Understand Abulafia** (`understanding.md`, kept as it grows): read חיי העולם הבא and ספר
    הצירוף whole, then his other works (`sources/abulafia/README.md`), with the map in
    `notes/abulafia-works.md`. Compute every table and figure they give (the 54 names "from four

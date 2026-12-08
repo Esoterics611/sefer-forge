@@ -69,7 +69,7 @@ def grid72() -> str:
     cw, ch, gap, top, side = 64, 34, 12, 40, 30
     W = side * 2 + 8 * cw
     H = top + 9 * ch + 2 * gap + 50
-    b = [text(W / 2, 24, "שם ע\"ב: שמונה שמות בשורה, תשע שורות, שלש מערכות (1.108)", 15, weight="bold")]
+    b = [text(W / 2, 24, "שם ע\"ב: שמונה שמות בשורה, תשע שורות, שלש מערכות (פסקה 108)", 15, weight="bold")]
 
     def xy(r, c):
         return side + (7 - c) * cw, top + r * ch + (r // 3) * gap
@@ -83,7 +83,7 @@ def grid72() -> str:
     for k in range(3):                                     # the house: column 0 of each band
         x, y = xy(3 * k, 0)
         b.append(rect(x, y, cw, 3 * ch, sw=2.2 if k == 0 else 0.8, dash="" if k == 0 else "4 3"))
-    b.append(text(W / 2, H - 22, "מסגרת עבה: בית של ט' אותיות (1.96). אפור: ארבע הפינות שמהן מדתו, מהוה, בכמו; "
+    b.append(text(W / 2, H - 22, "מסגרת עבה: בית של ט' אותיות (פסקה 96). אפור: ארבע הפינות שמהן מדתו, מהוה, בכמו; "
                   "אפור בהיר: המין, מחזק, המים", 11.5, fill=MID))
     b.append(text(W / 2, H - 6, "בכל מערכה שלש שורות; כ\"ד בתים", 11.5, fill=MID))
     return svg(W, H, b)
@@ -99,7 +99,7 @@ def weave_fig() -> str:
     k = 8
     cw, top = 58, 70
     W, H = 160 + k * cw, 330
-    b = [ARROW, text(W / 2, 26, "שלשה פסוקים לשם אחד (1.34-1.35): ראשי השמות ישר, האמצעים הפוך, הסופים ישר", 15, weight="bold")]
+    b = [ARROW, text(W / 2, 26, "שלשה פסוקים לשם אחד (פסקאות 34-35): ראשי השמות ישר, האמצעים הפוך, הסופים ישר", 15, weight="bold")]
     rows = [("ויסע ישר", a[:k], "←"), ("ויבא הפוך", bverse[::-1][:k], "→"), ("ויט ישר", c[:k], "←")]
     for i, (label, letters, way) in enumerate(rows):
         y = top + i * 56
@@ -131,7 +131,7 @@ def corners54() -> str:
     G = letter_grid(the72())
     cw, ch, top, side = 22, 26, 44, 20
     W, H = side * 2 + 24 * cw, top + 9 * ch + 70
-    b = [text(W / 2, 24, "ד' זוויותיו (1.35): כל אות מרי\"ו פעם אחת; שלש המלים הראשונות מארבע הפינות", 15, weight="bold")]
+    b = [text(W / 2, 24, "ד' זוויותיו (פסקה 35): כל אות מרי\"ו פעם אחת; שלש המלים הראשונות מארבע הפינות", 15, weight="bold")]
     marks = {0: MARK, 1: PALE, 2: "#d8d8d8"}
     for r, row in enumerate(G):
         for j, ch_ in enumerate(row):
@@ -140,12 +140,12 @@ def corners54() -> str:
             fill = marks[k] if (k is not None and r in (0, 8)) else "none"
             b.append(rect(x, y, cw, ch, fill=fill, stroke=MARK if j % 3 else MID, sw=0.4))
             b.append(text(x + cw / 2, y + ch / 2 + 5, ch_, 14))
-    words = [("מדתו", "j = 0, 23"), ("מהוה", "j = 1, 22"), ("בכמו", "j = 2, 21")]
+    words = [("מדתו", "טור 1 וטור 24"), ("מהוה", "טור 2 וטור 23"), ("בכמו", "טור 3 וטור 22")]
     for i, (w, where) in enumerate(words):
         x = W / 2 + (1 - i) * 150
         b.append(rect(x - 60, H - 52, 120, 30, fill=marks[i], stroke=INK, sw=0.8))
         b.append(text(x, H - 31, w, 17, weight="bold"))
-        b.append(text(x, H - 8, where, 10.5, fill=MID, rtl=False))
+        b.append(text(x, H - 8, where, 10.5, fill=MID))
     return svg(W, H, b)
 
 
@@ -192,8 +192,8 @@ def twelve() -> str:
         b.append(text(x, y + 6, w, 16, weight="bold"))
     b.append(text(cx, cy - 10, f"12 × {gematria('יהוה')} = {12 * gematria('יהוה')} = חדש", 15, weight="bold"))
     b.append(text(cx, cy + 14, "48 אותיות = כוכב = יובל = חיל", 13))
-    b.append(text(cx, cy + 34, "(1.210, 1.213)", 11, fill=MID, rtl=False))
-    b.append(text(W / 2, H - 8, "בסדר הלוח בגרוס, עמודה אחר עמודה; אפור: ששת החותמות עם ה' (1.198-1.209)", 11, fill=MID))
+    b.append(text(cx, cy + 34, "(פסקאות 210, 213)", 11, fill=MID))
+    b.append(text(W / 2, H - 8, "בסדר הלוח בגרוס, עמודה אחר עמודה; אפור: ששת החותמות עם ה' (פסקאות 198-209)", 11, fill=MID))
     return svg(W, H, b)
 
 
@@ -650,6 +650,111 @@ def avot() -> str:
 FIGURES = {"grid72": grid72, "weave": weave_fig, "corners54": corners54, "seals": seals, "twelve": twelve,
            "gates22": gates22, "wheel": wheel, "circlecut": circlecut, "chariots": chariots, "reckon": reckon,
            "square462": square462, "head": head, "hands42": hands42, "ten72": ten72, "avot": avot, "chiluf": chiluf, "dilug": dilug, "ladder": ladder, "keter": keter}
+
+
+def limbs() -> str:
+    """The nine points of the body and the nine letters of a house (chayei-haolam-haba 1.187-1.195): head,
+    trunk and belly, each front, middle and back (1.190), said in the order the text gives them, which
+    is the order of the house האלוה זיוו (1.195: 'תשעה מלכי מדע שימצא משם האלו"ה זיו"ו')."""
+    rows = [("ראש", "הראש"), ("גויה", "התוך"), ("בטן", "הסוף")]
+    cols = [("פנים", "ראש"), ("אמצע", "תוך"), ("אחור", "סוף")]
+    where = {(0, 1): "אמצע המוח", (1, 1): "אמצע הלב", (2, 0): "הטבור", (2, 1): "גלגלי המעים", (2, 2): "הכליות"}
+    said = [((0, 1), "ה", "187"), ((2, 1), "א", "188"), ((2, 0), "ל", "188"), ((2, 2), "ו", "189"),
+            ((1, 0), "ה", "190"), ((1, 1), "ז", "192"), ((1, 2), "י", "195"), ((0, 0), "ו", "195"),
+            ((0, 2), "ו", "195")]
+    assert "".join(ch for _, ch, _ in said) == "האלוהזיוו"
+    W, cw, rh, x0, y0 = 760, 170, 120, 120, 92
+    b = [text(W / 2, 30, "תשע הנקודות שבגוף ותשע אותיות הבית האלוה זיוו (פסקאות 187 עד 195)", 17, weight="bold")]
+    for c, (cn, _) in enumerate(cols):
+        x = W - x0 - (c + 0.5) * cw
+        b.append(text(x, y0 - 14, cn, 14, weight="bold"))
+    for r, (rn, part) in enumerate(rows):
+        y = y0 + r * rh
+        b.append(text(W - x0 + 52, y + rh / 2 + 6, rn, 15, weight="bold"))
+        for c, (_, pos) in enumerate(cols):
+            x = W - x0 - (c + 1) * cw
+            b.append(rect(x + 6, y + 6, cw - 12, rh - 12, fill="none", stroke=MARK, sw=0.8))
+            b.append(text(x + cw / 2, y + 26, f"{pos} {part}", 12.5, fill=MID))
+            b.append(text(x + cw / 2, y + rh - 18, where.get((r, c), ""), 11.5, fill=MID))
+    for k, ((r, c), ch, par) in enumerate(said, 1):
+        x = W - x0 - (c + 0.5) * cw
+        y = y0 + r * rh + rh / 2 + 10
+        b.append(f'<circle cx="{x}" cy="{y - 9}" r="24" fill="{PALE}" stroke="{INK}" stroke-width="1.2"/>')
+        b.append(text(x, y, ch, 26, weight="bold"))
+        b.append(text(x + 40, y - 24, str(k), 13, weight="bold", rtl=False))
+    yb = y0 + 3 * rh + 30
+    b.append(text(W / 2, yb, "המספר הקטן הוא סדר ההזכרה; האותיות בסדר הזה הן הבית הראשון של השם השני: האל והז יוו", 13))
+    return svg(W, yb + 16, b)
+
+
+FIGURES["limbs"] = limbs
+
+
+def banners() -> str:
+    """The figure of 1.183, 'ואלה הם דגלי החמדה וזהו הציור', lost in the typed copy and printed by Gross
+    (p. עו): four round banners of יהו"ה at the corners, joined by lines, around a box ל"ב ע"ב."""
+    f = yaml.safe_load((ROOT / "sources" / "figures.yaml").read_text(encoding="utf-8"))["figures"]
+    rows = f["chayei-haolam-haba-banners"]["rows"]
+    assert len(rows["corners"]) == 4
+    W, H, x0, x1, y0, y1, r = 520, 330, 95, 425, 98, 274, 44
+    b = [text(W / 2, 26, "דגלי החמדה (פסקה 183), כפי שגרוס מדפיס אותם (עמ' עו)", 15, weight="bold")]
+    b += [line(x0 + r, y0, x1 - r, y0), line(x0 + r, y1, x1 - r, y1), line(x0, y0 + r, x0, y1 - r),
+          line(x1, y0 + r, x1, y1 - r)]
+    for (x, y), w in zip([(x1, y0), (x0, y0), (x1, y1), (x0, y1)], rows["corners"]):
+        b.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="white" stroke="{INK}" stroke-width="1.2"/>')
+        b.append(text(x, y + 8, w, 22, weight="bold"))
+    b.append(rect(W / 2 - 58, (y0 + y1) / 2 - 34, 116, 68, fill=PALE, sw=1.2))
+    b.append(text(W / 2, (y0 + y1) / 2 + 8, rows["center"], 22, weight="bold"))
+    return svg(W, H, b)
+
+
+def fiveways() -> str:
+    """The figure of 1.194, 'כזה הציור', lost in the typed copy and printed by Gross (p. פה): the names of
+    the three parts of the body in the five names of 1.183, one row to a name, the letter joined to the
+    part set bold (1.193: in the first name before it, in the four others after it; the three in the holy
+    tongue sealed with יה"ו, the first with ה and the last with א)."""
+    f = yaml.safe_load((ROOT / "sources" / "figures.yaml").read_text(encoding="utf-8"))["figures"]
+    rows = f["chayei-haolam-haba-five-ways"]["rows"]
+    stems = [("ראש", "תוך", "סוף")] * 4 + [("קמ", "מציע", "בתר")]
+    added, cut = [], []
+    for k, (row, stem) in enumerate(zip(rows, stems)):
+        if k == 0:
+            assert all(w == "ה" + s for w, s in zip(row, stem))
+            added.append("ה")
+            cut.append([("ה", s) for s in stem])
+        else:
+            ends = {w[-1] for w in row}
+            fin = str.maketrans("ךםןףץ", "כמנפצ")
+            assert len(ends) == 1 and all(w[:-1].translate(fin) == s.translate(fin) for w, s in zip(row, stem))
+            added.append(ends.pop())
+            cut.append([(w[:-1], w[-1]) for w in row])
+    assert "".join(sorted(added[1:4])) == "".join(sorted("יהו")) and added[0] == "ה" and added[4] == "א"
+    names = ["הראשון", "השני", "השלישי", "הרביעי", "החמישי"]
+    W, rh, y0, cw = 560, 50, 92, 118
+    xs = [W - 190 - c * cw for c in range(3)]          # columns right to left: ראש, תוך, סוף
+    b = [text(W / 2, 26, "שמות שלשת החלקים בחמשת השמות (פסקה 194), כפי שגרוס מדפיס אותם (עמ' פה)", 15,
+              weight="bold")]
+    for x, h in zip(xs, ("ראש", "תוך", "סוף")):
+        b.append(text(x, y0 - 30, h, 12.5, fill=MID))
+    b.append(text(W - 62, y0 - 30, "השם", 12.5, fill=MID))
+    b.append(text(70, y0 - 30, "האות", 12.5, fill=MID))
+    for k, (pieces, n, a) in enumerate(zip(cut, names, added)):
+        y = y0 + k * rh
+        if k % 2 == 0:
+            b.append(rect(30, y - 30, W - 60, rh, fill="#f6f6f6", stroke="none", sw=0))
+        b.append(text(W - 62, y, n, 13, fill=MID))
+        for x, (p, q) in zip(xs, pieces):
+            bold = 0 if k == 0 else 1
+            sp = [f'<tspan font-weight="{"bold" if i == bold else "normal"}" fill="{INK if i == bold else "#555"}">'
+                  f'{html.escape(s)}</tspan>' for i, s in enumerate((p, q))]
+            b.append(f'<text x="{x:.1f}" y="{y:.1f}" font-size="24" text-anchor="middle" fill="{INK}" '
+                     f'direction="rtl">{"".join(sp)}</text>')
+        b.append(text(70, y, a + ("  לפני" if k == 0 else "  אחרי"), 15, weight="bold"))
+    return svg(W, y0 + 5 * rh - 14, b)
+
+
+FIGURES["banners"] = banners
+FIGURES["fiveways"] = fiveways
 
 
 def main(argv: list[str]) -> int:

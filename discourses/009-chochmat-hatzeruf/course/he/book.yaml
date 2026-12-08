@@ -28,9 +28,7 @@ parts:
   - label: "חלק שלישי"
     title: "חיי העולם הבא"
     intro:
-      - "השמות: שם בן ארבע ופירושיו, שם ע\"ב ושלשת פסוקיו, נ\"ד השמות מארבע הזוויות, י\"ב התיבות, החותמות והעיגולים, שם מ\"ב, עשרת השמות של ע\"ב, והזכרת השם."
+      - "הספר כולו, כסדרו, מן ההעתקה שבספרייה; אחרי כל קטע ביאור במקום שיש מה להוסיף: החשבון, הצירוף, הציור שאבד ושוחזר ממהדורת גרוס, והקשר אל החלקים הקודמים."
       - "ספרו של ר' אברהם אבולעפיה, “פירוש השם המפורש ושמו חיי העולם הבא”."
-    files: [c01-shem-echad.md, c02-ayin-bet.md, c03-nun-dalet.md, c04-yud-bet.md, c05-mem-bet.md,
-            c06-asarah.md, c07-hazkarah.md]
-  - numbered: false
-    files: [z01-luchot.md]
+    files: [c01-petichah.md, c02-emunah.md, c03-arbaah-shemot.md, c04-nun-dalet.md, c05-maarachot.md,
+            c06-nevuah.md, c07-mesirah.md, c08-hazkarah.md, c09-chotamot.md, c10-atzmiyim.md]

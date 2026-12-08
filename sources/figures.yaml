@@ -310,6 +310,33 @@ figures:
     computed: "the chain: odd → understood by houses (anagram), understood → odd by weaving its bands as three verses, the ninth from the verses straight, the tenth from the ninth by bands from the end"
     checked: "method-checks.py: the ten names of 72"
     status: checked
+  chayei-haolam-haba-banners:
+    work: chayei-haolam-haba-gross
+    at: "1.183 'וד' דגלי חמדה בצורות עגולות סובבים המחנה החמישית ... ואלה הם דגלי החמדה וזהו הציור' (the typed copy lost the figure)"
+    page: "Gross p. עו (archive.org leaf n481)"
+    kind: diagram
+    shows: "Four circles, each lettered יהו\"ה, at the corners of a rectangle joined by lines; in the middle a box lettered ל\"ב ע\"ב."
+    text: "read from the page image, 2026-12-08"
+    rows: {corners: [יהו"ה, יהו"ה, יהו"ה, יהו"ה], center: ל"ב ע"ב}
+    image: sources/abulafia/gross/figures/chayei-haolam-haba-banners.png
+    status: transcribed
+  chayei-haolam-haba-five-ways:
+    work: chayei-haolam-haba-gross
+    at: "1.194 'כזה הציור', after 1.193 (the typed copy lost the figure)"
+    page: "Gross p. פה (archive.org leaf n490)"
+    kind: table
+    shows: "The names of the three parts of the body in the five ways of the Name, one row to a way, the added letter set bold: הראש התוך הסוף; ראשי תוכי סופי; ראשו תוכו סופו; ראשה תוכה סופה; קמא מציעא בתרא."
+    text: "read from the page image, 2026-12-08"
+    rows: [[הראש, התוך, הסוף], [ראשי, תוכי, סופי], [ראשו, תוכו, סופו], [ראשה, תוכה, סופה], [קמא, מציעא, בתרא]]
+    image: sources/abulafia/gross/figures/chayei-haolam-haba-five-ways.png
+    note: >-
+      1.193 explains the table: the second words of the points' names ('התיבות השניות המורות סוף תוך
+      ראש') are joined with another letter; in the first name the letter comes before the part (ה),
+      in the four others after it; the three in the holy tongue end in the letters of יה"ו, the first
+      way is sealed with ה and the last with א ('הרי ה"א'); 1.195 'והבן למה נזכרו האחרונים בלשון
+      ארמית'.
+    checked: "build-course-app.py: the five ways (the added letters, and the nine points' names of the first way in 1.187-1.195)"
+    status: checked
   mafteach-hashemot-circles:
     work: mafteach-hashemot-pdf
     at: "4.20-4.22 (read in 4.23)"

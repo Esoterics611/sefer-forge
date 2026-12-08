@@ -52,6 +52,19 @@
         text, and every word of it was read against the printed page of the edition.</p>
         <p class="work-links"><a href="#pages" data-open="koTevarchu">15 chosen pages</a> ·
         <a href="samples/ko-tevarchu/ko-tevarchu.pdf">The whole booklet (PDF)</a></p></div>
+      <div class="work" id="tzeruf"><h3>The wisdom of letter combination</h3>
+        <p lang="he" dir="rtl" class="he-title">חכמת הצירוף · סולם העליה, ספר הצירוף, חיי העולם הבא</p>
+        <p>A textbook in Hebrew, in three parts, explained, drawn and computed: R. Yehudah Albotini's
+        Sulam Ha-Aliyah, the introduction; Sefer Ha-Tzeruf, from Abulafia's school, the craft; and
+        R. Avraham Abulafia's Chayei Ha-Olam Ha-Ba, the aim, the holy Names. Every source is quoted in its
+        own words at its place, and every number and table is computed and checked. Beside it, ten stations
+        in Hebrew where each combination in Chayei Ha-Olam Ha-Ba happens before the eye, and the whole
+        recitation, letter by letter: each letter on its vowel, with the breath and the movement of the
+        head, then the five circles, each letter on its point of the body.</p>
+        <p class="work-links"><a href="#pages" data-open="tzeruf">15 chosen pages</a> ·
+        <a href="samples/chochmat-hatzeruf/chochmat-hatzeruf.pdf">The whole book (PDF, Hebrew)</a> ·
+        <a href="he/tzeruf/hazkara.html">The whole recitation</a> ·
+        <a href="he/tzeruf/">The ten stations</a></p></div>
       <div class="work" id="padah"><h3>Padah Beshalom Nafshi</h3>
         <p lang="he" dir="rtl" class="he-title">פדה בשלום נפשי · מאמר כ"ק אדמו"ר האמצעי</p>
         <p>The Mitteler Rebbe's discourse written after the redemption of 19 Kislev, explaining
@@ -93,7 +106,7 @@
         <a href="samples/shaar-hayichud/shaar-hayichud-perek-01.pdf">PDF</a> ·
         <a href="#episodes">The episodes</a></p></div>
       <div class="work"><h3>The lexicon</h3>
-        <p>70 terms of Kabbalah and Chassidus, each meaning resting on exact words at an
+        <p>100 terms of Kabbalah and Chassidus, each meaning resting on exact words at an
         address in the sources.</p>
         <p class="work-links"><a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md">The terms</a></p></div>
     </div>
@@ -105,6 +118,7 @@
     <div class="viewer" id="viewer" tabindex="0" aria-label="Page viewer">
       <div class="tabs" role="tablist">
         <button role="tab" aria-selected="true" data-doc="koTevarchu">Ko Tevarchu <span>A5 · 15 of 52 pages</span></button>
+        <button role="tab" aria-selected="false" data-doc="tzeruf">The wisdom of combination <span>A4 · 15 of 243 pages</span></button>
         <button role="tab" aria-selected="false" data-doc="biur">The morning prayer <span>A4 · 8 of 67 pages</span></button>
         <button role="tab" aria-selected="false" data-doc="pamphlet">The pamphlet <span>A5 · 8 of 24 pages</span></button>
         <button role="tab" aria-selected="false" data-doc="pack">The reading pack <span>A4 · 13 pages</span></button>
@@ -168,10 +182,11 @@
       photographs, Hebrew speech-to-text, a lexicon of the terms.</li>
     </ul>
     <div class="cta-band">
-      <h3>Dedicate a part</h3>
-      <p>Any part can be dedicated, in honor of someone or <span lang="he" dir="rtl">לעילוי נשמת</span>
-      a loved one. Tell us what speaks to you; we will send the pages that fit, a plan, and what it costs.</p>
-      <a class="btn primary" href="mailto:esoterics611@gmail.com?subject=Supporting%20Sefer%20Forge">Write to us</a>
+      <h3>Support the work</h3>
+      <p>Print booklets to give out, from $3 a booklet, or give any amount. Any part can be dedicated,
+      in honor of someone or <span lang="he" dir="rtl">לעילוי נשמת</span> a loved one.</p>
+      <a class="btn primary" href="dedicate.html">Support the work</a>
+      <a class="btn" href="mailto:esoterics611@gmail.com?subject=Supporting%20Sefer%20Forge">Write to us</a>
     </div>
   </section>
 </main>
@@ -224,6 +239,28 @@ window.SF_VIEWER = {
         ["His blessing to his reader (p. 49)", "The end of Shomer Mitzvah, to the young kohen it was written for; then, from the end of Chayei HaNefesh, his blessing woven into the three verses: “and if you keep this commandment of mine in your heart…”"],
         ["The three verses, counted (p. 51)", "After the last terms of the glossary, the three verses with the vowels and cantillation of the Masoretic text, their words and letters counted: 15 words and 60 letters, 75, “and the whole of it כה״ן”."],
         ["Back cover (p. 52)", "The text’s own words: why it was written, the reward of those who know the Name in its own count, and “the ten sefirot in your two hands”."]
+      ]
+    },
+    tzeruf: {
+      name: 'the textbook Chochmat Ha-Tzeruf', label: 'Chochmat Ha-Tzeruf',
+      dir: 'samples/chochmat-hatzeruf/', prefix: 'book',
+      pdf: 'samples/chochmat-hatzeruf/chochmat-hatzeruf.pdf',
+      pages: [
+        ['Title (p. 1)', 'The ways of letter combination and the holy Names, explained, drawn and computed, from three books: Sulam Ha-Aliyah, Sefer Ha-Tzeruf and Chayei Ha-Olam Ha-Ba.'],
+        ['Contents (p. 2)', 'Twenty-seven chapters: eleven on Sulam Ha-Aliyah, six on Sefer Ha-Tzeruf and ten on Chayei Ha-Olam Ha-Ba.'],
+        ['Opening: what is learned, and in what order (p. 4)', 'Sulam Ha-Aliyah is the introduction, Sefer Ha-Tzeruf teaches the whole craft, and Chayei Ha-Olam Ha-Ba its aim: the holy Names, what each is, and how it is said.'],
+        ['Seeing it (p. 14)', 'Chapter 2: how many houses the letters build, 1, 2, 6, 24, 120, 720, 5040, and why; every house of three and of four letters written out.'],
+        ['The vowels and the head (p. 56)', 'Chapter 9: the movement of the head with each vowel, facing east. Up, down, left to right, right to left, forward.'],
+        ['Keter in its six houses (p. 74)', 'Chapter 12, Sefer Ha-Tzeruf: three letters build six houses in the order of the wheel, from keter to merkavah; and the wheel of the intellect.'],
+        ['The three chariots (p. 108)', 'Chapter 16, the round reckoning: four pairs around the middle, in units, tens and hundreds, as the book draws them.'],
+        ['The 42, and the 72 (p. 140)', 'Chapter 20: the 42 letters from the bet of Bereshit to the bet of Bohu, seven rows of six; and the 72 begins.'],
+        ['Three verses woven (p. 142)', 'The three verses read as one Name, the first straight, the second reversed, the third straight; and the 72 names, eight to a row.'],
+        ['The ten names (p. 181)', 'Chapter 24: the second and third of the ten names of the 72, their houses in a table, as Gross prints them.'],
+        ['The vowels of the Name (p. 204)', 'Chapter 25, the recitation: the vowel of each letter of the Name and its head movement, from Gross\'s table, since the typed copy lost the vowels.'],
+        ['The Name in the body (p. 218)', 'Chapter 26: the nine points of the body and the nine letters of a house, and two points where Gross corrects the typed copy.'],
+        ['The five names (p. 219)', 'The figure of paragraph 194, lost in the typed copy, as Gross prints it: the names of the three parts of the body in the five names.'],
+        ['The six seals (p. 222)', 'The combinations of יה״ו on the six ends, straight and reversed.'],
+        ['Twelve circles (p. 225)', 'The twelve circles of יהו״ה as Gross prints them, each circle on one line.']
       ]
     },
     biur: {

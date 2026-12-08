@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>צירופי חיי העולם הבא</title>
+<meta name="claude:search" content="Interactive Hebrew demonstrations of the letter combinations in the book Chayei Ha-Olam Ha-Ba: the 72-letter Name woven from three verses, its grid and houses, the 54 names from the four corners, the ten names, the vowels and head movements of the recitation, the nine points of the body, the six seals, the twelve circles, and the book's gematria reckonings. Each station animates one technique beside the book's own words, black ink on white with red rubrics, like a scribe's worksheet; a linked page animates the whole recitation letter by letter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>צירופי חיי העולם הבא</h1>
+    <p class="sub">השמות של ספר חיי העולם הבא, כל צירוף לפני העין, ולצידו לשון הספר ומספר הפסקה.</p>
+    <a class="hzlink" href="hazkara.html">ההזכרה כולה, אות אחר אות</a>
+  </div>
+  <nav class="tabs scroll" id="tabs" aria-label="תחנות"></nav>
+</header>
+
+<main id="main">
+
+<section class="station" id="s-twelve" data-title="י״ב צירופים">
+  <div class="fig" id="f-twelve"></div>
+  <div class="panel">
+    <h2>שם בן י״ב: כל הסדרים של ארבע אותיות</h2>
+    <div class="quotes" data-q="twelve"></div>
+    <p>ביהו״ה ארבע אותיות, וה׳ כפולה. בארבע אותיות שונות יש 24 סדרים; כאן כל סדר נספר פעמיים, פעם כשה׳ הראשונה קודמת ופעם כשהשנייה קודמת, ושתיהן אות אחת. לכן <b dir="ltr">4! / 2! = 12</b>. הטבעת החיצונה היא 24 הסדרים, ה׳ הראשונה באדום וה׳ השנייה בכחול; הפנימית היא י״ב התיבות, כסדר שגרוס מדפיס (עמ׳ יא).</p>
+    <div class="ctl">
+      <div class="seg" id="twelve-name" role="group" aria-label="השם"><button data-v="yhvh" class="on">יהו״ה</button><button data-v="ehyeh">אהי״ה</button></div>
+      <button id="twelve-play" class="act">בנה מחדש</button>
+    </div>
+    <p class="read" id="twelve-read">בחר תיבה כדי לראות את שני הסדרים שהיא באה מהם.</p>
+    <div class="figs"><span><b>12 × 26 = 312</b> חד״ש</span><span><b>12 × 4 = 48</b> אותיות</span></div>
+  </div>
+</section>
+
+<section class="station" id="s-weave" data-title="האריגה">
+  <div class="fig" id="f-weave">
+    <div class="verses" id="verses"></div>
+    <div class="compose" id="compose"></div>
+    <div class="g72" id="weave-grid"></div>
+  </div>
+  <div class="panel">
+    <h2>שם ע״ב: שלשה פסוקים ארוגים</h2>
+    <div class="quotes" data-q="weave"></div>
+    <p>השם ה־k לוקח את האות ה־k של ויסע, את האות ה־k מן הסוף של ויבא, ואת האות ה־k של ויט. כך עוברים כל 216 האותיות: כל אות במקומה, רק הקריאה עוברת מלאורך לרוחב.</p>
+    <div class="ctl">
+      <button id="weave-play" class="act">נגן</button>
+      <label class="rng">השם <input type="range" id="weave-k" min="1" max="72" value="3"><output id="weave-ko">3</output></label>
+    </div>
+    <div class="ctl">
+      <div class="seg" id="weave-dir" role="group" aria-label="כיוון"><button data-v="weave" class="on">אריגה</button><button data-v="unweave">פרימה</button></div>
+    </div>
+    <p class="read" id="weave-read"></p>
+  </div>
+</section>
+
+<section class="station" id="s-f54" data-title="נ״ד מן הזוויות">
+  <div class="fig" id="f-f54"><div class="lg" id="lg54"></div><svg class="over" id="over54" aria-hidden="true"></svg></div>
+  <div class="panel">
+    <h2>נ״ד שמות מארבע הזוויות</h2>
+    <div class="quotes" data-q="f54"></div>
+    <p>רי״ו אותיות ע״ב בתשע שורות של 24. כל אחת מן הנ״ד לוקחת ארבע אותיות, אחת מכל אחד מארבעה שמות, ו־44 מהן לוקחות ארבע משבצות שעומדות זו כנגד זו בשתי המראות של הלוח. כל אות נלקחת פעם אחת: <b dir="ltr">54 × 4 = 216 = 72 × 3</b>.</p>
+    <div class="ctl">
+      <button id="f54-play" class="act">כל הנ״ד</button>
+      <button id="f54-clear">נקה</button>
+      <label class="chk"><input type="checkbox" id="f54-mirror" checked> המראות</label>
+    </div>
+    <p class="read" id="f54-read"></p>
+    <div class="chips" id="f54-list"></div>
+  </div>
+</section>
+
+<section class="station" id="s-grid" data-title="הלוח והבתים">
+  <div class="fig" id="f-grid"><div class="g72 big" id="grid72"></div></div>
+  <div class="panel">
+    <h2>הלוח: תשע שורות של שמונה, ועשרים וארבעה בתים</h2>
+    <div class="quotes" data-q="grid"></div>
+    <p>שלש רצועות של שלש שורות. בית הוא שלשה שמות זה תחת זה בעמודה של רצועה: תשע אותיות. 8 עמודות × 3 רצועות = 24 בתים. בחר שם, ויוצגו מקומות אותיותיו בשלשת הפסוקים, ביתו ומספרו.</p>
+    <div class="ctl"><label class="chk"><input type="checkbox" id="grid-houses" checked> סמן בתים</label></div>
+    <div class="read" id="grid-read"></div>
+  </div>
+</section>
+
+<section class="station" id="s-ten" data-title="עשרת השמות">
+  <div class="fig" id="f-ten">
+    <div class="pair">
+      <div><h3 id="ten-a-h"></h3><div class="g72 sm" id="ten-a"></div></div>
+      <div><h3 id="ten-b-h"></h3><div class="g72 sm" id="ten-b"></div></div>
+    </div>
+  </div>
+  <div class="panel">
+    <h2>עשרת השמות: כל אחד מן הקודם</h2>
+    <div class="quotes" data-q="ten"></div>
+    <p>שני צעדים לסירוגין. ה<b>מובן</b> עושה מתשע אותיות כל בית שלש מלים שאפשר לקרוא, ומעמיד אותן במקום הבית: קוראים אותו בטורים. ה<b>נמשך</b> אורג את המובן כשלשה פסוקים, כמו שע״ב נארג: קוראים אותו בשורות. התשיעי הוא שלשת הפסוקים ישרים, והעשירי התשיעי מן הסוף (גרוס, עמ׳ מב-נא).</p>
+    <div class="ctl"><div class="seg wrap" id="ten-step" role="group" aria-label="הצעד"></div></div>
+    <p class="read" id="ten-read"></p>
+  </div>
+</section>
+
+<section class="station" id="s-say" data-title="ההזכרה">
+  <div class="fig" id="f-say">
+    <div class="sayrow" id="say-row"></div>
+    <div class="saystage">
+      <svg id="say-head" viewBox="-120 -120 240 240" aria-label="תנועת הראש"></svg>
+      <div class="bigl" id="say-letter"></div>
+    </div>
+    <div class="breath"><div class="fill" id="say-bar"></div></div>
+    <p class="count" id="say-count"></p>
+  </div>
+  <div class="panel">
+    <h2>ההזכרה: אות בנשימה, נקודה ותנועת ראש</h2>
+    <div class="quotes" data-q="say"></div>
+    <p>כל אות נאמרת בנשימה אחת, בנקודה שבראש שמה, והראש נע בצורת הנקודה. המזכיר פונה למזרח; הראש מצויר מאחוריו. פסוק הוא רצועה של הלוח, כ״ד שמות, ונאמר שש שש.</p>
+    <p><a href="hazkara.html">ההזכרה כולה, מן השם הראשון ועד חמשת העיגולים</a></p>
+    <div class="ctl">
+      <div class="seg" id="say-verse" role="group" aria-label="פסוק"><button data-v="0" class="on">פסוק א</button><button data-v="1">פסוק ב</button><button data-v="2">פסוק ג</button></div>
+    </div>
+    <div class="ctl">
+      <button id="say-play" class="act">התחל</button>
+      <label class="rng">נשימה <input type="range" id="say-pace" min="1.5" max="8" step="0.5" value="4"><output id="say-paceo">4 שניות</output></label>
+    </div>
+    <table class="vow" id="say-vowels"></table>
+  </div>
+</section>
+
+<section class="station" id="s-body" data-title="הגוף">
+  <div class="fig" id="f-body"><svg id="body-svg" aria-label="תשע הנקודות"></svg></div>
+  <div class="panel">
+    <h2>תשע נקודות בגוף, תשע אותיות הבית</h2>
+    <div class="quotes" data-q="body"></div>
+    <p>ראש, גויה ובטן, בכל אחד פנים, אמצע ואחור. האותיות כסדר שהפסקאות 187 עד 195 מזכירות אותן הן הבית הראשון של השם השני, האל והז יוו. בנקודה השישית, תוך התוך, ההעתקה כותבת ו׳ והבית דורש ז׳.</p>
+    <div class="ctl"><div class="seg wrap" id="body-house" role="group" aria-label="הבית"></div></div>
+    <div class="ctl"><button id="body-play" class="act">הזכר</button></div>
+    <p class="read" id="body-read"></p>
+  </div>
+</section>
+
+<section class="station" id="s-seals" data-title="החותמות">
+  <div class="fig" id="f-seals"><svg id="seal-svg" aria-label="ששת החותמות"></svg></div>
+  <div class="panel">
+    <h2>ששה חותמות יה״ו לששה קצוות</h2>
+    <div class="quotes" data-q="seals"></div>
+    <p>בכל ציר שני הקצוות פותחים באותה אות ומחליפים את השתיים האחרות: י׳ מעלה ומטה, ה׳ פנים ואחור, ו׳ ימין ושמאל. הצורה ההפוכה מעבירה כל חותם אל הקצה שכנגדו. עם ה׳ אחרי כל חותם הם ששת צירופי יהו״ה שמסתיימים בה׳.</p>
+    <div class="ctl"><div class="seg wrap" id="seal-mode" role="group" aria-label="הצורה"><button data-v="straight" class="on">ישרה</button><button data-v="inverted">הפוכה</button><button data-v="full">עם ה׳</button><button data-v="gra">ספר יצירה (הגר״א)</button><button data-v="typed">ישרה בהעתקה</button></div></div>
+    <p class="read" id="seal-read"></p>
+    <div class="figs"><span><b>6 × 21 = 126</b> עבדים</span><span><b>2 × 126 = 252</b> רבים</span></div>
+  </div>
+</section>
+
+<section class="station" id="s-circles" data-title="י״ב עיגולים">
+  <div class="fig" id="f-circles"><svg id="circ-svg" aria-label="עיגול"></svg></div>
+  <div class="panel">
+    <h2>י״ב עיגולים: השם מסובב</h2>
+    <div class="quotes" data-q="circles"></div>
+    <p>כל עיגול הוא י״ב התיבות, וכל עיגול מתחיל תיבה אחת הלאה. כל תיבה עומדת פעם אחת בכל עיגול ופעם אחת בכל מקום: ריבוע של י״ב על י״ב.</p>
+    <div class="ctl">
+      <div class="seg" id="circ-name" role="group" aria-label="השם"><button data-v="yhvh" class="on">יהו״ה</button><button data-v="ehyeh">אהי״ה</button></div>
+      <button id="circ-next" class="act">העיגול הבא</button>
+    </div>
+    <p class="read" id="circ-read"></p>
+    <div class="scroll"><table class="latin" id="circ-table"></table></div>
+  </div>
+</section>
+
+<section class="station" id="s-reckon" data-title="החשבונות">
+  <div class="fig tall" id="f-reckon"><div class="calc">
+    <label for="calc-in">מלה או צירוף</label>
+    <input id="calc-in" type="text" value="מקום" autocomplete="off" spellcheck="false">
+    <div class="sys" id="calc-out"></div>
+    <div class="match" id="calc-match"></div>
+  </div><div class="rlist" id="reck-list"></div></div>
+  <div class="panel">
+    <h2>החשבונות והצירופים של הספר</h2>
+    <p>כל חשבון כאן נמצא בפסקה שלו, וכל צדדיו נבדקו בחשבון. כל צד הוא פס: כל אות קטע באורך ערכה, ולכן צדדים שווים במספר שווים באורך. בצירוף אותן אותיות עוברות ממקום למקום.</p>
+    <div class="anas" id="ana-list"></div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <p>הנתונים נבדקים מול המקורות: ההעתקה המודפסת של חיי העולם הבא, מהדורת עמנון גרוס (השמות שההעתקה השמיטה), ספר יצירה ומפתח השמות. מספרי הפסקאות הם של ההעתקה.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
