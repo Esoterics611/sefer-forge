@@ -684,11 +684,77 @@ def limbs() -> str:
         b.append(text(x + 40, y - 24, str(k), 13, weight="bold", rtl=False))
     yb = y0 + 3 * rh + 30
     b.append(text(W / 2, yb, "המספר הקטן הוא סדר ההזכרה; האותיות בסדר הזה הן הבית הראשון של השם השני: האל והז יוו", 13))
-    b.append(text(W / 2, yb + 22, "בנקודה השישית, תוך התוך, ההעתקה כותבת ו', ובבית ז'", 12, fill=MID))
-    return svg(W, yb + 44, b)
+    return svg(W, yb + 16, b)
 
 
 FIGURES["limbs"] = limbs
+
+
+def banners() -> str:
+    """The figure of 1.183, 'ואלה הם דגלי החמדה וזהו הציור', lost in the typed copy and printed by Gross
+    (p. עו): four round banners of יהו"ה at the corners, joined by lines, around a box ל"ב ע"ב."""
+    f = yaml.safe_load((ROOT / "sources" / "figures.yaml").read_text(encoding="utf-8"))["figures"]
+    rows = f["chayei-haolam-haba-banners"]["rows"]
+    assert len(rows["corners"]) == 4
+    W, H, x0, x1, y0, y1, r = 520, 330, 95, 425, 98, 274, 44
+    b = [text(W / 2, 26, "דגלי החמדה (פסקה 183), כפי שגרוס מדפיס אותם (עמ' עו)", 15, weight="bold")]
+    b += [line(x0 + r, y0, x1 - r, y0), line(x0 + r, y1, x1 - r, y1), line(x0, y0 + r, x0, y1 - r),
+          line(x1, y0 + r, x1, y1 - r)]
+    for (x, y), w in zip([(x1, y0), (x0, y0), (x1, y1), (x0, y1)], rows["corners"]):
+        b.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="white" stroke="{INK}" stroke-width="1.2"/>')
+        b.append(text(x, y + 8, w, 22, weight="bold"))
+    b.append(rect(W / 2 - 58, (y0 + y1) / 2 - 34, 116, 68, fill=PALE, sw=1.2))
+    b.append(text(W / 2, (y0 + y1) / 2 + 8, rows["center"], 22, weight="bold"))
+    return svg(W, H, b)
+
+
+def fiveways() -> str:
+    """The figure of 1.194, 'כזה הציור', lost in the typed copy and printed by Gross (p. פה): the names of
+    the three parts of the body in the five names of 1.183, one row to a name, the letter joined to the
+    part set bold (1.193: in the first name before it, in the four others after it; the three in the holy
+    tongue sealed with יה"ו, the first with ה and the last with א)."""
+    f = yaml.safe_load((ROOT / "sources" / "figures.yaml").read_text(encoding="utf-8"))["figures"]
+    rows = f["chayei-haolam-haba-five-ways"]["rows"]
+    stems = [("ראש", "תוך", "סוף")] * 4 + [("קמ", "מציע", "בתר")]
+    added, cut = [], []
+    for k, (row, stem) in enumerate(zip(rows, stems)):
+        if k == 0:
+            assert all(w == "ה" + s for w, s in zip(row, stem))
+            added.append("ה")
+            cut.append([("ה", s) for s in stem])
+        else:
+            ends = {w[-1] for w in row}
+            fin = str.maketrans("ךםןףץ", "כמנפצ")
+            assert len(ends) == 1 and all(w[:-1].translate(fin) == s.translate(fin) for w, s in zip(row, stem))
+            added.append(ends.pop())
+            cut.append([(w[:-1], w[-1]) for w in row])
+    assert "".join(sorted(added[1:4])) == "".join(sorted("יהו")) and added[0] == "ה" and added[4] == "א"
+    names = ["הראשון", "השני", "השלישי", "הרביעי", "החמישי"]
+    W, rh, y0, cw = 560, 50, 92, 118
+    xs = [W - 190 - c * cw for c in range(3)]          # columns right to left: ראש, תוך, סוף
+    b = [text(W / 2, 26, "שמות שלשת החלקים בחמשת השמות (פסקה 194), כפי שגרוס מדפיס אותם (עמ' פה)", 15,
+              weight="bold")]
+    for x, h in zip(xs, ("ראש", "תוך", "סוף")):
+        b.append(text(x, y0 - 30, h, 12.5, fill=MID))
+    b.append(text(W - 62, y0 - 30, "השם", 12.5, fill=MID))
+    b.append(text(70, y0 - 30, "האות", 12.5, fill=MID))
+    for k, (pieces, n, a) in enumerate(zip(cut, names, added)):
+        y = y0 + k * rh
+        if k % 2 == 0:
+            b.append(rect(30, y - 30, W - 60, rh, fill="#f6f6f6", stroke="none", sw=0))
+        b.append(text(W - 62, y, n, 13, fill=MID))
+        for x, (p, q) in zip(xs, pieces):
+            bold = 0 if k == 0 else 1
+            sp = [f'<tspan font-weight="{"bold" if i == bold else "normal"}" fill="{INK if i == bold else "#555"}">'
+                  f'{html.escape(s)}</tspan>' for i, s in enumerate((p, q))]
+            b.append(f'<text x="{x:.1f}" y="{y:.1f}" font-size="24" text-anchor="middle" fill="{INK}" '
+                     f'direction="rtl">{"".join(sp)}</text>')
+        b.append(text(70, y, a + ("  לפני" if k == 0 else "  אחרי"), 15, weight="bold"))
+    return svg(W, y0 + 5 * rh - 14, b)
+
+
+FIGURES["banners"] = banners
+FIGURES["fiveways"] = fiveways
 
 
 def main(argv: list[str]) -> int:

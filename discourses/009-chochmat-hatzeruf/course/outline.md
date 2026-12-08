@@ -37,9 +37,11 @@ else is context and more dimensions beyond the core, which is Abulafia."
    verses on the vowels, breath and head, then the five circles on the nine points of the body,
    1080 letters), checked in Chromium (playback, jumps and resume after reload). It is on the site at
    https://esoterics611.github.io/he/tzeruf/, made by `python scripts/build-course-app.py --site`.
-   **Open:** the Hebrew book's chapter `he/c09-chotamot.md` says the figures of 1.183 and 1.194 were
-   lost. Gross prints both: the four circles of יהו"ה around ל"ב ע"ב (p. עו) and the five ways' names
-   of the parts (p. פה). The chapter is to be corrected, and the book rebuilt and proofed.
+   Done (2026-12-08): the Hebrew book's chapter `he/c09-chotamot.md` corrected. It had called the
+   figures of 1.183 and 1.194 lost and read 1.194 as the body; Gross prints both, the four circles of
+   יהו"ה around ל"ב ע"ב (p. עו) and the five names of the parts (p. פה), now drawn
+   (`name-figures.py banners fiveways`) and 1.193 explained by the second; Gross's readings at 1.188
+   (p. פב) and 1.192 (p. פד) given. Rebuilt (243 pages), student read, proofed.
 1. **Understand Abulafia** (`understanding.md`, kept as it grows): read חיי העולם הבא and ספר
    הצירוף whole, then his other works (`sources/abulafia/README.md`), with the map in
    `notes/abulafia-works.md`. Compute every table and figure they give (the 54 names "from four

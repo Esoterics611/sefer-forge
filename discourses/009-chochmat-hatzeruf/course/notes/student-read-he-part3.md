@@ -17,3 +17,16 @@ recomputed (the ten names and the twelve circles from `scripts/method-checks.py`
 
 Not changed: the writer's "בדקתי" in ch. 20 (the check of the 42 against the verse), as in parts 1-2,
 where the course reports what was computed in the first person.
+
+## The correction of ch. 26 (c09), 2026-12-08
+
+Gross prints the two figures the typed copy lost: p. עו (1.183, the banners) and p. פה (1.194, the
+five names of the parts), and reads 1.188 "ראש הסוף" (p. פב) and the sixth point ז (p. פד), all read
+on the page images. The chapter now brings both figures (drawn by `scripts/name-figures.py` from
+`sources/figures.yaml`) and explains 1.193 by the second. Read again as a student:
+
+| Where | What stopped the reader | Fixed |
+|---|---|---|
+| 1.194, "שורה לכל אחד מחמשת השמות" | which five names: the reader met them six pages back | "של פסקה 183, שמות חמשת העיגולים" |
+| 1.193, "המורות סתר" | סתר reads as a word ("hidden") | opened as סוף, תוך, ראש, as Gross writes it |
+| The banners, the body and the five-ways figures | each said again under the figure what the paragraph beside it says | the figures' bottom lines dropped; the prose says it once |

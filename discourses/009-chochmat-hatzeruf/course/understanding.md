@@ -116,11 +116,12 @@ text and, where it can be, computed and checked; **not yet** is said plainly.
     סופה; קמא מציעא בתרא. It is the key to 1.193: in the first way the added letter (ה) comes before,
     in the other four after. The three in the holy tongue end in י, ו, ה, which is יה"ו, and the last
     is Aramaic, sealed with א; 1.195 asks "והבן למה נזכרו האחרונים בלשון ארמית". Both are registered
-    in `sources/figures.yaml` (`chayei-haolam-haba-banners`, `-five-ways`). So the Hebrew book's
-    chapter c09 is wrong to call both lost and to read the 1.194 figure as the body; it is to be
-    corrected.
-  - **Gross 1.188 reads "ושוב עוד להזכיר ראש הסוף"** (line L18279); the typed copy has "ראש תוך
-    הסוף". The order of the nine points is what the paragraphs name: 1 תוך הראש, 2 תוך הסוף, 3 ראש
+    in `sources/figures.yaml` (`chayei-haolam-haba-banners`, `-five-ways`). The Hebrew book's
+    chapter c09 had called both lost and read the 1.194 figure as the body; corrected the same day.
+  - **Gross 1.188 reads "ושוב עוד להזכיר ראש הסוף"** (line L18279, p. פב); the typed copy has "ראש
+    תוך הסוף". At 1.192 Gross prints the sixth point's letter ז (p. פד; the OCR has "+"), where the
+    typed copy has ו; the house האל והז יוו needs ז. Gross sets each point's letter large and bold,
+    with a vowel. The order of the nine points is what the paragraphs name: 1 תוך הראש, 2 תוך הסוף, 3 ראש
     הסוף, 4 סוף הסוף, 5 ראש התוך, 6 תוך התוך, 7 סוף התוך, 8 ראש הראש, 9 סוף הראש.
   - **Each of the five circles has exactly the 72's letters**: the five understood names (2, 4, 6,
     8, 10 of the ten) each open with the house 1.183 names, are 72 words of three letters, and have
