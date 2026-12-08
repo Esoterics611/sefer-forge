@@ -374,6 +374,20 @@ figures:
       בדגהא); the 720 are every one in the wheel's place.
     checked: "method-checks.py: ספר הצירוף: the building of words"
     status: checked
+  sefer-hatzeruf-chariot:
+    work: sefer-hatzeruf-pdf
+    at: "7.22-7.27 (the decoded text gives the figure as table cells beside the lines of text)"
+    page: "Gross ed. 2003, printed p. קטז (tziruf.pdf p. 118)"
+    kind: wheel
+    shows: "The chariot of the units in a frame: א at the top, ב ג ד down the left, ט at the bottom, ו ז ח down the right, ה in a circle in the middle; each pair (א\"ט ב\"ח ג\"ז ד\"ו) across from one another."
+    text: "read on the page rendered at 110 dpi on 2026-12-08; the decoded cells run right to left (\"ו | ב\": ו on the right)"
+    computed: "name-figures.py chariots(): the three chariots, the tens and hundreds set as the book sets the units"
+    note: >-
+      The one circle of letters in order that the sources in the library print with a readable
+      direction: from the top to the left, counterclockwise on the page. Every circle of the course
+      follows it (name-figures.py ring(), the app). The course's figure had the chariots mirrored
+      (ב ג ד down the right) until it was set against this page on 2026-12-08.
+    status: read
   sefer-hatzeruf-partial:
     work: sefer-hatzeruf-pdf
     at: "4.10, 4.12"

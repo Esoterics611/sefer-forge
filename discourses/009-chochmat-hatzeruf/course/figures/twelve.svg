@@ -28,5 +28,6 @@
 <text x="230.0" y="228.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">12 × 26 = 312 = חדש</text>
 <text x="230.0" y="252.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">48 אותיות = כוכב = יובל = חיל</text>
 <text x="230.0" y="272.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">(פסקאות 210, 213)</text>
+<defs><marker id="turn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#666"/></marker></defs><path d="M216.0,116.8 A122.0,122.0 0 0 0 181.5,126.0" fill="none" stroke="#666" stroke-width="1.3" marker-end="url(#turn)"/>
 <text x="230.0" y="452.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">בסדר הלוח בגרוס, עמודה אחר עמודה; אפור: ששת החותמות עם ה&#x27; (פסקאות 198-209)</text>
 </svg>

@@ -160,6 +160,12 @@ manuscript ends in the tenth part of the reckoning: "עד כאן מכתב היד
     the pairs of ten filled to every round number; every way of ten (45); every stretch's number,
     orders and built number; the three chariots, four pairs round a mover that is half their sum
     (הנ"ך), held in "ושמר נפש"ך מא"ד".
+  - *Which way the circle runs* (read 2026-12-08, Ronnie asked): the order is what matters, not
+    the side; the book turns the wheel both ways, "מתחיל בתיו ומשלים באלף וזהו סוד חוזר הגלגל פנים
+    ואחור" (2.27, again 7.21). On the page, the one circle of letters it draws (the chariot of the
+    units, Gross p. קטז) runs from the top to the left: א above, ב ג ד down the left, ט below, ו ז ח
+    down the right. That is right to left as Hebrew is written, counterclockwise as a clock is read;
+    every circle of the course is drawn so, and the book says so in its opening.
   - *The reckonings of a word* (8-16): plain, of the orders (× n!), of the letters' names, of the
     numbers' names, added (letters and words), preceding (prefix sums), squared, the small kind, letter
     by letter. Before all, the return: "שאם תגיע בחשבונו עד אלף שתסבבם חלילה ותחזירם לאחד" (8.2),

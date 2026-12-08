@@ -9,6 +9,7 @@
 <text x="650.0" y="238.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ג</text>
 <circle cx="712.0" cy="170.0" r="15" fill="white" stroke="#111" stroke-width="0.8"/>
 <text x="712.0" y="176.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ד</text>
+<defs><marker id="turn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#666"/></marker></defs><path d="M639.2,139.9 A32.0,32.0 0 0 0 619.9,159.2" fill="none" stroke="#666" stroke-width="1.3" marker-end="url(#turn)"/>
 <text x="650.0" y="272.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">אחרי האות שנקבעה,</text>
 <text x="650.0" y="290.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">הנשארות לפי סדר העיגול</text>
 <text x="560.0" y="100.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">א&#x27;</text>

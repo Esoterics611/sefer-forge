@@ -184,15 +184,14 @@ def twelve() -> str:
     W, H, cx, cy, R = 460, 460, 230, 238, 168
     b = [text(W / 2, 26, "שם בן י\"ב תיבות: כל סדרי יהו\"ה", 15, weight="bold"),
          f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="{MARK}" stroke-width="1"/>']
-    for i, w in enumerate(order):
-        a = -math.pi / 2 - 2 * math.pi * i / 12          # clockwise from the top, right to left
-        x, y = cx + R * math.cos(a), cy + R * math.sin(a)
+    for (x, y), w in zip(ring(cx, cy, R, order), order):
         b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="27" fill="{PALE if w.endswith("ה") else "white"}" '
                  f'stroke="{INK}" stroke-width="0.8"/>')
         b.append(text(x, y + 6, w, 16, weight="bold"))
     b.append(text(cx, cy - 10, f"12 × {gematria('יהוה')} = {12 * gematria('יהוה')} = חדש", 15, weight="bold"))
     b.append(text(cx, cy + 14, "48 אותיות = כוכב = יובל = חיל", 13))
     b.append(text(cx, cy + 34, "(פסקאות 210, 213)", 11, fill=MID))
+    b.append(turning(cx, cy, R - 46, 12))
     b.append(text(W / 2, H - 8, "בסדר הלוח בגרוס, עמודה אחר עמודה; אפור: ששת החותמות עם ה' (פסקאות 198-209)", 11, fill=MID))
     return svg(W, H, b)
 
@@ -200,12 +199,32 @@ def twelve() -> str:
 # --- ספר הצירוף --------------------------------------------------------------------------------------
 
 def ring(cx, cy, R, letters, size=15, start=0.0):
-    """Letters round a circle, the first at the top, going right to left; returns their points."""
+    """Letters round a circle, the first at the top and the next to its left; returns their points.
+
+    The one direction of every circle in the course (Ronnie asked why, 2026-12-08): the letters run
+    from the top to the left, which on the page is counterclockwise. So the top of the circle reads
+    right to left like a line of Hebrew, and so ספר הצירוף draws its own circle (Gross p. קטז, 7.22-7.27:
+    א at the top, ב ג ד down the left, the pairs א"ט ב"ח ג"ז ד"ו across it). Read the other way, the
+    circle gives the order backwards: the book turns it both ways, “וזהו סוד חוזר הגלגל פנים ואחור”
+    (2.27). The app draws its circles the same way (app.js, hazkara.js); the opening of the Hebrew
+    book says it (he/00-petach.md), and turning() marks it on a figure."""
     pts = []
     for i, _ in enumerate(letters):
         a = -math.pi / 2 - 2 * math.pi * (i + start) / len(letters)
         pts.append((cx + R * math.cos(a), cy + R * math.sin(a)))
     return pts
+
+
+def turning(cx, cy, r, n) -> str:
+    """The direction of a circle of n places, as ring() sets them: a short curved arrow at radius r,
+    from just past the first place toward the second (from the top to the left)."""
+    span = 2 * math.pi / n
+    a0, a1 = -math.pi / 2 - span * 0.22, -math.pi / 2 - span * 0.78
+    x0, y0, x1, y1 = cx + r * math.cos(a0), cy + r * math.sin(a0), cx + r * math.cos(a1), cy + r * math.sin(a1)
+    return ('<defs><marker id="turn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" '
+            f'orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="{MID}"/></marker></defs>'
+            f'<path d="M{x0:.1f},{y0:.1f} A{r:.1f},{r:.1f} 0 0 0 {x1:.1f},{y1:.1f}" fill="none" '
+            f'stroke="{MID}" stroke-width="1.3" marker-end="url(#turn)"/>')
 
 
 def gates22() -> str:
@@ -353,6 +372,7 @@ def keter() -> str:
     for (x, y), ch in zip(ring(cx, cy, R, "כתר"), "כתר"):
         b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="17" fill="white" stroke="{INK}" stroke-width="0.9"/>')
         b.append(text(x, y + 7, ch, 18, weight="bold"))
+    b.append(turning(cx, cy, R - 32, 3))
     b.append(text(cx, cy + R + 42, "העיגול של התיבה", 13, weight="bold"))
     b.append(text(cx, cy + R + 60, "אחרי האות שבראש, השאר כסדר העיגול", 11, fill=MID))
     b.append(text(W / 2 + 60, H - 16, "הבית האחרון הוא הראשון הפוך: כתר ורתך; וכן כרת ותרך, תכר ורכת", 13, fill=MID))
@@ -370,6 +390,7 @@ def wheel() -> str:
     for (x, y), ch in zip(pts, "אבגד"):
         b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="15" fill="white" stroke="{INK}" stroke-width="0.8"/>')
         b.append(text(x, y + 6, ch, 17, weight="bold"))
+    b.append(turning(cx, cy, R - 30, 4))
     b.append(text(cx, cy + R + 40, "אחרי האות שנקבעה,", 12))
     b.append(text(cx, cy + R + 58, "הנשארות לפי סדר העיגול", 12))
     x0, y0, cw, ch_ = 520, 70, 72, 44
@@ -402,6 +423,7 @@ def circlecut() -> str:
     for i, ((x, y), c) in enumerate(zip(pts, w)):
         b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="16" fill="{PALE if i in win else "white"}" stroke="{INK}" stroke-width="0.8"/>')
         b.append(text(x, y + 6, c, 17, weight="bold"))
+    b.append(turning(cx, cy, R - 34, 6))
     b.append(text(cx, cy + R + 44, "גדהו: ארבע רצופות על העיגול", 12))
     rows = []
     for n in (2, 3, 4, 5, 6):
@@ -428,9 +450,10 @@ def chariots() -> str:
     for k, (ring_letters, mover, cap1, cap2) in enumerate(sets):
         cx, cy, R = 650 - k * 255, 175, 90
         # opposite pairs: position i and i+4 sum to the round number
-        # as the book draws them (7.22-7.27): the first at the top, the second to fourth down the right
-        order = [ring_letters[0], ring_letters[4], ring_letters[5], ring_letters[6],
-                 ring_letters[7], ring_letters[3], ring_letters[2], ring_letters[1]]
+        # as the book draws them (7.22-7.27, Gross p. קטז, read on the page 2026-12-08): the first at the
+        # top, the second to fourth down the left, the last at the bottom and the rest up the right
+        order = [ring_letters[0], ring_letters[1], ring_letters[2], ring_letters[3],
+                 ring_letters[7], ring_letters[6], ring_letters[5], ring_letters[4]]
         pts = ring(cx, cy, R, order)
         b.append(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="{MARK}" stroke-width="1"/>')
         for i in range(4):
