@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" font-family="Frank Ruhl Libre, David Libre, serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+<text x="380.0" y="30.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">תנועת הראש עם הנקודה: המזכיר פונה למזרח (מבט מאחוריו)</text>
+<circle cx="380" cy="250" r="62" fill="#e8e8e8" stroke="#111" stroke-width="1.4"/>
+<path d="M322,280 Q380,360 438,280" fill="none" stroke="#666" stroke-width="1"/>
+<text x="380.0" y="256.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">ראש</text>
+<line x1="380.0" y1="178.0" x2="380.0" y2="100.0" stroke="#111" stroke-width="2" marker-end="url(#arr)"/>
+<text x="380.0" y="90.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">חולם: למעלה, כנגד השמים</text>
+<text x="380.0" y="72.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">י ק</text>
+<line x1="380.0" y1="342.0" x2="380.0" y2="420.0" stroke="#111" stroke-width="2" marker-end="url(#arr)"/>
+<text x="380.0" y="442.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">חיריק: למטה, כמשתחוה</text>
+<text x="380.0" y="462.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">ש (וג)</text>
+<line x1="230.0" y1="284.0" x2="530.0" y2="284.0" stroke="#111" stroke-width="2" marker-end="url(#arr)"/>
+<text x="165.0" y="314.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">קמץ: משמאל לימין,</text>
+<text x="165.0" y="332.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ואחר כך השתחויה</text>
+<text x="165.0" y="352.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">א ד ו ז כ ל ס ע צ ת</text>
+<line x1="530.0" y1="216.0" x2="230.0" y2="216.0" stroke="#111" stroke-width="2" marker-end="url(#arr)"/>
+<text x="595.0" y="190.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">צירי: מימין לשמאל</text>
+<text x="595.0" y="208.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">ב ה ח ט מ פ ר</text>
+<text x="190.0" y="256.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">שמאל</text>
+<text x="570.0" y="256.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">ימין</text>
+<circle cx="595" cy="110" r="16" fill="none" stroke="#111" stroke-width="1.6"/>
+<circle cx="595" cy="110" r="3.5" fill="#111"/>
+<text x="595.0" y="142.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">שורק: קדימה, אל המזרח</text>
+<text x="595.0" y="160.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">נ</text>
+<text x="380.0" y="508.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">חמש נקודות, שש קצוות: מעלה ומטה (חולם, חיריק), ימין ושמאל (קמץ, צירי), פנים ואחור (שורק)</text>
+<text x="380.0" y="532.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">כל אות בנקודת שמה: יוֹד קוֹף, אָלֶף דָּלֶת …, בֵּית הֵא …, שִׁין גִּימֶל, נוּן (סולם העליה, פרק ט&#x27;; חיי העולם הבא, פסקה 170)</text>
+</svg>

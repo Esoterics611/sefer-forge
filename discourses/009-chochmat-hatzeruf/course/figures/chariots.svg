@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" width="780" height="360" font-family="Frank Ruhl Libre, David Libre, serif">
+<text x="390.0" y="28.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">שלש המרכבות: ארבעה זוגות סביב המניע</text>
+<circle cx="650" cy="175" r="90" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<line x1="650.0" y1="85.0" x2="650.0" y2="265.0" stroke="#111" stroke-width="1.1"/>
+<line x1="586.4" y1="111.4" x2="713.6" y2="238.6" stroke="#111" stroke-width="1.1"/>
+<line x1="560.0" y1="175.0" x2="740.0" y2="175.0" stroke="#111" stroke-width="1.1"/>
+<line x1="586.4" y1="238.6" x2="713.6" y2="111.4" stroke="#111" stroke-width="1.1"/>
+<circle cx="650.0" cy="85.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="650.0" y="91.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">א</text>
+<circle cx="586.4" cy="111.4" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="586.4" y="117.4" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ו</text>
+<circle cx="560.0" cy="175.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="560.0" y="181.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ז</text>
+<circle cx="586.4" cy="238.6" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="586.4" y="244.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ח</text>
+<circle cx="650.0" cy="265.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="650.0" y="271.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ט</text>
+<circle cx="713.6" cy="238.6" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="713.6" y="244.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ד</text>
+<circle cx="740.0" cy="175.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="740.0" y="181.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ג</text>
+<circle cx="713.6" cy="111.4" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="713.6" y="117.4" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ב</text>
+<circle cx="650" cy="175" r="19" fill="#e8e8e8" stroke="#111" stroke-width="1.2"/>
+<text x="650.0" y="182.0" font-size="19" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ה</text>
+<text x="650.0" y="305.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ייהיי = מ&quot;ה (45)</text>
+<text x="650.0" y="323.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">כל זוג 10 = י</text>
+<circle cx="395" cy="175" r="90" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<line x1="395.0" y1="85.0" x2="395.0" y2="265.0" stroke="#111" stroke-width="1.1"/>
+<line x1="331.4" y1="111.4" x2="458.6" y2="238.6" stroke="#111" stroke-width="1.1"/>
+<line x1="305.0" y1="175.0" x2="485.0" y2="175.0" stroke="#111" stroke-width="1.1"/>
+<line x1="331.4" y1="238.6" x2="458.6" y2="111.4" stroke="#111" stroke-width="1.1"/>
+<circle cx="395.0" cy="85.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="395.0" y="91.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">י</text>
+<circle cx="331.4" cy="111.4" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="331.4" y="117.4" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ס</text>
+<circle cx="305.0" cy="175.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="305.0" y="181.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ע</text>
+<circle cx="331.4" cy="238.6" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="331.4" y="244.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">פ</text>
+<circle cx="395.0" cy="265.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="395.0" y="271.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">צ</text>
+<circle cx="458.6" cy="238.6" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="458.6" y="244.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">מ</text>
+<circle cx="485.0" cy="175.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="485.0" y="181.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ל</text>
+<circle cx="458.6" cy="111.4" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="458.6" y="117.4" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">כ</text>
+<circle cx="395" cy="175" r="19" fill="#e8e8e8" stroke="#111" stroke-width="1.2"/>
+<text x="395.0" y="182.0" font-size="19" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">נ</text>
+<text x="395.0" y="305.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">קקנקק = ת&quot;ן (450)</text>
+<text x="395.0" y="323.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">כל זוג 100 = ק</text>
+<circle cx="140" cy="175" r="90" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<line x1="140.0" y1="85.0" x2="140.0" y2="265.0" stroke="#111" stroke-width="1.1"/>
+<line x1="76.4" y1="111.4" x2="203.6" y2="238.6" stroke="#111" stroke-width="1.1"/>
+<line x1="50.0" y1="175.0" x2="230.0" y2="175.0" stroke="#111" stroke-width="1.1"/>
+<line x1="76.4" y1="238.6" x2="203.6" y2="111.4" stroke="#111" stroke-width="1.1"/>
+<circle cx="140.0" cy="85.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="140.0" y="91.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ק</text>
+<circle cx="76.4" cy="111.4" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="76.4" y="117.4" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ם</text>
+<circle cx="50.0" cy="175.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="50.0" y="181.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ן</text>
+<circle cx="76.4" cy="238.6" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="76.4" y="244.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ף</text>
+<circle cx="140.0" cy="265.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="140.0" y="271.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ץ</text>
+<circle cx="203.6" cy="238.6" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="203.6" y="244.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ת</text>
+<circle cx="230.0" cy="175.0" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="230.0" y="181.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ש</text>
+<circle cx="203.6" cy="111.4" r="16" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="203.6" y="117.4" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ר</text>
+<circle cx="140" cy="175" r="19" fill="#e8e8e8" stroke="#111" stroke-width="1.2"/>
+<text x="140.0" y="182.0" font-size="19" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ך</text>
+<text x="140.0" y="305.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">אאךאא: ד&#x27; אלפים וך&#x27; = כ&quot;ד</text>
+<text x="140.0" y="323.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">כל זוג 1000 = א</text>
+<text x="390.0" y="354.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">המניעים הנ&quot;ך: &quot;ה&#x27; חצי י&#x27; נ&#x27; חצי ק&#x27; ך&#x27; חצי אלף&quot;; &quot;ושמר נפש&quot;ך מא&quot;ד&quot;: נפשך 450, מאד 45</text>
+</svg>

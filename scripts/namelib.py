@@ -244,3 +244,86 @@ def groups(text: str) -> list[str]:
         if g:
             out.append(g)
     return out
+
+
+# --- the 72-letter Name (חיי העולם הבא, discourse 009 course/notes/chayei-haolam-haba-names.md) ---
+# "זה השם המפורש שם ע"ב יוצא מן הפסוק ויסע ישר ומן פסוק ויבא הפוך ומן פסוק ויט ישר"
+# (chayei-haolam-haba 1.34); "ר"ת מן השמות הוא ישר מן ויסע. אמצע אמצע אותיות מהשמות הוא הפוך
+# מן ויבא סופי תיבות מהשמות הוא ישר מן ... ויט" (1.35).
+
+def weave(a: str, b: str, c: str) -> list[str]:
+    """Three verses of equal length into names: the first letters from the first verse
+    straight, the middles from the second reversed, the lasts from the third straight
+    (chayei-haolam-haba 1.34-1.35)."""
+    a, b, c = base(a), base(b), base(c)
+    assert len(a) == len(b) == len(c)
+    return [x + y + z for x, y, z in zip(a, b[::-1], c)]
+
+
+def unweave(names: list[str]) -> tuple[str, str, str]:
+    """The three verses back from the names (the inverse of weave)."""
+    names = [base(n) for n in names]
+    return ("".join(n[0] for n in names), "".join(n[1] for n in names)[::-1],
+            "".join(n[2] for n in names))
+
+
+def name_grid(names: list[str], per_row: int = 8) -> list[list[str]]:
+    """The 72 written eight to a row, nine rows, in three bands of three (1.108: "שמונה שמות
+    בשורה אחת ... ואח"כ עוד יבדיל בין השלש שורות הראשונות לשלש שורות השניות")."""
+    return [names[i:i + per_row] for i in range(0, len(names), per_row)]
+
+
+def letter_grid(names: list[str], per_row: int = 8) -> list[str]:
+    """The same rows as letters: nine rows of 24."""
+    return ["".join(base(n) for n in row) for row in name_grid(names, per_row)]
+
+
+def name_houses(names: list[str], per_row: int = 8) -> list[list[str]]:
+    """The 24 houses of nine letters: the three names one under another in a column of a
+    band (1.96 "מט' אותיות הבית"; mafteach-hashemot-pdf 4.20 prints them so)."""
+    g = name_grid(names, per_row)
+    return [[g[3 * b][c], g[3 * b + 1][c], g[3 * b + 2][c]]
+            for b in range(len(g) // 3) for c in range(per_row)]
+
+
+def corner_cells(names: list[str], word: str, sources: list[tuple[str, str]],
+                 per_row: int = 8) -> list[tuple[int, int]] | None:
+    """Where in the letter grid each letter of a name of the 54 is taken from: the text names,
+    for each letter, the name of the 72 it comes from (1.37-1.90, "מדתו יוצא מ' של מומ ...").
+    Returns the (row, column) of each letter, or None if a letter is not in its name."""
+    grid = letter_grid(names, per_row)
+    where = {}
+    for r, row in enumerate(name_grid(names, per_row)):
+        for c, n in enumerate(row):
+            where.setdefault(base(n), []).append((r, c))
+    cells = []
+    for letter, src in sources:
+        options = []
+        for r, c in where.get(base(src), []):
+            for k in range(3):
+                if grid[r][3 * c + k] == base(letter):
+                    options.append((r, 3 * c + k))
+        if not options:
+            return None
+        cells.append(options)
+    return cells  # each letter's possible cells (a name of the 72 can repeat a letter)
+
+
+def distinct_permutations(word: str) -> list[str]:
+    """Every order of a word's letters, each once (יהוה: 4!/2! = 12)."""
+    return sorted(set("".join(p) for p in itertools.permutations(base(word))))
+
+
+def interleave_thirds(names: list[str]) -> list[str]:
+    """The 72 taken a name from each third in turn: 1, 25, 49, 2, 26, 50, ... (the order the
+    fourth and fifth circles of מפתח השמות 4.22 are woven in)."""
+    n = len(names) // 3
+    return [names[r * n + c] for c in range(n) for r in range(3)]
+
+
+def verse_rule(names: list[str]) -> list[str]:
+    """The rule of 1.35 applied to a list of names: the first letters stay, the middle letters
+    are read in reverse across the whole list, the last letters stay."""
+    names = [base(x) for x in names]
+    mid = "".join(x[1] for x in names)[::-1]
+    return [x[0] + m + x[2] for x, m in zip(names, mid)]

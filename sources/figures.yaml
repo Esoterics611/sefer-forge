@@ -198,3 +198,208 @@ figures:
     kind: table
     shows: "The table of 72 in מפתח השמות (six tables, two to a page, n1002-n1004), read from the page cell by cell for 008."
     status: transcribed
+  chayei-haolam-haba-12:
+    work: chayei-haolam-haba-gross
+    at: "after 'וזהו צירופם' (typed copy chayei-haolam-haba 1.32, where the figure is lost)"
+    page: "Gross p. יא (archive.org leaf n416)"
+    kind: table
+    shows: "The name of twelve words (1.32 'שם בן י\"ב אותיות זה רצה לומר י\"ב תיבות'): the twelve orders of יהוה, three columns of four. Gross adds in small type '(שם של י\"ב הם י\"ב פעמים כ\"ו זהו בגי' יש\"ב ...)'."
+    text: "not in the text (the OCR misreads it); transcribed here from the page image, 2026-12-08"
+    rows: [[יהוה, יההו, יוהה], [הוהי, הויה, ההיו], [והיה, וההי, ויהה], [היהו, היוה, ההוי]]
+    image: sources/abulafia/gross/figures/chayei-haolam-haba-12.png
+    computed: "namelib.distinct_permutations('יהוה')"
+    checked: "method-checks.py: the twelve-word name"
+    status: checked
+  chayei-haolam-haba-42:
+    work: chayei-haolam-haba-gross
+    at: "after 'וזהו שם של מ\"ב אותיות וזהו צירופו' (typed copy 1.33, figure lost)"
+    page: "Gross p. יא (archive.org leaf n416)"
+    kind: table
+    shows: "The name of 42 letters as seven rows of six large letters, each the head of a word in small type: the first row אנא בכח גדלת ימינך תתיר צרורה."
+    text: "not in the text (the OCR misreads it); transcribed here from the page image, 2026-12-08"
+    rows: [[אנא, בכח, גדלת, ימינך, תתיר, צרורה], [קבל, רנת, עמך, שגבנו, טהרנו, נורא],
+           [נא, גבור, דורשי, יחודך, כבבת, שמרם], [ברכם, טהרם, רחמי, צדקתך, תמיד, גמלם],
+           [חסין, קדוש, ברוב, טובך, נהל, עדתך], [יחיד, גאה, לעמך, פנה, זוכרי, קדשתך],
+           [שועתנו, קבל, ושמע, צעקתנו, יודע, תעלומות]]
+    image: sources/abulafia/gross/figures/chayei-haolam-haba-42.png
+    checked: "method-checks.py: the name of 42 letters"
+    status: checked
+  chayei-haolam-haba-seals:
+    work: chayei-haolam-haba-gross
+    at: "the seals of יה\"ו (typed copy chayei-haolam-haba 1.198-1.209)"
+    page: "Gross pp. פז-פח (archive.org leaves n492-n493)"
+    kind: table
+    shows: "ספר יצירה's six seals as Abulafia quotes it, then 'צורתה הישרה', 'צורת ההפך', and the straight form again with ה added to each seal."
+    text: "Gross L18474 (OCR, two columns run together); the typed copy 1.199-1.209. Transcribed from the page images, 2026-12-08."
+    rows:
+      sefer-yetzirah: {up: יהו, down: יוה, front: הוי, back: היו, right: ויה, left: והי}
+      straight: {up: יהו, down: יוה, front: הוי, back: היו, right: ויה, left: והי}
+      inverted: {up: יוה, down: יהו, front: היו, back: הוי, right: והי, left: ויה}
+      full: {up: יהוה, down: יוהה, front: הויה, back: היוה, right: ויהה, left: והיה}
+    image: [sources/abulafia/gross/figures/chayei-haolam-haba-seals-sy.png,
+            sources/abulafia/gross/figures/chayei-haolam-haba-seals-straight.png,
+            sources/abulafia/gross/figures/chayei-haolam-haba-seals-inverted.png,
+            sources/abulafia/gross/figures/chayei-haolam-haba-seals-full.png]
+    checked: "method-checks.py: the seals of יה\"ו"
+    status: checked
+  chayei-haolam-haba-54:
+    work: chayei-haolam-haba
+    at: "1.37-1.90 (Gross pp. יב-טז, leaves n417-n421)"
+    kind: rows
+    shows: "The 54 names 'מד' זוויותיו' of the 72 (1.35), each with the four names of the 72 it takes a letter from."
+    computed: "namelib.letter_grid, name_grid"
+    checked: "method-checks.py: the 54 names from the four corners of the 72"
+    print_errors:
+      - {at: "1.88-1.89", where: "החיה and חמרי, both copies", printed: רהם, rule: רהע,
+         seen: 2026-12-08, note: "Gross p. טז (n421) prints רה\"ם in both lines; the 72 of 1.35 and of מפתח השמות have רהע at that place (row 5, the mirror of להח); the letters taken, ה and ר, are in both"}
+    status: checked
+  chayei-haolam-haba-vowels:
+    work: chayei-haolam-haba-gross
+    at: "1.170 (the typed copy lost the points: 'וזה סידרם א א א א א')"
+    page: "Gross p. ע (archive.org leaf n475)"
+    kind: rows
+    shows: "The sign of the five vowels, 'פִּתּוּחֵי חֹתָם קדש ליהוה' (Exodus 28:36), their order, and the 21 letters of the 72 in five classes, each letter printed with its vowel."
+    text: "the OCR keeps some points; read from the page image, 2026-12-08"
+    rows:
+      order: [חולם, קמץ, צירי, חיריק, קבוץ]
+      classes: {חולם: "יֹ קֹ", קמץ: "אָ דָ וָ זָ כָ לָ סָ עָ צָ תָ", צירי: "בֵ הֵ חֵ טֵ מֵ פֵ רֵ", חיריק: "שִׁ (and גִ, not in the 72)", קבוץ: "נֻ"}
+    image: sources/abulafia/gross/figures/chayei-haolam-haba-vowels.png
+    checked: "method-checks.py: the five vowels of the 72's letters"
+    status: checked
+  chayei-haolam-haba-12-circles:
+    work: chayei-haolam-haba-gross
+    at: "1.212 and 1.215 ('עיין בציור בגוף הספר': the figures lost in the typed copy)"
+    page: "Gross pp. צ-צא (יהוה, leaves n495-n496) and צד-צה (אהיה, leaves n499-n500)"
+    kind: table
+    shows: "Twelve circles of יהוה, then twelve of אהיה, each four rows of three words, lettered א-יב."
+    text: "transcribed 2026-12-08 from the OCR's word positions (djvu layout), every circle checked against the page image; a few words the OCR dropped were read on the image. The order of אהיה's circles ה-י read again on the page the same day: ה begins יאהה, ו האהי (turnings 9 and 10), ז-י the turnings 5-8"
+    crops: ["chayei-haolam-haba-12-circles-yhvh.png (n495, circles א-ו)", "chayei-haolam-haba-12-circles-ehyeh.png (n499, circles א-ו)"]
+    rows:
+      # each circle as the number of words its reading (row by row, right to left) is turned from circle א
+      yhvh: {א: 0, ב: 1, ג: 2, ד: 3, ה: 4, ו: 5, ז: 6, ח: 7, ט: 8, י: 9, יא: 10, יב: 11}
+      ehyeh_first: [אהיה, אההי, איהה, היהא, היאה, ההאי, יהאה, יההא, יאהה, האהי, האיה, ההיא]
+      ehyeh: {א: 0, ב: 1, ג: 2, ד: 3, ה: 8, ו: 9, ז: 4, ח: 5, ט: 6, י: 7, יא: 10, יב: 11}
+    computed: "the rotations of the twelve-word name (chayei-haolam-haba-12, read row by row)"
+    checked: "method-checks.py: the twelve circles of the Name of the essence"
+    status: checked
+  chayei-haolam-haba-ten-names:
+    work: chayei-haolam-haba-gross
+    at: "1.100, 1.105-1.111 (the ten ways; the typed copy lost the figures: 1.146-1.147 'וזו היא השמות העשרה: יעויין הציורים הגוף הספר')"
+    page: "Gross pp. מב-נא (leaves n447-n456), one name to a page, each 9 rows of 8 in three bands"
+    kind: table
+    shows: "The ten names of 72, each from the one before: והו, האל, היו, הוד, הול, סלה, סמא, סמר (1.105-1.106), then ווו and מהמ."
+    text: "transcribed 2026-12-08 from the OCR's word positions (djvu layout); every cell where the OCR failed, or where its reading and the next name's unwoven disagreed, read on the page image"
+    layout: "names 1, 3, 5, 7, 9 and 10 are listed as the page reads them row by row (right to left); names 2, 4, 6, 8 house by house, each house the three names one under another in a column of a band (the page's columns), as 1.109 lists the second: האל, והז, יוו, then כלל ..."
+    rows:
+      "1": [והו, ילי, סיט, עלמ, מהש, ללה, אכא, כהת, הזי, אלד, לאו, ההע, יזל, מבה, הרי, הקמ, לאו, כלי, לוו, פהל, נלכ, ייי, מלה, חהו, נתה, האא, ירת, שאה, ריי, אומ, לכב, ושר, יחו, להח, כוק, מנד, אני, חעמ, רהע, ייז, ההה, מיכ, וול, ילה, סאל, ערי, עשל, מיה, והו, דני, החש, עממ, ננא, נית, מבה, פוי, נממ, ייל, הרח, מצר, ומב, יהה, ענו, מחי, דמב, מנק, איע, חבו, ראה, יבמ, היי, מומ]
+      "2": [האל, והז, יוו, כלל, ילי, אדי, וטל, ולי, אסו, מעל, העל, הפה, להז, ילכ, שמנ, ללב, ייה, מיה, המל, אכי, ראה, הכח, המת, וקה, הנח, תהי, הוה, כחי, האה, מלא, כתר, ווק, ולי, הנא, הלש, דימ, אני, אסי, רלי, אחר, עמי, עמו, כלב, עלע, שרה, השר, ימז, יוי, ומנ, הוב, דממ, דינ, מני, קלי, אחה, עהח, ריש, עצמ, מבר, וחמ, ארנ, מנב, ואה, תבי, ניה, מיה, נוב, עיה, מיה, ממח, יומ, פיו]
+      "3": [היו, אומ, לינ, וזה, המו, זיב, ירד, ושמ, והמ, כהד, לרי, לשנ, יעמ, ללנ, יעי, אבק, דלל, יכי, ווא, טמח, לעה, ויע, למה, יעח, ארר, סחי, ואש, מיע, עלצ, לרמ, הימ, עסב, לאר, היו, פנח, האמ, למא, היר, זדנ, ישמ, ללנ, כהב, שאו, מנא, נהה, לית, ללב, בוי, יקנ, יוי, הוה, מרמ, יתי, הכה, האנ, מלו, למב, אהע, כאי, יהה, רימ, אחי, הכה, ההמ, כומ, חהח, היי, מהו, תתמ, וחפ, קני, ההו]
+      "4": [הוד, מהל, ליו, איכ, כהי, דומ, ולא, ירו, נלי, זוח, למה, שטנ, עול, העמ, הימ, זיו, לבנ, עלי, ירד, יהי, מעל, שמו, אחי, עקב, ראל, נרל, ראל, כחי, הוה, יסב, אשו, נפח, אשו, אמא, ניע, מהמ, נאצ, למה, עלה, הלל, ימר, רתי, הזד, מני, ללב, סבב, ימע, שיו, לבנ, ימק, ומכ, אחה, עיח, יהו, ואי, כהי, היה, ממי, רמה, הוה, תמי, רימ, תתי, כחא, פהח, יהו, קנא, ההכ, ינה, להמ, ומה, הוה]
+      "5": [הול, ויב, דשנ, מעי, הממ, ליק, לבו, יבמ, וסכ, אבא, ילח, כלה, כיע, הני, ימח, דדי, וזה, מהו, ויו, לתא, ארי, ירכ, רמה, ויי, נלה, ללי, יהה, זהמ, ולמ, חעי, להר, מממ, הלה, שצה, טאו, ננה, עמת, והמ, למי, הער, עיי, מנמ, האת, ימת, מאי, זוכ, ישח, ואא, לחפ, בפה, ננח, עוי, לשה, יאו, יבק, רסנ, דיא, יהה, הוה, יהכ, מיי, עחנ, לכה, שלל, מאה, ורמ, אלו, חרמ, ינה, עלה, קאו, ברה]
+      "6": [סלה, ווז, כהו, אבו, אמב, יהו, שיי, וחד, לנו, כלע, תאל, הימ, אמי, המכ, ריע, יני, קלה, כיר, מלב, יחמ, רוה, דמי, ייב, דינ, לעי, נהה, הלי, ליצ, למנ, שמה, תטה, הוא, היא, הזמ, נהמ, תינ, מעו, למא, מתי, זכח, יהו, עמו, שימ, ללה, ירח, הוא, מאמ, רעמ, אפמ, יחד, האל, בפי, הומ, הרה, חננ, והא, לוה, יחי, הומ, ערכ, שמי, נהי, הלי, אחי, עלה, ענו, בקו, קלא, יכה, נבל, לשר, סהר]
+      "7": [סמא, לעפ, הרמ, ומי, ואח, זמד, כאה, הוא, והל, אחב, ברפ, ויי, אהה, מלו, בלמ, ימה, היר, ושה, שוח, ימנ, יענ, ווו, חהה, דיא, לחל, נכו, וזה, כיי, לתח, עמי, תאה, אמו, ללמ, הוע, יער, ממכ, אנש, מימ, יתי, המנ, מהה, כני, רמה, יזל, עהי, יאא, ניח, יהי, קאע, לול, ההה, כהע, יטנ, רתו, מהב, למק, בשו, ינק, חמל, מלא, רצי, ויכ, הלה, דינ, מלב, יהל, יהל, יהש, בנר, דיס, יעה, ולר]
+      "8": [סמר, אלי, הוה, חוב, עשה, פלא, ברח, המפ, ורש, ווי, מימ, יני, האי, אחה, ענו, ומז, ומו, לדו, לאה, בהח, כמה, דמי, הוא, היא, מהל, ללה, לחמ, ונכ, נעי, כהו, הרמ, יעז, רהו, כימ, זלי, יכמ, אלי, תעה, נחש, אמי, אמי, עמי, אתי, התח, יני, מאמ, יני, הוה, ומב, קעא, שלב, לוי, ינק, הלל, החי, ההמ, הלל, מיכ, אלה, עשה, ציר, נרב, טני, כתר, ויס, ודי, היה, עמה, להב, נדר, ליל, קומ]
+      "9": [ווו, ייי, סבט, עאמ, מבש, ליה, אנא, כמת, החי, אנד, להו, המע, יצל, מרה, היי, הממ, לוו, כבי, ליו, פנל, נמכ, יחי, מנה, חהו, ניה, השא, ירת, שאה, רלי, אומ, ליב, והר, ייו, להח, כעק, מנד, אני, חומ, רהע, יחז, השה, מככ, וול, ייה, סאל, ערי, עאל, מתה, והו, דלי, היש, עלמ, נהא, נות, מלה, פאי, נקמ, ירל, הבח, מזר, והב, יאה, עלו, מזי, דהב, מכק, אלע, חהו, רלה, יימ, הלי, מהמ]
+      "10": [מהמ, ילה, ומה, ירח, ליל, העק, בכה, אדמ, עלי, ומז, ההו, אבי, להב, ריח, נזק, מרמ, אפה, אלה, ימנ, תנו, עלה, יהו, דימ, שלו, הנה, ראש, יתי, הוא, מיש, ראל, לוי, היה, לבי, חוק, רמע, דנכ, אני, רוח, העמ, יחס, הלי, אלה, ימש, זככ, והו, להא, ירע, מעת, החנ, והח, יימ, לנו, מלפ, ניכ, המו, בכל, יומ, רצי, מיה, ליה, האל, והמ, עדנ, הנא, תכמ, איח, באש, המע, לימ, סיו, יוט, ובי]
+    print_errors:
+      - {at: "6", where: "the sixth name, word 24 (house 8, the last of three; page מז, row 3, column 8)", printed: דין, rule: דיו, seen: 2026-12-08}
+    note: >-
+      The sixth name's house 8 must hold the letters of the fifth's (יבמ דדי ויי); the print gives
+      דין for דיו, ו and final ן being alike in the type. The seventh (page מח, its last name ולר)
+      and the eighth (house 24: נדר ליל קומ) were made from דיו.
+    computed: "the chain: odd → understood by houses (anagram), understood → odd by weaving its bands as three verses, the ninth from the verses straight, the tenth from the ninth by bands from the end"
+    checked: "method-checks.py: the ten names of 72"
+    status: checked
+  mafteach-hashemot-circles:
+    work: mafteach-hashemot-pdf
+    at: "4.20-4.22 (read in 4.23)"
+    page: "Gross ed. 2001, printed pp. קמא-קמג (PDF maftechota.pdf pp. 248-250), two tables of 72 to a page, six names to a row"
+    kind: table
+    shows: "Six tables of 72: the 72 by halves (אני beside והו), the 72 by houses, the second of the ten names, the tenth, the ninth taken a word from each band in turn, the third."
+    text: "decoded from the PDF's own type (sources/abulafia/pdf/mafteach-hachochmot-hashemot.decoded.txt); the two differences below read on the page rendered at 500 dpi on 2026-12-08"
+    computed: "the ten names of חיי העולם הבא (chayei-haolam-haba-ten-names) and the 72"
+    print_errors:
+      - {at: "4.20 first", where: "the first table, place 19 (row 4, first word)", printed: עדי, rule: ערי, seen: 2026-12-08}
+      - {at: "4.21 second", where: "the second table of the page (the tenth name), place 35 (row 6, fifth word)", printed: דמע, rule: רמע, seen: 2026-12-08}
+    note: >-
+      Both slips are ד for ר. The first table sets the 72's name 46 (ערי, as Gross prints it on
+      p. מב of חיי העולם הבא) beside name 10; the tenth name must have the ninth's letters, and
+      Gross's p. נא prints רמע. Place 66 of the tenth reads אחי here and איח there: the same
+      letters, both within the rule.
+    checked: "method-checks.py: the circles of מפתח השמות"
+    status: checked
+  sefer-hatzeruf-orders:
+    work: sefer-hatzeruf-pdf
+    at: "3.6, 3.9-3.11, 3.13"
+    page: "Gross ed. 2003, printed pp. עא-עח (tziruf.pdf from the Abulafia starter kit, PDF page = printed + 2)"
+    kind: table
+    shows: "The orders (בתים) of אבג (6), of אבגד with יהוה's above each row (24), of אבגדה (120, 20 rows of six), of אבגדהו (720, in a running list)."
+    text: "decoded from the PDF's own type (sources/abulafia/pdf/sefer-hatzeruf.decoded.txt); the slip below read on the page rendered at 400 dpi on 2026-12-08"
+    computed: namelib.houses (the order of the wheel)
+    print_errors:
+      - {at: "3.11", where: "page עג, row 5 (head בג), the fourth word (the third printed again)", printed: בגהאד, rule: בגהדא, seen: 2026-12-08}
+    note: >-
+      Every list runs in the order of the wheel, as שערי צדק writes the houses of אבג"ד: each
+      letter heads in turn, and the letters left follow in the order they stand after the one
+      just set, round the alphabet. So the last of every list is the first turned back (אבגדה …
+      הדגבא, אבגדהו … והדגבא), which 3.12 and 3.14 read as זכר and נקבה, פשוט and מורכב. Of the
+      120 one group (head בד, page עג row 6) sets its last two words the other way (בדגאה before
+      בדגהא); the 720 are every one in the wheel's place.
+    checked: "method-checks.py: ספר הצירוף: the building of words"
+    status: checked
+  sefer-hatzeruf-partial:
+    work: sefer-hatzeruf-pdf
+    at: "4.10, 4.12"
+    page: "Gross ed. 2003, printed pp. צד-צה (tziruf.pdf pp. 96-97)"
+    kind: rows
+    shows: "צירוף החלקי: the word אבגדהו on its circle cut down, the turnings of six letters, then of five, four, three and two (4.10, going down), and the same from two up to six (4.12, going up)."
+    text: "decoded from the PDF's own type; both figures read on the pages rendered at 400 dpi on 2026-12-08"
+    computed: "row of length n: the six stretches of n letters on the circle אבגדהו, the first beginning at the letter 6 − n (each column one turning, its first letters dropped one by one, as 4.9: אבגדהו בגדהו גדהו דהו הו ו)"
+    print_errors:
+      - {at: "4.10", where: "the figure going down, row 1 (six letters), the fifth word", printed: הואב, rule: הואבגד, seen: 2026-12-08}
+      - {at: "4.10", where: "the figure going down, row 5 (two letters): four pairs, הו and וא not printed", printed: "אב בג גד דה", rule: "הו וא אב בג גד דה", seen: 2026-12-08}
+    note: >-
+      The figure going up (4.12) prints both rows whole. Neither figure has a row of one letter:
+      'ותשאר הו' שאין לה בניין' (4.9). In 4.7, of the five examples of ו set at the head of the
+      orders of אבגדה ('ואבגדה ובגדאה וגדהאב ודהאבג והאבגד', page צג), four are the turnings of
+      אבגדה and the second is בגדאה, the second order of ב's group, not the turning בגדהא: the text
+      does not say the examples are the turnings, so this is not registered as a slip.
+    checked: "method-checks.py: ספר הצירוף: the partial, the joined and the reckoned combination"
+    status: checked
+  sefer-hatzeruf-round:
+    work: sefer-hatzeruf-pdf
+    at: "7.3-7.20"
+    page: "Gross ed. 2003, printed pp. קו-קיד (tziruf.pdf pp. 108-116)"
+    kind: table
+    shows: "חשבון העגול: the numbers 1 to 1000 by their heads (7.3-7.4); the rows of א\"ט ב\"ח summing to 10, 20 … 1000 (7.6-7.7); the ways of writing 10 (7.11-7.13), 10 + a ten or hundred (7.14-7.15) and 10 + a hundred and a ten (7.16-7.17); every two and three letters in a row with their number, their orders and the number times the orders (7.18-7.20)."
+    text: "decoded from the PDF's own type; the slips below read on the pages rendered at 400 dpi on 2026-12-08"
+    computed: "method-checks.py tz_round"
+    print_errors:
+      - {at: "7.3", where: "page קו, row 3 (110-200), the seventh", printed: רע, rule: קע, seen: 2026-12-08}
+      - {at: "7.7", where: "page קח, the row of 600, the fifth (its letters in another order, its sum the same)", printed: הקתצה, rule: התקצה, seen: 2026-12-08}
+      - {at: "7.12", where: "page קט, the row headed גז, the sixth (11, not 10)", printed: דבה, rule: גבה, seen: 2026-12-08}
+      - {at: "7.12", where: "page קט, the row headed דו, the fifth (9, not 10)", printed: גבד, rule: דבד, seen: 2026-12-08}
+      - {at: "7.18", where: "page קיב, the orders of אבג, the third", printed: גבר, rule: גבא, seen: 2026-12-08}
+    note: >-
+      The rows of the ways of 10 (7.11-7.13) run the second letter up in the row of א (אאח אבז …
+      אחא) and down in every other (בזא בוב … באז). The ג and ד of the two slips of 7.12 stand
+      exchanged between the rows headed גז and דו.
+    checked: "method-checks.py: ספר הצירוף: the round reckoning"
+    status: checked
+  sefer-hatzeruf-reckonings:
+    work: sefer-hatzeruf-pdf
+    at: "8.3, 10.3, 11.9, 13.2, 14.2"
+    page: "Gross ed. 2003, printed pp. קכה-קנג (tziruf.pdf pp. 127-155)"
+    kind: list
+    shows: "The lists of way 2: the ranks (א כנגד י\"ק אלף …, 8.3); the names of the letters and their numbers (10.3); the names of the numbers and their numbers (11.9); each letter with all before it (13.2); each letter times itself (14.2)."
+    text: "decoded from the PDF's own type; the slips below read on page קנא rendered at 400 dpi on 2026-12-08"
+    computed: "method-checks.py tz_reckonings"
+    print_errors:
+      - {at: "14.2", where: "page קנא, the first square, א' פעם א'", printed: "ב'", rule: "א'", seen: 2026-12-08}
+      - {at: "14.2", where: "page קנא, ל' פעמים ל' (900)", printed: "ת\"ק", rule: "תת\"ק", seen: 2026-12-08}
+      - {at: "14.2", where: "page קנא, נ' פעמים נ' (2500)", printed: "ב' אלפים תת\"ק", rule: "ב' אלפים ת\"ק", seen: 2026-12-08}
+    note: >-
+      The two slips at ל and נ look like ת"ק and תת"ק exchanged between them. The words that use
+      the squares (חיים 865, אהיה 151, יהוה 186, אחד 81) are all right.
+    checked: "method-checks.py: ספר הצירוף: the ten reckonings of a word"
+    status: checked

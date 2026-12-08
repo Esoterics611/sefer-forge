@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="Frank Ruhl Libre, David Libre, serif">
+<text x="480.0" y="28.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">חילוף באלפ&quot;א בית&quot;א אחרת: כל אחת קיפול של גלגל האותיות על ציר</text>
+<circle cx="800" cy="215" r="112" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<line x1="800.0" y1="103.0" x2="831.6" y2="107.5" stroke="#111" stroke-width="1.0"/>
+<line x1="768.4" y1="107.5" x2="860.6" y2="120.8" stroke="#111" stroke-width="1.0"/>
+<line x1="739.4" y1="120.8" x2="884.6" y2="141.7" stroke="#111" stroke-width="1.0"/>
+<line x1="715.4" y1="141.7" x2="901.9" y2="168.5" stroke="#111" stroke-width="1.0"/>
+<line x1="698.1" y1="168.5" x2="910.9" y2="199.1" stroke="#111" stroke-width="1.0"/>
+<line x1="689.1" y1="199.1" x2="910.9" y2="230.9" stroke="#111" stroke-width="1.0"/>
+<line x1="689.1" y1="230.9" x2="901.9" y2="261.5" stroke="#111" stroke-width="1.0"/>
+<line x1="698.1" y1="261.5" x2="884.6" y2="288.3" stroke="#111" stroke-width="1.0"/>
+<line x1="715.4" y1="288.3" x2="860.6" y2="309.2" stroke="#111" stroke-width="1.0"/>
+<line x1="739.4" y1="309.2" x2="831.6" y2="322.5" stroke="#111" stroke-width="1.0"/>
+<line x1="768.4" y1="322.5" x2="800.0" y2="327.0" stroke="#111" stroke-width="1.0"/>
+<line x1="781.2" y1="345.7" x2="818.8" y2="84.3" stroke="#666" stroke-width="0.8" stroke-dasharray="2 3"/>
+<circle cx="800.0" cy="87.0" r="10" fill="white" stroke="none"/>
+<text x="800.0" y="92.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">א</text>
+<circle cx="763.9" cy="92.2" r="10" fill="white" stroke="none"/>
+<text x="763.9" y="97.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ב</text>
+<circle cx="730.8" cy="107.3" r="10" fill="white" stroke="none"/>
+<text x="730.8" y="112.3" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ג</text>
+<circle cx="703.3" cy="131.2" r="10" fill="white" stroke="none"/>
+<text x="703.3" y="136.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ד</text>
+<circle cx="683.6" cy="161.8" r="10" fill="white" stroke="none"/>
+<text x="683.6" y="166.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ה</text>
+<circle cx="673.3" cy="196.8" r="10" fill="white" stroke="none"/>
+<text x="673.3" y="201.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ו</text>
+<circle cx="673.3" cy="233.2" r="10" fill="white" stroke="none"/>
+<text x="673.3" y="238.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ז</text>
+<circle cx="683.6" cy="268.2" r="10" fill="white" stroke="none"/>
+<text x="683.6" y="273.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ח</text>
+<circle cx="703.3" cy="298.8" r="10" fill="white" stroke="none"/>
+<text x="703.3" y="303.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ט</text>
+<circle cx="730.8" cy="322.7" r="10" fill="white" stroke="none"/>
+<text x="730.8" y="327.7" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">י</text>
+<circle cx="763.9" cy="337.8" r="10" fill="white" stroke="none"/>
+<text x="763.9" y="342.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">כ</text>
+<circle cx="800.0" cy="343.0" r="10" fill="white" stroke="none"/>
+<text x="800.0" y="348.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ל</text>
+<circle cx="836.1" cy="337.8" r="10" fill="white" stroke="none"/>
+<text x="836.1" y="342.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">מ</text>
+<circle cx="869.2" cy="322.7" r="10" fill="white" stroke="none"/>
+<text x="869.2" y="327.7" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">נ</text>
+<circle cx="896.7" cy="298.8" r="10" fill="white" stroke="none"/>
+<text x="896.7" y="303.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ס</text>
+<circle cx="916.4" cy="268.2" r="10" fill="white" stroke="none"/>
+<text x="916.4" y="273.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ע</text>
+<circle cx="926.7" cy="233.2" r="10" fill="white" stroke="none"/>
+<text x="926.7" y="238.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">פ</text>
+<circle cx="926.7" cy="196.8" r="10" fill="white" stroke="none"/>
+<text x="926.7" y="201.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">צ</text>
+<circle cx="916.4" cy="161.8" r="10" fill="white" stroke="none"/>
+<text x="916.4" y="166.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ק</text>
+<circle cx="896.7" cy="131.2" r="10" fill="white" stroke="none"/>
+<text x="896.7" y="136.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ר</text>
+<circle cx="869.2" cy="107.3" r="10" fill="white" stroke="none"/>
+<text x="869.2" y="112.3" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ש</text>
+<circle cx="836.1" cy="92.2" r="10" fill="white" stroke="none"/>
+<text x="836.1" y="97.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ת</text>
+<text x="800.0" y="371.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">את&quot;ב ש</text>
+<text x="800.0" y="391.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">הציר בין א&#x27; לת&#x27;</text>
+<text x="800.0" y="413.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">בראשית ← שגתבמא</text>
+<circle cx="480" cy="215" r="112" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<line x1="480.0" y1="103.0" x2="540.6" y2="120.8" stroke="#111" stroke-width="1.0"/>
+<line x1="448.4" y1="107.5" x2="564.6" y2="141.7" stroke="#111" stroke-width="1.0"/>
+<line x1="419.4" y1="120.8" x2="581.9" y2="168.5" stroke="#111" stroke-width="1.0"/>
+<line x1="395.4" y1="141.7" x2="590.9" y2="199.1" stroke="#111" stroke-width="1.0"/>
+<line x1="378.1" y1="168.5" x2="590.9" y2="230.9" stroke="#111" stroke-width="1.0"/>
+<line x1="369.1" y1="199.1" x2="581.9" y2="261.5" stroke="#111" stroke-width="1.0"/>
+<line x1="369.1" y1="230.9" x2="564.6" y2="288.3" stroke="#111" stroke-width="1.0"/>
+<line x1="378.1" y1="261.5" x2="540.6" y2="309.2" stroke="#111" stroke-width="1.0"/>
+<line x1="395.4" y1="288.3" x2="511.6" y2="322.5" stroke="#111" stroke-width="1.0"/>
+<line x1="419.4" y1="309.2" x2="480.0" y2="327.0" stroke="#111" stroke-width="1.0"/>
+<line x1="448.4" y1="322.5" x2="511.6" y2="107.5" stroke="#111" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="442.8" y1="341.7" x2="517.2" y2="88.3" stroke="#666" stroke-width="0.8" stroke-dasharray="2 3"/>
+<circle cx="480.0" cy="87.0" r="10" fill="white" stroke="none"/>
+<text x="480.0" y="92.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">א</text>
+<circle cx="443.9" cy="92.2" r="10" fill="white" stroke="none"/>
+<text x="443.9" y="97.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ב</text>
+<circle cx="410.8" cy="107.3" r="10" fill="white" stroke="none"/>
+<text x="410.8" y="112.3" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ג</text>
+<circle cx="383.3" cy="131.2" r="10" fill="white" stroke="none"/>
+<text x="383.3" y="136.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ד</text>
+<circle cx="363.6" cy="161.8" r="10" fill="white" stroke="none"/>
+<text x="363.6" y="166.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ה</text>
+<circle cx="353.3" cy="196.8" r="10" fill="white" stroke="none"/>
+<text x="353.3" y="201.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ו</text>
+<circle cx="353.3" cy="233.2" r="10" fill="white" stroke="none"/>
+<text x="353.3" y="238.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ז</text>
+<circle cx="363.6" cy="268.2" r="10" fill="white" stroke="none"/>
+<text x="363.6" y="273.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ח</text>
+<circle cx="383.3" cy="298.8" r="10" fill="white" stroke="none"/>
+<text x="383.3" y="303.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ט</text>
+<circle cx="410.8" cy="322.7" r="10" fill="white" stroke="none"/>
+<text x="410.8" y="327.7" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">י</text>
+<circle cx="443.9" cy="337.8" r="10" fill="#e8e8e8" stroke="none"/>
+<text x="443.9" y="342.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">כ</text>
+<circle cx="480.0" cy="343.0" r="10" fill="white" stroke="none"/>
+<text x="480.0" y="348.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ל</text>
+<circle cx="516.1" cy="337.8" r="10" fill="white" stroke="none"/>
+<text x="516.1" y="342.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">מ</text>
+<circle cx="549.2" cy="322.7" r="10" fill="white" stroke="none"/>
+<text x="549.2" y="327.7" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">נ</text>
+<circle cx="576.7" cy="298.8" r="10" fill="white" stroke="none"/>
+<text x="576.7" y="303.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ס</text>
+<circle cx="596.4" cy="268.2" r="10" fill="white" stroke="none"/>
+<text x="596.4" y="273.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ע</text>
+<circle cx="606.7" cy="233.2" r="10" fill="white" stroke="none"/>
+<text x="606.7" y="238.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">פ</text>
+<circle cx="606.7" cy="196.8" r="10" fill="white" stroke="none"/>
+<text x="606.7" y="201.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">צ</text>
+<circle cx="596.4" cy="161.8" r="10" fill="white" stroke="none"/>
+<text x="596.4" y="166.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ק</text>
+<circle cx="576.7" cy="131.2" r="10" fill="white" stroke="none"/>
+<text x="576.7" y="136.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ר</text>
+<circle cx="549.2" cy="107.3" r="10" fill="white" stroke="none"/>
+<text x="549.2" y="112.3" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ש</text>
+<circle cx="516.1" cy="92.2" r="10" fill="#e8e8e8" stroke="none"/>
+<text x="516.1" y="97.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ת</text>
+<text x="480.0" y="371.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">א&quot;ש ב&quot;ר ג&quot;ק</text>
+<text x="480.0" y="391.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">הציר דרך כ&#x27; ות&#x27;, והן זוג</text>
+<text x="480.0" y="413.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">בראשית ← רבשאלכ</text>
+<circle cx="160" cy="215" r="112" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<line x1="160.0" y1="103.0" x2="244.6" y2="141.7" stroke="#111" stroke-width="1.0"/>
+<line x1="128.4" y1="107.5" x2="261.9" y2="168.5" stroke="#111" stroke-width="1.0"/>
+<line x1="99.4" y1="120.8" x2="270.9" y2="199.1" stroke="#111" stroke-width="1.0"/>
+<line x1="75.4" y1="141.7" x2="270.9" y2="230.9" stroke="#111" stroke-width="1.0"/>
+<line x1="58.1" y1="168.5" x2="261.9" y2="261.5" stroke="#111" stroke-width="1.0"/>
+<line x1="49.1" y1="199.1" x2="244.6" y2="288.3" stroke="#111" stroke-width="1.0"/>
+<line x1="49.1" y1="230.9" x2="220.6" y2="309.2" stroke="#111" stroke-width="1.0"/>
+<line x1="58.1" y1="261.5" x2="191.6" y2="322.5" stroke="#111" stroke-width="1.0"/>
+<line x1="75.4" y1="288.3" x2="160.0" y2="327.0" stroke="#111" stroke-width="1.0"/>
+<line x1="99.4" y1="309.2" x2="128.4" y2="322.5" stroke="#111" stroke-width="1.0"/>
+<line x1="220.6" y1="120.8" x2="191.6" y2="107.5" stroke="#111" stroke-width="1.0"/>
+<line x1="105.2" y1="335.1" x2="214.8" y2="94.9" stroke="#666" stroke-width="0.8" stroke-dasharray="2 3"/>
+<circle cx="160.0" cy="87.0" r="10" fill="white" stroke="none"/>
+<text x="160.0" y="92.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">א</text>
+<circle cx="123.9" cy="92.2" r="10" fill="white" stroke="none"/>
+<text x="123.9" y="97.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ב</text>
+<circle cx="90.8" cy="107.3" r="10" fill="white" stroke="none"/>
+<text x="90.8" y="112.3" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ג</text>
+<circle cx="63.3" cy="131.2" r="10" fill="white" stroke="none"/>
+<text x="63.3" y="136.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ד</text>
+<circle cx="43.6" cy="161.8" r="10" fill="white" stroke="none"/>
+<text x="43.6" y="166.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ה</text>
+<circle cx="33.3" cy="196.8" r="10" fill="white" stroke="none"/>
+<text x="33.3" y="201.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ו</text>
+<circle cx="33.3" cy="233.2" r="10" fill="white" stroke="none"/>
+<text x="33.3" y="238.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ז</text>
+<circle cx="43.6" cy="268.2" r="10" fill="white" stroke="none"/>
+<text x="43.6" y="273.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ח</text>
+<circle cx="63.3" cy="298.8" r="10" fill="white" stroke="none"/>
+<text x="63.3" y="303.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ט</text>
+<circle cx="90.8" cy="322.7" r="10" fill="white" stroke="none"/>
+<text x="90.8" y="327.7" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">י</text>
+<circle cx="123.9" cy="337.8" r="10" fill="white" stroke="none"/>
+<text x="123.9" y="342.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">כ</text>
+<circle cx="160.0" cy="343.0" r="10" fill="white" stroke="none"/>
+<text x="160.0" y="348.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ל</text>
+<circle cx="196.1" cy="337.8" r="10" fill="white" stroke="none"/>
+<text x="196.1" y="342.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">מ</text>
+<circle cx="229.2" cy="322.7" r="10" fill="white" stroke="none"/>
+<text x="229.2" y="327.7" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">נ</text>
+<circle cx="256.7" cy="298.8" r="10" fill="white" stroke="none"/>
+<text x="256.7" y="303.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ס</text>
+<circle cx="276.4" cy="268.2" r="10" fill="white" stroke="none"/>
+<text x="276.4" y="273.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ע</text>
+<circle cx="286.7" cy="233.2" r="10" fill="white" stroke="none"/>
+<text x="286.7" y="238.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">פ</text>
+<circle cx="286.7" cy="196.8" r="10" fill="white" stroke="none"/>
+<text x="286.7" y="201.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">צ</text>
+<circle cx="276.4" cy="161.8" r="10" fill="white" stroke="none"/>
+<text x="276.4" y="166.8" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ק</text>
+<circle cx="256.7" cy="131.2" r="10" fill="white" stroke="none"/>
+<text x="256.7" y="136.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ר</text>
+<circle cx="229.2" cy="107.3" r="10" fill="white" stroke="none"/>
+<text x="229.2" y="112.3" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ש</text>
+<circle cx="196.1" cy="92.2" r="10" fill="white" stroke="none"/>
+<text x="196.1" y="97.2" font-size="14" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ת</text>
+<text x="160.0" y="371.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">א&quot;ר ב&quot;ק</text>
+<text x="160.0" y="391.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">הציר בין י&#x27; לכ&#x27; ובין ש&#x27; לת&#x27;</text>
+<text x="160.0" y="413.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">בראשית ← קארתכש</text>
+</svg>

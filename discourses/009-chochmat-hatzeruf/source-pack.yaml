@@ -1,0 +1,96 @@
+# The raw source material of the course (scripts/build-source-pack.py): whole works from sources/,
+# in the order of Ronnie's weighting (2026-12-08): "focus on Abulafia as the main sources and teach me
+# his ways of knowing the ineffable Name and the mastery of the letter techniques, with insights and
+# background from סולם העליה and other sources." So part א is Abulafia (חיי העולם הבא and ספר הצירוף
+# first, docs/name-course.md §1), part ב סולם העליה and שערי צדק, part ג the background. Volume 1:
+# the works that teach the techniques and the Names whole; what is still to come is listed in
+# course/plan.md (volume 2).
+name: 009-chochmat-hatzeruf-sources
+title: "חכמת הצירוף: המקורות"
+subtitle: "כרך א: ר' אברהם אבולעפיה, סולם העליה, והרקע"
+proof: "First proof, 2026-12-08: the texts as the library holds them, for reading and checking. Not yet corrected against the printed pages; the figures חיי העולם הבא points to are not yet in."
+about: >-
+  The works the course is taught from, printed whole: nothing added to the text and nothing left
+  out. Part א is R. Abraham Abulafia, the body of the course; part ב is סולם העליה, the handy
+  introduction, with שערי צדק of his school; part ג is the background: ספר יצירה, the mother text,
+  and the fourth part of שערי קדושה, which brings his practice. Each paragraph carries its address
+  in the library (python scripts/source-lookup.py <work> <address>); the boxed numbers are the
+  pages of the printed edition. Each work's opening note says which copy is printed and how clean
+  it is: typed (hebrew.grimoar.cz), read from Amnon Gross's own type (his later PDF editions), or
+  OCR of Gross's complete edition corrected by reading.
+
+parts:
+  - title: "חלק א: ר' אברהם אבולעפיה"
+    lead: >-
+      The body of the course. חיי העולם הבא and ספר הצירוף first, as Ronnie set them (2026-12-07);
+      then אור השכל (the letters, their numbers and the Names, part by part), ספר החשק (the
+      practice), גט השמות (the Names) and ספר המלמד (the wheels).
+    works:
+      - work: chayei-haolam-haba
+        note: >-
+          The interpretation of the 72-letter Name: its derivation from ויסע ויבא ויט, the 54 names
+          "from four corners" (1.36-1.90), the ten names, the order of the practice (1.154-1.195:
+          seclusion, the letters with their natural vowels, breath and the head's movements), the
+          seals of יה"ו (1.198-1.209) and the twelve circles. Typed copy (hebrew.grimoar.cz). Its
+          figures are only pointed to ("עיין בציור בגוף הספר", 1.147, 1.212, 1.215): they are to be
+          taken from Gross's edition. Computing the 54 names found slips of this copy in five places
+          (1.43 ארא for אכא; 1.47 והו for ייי; 1.54 אעלב and לכד for אעלכ and לכב; 1.88-1.89 רהמ for
+          רהע); Gross's copy has the letters the rule requires (knowledge/methods/CHECKS.md).
+      - work: sefer-hatzeruf-pdf
+        note: >-
+          The book of combination, in ways and parts: way 1, combination (יסודי, חלקי, שתופי,
+          מחשבי); way 2, reckoning (הכרחי, צירופי, שמיי, מספרי, מוספי, הקדמיי, מרובע, פרטי). The
+          way of exchange it announces (1.51) was lost with the manuscript ("עד כאן מכתב היד וחבל
+          על דאבדין", 16.3). The library records it as anonymous, of Abulafia's school; Gross
+          prints it with his works. Amnon Gross's edition (2003), read from the PDF's own type.
+      - work: or-hasechel
+        note: >-
+          Abulafia's systematic book of the letters: ten parts, each headed by its letters and its
+          word, from the letters and numbers to the Names (parts 8-9: ה'ו'ה' and ו'ה'י'ה'). Here he
+          reads ספר יצירה's verbs: "בספר יצירה לא מצאנו כי אם דרך אחת מבואר והוא הצירוף" (8.17).
+          Typed copy (hebrew.grimoar.cz).
+      - work: sefer-hacheshek
+        note: >-
+          The book of desire: the practice of the Names, the letters' pronunciation and the
+          preparation for it, quoted by שערי קדושה ח"ד ("ראש הראש", "תוך התוך"). Typed copy
+          (hebrew.grimoar.cz).
+      - work: get-hashemot
+        note: >-
+          The bill of the Names: the Names and their combinations. Typed copy (hebrew.grimoar.cz).
+      - work: hamelamed
+        note: >-
+          The teacher: the Name and its wheels. OCR of Gross's complete edition, corrected by
+          reading in full for discourse 008; its wheels cropped from the page images.
+  - title: "חלק ב: סולם העליה, ומבית מדרשו של אבולעפיה"
+    lead: >-
+      The handy introduction: R. Yehudah Albotini's ladder of the ways, in eleven chapters, and
+      שערי צדק of Abulafia's school, whose ten ways run in nearly the same order.
+    works:
+      - work: sulam-haaliyah
+        note: >-
+          "כמו סולם לעלות את המעלה" (1.1): combination of distinct and of repeated letters, the rules,
+          the gates of ספר יצירה, division, exchange, חקקן חצבן, skipping and leaping, the vowels,
+          seclusion and cleaving, the reckonings. It sends its reader to חיי העולם הבא for the
+          reading of the Names (11.10, 11.15). Amnon Gross's edition (2008), read from the PDF's own
+          type; its tables checked by computation (knowledge/methods/CHECKS.md).
+      - work: shaarei-tzedek
+        note: >-
+          Its second part is the ten ways (sections 5-14): צירוף, חילוק ופירוד, חילוק בעשרות, חיבור,
+          חילוף ותמורה, מבטא, משקל וגימטריא, חציבה וחקיקה, נקוד, דלוג וקפיצה. Amnon Gross's edition
+          (2008), read from the PDF's own type; its tables checked by computation.
+  - title: "חלק ג: הרקע"
+    lead: >-
+      The context: ספר יצירה, where each way begins in a word ("חקקן חצבן שקלן והמירן צרפן", 2.2), and
+      the fourth part of שערי קדושה, which brings Abulafia's practice from חיי העולם הבא and ספר
+      החשק.
+    works:
+      - work: sefer-yetzirah
+        note: >-
+          The common recension (Warsaw 1884, from Sefaria). The Gra's recension is in the library as
+          sefer-yetzirah-gra.
+      - work: shaarei-kedusha-4
+        note: >-
+          The fourth part of שערי קדושה (באופני השימוש בהשגת רוח הקדש), left out of the usual prints;
+          Amnon Gross's vocalized edition, read from the PDF's own type. The three verses and the
+          table of the 72 names with their angels (2.14-2.17) are set in display fonts the decoding
+          misread: still to be corrected against the page.

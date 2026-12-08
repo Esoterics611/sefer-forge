@@ -1,0 +1,108 @@
+/* The raw source material of a discourse (scripts/build-source-pack.py): whole works from
+   sources/, part by part, to read through. A4 at reading size (not the large type of a reading
+   pack to record over), Frank Ruhl Libre (the English notes too); each paragraph with its address, the printed edition's
+   pages in the margin. Black and one warm grey. Checked by scripts/proof-pdf.py --profile
+   source-pack (docs/print-standard.md). */
+
+@font-face {
+  font-family: "Frank Ruhl Libre";
+  src: url("../../../templates/fonts/FrankRuhlLibre-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Frank Ruhl Libre";
+  src: url("../../../templates/fonts/FrankRuhlLibre-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+@font-face {                   /* the cantillation marks, which Frank Ruhl Libre lacks */
+  font-family: "Keter YG";
+  src: url("../../../templates/fonts/KeterYG-Medium.ttf") format("truetype");
+  unicode-range: U+0591-05AF;
+}
+
+:root {
+  --ink: #111;
+  --soft: #55504a;
+  --rule: #8a8378;
+}
+
+@page {
+  size: A4;
+  margin: 17mm 19mm 18mm 19mm;
+  @bottom-center { content: counter(page, hebrew); font-family: "Frank Ruhl Libre"; font-size: 10pt; color: var(--soft); }
+}
+@page :first { @bottom-center { content: none; } }
+
+html { direction: rtl; }
+bdi { unicode-bidi: isolate; }
+body {
+  margin: 0;
+  font-family: "Frank Ruhl Libre", "Keter YG", serif;
+  font-size: 13pt;
+  line-height: 1.62;
+  color: var(--ink);
+  background: #fff;
+}
+
+/* Cover. */
+.cover { text-align: center; padding-top: 62mm; break-after: page; }
+.cover h1.ct { font-size: 34pt; line-height: 1.25; margin: 0 0 5mm; }
+.cover .sub { font-size: 17pt; color: var(--soft); margin: 0 0 12mm; }
+.cover .proof { font-size: 12pt; font-style: italic; margin: 0 auto 10mm; max-width: 150mm; }
+.cover .about { font-size: 10.5pt; line-height: 1.5; color: var(--soft); text-align: justify; max-width: 150mm; margin: 0 auto; }
+
+/* Contents: parts, works, and each work's sections with their pages. */
+.contents { break-after: page; }
+.contents .cth { font-size: 22pt; font-weight: 700; text-align: center; margin: 0 0 5mm; }
+.contents .cp { font-size: 14pt; font-weight: 700; margin: 4mm 0 1mm; border-bottom: 0.7pt solid var(--rule); break-after: avoid; }
+.contents ol { list-style: none; margin: 0; padding: 0; }
+.contents li { display: flex; align-items: baseline; gap: 2.5mm; }
+.contents li::after { content: ""; order: 2; flex: 1; border-bottom: 0.6pt dotted var(--rule); margin: 0 1.5mm; }
+.contents .pg { order: 3; margin-inline-start: auto; }
+.contents li.cw { font-size: 12.5pt; line-height: 1.7; margin-top: 1.2mm; }
+.contents li.cw .w { font-weight: 700; }
+.contents li.cw .pg { font-weight: 700; }
+.contents .cnt { font-size: 9.5pt; color: var(--soft); }
+.contents li.cs { font-size: 10pt; line-height: 1.45; padding-inline-start: 6mm; color: #222; }
+
+/* A part: its own page. */
+.part { break-before: page; break-after: page; text-align: center; padding-top: 85mm; }
+h1.pt { font-size: 30pt; line-height: 1.3; margin: 0 0 8mm; }
+.plead { font-size: 12pt; line-height: 1.5; color: var(--soft); max-width: 140mm; margin: 0 auto; text-align: center; }
+
+/* A work. */
+.work { break-before: page; }
+h2.wt { font-size: 24pt; text-align: center; margin: 0 0 0.5mm; line-height: 1.3; }
+.wkey { font-size: 9pt; text-align: center; color: var(--soft); margin: 0 0 3mm; }
+.wnote { font-size: 10.5pt; line-height: 1.45; color: var(--soft); text-align: justify; margin: 0 6mm 6mm;
+         padding: 2mm 3mm; border-top: 0.6pt solid var(--rule); border-bottom: 0.6pt solid var(--rule); }
+h3.sec { font-size: 14.5pt; font-weight: 700; margin: 6mm 0 2mm; padding-bottom: 0.8mm;
+         border-bottom: 0.8pt solid var(--rule); break-after: avoid; line-height: 1.35; }
+h3.sec .skey { white-space: nowrap; font-size: 8pt; font-weight: 400; color: var(--soft); margin-inline-start: 2mm; }
+
+/* The text. */
+p.t { text-align: justify; margin: 0 0 2.6mm; orphans: 3; widows: 2; }
+h3.sec + p.t { break-before: avoid; }
+p.t.cont { margin-top: -0.5mm; }
+.ad { font-size: 7.5pt; color: var(--soft); margin-inline-end: 1.2mm; }
+.pm { font-size: 7.5pt; color: var(--soft); border: 0.5pt solid var(--rule); border-radius: 1mm;
+      padding: 0 0.8mm; margin: 0 0.8mm; white-space: nowrap; vertical-align: 0.15em; line-height: 1; }
+.ur { font-size: 8pt; border: 0.5pt solid var(--ink); padding: 0 0.6mm; margin: 0 0.3mm; }  /* a glyph the decoding could not read */
+.keep { break-inside: avoid; break-after: avoid; }
+.end { width: 30mm; margin: 5mm auto 0; border-top: 0.8pt solid var(--rule); break-before: avoid; }
+
+/* The sources' own tables (⟦טבלה⟧, ⟦שורות⟧, ⟦ציור⟧), as build-reading-pack.py sets them. */
+table.chart { margin: 1.5mm auto 4mm; border-collapse: collapse; direction: rtl; break-inside: avoid; }
+table.chart { max-width: 100%; }
+table.chart td { padding: 0.4mm 2.2mm; text-align: center; }
+table.chart.wide td { padding: 0.4mm 1.1mm; font-size: 11pt; white-space: normal; }
+.chart.rows { margin: 1.5mm 0 4mm; break-inside: avoid; }
+.chart.rows .cr { display: flex; flex-wrap: wrap; gap: 0 3mm; justify-content: space-between; }
+.chart.rows .cr span:only-child { margin: 0 auto; }
+.chart.rows.wide .cr { justify-content: space-around; font-size: 11.5pt; }
+figure.chart { margin: 2mm auto 4mm; text-align: center; break-inside: avoid; }
+figure.chart img { max-width: 100%; max-height: 95mm; }
+svg.sym { height: 0.7em; width: auto; vertical-align: 0; }
+svg.sym.wave { height: 0.55em; }
+.rg { position: relative; }

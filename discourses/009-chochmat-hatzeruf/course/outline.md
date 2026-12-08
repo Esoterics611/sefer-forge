@@ -10,6 +10,20 @@ else is context and more dimensions beyond the core, which is Abulafia."
 **What the course is to be like** (Ronnie, 2026-12-07): heavy on diagrams, tables, explanations, illustrations and computational models, so he can see each technique and practise it; and finding the applications of this theory in mathematics, computer science and other fields ("there are plenty of applications, I'm sure"). **Two tracks** in discourse 009: `course/`, the main one (Abulafia, to mastery); `survey/`, the introductory survey of all the background built first (to print as one PDF, not the main deliverable).
 
 ## Steps
+0. Done (2026-12-08): the sources, volume 1, in one PDF (`output/reading/009-chochmat-hatzeruf-sources.pdf`);
+   the Names of חיי העולם הבא understood, computed and checked (`notes/chayei-haolam-haba-names.md`,
+   `scripts/method-checks.py`); the plan for the figures and the practice tools (`plan-tools.md`); both
+   printed as `output/course/009-names-and-plan.pdf`. Then the open items of the Names (`plan-tools.md`
+   §4, step 3).
+   Done (2026-12-08): ספר הצירוף read whole, every table computed and checked, eleven slips registered
+   (`notes/sefer-hatzeruf.md`), and its part of the course written: `chapters/tz-00-intro.md` to
+   `tz-05-reckonings.md` (each chapter: the text, what it says, the figure, the program, practice with
+   answers, beyond the book, checked and open), printed as `output/course/009-sefer-hatzeruf.pdf`.
+   **The deliverable changed (Ronnie, 2026-12-08):** "a single PDF in Hebrew, spaced and formatted, that
+   explains to me in detail, with illustrations in Hebrew, and teaches the entire content and message of חיי
+   העולם הבא, ספר הצירוף and סולם העליה ... and afterwards a website that shows all these combinations
+   graphically." Next: סולם העליה read whole; the Hebrew book in `he/` (part 1 סולם העליה, part 2 ספר
+   הצירוף, part 3 חיי העולם הבא), built by `scripts/build-course-he.py`; then the website.
 1. **Understand Abulafia** (`understanding.md`, kept as it grows): read חיי העולם הבא and ספר
    הצירוף whole, then his other works (`sources/abulafia/README.md`), with the map in
    `notes/abulafia-works.md`. Compute every table and figure they give (the 54 names "from four

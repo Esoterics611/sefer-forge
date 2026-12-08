@@ -31,6 +31,7 @@ drift from it.
 - **First, understand Abulafia, and keep the understanding** (Ronnie, 2026-12-07): "First you must understand Abulafia and remember your understanding, so this is key; without it anything else is going in circles." The understanding is written as it grows in `discourses/009-chochmat-hatzeruf/course/understanding.md` (each statement at an address, what is understood apart from what is not yet), read at the start of every session on the course and added to at its end. Nothing else on the course goes ahead of it.
 - **What the course is to be like** (Ronnie, 2026-12-07): heavy on diagrams, tables, explanations, illustrations and computational models, so he can see each technique and practise it; and finding the applications of this theory in mathematics, computer science and other fields ("there are plenty of applications, I'm sure"). **Two tracks** in discourse 009: `course/`, the main one (Abulafia, to mastery); `survey/`, the introductory survey of all the background built first (to print as one PDF, not the main deliverable).
 - **The weighting (Ronnie, 2026-12-07, correcting the first outline):** "You're missing חיי העולם הבא and ספר הצירוף from Abulafia. This is the main body of knowledge we are interested in, NOT ספר יצירה, which is the mother context but not very practical. The Sulam is the key and opening, but most of the discourse is Abulafia, with all the rest as background." So: **Abulafia's works are the body** (חיי העולם הבא and ספר הצירוף first among them); **סולם העליה is the key and the opening**; ספר יצירה is the context the methods come from, cited where a method begins, not the frame of each chapter; שערי צדק, the פרדס, שערי אורה, שערי קדושה ח"ד and the commentaries are background.
+- **The deliverable (Ronnie, 2026-12-08):** "Your deliverables are not what I want. I want a single PDF in Hebrew, spaced and formatted, that explains to me in detail, with illustrations in Hebrew, and teaches the entire content and message of חיי העולם הבא, ספר הצירוף and סולם העליה, in Hebrew, detailed explanations; and afterwards I want you to build a website that shows all these combinations graphically." So the course is **one Hebrew book** (`course/he/`, built by `scripts/build-course-he.py` to `output/course/009-chochmat-hatzeruf.pdf`), its figures labelled in Hebrew, covering the three works whole; the English chapters (`course/chapters/`) are working material, not the deliverable. Then **the website of the combinations**.
 - **Images, charts and illustrations are critical.** Make a special effort and a special place for
   them. Create many as the methods are explained. Retain, mark and reuse the sources' own forms,
   tables, illustrations and diagrams.
@@ -250,15 +251,33 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
    `knowledge/methods/`, one file per method, each statement at an address, checked by script).
 4. ◻ Read and understand every method; explain each to Ronnie, self-checked (section 5).
 5. ✅ Names proposed; **Ronnie chose חכמת הצירוף** (2026-12-07, from מפתח התוכחות).
-6. ◐ Discourse 009 created (`discourses/009-chochmat-hatzeruf/`), in two tracks: `course/` (main:
+6. ✅ Discourse 009 created (`discourses/009-chochmat-hatzeruf/`), in two tracks: `course/` (main:
    Abulafia; steps in `course/outline.md`, the understanding in `course/understanding.md`) and
-   `survey/` (the first outline, kept as the introductory survey, to print as a PDF).
-7. ◻ The reading pack: every source in one PDF.
+   `survey/` (the first outline, kept as the introductory survey, printed: `output/course/009-survey.pdf`).
+   **Refocus (Ronnie, 2026-12-08):** "we should have focused on Abulafia as the main source and teach
+   his ways of knowing the ineffable Name and the mastery of the letter techniques, with insights and
+   background from סולם העליה and other sources. Keep the stuff we did (maybe put it in a PDF I can
+   read, but it's not the deliverable)."
+7. ◐ The sources in PDF: volume 1, first proof (2026-12-08), `output/reading/009-chochmat-hatzeruf-sources.pdf`:
+   Abulafia first, then סולם העליה and שערי צדק, then ספר יצירה and שערי קדושה ח"ד
+   (`scripts/build-source-pack.py`, `discourses/009-chochmat-hatzeruf/source-pack.yaml`, proof profile
+   `source-pack`). Volume 2 (מפתח השמות and the other מפתחות, אוצר עדן גנוז, the rest of Abulafia) to come.
 8. ◐ The computational core and its tests from the sources' tables (`scripts/namelib.py`,
    `scripts/method-checks.py`; section 5 says what is checked and what is open).
-9. ◐ The figures registry (`sources/figures.yaml`, begun) and the course's figures.
-10. ◻ The apps, level by level.
-11. ◻ The textbook, chapter by chapter, each with its student read and proof.
+9. ◐ The figures registry (`sources/figures.yaml`, begun) and the course's figures, drawn by code
+   (`scripts/name-figures.py` → `course/figures/*.svg`; five of the Names and five of ספר הצירוף so far).
+10. ◻ The apps, level by level: planned in `discourses/009-chochmat-hatzeruf/course/plan-tools.md`
+   (printed with the Names: `output/course/009-names-and-plan.pdf`, by `scripts/build-course-pdf.py`,
+   proof profile `course-doc`).
+11. ◐ The textbook, chapter by chapter, each with its student read and proof. Done (2026-12-08): the part on
+   ספר הצירוף, `course/chapters/tz-00-intro.md` to `tz-05-reckonings.md`, printed as
+   `output/course/009-sefer-hatzeruf.pdf` (student read: `course/notes/student-read-sefer-hatzeruf.md`).
+   A chapter on one work follows the work's own order and opens with its own words; each has the text,
+   what it says, the figure, the program, practice with computed answers, beyond the book (mathematics
+   and computing), and what is checked and what is open. **Superseded as the deliverable (Ronnie,
+   2026-12-08, §1):** the textbook is one Hebrew book on the three works, `course/he/` →
+   `output/course/009-chochmat-hatzeruf.pdf`; the English chapters are its working material.
+12. ◻ The website of the combinations, every combination shown graphically (after the Hebrew book).
 
 ## 10. Rules for every session on the course
 

@@ -18,7 +18,7 @@ stands. Page by page it checks:
                    back to it (a glyph missing from the house fonts); Type 3
                    fonts (bitmap-like, poor in print)
   colours          every text and drawing colour in the stylesheet's palette
-  markup leaks     {dir=  ]{  :::  **  [^  <!--  -->  \\[  >  #  UNCLEAR  TODO in the text
+  markup leaks     {dir=  ]{  :::  **  [^  <!--  -->  \\[  >  #  UNCLEAR  TODO in the text; # and > allowed in a program (a monospace line)
   margins          body text running past the side margins; body-size text in
                    the header or footer band
   stranded heads   a heading or ביאור label in the lowest quarter of a page
@@ -82,6 +82,24 @@ PROFILES = {
                 # a selection's Hebrew edition sets what it adds to the text in David Libre
                 "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"},
                 "heading": 20.0},
+    # The raw source material of a discourse (scripts/build-source-pack.py): whole works, A4 at reading size,
+    # a cover, a contents page with the works' sections, a page for each part; the English notes in Frank Ruhl Libre.
+    "source-pack": {"css": "templates/source-pack.css", "script": "scripts/build-source-pack.py", "page": "A4",
+                    "numerals": "hebrew", "running_header": False, "cover": True, "margin_slack": 3.0,
+                    "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "KeterYG-Medium"},
+                    "heading": 14.0},
+    # The course documents of discourse 009 (scripts/build-course-pdf.py): notes, plans and the survey, English
+    # with Hebrew quoted, A4 left to right, all in Frank Ruhl Libre; the figures are SVGs drawn by code.
+    "course-doc": {"css": "templates/course-doc.css", "script": "scripts/build-course-pdf.py", "page": "A4",
+                   "numerals": "decimal", "rtl": False, "running_header": False, "cover": True, "margin_slack": 3.0,
+                   "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "LiberationMono"},
+                   "heading": 13.0},
+    # The Hebrew book of the course (scripts/build-course-he.py): A4 right to left, the explanation in David Libre,
+    # the sources' words in Frank Ruhl Libre, framed; a cover, a contents page with pages, a page for each part.
+    "course-he": {"css": "templates/course-he.css", "script": "scripts/build-course-he.py", "page": "A4",
+                  "numerals": "decimal", "running_header": False, "cover": True, "margin_slack": 3.0,
+                  "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"},
+                  "heading": 14.0},
     # A selection printed as a folded booklet (`page: A5` in its plan, scripts/build-reading-selection.py): the
     # same design zoomed onto A5, with A5's own margins (a5_style: 16 15 17 15 mm, the column measured at 15/15).
     "reading-a5": {"css": "templates/reading-pack.css",
@@ -134,8 +152,10 @@ PROFILES = {
                       "fonts": {"EB-Garamond", "EB-Garamond-Bold", "EB-Garamond-Italic", "Frank-Ruhl-Libre",
                                 "Frank-Ruhl-Libre-Bold"}, "heading": 14.5},
 }
-LEAKS = re.compile(r'\{dir|\]\{|\{\.|:::|\*\*|\[\^|<!--|-->|\\\[|\\\]|custom-style|UNCLEAR|TODO'
-                   r'|(?:^|\s)(?:>|#{1,4})(?:\s|$)')        # a blockquote or heading marker printed
+MARKUP = r'\{dir|\]\{|\{\.|:::|\*\*|\[\^|<!--|-->|\\\[|\\\]|custom-style|UNCLEAR|TODO'
+LEAKS = re.compile(MARKUP + r'|(?:^|\s)(?:>|#{1,4})(?:\s|$)')    # a blockquote or heading marker printed
+# a line that opens in a monospace font is a program: its #, >, ** and brackets are its own
+CODE_LEAKS = re.compile(r'\{dir|\]\{|:::|<!--|-->|custom-style|UNCLEAR|TODO')
 LATIN = re.compile(r"[A-Za-z]{2,}")
 HEB_ONES = "אבגדהוזחט"
 HEB_TENS = "יכלמנסעפצ"
@@ -285,7 +305,8 @@ def proof(pdf: Path, profile_name: str) -> tuple[list, list, dict]:
                         fb["pages"].add(pno)
                     if palette and not near(col, palette):
                         bad_text_col[hexs(col)].add(f"p.{pno} “{snippet(s['text'], 20)}”")
-                if LEAKS.search(text):
+                mono = "Mono" in spans[0]["font"] or "Courier" in spans[0]["font"]   # a program's line
+                if (CODE_LEAKS if mono else LEAKS).search(text):
                     errors.append(f"p.{pno}: markup in the print — “{snippet(text, 60)}”")
                 entry = (y0, y1, x0, x1, size, text, spans)
                 if margins and y1 <= top + 1:
@@ -425,7 +446,7 @@ def main(argv: list[str]) -> int:
     else:
         profile = None
     if len(args) != 1:
-        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|reading-a5|biur|handout|handout-latin|book] [--no-images]")
+        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|reading-a5|source-pack|course-doc|course-he|biur|handout|handout-latin|book] [--no-images]")
         return 1
     pdf = Path(args[0])
     if not pdf.exists():
@@ -438,6 +459,7 @@ def main(argv: list[str]) -> int:
                           "references" if "references" in pdf.parts else
                           ("handout-latin" if pdf.stem.endswith(("-en", "-fr")) else "handout") if "handouts" in pdf.parts else
                           "biur" if "biur" in pdf.parts else
+                          ("course-he" if pdf.stem == "009-chochmat-hatzeruf" else "course-doc") if "course" in pdf.parts else
                           "booklet-latin" if "booklets" in pdf.parts and pdf.parent.name in ("en", "fr") else
                           "booklet" if "booklets" in pdf.parts else "book")
     errors, warns, stats = proof(pdf, profile)

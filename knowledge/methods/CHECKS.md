@@ -28,7 +28,8 @@ Source: `shaarei-tzedek 5.5, 5.8-5.15`. agrees.
 - ✓ אלהים (5.8-5.15): as the page prints them, seen and registered (sources/figures.yaml shaarei-tzedek-houses-elohim): אמלה"י for אמהל"י (page מט, the houses headed by אמ, the fourth (the first of the row printed again))
 - ✓ אלהים (5.8-5.15): all 120 houses of אלהים, but for the slips above
 - ✓ אלהים (5.8-5.15): the heads and second letters in the order of the wheel (each head, the rest read on from it)
-- ✓ אלהים (5.8-5.15): within 7 of 20 groups the last letters stand in another order than the wheel's: אי, אמ, לה, לי, למ, הי, המ (registered as the list's order)
+- ✓ אלהים (5.8-5.15): the group אמ holds the slip; the order there is not compared
+- ✓ אלהים (5.8-5.15): within 6 of 20 groups the last letters stand in another order than the wheel's: אי, לה, לי, למ, הי, המ (registered as the list's order)
 
 ## Houses of a word with a letter repeated: n!/k!
 
@@ -121,3 +122,246 @@ Source: `shaarei-tzedek 9.1`. agrees.
 - ✓ the rule is in the text
 - ✓ יהוה -> קנסנ
 - ✓ אלהינו -> ישנקךס
+
+## The 72-letter Name: three verses, 216 letters, 21 kinds
+
+Source: `chayei-haolam-haba 1.34-1.35, 1.101-1.102, 1.164`. agrees.
+
+- ✓ 1.34: from ויסע straight, ויבא reversed, ויט straight
+- ✓ the 72 names unwoven give three verses of 72 letters each, and woven back give the 72 (1.164 'ג' פסוקים שווים במספר אותיותיהם שהם ע"ב ע"ב ע"ב')
+- ✓ the first verse read from the heads of the names: ויסעמלאכהאלהימההלכלפנימח…
+- ✓ 21 kinds of letter, no ג (1.164 'אין בכל אותיותיו אות ג' אבל יש בו כ"א אותיות')
+- ✓ only ט and צ stand once (1.164 'ב' האותיות לבד לא נכפלו והם צ"ט'); every other letter repeats
+- ✓ 216 letters = ירו (1.101 'עולים כולם יחד רי"ו אותיות')
+- ✓ five times 216 = 1080 = אנכי with א as a thousand (1.101 'עולה הכל אנכי פי' אלף נכ"י')
+- ✓ ten times 216 = 2160, its thousands counted as units 2+160 = 162 = בצלם (1.102 'יוד פעמים רי"ו סודם בצלם')
+
+## Saying the 72: six names in eighteen breaths, twelve sets
+
+Source: `chayei-haolam-haba 1.169-1.176`. agrees.
+
+- ✓ 1.169: the first six names, said 'ששה ששה ... בשמונה-עשר נשימות': six names of three letters, a breath to each letter
+- ✓ 1.170: 'מפסוק שני' begins נתה … ושר, the 25th to the 32nd names: the 'verse' here is a third of the 72, the second band of three rows (1.108)
+- ✓ the 72 said six at a time are twelve sets: 'סוד י"ב נשימות הוא ע"ב שמות' (1.172)
+- ✓ twelve breaths and a house of six more make ח"י, eighteen (1.176)
+- ✓ 1.181: 'מן הפסוק השלישי ... וזהו התחלתו והו דני החש עממ ננא נית', names 49-54: the practice goes through the three bands in order
+- ✓ a breath is one letter, drawn out on its vowel (1.170); between letters, rest up to three breaths (1.171): so six names are eighteen breaths (1.169)
+- ✓ 1.176 counts breaths in houses of six (ו = 6): two houses are the twelve breaths, a third makes ח"י, the eighteen of six names
+
+## The five vowels of the 72's letters
+
+Source: `chayei-haolam-haba 1.170`. agrees.
+
+- ✓ the five classes are in the text as listed
+- ✓ 2 + 10 + 7 + 1 + 1 = 21: the five classes divide the 21 letters of the Name, each letter in one
+- ✓ ג, absent from the Name, takes the fourth vowel with ש (1.170)
+- ✓ the points as Gross's page prints them (figure chayei-haolam-haba-vowels, read 2026-12-08; the typed copy lost them): order חולם, קמץ, צירי, חיריק, קבוץ; חולם: יֹ קֹ; קמץ: אָ דָ וָ זָ כָ לָ סָ עָ צָ תָ; צירי: בֵ הֵ חֵ טֵ מֵ פֵ רֵ; חיריק: שִׁ (and גִ, not in the 72); קבוץ: נֻ
+- ✓ the sign 'פִּתּוּחֵי חֹתָם' holds each of the five vowels once: פִּ hirik, תּוּ shuruk, חֵי tzere, חֹ holam, תָם kamatz (the 'נוטריקון' of 1.170)
+- ✓ the head moves with the vowel: holam: the head rises (1.171); kamatz: from left to right (1.178); tzere: from right to left (1.178); hirik: down, bowing (1.179); shuruk: straight ahead (1.179); the five make the six ends of the world (1.180)
+- ✓ a reading the page bears out: each letter takes the vowel of its own name (יוֹד קוֹף; אָלֶף דָּלֶת ...; בֵּית הֵא ...; שִׁין and גִּימֶל; נוּן): the classes fit it for all 22 letters, ג included
+
+## The 54 names from the four corners of the 72
+
+Source: `chayei-haolam-haba 1.35, 1.37-1.90; Gross pp. יב-טז`. agrees, 2 open.
+
+- ✓ 1.35: from the 72 'בד' זוויותיו', beginning מדתו, מהוה, המין
+- ✓ 54 names in each copy
+- ✓ 51 of 54 as the typed copy gives them: each word's four letters are the letters it names, each in the name of the 72 it names
+- ✓ 3 slips of the typed copy, read right in Gross and fitting the rule: איימ ← ארא ילי היי מנק (typed); Gross: איימ ← אכא ילי היי מנק; וחיי ← לוו החש נית והו (typed); Gross: וחיי ← לוו החש נית ייי; אעלב ← האא עשל לכד מיכ (typed); Gross: אעלכ ← האא עשל לכב מיכ
+- ✓ known, seen on the page 2026-12-08 (sources/figures.yaml chayei-haolam-haba-54): החיה and חמרי, both copies name רהם where the 72 has רהע
+- ✓ every one of the 216 letters of the 72 is taken once and once only: 54 × 4 = 216 = 72 × 3
+- ✓ 44 of the 54 take exactly an orbit of the grid's two mirrors at the level of letters (rows r and 8−r, letter-columns j and 23−j; in the middle row two such pairs). The mirrors give 192 / 4 = 48 orbits off the middle row and 12 pairs in it, which make 6 words: 48 + 6 = 54
+- ✓ 38 of the 54 draw on four names standing at the corners of one rectangle about the centre of the 9 × 8 grid of 1.108 (rows r and 8−r, columns c and 7−c), the first, מדתו, on the grid's own four corners; 5 on four names of the middle row, two and two about its centre
+- ? open: 11 draw on names in another figure (row, column from 0): שכרו עשל(5, 6)/לכב(3, 6)/ירת(3, 2)/וול(5, 2); אורי האא(3, 1)/אומ(3, 5)/ערי(5, 5)/מיכ(5, 1); שישע שאה(3, 3)/ריי(3, 4)/מהש(0, 4)/עלמ(0, 3); החיל ראה(8, 4)/חבו(8, 3)/ילה(5, 3)/סאל(5, 4); אלהי שאה(3, 3)/עלמ(0, 3)/מהש(0, 4)/ריי(3, 4); נאלמ ננא(6, 4)/סאל(5, 4)/ילה(5, 3)/עממ(6, 3); הלזה פהל(2, 3)/נלכ(2, 4)/יזל(1, 4)/ההע(1, 3); מצבא ומב(7, 4)/מצר(7, 3)/חבו(8, 3)/ראה(8, 4); רמנו מצר(7, 3)/עממ(6, 3)/ננא(6, 4)/ומב(7, 4); לעינ פהל(2, 3)/ההע(1, 3)/יזל(1, 4)/נלכ(2, 4); זיוי ייז(4, 7)/ייז(4, 7)/יחו(4, 0)/יחו(4, 0)
+- ? open: the order of the four letters within each word, and the order of the 54, are not yet found
+
+## The name of twelve words: the orders of יהוה
+
+Source: `chayei-haolam-haba 1.32-1.33, 1.210; Gross p. יא`. agrees.
+
+- ✓ 1.32: the twelve are words ('רצה לומר י"ב תיבות')
+- ✓ the figure's twelve words are every order of יהוה, each once (4!/2! = 12): 'אלו השמות התחייבו לפי צירופם מן השם המיוחד' (1.33)
+- ✓ twelve combinations, their number 12 × 26 = 312, their letters 48 (1.210 'צירופם י"ב ומספרים שי"ב ואותיותיהם מ"ח')
+
+## The name of 42 letters: Genesis 1:1-2 from its ב to the ב of ובהו
+
+Source: `chayei-haolam-haba 1.33; pardes-rimonim 21.12.3-6; Gross p. יא`. agrees, 1 open.
+
+- ✓ 1.33: 'מן ב' של בראשית עד ב' של בוהו'
+- ✓ פרדס רמונים 21.12.3 quotes the verse regrouped and the name, from the תיקונים
+- ✓ from the ב of בראשית to the ב of ובהו is 42 letters exactly
+- ✓ Gross's figure is the 42 as seven rows of six, each letter the head of a word (אנא בכח גדלת ימינך תתיר צרורה …), its heads the letters פרדס רמונים gives
+- ✓ פרדס רמונים gives no rule from the verse's letters to the name's: 'הנה בפירוש שמוצא השם הזה הוא מפסוק בראשית עד ב' של ובה"ו, ויש בזה קצת בלבול' (21.12.5); Abulafia: 'והוא נודע מצירופו ויוצא מן פסוק ראשון שבתורה' (1.33)
+- ✓ what it gives instead is the verse in 'ג' ידות', three hands of 14 = יד: 'בראשית ברא אלה ימ' (יד הגדולה), 'אתהש מימואתהא רצ' (יד רמה), 'והארצה יתהתהו וב' (יד החזקה), 21.12.5
+- ✓ and the same 42 at the Torah's end, 'ולכל היד החזקה … לעיני כל' (Deut. 34:12 to before ישראל), again three hands of 14 (21.12.6): the Torah opens and closes with 42 letters
+- ✓ tested here, letter against letter: no single shift (the shifts are 21 different), את"בש fits 2 of 42, אל"בם 3, and no word of six has the number of its six letters of the verse (0 of 7); ten of the name's letters (ג ד ז ח ט כ נ ע פ ק) are not in the verse at all
+- ? open: a letter-by-letter derivation, if any source gives one: none in the library does; the sources give the place (the verse), the count (42 = 3 hands of 14) and the name, and say no more
+
+## The six seals of יה"ו, straight and inverted
+
+Source: `chayei-haolam-haba 1.198-1.209; Gross pp. פז-פח; sefer-yetzirah 1.13`. agrees, 1 open.
+
+- ✓ the six seals are the six orders of יהו, each once
+- ✓ the two ends of each axis begin with the same letter and swap the other two: up/down י, front/back ה, right/left ו
+- ✓ the inverted form ('צורת ההפך') puts each seal at the other end of its axis
+- ✓ the straight form is ספר יצירה as Abulafia quotes it (Gross p. פז)
+- ✓ ספר יצירה 1.13 in the library (the Gra's text): east היו, west הוי
+- ✓ Abulafia's ספר יצירה agrees with the Gra's text in four directions; front and back are exchanged (his מזרח הו"י, מערב הי"ו): a difference of the recensions, not a slip
+- ✓ the six seals sum 6 × 21 = 126 = עבדים, both forms 252 = רבים (Gross p. פח 'וסימן מספר אלה עבדי"ם ואלה עבדי"ם ושניהם רבי"ם')
+- ✓ with ה added to each ('צייר עתה ו' פעמים ה' לפני השמות הששה להשלים שם המיוחד'), the six seals are six of the twelve orders of יהוה, those ending in ה
+- ✓ the typed copy's inverted form (1.204-1.209) is Gross's
+- ✓ the typed copy's straight form (1.199-1.201) has the six seals in other places (up יוה, down היו, front ויה, back והי, right יהו, left הוי): a slip of that copy; Gross's page gives the form above
+- ? open: why each seal goes with its direction, beyond ספר יצירה's assignment; 1.202-1.203's reckonings (נכה"ל, עלה) not yet worked
+
+## The twelve circles of the Name of the essence
+
+Source: `chayei-haolam-haba 1.213-1.216`. agrees, 2 open.
+
+- ✓ 1.213: twelve circles, twelve names in each
+- ✓ a circle of the twelve orders of יהוה has 48 letters = כוכב = יובל = חיל (1.213)
+- ✓ each word is 26 ('ותיבותיהם מיוחדת הן כ"ו') and a circle 312 = חדש ('כל אחד סודו י"ב חודש')
+- ✓ twelve circles × 48 = 576 letters = תקע"ו (Gross; the typed copy breaks off before it)
+- ✓ the second twelve circles are of אהיה, which also has twelve orders (1.216: יהוה and אהיה alone are 'שמות העצם השלמים')
+- ✓ the twelve circles of יהוה (Gross pp. צ-צא) are the twelve-word name of p. יא read row by row, turned one word further in each circle: circle א begins יהוה, ב יההו, … יב ההוי. Every word stands once in every circle and once in every place: a 12 × 12 cyclic square
+- ✓ the first circle of אהיה is the same order with its letters for יהוה's (י→א, ו→י, ה stays): both names are X ה Y ה, and the twelve orders of each follow one pattern
+- ✓ the twelve circles of אהיה (Gross pp. צד-צה) are again all twelve turnings, each once
+- ✓ the words of the twelve circles, 12 × 12 = 144 = מוחלין = לוחמין ('חבר כל מנין ותיבות התיקון יחד ותמצאם מוחלי"ן לוחמי"ן', 1.213)
+- ✓ their letters, 576 = תקע"ו = מלקות (Gross)
+- ✓ 'ומספרים ברכת כהנים' and 'עולים ארי"ם ותמי"ם' are one number: ברכת כהנים = 747, ארים ותמים = 747
+- ? open: in אהיה's circles as printed, ה holds turning 9, ו holds turning 10, ז holds turning 5, ח holds turning 6, ט holds turning 7, י holds turning 8: an order of the page or of the figure (to compare with another copy)
+- ? open: what 747 counts in the circles, and the other signs of 1.213 (חדש for all the circles, 'וכולם שבע')
+
+## The ten names of 72: five understood, five drawn from them
+
+Source: `chayei-haolam-haba 1.100, 1.105-1.111; Gross pp. מב-נא`. agrees, 1 open.
+
+- ✓ the chain of 1.106, 'מן ויסע יוצא והו ומן והו יוצא האל … ומן סמא יוצא סמר', is the first word of Gross's pages מב-מט; the ninth opens ווו and the tenth מהמ (pp. נ-נא)
+- ✓ the first is the 72 itself, word for word as מפתח השמות prints it (p. מב)
+- ✓ 1.107: the second comes from three names together, 'הראשון והו והתשיעי הזי ובשבעה עשר שהוא לאו': a house, the three names one under another in a column of a band (1.108)
+- ✓ name 2 (האל והז יוו …): each of its 24 groups of three is one house of name 1 (והו הזי לאו …), its nine letters made into three words
+- ✓ name 4 (הוד מהל ליו …): each of its 24 groups of three is one house of name 3 (היו והמ דלל …), its nine letters made into three words
+- ✓ name 6 (סלה ווז כהו …): each of its 24 groups of three is one house of name 5 (הול וסכ וזה …), its nine letters made into three words
+- ✓ name 8 (סמר אלי הוה …): each of its 24 groups of three is one house of name 7 (סמא והל היר …), its nine letters made into three words
+- ✓ and the words are meant to be read: the second, house by house, runs 'האלוה זיוו כללי לי אדי וטלו לי אסו מעלה …' (Gross reads it so in his introduction, p. קסט, leaf n2698): these are the five 'מובנים' of 1.100, 'ואמנם הדרכים החמשה יוצאים מן החמשה וחמשה מהם מובנים'. No one order of the nine letters makes them: the order is chosen for the words
+- ✓ 1.109: the understood name is divided again into three parts and written in rows as the first was ('ותחלקהו ג"כ לשלשה חלקים וכתבהו בשורה הראשונה בתחילתה האל … ואחריו יבא שם וטל ואחריו יבא מעל')
+- ✓ name 3 is name 2's three bands read as three verses and woven as the 72 is woven (first letters straight, middles reversed, lasts straight): all 72 in place
+- ✓ name 5 is name 4's three bands read as three verses and woven as the 72 is woven (first letters straight, middles reversed, lasts straight): all 72 in place
+- ✓ name 7 is name 6's three bands read as three verses and woven as the 72 is woven (first letters straight, middles reversed, lasts straight): all 72 in place
+- ✓ known slip of the print, seen 2026-12-08: name 6, the sixth name, word 24 (house 8, the last of three; page מז, row 3, column 8), prints דין for דיו (the next two names were made from דיו)
+- ✓ the ninth is the three verses all straight, not woven: ווו ייי סבט … (Gross, introduction p. קעא: 'השם התשיעי הולך כולו בסדר ישר מן שלשת פסוקי התורה')
+- ✓ the tenth takes the ninth from the end ('סוף תוך וראש', 'ונרשם מהסוף'): its first band is the ninth's last, row by row from the bottom (rows 9, 8, 7 become 1, 2, 3), each row's letters made into words: 'מהמילה ומהירח לילה עקב כה אדם …'
+- ✓ its last band is the ninth's first, three names at a time from the end (names 1-3 become 70-72, 4-6 become 67-69 …)
+- ✓ and its middle band has the middle band's letters
+- ✓ the five circle-names of 1.183 are the openings of the five understood names, 2, 4, 6, 8 and 10: הא"ל וה"ז יו"ו, הו"ד מה"ל לי"ו, סל"ה וו"ז כה"ו, סמרא"ל יהו"ה (סמר אלי הוה, 'שסודו מסר לנו יהו"ה', 1.105), מה"מ יל"ה ומ"ה יר"ח
+- ? open: the tenth's middle band: which blocks of the ninth's middle band its words are made from (four groups of three stand in place, 9, 10, 13 and 16; the rest cross); Gross: 'והמעיין ינסה לסדרו לפי בינתו'
+
+## The circles of מפתח השמות: the ten names laid in circles
+
+Source: `mafteach-hashemot-pdf 4.20-4.23; chayei-haolam-haba 1.100, 1.183`. agrees, 3 open.
+
+- ✓ the first table: place 19 prints עדי for ערי, a slip of this print seen on the page (Gross's חיי העולם הבא has ערי)
+- ✓ the first table: the 72 with its lower half's names each beside the upper half's, אני with והו … מומ with מנד (4.23)
+- ✓ the second table: the 72 by houses, three names one under another in each column of a band (1.108)
+- ✓ the third table is the second of the ten names (האל והז יוו …), word for word
+- ✓ the fourth table: place 35 prints דמע for רמע, a slip of this print seen on the page (Gross's חיי העולם הבא has רמע)
+- ✓ the fourth table is the tenth name (מהמ ילה ומה ירח …); 1 word with its letters in another order than in Gross's חיי (place 66: אחי, there איח)
+- ✓ the fifth table is the ninth name taken a word from each band in turn (1, 25, 49, 2, 26, 50, …): 62 in place, the same words all; 10 moved among places 12-26 ('והרביעי ישר יורד עד טור ו' ומשם יפרד להעלים הבנתו', 4.23)
+- ✓ the sixth table is the third name (היו אומ לינ …): 50 in place, the same words all; 22 moved among places 26-47 ('וסדרו נשתנה במקומו להעלימו', 4.23), where Gross's חיי העולם הבא prints them in the order of the weave
+- ✓ 4.26, 'דרך צירוף השם במאמרו': the first verse of the Torah regrouped, ברא שית ברא אלה ימאת השמי מואת הארץ, and beside it each group by את"בש: שגת במא שגת תכצ מיתא צבימ יפתא צתגה (all 8 groups)
+- ? open: where the moved words of the fifth and sixth tables go: the text says only that they are moved to hide it
+- ? open: 4.24-4.25, 'היוצר מארבע ארבעה שמות על דמות מלת ברא שית': the 72 set in groups of up to four; how the groups are formed (to read on the page, PDF pp. 250-251)
+- ? open: 4.23 counts the circles its own way ('והחמישי הוא בעצמו השני', 'והשלישי הנולד מן השני'); to set its count beside the tables: which of them it calls first to fifth
+
+## ספר הצירוף: the 231 gates in rows, every letter with every letter
+
+Source: `sefer-hatzeruf-pdf 1.57-1.68, 2.1-2.6, 2.36`. agrees.
+
+- ✓ the book's plan (1.47-1.80): gate 1 in three ways, combination in 5 parts, reckoning in 11, exchange in 4 (lost); gate 2 the names of persons and the names of God
+- ✓ 2.3-2.4, 'סוד רל"א שערים … וזו צורתן': 21 rows of 11 pairs, each row every letter once (a perfect matching of the 22)
+- ✓ the rule of the rows: row k pairs the letters whose places add to k − 1 (mod 22), x with (k − 1) − x, as את"בש pairs those that add to 21: row 1 אל בת גש …, row 2 אב גת דש …, row 12 אל בכ גי …
+- ✓ an even sum leaves two letters paired with themselves (half the sum, and the letter opposite it); the book pairs those two together to fill the row: אל במ גנ דס הע ופ זצ חק טר יש כת. Ten of these eleven stand twice in the table, once there and once in their own row (ופ's own row is את"בש, below), so the 21 rows hold 221 different pairs
+- ✓ the 22nd sum, 21, is את"בש, printed apart beside the rows (2.5: 'את בש גר דק הצ ופ | זע חס טנ ימ כל', 'וזהו רמז אלף עם כולן וכולן עם א'') : with it every pair of the 22 letters stands, 231 = 22 × 21 / 2
+- ✓ as a figure: the 22 letters on a circle, each row a reflection of the circle (the letters joined across one axis); 22 axes, 11 through two letters (the even sums) and 11 between letters (the odd)
+- ✓ 2.36: each letter with every letter after it round the circle (אב אג … את, בג … בת בא, …): 22 × 21 = 462 ordered pairs, every one once, then the 22 doubled (אא בב …)
+- ✓ 2.25, the alphabet 'הולכת ומתגברת': 21 rows, the alphabet turned one letter further back in each (ת א ב …, ש ת א …, down to ב … ת א): with the alphabet itself, its 22 turnings; 'וזהו סוד חוזר הגלגל פנים ואחור'
+- ✓ 2.47, the 27 letters in nines (איק בכר גלש דמת הנך וסם זען חפף טצץ): the head איק is 111 = אלף, the last טצץ is 999 (תתקצ"ט, with the finals 500-900, 2.17), and with א it is 1000 = תת"ר = אלף: 'שהם אלף כשם האלף'
+- ✓ 2.47-2.54: גימל = 83 = סוד אחד; אבגד = 10 = י, spelled יוד = 20 = כ, and with the א 21 = אך = אהיה; אבגדה = 15 = יה ('כי ביה יי' צור עולמים')
+
+## ספר הצירוף: the building of words, 2 to 7 letters, every order written out
+
+Source: `sefer-hatzeruf-pdf 3.3-3.24`. agrees.
+
+- ✓ 3.3: a word of 2 letters builds 2 words, of 3 6, of 4 24, of 5 120, of 6 720 (תש"כ), of 7 5040 (ה' אלפים מ'), 'ובזה הדרך הולכים ומתגברים עד סוף האלפא ביתא'
+- ✓ the rule of 3.3-3.4: 'תראה מה שבנתה הקודמת לה': the count for n letters is n times the count for n − 1, because each of the n letters heads as many words as the word without it builds ('כל חשבון שתסבול מלת בת ג' אותיות … כך תסבול כל אות ואות ממלת ד' אותיות'): n! = n × (n − 1)!
+- ✓ 3.3, 'ובחזרת חלילה צרוף בן ז' אותיות בניינו מה' (and 3.24, 'או אמור מ"ה בחזרת חלילה'): the thousands turned back into units (ה' אלפים = ה), 5040 is 5 + 40 = 45 = מ"ה
+- ✓ 3.4: a letter twice in the word lessens the count ('לא יעלה צירופן לזה החשבון ויגרע ממנו'): יהוה's 24 orders are 12 words, each twice (3.8, 'היה היה והוה והוה יהיה יהיה')
+- ✓ 3.6: the six orders of אבג in the order of the wheel: אבג אגב בגא באג גאב גבא
+- ✓ 3.9-3.10: the 24 orders of אבגד, a row of six for each head, in the order of the wheel (the row of ד runs over into 3.10)
+- ✓ 3.9: above each row of אבגד stands the same row with יהוה's letters (א=י, ב=ה, ג=ו, ד=ה): 'שמו מעיד על ייחודו' (3.8): each of יהוה's 12 orders is printed twice in its row's place
+- ✓ אבגדה (3.11): as the page prints them, seen and registered (sources/figures.yaml sefer-hatzeruf-orders): בגהאד for בגהדא (page עג, row 5 (head בג), the fourth word (the third printed again))
+- ✓ אבגדה (3.11): all 120 houses of אבגדה, but for the slips above
+- ✓ אבגדה (3.11): the heads and second letters in the order of the wheel (each head, the rest read on from it)
+- ✓ אבגדה (3.11): the group בג holds the slip; the order there is not compared
+- ✓ אבגדה (3.11): within 1 of 20 groups the last letters stand in another order than the wheel's: בד (registered as the list's order)
+- ✓ אבגדהו (3.13): all 720 houses of אבגדהו, none twice
+- ✓ אבגדהו (3.13): the heads and second letters in the order of the wheel (each head, the rest read on from it)
+- ✓ אבגדהו (3.13): every house in the order of the wheel
+- ✓ the wheel's last word is its first turned back: אבגדה … הדגבא, אבגדהו … והדגבא (3.13's last). 3.12: 'ש-גדה בתחילת הגלגל ו-הדג בסופו' (the first ends in גדה, the last begins with הדג); 3.14-3.15: 'אבגדהו זכר והדגבא נקבה … אבגדהו פשוט … והדגבא מורכב מהופך'
+- ✓ 3.7, 'חשבון אבג עולה ו''; 3.24, אבגדהו 'ומספרם כ"א כמניין אהיה' and 'מספרו עולה יהו' (10 + 5 + 6): 1 + 2 + … + 6 = 21
+- ✓ 3.24: in a word of 7 letters 'חשבון הא' סובלת תש"כ', and so every letter: 7 × 720 = 5040
+
+## ספר הצירוף: the partial, the joined and the reckoned combination
+
+Source: `sefer-hatzeruf-pdf 4.7-4.12, 5.4-5.5, 6.2-6.3`. agrees.
+
+- ✓ 4.7, צירוף החלקי: when the whole word is too heavy, combine part of it: the 120 orders of אבגדה with ו set at the head of each ('ויוסיף ו' בראש כל צרוף וצרוף'), or אבגד with the two letters left set at one side, or the word cut in two (אבג דהו) and one or both combined
+- ✓ 4.7's examples, 'ואבגדה ובגדאה וגדהאב ודהאבג והאבגד' (seen on page צג): four are the turnings of אבגדה; the second, בגדאה, is an order of it but not the turning בגדהא (the text does not say the examples are the turnings: noted, not registered)
+- ✓ 4.8, 'ואלה הם ראשי זה הדרך': the six turnings of the circle, אבגדהו בגדהוא גדהואב דהואבג הואבגד ואבגדה
+- ✓ 4.9: going down, אבגדהו בגדהו גדהו דהו הו ו, each part combined as it bears: 720, 120, 24, 6, 2, 'ותשאר הו' שאין לה בניין'; going up, א אב אבג אבגד אבגדה אבגדהו
+- ✓ 4.10, the figure going down: each row the six stretches of its length on the circle אבגדהו, the first beginning so that each column is one turning cut down from its head (בגדהו גדהוא דהואב …); as the page prints it, seen and registered: הואב for הואבגד; אב בג גד דה for הו וא אב בג גד דה
+- ✓ 4.12, the figure going up: each row the six stretches of its length on the circle אבגדהו, the first beginning so that each column is one turning cut down from its head (בגדהו גדהוא דהואב …), every row whole
+- ✓ 5.2-5.4, צירוף השתופי: a letter carried from one word into another, or two words joined into one (אבג דהו → אבגדהו); so יהו and אחד: 'שאם תשתף א' של אחד עם אותיות יהו יבוא הכל אהוי'
+- ✓ 5.5, יהו and אחד joined, יהואחד, 'יעלה תש"כ' as every word of six letters: the table prints the first 48, those headed יה (all 24, in the order of the wheel) and יו (all 24)
+- ✓ 5.5: the rows of יו stand in the order ח א ד ה (the wheel's would be א ח ד ה); within each row the wheel's order
+- ✓ 5.5, 'בצרוף קצת האותיות': יהוא's orders headed by י, in the order of the wheel: יהוא יהאו יואה יוהא יאהו יאוה
+- ✓ 6.2, צירוף המחשבי, 'הנעשה בלב': weigh איק in the mind against a word of its number, אלף (111), set איק aside, and combine אלף: אלף אפל לפא לאף פאל פלא (the wheel's order)
+- ✓ 6.2-6.3: צרוף = 376 (שע"ו) = שלום ('עושה שלו"ם במרומיו … ע"י צרוף האותיות'); 'חשמ"ל שסודה בצרו"ף או בשלו"ם': 378, the ב added; and אבגדהו (21) carried to יהו, the many letters to the few
+
+## ספר הצירוף: the round reckoning (חשבון העגול), the alphabet as a circle of numbers
+
+Source: `sefer-hatzeruf-pdf 7.2-7.76`. agrees.
+
+- ✓ 7.3-7.4: as the page prints it, seen and registered (sources/figures.yaml sefer-hatzeruf-round): רע for קע (page קו, row 3 (110-200), the seventh)
+- ✓ 7.3-7.4: 1 to 10, then 'ואבליע האחדים בעשיריות והעשיריות במאות': the tens of every hundred, 10 … 100, 110 … 200, … 910 … 1000, the hundreds 500-900 by the finals (ך ם ן ף ץ), and the thousand written א: 'אנו משימים לעולם אלף א' בחזרת חלילה'
+- ✓ 7.6-7.7: as the page prints it, seen and registered (sources/figures.yaml sefer-hatzeruf-round): הקתצה for התקצה (page קח, the row of 600, the fifth (its letters in another order, its sum the same))
+- ✓ 7.6-7.7, סוד א"ט ב"ח: the pairs that make 10 (אט בח גז דו הה), then filled in the middle to 20, 30 … 100 (איט ביח …, אכט בכח …, … אצט), then to 200 … 1000 (אקצט …, … אתתקצט): 'לעולם תכלית זה החשבון חוזר לאלף שהוא א'' (7.8)
+- ✓ 7.11-7.13: as the page prints it, seen and registered (sources/figures.yaml sefer-hatzeruf-round): דבה for גבה (page קט, the row headed גז, the sixth (11, not 10)); גבד for דבד (page קט, the row headed דו, the fifth (9, not 10))
+- ✓ 7.11-7.13, 'סימן א"ט ב"ח': every way of writing 10 as a head letter and one or two letters after it, head by head (אט אאח אבז … אחא, בח בזא … באז, … חב חאא, טא): 45 ways, 'ונשאר י'' (the ten itself); the second letter runs up in the row of א and down in the others
+- ✓ 7.14-7.15, 'מ-אק"ט ולמטה': א, a ten or hundred, then the nine ways of 9 (ט אח בז גו דה הד וג זב חא): איט איאח … איחא, אכט …, … אתתקט … אתתקחא; each row one number, 10 more than its middle letter
+- ✓ 7.16-7.17, the heads below אק"ט: א, a hundred, a ten, ט (אקיט … אקצט, … אתיט … אתצט), each the head of its own row as in 7.14 ('אקי"ט ושורתו אקיא"ח ושורתו …')
+- ✓ 7.18-7.20: as the page prints it, seen and registered (sources/figures.yaml sefer-hatzeruf-round): גבר for גבא (page קיב, the orders of אבג, the third)
+- ✓ 7.18-7.20: every two letters in a row and every three (אב, אבג, בג, בגד, … שת, שתא, the circle closing on א): 'חשבונו' its number, 'וצירופו' its 2 or 6 orders, 'וחשבון צרופו' the number times the orders: אב 3 → 6, אבג 6 → ל"ו, … למנ 120 → תש"ך, נסע 180 → תתר"ף (1080), פצק 270 → 'אלף תר"ך', רשת 900 → 'ה' אלפים ת'', שתא 701 → 'ד' אלפים ר"ו'
+- ✓ 7.21: the last three, שתא, carry ת on to א: 'ועיין תכלית כל הצרוף והחשבון ותמצא ת"א', 'שאם תרצה לצרף חשבון הת' לא תוכל לצרפה זולתי בחזרת חלילה לא"ב … תא"ב': the end of the alphabet joined to its beginning
+- ✓ 7.21-7.72, the three chariots: the units set round a circle, א"ט ב"ח ג"ז ד"ו facing one another, ה in the middle, 'עין העגול … שהה' מניעה את כולם'; the tens י"צ כ"פ ל"ע מ"ס round נ; the hundreds ק"ץ ר"ף ש"ן ת"ם round ך (the finals 500-900). Each pair is 10, 100, 1000; the movers הנ"ך 'ה' חצי י' נ' חצי ק' ך' חצי אלף'; the sums 45, 450, 4500
+- ✓ 7.30-7.73: the first chariot four י and ה, 'ייהיי וכלל הכל מ"ה' (45); the second four ק and נ, 'קקנקק שסודה ת"נ' (450); the third four א (thousands) and ך, 'אאךאא' (4000, the thousands as units ד, and ך: כ"ד). 'איק מרובע': ד' יודין, ד' קופין, ד' אלפים, and 'ושמר נפש"ך מא"ד' (דברים ד:ט): נפשך 450 = ת"ן, מאד 45 = מ"ה, their last letters ך ד = כ"ד
+- ✓ 7.76: א with ט makes י, and ה stays in the middle: י"ה; 'שם אהיה הא' ראשית והה' אמצעית והי' בולעת הא' והט''
+
+## ספר הצירוף: the ten reckonings of a word (way 2, parts 2-10)
+
+Source: `sefer-hatzeruf-pdf 8.1-16.3`. agrees, 1 open.
+
+- ✓ 8.2, חשבון הכרחי, the first reckoning of every word: ששה 605 (תרה); ששת 1000, written א; מסתתר 1100, 'ובחזרת חלילה אלף לא' תמנה אותה אק'
+- ✓ 8.2-8.5: 'יש מן המחשבים שחושבים א' במקום י' או במקום ק'': each unit stands for its ten, hundred and thousand (א כנגד י"ק אלף, … ט כנגד צ"ץ), the nines איק בכר … טצץ, 'כי כולם שקולים בכף היושר'
+- ✓ 8.6: בראשית 913 = 'במצות עשה'; בהבראם 250 = ברמח; and by combination בראשית is 'בראת יש', 'ברית אש', 'אב ירשת', 'בא' תשרי', and בהבראם is באברהם
+- ✓ 9.2-9.9, חשבון צירופי, the number of all a word's orders (its number times n!, the thousands back to units): בר רב 404 = ד"ת; ברא's six, 1218 → רי"ט 219 = 'בעב"ד נאמ"ן'; בראש's 24, 12072 → פ"ד 84 = ידע = 'עוז"א' = 'הגלג"ל אח"ד'; בראשי's 120, 61560 → תרכ"א 621 = 'גלגל חכמה ותבונה אחד'. (The figures 1218, 12072 in parentheses in 9.6 and 9.9 are Gross's.)
+- ✓ 10.3, חשבון שמיי: the names of the letters and their numbers, אלף קי"א, בית תי"ב, … (הא and הי, וו and ואו both given), תו ת"ו
+- ✓ 10.4-10.5: בראשית by its letters' names, בית רש אלף שין יוד תו, 1809 → תת"י; יהוה 26, by the names יוד הא ואו הא 45 = מ"ה; the names of כ"ו, כף וו, add פ"ו = אלהים; אלף חת דלת 953 = שמע ישראל with its two words; אלהים by its names 291 = ארץ
+- ✓ 11.9, חשבון מספרי: the names of the numbers and their numbers, אחד י"ג, שנים ת', שלשה תרל"ה, … תשע מאות תתתי"ז; 'הרי יר"ח': תשע מאות 1217 → 218 = ירח, the last of the spheres as ץ the last of the numbers
+- ✓ 11.15-11.16: the Name in the three reckonings: יהוה 26; יו"ד ה"א ו"ו ה"י 53 (ג"ן); עשרה חמשה ששה חמשה 1886 → 887; together 966 = 'ש"ם מפור"ש'
+- ✓ 12.2-12.4, חשבון מוספי: אבג 6, combined ל"ו, by names תר"ו (606), by number names מ"ט (1048 → 49); with its 3 letters and 1 word, 10. יהוה 26 with 4 letters and 2 words 32 = כבוד = ל"ב נתיבות; אלהים 86 with its 5 letters 91 = מלאך, with the word 87 = פ"ז; אחד 13 with its letters and word 17 = וה"ו (the first of the 72), with the word only 14 = 'אחד אמר לעולמו ד"י'
+- ✓ 13.2, חשבון הקדמיי, each letter with all before it (the triangular numbers 1, 3, 6, 10, 15 …, ת' 'אל"ף תצ"ה' 1495): חיים 291 = ארץ; ה 15 = י"ה; אחד 47 = אהיה + יהוה; אהיה 86 = אלהים; יהוה ק"ו
+- ✓ 14.2: as the page prints it, seen and registered (sources/figures.yaml sefer-hatzeruf-reckonings): א×א ב'; ל×ל ת"ק; נ×נ ב' אלפים תת"ק
+- ✓ 14.2, חשבון מרובע, each letter times itself (the thousands back to units): חיים 64 + 100 + 100 + 1600 → 601, תתס"ה; אהיה 151 = ס"ה + פ"ו, אדני and אלהים; יהוה 186 = מקו"ם ('שהוא ית' מקום העולם'); אחד 81 = כס"א
+- ✓ 15.2, the reckoning gathered into few letters: אבגדהו 21, כ"א, אך; אברהם 248, רמ"ח, and by combination 'רח"ם תזכור'; 'ומזה המין הם כ"ו ס"ה פ"ו כ"א' (the numbers of יהוה, אדני, אלהים, אהיה)
+- ✓ 16.2, חשבון פרטי: a word reckoned letter by letter, the one that bears least first: in הכק the ה, built as בג and דא with כק kept (בגכק, דאכק), then כ with ה and ק kept, then ק. 'עד כאן מכתב היד' (16.3): the eleventh part, and the third way (the exchange, four parts), are not in the manuscript
+- ? open: 12.4, 'שמע ישראל מורה כי יש שם ער כשתוסיף המלה והאותיות': not yet computed (951 with 8 letters and 2 words is 961)

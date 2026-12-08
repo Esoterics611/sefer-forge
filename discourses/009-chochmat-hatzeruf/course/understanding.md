@@ -29,16 +29,103 @@ text and, where it can be, computed and checked; **not yet** is said plainly.
   1.156`), the words of ספר יצירה ב:ה ("נמצא כל היצור וכל הדבור יוצא בשם אחד") taken as his
   "second beginning".
 
-## 3. חיי העולם הבא: what is read so far (headings only; the text itself not yet)
-The map is in `notes/abulafia-works.md`: the 54 names from four corners of the 72 (1.36-1.92);
-the twelve breaths, "אשר סודם ע"ב שמות" (1.174); the six seals of יה"ו, straight and inverted
-(1.198-1.209); figures the typed text points to. **Not yet understood**: how the 72 are pronounced
-in practice, the breaths, the vowels and the movements; how the 54 are taken from the 72; why each
-seal goes with its direction. These are the next reading.
+## 3. חיי העולם הבא: the Names (understood 2026-12-08; in full in `notes/chayei-haolam-haba-names.md`)
+- **The book explains one Name.** "שם בן ע"ב ... הוא פירוש שם בן מ"ב אותיות. וגם שם בן מ"ב אותיות, הוא
+  פירוש שם בן י"ב אותיות. וגם שם בן י"ב אותיות, הוא פירוש שם בן ד' אותיות, אשר הוא השורש והעיקר, ואלו
+  כולם הם הפירושים עליו, להודיע סוד יחודו" (1.19). Every Name in it opens the four letters by one
+  operation, and each is computed and checked (`python scripts/method-checks.py -v`):
+  - **12**: every order of יהוה (Gross p. יא; 1.210 "צירופם י"ב ומספרים שי"ב ואותיותיהם מ"ח").
+  - **42**: the Torah's first 42 letters, "מן ב' של בראשית עד ב' של בוהו" (1.33).
+  - **72**: three verses woven, first straight, second reversed, third straight (1.34-1.35). It has
+    216 letters = ירו, 21 kinds, no ג, and only צ and ט once (1.101, 1.164); ×5 = 1080 = אנכי, ×10 →
+    162 = בצלם (1.101-1.102). It is written 9 × 8, with 24 houses of nine letters (1.96, 1.108).
+  - **54**: the same 216 letters regrouped in fours from the grid's "four corners" (1.35-1.90). Every
+    letter is used once. The grid's two mirrors give 48 orbits of four letters and 6 words from the
+    middle row, 54 in all; 44 of the 54 take exactly such an orbit, and 10 are not yet explained.
+  - **The seals**: the six orders of יהו on the six ends of space as his ספר יצירה gives them (front
+    and back exchanged against the Gra's text). Opposite ends share the first letter. The inverted form
+    swaps each axis. With ה added, they are the six orders of יהוה ending in ה.
+  - **The twelve circles** (Gross pp. צ-צה): the twelve-word name read row by row, turned one word
+    further in each circle, a 12 × 12 cyclic square; then the same pattern for אהיה (י → א, ו → י). One
+    circle has 48 letters (כוכב, יובל, חיל) and the value 312 = חדש; all twelve have 144 words =
+    מוחלין and 576 letters = תקע"ו.
+  - **The 42**: no source gives a letter-by-letter rule from the verse ("ויש בזה קצת בלבול", פרדס רמונים
+    21.12.5); what they give is the place and the count, three hands of 14 = יד, and the same 42 at the
+    Torah's end (21.12.6).
+  - **The ten names of 72** (understood 2026-12-08; Gross pp. מב-נא, transcribed and checked): 1.100's
+    "עשרה צירופים חמש כנגד חמש … וחמשה מהם מובנים". Two steps alternate. **The understood step** (1 →
+    2, 3 → 4, 5 → 6, 7 → 8) takes each house, three names one under another (1.107: "והו … הזי … לאו …
+    האלוה זיוו"), and makes its nine letters into three words that read ("האלוה זיוו כללי לי אדי וטלו לי
+    אסו מעלה …"); no fixed order, the words decide. **The drawn step** (2 → 3, 4 → 5, 6 → 7) writes the
+    understood name in three bands and weaves them as the 72 is woven from its verses (1.109), exactly.
+    The ninth is the verses straight; the tenth is the ninth from the end ("מהמילה ומהירח לילה …"). The
+    understood five open with 1.183's five circle-names; מפתח השמות's circles are these names, some
+    words moved "להעלים הבנתו" (4.23).
+- **Technique and understanding together.** "ובצרפך ... מה שבראש עם הסוף והסוף עם הראש ... ויתחיל בנחת
+  וימהר עוד וירגיל עצמו ... כדי שיכיר מה שיבוא לו בגלגלי הצירוף" (1.92). The 54 are this exercise done
+  on the 72: opposites joined, every letter once, and the result read as words ("מדתו ואחריו מהוה ואחריו
+  המין", 1.35). The ten names show the two halves side by side: a rule that runs by itself (the weave)
+  and a combining that must be understood (the houses made into words). This is a reading resting on
+  the computing.
+- **Saying it** (1.167-1.181): preparation; six names in eighteen breaths, a breath being one letter
+  drawn out on its vowel (1.169-1.171); five vowels dividing the 21 letters, each letter the vowel of
+  its own name (1.170; Gross p. ע); the head moving with the vowel, facing east: חולם up, קמץ left to
+  right, צירי right to left, חיריק down, שורוק forward (1.171-1.180); twelve sets of six make the 72
+  (1.172); the bands in order (1.170, 1.181).
+- **Not yet understood**: the order of letters within the 54 and the 10 that do not take an orbit;
+  the tenth name's middle band; where מפתח השמות moves its hidden words; 4.24-4.25 (the 72 in fours,
+  "על דמות מלת ברא שית"); the order of אהיה's circles ה-י; 747 and the other signs of 1.213; why each
+  seal goes with its direction.
 
-## 4. ספר הצירוף
-Its division only (way 1 combination in five parts, way 2 reckoning in ten, way 3 exchange lost):
-`notes/abulafia-works.md`. **Not yet read.**
+## 4. ספר הצירוף (read whole and understood 2026-12-08; in full in `notes/sefer-hatzeruf.md`, taught in `chapters/tz-00` to `tz-05`)
+Anonymous in the library, of Abulafia's school; Gross prints it with his works (`sefer-hatzeruf-pdf`).
+Its plan (1.47-1.51): three ways, combination in five parts, reckoning in eleven, exchange in four. The
+manuscript ends in the tenth part of the reckoning: "עד כאן מכתב היד וחבל על דאבדין" (16.3).
+- **Way 1, combination: making words from letters.**
+  - *The whole alphabet* (2.1-2.37): the 231 gates in 21 rows of 11 pairs. Row k pairs the places that
+    add to k − 1 round 22, so each row is a reflection of the circle of 22; an even row joins its two
+    letters on the axis (אל במ … כת), and את"בש, the row of the sum 21, is printed apart (2.5). Ordered,
+    462 (2.36); the alphabet turned, the 22 rotations (2.22-2.27).
+  - *The building* (3.2-3.24): n letters build n! houses, each count from the one before ("תראה מה
+    שבנתה הקודמת לה", 3.3); a letter twice lessens it (3.4). Every list runs in the order of the wheel:
+    each letter heads in turn, the rest following round the circle from it; so the last is the first
+    reversed, read as male and female, פשוט and מורכב (3.14-3.15).
+  - *The partial, the joined, the reckoned* (4-6): a stretch of the word's circle, going down and up
+    (4.9-4.12); a letter carried from word to word, יהו with אחד's א gives אהוי (5.4); a word weighed
+    against one of its number and exchanged, איק for אלף, צרוף for שלום (6.2-6.3): "כף מאזנים תלויה
+    באור השכל".
+- **Way 2, reckoning: making numbers from words.**
+  - *The round reckoning* (7.2-7.76): the alphabet as a circle of numbers whose thousand is א again;
+    the pairs of ten filled to every round number; every way of ten (45); every stretch's number,
+    orders and built number; the three chariots, four pairs round a mover that is half their sum
+    (הנ"ך), held in "ושמר נפש"ך מא"ד".
+  - *The reckonings of a word* (8-16): plain, of the orders (× n!), of the letters' names, of the
+    numbers' names, added (letters and words), preceding (prefix sums), squared, the small kind, letter
+    by letter. Before all, the return: "שאם תגיע בחשבונו עד אלף שתסבבם חלילה ותחזירם לאחד" (8.2),
+    which is the remainder by 999.
+  - What they are for (9.2): combine first, then reckon the whole, "ובזה הדרך יתגלה לך כל סוד שיהיה
+    סתום".
+- **Checked:** every table recomputed (`method-checks.py`, five checks of ספר הצירוף); eleven slips of
+  the print seen on the page and registered (`sources/figures.yaml`: `sefer-hatzeruf-orders`,
+  `-partial`, `-round`, `-reckonings`).
+- **Not yet understood:** 12.4, "שמע ישראל מורה כי יש שם ער"; why את"בש is printed apart; the order of
+  5.5's rows headed יו (ח א ד ה); 4.7's example ובגדאה; 7.69-7.70 "אאךאא שסודם בכב"; how 7.73 reads
+  each mover as one moving four; the group בד of the 120 in another order.
+
+## 4a. סולם העליה (read whole 2026-12-08; in full in `notes/sulam-haaliyah.md`)
+- **A ladder, and its aim is seclusion.** "והם ג"כ כמו סולם לעלות את המעלה ... באמצעות דרכי ההתבודדות
+  והפרישות המבוארים בסוף המאמר ... אשר הם תכלית הכוונה" (sulam-haaliyah 1.1). Ten chapters and one of
+  reckonings (1.2-1.13): counting (n!, n!/k!), the rules of fathers and offspring, the 462 gates as a
+  square cut by its diagonal, division and joining, exchange, חקקן חצבן, skipping, the vowels and the
+  head, seclusion, ten reckonings.
+- **It sends to חיי העולם הבא for the Names** (11.10, 11.15), and agrees with it on the vowels: each
+  letter's own vowel, "ניקוד השוה לאות" (10.3), the same five classes as 1.170 of חיי העולם הבא. So the
+  order of study is סולם העליה, then ספר הצירוף, then חיי העולם הבא.
+- **The order of the training** (11.10): skill in combination and skipping; a verse combined in
+  seclusion for a month or so; questions in dream, then waking; only then permission to say a Name.
+  "כי ידע שמי ... שמע מינה שידיעת השמות מציאותם ומהותם וכוונתם הוא העקר" (10.23).
+- **Not yet understood**: the second order of 2.39-2.55 is described here from its tables, not from a
+  rule the book states; the full sense of 10.15 (why א is paired with each letter of the Name).
 
 ## 5. Who he is, in his words
 - He was born in Saragossa of Aragon ("נולדתי בפרקוסטה של ארגון אשר במלכות ספרד", `otzar-eden-

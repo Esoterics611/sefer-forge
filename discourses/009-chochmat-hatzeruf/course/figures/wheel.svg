@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="Frank Ruhl Libre, David Libre, serif">
+<text x="380.0" y="28.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">סדר הגלגל: כ&quot;ד בתים של אבג&quot;ד</text>
+<circle cx="650" cy="170" r="62" fill="none" stroke="#111" stroke-width="1"/>
+<circle cx="650.0" cy="108.0" r="15" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="650.0" y="114.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">א</text>
+<circle cx="588.0" cy="170.0" r="15" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="588.0" y="176.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ב</text>
+<circle cx="650.0" cy="232.0" r="15" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="650.0" y="238.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ג</text>
+<circle cx="712.0" cy="170.0" r="15" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="712.0" y="176.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ד</text>
+<text x="650.0" y="272.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">אחרי האות שנקבעה,</text>
+<text x="650.0" y="290.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">הנשארות לפי סדר העיגול</text>
+<text x="560.0" y="100.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">א&#x27;</text>
+<rect x="490.0" y="78.0" width="60.0" height="32.0" fill="#e8e8e8" stroke="#111" stroke-width="2"/>
+<text x="520.0" y="101.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">אבגד</text>
+<rect x="418.0" y="78.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="448.0" y="101.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">אבדג</text>
+<rect x="346.0" y="78.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="376.0" y="101.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">אגדב</text>
+<rect x="274.0" y="78.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="304.0" y="101.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">אגבד</text>
+<rect x="202.0" y="78.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="232.0" y="101.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">אדבג</text>
+<rect x="130.0" y="78.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="160.0" y="101.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">אדגב</text>
+<text x="560.0" y="144.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">ב&#x27;</text>
+<rect x="490.0" y="122.0" width="60.0" height="32.0" fill="#e8e8e8" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="520.0" y="145.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">בגדא</text>
+<rect x="418.0" y="122.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="448.0" y="145.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">בגאד</text>
+<rect x="346.0" y="122.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="376.0" y="145.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">בדאג</text>
+<rect x="274.0" y="122.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="304.0" y="145.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">בדגא</text>
+<rect x="202.0" y="122.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="232.0" y="145.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">באגד</text>
+<rect x="130.0" y="122.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="160.0" y="145.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">באדג</text>
+<text x="560.0" y="188.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">ג&#x27;</text>
+<rect x="490.0" y="166.0" width="60.0" height="32.0" fill="#e8e8e8" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="520.0" y="189.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">גדאב</text>
+<rect x="418.0" y="166.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="448.0" y="189.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">גדבא</text>
+<rect x="346.0" y="166.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="376.0" y="189.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">גאבד</text>
+<rect x="274.0" y="166.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="304.0" y="189.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">גאדב</text>
+<rect x="202.0" y="166.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="232.0" y="189.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">גבדא</text>
+<rect x="130.0" y="166.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="160.0" y="189.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">גבאד</text>
+<text x="560.0" y="232.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">ד&#x27;</text>
+<rect x="490.0" y="210.0" width="60.0" height="32.0" fill="#e8e8e8" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="520.0" y="233.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">דאבג</text>
+<rect x="418.0" y="210.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="448.0" y="233.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">דאגב</text>
+<rect x="346.0" y="210.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="376.0" y="233.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">דבגא</text>
+<rect x="274.0" y="210.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="304.0" y="233.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">דבאג</text>
+<rect x="202.0" y="210.0" width="60.0" height="32.0" fill="white" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="232.0" y="233.0" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">דגאב</text>
+<rect x="130.0" y="210.0" width="60.0" height="32.0" fill="white" stroke="#111" stroke-width="2"/>
+<text x="160.0" y="233.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">דגבא</text>
+<text x="340.0" y="280.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">אפור: ראשי השורות, סיבובי העיגול (אבגד בגדא גדאב דאבג). במסגרת: הראשון אבגד והאחרון דגבא, הראשון הפוך</text>
+<text x="340.0" y="300.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">&quot;אבגדהו זכר והדגבא נקבה … אבגדהו פשוט … והדגבא מורכב מהופך&quot; (ספר הצירוף)</text>
+</svg>
