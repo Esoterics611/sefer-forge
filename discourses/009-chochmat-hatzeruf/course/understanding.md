@@ -95,6 +95,19 @@ text and, where it can be, computed and checked; **not yet** is said plainly.
     נו"ן 253 = נברא, and זמן + נברא = 350 = שמי; רי"ש יו"ד וא"ו 543 = אהיה אשר אהיה, and א"ך with
     final ך = 500 is 21 and 501; the three tenses written as triangles, 32 + 64 + 110 = 206 = כ"ו +
     פנים (1.165).
+- **Found while building the website** (2026-12-08, `app/`, data by `scripts/build-course-app.py`,
+  which fails if any item does not hold):
+  - **Every reckoning gathered from the book holds**, 33 of them from 1.18 to 1.223, each side by its
+    plain value (or as the book says: אנכי with א as a thousand, 1080 = 5 × 216 (1.101); יהוה squared
+    letter by letter, 186 = מקום (1.160)). Among them ויסע = חכמה ובינה = מלאך האדמה = 146 (1.163):
+    ויסע is the first word of the 72's first verse, "בשם ויסע שסודו חכמה ובינה"; קמץ = כדור =
+    מקיף = מפיק = 230 (1.178); מלאכתו = כל מעשיו היו = 497 (1.222); כי טוב = כח יט = כי טח = 47
+    (1.223).
+  - **Every combination of the same letters holds**, 12 of them: גן עדן / עד נגן (1.31), סמר אלי הוה /
+    מסר אליהו ה (1.105), בקם שדי / דבקי שם (1.123), משה אליהו / שם האלוהי (1.127), אצן / צאן (1.157),
+    זמן מקום / זן ממקום (1.160), כי יד על כס יה / כי יעיד הסכל / כי ידע הכסיל (1.163), צרי / יצר
+    (1.178), ים יבשה / יה מיבש (1.187), ויהי ערב / ויה יערב (1.220), יהי אור / הוא ריי (1.221),
+    מלאכתו / אות מלך / תו מלאך (1.222).
 - **Not yet understood**: the order of letters within the 54 and the 10 that do not take an orbit;
   the tenth name's middle band; where מפתח השמות moves its hidden words; 4.24-4.25 (the 72 in fours,
   "על דמות מלת ברא שית"); the order of אהיה's circles ה-י; 747 and the other signs of 1.213 (all the

@@ -564,16 +564,13 @@ def fifty_four_entries(text: str) -> list[tuple[str, list[tuple[str, str]]]]:
     return out
 
 
-@check
-def fifty_four():
-    r = Result("The 54 names from the four corners of the 72", "chayei-haolam-haba 1.35, 1.37-1.90; Gross pp. יב-טז")
-    r.need(quoted(CHB, "1.35", "וממנו יוצא בד' זוויותיו שם המתחיל מדתו ואחריו מהוה ואחריו המין"),
-           "1.35: from the 72 'בד' זוויותיו', beginning מדתו, מהוה, המין", "1.35's words not found")
+def fifty_four_data() -> dict:
+    """The 54 of 1.35-1.90 as the check settles them (the typed copy, its slips read right in Gross,
+    the registered slips set right), and the cell of the 216 each letter is taken from."""
     N = the72()
     grid = letter_grid(N)
     typed = fifty_four_entries(" ".join(S.clean(para(CHB, f"1.{i}")) for i in range(37, 91)))
     gross = fifty_four_entries(gross_text("L15042", "L15096"))
-    r.need(len(typed) == len(gross) == 54, "54 names in each copy", f"typed {len(typed)}, Gross {len(gross)}")
     names_at = {}
     for row, names in enumerate(name_grid(N)):
         for col, n in enumerate(names):
@@ -604,7 +601,7 @@ def fifty_four():
         if sum((Counter(n for _, n in best[1]) & want).values()) >= 3:
             return "".join(l for l, _ in best[1]), best[1]
         return None
-    final, slips = [], []
+    final, slips, bad = [], [], []
     for w, parts in typed:
         parts = fixed(parts)
         if fits(w, parts):
@@ -615,16 +612,8 @@ def fifty_four():
             slips.append(f"{w} ← {' '.join(n for _, n in parts)} (typed); Gross: {g[0]} ← {' '.join(n for _, n in g[1])}")
             final.append((g[0], fixed(g[1])))
         else:
-            r.bad(f"{w}: {parts} fits the rule in neither copy")
+            bad.append(f"{w}: {parts} fits the rule in neither copy")
             final.append((w, parts))
-    r.ok(f"{len(final) - len(slips)} of 54 as the typed copy gives them: each word's four letters are "
-         "the letters it names, each in the name of the 72 it names")
-    if slips:
-        r.ok(f"{len(slips)} slips of the typed copy, read right in Gross and fitting the rule: " + "; ".join(slips))
-    for e in figure("chayei-haolam-haba-54").get("print_errors") or []:
-        if base(e["printed"]) in used_alias:
-            r.ok(f"known, seen on the page {e['seen']} (sources/figures.yaml chayei-haolam-haba-54): {e['where']} "
-                 f"name {e['printed']} where the 72 has {e['rule']}")
     # every letter of the 216 used once: match each letter to a cell of its source name
     slots = []
     for w, parts in final:
@@ -642,6 +631,31 @@ def fifty_four():
                     return True
         return False
     got = sum(aug(i, set()) for i in range(len(slots)))
+    cells = {i: cell for cell, i in match.items()}
+    return dict(N=N, grid=grid, typed=typed, gross=gross, names_at=names_at, final=final, slips=slips,
+                bad=bad, used_alias=used_alias, slots=slots, match=match, got=got,
+                cells=[cells.get(i) for i in range(len(slots))])
+
+
+@check
+def fifty_four():
+    r = Result("The 54 names from the four corners of the 72", "chayei-haolam-haba 1.35, 1.37-1.90; Gross pp. יב-טז")
+    r.need(quoted(CHB, "1.35", "וממנו יוצא בד' זוויותיו שם המתחיל מדתו ואחריו מהוה ואחריו המין"),
+           "1.35: from the 72 'בד' זוויותיו', beginning מדתו, מהוה, המין", "1.35's words not found")
+    d = fifty_four_data()
+    N, grid, typed, gross, names_at = d["N"], d["grid"], d["typed"], d["gross"], d["names_at"]
+    final, slips, used_alias, slots, got = d["final"], d["slips"], d["used_alias"], d["slots"], d["got"]
+    r.need(len(typed) == len(gross) == 54, "54 names in each copy", f"typed {len(typed)}, Gross {len(gross)}")
+    for b in d["bad"]:
+        r.bad(b)
+    r.ok(f"{len(final) - len(slips)} of 54 as the typed copy gives them: each word's four letters are "
+         "the letters it names, each in the name of the 72 it names")
+    if slips:
+        r.ok(f"{len(slips)} slips of the typed copy, read right in Gross and fitting the rule: " + "; ".join(slips))
+    for e in figure("chayei-haolam-haba-54").get("print_errors") or []:
+        if base(e["printed"]) in used_alias:
+            r.ok(f"known, seen on the page {e['seen']} (sources/figures.yaml chayei-haolam-haba-54): {e['where']} "
+                 f"name {e['printed']} where the 72 has {e['rule']}")
     r.need(got == 216 == len(slots),
            "every one of the 216 letters of the 72 is taken once and once only: 54 × 4 = 216 = 72 × 3",
            f"{got} of {len(slots)} letters placed on distinct cells")

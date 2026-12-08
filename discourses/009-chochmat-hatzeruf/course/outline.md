@@ -30,6 +30,9 @@ else is context and more dimensions beyond the core, which is Abulafia."
    by the build, student read (`notes/student-read-he-part3.md`) and proofed. **Next: the website**,
    visual demonstrations of the work in חיי העולם הבא (Ronnie: "the web app is the visual
    demonstrations of the work in the abulafia book").
+   Done (2026-12-08): the website, `app/` (ten stations, `index.html`, `app.js`, `app.css`, and
+   `data.js` built and checked by `python scripts/build-course-app.py`), checked in Chromium at
+   desktop and phone widths and published privately as an artifact.
 1. **Understand Abulafia** (`understanding.md`, kept as it grows): read חיי העולם הבא and ספר
    הצירוף whole, then his other works (`sources/abulafia/README.md`), with the map in
    `notes/abulafia-works.md`. Compute every table and figure they give (the 54 names "from four
