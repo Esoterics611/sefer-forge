@@ -11,11 +11,13 @@ reproduced (plan-tools.md §3).
 
     python scripts/build-course-app.py          → discourses/009-chochmat-hatzeruf/app/data.js
     python scripts/build-course-app.py --check  → assert only
+    python scripts/build-course-app.py --site   → and copy the app to site/he/tzeruf/ (then deploy-site.sh)
 """
 from __future__ import annotations
 
 import importlib.util
 import json
+import shutil
 import sys
 from collections import Counter
 from itertools import product
@@ -30,6 +32,8 @@ from namelib import (VALUE, FINAL_VALUE, base, plain, gematria, thousands_to_uni
                      unweave, weave, distinct_permutations, letter_grid)
 
 OUT = ROOT / "discourses" / "009-chochmat-hatzeruf" / "app" / "data.js"
+SITE = ROOT / "site" / "he" / "tzeruf"
+APP_FILES = ["index.html", "app.css", "app.js", "hazkara.html", "hazkara.css", "hazkara.js", "data.js"]
 CHB = "chayei-haolam-haba"
 PARAS = {k: plain(mc.S.clean(v)) for k, v in mc.S.paragraphs(CHB).items() if k.startswith("1.")}
 
@@ -255,6 +259,88 @@ def build() -> dict:
             ((0, 2), "ו", "1.195")]
     assert "".join(ch for _, ch, _ in said) == "".join(T[2][:3])
 
+    # the whole recitation (1.167-1.195): the first way, the 72 by its three verses, six names in
+    # eighteen breaths, each letter on its vowel with the head; then the last way, the five circles of
+    # the understood names, 24 houses each, every letter on its point of the body, the parts named in
+    # the way's own form (Gross p. פה, the figure of 1.194)
+    pos3 = ["ראש", "תוך", "סוף"]
+    fw = mc.figure("chayei-haolam-haba-five-ways")["rows"]
+    assert all(w[0] == "ה" and base(w[1:]) == base(p) for w, p in zip(fw[0], pos3))   # "בשם הראשון הם קדמו לאברים"
+    for row in fw[1:4]:                                                              # "האברים קדמו לאותיות"
+        assert len({w[-1] for w in row}) == 1 and all(base(w[:-1]) == base(p) for w, p in zip(row, pos3))
+    assert sorted(row[0][-1] for row in fw[1:4]) == sorted("יהו")   # "בשלשה ... נחתם אחריהם שם הקודש יה"ו"
+    assert all(w[-1] == "א" for w in fw[4])                           # "והראשון בחותם ה' והאחרון בחותם א'"
+    for (r, c), _l, a in said:                 # the nine points as 1.187-1.195 name them in the first way
+        name = f"{pos3[c]} {fw[0][r]}"
+        if name == "ראש הסוף":                 # the copy "ראש תוך הסוף"; Gross p. פא "ראש הסוף ל"
+            q("1.188", "ראש תוך הסוף")
+            q("L18279", "ושוב עוד להזכיר ראש הסוף", "chayei-haolam-haba-gross")
+        else:
+            q(a, name)
+    opening = {2: 'הא"ל וה"ז יו"ו', 4: 'הו"ד מה"ל לי"ו', 6: 'סל"ה וו"ז כה"ו', 8: 'סמרא"ל יהו"ה',
+               10: 'מה"מ יל"ה ומ"ה יר"ח'}
+    rings = []
+    for k, op in opening.items():
+        q("1.183", op)
+        lets = base(op.replace('"', "").replace(" ", ""))
+        assert base("".join(T[k])).startswith(lets), k
+        assert len(T[k]) == 72 and all(len(w) == 3 for w in T[k])
+        assert Counter(base("".join(T[k]))) == Counter(base("".join(N))), k
+        rings.append({"k": k, "houses": [T[k][3 * h:3 * h + 3] for h in range(24)], "forms": fw[len(rings)]})
+    assert sum(len("".join(w)) for r_ in rings for w in r_["houses"]) == 5 * 216   # "רי"ו פעמים" each
+    assert " ".join(N[:6]) == "והו ילי סיט עלמ מהש ללה" and N[71] == "מומ"
+    assert [base(w.replace('"', "")) for w in 'נת"ה הא"א יר"ת שא"ה רי"י או"מ לכ"ב וש"ר'.split()] == N[24:32]
+    assert " ".join(N[48:54]) == "והו דני החש עממ ננא נית"
+    hz = {
+        "rings": rings, "pos": pos3, "order": [[r, c] for (r, c), _l, _a in said],
+        "banners": mc.figure("chayei-haolam-haba-banners")["rows"],
+        "q": {
+            "place": q("1.167", "ובחר לך מקום מיוחד שלא ישמע קולך לשום אדם"),
+            "start": q("1.169", "והחל להזכיר בכוונה שלימה בניגון ישר ונחמד ונעים"),
+            "east": q("1.178", "כי פניך אתה צריך שיהיו לצד מזרח"),
+            "six": q("1.169", "ששה ששה שמות משמות הקדושים בשמונה-עשר נשימות"),
+            "open1": q("1.169", "והו ילי סיט עלמ מהש ללה"),
+            "v1": q("1.169", 'אחר שהזכיר כ"ד שמות שסימנם "דודי צח ואדום"'),
+            "v2": q("1.170", "ואם חס ושלום לא קבלת דבור מפסוק ראשון שהזכרת כראוי, שוב עוד מפסוק שני"),
+            "open2": q("1.170", 'נת"ה הא"א יר"ת שא"ה רי"י או"מ לכ"ב וש"ר'),
+            "v3": q("1.181", "עוד והחל מן הפסוק השלישי. ועשה בו כאשר עשית לראשונים"),
+            "open3": q("1.181", "והו דני החש עממ ננא נית"),
+            "breath": q("1.170", "שתנשום בכל אות ואות, נשימה נמשכת אחר הניקוד אשר בה"),
+            "nod": q("1.170", "ונענע ראשך בציור הנקודה אשר באות שאתה מזכירה"),
+            "level": q("1.171", "אל תטה ראשך לא לימין ולא לשמאל ולא למעלה ולא למטה כלל, אבל ישר את ראשך "
+                                "בשווה כאילו הוא בכף מאזניים"),
+            "up": q("1.171", "תניע ראשך לצד מעלה כנגד השמים, וסגור עיניך ופתח פיך"),
+            "hold": q("1.171", "אל תוריד ראשך עד שתשלים הכל"),
+            "rest": q("1.171", "בין כל אות ואות יש לך רשות להמתין, לתקן עצמך ולנשום כשיעור שלש נשימות "
+                               "מנשימת ההזכרה"),
+            "ltr": q("1.178", "והנע ראשך מהשמאל אל הימין באורך כצורת קו ישר"),
+            "back": q("1.178", "ואחר כך שוב והשב ראשך אל פני המזרח אשר לפניך"),
+            "bow": q("1.178", "והשתחווה למטה מעט והשלם הכל כאחד"),
+            "rtl": q("1.178", "ונענע ראשך מהימין אל השמאל, היפך מן הקמץ"),
+            "down": q("1.179", "ונענע לראשך למטה כצורת המשתחווה לפני השם"),
+            "fwd": q("1.179", "ואל תעלה ראשך ואל תורידהו, כי אם הכל בדרך ישרה"),
+            "end72": q("1.169", "אל סופם שהוא שם מום"),
+            "done72": q("1.181", "ותקבל ממנו מה שיחפוץ השם לתת לך, הודה השם"),
+            "last": q("1.183", "עוד דרך ההזכרה האחרונה"),
+            "banners": q("1.183", "והכוונה הראשונה היא שיצייר שיש ארבע מחנות שכינה או משכן סביביו וד' דגלי "
+                                  "חמדה בצורות עגולות סובבים המחנה החמישית"),
+            "houses": q("1.183", 'וכל אחד כולל כ"ד בתי"ם'),
+            "limbs": q("1.183", 'ומשם מניע תנועת אבריו בכ"ד בתים ומזכיר אות ורואה בספר ונושם ועוד חוזר '
+                                "מהספר וסותם עיניו ומכוון דעתו"),
+            "see": q("1.187", "וצייר תוך ראשך כאלו אתה מעיין ורואה אמצע מוחך ונקודתו האמצעית במחשבותיך "
+                              "ואתה רואה עליה אות ה' חקוק"),
+            "nine": q("1.187", "ותנשום אם תרצה ג' נשימות שהם נשימה אחת יוצאת מ-ג' מקומות בכל פעם והכל ט' "
+                               "נשימות"),
+            "ask": q("1.188", "הזכירם כמי ששואל בנחת לאחד מה אות שומר נקודה פלוני"),
+            "one": q("1.188", "ואל תנשום בין הזכרת מקום אבריך ובין הזכרת האות ההיא המושלת על האבר ההוא"),
+            "listen": q("1.188", 'ואעפ"י שתעמוד מעט בינתיים להאזין יהיה הכל בנשימה אחת'),
+            "ways": q("1.193", "בשם הראשון הם קדמו לאברים ואולם בארבעה שמות אחרים האברים קדמו לאותיות"),
+            "aram": q("1.195", "והבן למה נזכרו האחרונים בלשון ארמית"),
+            "all": q("1.195", "וכזה תעשה לכל הבתים"),
+            "n216": q("1.195", 'ועולים בכל שם רי"ו פעמים נזכרים'),
+        },
+    }
+
     reck = []
     for anchor, sides, note in RECKON:
         ss = [side(s) for s in sides]
@@ -306,7 +392,7 @@ def build() -> dict:
                   "gra": gra, "typed": typed},
         "vowelOf": vowel_of, "points": point, "head": [{"v": v, "m": m, "q": qq} for v, m, qq in head],
         "body": [{"r": r, "c": c, "l": l, "a": a} for (r, c), l, a in said],
-        "reck": reck, "ana": ana, "quotes": quotes,
+        "reck": reck, "ana": ana, "quotes": quotes, "hz": hz,
         "value": VALUE, "bigValue": FINAL_VALUE,
     }
 
@@ -315,13 +401,20 @@ def main(argv: list[str]) -> int:
     data = build()
     if "--check" in argv:
         print(f"ok: {len(data['f54'])} of the 54, {len(data['ten'])} names, {len(data['reck'])} reckonings, "
-              f"{len(data['ana'])} combinations, {sum(map(len, data['quotes'].values()))} quotations")
+              f"{len(data['ana'])} combinations, {sum(map(len, data['quotes'].values()))} quotations; "
+              f"the recitation: 216 letters on the vowels, {5 * 216} on the points in {len(data['hz']['rings'])} "
+              f"circles, {len(data['hz']['q'])} quotations")
         return 0
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("// generated by scripts/build-course-app.py from the checks; do not edit\n"
                    "window.CH = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n",
                    encoding="utf-8")
     print(f"→ {OUT.relative_to(ROOT)} ({OUT.stat().st_size // 1024} KB)")
+    if "--site" in argv:     # the app on the site, as it is here (scripts/deploy-site.sh publishes site/)
+        SITE.mkdir(parents=True, exist_ok=True)
+        for name in APP_FILES:
+            shutil.copyfile(OUT.parent / name, SITE / name)
+        print(f"→ {SITE.relative_to(ROOT)}/ ({len(APP_FILES)} files)")
     return 0
 
 

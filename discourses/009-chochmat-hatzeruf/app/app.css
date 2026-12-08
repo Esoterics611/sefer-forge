@@ -22,6 +22,8 @@ button.act{background:var(--red);border-color:var(--red);color:#fff;font-weight:
 .top{padding:18px max(4vw,16px) 0;border-bottom:1px solid var(--rule);background:var(--paper)}
 .brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
 .sub{margin:0;color:var(--mute);font-size:15px}
+.hzlink{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:6px;background:var(--red);color:#fff;text-decoration:none;font-weight:500}
+.hzlink:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .tabs{display:flex;gap:2px;margin-top:12px}
 .scroll{overflow-x:auto}
 .tabs a{flex:none;display:block;padding:10px 14px 12px;color:var(--ink);text-decoration:none;font-family:"Frank Ruhl Libre",serif;font-size:18px;border-bottom:3px solid transparent}

@@ -108,6 +108,27 @@ text and, where it can be, computed and checked; **not yet** is said plainly.
     זמן מקום / זן ממקום (1.160), כי יד על כס יה / כי יעיד הסכל / כי ידע הכסיל (1.163), צרי / יצר
     (1.178), ים יבשה / יה מיבש (1.187), ויהי ערב / ויה יערב (1.220), יהי אור / הוא ריי (1.221),
     מלאכתו / אות מלך / תו מלאך (1.222).
+- **Found while building the animation of the whole recitation** (2026-12-08, `app/hazkara.html`,
+  data `hz` by `scripts/build-course-app.py`, which fails if any item does not hold):
+  - **The two figures of the last way are in Gross**, though the typed copy has neither: p. עו
+    (1.183, "וזהו הציור") is four circles of יהו"ה around a box ל"ב ע"ב; p. פה (1.194) is a table of
+    the five ways' names of the parts: הראש התוך הסוף; ראשי תוכי סופי; ראשו תוכו סופו; ראשה תוכה
+    סופה; קמא מציעא בתרא. It is the key to 1.193: in the first way the added letter (ה) comes before,
+    in the other four after. The three in the holy tongue end in י, ו, ה, which is יה"ו, and the last
+    is Aramaic, sealed with א; 1.195 asks "והבן למה נזכרו האחרונים בלשון ארמית". Both are registered
+    in `sources/figures.yaml` (`chayei-haolam-haba-banners`, `-five-ways`). So the Hebrew book's
+    chapter c09 is wrong to call both lost and to read the 1.194 figure as the body; it is to be
+    corrected.
+  - **Gross 1.188 reads "ושוב עוד להזכיר ראש הסוף"** (line L18279); the typed copy has "ראש תוך
+    הסוף". The order of the nine points is what the paragraphs name: 1 תוך הראש, 2 תוך הסוף, 3 ראש
+    הסוף, 4 סוף הסוף, 5 ראש התוך, 6 תוך התוך, 7 סוף התוך, 8 ראש הראש, 9 סוף הראש.
+  - **Each of the five circles has exactly the 72's letters**: the five understood names (2, 4, 6,
+    8, 10 of the ten) each open with the house 1.183 names, are 72 words of three letters, and have
+    the same letters as the 72. So each circle is 24 houses × 9 letters = 216, and the five are 1080
+    (1.195).
+  - **Readings, not stated in the text** (the animation shows them as such): the tenth name's houses
+    taken as its words three by three in the order it is listed; and in ways 2-5 each point named by
+    its position word (ראש, תוך, סוף) with that way's form of the part (e.g. "תוך קמא").
 - **Not yet understood**: the order of letters within the 54 and the 10 that do not take an orbit;
   the tenth name's middle band; where מפתח השמות moves its hidden words; 4.24-4.25 (the 72 in fours,
   "על דמות מלת ברא שית"); the order of אהיה's circles ה-י; 747 and the other signs of 1.213 (all the

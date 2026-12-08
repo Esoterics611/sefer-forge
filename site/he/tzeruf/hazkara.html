@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ההזכרה כולה</title>
+<meta name="claude:search" content="An animated Hebrew guide that goes through the whole recitation of the 72-letter Name as the book Chayei Ha-Olam Ha-Ba teaches it: first the 72 names by their three verses, each letter on screen with its vowel, the breath drawn out and the head moving up, down, left, right or forward; then the five circles of the understood names, 24 houses each, every letter set on its point of the body. A large pointed letter inside a breath ring, the head seen from above and from the side, the body with its nine points, and rings that fill as the circles are completed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hazkara.css">
+</head>
+<body>
+<div class="prog" aria-hidden="true"><i id="prog"></i></div>
+<header class="top">
+  <div class="brand">
+    <h1>ההזכרה כולה</h1>
+    <a class="back" href="index.html">כל הצירופים של הספר</a>
+  </div>
+  <p class="where" id="where" aria-live="polite"></p>
+</header>
+
+<main class="hz">
+  <section class="stage" aria-label="האות הנזכרת">
+    <div class="center" id="center">
+      <svg class="ring" id="ring" viewBox="-110 -110 220 220" aria-hidden="true">
+        <circle r="100" class="track"/>
+        <circle r="100" class="rest" id="rest-arc" transform="rotate(-90)"/>
+        <circle r="100" class="breath" id="breath-arc" transform="rotate(-90)"/>
+      </svg>
+      <div class="letterbox" id="letterbox">
+        <div class="pname" id="pname"></div>
+        <div class="letter" id="letter"><span class="pt" id="l-pt"></span><span class="bare" id="l-bare"></span></div>
+        <div class="vname" id="vname"></div>
+      </div>
+    </div>
+    <div class="figure" id="figure">
+      <div class="views" id="views">
+        <figure><svg id="v-top" viewBox="-110 -118 220 220" aria-label="הראש מלמעלה"></svg><figcaption>מלמעלה</figcaption></figure>
+        <figure><svg id="v-side" viewBox="-120 -110 240 220" aria-label="הראש מן הצד"></svg><figcaption>מן הצד</figcaption></figure>
+      </div>
+      <svg id="v-body" viewBox="0 0 600 540" aria-label="תשע הנקודות בגוף" hidden></svg>
+    </div>
+    <div class="card" id="card" hidden></div>
+    <div class="phase" id="phase"></div>
+    <div class="book" id="book"></div>
+  </section>
+
+  <section class="under">
+    <div class="strip" id="strip" aria-label="השמות שבנשימות האלה"></div>
+    <div class="ctl">
+      <button id="prev" aria-label="האות הקודמת">→</button>
+      <button id="play" class="act">התחל</button>
+      <button id="next" aria-label="האות הבאה">←</button>
+      <label class="pace">נשימה <input type="range" id="pace" min="1" max="10" step="0.5" value="5"> <output id="pace-o">5 שניות</output></label>
+      <div class="seg" id="rest" role="group" aria-label="מנוחה בין אות לאות">
+        <span>מנוחה בין אות לאות</span>
+        <button data-v="0">0</button><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button>
+      </div>
+    </div>
+    <p class="left" id="left"></p>
+  </section>
+
+  <aside class="map" aria-label="העיגולים">
+    <h2>העיגולים</h2>
+    <div class="rings" id="rings"></div>
+    <p class="note">לחיצה על חלק של עיגול מביאה אל השם או אל הבית שבו.</p>
+  </aside>
+</main>
+
+<footer class="foot">
+  הסדר, הניקוד, תנועות הראש, הנשימות ותשע הנקודות לפי חיי העולם הבא, פסקאות 167 עד 195 (ההעתקה המודפסת), וציורי הספר בעמודי גרוס עו ופה; כל אות וכל מובאה נבדקות מול המקורות כשהדף נבנה.
+</footer>
+<script src="data.js"></script>
+<script src="hazkara.js"></script>
+</body>
+</html>

@@ -33,6 +33,13 @@ else is context and more dimensions beyond the core, which is Abulafia."
    Done (2026-12-08): the website, `app/` (ten stations, `index.html`, `app.js`, `app.css`, and
    `data.js` built and checked by `python scripts/build-course-app.py`), checked in Chromium at
    desktop and phone widths and published privately as an artifact.
+   Done (2026-12-08): the whole recitation as one animation, `app/hazkara.html` (the 72 by its three
+   verses on the vowels, breath and head, then the five circles on the nine points of the body,
+   1080 letters), checked in Chromium (playback, jumps and resume after reload). It is on the site at
+   https://esoterics611.github.io/he/tzeruf/, made by `python scripts/build-course-app.py --site`.
+   **Open:** the Hebrew book's chapter `he/c09-chotamot.md` says the figures of 1.183 and 1.194 were
+   lost. Gross prints both: the four circles of יהו"ה around ל"ב ע"ב (p. עו) and the five ways' names
+   of the parts (p. פה). The chapter is to be corrected, and the book rebuilt and proofed.
 1. **Understand Abulafia** (`understanding.md`, kept as it grows): read חיי העולם הבא and ספר
    הצירוף whole, then his other works (`sources/abulafia/README.md`), with the map in
    `notes/abulafia-works.md`. Compute every table and figure they give (the 54 names "from four

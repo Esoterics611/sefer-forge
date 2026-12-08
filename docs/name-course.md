@@ -285,7 +285,18 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
    (`data.js`) is computed and asserted by `python scripts/build-course-app.py` (`--check`) from
    `scripts/method-checks.py` (`fifty_four_data()` and the rest) and `sources/figures.yaml`; every
    quotation is found in its paragraph and every reckoning's sides are equal, or the build fails.
-   Published privately as an artifact ("צירופי חיי העולם הבא"); on the site only when Ronnie says.
+   Published privately as an artifact ("צירופי חיי העולם הבא").
+   ✓ The whole recitation as one animation (Ronnie, 2026-12-08: "go through that entire meditation
+   showing each letter on the screen with the vowel and head movement etc and progress through
+   them"): `app/hazkara.html` (`hazkara.js`, `hazkara.css`), 1308 steps. The first way is the 72
+   by its three verses, each letter on its vowel with its breath, the head's movement (1.171-1.179)
+   and the rest between letters. The last way is the five circles of 1.183, 24 houses each, every
+   letter on its point of the body (1.187-1.195), 5 × 216 = 1080. The data (`hz` in `data.js`, 37
+   quotations found at their paragraphs) is asserted by `build-course-app.py`. Gross's two figures
+   of the chapter, p. עו and p. פה, are registered in `sources/figures.yaml` and drawn on its cards.
+   ✓ On the site (Ronnie, 2026-12-08: "publish this webpage and your new animation in a github
+   page"): `python scripts/build-course-app.py --site` copies the app to `site/he/tzeruf/`, with a
+   card in both library pages, at https://esoterics611.github.io/he/tzeruf/.
 
 ## 10. Rules for every session on the course
 
