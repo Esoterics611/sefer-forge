@@ -701,7 +701,7 @@ def twelve_word_name():
 
 @check
 def forty_two_name():
-    r = Result("The name of 42 letters: Genesis 1:1-2 from its ב to the ב of ובהו", "chayei-haolam-haba 1.33; pardes-rimonim 21.12.3; Gross p. יא")
+    r = Result("The name of 42 letters: Genesis 1:1-2 from its ב to the ב of ובהו", "chayei-haolam-haba 1.33; pardes-rimonim 21.12.3-6; Gross p. יא")
     r.need(quoted(CHB, "1.33", "מן ב' של בראשית עד ב' של בוהו"), "1.33: 'מן ב' של בראשית עד ב' של בוהו'",
            "1.33's words not found")
     w = "pardes-rimonim"
@@ -716,8 +716,29 @@ def forty_two_name():
     r.need("".join(heads) == base(names),
            "Gross's figure is the 42 as seven rows of six, each letter the head of a word (אנא בכח גדלת ימינך "
            "תתיר צרורה …), its heads the letters פרדס רמונים gives", f"heads {''.join(heads)}")
-    r.todo("how the 42 letters of the name come from the 42 letters of the verse: Abulafia says only "
-           "'נודע מצירופו'; פרדס רמונים 21.12 discusses it (to read)")
+    r.need(quoted(w, "21.12.5", "ויש בזה קצת בלבול") and quoted(w, "21.12.5", "ג' ידות"),
+           "פרדס רמונים gives no rule from the verse's letters to the name's: 'הנה בפירוש שמוצא השם הזה הוא מפסוק "
+           "בראשית עד ב' של ובה\"ו, ויש בזה קצת בלבול' (21.12.5); Abulafia: 'והוא נודע מצירופו ויוצא מן פסוק ראשון "
+           "שבתורה' (1.33)", "21.12.5's words not found")
+    hands = ["בראשיתבראאלהימ", "אתהשמימואתהארצ", "והארצהיתהתהווב"]
+    r.need("".join(hands) == v and all(len(h) == 14 == gematria("יד") for h in hands),
+           "what it gives instead is the verse in 'ג' ידות', three hands of 14 = יד: 'בראשית ברא אלה ימ' (יד הגדולה), "
+           "'אתהש מימואתהא רצ' (יד רמה), 'והארצה יתהתהו וב' (יד החזקה), 21.12.5", "the hands are not 3 × 14")
+    end = base("ולכל היד החזקה ולכל המורא הגדול אשר עשה משה לעיני כל")
+    r.need(len(end) == 42 and quoted(w, "21.12.6", "ולכל היד החזקה"),
+           "and the same 42 at the Torah's end, 'ולכל היד החזקה … לעיני כל' (Deut. 34:12 to before ישראל), again "
+           "three hands of 14 (21.12.6): the Torah opens and closes with 42 letters", f"{len(end)} letters")
+    A = "אבגדהוזחטיכלמנסעפצקרשת"
+    N = base(names)
+    shift = {(A.index(n) - A.index(c)) % 22 for c, n in zip(v, N)}
+    atb = sum(A[21 - A.index(c)] == n for c, n in zip(v, N))
+    alb = sum(A[(A.index(c) + 11) % 22] == n for c, n in zip(v, N))
+    sums = [(gematria(v[6 * i:6 * i + 6]), gematria(N[6 * i:6 * i + 6])) for i in range(7)]
+    r.ok(f"tested here, letter against letter: no single shift (the shifts are {len(shift)} different), את\"בש fits "
+         f"{atb} of 42, אל\"בם {alb}, and no word of six has the number of its six letters of the verse "
+         f"({sum(a == b for a, b in sums)} of 7); ten of the name's letters (ג ד ז ח ט כ נ ע פ ק) are not in the verse at all")
+    r.todo("a letter-by-letter derivation, if any source gives one: none in the library does; the sources give the "
+           "place (the verse), the count (42 = 3 hands of 14) and the name, and say no more")
     return r
 
 
@@ -812,55 +833,137 @@ def twelve_circles():
     return r
 
 
+def ten_names() -> dict[int, list[str]]:
+    """The ten names of 72 as Gross prints them in חיי העולם הבא (pp. מב-נא), with the slips
+    registered and seen on the page set right (figure chayei-haolam-haba-ten-names)."""
+    fig = figure("chayei-haolam-haba-ten-names")
+    out = {int(k): [base(w) for w in v] for k, v in fig["rows"].items()}
+    for e in fig.get("print_errors") or []:
+        m = re.search(r"word (\d+)", e["where"])
+        if seen(e) and m and out[int(e["at"])][int(m[1]) - 1] == base(e["printed"]):
+            out[int(e["at"])][int(m[1]) - 1] = base(e["rule"])
+    return out
+
+
+def odd_houses(names: list[str]) -> list[list[str]]:
+    """The houses of a name printed row by row: the three names one under another in each
+    column of a band (1.107: 'הראשון והו והתשיעי הזי ובשבעה עשר שהוא לאו')."""
+    return [[names[b * 24 + r * 8 + c] for r in range(3)] for b in range(3) for c in range(8)]
+
+
+def letters(ws) -> str:
+    return "".join(sorted("".join(ws)))
+
+
+@check
+def ten_names_check():
+    r = Result("The ten names of 72: five understood, five drawn from them", "chayei-haolam-haba 1.100, 1.105-1.111; Gross pp. מב-נא")
+    T = ten_names()
+    N = the72()
+    r.need(quoted(CHB, "1.106", "מן ויסע יוצא והו ומן והו יוצא האל ומן האל יוצא היו ומן היו יוצא הוד ומן הוד יוצא הול ומן הול יוצא סלה ומן סלה יוצא סמא ומן סמא יוצא סמר")
+           and [T[k][0] for k in range(1, 9)] == ["והו", "האל", "היו", "הוד", "הול", "סלה", "סמא", "סמר"],
+           "the chain of 1.106, 'מן ויסע יוצא והו ומן והו יוצא האל … ומן סמא יוצא סמר', is the first word of "
+           "Gross's pages מב-מט; the ninth opens ווו and the tenth מהמ (pp. נ-נא)", "the openings differ")
+    r.need(T[1] == N, "the first is the 72 itself, word for word as מפתח השמות prints it (p. מב)",
+           "the first is not the 72")
+    r.need(quoted(CHB, "1.107", "ודע כי שם השני הוא יוצא מתוך שלשה שמות מצורפים והם הראשון והו והתשיעי הזי ובשבעה עשר שהוא לאו"),
+           "1.107: the second comes from three names together, 'הראשון והו והתשיעי הזי ובשבעה עשר שהוא לאו': "
+           "a house, the three names one under another in a column of a band (1.108)", "1.107's words not found")
+    for k in (2, 4, 6, 8):
+        H = odd_houses(T[k - 1])
+        same = [h + 1 for h in range(24) if letters(H[h]) == letters(T[k][3 * h:3 * h + 3])]
+        r.need(len(same) == 24,
+               f"name {k} ({' '.join(T[k][:3])} …): each of its 24 groups of three is one house of name {k - 1} "
+               f"({' '.join(H[0])} …), its nine letters made into three words", f"name {k}: {24 - len(same)} houses differ")
+    r.ok("and the words are meant to be read: the second, house by house, runs 'האלוה זיוו כללי לי אדי וטלו לי "
+         "אסו מעלה …' (Gross reads it so, introduction p. קסט): these are the five 'מובנים' of 1.100, 'ואמנם הדרכים "
+         "החמשה יוצאים מן החמשה וחמשה מהם מובנים'. No one order of the nine letters makes them: the order is chosen "
+         "for the words")
+    r.need(quoted(CHB, "1.109", "ותחלקהו ג\"כ לשלשה חלקים וכתבהו בשורה הראשונה בתחילתה האל"),
+           "1.109: the understood name is divided again into three parts and written in rows as the first was "
+           "('ותחלקהו ג\"כ לשלשה חלקים וכתבהו בשורה הראשונה בתחילתה האל … ואחריו יבא שם וטל ואחריו יבא מעל')",
+           "1.109's words not found")
+    for k in (3, 5, 7):
+        L = "".join(T[k - 1])
+        w = weave(L[:72], L[72:144], L[144:])
+        d = [i + 1 for i in range(72) if w[i] != T[k][i]]
+        r.need(not d, f"name {k} is name {k - 1}'s three bands read as three verses and woven as the 72 is woven "
+               f"(first letters straight, middles reversed, lasts straight): all 72 in place", f"name {k} differs at {d}")
+    fig = figure("chayei-haolam-haba-ten-names")
+    for e in fig.get("print_errors") or []:
+        r.ok(f"known slip of the print, seen {e['seen']}: name {e['at']}, {e['where']}, prints {e['printed']} for "
+             f"{e['rule']} (the next two names were made from {e['rule']})")
+    a, b, c = unweave(N)
+    r.need(T[9] == [x + y + z for x, y, z in zip(a, b, c)],
+           "the ninth is the three verses all straight, not woven: ווו ייי סבט … (Gross, introduction p. קעא: "
+           "'השם התשיעי הולך כולו בסדר ישר מן שלשת פסוקי התורה')", "the ninth is not the verses straight")
+    rows = lambda ns, k: letters(ns[8 * k:8 * k + 8])
+    r.need(all(rows(T[10], k) == rows(T[9], 8 - k) for k in range(3)),
+           "the tenth takes the ninth from the end ('סוף תוך וראש', 'ונרשם מהסוף'): its first band is the ninth's "
+           "last, row by row from the bottom (rows 9, 8, 7 become 1, 2, 3), each row's letters made into words: "
+           "'מהמילה ומהירח לילה עקב כה אדם …'", "the tenth's first band is not the ninth's last")
+    r.need(all(letters(T[10][48 + 3 * j:51 + 3 * j]) == letters(T[9][21 - 3 * j:24 - 3 * j]) for j in range(8)),
+           "its last band is the ninth's first, three names at a time from the end (names 1-3 become 70-72, "
+           "4-6 become 67-69 …)", "the tenth's last band is not the ninth's first")
+    r.need(letters(T[10][24:48]) == letters(T[9][24:48]),
+           "and its middle band has the middle band's letters", "the middle bands differ in letters")
+    r.todo("the tenth's middle band: which blocks of the ninth's middle band its words are made from (four groups "
+           "of three stand in place, 9, 10, 13 and 16; the rest cross); Gross: 'והמעיין ינסה לסדרו לפי בינתו'")
+    opens = ["הא\"ל וה\"ז יו\"ו", "הו\"ד מה\"ל לי\"ו", "סל\"ה וו\"ז כה\"ו", "סמרא\"ל יהו\"ה", "מה\"מ יל\"ה ומ\"ה יר\"ח"]
+    r.need(all(quoted(CHB, "1.183", o) for o in opens)
+           and all("".join(T[k]).startswith(base(o)) for k, o in zip((2, 4, 6, 8, 10), opens)),
+           "the five circle-names of 1.183 are the openings of the five understood names, 2, 4, 6, 8 and 10: "
+           "הא\"ל וה\"ז יו\"ו, הו\"ד מה\"ל לי\"ו, סל\"ה וו\"ז כה\"ו, סמרא\"ל יהו\"ה (סמר אלי הוה, 'שסודו מסר לנו "
+           "יהו\"ה', 1.105), מה\"מ יל\"ה ומ\"ה יר\"ח", "1.183's openings are not the understood names'")
+    return r
+
+
 @check
 def five_circles():
-    r = Result("The five understood circles of the 72", "mafteach-hashemot-pdf 4.20-4.23; chayei-haolam-haba 1.100, 1.183")
-    N = the72()
+    r = Result("The circles of מפתח השמות: the ten names laid in circles", "mafteach-hashemot-pdf 4.20-4.23; chayei-haolam-haba 1.100, 1.183")
+    N, T = the72(), ten_names()
     t20, t21, t22 = maf_table("4.20"), maf_table("4.21"), maf_table("4.22")
     first, houses_, second, third, fourth, fifth = t20[:72], t20[72:], t21[:72], t21[72:], t22[:72], t22[72:]
-    r.need(quoted(CHB, "1.100", "בעשרה צירופים חמש כנגד חמש"), "1.100: ten combinations, five against five",
-           "1.100's words not found")
+    fig = figure("mafteach-hashemot-circles")
+    slips = {(e["at"], int(re.search(r"place (\d+)", e["where"])[1])): (base(e["printed"]), base(e["rule"]))
+             for e in fig.get("print_errors") or [] if seen(e)}
+    def compare(label, printed, rule, at):
+        d = [(i + 1, a, b) for i, (a, b) in enumerate(zip(printed, rule)) if a != b]
+        known = [x for x in d if slips.get((at, x[0])) == (x[1], x[2])]
+        for i, a, b in known:
+            r.ok(f"{label}: place {i} prints {a} for {b}, a slip of this print seen on the page (Gross's חיי העולם הבא has {b})")
+        return [x for x in d if x not in known]
     halves = [x for i in range(36) for x in (N[36 + i], N[i])]
-    d = [(i + 1, a, b) for i, (a, b) in enumerate(zip(first, halves)) if a != b]
-    r.need(quoted(MAF, "4.23", "בשתוף ראש התחתונים שהוא אנ\"י עם ראש העליונים שהוא וה\"ו") and len(d) <= 1,
-           "first circle: the lower half's names each with the upper half's, אני with והו … מומ with מנד (4.23)",
-           f"first circle differs at {d}")
-    for i, a, b in d:
-        r.bad(f"first circle, name {i}: printed {a}, the rule gives {b} (to see on the page)")
+    d = compare("the first table", first, halves, "4.20 first")
+    r.need(quoted(MAF, "4.23", "בשתוף ראש התחתונים שהוא אנ\"י עם ראש העליונים שהוא וה\"ו") and not d,
+           "the first table: the 72 with its lower half's names each beside the upper half's, אני with והו … מומ "
+           "with מנד (4.23)", f"the first table differs at {d}")
     r.need([x for h in name_houses(N) for x in h] == houses_,
-           "the 24 houses as 4.20 prints them: three names one under another in each column of a band (1.108)",
+           "the second table: the 72 by houses, three names one under another in each column of a band (1.108)",
            "the houses differ")
-    H = name_houses(N)
-    same = sum(sorted("".join(h)) == sorted("".join(second[3 * k:3 * k + 3])) for k, h in enumerate(H))
-    r.need(same == 24 and quoted(CHB, "1.183", "שם הא\"ל וה\"ז יו\"ו"),
-           "second circle: each house's nine letters made into three new words, 24 of 24 (its opening "
-           "הא\"ל וה\"ז יו\"ו is 1.183's first circle-name; 4.23 reads it 'האלוה זיוו כללי לי')",
-           f"{same} of 24 houses")
-    r.todo("the order in which the second circle takes each house's letters: no one order of the nine fits every house")
-    m4 = verse_rule(interleave_thirds(N))
+    r.need(second == T[2], "the third table is the second of the ten names (האל והז יוו …), word for word",
+           "the third table is not the second name")
+    d = compare("the fourth table", third, T[10], "4.21 second")
+    var = [(i, a, b) for i, a, b in d if letters([a]) == letters([b])]
+    d = [x for x in d if letters([x[1]]) != letters([x[2]])]
+    r.need(not d, "the fourth table is the tenth name (מהמ ילה ומה ירח …)" +
+           (f"; {len(var)} word with its letters in another order than in Gross's חיי ({', '.join(f'place {i}: {a}, there {b}' for i, a, b in var)})" if var else ""),
+           f"the fourth table differs from the tenth at {d}")
+    T9 = T[9]
+    m4 = [T9[b * 24 + i] for i in range(24) for b in range(3)]
     d4 = [k + 1 for k in range(72) if m4[k] != fourth[k]]
     r.need(Counter(m4) == Counter(fourth) and quoted(MAF, "4.23", "והרביעי ישר יורד עד טור ו' ומשם יפרד להעלים הבנתו"),
-           f"fourth circle: the 72 taken a name from each third in turn (1, 25, 49, 2, …) and read by the rule of "
-           f"the verses (first letters straight, middles reversed, lasts straight): {72 - len(d4)} in place, the "
-           f"same names all; {len(d4)} moved among places {d4[0]}-{d4[-1]} ('ומשם יפרד להעלים הבנתו', 4.23)",
-           "the fourth circle's names are not the rule's")
-    L = "".join(second)
-    m5 = weave(L[:72], L[72:144], L[144:])
-    d5 = [k + 1 for k in range(72) if m5[k] != fifth[k]]
-    r.need(Counter(m5) == Counter(fifth) and quoted(MAF, "4.23", "והחמישי הוא בעצמו השני"),
-           f"fifth circle: the second's 216 letters as three verses of 72 woven by the same rule: {72 - len(d5)} "
-           f"in place, the same names all; {len(d5)} moved among places {d5[0]}-{d5[-1]} ('וסדרו נשתנה במקומו "
-           "להעלימו', 4.23)", "the fifth circle's names are not the rule's")
-    r.todo("where the fourth's and fifth's moved names go: the text says only that they are moved to hide it")
-    cN, cT = Counter("".join(N)), Counter("".join(third))
-    r.need(quoted(MAF, "4.23", "והשלישי הנולד מן השני מהמילה ומהירח לילה") and quoted(CHB, "1.183", "מה\"מ יל\"ה ומ\"ה יר\"ח"),
-           "third circle: 'born from the second', opening מה\"מ יל\"ה ומ\"ה יר\"ח (1.183's last circle-name)",
-           "4.23's words on the third not found")
-    r.todo(f"how the third is born from the second; it has the 216 letters of the Name but "
-           f"{dict(cT - cN)} for {dict(cN - cT)} (a slip, or the rule; to see on the page)")
-    r.todo("1.183 names five circles by their openings; two are found here (הא\"ל וה\"ז יו\"ו, the second; "
-           "מה\"מ יל\"ה ומ\"ה יר\"ח, the third); הו\"ד מה\"ל לי\"ו, סל\"ה וו\"ז כה\"ו and סמרא\"ל יהו\"ה are not "
-           "in מפתח השמות's tables as printed")
+           f"the fifth table is the ninth name taken a word from each band in turn (1, 25, 49, 2, 26, 50, …): "
+           f"{72 - len(d4)} in place, the same words all; {len(d4)} moved among places {d4[0]}-{d4[-1]} "
+           "('והרביעי ישר יורד עד טור ו' ומשם יפרד להעלים הבנתו', 4.23)", "the fifth table is not the ninth")
+    d5 = [k + 1 for k in range(72) if T[3][k] != fifth[k]]
+    r.need(Counter(T[3]) == Counter(fifth) and quoted(MAF, "4.23", "והחמישי הוא בעצמו השני"),
+           f"the sixth table is the third name (היו אומ לינ …): {72 - len(d5)} in place, the same words all; "
+           f"{len(d5)} moved among places {d5[0]}-{d5[-1]} ('וסדרו נשתנה במקומו להעלימו', 4.23), where Gross's "
+           "חיי העולם הבא prints them in the order of the weave", "the sixth table is not the third name")
+    r.todo("where the moved words of the fifth and sixth tables go: the text says only that they are moved to hide it")
+    r.todo("4.23 counts the circles its own way ('והחמישי הוא בעצמו השני', 'והשלישי הנולד מן השני'); to set its "
+           "count beside the tables: which of them it calls first to fifth")
     return r
 
 
