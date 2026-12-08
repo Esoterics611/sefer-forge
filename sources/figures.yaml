@@ -328,3 +328,41 @@ figures:
       letters, both within the rule.
     checked: "method-checks.py: the circles of מפתח השמות"
     status: checked
+  sefer-hatzeruf-orders:
+    work: sefer-hatzeruf-pdf
+    at: "3.6, 3.9-3.11, 3.13"
+    page: "Gross ed. 2003, printed pp. עא-עח (tziruf.pdf from the Abulafia starter kit, PDF page = printed + 2)"
+    kind: table
+    shows: "The orders (בתים) of אבג (6), of אבגד with יהוה's above each row (24), of אבגדה (120, 20 rows of six), of אבגדהו (720, in a running list)."
+    text: "decoded from the PDF's own type (sources/abulafia/pdf/sefer-hatzeruf.decoded.txt); the slip below read on the page rendered at 400 dpi on 2026-12-08"
+    computed: namelib.houses (the order of the wheel)
+    print_errors:
+      - {at: "3.11", where: "page עג, row 5 (head בג), the fourth word (the third printed again)", printed: בגהאד, rule: בגהדא, seen: 2026-12-08}
+    note: >-
+      Every list runs in the order of the wheel, as שערי צדק writes the houses of אבג"ד: each
+      letter heads in turn, and the letters left follow in the order they stand after the one
+      just set, round the alphabet. So the last of every list is the first turned back (אבגדה …
+      הדגבא, אבגדהו … והדגבא), which 3.12 and 3.14 read as זכר and נקבה, פשוט and מורכב. Of the
+      120 one group (head בד, page עג row 6) sets its last two words the other way (בדגאה before
+      בדגהא); the 720 are every one in the wheel's place.
+    checked: "method-checks.py: ספר הצירוף: the building of words"
+    status: checked
+  sefer-hatzeruf-partial:
+    work: sefer-hatzeruf-pdf
+    at: "4.10, 4.12"
+    page: "Gross ed. 2003, printed pp. צד-צה (tziruf.pdf pp. 96-97)"
+    kind: rows
+    shows: "צירוף החלקי: the word אבגדהו on its circle cut down, the turnings of six letters, then of five, four, three and two (4.10, going down), and the same from two up to six (4.12, going up)."
+    text: "decoded from the PDF's own type; both figures read on the pages rendered at 400 dpi on 2026-12-08"
+    computed: "row of length n: the six stretches of n letters on the circle אבגדהו, the first beginning at the letter 6 − n (each column one turning, its first letters dropped one by one, as 4.9: אבגדהו בגדהו גדהו דהו הו ו)"
+    print_errors:
+      - {at: "4.10", where: "the figure going down, row 1 (six letters), the fifth word", printed: הואב, rule: הואבגד, seen: 2026-12-08}
+      - {at: "4.10", where: "the figure going down, row 5 (two letters): four pairs, הו and וא not printed", printed: "אב בג גד דה", rule: "הו וא אב בג גד דה", seen: 2026-12-08}
+    note: >-
+      The figure going up (4.12) prints both rows whole. Neither figure has a row of one letter:
+      'ותשאר הו' שאין לה בניין' (4.9). In 4.7, of the five examples of ו set at the head of the
+      orders of אבגדה ('ואבגדה ובגדאה וגדהאב ודהאבג והאבגד', page צג), four are the turnings of
+      אבגדה and the second is בגדאה, the second order of ב's group, not the turning בגדהא: the text
+      does not say the examples are the turnings, so this is not registered as a slip.
+    checked: "method-checks.py: ספר הצירוף: the partial, the joined and the reckoned combination"
+    status: checked

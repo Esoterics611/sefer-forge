@@ -19,6 +19,7 @@ import math
 import re
 import sys
 from collections import Counter
+from itertools import combinations
 from pathlib import Path
 
 import yaml
@@ -183,7 +184,11 @@ def compare_houses(r: Result, printed: list[str], word: str, label: str, fid: st
            "(each head, the rest read on from it)",
            f"{label}: the heads leave the wheel's order: {heads} for {whead}")
     inner = [have[i][:k] for i in range(0, len(have), size)
-             if have[i:i + size] != want[i:i + size]]
+             if have[i:i + size] != want[i:i + size] and sorted(have[i:i + size]) == sorted(want[i:i + size])]
+    slipped = [have[i][:k] for i in range(0, len(have), size) if sorted(have[i:i + size]) != sorted(want[i:i + size])]
+    if slipped:
+        r.ok(f"{label}: the group{'s' if len(slipped) > 1 else ''} {', '.join(slipped)} hold{'' if len(slipped) > 1 else 's'} "
+             "the slip; the order there is not compared")
     if inner:
         r.ok(f"{label}: within {len(inner)} of {len(heads)} groups the last letters stand in "
              f"another order than the wheel's: {', '.join(inner)} (registered as the list's order)")
@@ -976,6 +981,218 @@ def five_circles():
            "how the groups are formed (to read on the page, PDF pp. 250-251)")
     r.todo("4.23 counts the circles its own way ('והחמישי הוא בעצמו השני', 'והשלישי הנולד מן השני'); to set its "
            "count beside the tables: which of them it calls first to fifth")
+    return r
+
+
+# --- ספר הצירוף (course/notes/sefer-hatzeruf.md) -----------------------------------------------
+
+TZ = "sefer-hatzeruf-pdf"
+
+
+def tz_blocks(addr: str) -> list[list[list[str]]]:
+    """The tables of a paragraph of ספר הצירוף: each ⟦…⟧ as rows of cells."""
+    out = []
+    for b in re.findall(r"⟦(?:שורות|טבלה): (.*?)⟧", S.clean(para(TZ, addr)), re.S):
+        out.append([[c.strip() for c in row.split("|")] for row in b.split(" / ")])
+    return out
+
+
+@check
+def tz_231():
+    r = Result("ספר הצירוף: the 231 gates in rows, every letter with every letter", "sefer-hatzeruf-pdf 1.57-1.68, 2.1-2.6, 2.36")
+    A = LETTERS
+    r.need(quoted(TZ, "1.49", "הדרך הראשון הוא דרך הצירוף ויש לו ה' חלקים") and quoted(TZ, "1.50", "הדרך השני הוא דרך החשבון ונחלק לי\"א חלקים")
+           and quoted(TZ, "1.51", "הדרך השלישי הוא דרך התמורה ונחלק לד' חלקים"),
+           "the book's plan (1.47-1.80): gate 1 in three ways, combination in 5 parts, reckoning in 11, exchange in 4 "
+           "(lost); gate 2 the names of persons and the names of God", "the plan's words not found")
+    rows = [[base(c) for c in row] for addr in ("2.3", "2.4") for b in tz_blocks(addr) for row in b]
+    pairs = [frozenset(c) for row in rows for c in row]
+    sums = [sorted({(A.index(c[0]) + A.index(c[1])) % 22 for c in row}) for row in rows]
+    main = [min(x, key=lambda v: -sum((A.index(c[0]) + A.index(c[1])) % 22 == v for c in row)) for x, row in zip(sums, rows)]
+    r.need(quoted(TZ, "2.2", "והוא סוד רל\"א שערים") and len(rows) == 21 and all(len(x) == 11 for x in rows)
+           and all(sorted("".join(x)) == sorted(A) for x in rows),
+           "2.3-2.4, 'סוד רל\"א שערים … וזו צורתן': 21 rows of 11 pairs, each row every letter once (a perfect "
+           "matching of the 22)", "the rows are not 21 matchings of 11")
+    r.need(main == list(range(21)),
+           "the rule of the rows: row k pairs the letters whose places add to k − 1 (mod 22), x with (k − 1) − x, "
+           "as את\"בש pairs those that add to 21: row 1 אל בת גש …, row 2 אב גת דש …, row 12 אל בכ גי …",
+           f"the rows' sums are {main}")
+    fixed = [c for row, m in zip(rows, main) for c in row if (A.index(c[0]) + A.index(c[1])) % 22 != m]
+    r.need(all(m % 2 == 0 for m, x in zip(main, sums) if len(x) == 2) and len(fixed) == 11 and len(set(pairs)) == 221,
+           f"an even sum leaves two letters paired with themselves (half the sum, and the letter opposite it); the "
+           f"book pairs those two together to fill the row: {' '.join(fixed)}. Ten of these eleven stand twice in "
+           "the table, once there and once in their own row (ופ's own row is את\"בש, below), so the 21 rows hold "
+           "221 different pairs",
+           "the even rows are filled otherwise")
+    atb = [base(w) for b in tz_blocks("2.5") for row in b for c in row for w in c.split()]
+    allp = set(pairs) | {frozenset(c) for c in atb}
+    r.need(sorted(atb) == sorted(A[i] + A[21 - i] for i in range(11)) and len(allp) == 231
+           and allp == {frozenset(c) for c in combinations(A, 2)},
+           "the 22nd sum, 21, is את\"בש, printed apart beside the rows (2.5: 'את בש גר דק הצ ופ | זע חס טנ ימ כל', "
+           "'וזהו רמז אלף עם כולן וכולן עם א'') : with it every pair of the 22 letters stands, 231 = 22 × 21 / 2",
+           f"with 2.5 the pairs are {len(allp)}")
+    r.ok("as a figure: the 22 letters on a circle, each row a reflection of the circle (the letters joined across "
+         "one axis); 22 axes, 11 through two letters (the even sums) and 11 between letters (the odd)")
+    ordered = S.clean(para(TZ, "2.36")).replace("⟦טבלה:", " ").replace("⟧", " ").replace("|", " ").split()
+    two = [base(w) for w in ordered if len(base(w)) == 2]
+    distinct = [w for w in two if w[0] != w[1]]
+    r.need(len(distinct) == 462 and len(set(distinct)) == 462 and all(w[0] + w[0] in two for w in A),
+           "2.36: each letter with every letter after it round the circle (אב אג … את, בג … בת בא, …): 22 × 21 = 462 "
+           "ordered pairs, every one once, then the 22 doubled (אא בב …)", f"2.36 has {len(distinct)} pairs")
+    rot = [[c for c in "".join(row).replace(" ", "")] for b in tz_blocks("2.25") for row in b]
+    r.need(len(rot) == 21 and all("".join(x) == A[21 - k:] + A[:21 - k] for k, x in enumerate(rot)),
+           "2.25, the alphabet 'הולכת ומתגברת': 21 rows, the alphabet turned one letter further back in each "
+           "(ת א ב …, ש ת א …, down to ב … ת א): with the alphabet itself, its 22 turnings; "
+           "'וזהו סוד חוזר הגלגל פנים ואחור'", "2.25's rows are not the turnings")
+    r.need(gematria("איק") == gematria("אלף") == 111 and gematria("טצץ", finals_great=True) == 999
+           and gematria("טצץ", finals_great=True) + 1 == gematria("תתר") == 1000
+           and quoted(TZ, "2.47", "חשבון הראש שהוא איק הוא אלף"),
+           "2.47, the 27 letters in nines (איק בכר גלש דמת הנך וסם זען חפף טצץ): the head איק is 111 = אלף, the last "
+           "טצץ is 999 (תתקצ\"ט, with the finals 500-900, 2.17), and with א it is 1000 = תת\"ר = אלף: 'שהם אלף כשם האלף'",
+           "2.47's numbers do not hold")
+    r.need(gematria("גימל") == gematria("סודאחד") == 83 and gematria("אבגדה") == gematria("יה") == 15
+           and gematria("אבגד") == 10 and gematria("יוד") == 20 and gematria("יוד") + 1 == gematria("אך") == gematria("אהיה") == 21,
+           "2.47-2.54: גימל = 83 = סוד אחד; אבגד = 10 = י, spelled יוד = 20 = כ, and with the א 21 = אך = אהיה; "
+           "אבגדה = 15 = יה ('כי ביה יי' צור עולמים')", "the small reckonings do not hold")
+    return r
+
+
+@check
+def tz_building():
+    r = Result("ספר הצירוף: the building of words, 2 to 7 letters, every order written out",
+               "sefer-hatzeruf-pdf 3.3-3.24")
+    fid = "sefer-hatzeruf-orders"
+    say = {2: "בניינו ב'", 3: "בניינו ו'", 4: "בניינו כ\"ד מלות", 5: "ובניינו ק\"כ", 6: "בניינו תש\"כ מלות",
+           7: "ובניינו ה' אלפים מ'"}
+    r.need(all(quoted(TZ, "3.3", w) for w in say.values()) and [house_count(n) for n in say] == [2, 6, 24, 120, 720, 5040],
+           "3.3: a word of 2 letters builds 2 words, of 3 6, of 4 24, of 5 120, of 6 720 (תש\"כ), of 7 5040 "
+           "(ה' אלפים מ'), 'ובזה הדרך הולכים ומתגברים עד סוף האלפא ביתא'", "the counts of 3.3 are not n!")
+    r.need(quoted(TZ, "3.3", "ד' פעמים ו' הם כ\"ד") and quoted(TZ, "3.4", "ו' פעמים ק\"כ עולה תש\"כ")
+           and quoted(TZ, "3.3", "כך תסבול כל אות ואות ממלת ד' אותיות")
+           and all(house_count(n) == n * house_count(n - 1) for n in range(3, 23)),
+           "the rule of 3.3-3.4: 'תראה מה שבנתה הקודמת לה': the count for n letters is n times the count for n − 1, "
+           "because each of the n letters heads as many words as the word without it builds ('כל חשבון שתסבול מלת בת "
+           "ג' אותיות … כך תסבול כל אות ואות ממלת ד' אותיות'): n! = n × (n − 1)!", "the rule does not hold")
+    r.need(quoted(TZ, "3.3", "ובחזרת חלילה צרוף בן ז' אותיות בניינו מה") and thousands_to_units(5040) == 45 == gematria("מה"),
+           "3.3, 'ובחזרת חלילה צרוף בן ז' אותיות בניינו מה' (and 3.24, 'או אמור מ\"ה בחזרת חלילה'): the thousands "
+           "turned back into units (ה' אלפים = ה), 5040 is 5 + 40 = 45 = מ\"ה", "5040 does not return to מה")
+    r.need(quoted(TZ, "3.4", "יגרע ממנו") and multiset_count("יהוה") == 12
+           and quoted(TZ, "3.8", "היה היה והוה והוה יהיה יהיה"),
+           "3.4: a letter twice in the word lessens the count ('לא יעלה צירופן לזה החשבון ויגרע ממנו'): יהוה's 24 "
+           "orders are 12 words, each twice (3.8, 'היה היה והוה והוה יהיה יהיה')", "יהוה does not give 12")
+    six = [base(w) for b in tz_blocks("3.6") for row in b for c in row for w in c.split()]
+    r.need(six == houses("אבג"), "3.6: the six orders of אבג in the order of the wheel: אבג אגב בגא באג גאב גבא",
+           f"3.6 prints {six}")
+    rows = ["".join(base(c) for c in row) for b in tz_blocks("3.9") for row in b]
+    drow = base(S.clean(para(TZ, "3.10")).split("ולעולם")[0]).replace(" ", "")
+    abgd = [rows[1], rows[3], rows[5], drow]
+    yhvh = [rows[0], rows[2], rows[4], rows[6]]
+    words = [x[i:i + 4] for x in abgd for i in range(0, 24, 4)]
+    image = [x.translate(str.maketrans("אבגד", "יהוה")) for x in abgd]
+    r.need(words == houses("אבגד"), "3.9-3.10: the 24 orders of אבגד, a row of six for each head, in the order of the "
+           "wheel (the row of ד runs over into 3.10)", f"3.9's words are {words}")
+    r.need(image[:3] == yhvh[:3] and image[3] == yhvh[3],
+           "3.9: above each row of אבגד stands the same row with יהוה's letters (א=י, ב=ה, ג=ו, ד=ה): "
+           "'שמו מעיד על ייחודו' (3.8): each of יהוה's 12 orders is printed twice in its row's place",
+           f"the rows of יהוה are not the image of אבגד's: {yhvh} for {image}")
+    five = [c for b in tz_blocks("3.11") for row in b for c in row]
+    compare_houses(r, five, "אבגדה", "אבגדה (3.11)", fid, "3.11")
+    seven = re.findall(r"[א-ת]{6}", S.clean(para(TZ, "3.13")).split("הנה לך")[0])
+    compare_houses(r, seven, "אבגדהו", "אבגדהו (3.13)", fid, "3.13")
+    r.need(all(houses(w)[-1] == w[::-1] for w in ("אבג", "אבגד", "אבגדה", "אבגדהו")) and seven[-1] == "והדגבא"
+           and quoted(TZ, "3.14", "אבגדהו זכר והדגבא נקבה") and quoted(TZ, "3.12", "שכמו ש-גדה בתחילת הגלגל ו- הדג בסופו"),
+           "the wheel's last word is its first turned back: אבגדה … הדגבא, אבגדהו … והדגבא (3.13's last). 3.12: "
+           "'ש-גדה בתחילת הגלגל ו-הדג בסופו' (the first ends in גדה, the last begins with הדג); 3.14-3.15: 'אבגדהו "
+           "זכר והדגבא נקבה … אבגדהו פשוט … והדגבא מורכב מהופך'", "the last is not the first reversed")
+    r.need(gematria("אבג") == 6 and gematria("אבגדהו") == 21 == gematria("אהיה") == gematria("יהו")
+           and quoted(TZ, "3.24", "ומספרם כ\"א כמניין אהיה") and quoted(TZ, "3.24", "מספרו עולה יהו"),
+           "3.7, 'חשבון אבג עולה ו''; 3.24, אבגדהו 'ומספרם כ\"א כמניין אהיה' and 'מספרו עולה יהו' (10 + 5 + 6): "
+           "1 + 2 + … + 6 = 21", "the numbers of 3.7 and 3.24 do not hold")
+    r.need(quoted(TZ, "3.24", "חשבון הא' סובלת תש\"כ") and house_count(7) == 7 * house_count(6),
+           "3.24: in a word of 7 letters 'חשבון הא' סובלת תש\"כ', and so every letter: 7 × 720 = 5040",
+           "3.24's reckoning does not hold")
+    return r
+
+
+def tz_row_slips(at: str) -> list[tuple[str, str]]:
+    """The registered slips of ספר הצירוף's partial figures at an address: (rule, printed)."""
+    return [(e["rule"], e["printed"]) for e in figure("sefer-hatzeruf-partial").get("print_errors") or []
+            if str(e.get("at")) == at and seen(e)]
+
+
+@check
+def tz_partial():
+    r = Result("ספר הצירוף: the partial, the joined and the reckoned combination",
+               "sefer-hatzeruf-pdf 4.7-4.12, 5.4-5.5, 6.2-6.3")
+    w = "אבגדהו"
+    turn = [w[i:] + w[:i] for i in range(6)]
+    r.need(quoted(TZ, "4.7", "ויוסיף ו' בראש כל צרוף וצרוף") and quoted(TZ, "4.7", "כגון אבג דהו"),
+           "4.7, צירוף החלקי: when the whole word is too heavy, combine part of it: the 120 orders of אבגדה with ו set "
+           "at the head of each ('ויוסיף ו' בראש כל צרוף וצרוף'), or אבגד with the two letters left set at one side, or "
+           "the word cut in two (אבג דהו) and one or both combined", "the words of 4.7 not found")
+    ex = [base(x) for x in "ואבגדה ובגדאה וגדהאב ודהאבג והאבגד".split()]
+    five = [x[1:] for x in ex]
+    r.need(quoted(TZ, "4.7", "ואבגדה ובגדאה וגדהאב ודהאבג והאבגד") and all(x in houses("אבגדה") for x in five)
+           and [x == y for x, y in zip(five, [ "אבגדה"[i:] + "אבגדה"[:i] for i in range(5)])] == [True, False, True, True, True],
+           "4.7's examples, 'ואבגדה ובגדאה וגדהאב ודהאבג והאבגד' (seen on page צג): four are the turnings of אבגדה; "
+           "the second, בגדאה, is an order of it but not the turning בגדהא (the text does not say the examples are "
+           "the turnings: noted, not registered)", "4.7's examples are not orders of אבגדה")
+    r.need([base(x) for x in S.clean(para(TZ, "4.8")).split()] == turn,
+           "4.8, 'ואלה הם ראשי זה הדרך': the six turnings of the circle, אבגדהו בגדהוא גדהואב דהואבג הואבגד ואבגדה",
+           "4.8 is not the six turnings")
+    down = [w[i:] for i in range(6)]
+    r.need(quoted(TZ, "4.9", "אבגדהו בגדהו גדהו דהו הו ו") and quoted(TZ, "4.9", "ותשאר הו' שאין לה בניין")
+           and [house_count(len(x)) for x in down[:5]] == [720, 120, 24, 6, 2]
+           and quoted(TZ, "4.9", "א אב אבג אבגד אבגדה אבגדהו"),
+           "4.9: going down, אבגדהו בגדהו גדהו דהו הו ו, each part combined as it bears: 720, 120, 24, 6, 2, 'ותשאר "
+           "הו' שאין לה בניין'; going up, א אב אבג אבגד אבגדה אבגדהו", "4.9's chains not found")
+
+    def stretches(n):
+        return [(w + w)[(6 - n + j) % 6:(6 - n + j) % 6 + n] for j in range(6)]
+
+    for at, lengths, name in (("4.10", [6, 5, 4, 3, 2], "going down"), ("4.12", [2, 3, 4, 5, 6], "going up")):
+        rows = ["".join(base(c) for c in row) for b in tz_blocks(at) for row in b]
+        want = [" ".join(stretches(n)) for n in lengths]
+        slips = tz_row_slips(at)
+        expect = []
+        for x in want:
+            for rule, printed in slips:
+                if rule in x:
+                    x = x.replace(rule, printed)
+            expect.append(x.replace(" ", ""))
+        r.need(rows == expect,
+               f"{at}, the figure {name}: each row the six stretches of its length on the circle אבגדהו, the first "
+               "beginning so that each column is one turning cut down from its head (בגדהו גדהוא דהואב …)"
+               + (f"; as the page prints it, seen and registered: " + "; ".join(f"{p} for {q}" for q, p in slips) if slips else ", every row whole"),
+               f"{at}: {rows} for {expect}")
+    r.need(quoted(TZ, "5.2", "שתעתיק אות ממלה זו ותשימנה במילה אחרת") and quoted(TZ, "5.4", "יבוא הכל אהוי"),
+           "5.2-5.4, צירוף השתופי: a letter carried from one word into another, or two words joined into one (אבג דהו → "
+           "אבגדהו); so יהו and אחד: 'שאם תשתף א' של אחד עם אותיות יהו יבוא הכל אהוי'", "the words of 5.2-5.4 not found")
+    t = [c for b in tz_blocks("5.5") for row in b for c in row]
+    yh, yv = t[:24], t[24:]
+    all6 = houses("יהואחד")
+    r.need(len(t) == 48 and len(set(t)) == 48 and yh == all6[:24] and sorted(yv) == sorted(all6[24:48])
+           and quoted(TZ, "5.5", "יעלה תש\"כ"),
+           "5.5, יהו and אחד joined, יהואחד, 'יעלה תש\"כ' as every word of six letters: the table prints the first 48, those "
+           "headed יה (all 24, in the order of the wheel) and יו (all 24)", f"5.5 holds {len(t)} orders")
+    rows_v = [x[2] for x in yv[::6]]
+    r.ok(f"5.5: the rows of יו stand in the order {' '.join(rows_v)} (the wheel's would be א ח ד ה); within each row "
+         "the wheel's order")
+    part = [base(x) for x in "יהוא יהאו יואה יוהא יאהו יאוה".split()]
+    r.need(quoted(TZ, "5.5", "יהוא יהאו יואה יוהא יאהו יאוה") and part == houses("יהוא")[:6],
+           "5.5, 'בצרוף קצת האותיות': יהוא's orders headed by י, in the order of the wheel: יהוא יהאו יואה יוהא יאהו יאוה",
+           "5.5's part is not יהוא's orders")
+    nf = str.maketrans("ךםןףץ", "כמנפצ")
+    alef = [base(x).translate(nf) for x in "אל\"ף אפ\"ל לפ\"א לא\"ף פא\"ל פל\"א".split()]
+    r.need(gematria("איק") == gematria("אלף") == 111 and alef == houses("אלפ") and quoted(TZ, "6.2", "תצרף אל\"ף אפ\"ל לפ\"א"),
+           "6.2, צירוף המחשבי, 'הנעשה בלב': weigh איק in the mind against a word of its number, אלף (111), set איק aside, "
+           "and combine אלף: אלף אפל לפא לאף פאל פלא (the wheel's order)", "6.2's אלף does not hold")
+    r.need(gematria("צרוף") == gematria("שלום") == gematria("שעו") == 376
+           and gematria("חשמל") == gematria("בצרוף") == gematria("בשלום") == 378
+           and gematria("אבגדהו") == gematria("יהו") == 21 and quoted(TZ, "6.3", "ומילת חשמ\"ל שסודה בצרו\"ף או בשלו\"ם"),
+           "6.2-6.3: צרוף = 376 (שע\"ו) = שלום ('עושה שלו\"ם במרומיו … ע\"י צרוף האותיות'); 'חשמ\"ל שסודה בצרו\"ף או "
+           "בשלו\"ם': 378, the ב added; and אבגדהו (21) carried to יהו, the many letters to the few",
+           "6.2-6.3's numbers do not hold")
     return r
 
 
