@@ -652,6 +652,45 @@ FIGURES = {"grid72": grid72, "weave": weave_fig, "corners54": corners54, "seals"
            "square462": square462, "head": head, "hands42": hands42, "ten72": ten72, "avot": avot, "chiluf": chiluf, "dilug": dilug, "ladder": ladder, "keter": keter}
 
 
+def limbs() -> str:
+    """The nine points of the body and the nine letters of a house (chayei-haolam-haba 1.187-1.195): head,
+    trunk and belly, each front, middle and back (1.190), said in the order the text gives them, which
+    is the order of the house האלוה זיוו (1.195: 'תשעה מלכי מדע שימצא משם האלו"ה זיו"ו')."""
+    rows = [("ראש", "הראש"), ("גויה", "התוך"), ("בטן", "הסוף")]
+    cols = [("פנים", "ראש"), ("אמצע", "תוך"), ("אחור", "סוף")]
+    where = {(0, 1): "אמצע המוח", (1, 1): "אמצע הלב", (2, 0): "הטבור", (2, 1): "גלגלי המעים", (2, 2): "הכליות"}
+    said = [((0, 1), "ה", "187"), ((2, 1), "א", "188"), ((2, 0), "ל", "188"), ((2, 2), "ו", "189"),
+            ((1, 0), "ה", "190"), ((1, 1), "ז", "192"), ((1, 2), "י", "195"), ((0, 0), "ו", "195"),
+            ((0, 2), "ו", "195")]
+    assert "".join(ch for _, ch, _ in said) == "האלוהזיוו"
+    W, cw, rh, x0, y0 = 760, 170, 120, 120, 92
+    b = [text(W / 2, 30, "תשע הנקודות שבגוף ותשע אותיות הבית האלוה זיוו (פסקאות 187 עד 195)", 17, weight="bold")]
+    for c, (cn, _) in enumerate(cols):
+        x = W - x0 - (c + 0.5) * cw
+        b.append(text(x, y0 - 14, cn, 14, weight="bold"))
+    for r, (rn, part) in enumerate(rows):
+        y = y0 + r * rh
+        b.append(text(W - x0 + 52, y + rh / 2 + 6, rn, 15, weight="bold"))
+        for c, (_, pos) in enumerate(cols):
+            x = W - x0 - (c + 1) * cw
+            b.append(rect(x + 6, y + 6, cw - 12, rh - 12, fill="none", stroke=MARK, sw=0.8))
+            b.append(text(x + cw / 2, y + 26, f"{pos} {part}", 12.5, fill=MID))
+            b.append(text(x + cw / 2, y + rh - 18, where.get((r, c), ""), 11.5, fill=MID))
+    for k, ((r, c), ch, par) in enumerate(said, 1):
+        x = W - x0 - (c + 0.5) * cw
+        y = y0 + r * rh + rh / 2 + 10
+        b.append(f'<circle cx="{x}" cy="{y - 9}" r="24" fill="{PALE}" stroke="{INK}" stroke-width="1.2"/>')
+        b.append(text(x, y, ch, 26, weight="bold"))
+        b.append(text(x + 40, y - 24, str(k), 13, weight="bold", rtl=False))
+    yb = y0 + 3 * rh + 30
+    b.append(text(W / 2, yb, "המספר הקטן הוא סדר ההזכרה; האותיות בסדר הזה הן הבית הראשון של השם השני: האל והז יוו", 13))
+    b.append(text(W / 2, yb + 22, "בנקודה השישית, תוך התוך, ההעתקה כותבת ו', ובבית ז'", 12, fill=MID))
+    return svg(W, yb + 44, b)
+
+
+FIGURES["limbs"] = limbs
+
+
 def main(argv: list[str]) -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv or FIGURES:

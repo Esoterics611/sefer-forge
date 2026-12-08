@@ -126,3 +126,17 @@ hr { border: 0; border-top: 0.6pt solid var(--rule); margin: 5mm 0; }
 .nusach.cols { column-count: 2; column-gap: 8mm; column-rule: 0.5pt solid var(--mid); font-size: 11.8pt; line-height: 1.6;
                text-align: right; }
 .nusach.cols p { margin: 0 0 1.2mm; break-inside: avoid; }
+
+/* the ten names of 72 (Gross pp. מב-נא), one table each, three bands of three rows */
+.names10 { break-inside: avoid; margin: 3mm 0 5mm; }
+.names10 p { margin: 0 0 1.2mm; font-size: 11pt; }
+.names10 table { font-family: "Frank Ruhl Libre"; font-size: 12.5pt; margin: 0 auto; }
+.names10 td, .names10 th { text-align: center; padding: 0.5mm 2.6mm; border: 0.5pt solid var(--rule); }
+.names10 th { background: var(--pale); font-family: "David Libre"; font-size: 9pt; color: var(--soft); }
+.names10 tbody tr:nth-child(3) td, .names10 tbody tr:nth-child(6) td { border-bottom: 1.3pt solid var(--ink); }
+.ladder4 td:first-child { font-weight: bold; }
+.circles12 { break-inside: avoid; margin: 3mm 0 5mm; }
+.circles12 p { margin: 0 0 1.2mm; font-size: 11pt; }
+.circles12 table { font-family: "Frank Ruhl Libre"; font-size: 10.6pt; margin: 0 auto; }
+.circles12 td, .circles12 th { text-align: center; padding: 0.6mm 1.1mm; border: 0.5pt solid var(--rule); }
+.circles12 th { background: var(--pale); font-family: "David Libre"; font-size: 8.5pt; color: var(--soft); }
