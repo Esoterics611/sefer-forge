@@ -1348,6 +1348,127 @@ def tz_round():
     return r
 
 
+def tz_number(s: str) -> int:
+    """A number as the book writes it: letters, optionally 'N' אלפים' (or 'אלף') before them."""
+    m = re.match(r"\s*(?:(\S+?)'? )?(אלפים|אלפי'|אלף)\s*(.*)", s)
+    n = 0
+    if m:
+        n, s = (gematria(base(m[1])) if m[1] else 1) * 1000, m[3]
+    return n + (gematria(base(s)) if base(s) else 0)
+
+
+@check
+def tz_reckonings():
+    r = Result("ספר הצירוף: the ten reckonings of a word (way 2, parts 2-10)", "sefer-hatzeruf-pdf 8.1-16.3")
+    fid = "sefer-hatzeruf-reckonings"
+    u = thousands_to_units
+    names = dict(zip(LETTERS, "אלף בית גימל דלת הא וו זין חת טת יוד כף למד מם נון סמך עין פה צדי קוף רש שין תו".split()))
+    nums = "אחד שנים שלשה ארבעה חמשה ששה שבעה שמנה תשעה עשרה עשרים שלשים ארבעים חמשים ששים שבעים שמנים תשעים מאה מאתים".split()
+    nums += ["שלש מאות", "ארבע מאות", "חמש מאות", "שש מאות", "שבע מאות", "שמנה מאות", "תשע מאות"]
+    numname = dict(zip(LETTERS + "ךםןףץ", nums))
+
+    def name_sum(w):
+        return sum(gematria(names[c]) for c in base(w))
+
+    def number_sum(w):
+        return sum(gematria(numname[c]) for c in base(w))
+
+    def before(w):
+        return sum(sum(VALUE[x] for x in LETTERS[:LETTERS.index(c) + 1]) for c in base(w))
+
+    def square(w):
+        return sum(u(VALUE[c] ** 2) for c in base(w))
+    # part 2, the necessary reckoning: the letters as they stand, the thousands back to units
+    r.need(gematria("ששה") == 605 and gematria("ששת") == 1000 and u(gematria("מסתתר")) == gematria("אק") == 101
+           and quoted(TZ, "8.2", "כמלת מסתתר על דרך משל שסוד חשבונה על דרך המסודר תתרק ובחזרת חלילה אלף לא' תמנה אותה אק"),
+           "8.2, חשבון הכרחי, the first reckoning of every word: ששה 605 (תרה); ששת 1000, written א; מסתתר 1100, 'ובחזרת "
+           "חלילה אלף לא' תמנה אותה אק'", "8.2's examples do not hold")
+    r.need(quoted(TZ, "8.3", "ג' כנגד ל\"ש שלשת אלפים") and quoted(TZ, "8.5", "איק בכר גלש דמת הנך וסם זען חפף טצץ"),
+           "8.2-8.5: 'יש מן המחשבים שחושבים א' במקום י' או במקום ק'': each unit stands for its ten, hundred and thousand "
+           "(א כנגד י\"ק אלף, … ט כנגד צ\"ץ), the nines איק בכר … טצץ, 'כי כולם שקולים בכף היושר'", "8.3 not found")
+    r.need(gematria("בראשית") == 913 == 2 + gematria("מצות") + gematria("עשה") and gematria("בהבראם") == gematria("ברמח") == 250
+           and all(sorted(base(w)) == sorted("בראשית") for w in ("בראתיש", "בריתאש", "אבירשת", "באתשרי"))
+           and sorted("בהבראם") == sorted("באברהם"),
+           "8.6: בראשית 913 = 'במצות עשה'; בהבראם 250 = ברמח; and by combination בראשית is 'בראת יש', 'ברית אש', 'אב "
+           "ירשת', 'בא' תשרי', and בהבראם is באברהם", "8.6's reckonings do not hold")
+    # part 3, the combined: the sum of all the orders
+    r.need(2 * gematria("בר") == gematria("דת") and u(6 * gematria("ברא")) == 219 == 2 + gematria("עבד") + gematria("נאמן")
+           and u(24 * gematria("בראש")) == 84 == gematria("ידע") == gematria("עוזא") == gematria("הגלגל") + gematria("אחד")
+           and u(120 * gematria("בראשי")) == 621 == sum(gematria(w) for w in "גלגל חכמה ותבונה אחד".split())
+           and quoted(TZ, "9.6", "ברא באר ראב רבא אבר ארב"),
+           "9.2-9.9, חשבון צירופי, the number of all a word's orders (its number times n!, the thousands back to units): "
+           "בר רב 404 = ד\"ת; ברא's six, 1218 → רי\"ט 219 = 'בעב\"ד נאמ\"ן'; בראש's 24, 12072 → פ\"ד 84 = ידע = 'עוז\"א' "
+           "= 'הגלג\"ל אח\"ד'; בראשי's 120, 61560 → תרכ\"א 621 = 'גלגל חכמה ותבונה אחד'. (The figures 1218, 12072 in "
+           "parentheses in 9.6 and 9.9 are Gross's.)", "9's reckonings do not hold")
+    have = dict(re.findall(r"(\S+) חשבון (\S+)", S.clean(para(TZ, "10.3")).split("⟧")[0].replace("|", " ").replace("/", " ")))
+    wrong = [k for k, v in have.items() if tz_number(v) != gematria(k)]
+    r.need(len(have) == 24 and not wrong,
+           "10.3, חשבון שמיי: the names of the letters and their numbers, אלף קי\"א, בית תי\"ב, … (הא and הי, וו and ואו "
+           "both given), תו ת\"ו", f"10.3: {len(have)} names; wrong {wrong}")
+    r.need(u(name_sum("בראשית")) == 810 and quoted(TZ, "10.4", "ובחזרת חלילה שמונה מאות ועשר שסימנם תת\"י")
+           and gematria("יודהאואוהא") == 45 and gematria("אלףחתדלת") == 953 == gematria("שמע") + gematria("ישראל") + 2
+           and gematria("אלףלמדהאיודמם") == gematria("ארץ") and gematria("פו") == gematria("אלהים"),
+           "10.4-10.5: בראשית by its letters' names, בית רש אלף שין יוד תו, 1809 → תת\"י; יהוה 26, by the names יוד הא "
+           "ואו הא 45 = מ\"ה; the names of כ\"ו, כף וו, add פ\"ו = אלהים; אלף חת דלת 953 = שמע ישראל with its two "
+           "words; אלהים by its names 291 = ארץ", "10.4-10.5 do not hold")
+    have = re.findall(r"((?:\S+ )?\S+) חשבונו (\S+)", S.clean(para(TZ, "11.9")).replace(",", ""))
+    wrong = [(k, v) for k, v in have if tz_number(v) != gematria(k)]
+    r.need(len(have) == 27 and not wrong and [k for k, _ in have] == nums[:20] + nums[20:]
+           and u(gematria("תשעמאות")) == gematria("ירח"),
+           "11.9, חשבון מספרי: the names of the numbers and their numbers, אחד י\"ג, שנים ת', שלשה תרל\"ה, … תשע מאות "
+           "תתתי\"ז; 'הרי יר\"ח': תשע מאות 1217 → 218 = ירח, the last of the spheres as ץ the last of the numbers",
+           f"11.9: {len(have)} names; wrong {wrong}")
+    r.need(gematria("יהוה") == 26 and gematria("יודהאווהי") == 53 and u(number_sum("יהוה")) == 887
+           and 26 + 53 + 887 == 966 == gematria("שם") + gematria("מפורש"),
+           "11.15-11.16: the Name in the three reckonings: יהוה 26; יו\"ד ה\"א ו\"ו ה\"י 53 (ג\"ן); עשרה חמשה ששה חמשה "
+           "1886 → 887; together 966 = 'ש\"ם מפור\"ש'", "11.16 does not hold")
+    # part 6, adding the letters and the words
+    r.need(gematria("אבג") + 3 + 1 == 10 and name_sum("אבג") == 606 and u(number_sum("אבג")) == 49
+           and 26 + 4 + 2 == gematria("כבוד") and gematria("אלהים") + 5 == gematria("מלאך") and gematria("אלהים") + 1 == gematria("פז")
+           and gematria("אחד") + 3 + 1 == gematria("והו") and gematria("אחד") + 1 == gematria("די"),
+           "12.2-12.4, חשבון מוספי: אבג 6, combined ל\"ו, by names תר\"ו (606), by number names מ\"ט (1048 → 49); with "
+           "its 3 letters and 1 word, 10. יהוה 26 with 4 letters and 2 words 32 = כבוד = ל\"ב נתיבות; אלהים 86 with "
+           "its 5 letters 91 = מלאך, with the word 87 = פ\"ז; אחד 13 with its letters and word 17 = וה\"ו (the first of "
+           "the 72), with the word only 14 = 'אחד אמר לעולמו ד\"י'", "12's reckonings do not hold")
+    r.todo("12.4, 'שמע ישראל מורה כי יש שם ער כשתוסיף המלה והאותיות': not yet computed (951 with 8 letters and 2 "
+           "words is 961)")
+    # part 7, the letter with all before it
+    have = re.findall(r"(\S)' חשבו(?:ן|נו) ([^,.]+)", S.clean(para(TZ, "13.2")).split("וזו צורתן:")[1].split("הרי מפורש")[0])
+    wrong = [(k, v) for k, v in have if tz_number(v.replace("אל\"ף", "אלף")) != before(k)]
+    r.need(len(have) == 22 and not wrong and before("חיים") == gematria("ארץ") and before("ה") == gematria("יה")
+           and before("אחד") == gematria("אהיה") + gematria("יהוה") == 47 and before("אהיה") == gematria("אלהים")
+           and before("יהוה") == 106,
+           "13.2, חשבון הקדמיי, each letter with all before it (the triangular numbers 1, 3, 6, 10, 15 …, ת' 'אל\"ף "
+           "תצ\"ה' 1495): חיים 291 = ארץ; ה 15 = י\"ה; אחד 47 = אהיה + יהוה; אהיה 86 = אלהים; יהוה ק\"ו",
+           f"13.2: {len(have)} letters; wrong {wrong}")
+    # part 8, the square
+    txt = S.clean(para(TZ, "14.2")).split("וזה צורתן.")[1].split("הנה לך")[0]
+    have = re.findall(r"(\S)' פ\"?ע(?:מים|ם) \S' (?:עולה |חשבונו |עולה חשבונו )*(.+?)(?:,|\.|$| (?=\S' פ))", txt)
+    slips = {plain(e["printed"]): e["rule"] for e in figure(fid).get("print_errors") or [] if seen(e)}
+    known = [(k, v) for k, v in have if VALUE[k] ** 2 != tz_number(v) and plain(v) in slips
+             and u(VALUE[k] ** 2) == u(tz_number(slips[plain(v)]))]
+    wrong = [(k, v) for k, v in have if VALUE[k] ** 2 != tz_number(v) and (k, v) not in known]
+    if known:
+        r.ok("14.2: as the page prints it, seen and registered (sources/figures.yaml " + fid + "): "
+             + "; ".join(f"{k}×{k} {v.strip()}" for k, v in known))
+    r.need(len(have) == 22 and not wrong and square("חיים") == 865 and square("אהיה") == 151 == gematria("אדני") + gematria("אלהים")
+           and square("יהוה") == 186 == gematria("מקום") and square("אחד") == 81 == gematria("כסא"),
+           "14.2, חשבון מרובע, each letter times itself (the thousands back to units): חיים 64 + 100 + 100 + 1600 → 601, "
+           "תתס\"ה; אהיה 151 = ס\"ה + פ\"ו, אדני and אלהים; יהוה 186 = מקו\"ם ('שהוא ית' מקום העולם'); אחד 81 = כס\"א",
+           f"14.2: {len(have)} squares; wrong {wrong}")
+    # part 9, the small kind; part 10, a word letter by letter
+    r.need(gematria("אבגדהו") == gematria("כא") == gematria("אך") and gematria("אברהם") == gematria("רמח") == 248
+           and sorted(base("רמח")) == sorted(base("רחם")) and quoted(TZ, "15.2", "רמ\"ח רח\"ם תזכור"),
+           "15.2, the reckoning gathered into few letters: אבגדהו 21, כ\"א, אך; אברהם 248, רמ\"ח, and by combination "
+           "'רח\"ם תזכור'; 'ומזה המין הם כ\"ו ס\"ה פ\"ו כ\"א' (the numbers of יהוה, אדני, אלהים, אהיה)", "15.2 does not hold")
+    r.need(gematria("בג") == gematria("דא") == gematria("ה") and quoted(TZ, "16.2", "בגכק ואח\"כ דאכק")
+           and quoted(TZ, "16.3", "עד כאן מכתב היד"),
+           "16.2, חשבון פרטי: a word reckoned letter by letter, the one that bears least first: in הכק the ה, built as בג "
+           "and דא with כק kept (בגכק, דאכק), then כ with ה and ק kept, then ק. 'עד כאן מכתב היד' (16.3): the eleventh "
+           "part, and the third way (the exchange, four parts), are not in the manuscript", "16 not found")
+    return r
+
+
 # --- report -------------------------------------------------------------------------------
 
 def main(argv: list[str]) -> int:

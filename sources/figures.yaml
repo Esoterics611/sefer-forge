@@ -386,3 +386,20 @@ figures:
       exchanged between the rows headed גז and דו.
     checked: "method-checks.py: ספר הצירוף: the round reckoning"
     status: checked
+  sefer-hatzeruf-reckonings:
+    work: sefer-hatzeruf-pdf
+    at: "8.3, 10.3, 11.9, 13.2, 14.2"
+    page: "Gross ed. 2003, printed pp. קכה-קנג (tziruf.pdf pp. 127-155)"
+    kind: list
+    shows: "The lists of way 2: the ranks (א כנגד י\"ק אלף …, 8.3); the names of the letters and their numbers (10.3); the names of the numbers and their numbers (11.9); each letter with all before it (13.2); each letter times itself (14.2)."
+    text: "decoded from the PDF's own type; the slips below read on page קנא rendered at 400 dpi on 2026-12-08"
+    computed: "method-checks.py tz_reckonings"
+    print_errors:
+      - {at: "14.2", where: "page קנא, the first square, א' פעם א'", printed: "ב'", rule: "א'", seen: 2026-12-08}
+      - {at: "14.2", where: "page קנא, ל' פעמים ל' (900)", printed: "ת\"ק", rule: "תת\"ק", seen: 2026-12-08}
+      - {at: "14.2", where: "page קנא, נ' פעמים נ' (2500)", printed: "ב' אלפים תת\"ק", rule: "ב' אלפים ת\"ק", seen: 2026-12-08}
+    note: >-
+      The two slips at ל and נ look like ת"ק and תת"ק exchanged between them. The words that use
+      the squares (חיים 865, אהיה 151, יהוה 186, אחד 81) are all right.
+    checked: "method-checks.py: ספר הצירוף: the ten reckonings of a word"
+    status: checked

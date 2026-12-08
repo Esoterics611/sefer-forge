@@ -235,3 +235,57 @@ Checked: "the round reckoning" (figure `sefer-hatzeruf-round`; five slips of the
     the middle 5, as in the 3 × 3 square, whose rows, columns and diagonals all pass through 5.
 - **א with ט is י** (7.76), and ה stays in the middle: י"ה. "שם אהיה הא' ראשית והה' אמצעית והי' בולעת
   הא' והט'".
+
+## 7. Way 2, parts 2-10: the reckonings of a word (sections 8-16)
+
+Checked: "the ten reckonings of a word" (figure `sefer-hatzeruf-reckonings`; three slips in the list
+of squares seen on page קנא and registered). One word is a different number in each reckoning; the
+book's examples, *computed*:
+
+| Part | Name | What is counted | The book's examples |
+|---|---|---|---|
+| 2 (8) | חשבון הכרחי | the letters as they stand; past 1000 the thousands return to units | ששה 605; ששת 1000 → א; מסתתר 1100 → אק; בראשית 913 = "במצות עשה" |
+| 3 (9) | חשבון צירופי | all the word's orders together: its number × n! | בר רב 404 = ד"ת; ברא × 6 = 1218 → רי"ט = "בעב"ד נאמ"ן"; בראש × 24 → פ"ד = ידע; בראשי × 120 → תרכ"א |
+| 4 (10) | חשבון שמיי | the names of the letters (אלף בית גימל …) | בראשית 1809 → תת"י; יהוה by יוד הא ואו הא = מ"ה; אלף חת דלת 953 = שמע ישראל + 2 |
+| 5 (11) | חשבון מספרי | the names of the numbers (אחד שנים שלשה …) | יהוה: 26 + 53 + 887 = 966 = "ש"ם מפור"ש"; תשע מאות → 218 = ירח |
+| 6 (12) | חשבון מוספי | add the letters and the words | אבג 6 + 3 + 1 = 10; יהוה 26 + 4 + 2 = 32 = כבוד = ל"ב נתיבות; אלהים + 5 = מלאך |
+| 7 (13) | חשבון הקדמיי | each letter with all before it (1, 3, 6, 10, 15 …) | חיים 291 = ארץ; אחד 47 = אהיה + יהוה; אהיה 86 = אלהים |
+| 8 (14) | חשבון מרובע | each letter times itself | חיים 865; אהיה 151 = אדני + אלהים; יהוה 186 = מקום; אחד 81 = כסא |
+| 9 (15) | the small kind | the number gathered into few letters | אבגדהו 21 = כ"א = אך; אברהם 248 = רמ"ח, "רח"ם תזכור" |
+| 10 (16) | חשבון פרטי | the word letter by letter, the one that bears least first | הכק: ה as בג, דא with כק kept (בגכק, דאכק), then כ, then ק |
+
+- **Before all, the rule of the wheel** (8.2): "שאם תגיע בחשבונו עד אלף שתסבבם חלילה ותחזירם לאחד".
+  Every reckoning past 1000 turns the thousands back into units (namelib `thousands_to_units`).
+- **The ranks** (8.3-8.5). "יש מן המחשבים שחושבים א' במקום י' או במקום ק'": each unit stands for its ten,
+  hundred and thousand, "א' כנגד י"ק אלף … ט' כנגד צ"ץ". These are the nines איק בכר … טצץ, "כי כולם
+  שקולים בכף היושר". This is the base of the exchanges that were to come in the third way.
+- **What the parts are for** (9.2). Combine first, as the word bears (or by parts, section 4). Then take
+  the number of the whole and do with it what is needed: "ובזה הדרך יתגלה לך כל סוד שיהיה סתום". Every
+  word is a set of numbers, one for each reckoning, and each number leads to other words of that number.
+- **The orders also read as words** (8.6). בראשית: "בראת יש", "ברית אש", "אב ירשת", "בא' תשרי".
+  בהבראם: "באברהם". The book notes these belong to combination, not to reckoning.
+- **Gross's parentheses.** The figures in parentheses in 9.6 and 9.9 (1218, 12072) are the editor's, not
+  the book's.
+- **Open:** 12.4, "שמע ישראל מורה כי יש שם ער כשתוסיף המלה והאותיות". Not yet found: with its 8 letters
+  and 2 words, שמע ישראל is 961.
+- **Where the manuscript ends** (16.3), "עד כאן מכתב היד וחבל על דאבדין". The eleventh part of the
+  reckoning is lost, and so is the third way, the exchange (תמורה, four parts, 1.51).
+
+## 8. The book as a whole: what is now understood
+
+- **The two ways.** Combination makes words from letters. Reckoning makes numbers from words.
+  - Way 1: the whole alphabet (the 231 pairs, the 22-gon); a word's orders (n!, the wheel); part of a
+    word; two words joined; a word exchanged for one of equal number.
+  - Way 2: the circle of numbers (א returns as 1000, the three chariots); then ten ways of turning one
+    word into numbers.
+  - The fifth part of combination is already reckoning; the third way, exchange, was to join them.
+- **One order everywhere: the wheel.** Every list in the book runs in the order of the wheel, as in שערי
+  צדק: each letter heads in turn, the rest following round the circle from it. The last order is the
+  first reversed, and the book reads them as male and female, פשוט and מורכב.
+- **One rule of number everywhere: the return.** Past 1000 the count returns to א ("בחזרת חלילה"), so
+  that every reckoning lands back in the alphabet.
+- **The purpose** (4.13-4.16, 6.2). The ways are tools of search: "ואם לא תשיג בזה תשיג בזה". The last
+  of each way is done in the mind: "כף מאזנים תלויה באור השכל".
+- **For the course:** each way is an algorithm with a program (namelib), a figure (the 22-gon, the wheel,
+  the circle cut down, the three chariots) and an exercise: take a word, build it, reckon it ten ways,
+  and find the words of those numbers.
