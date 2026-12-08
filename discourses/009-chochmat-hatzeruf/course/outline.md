@@ -24,6 +24,12 @@ else is context and more dimensions beyond the core, which is Abulafia."
    העולם הבא, ספר הצירוף and סולם העליה ... and afterwards a website that shows all these combinations
    graphically." Next: סולם העליה read whole; the Hebrew book in `he/` (part 1 סולם העליה, part 2 ספר
    הצירוף, part 3 חיי העולם הבא), built by `scripts/build-course-he.py`; then the website.
+   Done (2026-12-08): the Hebrew book, `output/course/009-chochmat-hatzeruf.pdf` (241 pages), part 3
+   with חיי העולם הבא set in full (1.1-1.268, every paragraph, `book.yaml`), the ten names, the seals,
+   the circles and the nine points of the body drawn from the text and Gross's pages; quotations checked
+   by the build, student read (`notes/student-read-he-part3.md`) and proofed. **Next: the website**,
+   visual demonstrations of the work in חיי העולם הבא (Ronnie: "the web app is the visual
+   demonstrations of the work in the abulafia book").
 1. **Understand Abulafia** (`understanding.md`, kept as it grows): read חיי העולם הבא and ספר
    הצירוף whole, then his other works (`sources/abulafia/README.md`), with the map in
    `notes/abulafia-works.md`. Compute every table and figure they give (the 54 names "from four

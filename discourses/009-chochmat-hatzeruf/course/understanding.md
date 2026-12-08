@@ -72,10 +72,36 @@ text and, where it can be, computed and checked; **not yet** is said plainly.
   its own name (1.170; Gross p. ע); the head moving with the vowel, facing east: חולם up, קמץ left to
   right, צירי right to left, חיריק down, שורוק forward (1.171-1.180); twelve sets of six make the 72
   (1.172); the bands in order (1.170, 1.181).
+- **Found while setting the whole book in part 3 of the Hebrew course** (2026-12-08, chapters
+  `he/c07`-`c10`, every item computed):
+  - **The body is a house** (1.187-1.195). Each of head, גויה and belly has three points, "פנים שהוא
+    ראש הראש ואמצע שהוא תוך הראש ואחור שהוא סוף הראש" (1.190). The letters, in the order the
+    paragraphs name the points, are ה א ל ו ה ז י ו ו: the first house of the second name, as 1.195
+    says, "תשעה מלכי מדע שימצא משם האלו"ה זיו"ו". The copy has ו at תוך התוך (1.192), where the house
+    needs ז (`name-figures.py limbs`).
+  - **The seals in the copy**: its straight form (1.195, 1.199-1.201) matches neither ספר יצירה nor
+    Gross, and its two ends of an axis do not open with one letter; its inverted form (1.204-1.209) is
+    exactly Gross's inverted, whose inversion is Gross's straight. So the copy's straight form is a
+    copyist's slip. 6 seals × 21 = 126 = עבדים, two forms 252 = רבים (1.197).
+  - **All ten names have the 72's letters exactly**, each letter as often as in the 72 (so צ and ט once
+    in every name, 1.164).
+  - **1.218** is 108 letters, the six orders of יהו six times each: the seals of ch. 26 again.
+  - **1.236** is the 42's letters, each as often as in the Name, read as words, with one ת more.
+    **1.237**'s molad remainder אי"ב תשצ"ג is the letters of אבגית"ץ, the Name's first word, and ש
+    ("כי השי"ן אשר נתוספה על מחזור כל חדש"); בי"ו תקצ"ה is שקוצי"ת, its last word, without ש and with
+    ב, ה.
+  - **The keys of 1.160-1.166**: מקום 186 is יהוה squared letter by letter (100 + 25 + 36 + 25);
+    שכינה 385 is 1² + … + 10²; פח נסי 208 = 8 × 26 = יצחק = פינחס (1.140's "מהלך ח' שמות"); זי"ן מ"ם
+    נו"ן 253 = נברא, and זמן + נברא = 350 = שמי; רי"ש יו"ד וא"ו 543 = אהיה אשר אהיה, and א"ך with
+    final ך = 500 is 21 and 501; the three tenses written as triangles, 32 + 64 + 110 = 206 = כ"ו +
+    פנים (1.165).
 - **Not yet understood**: the order of letters within the 54 and the 10 that do not take an orbit;
   the tenth name's middle band; where מפתח השמות moves its hidden words; 4.24-4.25 (the 72 in fours,
-  "על דמות מלת ברא שית"); the order of אהיה's circles ה-י; 747 and the other signs of 1.213; why each
-  seal goes with its direction.
+  "על דמות מלת ברא שית"); the order of אהיה's circles ה-י; 747 and the other signs of 1.213 (all the
+  circles' names are 144 × 26 = 3744, and 1.213 says they come to ארים ותמים, 747); why each seal goes
+  with its direction; 1.160's ח"י from מקום in full (358) and אדני + שדי = 379 against 380; 1.161's
+  צ"א בת קול; 1.180's "די די די"; 1.182's 729; 1.228-1.234's rows of single letters; the extra ת of
+  1.236; why ב, ה with בי"ו תקצ"ה; 1.268's "הוי"ה בגימ' חיי" (26 against 28).
 
 ## 4. ספר הצירוף (read whole and understood 2026-12-08; in full in `notes/sefer-hatzeruf.md`, taught in `chapters/tz-00` to `tz-05`)
 Anonymous in the library, of Abulafia's school; Gross prints it with his works (`sefer-hatzeruf-pdf`).
