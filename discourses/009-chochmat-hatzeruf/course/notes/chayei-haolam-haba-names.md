@@ -28,7 +28,7 @@ says so in as many words: "שם בן ע"ב ... והוא פירוש שם בן מ"
 | 54 names | the same 216 letters regrouped as 54 words of four, each taken from the 72's "four corners" | 1.35-1.90 |
 | 6 seals | the six orders of יהו set on the six ends of space, straight and inverted (ספר יצירה) | 1.198-1.209 |
 | 12 circles | the twelve orders of יהוה, then of אהיה: "שמות העצם השלמים" | 1.213-1.216 |
-| 5 (and 5) circles | the 72 recombined five understood ways, five more received | 1.100, 1.183; מפתח השמות 4.19-4.26 |
+| 10 names of 72 | the 72 remade ten times: five understood (each house's letters made into words), five drawn from them (woven as verses), the ninth straight, the tenth from the end | 1.100, 1.105-1.111; Gross pp. מב-נא; מפתח השמות 4.20-4.23 |
 
 **Is it all a technique? It is a technique whose results are read.** Abulafia says both things
 in one breath. The combinations are to be practised: "ובצרפך ... מה שבראש עם הסוף והסוף עם הראש ראש
@@ -50,10 +50,18 @@ example of the whole method on the greatest Name. It shows how to take the 72 ap
 once, join opposites, and recognise what is said in the result. Nothing in the 54 adds a letter or
 leaves one out (§3).
 
+**The ten names show the two halves of the technique at work.** One half is mechanical: the
+woven names (3, 5, 7) follow from the name before them by rule, word for word. The other half is
+understanding: the five "מובנים" (2, 4, 6, 8, 10) take each house's nine letters and make words of
+them, "האלוה זיוו כללי לי אדי וטלו לי אסו מעלה …". No rule fixes the order of the nine letters;
+the words do. That is the craft 1.92 and 1.35 ask for: combine every way, and be wise enough to
+recognise what is said (§8).
+
 **Some of it is hidden on purpose.** Of the circles that recombine the 72, מפתח השמות says: "עם היות
 בהם מקצת בלתי מסודרים בכוונה" and "והרביעי ישר יורד עד טור ו' ומשם יפרד להעלים הבנתו עד בוא יומו"
-(4.23). The computing confirms it: in the fourth and fifth circles some names are moved from the
-place the rule gives them, and only those (§8).
+(4.23). The computing confirms it: in two of מפתח השמות's tables some names are moved from the place
+the rule gives them, and only those, while Gross's חיי העולם הבא prints the same names in the rule's
+order (§8).
 
 ## 2. The 72 (שם ע"ב)
 
@@ -118,8 +126,16 @@ place the rule gives them, and only those (§8).
 - Gross p. יא prints the 42 as seven rows of six large letters, each the head of a word in small type:
   "אנא בכח גדלת ימינך תתיר צרורה ..." (figure chayei-haolam-haba-42). The heads are the 42 letters
   פרדס רמונים gives.
-- **Open**: how the 42 letters of the name come from the 42 of the verse. Abulafia says only "נודע
-  מצירופו"; פרדס רמונים 21.12 discusses it (to read).
+- **How the name comes from the verse: no source in the library says letter by letter.** Abulafia:
+  "והוא נודע מצירופו ויוצא מן פסוק ראשון שבתורה" (1.33). פרדס רמונים: "הנה בפירוש שמוצא השם הזה הוא מפסוק
+  בראשית עד ב' של ובה"ו, ויש בזה קצת בלבול" (21.12.5). *Computed*: no single shift of the alphabet,
+  neither את"בש (2 of 42) nor אל"בם (3 of 42), and no equal numbers word against word (0 of 7); ten of
+  the name's letters (ג ד ז ח ט כ נ ע פ ק) are not in the verse at all.
+- **What the sources give instead is a count.** פרדס רמונים divides the verse into "ג' ידות", three
+  hands of 14 = יד: "בראשית ברא אלה ימ" (יד הגדולה), "אתהש מימואתהא רצ" (יד רמה), "והארצה יתהתהו וב"
+  (יד החזקה) (21.12.5). The Torah's last verse holds the same: "ולכל היד החזקה … לעיני כל" is 42
+  letters, again three hands of 14 (21.12.6). *Computed*: both 3 × 14 exactly. The Torah opens and
+  closes with 42 letters.
 
 ## 6. The six seals of יה"ו
 
@@ -152,36 +168,64 @@ place the rule gives them, and only those (§8).
   before it).
 - The second twelve are of אהיה, which also has twelve orders: "שני שמות הקדושים האלה הם לבדם שמות
   העצם השלמים" (1.216).
-- **Open**: the other signs of 1.213 (ברכת כהנים, שב"ע, ארי"ם ותמי"ם); the circles' figures ("עיין
-  בציור בגוף הספר", 1.212, 1.215), to read on Gross's pages.
+- **The circles, read on Gross's pages** (pp. צ-צא, leaves n495-n496; pp. צד-צה, n499-n500; figure
+  chayei-haolam-haba-12-circles): each circle is the twelve-word name of p. יא read row by row, turned
+  one word further in each circle. Circle א begins יהוה, ב יההו … יב ההוי. Every word stands once in
+  every circle and once in every place: a 12 × 12 cyclic (Latin) square.
+- The circles of אהיה are the same pattern with its letters (י → א, ו → י; ה stays): both Names are
+  X ה Y ה. All twelve turnings are there, but printed in another order: circles ה and ו hold turnings
+  9 and 10, and ז-י turnings 5-8 (read again on the page; **open**: an order of the page, or meant).
+- *Computed*: 12 × 12 = 144 words = מוחלי"ן = לוחמי"ן ("ותמצאם מוחלי"ן לוחמי"ן", 1.213); 576 letters =
+  תקע"ו = מלקו"ת (Gross). "ומספרים ברכת כהנים" and "עולים ארי"ם ותמי"ם" are one number: 747.
+- **Open**: what 747 counts in the circles, and the remaining signs of 1.213 ("וכולם שבע").
 
-## 8. The five circles (and five received)
+## 8. The ten names of 72 (and מפתח השמות's circles)
 
-- "הכתובה והמצורפת בעשרה צירופים חמש כנגד חמש ... הדרכים החמשה יוצאים מן החמשה וחמשה מהם מובנים"
-  (1.100). 1.183 names the five understood circles by their openings, "שם הא"ל וה"ז יו"ו ושם הו"ד מה"ל
-  לי"ו ושם סל"ה וו"ז כה"ו ושם סמרא"ל יהו"ה ושם מה"מ יל"ה ומ"ה יר"ח", each "כולל כ"ד בתי"ם". מפתח
-  השמות prints five (4.20-4.22) and explains them (4.23).
-- *Computed* (check "The five understood circles"):
-  - **First**: the lower half's names each beside the upper half's ("בשתוף ראש התחתונים שהוא אנ"י עם
-    ראש העליונים שהוא וה"ו", 4.23). One name differs: printed עדי for ערי at place 19 (**open**, to see
-    on the page).
-  - **Second**: each house's nine letters made into three new words, 24 of 24. It opens הא"ל וה"ז
-    יו"ו, 1.183's first circle-name; 4.23 reads it "האלוה זיוו כללי לי". **Open**: the order of the
-    nine letters (no one order fits every house).
-  - **Third**: "הנולד מן השני", opening מה"מ יל"ה ומ"ה יר"ח, 1.183's last circle-name. It reads as
-    phrases ("מהמילה ומהירח לילה"). **Open**: how it is born from the second. It has the 216 letters of
-    the Name but one ד for one ר.
-  - **Fourth**: the 72 taken a name from each third in turn (1, 25, 49, 2, 26, …), then read by the
-    rule of the verses (first letters straight, middles reversed, lasts straight). 62 names stand in
-    place; the other 10 are the same names moved among places 12-26: "ישר יורד עד טור ו' ומשם יפרד
-    להעלים הבנתו".
-  - **Fifth**: "הוא בעצמו השני אלא שהוא מסודר בצורה שנית": the second's 216 letters taken as three
-    verses of 72 and woven by the same rule. 50 names stand in place; the other 22 are the same names
-    moved among places 26-47 ("וסדרו נשתנה במקומו להעלימו").
-- **The five received**: "ועוד יש אתנו חמשה אחרים מקובלים ולא נגלה מהם עתה כי אם אחד מהם" (4.23):
-  the tables of 4.24-4.26 (ברא שית, את"ב ש). Not yet worked.
-- **Open**: 1.183's three other openings (הו"ד מה"ל לי"ו, סל"ה וו"ז כה"ו, סמרא"ל יהו"ה) are not in
-  מפתח השמות's tables as printed.
+- **What the text says.** "הכתובה והמצורפת בעשרה צירופים חמש כנגד חמש וכל דרך ודרך מורה על שם המפורש
+  כולו שלם ואמנם הדרכים החמשה יוצאים מן החמשה וחמשה מהם מובנים" (1.100). The chain: "מן ויסע יוצא והו
+  ומן והו יוצא האל ומן האל יוצא היו ומן היו יוצא הוד ומן הוד יוצא הול ומן הול יוצא סלה ומן סלה יוצא סמא
+  ומן סמא יוצא סמר" (1.106; the names in full 1.105: "והו ילי … האל והז יוו … היו אום … הוד מהל ליו … הול
+  ויב … סלה ווז כהו … סמא לעפ … סמר אלי הוה שסודו מסר לנו יהו"ה"). "וזו היא השמות העשרה: יעויין הציורים
+  הגוף הספר" (1.146-1.147): the typed copy lost the figures. **Gross prints them, one name to a page,
+  pp. מב-נא** (leaves n447-n456), each as 9 rows of 8 in three bands. Transcribed and registered:
+  figure chayei-haolam-haba-ten-names; every cell where the OCR failed read on the page image.
+- **Step one, the understood name (1 → 2, 3 → 4, 5 → 6, 7 → 8).** "ודע כי שם השני הוא יוצא מתוך שלשה
+  שמות מצורפים והם הראשון והו והתשיעי הזי ובשבעה עשר שהוא לאו ואז יהיה שלשתן בצירוף האלוה זיוו" (1.107).
+  The three names one under another in a column of a band are a house (1.108). *Computed*: in each
+  of the four steps, all 24 groups of three are the 24 houses of the name before, their nine letters
+  made into three words. The words are meant to be read: name 2, house by house, runs "האלוה זיוו
+  כללי לי אדי וטלו לי אסו מעלה …"; name 8 opens "סמר אלי הוה", which 1.105 reads "מסר לנו יהו"ה".
+  **No one order of the nine letters makes them**; the order is chosen for the words. This is what
+  "מובנים" means, and what the circles were for: "כפי מה שאכתוב בעיגולים על דרך פירוש" (1.100), the nine
+  letters of a house set round a circle so that the reading can be seen.
+- **Step two, the drawn name (2 → 3, 4 → 5, 6 → 7).** "וכן תעשה בדרך השני … ותחלקהו ג"כ לשלשה חלקים
+  וכתבהו בשורה הראשונה בתחילתה האל … ואחריו יבא שם וטל ואחריו יבא מעל" (1.109): the understood name is
+  written out again in three bands, and each band is read as a verse. *Computed*: names 3, 5 and 7
+  are the understood name's three bands woven exactly as the 72 is woven from ויסע ויבא ויט (first
+  letters straight, middles reversed, lasts straight), all 72 in place, three times over.
+- **The ninth and the tenth.** *Computed*: the ninth (ווו ייי סבט …) is the three verses of the 72 read
+  all straight, not woven. The tenth takes the ninth from the end (Gross's introduction "מחשבת הקדמה חושב", p. קעא, leaf n2700 of the archive.org scan: "לפי
+  סוף תוך וראש במאונך ונרשם מהסוף"). Its first band is the ninth's last band, row by row from the
+  bottom, each row's 24 letters made into words: "מהמילה ומהירח לילה עקב כה אדם …". Its last band is
+  the ninth's first band, three names at a time from the end. Its middle band has the middle band's
+  letters. **Open**: the blocks of the middle band (four groups of three stand in place; the rest
+  cross). Gross himself leaves it: "והמעיין ינסה לסדרו לפי בינתו".
+- **So the five understood are 2, 4, 6, 8, 10, and their openings are 1.183's five circle-names**:
+  הא"ל וה"ז יו"ו, הו"ד מה"ל לי"ו, סל"ה וו"ז כה"ו, סמרא"ל יהו"ה (= סמר אלי הוה), מה"מ יל"ה ומ"ה יר"ח, "כל
+  אחד כולל כ"ד בתי"ם" (24 houses: 24 groups of three). The five they come from are 1, 3, 5, 7, 9.
+- **One slip of the print**, seen 2026-12-08: name 6, word 24 prints דין for דיו (ו and final ן alike in
+  the type). Name 7 (its last word ולר) and name 8 (house 24, נדר ליל קומ) were made from דיו.
+- **מפתח השמות's circles are these names.** Its six tables (4.20-4.22, printed pp. קמא-קמג) are: the
+  72 by halves (אני beside והו, 4.23); the 72 by houses; name 2 word for word; name 10; name 9 taken a
+  word from each band in turn (62 in place, 10 moved among places 12-26); name 3 (50 in place, 22
+  moved among places 26-47). The moved words are what 4.23 calls hidden: "ומשם יפרד להעלים הבנתו",
+  "וסדרו נשתנה במקומו להעלימו". Gross's חיי העולם הבא prints the same names in the rule's order. Two
+  slips of that print, both ד for ר, seen on the PDF page: עדי for ערי (the first table, place 19) and
+  דמע for רמע (name 10, place 35).
+- **The received ways** (4.23: "ועוד יש אתנו חמשה אחרים מקובלים ולא נגלה מהם עתה כי אם אחד מהם"):
+  4.26, "דרך צירוף השם במאמרו", sets the Torah's first verse regrouped, ברא שית ברא אלה ימאת השמי מואת
+  הארץ, beside its את"בש, שגת במא שגת תכצ מיתא צבימ יפתא צתגה (*computed*, all 8 groups). **Open**: 4.24-4.25,
+  the 72 set in groups of up to four "על דמות מלת ברא שית".
 
 ## 9. Saying the Names (the practice the Names are for)
 
@@ -192,16 +236,17 @@ place the rule gives them, and only those (§8).
   three letters, a breath to each letter. If no speech comes from the first verse, go on to the
   second, "נת"ה הא"א יר"ת ..." (1.170). *Computed*: these are names 25-32, so the "verse" of the
   practice is a third of the 72, a band of three rows.
-- **Five vowels for the 21 letters** (1.170): י ק; א ד ו ז כ ל ס ע צ ת; ב ה ח ט מ פ ר; ש (and ג, which is
-  not in the Name); נ. *Computed*: 2 + 10 + 7 + 1 + 1 = 21; the classes divide the Name's letters, each
-  letter in one. **A reading to test**: each letter takes the vowel of its own name (יוד, קוף; אלף,
-  דלת …; בית, הא …; שין with גימל; נון). The classes fit it letter for letter, but the text's sign
-  "פיתחי חותם קודש לה'" lost its points in the typed copy; read it on Gross's page.
-- **The head moves with the vowel** (1.170-1.171): "ונענע ראשך בציור הנקודה אשר באות שאתה מזכירה". For
-  the חולם, the one point above, the head starts level and then rises "כנגד השמים" (1.171).
-- **Twelve breaths, the 72**: "סוד י"ב נשימות הוא ע"ב שמות" (1.172): the 72 said six at a time are
-  twelve sets. Twelve and a house of six more make ח"י (1.176). **Open**: what one "breath" is
-  throughout 1.172-1.176.
+- **Five vowels for the 21 letters** (1.170; Gross p. ע, figure chayei-haolam-haba-vowels): חולם for
+  י ק; קמץ for א ד ו ז כ ל ס ע צ ת; צירי for ב ה ח ט מ פ ר; חיריק for ש (and ג, which is not in the
+  Name); קבוץ for נ. *Computed*: 2 + 10 + 7 + 1 + 1 = 21; the classes divide the Name's letters, each
+  letter in one, and each letter takes the vowel of its own name (יוד, קוף; אלף, דלת …; בית, הא …; שין
+  with גימל; נון). The sign "פִּתּוּחֵי חֹתָם" holds the five vowels once each.
+- **The head moves with the vowel** (1.170-1.180): "ונענע ראשך בציור הנקודה אשר באות שאתה מזכירה";
+  facing east: חולם up "כנגד השמים" (1.171), קמץ from left to right, צירי from right to left, חיריק down,
+  שורוק forward (1.178-1.180); up to three breaths of rest between letters.
+- **A breath is a letter**, drawn out on its vowel (1.170-1.171): six names are eighteen breaths.
+  "סוד י"ב נשימות הוא ע"ב שמות" (1.172): the 72 said six at a time are twelve sets. The bands are said
+  in order (1.170 the second band, names 25-32; 1.181 the third, from 49).
 
 ## 10. The order of study this gives
 
@@ -210,5 +255,6 @@ place the rule gives them, and only those (§8).
 3. The 12, the seals, the twelve circles (§§4, 6, 7): the four letters in all their orders, fixed to
    space and to time (חדש, the months).
 4. The 42 (§5): the Torah's first letters as a Name.
-5. The circles (§8): the 72 recombined, with what is hidden.
+5. The ten names (§8): the understood names made by hand (each house into words), the drawn names
+   by rule (weave), then מפתח השמות's circles and what they hide.
 6. The practice (§9): the vowels, the head, the breaths, six names at a time.

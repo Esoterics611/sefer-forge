@@ -45,21 +45,37 @@ text and, where it can be, computed and checked; **not yet** is said plainly.
   - **The seals**: the six orders of יהו on the six ends of space as his ספר יצירה gives them (front
     and back exchanged against the Gra's text). Opposite ends share the first letter. The inverted form
     swaps each axis. With ה added, they are the six orders of יהוה ending in ה.
-  - **The twelve circles**: the twelve orders of יהוה, then of אהיה. One circle has 48 letters (כוכב,
-    יובל, חיל) and the value 312 = חדש; all twelve have 576 letters.
-  - **The circles of the 72** (1.100, 1.183; מפתח השמות 4.20-4.23): the first pairs the halves; the
-    second is the houses recombined; the fourth and fifth follow the verse rule, with some names moved
-    "להעלים הבנתו" (4.23); the third is open.
+  - **The twelve circles** (Gross pp. צ-צה): the twelve-word name read row by row, turned one word
+    further in each circle, a 12 × 12 cyclic square; then the same pattern for אהיה (י → א, ו → י). One
+    circle has 48 letters (כוכב, יובל, חיל) and the value 312 = חדש; all twelve have 144 words =
+    מוחלין and 576 letters = תקע"ו.
+  - **The 42**: no source gives a letter-by-letter rule from the verse ("ויש בזה קצת בלבול", פרדס רמונים
+    21.12.5); what they give is the place and the count, three hands of 14 = יד, and the same 42 at the
+    Torah's end (21.12.6).
+  - **The ten names of 72** (understood 2026-12-08; Gross pp. מב-נא, transcribed and checked): 1.100's
+    "עשרה צירופים חמש כנגד חמש … וחמשה מהם מובנים". Two steps alternate. **The understood step** (1 →
+    2, 3 → 4, 5 → 6, 7 → 8) takes each house, three names one under another (1.107: "והו … הזי … לאו …
+    האלוה זיוו"), and makes its nine letters into three words that read ("האלוה זיוו כללי לי אדי וטלו לי
+    אסו מעלה …"); no fixed order, the words decide. **The drawn step** (2 → 3, 4 → 5, 6 → 7) writes the
+    understood name in three bands and weaves them as the 72 is woven from its verses (1.109), exactly.
+    The ninth is the verses straight; the tenth is the ninth from the end ("מהמילה ומהירח לילה …"). The
+    understood five open with 1.183's five circle-names; מפתח השמות's circles are these names, some
+    words moved "להעלים הבנתו" (4.23).
 - **Technique and understanding together.** "ובצרפך ... מה שבראש עם הסוף והסוף עם הראש ... ויתחיל בנחת
   וימהר עוד וירגיל עצמו ... כדי שיכיר מה שיבוא לו בגלגלי הצירוף" (1.92). The 54 are this exercise done
   on the 72: opposites joined, every letter once, and the result read as words ("מדתו ואחריו מהוה ואחריו
-  המין", 1.35). This is a reading resting on the computing.
-- **Saying it** (1.167-1.176): preparation; six names in eighteen breaths, a breath to a letter (1.169);
-  five vowels dividing the 21 letters (1.170; a reading to test: each letter takes the vowel of its own
-  name); the head moving with the vowel (1.171); twelve sets of six make the 72 (1.172).
-- **Not yet understood**: the third circle; the order of letters within the 54 and the 11 that do not
-  take a rectangle; how the 42 comes from the verse; the five received ways (מפתח השמות 4.24-4.26); the
-  twelve circles' figures and signs; what one "breath" is throughout 1.172-1.176.
+  המין", 1.35). The ten names show the two halves side by side: a rule that runs by itself (the weave)
+  and a combining that must be understood (the houses made into words). This is a reading resting on
+  the computing.
+- **Saying it** (1.167-1.181): preparation; six names in eighteen breaths, a breath being one letter
+  drawn out on its vowel (1.169-1.171); five vowels dividing the 21 letters, each letter the vowel of
+  its own name (1.170; Gross p. ע); the head moving with the vowel, facing east: חולם up, קמץ left to
+  right, צירי right to left, חיריק down, שורוק forward (1.171-1.180); twelve sets of six make the 72
+  (1.172); the bands in order (1.170, 1.181).
+- **Not yet understood**: the order of letters within the 54 and the 10 that do not take an orbit;
+  the tenth name's middle band; where מפתח השמות moves its hidden words; 4.24-4.25 (the 72 in fours,
+  "על דמות מלת ברא שית"); the order of אהיה's circles ה-י; 747 and the other signs of 1.213; why each
+  seal goes with its direction.
 
 ## 4. ספר הצירוף
 Its division only (way 1 combination in five parts, way 2 reckoning in ten, way 3 exchange lost):

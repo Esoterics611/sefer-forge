@@ -241,7 +241,7 @@ Source: `chayei-haolam-haba 1.100, 1.105-1.111; Gross pp. מב-נא`. agrees, 1 
 - ✓ name 4 (הוד מהל ליו …): each of its 24 groups of three is one house of name 3 (היו והמ דלל …), its nine letters made into three words
 - ✓ name 6 (סלה ווז כהו …): each of its 24 groups of three is one house of name 5 (הול וסכ וזה …), its nine letters made into three words
 - ✓ name 8 (סמר אלי הוה …): each of its 24 groups of three is one house of name 7 (סמא והל היר …), its nine letters made into three words
-- ✓ and the words are meant to be read: the second, house by house, runs 'האלוה זיוו כללי לי אדי וטלו לי אסו מעלה …' (Gross reads it so, introduction p. קסט): these are the five 'מובנים' of 1.100, 'ואמנם הדרכים החמשה יוצאים מן החמשה וחמשה מהם מובנים'. No one order of the nine letters makes them: the order is chosen for the words
+- ✓ and the words are meant to be read: the second, house by house, runs 'האלוה זיוו כללי לי אדי וטלו לי אסו מעלה …' (Gross reads it so in his introduction, p. קסט, leaf n2698): these are the five 'מובנים' of 1.100, 'ואמנם הדרכים החמשה יוצאים מן החמשה וחמשה מהם מובנים'. No one order of the nine letters makes them: the order is chosen for the words
 - ✓ 1.109: the understood name is divided again into three parts and written in rows as the first was ('ותחלקהו ג"כ לשלשה חלקים וכתבהו בשורה הראשונה בתחילתה האל … ואחריו יבא שם וטל ואחריו יבא מעל')
 - ✓ name 3 is name 2's three bands read as three verses and woven as the 72 is woven (first letters straight, middles reversed, lasts straight): all 72 in place
 - ✓ name 5 is name 4's three bands read as three verses and woven as the 72 is woven (first letters straight, middles reversed, lasts straight): all 72 in place
@@ -256,7 +256,7 @@ Source: `chayei-haolam-haba 1.100, 1.105-1.111; Gross pp. מב-נא`. agrees, 1 
 
 ## The circles of מפתח השמות: the ten names laid in circles
 
-Source: `mafteach-hashemot-pdf 4.20-4.23; chayei-haolam-haba 1.100, 1.183`. agrees, 2 open.
+Source: `mafteach-hashemot-pdf 4.20-4.23; chayei-haolam-haba 1.100, 1.183`. agrees, 3 open.
 
 - ✓ the first table: place 19 prints עדי for ערי, a slip of this print seen on the page (Gross's חיי העולם הבא has ערי)
 - ✓ the first table: the 72 with its lower half's names each beside the upper half's, אני with והו … מומ with מנד (4.23)
@@ -266,5 +266,7 @@ Source: `mafteach-hashemot-pdf 4.20-4.23; chayei-haolam-haba 1.100, 1.183`. agre
 - ✓ the fourth table is the tenth name (מהמ ילה ומה ירח …); 1 word with its letters in another order than in Gross's חיי (place 66: אחי, there איח)
 - ✓ the fifth table is the ninth name taken a word from each band in turn (1, 25, 49, 2, 26, 50, …): 62 in place, the same words all; 10 moved among places 12-26 ('והרביעי ישר יורד עד טור ו' ומשם יפרד להעלים הבנתו', 4.23)
 - ✓ the sixth table is the third name (היו אומ לינ …): 50 in place, the same words all; 22 moved among places 26-47 ('וסדרו נשתנה במקומו להעלימו', 4.23), where Gross's חיי העולם הבא prints them in the order of the weave
+- ✓ 4.26, 'דרך צירוף השם במאמרו': the first verse of the Torah regrouped, ברא שית ברא אלה ימאת השמי מואת הארץ, and beside it each group by את"בש: שגת במא שגת תכצ מיתא צבימ יפתא צתגה (all 8 groups)
 - ? open: where the moved words of the fifth and sixth tables go: the text says only that they are moved to hide it
+- ? open: 4.24-4.25, 'היוצר מארבע ארבעה שמות על דמות מלת ברא שית': the 72 set in groups of up to four; how the groups are formed (to read on the page, PDF pp. 250-251)
 - ? open: 4.23 counts the circles its own way ('והחמישי הוא בעצמו השני', 'והשלישי הנולד מן השני'); to set its count beside the tables: which of them it calls first to fifth

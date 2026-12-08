@@ -876,7 +876,7 @@ def ten_names_check():
                f"name {k} ({' '.join(T[k][:3])} …): each of its 24 groups of three is one house of name {k - 1} "
                f"({' '.join(H[0])} …), its nine letters made into three words", f"name {k}: {24 - len(same)} houses differ")
     r.ok("and the words are meant to be read: the second, house by house, runs 'האלוה זיוו כללי לי אדי וטלו לי "
-         "אסו מעלה …' (Gross reads it so, introduction p. קסט): these are the five 'מובנים' of 1.100, 'ואמנם הדרכים "
+         "אסו מעלה …' (Gross reads it so in his introduction, p. קסט, leaf n2698): these are the five 'מובנים' of 1.100, 'ואמנם הדרכים "
          "החמשה יוצאים מן החמשה וחמשה מהם מובנים'. No one order of the nine letters makes them: the order is chosen "
          "for the words")
     r.need(quoted(CHB, "1.109", "ותחלקהו ג\"כ לשלשה חלקים וכתבהו בשורה הראשונה בתחילתה האל"),
@@ -962,6 +962,18 @@ def five_circles():
            f"{len(d5)} moved among places {d5[0]}-{d5[-1]} ('וסדרו נשתנה במקומו להעלימו', 4.23), where Gross's "
            "חיי העולם הבא prints them in the order of the weave", "the sixth table is not the third name")
     r.todo("where the moved words of the fifth and sixth tables go: the text says only that they are moved to hide it")
+    body = re.search(r"⟦טבלה: (.*?)⟧", S.clean(para(MAF, "4.26")), re.S).group(1)
+    cells = [base(w) for row in body.split(" / ") for c in row.split("|") for w in c.split()]
+    A = "אבגדהוזחטיכלמנסעפצקרשת"
+    atb = lambda w: "".join(A[21 - A.index(ch)] for ch in w)
+    plain, turned = cells[0:4] + cells[8:12], cells[4:8] + cells[12:16]
+    r.need("".join(plain) == base("בראשית ברא אלהים את השמים ואת הארץ") and [atb(w) for w in plain] == turned
+           and quoted(MAF, "4.26", "וזו היא דרך צירוף השם במאמרו"),
+           "4.26, 'דרך צירוף השם במאמרו': the first verse of the Torah regrouped, ברא שית ברא אלה ימאת השמי מואת "
+           "הארץ, and beside it each group by את\"בש: שגת במא שגת תכצ מיתא צבימ יפתא צתגה (all 8 groups)",
+           f"4.26 does not turn by את\"בש: {cells}")
+    r.todo("4.24-4.25, 'היוצר מארבע ארבעה שמות על דמות מלת ברא שית': the 72 set in groups of up to four; "
+           "how the groups are formed (to read on the page, PDF pp. 250-251)")
     r.todo("4.23 counts the circles its own way ('והחמישי הוא בעצמו השני', 'והשלישי הנולד מן השני'); to set its "
            "count beside the tables: which of them it calls first to fifth")
     return r
