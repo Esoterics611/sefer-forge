@@ -19,6 +19,7 @@ Works: sulam (סולם העליה), tz (ספר הצירוף), chayei (חיי ה�
 A citation prints the book's chapter and Gross's page where the library has them.
 
     python scripts/build-course-he.py [--check]     → output/course/009-chochmat-hatzeruf.pdf
+    python scripts/build-course-he.py --part K       → output/course/009-chochmat-hatzeruf-partK.pdf (one part, a draft)
 Layout: templates/course-he.css; proof: python scripts/proof-pdf.py <pdf> --profile course-he.
 """
 from __future__ import annotations
@@ -218,11 +219,19 @@ def motto_cite(book: dict) -> str:
     return cite(key, addr, None, book["motto"])
 
 
-def build(pages: dict[str, int] | None = None) -> tuple[Path, list[tuple[str, str]]]:
+def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple[Path, list[tuple[str, str]]]:
+    """The whole book, or with `only` = K one titled part (its chapters keep their numbers in the book; the
+    opening goes with the first part, the closing tables with the last) as a draft of its own."""
     book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
     secs, toc, n = [], [], 0
-    for part in book["parts"]:
+    titled = [i for i, p in enumerate(book["parts"]) if p.get("title")]
+    for i, part in enumerate(book["parts"]):
         files = part.get("files", [])
+        if only is not None:
+            k = titled.index(i) + 1 if i in titled else (1 if i < titled[0] else len(titled))
+            if k != only:
+                n += sum(1 for f in files if part.get("numbered", True))
+                continue
         if part.get("title"):
             toc.append(("part", part["title"]))
             intro = "".join(f"<p>{html.escape(p)}</p>" for p in part.get("intro", []))
@@ -259,9 +268,10 @@ def build(pages: dict[str, int] | None = None) -> tuple[Path, list[tuple[str, st
            + cover + f'<section class="toc"><h1 class="tt">תוכן העניינים</h1><ol>{"".join(rows)}</ol></section>'
            + "".join(secs) + "</body></html>")
     (OUT / "html").mkdir(parents=True, exist_ok=True)
-    h = OUT / "html" / f"{NAME}.html"
+    name = NAME if only is None else f"{NAME}-part{only}"
+    h = OUT / "html" / f"{name}.html"
     h.write_text(doc, encoding="utf-8")
-    pdf = OUT / f"{NAME}.pdf"
+    pdf = OUT / f"{name}.pdf"
     subprocess.run([BCP.RP.R.chrome(), "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--no-sandbox",
                     "--allow-file-access-from-files", "--generate-pdf-document-outline",
                     f"--print-to-pdf={pdf.resolve()}", str(h.resolve())], check=True, capture_output=True)
@@ -269,7 +279,8 @@ def build(pages: dict[str, int] | None = None) -> tuple[Path, list[tuple[str, st
 
 
 def main(argv: list[str]) -> int:
-    pdf, toc = build()
+    only = int(argv[argv.index("--part") + 1]) if "--part" in argv else None
+    pdf, toc = build(only=only)
     if PROBLEMS:
         print("Quotations not found at their address:")
         for p in dict.fromkeys(PROBLEMS):
@@ -287,7 +298,7 @@ def main(argv: list[str]) -> int:
     want = {t: pages.get(re.sub(r"\s+", "", t)) for _, t in toc}
     missing = [t for t, p in want.items() if not p]
     PROBLEMS.clear()
-    pdf, _ = build({t: p for t, p in want.items() if p})
+    pdf, _ = build({t: p for t, p in want.items() if p}, only)
     if missing:
         print("not found in the outline (no page in the contents): " + "; ".join(missing))
     print(f"→ {pdf.relative_to(ROOT)}")
