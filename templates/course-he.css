@@ -111,3 +111,18 @@ code { font-family: "Frank Ruhl Libre"; }
 hr { border: 0; border-top: 0.6pt solid var(--rule); margin: 5mm 0; }
 .keep, .grid, .small { break-inside: avoid; }
 .keep > p:first-child { margin-bottom: 2mm; }
+/* the work's own text, set whole (@chayei): larger, ruled on the right, its paragraph numbers in the margin;
+   it may run on from page to page, as a book does; the explanation follows it in the body type */
+.nusach { font-family: "Frank Ruhl Libre", serif; font-size: 13.6pt; line-height: 1.85; border-right: 1.4pt solid var(--ink);
+          padding: 0.5mm 6mm 0.5mm 0; margin: 4mm 0 4.5mm; text-align: justify; }
+.nusach p { margin: 0 0 2.4mm; orphans: 3; widows: 3; }
+.nusach p:last-child { margin-bottom: 0; }
+.nusach .pn { font-family: "David Libre", serif; font-size: 9pt; color: var(--soft); margin-left: 2mm;
+              vertical-align: 0.35em; }
+.nusach .paren { font-size: 0.86em; color: var(--soft); }
+.nusach.shir { text-align: center; border-right: 0; padding: 0; }
+.nusach.shir p { margin: 0 0 0.8mm; }
+.nusach.shir b { font-size: 1.12em; }
+.nusach.cols { column-count: 2; column-gap: 8mm; column-rule: 0.5pt solid var(--mid); font-size: 11.8pt; line-height: 1.6;
+               text-align: right; }
+.nusach.cols p { margin: 0 0 1.2mm; break-inside: avoid; }

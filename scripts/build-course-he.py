@@ -10,6 +10,12 @@ order); each chapter is markdown in Hebrew with these marks:
     “the source's words” {{tz 3.3}}           finds the words at that address (letters only, … between
                                               pieces) and fails if they are not there
     {{chayei 1.108}}                          a pointer to a place, rendered as a citation, not checked
+    @chayei 1.19                              the work's own text, set whole (a paragraph or a range,
+    @chayei 1.6-1.17 שיר                      1.37-1.90); "עד: <words>" sets a paragraph only up to those
+    @chayei 1.37-1.90 טורים                   words, the next @ of it goes on from there; "שיר" sets lines
+    @chayei 1.160 עד: <words>                 of a poem, its first letters bold; "טורים" sets two columns.
+                                              Every paragraph of a work so set must be printed whole, once,
+                                              in order (the build counts it): the text is given in full.
     ⟨4 × 6 = 24⟩                              a reckoning, set left to right
     ::: {.key} / {.practice} / {.answers} / {.compute} / {.grid}   boxes
     ![caption](../figures/x.svg)              a figure drawn by scripts/name-figures.py
@@ -134,6 +140,73 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
 
 
 PROBLEMS: list[str] = []
+TEXTLINE = re.compile(r"^@(\w+) ([\d.]+)(?:-([\d.]+))?(?: (שיר|טורים))?(?: עד: (.+?))?\s*$")
+PRINTED: dict[tuple[str, str], int] = {}               # (work key, address) → how far its text is printed
+BEGUN: list[tuple[str, str]] = []                       # the order paragraphs were begun in
+
+
+def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | None, where: str) -> str:
+    """The work's own words, from where the last @ of it stopped, set as the text (not a quotation)."""
+    work = WORKS[key]
+    try:
+        addrs = addresses(work, a, b)
+    except ValueError as e:
+        PROBLEMS.append(f"{where}: @{key} {a}: {e}")
+        return ""
+    paras = []
+    for k in addrs:
+        t = S.text(work, k)
+        start = PRINTED.get((key, k), 0)
+        if start >= len(t):
+            PROBLEMS.append(f"{where}: @{key} {k} is set twice")
+            continue
+        end = len(t)
+        if upto and k == addrs[-1]:
+            span = S.locate(t, upto, start)
+            if span is None:
+                PROBLEMS.append(f"{where}: @{key} {k}: “{upto}” not found after what is already set")
+                continue
+            end = span[1]
+        if start == 0:
+            BEGUN.append((key, k))
+        PRINTED[(key, k)] = end if re.search("[א-ת]", t[end:]) else len(t)
+        paras.append((k, start == 0, t[start:end].strip()))
+    cls = "nusach" + {"שיר": " shir", "טורים": " cols"}.get(mode or "", "")
+    out = []
+    for k, first, piece in paras:
+        body = html.escape(piece, quote=False)
+        body = re.sub(r"\(([^()]*)\)", r'<span class="paren">(\1)</span>', body)
+        if mode == "שיר":
+            body = f"<b>{body[0]}</b>{body[1:]}"
+        num = f'<span class="pn">{k.split(".")[-1]}</span>' if first else '<span class="pn">…</span>'
+        out.append(f"<p>{num}{body}</p>")
+    return f'\n<div class="{cls}">\n' + "\n".join(out) + "\n</div>\n"
+
+
+def coverage(key: str, complete: bool) -> None:
+    """Every paragraph of the work set whole, once, in its order."""
+    if not any(k == key for k, _ in PRINTED):
+        return
+    work = WORKS[key]
+    keys = list(S.paragraphs(work))
+    missing = [a for a in keys if PRINTED.get((key, a), 0) < len(S.text(work, a))]
+    order = [a for k, a in BEGUN if k == key]
+    if order != sorted(order, key=keys.index):
+        PROBLEMS.append(f"@{key}: paragraphs set out of order")
+    if missing:
+        runs, prev = [], None
+        for a in missing:
+            i = keys.index(a)
+            if prev is not None and i == prev + 1:
+                runs[-1][1] = a
+            else:
+                runs.append([a, a])
+            prev = i
+        msg = f"@{key}: not yet set in full: " + ", ".join(x if x == y else f"{x}-{y}" for x, y in runs)
+        if complete:
+            PROBLEMS.append(msg)
+        else:
+            print("  " + msg, file=sys.stderr)
 
 
 def check(key: str, a: str, b: str | None, quote: str, where: str) -> None:
@@ -176,6 +249,10 @@ def prepare(md: Path) -> str:
             block.append(line)
             continue
         flush()
+        m = TEXTLINE.match(line)
+        if m:
+            out.append(text_block(*m.groups(), md.name))
+            continue
         out.append(line)
     flush()
     text = "\n".join(out)
@@ -223,6 +300,9 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     """The whole book, or with `only` = K one titled part (its chapters keep their numbers in the book; the
     opening goes with the first part, the closing tables with the last) as a draft of its own."""
     book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
+    PRINTED.clear()
+    BEGUN.clear()
+    unwritten = False
     secs, toc, n = [], [], 0
     titled = [i for i, p in enumerate(book["parts"]) if p.get("title")]
     for i, part in enumerate(book["parts"]):
@@ -240,6 +320,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
         for f in files:
             if not (BOOK / f).exists():
                 print(f"  not written yet: {f}", file=sys.stderr)
+                unwritten = True
                 continue
             numbered = part.get("numbered", True)
             if numbered:
@@ -247,6 +328,8 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
             t, b = chapter_html(BOOK / f, n if numbered else None)
             toc.append(("ch" if numbered else "un", t))
             secs.append(f'<section class="chapter">{b}</section>')
+    for key in WORKS:
+        coverage(key, complete=not unwritten)
     rows = []
     k = 0
     for kind, t in toc:

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 348" width="568" height="348" font-family="Frank Ruhl Libre, David Libre, serif">
-<text x="284.0" y="24.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ד&#x27; זוויותיו (1.35): כל אות מרי&quot;ו פעם אחת; שלש המלים הראשונות מארבע הפינות</text>
+<text x="284.0" y="24.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ד&#x27; זוויותיו (פסקה 35): כל אות מרי&quot;ו פעם אחת; שלש המלים הראשונות מארבע הפינות</text>
 <rect x="526.0" y="44.0" width="22.0" height="26.0" fill="#c9c9c9" stroke="#666" stroke-width="0.4"/>
 <text x="537.0" y="62.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">ו</text>
 <rect x="504.0" y="44.0" width="22.0" height="26.0" fill="#e8e8e8" stroke="#c9c9c9" stroke-width="0.4"/>
@@ -434,11 +434,11 @@
 <text x="31.0" y="270.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">מ</text>
 <rect x="374.0" y="296.0" width="120.0" height="30.0" fill="#c9c9c9" stroke="#111" stroke-width="0.8"/>
 <text x="434.0" y="317.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">מדתו</text>
-<text x="434.0" y="340.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#666">j = 0, 23</text>
+<text x="434.0" y="340.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">טור 1 וטור 24</text>
 <rect x="224.0" y="296.0" width="120.0" height="30.0" fill="#e8e8e8" stroke="#111" stroke-width="0.8"/>
 <text x="284.0" y="317.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">מהוה</text>
-<text x="284.0" y="340.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#666">j = 1, 22</text>
+<text x="284.0" y="340.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">טור 2 וטור 23</text>
 <rect x="74.0" y="296.0" width="120.0" height="30.0" fill="#d8d8d8" stroke="#111" stroke-width="0.8"/>
 <text x="134.0" y="317.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">בכמו</text>
-<text x="134.0" y="340.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#666">j = 2, 21</text>
+<text x="134.0" y="340.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">טור 3 וטור 22</text>
 </svg>
