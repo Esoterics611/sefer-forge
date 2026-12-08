@@ -185,3 +185,53 @@ Checked: "the partial, the joined and the reckoned combination" (figure `sefer-h
   - From many letters to few: אבגדהו (21) to יהו (21), "ותניח לצרף אבגדהו ותצרף יהו".
 - **So the first way ends where the second begins.** The fifth part of combination is already
   reckoning; way 2, the reckoning, follows (sections 7-16).
+
+## 6. Way 2, part 1: חשבון העגול, the round reckoning (section 7)
+
+Checked: "the round reckoning" (figure `sefer-hatzeruf-round`; five slips of the print seen on pages
+קו-קיב and registered).
+
+- **What it is** (7.2). It is to the reckonings what the whole alphabet was to the combinations: "בנין
+  אב לכל החשבונות … והוא המעיין שממנו נמשכים נחלי החשבון". The units are swallowed in the tens and the
+  tens in the hundreds, and at the end the count returns to א: "ולפיכך אנו משימים לעולם אלף א' בחזרת
+  חלילה".
+- **The numbers by their heads** (7.3-7.4), *computed*. First 1 to 10. Then the tens of every hundred:
+  10 … 100, 110 … 200, … 910 … 1000.
+  - The round hundreds 500-900 are written by the finals (ך ם ן ף ץ); 510 is תקי.
+  - The thousand is written א: "וזהו סוד שחוזר בגלגל לעולם בחלילה", "איכה ירדוף אחד אלף" (7.5).
+- **סוד א"ט ב"ח** (7.6-7.7), *computed*. The pairs that make 10, אט בח גז דו הה, filled in the middle:
+  - to 20 … 100: איט ביח גיז דיו היה, … אצט בצח;
+  - then to 200 … 1000: אקצט, … אתתקצט.
+  - Every row is one round number, and "לעולם תכלית זה החשבון חוזר לאלף שהוא א'" (7.8).
+- **Every way of writing 10** (7.11-7.13), *computed*:
+  - A head letter, then the one letter or two that complete it: אט אאח אבז … אחא, בח בזא … באז, …, טא.
+  - 45 ways, and "ונשאר י'", the ten itself.
+  - The same with a ten or hundred set after the א (7.14-7.15): איט איאח … איחא, … אתתקט … אתתקחא, the
+    nine ways of 9 after each.
+  - And the next level (7.16-7.17), אקיט … אתצט, "ושורתו" each.
+  - "אלה הם אורחות חיים למעלה למשכיל … ומורה נפלאות לעניין צרוף שבעל פה."
+  - **For the course:** these are the ordered compositions of a number into letters. Their count, and the
+    rule of the list (the second letter runs up in the row of א, down in the rest), are computable.
+- **Every two and three letters in a row** (7.18-7.20), *computed*. For each of אב, אבג, בג, בגד, … שת,
+  שתא, the book gives:
+  - "חשבונו", its number;
+  - "וצירופו", its orders;
+  - "וחשבון צרופו", the number times the orders.
+  - Examples: אבג 6 → ל"ו; נסע 180 → תתר"ף; רשת 900 → "ה' אלפים ת'". The circle closes on שתא: "ועיין
+    תכלית כל הצרוף והחשבון ותמצא ת"א … זולתי בחזרת חלילה לא"ב … תא"ב" (7.21).
+  - **For the course:** the number of a word's whole building is its number times n!, since each
+    letter stands in each place equally often.
+- **The three chariots** (7.21-7.73), *computed*. The alphabet in three circles, each four pairs facing
+  one another round a mover in the middle ("עין העגול … שהה' מניעה את כולם"):
+  - The units: א"ט ב"ח ג"ז ד"ו round ה. Each pair is 10, so "ייהיי וכלל הכל מ"ה" (45).
+  - The tens: י"צ כ"פ ל"ע מ"ס round נ. Each pair is 100, so "קקנקק שסודה ת"נ" (450).
+  - The hundreds: ק"ץ ר"ף ש"ן ת"ם round ך (the finals as 500-900). Each pair is 1000, so "אאךאא", four
+    thousands = ד with ך: "כ"ד".
+  - The movers הנ"ך are "ה' חצי י' נ' חצי ק' ך' חצי אלף" (7.72). The three are "איק מרובע": ד' יודין,
+    ד' קופין, ד' אלפים, and with the next א, "סוד הכל אמ"ת" (7.55-7.56).
+  - The verse that holds them, "ושמר נפש"ך מא"ד" (דברים ד:ט): נפשך = 450 = ת"ן, מאד = 45 = מ"ה; their
+    last letters ך ד are כ"ד, the third chariot.
+  - **For the course:** this is the magic of the circle of 9 in three scales: pairs summing to 10 round
+    the middle 5, as in the 3 × 3 square, whose rows, columns and diagonals all pass through 5.
+- **א with ט is י** (7.76), and ה stays in the middle: י"ה. "שם אהיה הא' ראשית והה' אמצעית והי' בולעת
+  הא' והט'".

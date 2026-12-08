@@ -366,3 +366,23 @@ figures:
       does not say the examples are the turnings, so this is not registered as a slip.
     checked: "method-checks.py: ספר הצירוף: the partial, the joined and the reckoned combination"
     status: checked
+  sefer-hatzeruf-round:
+    work: sefer-hatzeruf-pdf
+    at: "7.3-7.20"
+    page: "Gross ed. 2003, printed pp. קו-קיד (tziruf.pdf pp. 108-116)"
+    kind: table
+    shows: "חשבון העגול: the numbers 1 to 1000 by their heads (7.3-7.4); the rows of א\"ט ב\"ח summing to 10, 20 … 1000 (7.6-7.7); the ways of writing 10 (7.11-7.13), 10 + a ten or hundred (7.14-7.15) and 10 + a hundred and a ten (7.16-7.17); every two and three letters in a row with their number, their orders and the number times the orders (7.18-7.20)."
+    text: "decoded from the PDF's own type; the slips below read on the pages rendered at 400 dpi on 2026-12-08"
+    computed: "method-checks.py tz_round"
+    print_errors:
+      - {at: "7.3", where: "page קו, row 3 (110-200), the seventh", printed: רע, rule: קע, seen: 2026-12-08}
+      - {at: "7.7", where: "page קח, the row of 600, the fifth (its letters in another order, its sum the same)", printed: הקתצה, rule: התקצה, seen: 2026-12-08}
+      - {at: "7.12", where: "page קט, the row headed גז, the sixth (11, not 10)", printed: דבה, rule: גבה, seen: 2026-12-08}
+      - {at: "7.12", where: "page קט, the row headed דו, the fifth (9, not 10)", printed: גבד, rule: דבד, seen: 2026-12-08}
+      - {at: "7.18", where: "page קיב, the orders of אבג, the third", printed: גבר, rule: גבא, seen: 2026-12-08}
+    note: >-
+      The rows of the ways of 10 (7.11-7.13) run the second letter up in the row of א (אאח אבז …
+      אחא) and down in every other (בזא בוב … באז). The ג and ד of the two slips of 7.12 stand
+      exchanged between the rows headed גז and דו.
+    checked: "method-checks.py: ספר הצירוף: the round reckoning"
+    status: checked

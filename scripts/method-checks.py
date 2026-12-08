@@ -1196,6 +1196,158 @@ def tz_partial():
     return r
 
 
+def tz_words(*addrs: str) -> list[str]:
+    """The words of ספר הצירוף's tables and rows at the addresses, cell by cell, a cell of several
+    words split (the decoded tables sometimes join two cells)."""
+    out = []
+    for a in addrs:
+        for b in tz_blocks(a):
+            for row in b:
+                for c in row:
+                    out += [base(w) for w in c.split() if base(w)]
+    return out
+
+
+def positional(r: Result, label: str, fid: str, at: str, printed: list[str], rule: list[str]) -> list[tuple[str, str]]:
+    """Compare a printed list with the rule's, place by place: the differences that are slips
+    registered for the address and seen on the page are reported as known; the rest are returned."""
+    slips = {(base(e["printed"]), base(e["rule"])): e["where"] for e in figure(fid).get("print_errors") or []
+             if str(e.get("at")) == at and seen(e)}
+    diff = [(p, q) for p, q in zip(printed, rule) if p != q]
+    known = [f"{p} for {q} ({slips[(p, q)]})" for p, q in diff if (p, q) in slips]
+    if known:
+        r.ok(f"{label}: as the page prints it, seen and registered (sources/figures.yaml {fid}): " + "; ".join(known))
+    return [(p, q) for p, q in diff if (p, q) not in slips] + ([("length", f"{len(printed)} for {len(rule)}")]
+                                                                if len(printed) != len(rule) else [])
+
+
+@check
+def tz_round():
+    r = Result("ספר הצירוף: the round reckoning (חשבון העגול), the alphabet as a circle of numbers",
+               "sefer-hatzeruf-pdf 7.2-7.76")
+    fid = "sefer-hatzeruf-round"
+    g = lambda w: gematria(w, finals_great=True)
+    # 7.3-7.4: 1 … 10, then the tens of each hundred to 1000, the thousand written א
+    cells = tz_words("7.3", "7.4")
+    tail = S.clean(para(TZ, "7.4")).split("⟧")[-1].split("דע אחי")[0].split()
+    cells += [base(w) for w in tail]
+    want = [str(n) for n in list(range(1, 11)) + list(range(10, 1001, 10))]
+
+    def name(n):
+        """The book's way of writing n: the hundreds from ק to ת and on (תק … תתק), the round hundreds
+        500-900 by the finals, 1000 as א; under 1000 the tens and units as usual."""
+        if n == 1000:
+            return "א"
+        h, rest = divmod(n, 100)
+        if rest == 0 and h >= 5:
+            return "ךםןףץ"[h - 5]
+        hund = ["", "ק", "ר", "ש", "ת", "תק", "תר", "תש", "תת", "תתק"][h]
+        return hund + (numeral(rest) if rest else "")
+    rule = [base(name(int(x))) for x in want]
+    left = positional(r, "7.3-7.4", fid, "7.3", cells, rule)
+    r.need(not left and quoted(TZ, "7.2", "ואבליע האחדים בעשיריות והעשיריות במאות")
+           and quoted(TZ, "7.2", "ולפיכך אנו משימים לעולם אלף א' בחזרת חלילה"),
+           "7.3-7.4: 1 to 10, then 'ואבליע האחדים בעשיריות והעשיריות במאות': the tens of every hundred, 10 … 100, "
+           "110 … 200, … 910 … 1000, the hundreds 500-900 by the finals (ך ם ן ף ץ), and the thousand written א: "
+           "'אנו משימים לעולם אלף א' בחזרת חלילה'", f"7.3-7.4 differ: {left}")
+    # 7.6-7.7: א"ט ב"ח, each row the five pairs to 10 filled to a round number
+    rows = [[base(w) for c in row for w in c.split()] for a in ("7.6", "7.7") for b in tz_blocks(a) for row in b]
+    targets = list(range(10, 101, 10)) + list(range(200, 1001, 100))
+    fills = [""] + [w for w in (name(t - 10) for t in targets[1:10])] + [x + "צ" for x in ("ק", "ר", "ש", "ת", "תק", "תר", "תש", "תת", "תתק")]
+    rule = [LETTERS[x] + f + LETTERS[8 - x] if x < 4 else "ה" + f + "ה" for f in fills for x in range(5)]
+    printed = [w for row in rows for w in row]
+    left = positional(r, "7.6-7.7", fid, "7.7", printed, rule)
+    r.need(not left and [sum(g(w) for w in row) / 5 for row in rows] == targets,
+           "7.6-7.7, סוד א\"ט ב\"ח: the pairs that make 10 (אט בח גז דו הה), then filled in the middle to 20, 30 … 100 "
+           "(איט ביח …, אכט בכח …, … אצט), then to 200 … 1000 (אקצט …, … אתתקצט): 'לעולם תכלית זה החשבון חוזר לאלף "
+           "שהוא א'' (7.8)", f"7.6-7.7 differ: {left}")
+    # 7.11-7.13: every way of writing 10 as a letter and the two letters after it (and the pair)
+    ways = []
+    for x in range(1, 10):
+        ys = range(1, 10 - x) if x == 1 else range(9 - x, 0, -1)
+        ways += [LETTERS[x - 1] + LETTERS[9 - x]] + [LETTERS[x - 1] + LETTERS[y - 1] + LETTERS[9 - x - y] for y in ys]
+    printed = tz_words("7.11", "7.12") + [base(S.clean(para(TZ, "7.13")).split()[0])]
+    left = positional(r, "7.11-7.13", fid, "7.12", printed, ways)
+    r.need(not left and len(ways) == 45 and all(g(w) == 10 for w in ways) and quoted(TZ, "7.13", "טא ונשאר י'"),
+           "7.11-7.13, 'סימן א\"ט ב\"ח': every way of writing 10 as a head letter and one or two letters after it, head "
+           "by head (אט אאח אבז … אחא, בח בזא … באז, … חב חאא, טא): 45 ways, 'ונשאר י'' (the ten itself); the "
+           "second letter runs up in the row of א and down in the others", f"7.11-7.13 differ: {left}")
+    nine = ["ט"] + [LETTERS[y - 1] + LETTERS[8 - y] for y in range(1, 9)]
+    mids = ["י", "כ", "ל", "מ", "נ", "ס", "ע", "פ", "צ", "ק", "ר", "ש", "ת", "תק", "תר", "תש", "תת", "תתק"]
+    printed = tz_words("7.14", "7.15") + [base(w) for w in S.clean(para(TZ, "7.15")).split("⟧")[-1].split("אלה הם")[0].split()]
+    rule = ["א" + m + t for m in mids for t in nine]
+    r.need(printed == rule,
+           "7.14-7.15, 'מ-אק\"ט ולמטה': א, a ten or hundred, then the nine ways of 9 (ט אח בז גו דה הד וג זב חא): "
+           "איט איאח … איחא, אכט …, … אתתקט … אתתקחא; each row one number, 10 more than its middle letter",
+           f"7.14-7.15: {len(printed)} words; first differences {[(a, b) for a, b in zip(printed, rule) if a != b][:4]}")
+    printed = tz_words("7.16", "7.17")
+    rule = ["א" + h + t + "ט" for h in "קרשת" for t in "יכלמנסעפצ"]
+    r.need(printed == rule and quoted(TZ, "7.17", "אקי\"ט ושורתו אקיא\"ח ושורתו"),
+           "7.16-7.17, the heads below אק\"ט: א, a hundred, a ten, ט (אקיט … אקצט, … אתיט … אתצט), each the head of its "
+           "own row as in 7.14 ('אקי\"ט ושורתו אקיא\"ח ושורתו …')", "7.16-7.17 differ")
+    # 7.18-7.20: two and three letters in a row: the number, the orders, the number of the orders
+    t = " / ".join(S.clean(para(TZ, a)) for a in ("7.18", "7.19", "7.20"))
+    t = re.sub(r"(חשבונו|וצירופו|וחשבון צרופו)", r" \1 ", t.replace("⟦טבלה:", "").replace("⟧", "").replace("|", " ")
+               .replace("/", " / "))
+    t = re.sub(r"\s+", " ", t)
+
+    def num(s):
+        m = re.match(r"(?:(\S+?)'? )?(אלפים|אלף)\s*(.*)", s.strip())
+        n = 0
+        if m:
+            n, s = (gematria(base(m[1])) if m[1] else 1) * 1000, m[3]
+        return n + (gematria(base(s)) if base(s) else 0)
+    ents = [re.match(r"(\S+) חשבונו (.+?) וצירופו (.+?) וחשבון צרופו (.+)$", e.strip()) for e in t.split(" / ")]
+    words = [base(m[1]) for m in ents if m]
+    want = [x for i in range(21) for x in (LETTERS[i:i + 2], (LETTERS + "א")[i:i + 3])]
+    bad, orders_printed, orders_rule = [], [], []
+    for m in ents:
+        w = base(m[1])
+        o = [base(x) for x in m[3].split()]
+        orders_printed += o
+        orders_rule += [x if x in o else "?" for x in o]
+        if num(m[2]) != gematria(w) or num(m[4]) != gematria(w) * house_count(len(w)):
+            bad.append(w)
+        if sorted(o) != sorted(houses(w)):
+            miss = sorted(set(houses(w)) - set(o))
+            orders_rule[-len(o):] = [x if x in houses(w) else miss.pop(0) for x in o]
+    left = positional(r, "7.18-7.20", fid, "7.18", orders_printed, orders_rule)
+    r.need(words == want and not bad and not left,
+           "7.18-7.20: every two letters in a row and every three (אב, אבג, בג, בגד, … שת, שתא, the circle closing on "
+           "א): 'חשבונו' its number, 'וצירופו' its 2 or 6 orders, 'וחשבון צרופו' the number times the orders: אב 3 → "
+           "6, אבג 6 → ל\"ו, … למנ 120 → תש\"ך, נסע 180 → תתר\"ף (1080), פצק 270 → 'אלף תר\"ך', רשת 900 → 'ה' אלפים "
+           "ת'', שתא 701 → 'ד' אלפים ר\"ו'", f"7.18-7.20: words {words == want}, numbers wrong at {bad}, orders {left}")
+    r.need(want[-1] == "שתא" and quoted(TZ, "7.21", "ועיין תכלית כל הצרוף והחשבון ותמצא ת\"א")
+           and quoted(TZ, "7.21", "לא תוכל לצרפה זולתי בחזרת חלילה לא\"ב"),
+           "7.21: the last three, שתא, carry ת on to א: 'ועיין תכלית כל הצרוף והחשבון ותמצא ת\"א', 'שאם תרצה לצרף חשבון "
+           "הת' לא תוכל לצרפה זולתי בחזרת חלילה לא\"ב … תא\"ב': the end of the alphabet joined to its beginning",
+           "7.21 not found")
+    # 7.21-7.73: the three chariots, each four pairs round its mover
+    ch = []
+    for unit, mover in ((1, 5), (10, 50), (100, 500)):
+        pairs = [(k * unit, 10 * unit - k * unit) for k in range(1, 5)]
+        ch.append((pairs, mover, sum(a + b for a, b in pairs) + mover))
+    r.need([c[2] for c in ch] == [45, 450, 4500] and all(a + b == 10 * u for (p, m, _), u in zip(ch, (1, 10, 100)) for a, b in p)
+           and [m for _, m, _ in ch] == [5, 50, 500] and gematria("הנך", finals_great=True) == 555
+           and quoted(TZ, "7.72", "ה' חצי י' נ' חצי ק' ך' חצי אלף"),
+           "7.21-7.72, the three chariots: the units set round a circle, א\"ט ב\"ח ג\"ז ד\"ו facing one another, ה in the "
+           "middle, 'עין העגול … שהה' מניעה את כולם'; the tens י\"צ כ\"פ ל\"ע מ\"ס round נ; the hundreds ק\"ץ ר\"ף ש\"ן "
+           "ת\"ם round ך (the finals 500-900). Each pair is 10, 100, 1000; the movers הנ\"ך 'ה' חצי י' נ' חצי ק' ך' חצי "
+           "אלף'; the sums 45, 450, 4500", "the chariots do not hold")
+    r.need(4 * 10 + 5 == gematria("מה") and 4 * 100 + 50 == gematria("תן") and thousands_to_units(4000) == 4
+           and gematria("ייהיי") == 45 and gematria("קקנקק") == 450 and gematria("נפשך") == 450 and gematria("מאד") == 45
+           and quoted(TZ, "7.30", "יבוא ייהיי וכלל הכל מ\"ה") and quoted(TZ, "7.55", "קקנקק שסודה ת\"נ")
+           and quoted(TZ, "7.73", "הנה כל האלפא ביתא נכללת בסוד איק מרובע"),
+           "7.30-7.73: the first chariot four י and ה, 'ייהיי וכלל הכל מ\"ה' (45); the second four ק and נ, 'קקנקק שסודה "
+           "ת\"נ' (450); the third four א (thousands) and ך, 'אאךאא' (4000, the thousands as units ד, and ך: כ\"ד). "
+           "'איק מרובע': ד' יודין, ד' קופין, ד' אלפים, and 'ושמר נפש\"ך מא\"ד' (דברים ד:ט): נפשך 450 = ת\"ן, מאד 45 = "
+           "מ\"ה, their last letters ך ד = כ\"ד", "the chariots' numbers do not hold")
+    r.need(gematria("אט") == gematria("י") and quoted(TZ, "7.76", "וכשיתחבר הא' אם הט' ותבליע שמות שניהם יולד מהם י'"),
+           "7.76: א with ט makes י, and ה stays in the middle: י\"ה; 'שם אהיה הא' ראשית והה' אמצעית והי' בולעת הא' והט''",
+           "7.76 not found")
+    return r
+
+
 # --- report -------------------------------------------------------------------------------
 
 def main(argv: list[str]) -> int:
