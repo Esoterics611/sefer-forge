@@ -82,6 +82,12 @@ PROFILES = {
                 # a selection's Hebrew edition sets what it adds to the text in David Libre
                 "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"},
                 "heading": 20.0},
+    # The raw source material of a discourse (scripts/build-source-pack.py): whole works, A4 at reading size,
+    # a cover, a contents page with the works' sections, a page for each part; the English notes in Frank Ruhl Libre.
+    "source-pack": {"css": "templates/source-pack.css", "script": "scripts/build-source-pack.py", "page": "A4",
+                    "numerals": "hebrew", "running_header": False, "cover": True, "margin_slack": 3.0,
+                    "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "KeterYG-Medium"},
+                    "heading": 14.0},
     # A selection printed as a folded booklet (`page: A5` in its plan, scripts/build-reading-selection.py): the
     # same design zoomed onto A5, with A5's own margins (a5_style: 16 15 17 15 mm, the column measured at 15/15).
     "reading-a5": {"css": "templates/reading-pack.css",
@@ -425,7 +431,7 @@ def main(argv: list[str]) -> int:
     else:
         profile = None
     if len(args) != 1:
-        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|reading-a5|biur|handout|handout-latin|book] [--no-images]")
+        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|reading-a5|source-pack|biur|handout|handout-latin|book] [--no-images]")
         return 1
     pdf = Path(args[0])
     if not pdf.exists():
