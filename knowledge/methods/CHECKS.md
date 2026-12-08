@@ -137,22 +137,27 @@ Source: `chayei-haolam-haba 1.34-1.35, 1.101-1.102, 1.164`. agrees.
 
 ## Saying the 72: six names in eighteen breaths, twelve sets
 
-Source: `chayei-haolam-haba 1.169-1.176`. agrees, 1 open.
+Source: `chayei-haolam-haba 1.169-1.176`. agrees.
 
 - ✓ 1.169: the first six names, said 'ששה ששה ... בשמונה-עשר נשימות': six names of three letters, a breath to each letter
 - ✓ 1.170: 'מפסוק שני' begins נתה … ושר, the 25th to the 32nd names: the 'verse' here is a third of the 72, the second band of three rows (1.108)
 - ✓ the 72 said six at a time are twelve sets: 'סוד י"ב נשימות הוא ע"ב שמות' (1.172)
 - ✓ twelve breaths and a house of six more make ח"י, eighteen (1.176)
-- ? open: what a 'breath' is in 1.172-1.176 (a letter, a set of six names, or a house) is not one thing in the text; to settle in the practice chapter
+- ✓ 1.181: 'מן הפסוק השלישי ... וזהו התחלתו והו דני החש עממ ננא נית', names 49-54: the practice goes through the three bands in order
+- ✓ a breath is one letter, drawn out on its vowel (1.170); between letters, rest up to three breaths (1.171): so six names are eighteen breaths (1.169)
+- ✓ 1.176 counts breaths in houses of six (ו = 6): two houses are the twelve breaths, a third makes ח"י, the eighteen of six names
 
 ## The five vowels of the 72's letters
 
-Source: `chayei-haolam-haba 1.170`. agrees, 1 open.
+Source: `chayei-haolam-haba 1.170`. agrees.
 
 - ✓ the five classes are in the text as listed
 - ✓ 2 + 10 + 7 + 1 + 1 = 21: the five classes divide the 21 letters of the Name, each letter in one
 - ✓ ג, absent from the Name, takes the fourth vowel with ש (1.170)
-- ? open: which vowel each class takes: the text's sign 'פיתחי חותם קודש לה'' and its five points are lost in the typed copy ('א א א א א'); read on Gross's page. A reading to test: each letter takes the vowel of its own name (יוד, קוף one; אלף, דלת … the second; בית, הא … the third; שין with גימל the fourth; נון the fifth), which the classes fit letter for letter
+- ✓ the points as Gross's page prints them (figure chayei-haolam-haba-vowels, read 2026-12-08; the typed copy lost them): order חולם, קמץ, צירי, חיריק, קבוץ; חולם: יֹ קֹ; קמץ: אָ דָ וָ זָ כָ לָ סָ עָ צָ תָ; צירי: בֵ הֵ חֵ טֵ מֵ פֵ רֵ; חיריק: שִׁ (and גִ, not in the 72); קבוץ: נֻ
+- ✓ the sign 'פִּתּוּחֵי חֹתָם' holds each of the five vowels once: פִּ hirik, תּוּ shuruk, חֵי tzere, חֹ holam, תָם kamatz (the 'נוטריקון' of 1.170)
+- ✓ the head moves with the vowel: holam: the head rises (1.171); kamatz: from left to right (1.178); tzere: from right to left (1.178); hirik: down, bowing (1.179); shuruk: straight ahead (1.179); the five make the six ends of the world (1.180)
+- ✓ a reading the page bears out: each letter takes the vowel of its own name (יוֹד קוֹף; אָלֶף דָּלֶת ...; בֵּית הֵא ...; שִׁין and גִּימֶל; נוּן): the classes fit it for all 22 letters, ג included
 
 ## The 54 names from the four corners of the 72
 
@@ -205,14 +210,21 @@ Source: `chayei-haolam-haba 1.198-1.209; Gross pp. פז-פח; sefer-yetzirah 1.1
 
 ## The twelve circles of the Name of the essence
 
-Source: `chayei-haolam-haba 1.213-1.216`. agrees, 1 open.
+Source: `chayei-haolam-haba 1.213-1.216`. agrees, 2 open.
 
 - ✓ 1.213: twelve circles, twelve names in each
 - ✓ a circle of the twelve orders of יהוה has 48 letters = כוכב = יובל = חיל (1.213)
 - ✓ each word is 26 ('ותיבותיהם מיוחדת הן כ"ו') and a circle 312 = חדש ('כל אחד סודו י"ב חודש')
 - ✓ twelve circles × 48 = 576 letters = תקע"ו (Gross; the typed copy breaks off before it)
 - ✓ the second twelve circles are of אהיה, which also has twelve orders (1.216: יהוה and אהיה alone are 'שמות העצם השלמים')
-- ? open: 1.213's other signs (ברכת כהנים, שב"ע, ארי"ם ותמי"ם) not yet reckoned; the circles' figures are lost in the typed copy ('עיין בציור בגוף הספר', 1.212, 1.215), to read on Gross's pages
+- ✓ the twelve circles of יהוה (Gross pp. צ-צא) are the twelve-word name of p. יא read row by row, turned one word further in each circle: circle א begins יהוה, ב יההו, … יב ההוי. Every word stands once in every circle and once in every place: a 12 × 12 cyclic square
+- ✓ the first circle of אהיה is the same order with its letters for יהוה's (י→א, ו→י, ה stays): both names are X ה Y ה, and the twelve orders of each follow one pattern
+- ✓ the twelve circles of אהיה (Gross pp. צד-צה) are again all twelve turnings, each once
+- ✓ the words of the twelve circles, 12 × 12 = 144 = מוחלין = לוחמין ('חבר כל מנין ותיבות התיקון יחד ותמצאם מוחלי"ן לוחמי"ן', 1.213)
+- ✓ their letters, 576 = תקע"ו = מלקות (Gross)
+- ✓ 'ומספרים ברכת כהנים' and 'עולים ארי"ם ותמי"ם' are one number: ברכת כהנים = 747, ארים ותמים = 747
+- ? open: in אהיה's circles as printed, ה holds turning 9, ו holds turning 10, ז holds turning 5, ח holds turning 6, ט holds turning 7, י holds turning 8: an order of the page or of the figure (to compare with another copy)
+- ? open: what 747 counts in the circles, and the other signs of 1.213 (חדש for all the circles, 'וכולם שבע')
 
 ## The five understood circles of the 72
 

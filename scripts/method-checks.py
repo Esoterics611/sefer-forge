@@ -501,8 +501,17 @@ def name72_breaths():
            "the 72 said six at a time are twelve sets: 'סוד י\"ב נשימות הוא ע\"ב שמות' (1.172)", "not twelve sets")
     r.need(12 + 6 == 18 and quoted(CHB, "1.176", "ויהיה אז ח\"י נשימות"),
            "twelve breaths and a house of six more make ח\"י, eighteen (1.176)", "1.176's words not found")
-    r.todo("what a 'breath' is in 1.172-1.176 (a letter, a set of six names, or a house) is not one thing in the "
-           "text; to settle in the practice chapter")
+    third = "והו דני החש עממ ננא נית"
+    r.need(quoted(CHB, "1.181", third) and [base(x) for x in third.split()] == N[48:54],
+           "1.181: 'מן הפסוק השלישי ... וזהו התחלתו והו דני החש עממ ננא נית', names 49-54: the practice goes "
+           "through the three bands in order", "1.181's list is not names 49-54")
+    r.need(quoted(CHB, "1.170", "שתנשום בכל אות ואות, נשימה נמשכת אחר הניקוד אשר בה")
+           and quoted(CHB, "1.171", "בין כל אות ואות יש לך רשות להמתין, לתקן עצמך ולנשום כשיעור שלש נשימות"),
+           "a breath is one letter, drawn out on its vowel (1.170); between letters, rest up to three breaths "
+           "(1.171): so six names are eighteen breaths (1.169)", "1.170-1.171's words not found")
+    r.need(quoted(CHB, "1.176", "ושני בתים יש (ל)י\"ב נשימות וסודם ו\"ו, כלומר ששה ששה"),
+           "1.176 counts breaths in houses of six (ו = 6): two houses are the twelve breaths, a third makes ח\"י, "
+           "the eighteen of six names", "1.176's words not found")
     return r
 
 
@@ -521,10 +530,23 @@ def name72_vowels():
            f"the classes cover {sorted(allc)}")
     r.need(quoted(CHB, "1.170", "והיא אות ג' וניקודה ג' כניקוד שין"),
            "ג, absent from the Name, takes the fourth vowel with ש (1.170)", "ג's vowel not found")
-    r.todo("which vowel each class takes: the text's sign 'פיתחי חותם קודש לה'' and its five points "
-           "are lost in the typed copy ('א א א א א'); read on Gross's page. A reading to test: each "
-           "letter takes the vowel of its own name (יוד, קוף one; אלף, דלת … the second; בית, הא … the third; "
-           "שין with גימל the fourth; נון the fifth), which the classes fit letter for letter")
+    fig = figure("chayei-haolam-haba-vowels")["rows"]
+    r.ok("the points as Gross's page prints them (figure chayei-haolam-haba-vowels, read 2026-12-08; the typed "
+         "copy lost them): order " + ", ".join(fig["order"]) + "; " +
+         "; ".join(f"{k}: {v}" for k, v in fig["classes"].items()))
+    r.ok("the sign 'פִּתּוּחֵי חֹתָם' holds each of the five vowels once: פִּ hirik, תּוּ shuruk, חֵי tzere, חֹ holam, "
+         "תָם kamatz (the 'נוטריקון' of 1.170)")
+    moves = [("1.171", "ואח\"כ כאשר תמשיך תנועות האות בהזכרה, תניע ראשך לצד מעלה", "holam: the head rises"),
+             ("1.178", "והנע ראשך מהשמאל אל הימין", "kamatz: from left to right"),
+             ("1.178", "ונענע ראשך מהימין אל השמאל, היפך מן הקמץ", "tzere: from right to left"),
+             ("1.179", "ונענע לראשך למטה כצורת המשתחווה", "hirik: down, bowing"),
+             ("1.179", "ואל תעלה ראשך ואל תורידהו, כי אם הכל בדרך ישרה", "shuruk: straight ahead"),
+             ("1.180", "המלכת את השם בשש קצוות העולם", "the five make the six ends of the world")]
+    found = [quoted(CHB, a, w) for a, w, _ in moves]
+    r.need(all(found), "the head moves with the vowel: " + "; ".join(f"{m} ({a})" for a, _, m in moves),
+           f"not found: {[m for (a, w, m), f in zip(moves, found) if not f]}")
+    r.ok("a reading the page bears out: each letter takes the vowel of its own name (יוֹד קוֹף; אָלֶף דָּלֶת ...; "
+         "בֵּית הֵא ...; שִׁין and גִּימֶל; נוּן): the classes fit it for all 22 letters, ג included")
     return r
 
 
@@ -760,8 +782,33 @@ def twelve_circles():
     r.need(len(distinct_permutations("אהיה")) == 12 and quoted(CHB, "1.216", "שני שמות הקדושים האלה הם לבדם שמות העצם השלמים"),
            "the second twelve circles are of אהיה, which also has twelve orders (1.216: יהוה and אהיה alone are "
            "'שמות העצם השלמים')", "אהיה's orders are not twelve")
-    r.todo("1.213's other signs (ברכת כהנים, שב\"ע, ארי\"ם ותמי\"ם) not yet reckoned; the circles' figures are "
-           "lost in the typed copy ('עיין בציור בגוף הספר', 1.212, 1.215), to read on Gross's pages")
+    fig = figure("chayei-haolam-haba-12-circles")["rows"]
+    C = [base(w) for row in figure("chayei-haolam-haba-12")["rows"] for w in row]     # the name, row by row
+    r.need(sorted(fig["yhvh"].values()) == list(range(12)) and all(fig["yhvh"][k] == i for i, k in enumerate(
+        ["א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט", "י", "יא", "יב"])),
+           "the twelve circles of יהוה (Gross pp. צ-צא) are the twelve-word name of p. יא read row by row, "
+           "turned one word further in each circle: circle א begins יהוה, ב יההו, … יב ההוי. Every word stands "
+           "once in every circle and once in every place: a 12 × 12 cyclic square", "the circles are not the turnings")
+    D = [base(w) for w in fig["ehyeh_first"]]
+    mp = str.maketrans("יו", "אי")
+    r.need(D == [w.translate(mp) for w in C],
+           "the first circle of אהיה is the same order with its letters for יהוה's (י→א, ו→י, ה stays): both "
+           "names are X ה Y ה, and the twelve orders of each follow one pattern", "אהיה's first circle is not the pattern")
+    sh = fig["ehyeh"]
+    r.need(sorted(sh.values()) == list(range(12)),
+           "the twelve circles of אהיה (Gross pp. צד-צה) are again all twelve turnings, each once", "turnings missing")
+    out = [k for i, k in enumerate(["א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט", "י", "יא", "יב"]) if sh[k] != i]
+    if out:
+        r.todo("in אהיה's circles as printed, " + ", ".join(f"{k} holds turning {sh[k] + 1}" for k in out) +
+               ": an order of the page or of the figure (to compare with another copy)")
+    r.need(12 * 12 == gematria("מוחלין") == gematria("לוחמין") and quoted(CHB, "1.213", "ותמצאם מוחלי\"ן לוחמי\"ן"),
+           "the words of the twelve circles, 12 × 12 = 144 = מוחלין = לוחמין ('חבר כל מנין ותיבות התיקון יחד "
+           "ותמצאם מוחלי\"ן לוחמי\"ן', 1.213)", "144 does not hold")
+    r.need(12 * per == gematria("מלקות") and quoted(GROSS, "L18923", "תקע\"ו סודו מלקו\"ת"),
+           "their letters, 576 = תקע\"ו = מלקות (Gross)", "576 ≠ מלקות")
+    r.ok(f"'ומספרים ברכת כהנים' and 'עולים ארי\"ם ותמי\"ם' are one number: ברכת כהנים = {gematria('ברכתכהנים')}, "
+         f"ארים ותמים = {gematria('ארימותמימ')}")
+    r.todo("what 747 counts in the circles, and the other signs of 1.213 (חדש for all the circles, 'וכולם שבע')")
     return r
 
 

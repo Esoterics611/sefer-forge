@@ -253,3 +253,32 @@ figures:
       - {at: "1.88-1.89", where: "החיה and חמרי, both copies", printed: רהם, rule: רהע,
          seen: 2026-12-08, note: "Gross p. טז (n421) prints רה\"ם in both lines; the 72 of 1.35 and of מפתח השמות have רהע at that place (row 5, the mirror of להח); the letters taken, ה and ר, are in both"}
     status: checked
+  chayei-haolam-haba-vowels:
+    work: chayei-haolam-haba-gross
+    at: "1.170 (the typed copy lost the points: 'וזה סידרם א א א א א')"
+    page: "Gross p. ע (archive.org leaf n475)"
+    kind: rows
+    shows: "The sign of the five vowels, 'פִּתּוּחֵי חֹתָם קדש ליהוה' (Exodus 28:36), their order, and the 21 letters of the 72 in five classes, each letter printed with its vowel."
+    text: "the OCR keeps some points; read from the page image, 2026-12-08"
+    rows:
+      order: [חולם, קמץ, צירי, חיריק, קבוץ]
+      classes: {חולם: "יֹ קֹ", קמץ: "אָ דָ וָ זָ כָ לָ סָ עָ צָ תָ", צירי: "בֵ הֵ חֵ טֵ מֵ פֵ רֵ", חיריק: "שִׁ (and גִ, not in the 72)", קבוץ: "נֻ"}
+    image: sources/abulafia/gross/figures/chayei-haolam-haba-vowels.png
+    checked: "method-checks.py: the five vowels of the 72's letters"
+    status: checked
+  chayei-haolam-haba-12-circles:
+    work: chayei-haolam-haba-gross
+    at: "1.212 and 1.215 ('עיין בציור בגוף הספר': the figures lost in the typed copy)"
+    page: "Gross pp. צ-צא (יהוה, leaves n495-n496) and צד-צה (אהיה, leaves n499-n500)"
+    kind: table
+    shows: "Twelve circles of יהוה, then twelve of אהיה, each four rows of three words, lettered א-יב."
+    text: "transcribed 2026-12-08 from the OCR's word positions (djvu layout), every circle checked against the page image; a few words the OCR dropped were read on the image. The order of אהיה's circles ה-י read again on the page the same day: ה begins יאהה, ו האהי (turnings 9 and 10), ז-י the turnings 5-8"
+    crops: ["chayei-haolam-haba-12-circles-yhvh.png (n495, circles א-ו)", "chayei-haolam-haba-12-circles-ehyeh.png (n499, circles א-ו)"]
+    rows:
+      # each circle as the number of words its reading (row by row, right to left) is turned from circle א
+      yhvh: {א: 0, ב: 1, ג: 2, ד: 3, ה: 4, ו: 5, ז: 6, ח: 7, ט: 8, י: 9, יא: 10, יב: 11}
+      ehyeh_first: [אהיה, אההי, איהה, היהא, היאה, ההאי, יהאה, יההא, יאהה, האהי, האיה, ההיא]
+      ehyeh: {א: 0, ב: 1, ג: 2, ד: 3, ה: 8, ו: 9, ז: 4, ח: 5, ט: 6, י: 7, יא: 10, יב: 11}
+    computed: "the rotations of the twelve-word name (chayei-haolam-haba-12, read row by row)"
+    checked: "method-checks.py: the twelve circles of the Name of the essence"
+    status: checked
