@@ -28,7 +28,8 @@ Source: `shaarei-tzedek 5.5, 5.8-5.15`. agrees.
 - ✓ אלהים (5.8-5.15): as the page prints them, seen and registered (sources/figures.yaml shaarei-tzedek-houses-elohim): אמלה"י for אמהל"י (page מט, the houses headed by אמ, the fourth (the first of the row printed again))
 - ✓ אלהים (5.8-5.15): all 120 houses of אלהים, but for the slips above
 - ✓ אלהים (5.8-5.15): the heads and second letters in the order of the wheel (each head, the rest read on from it)
-- ✓ אלהים (5.8-5.15): within 7 of 20 groups the last letters stand in another order than the wheel's: אי, אמ, לה, לי, למ, הי, המ (registered as the list's order)
+- ✓ אלהים (5.8-5.15): the group אמ holds the slip; the order there is not compared
+- ✓ אלהים (5.8-5.15): within 6 of 20 groups the last letters stand in another order than the wheel's: אי, לה, לי, למ, הי, המ (registered as the list's order)
 
 ## Houses of a word with a letter repeated: n!/k!
 
@@ -270,3 +271,97 @@ Source: `mafteach-hashemot-pdf 4.20-4.23; chayei-haolam-haba 1.100, 1.183`. agre
 - ? open: where the moved words of the fifth and sixth tables go: the text says only that they are moved to hide it
 - ? open: 4.24-4.25, 'היוצר מארבע ארבעה שמות על דמות מלת ברא שית': the 72 set in groups of up to four; how the groups are formed (to read on the page, PDF pp. 250-251)
 - ? open: 4.23 counts the circles its own way ('והחמישי הוא בעצמו השני', 'והשלישי הנולד מן השני'); to set its count beside the tables: which of them it calls first to fifth
+
+## ספר הצירוף: the 231 gates in rows, every letter with every letter
+
+Source: `sefer-hatzeruf-pdf 1.57-1.68, 2.1-2.6, 2.36`. agrees.
+
+- ✓ the book's plan (1.47-1.80): gate 1 in three ways, combination in 5 parts, reckoning in 11, exchange in 4 (lost); gate 2 the names of persons and the names of God
+- ✓ 2.3-2.4, 'סוד רל"א שערים … וזו צורתן': 21 rows of 11 pairs, each row every letter once (a perfect matching of the 22)
+- ✓ the rule of the rows: row k pairs the letters whose places add to k − 1 (mod 22), x with (k − 1) − x, as את"בש pairs those that add to 21: row 1 אל בת גש …, row 2 אב גת דש …, row 12 אל בכ גי …
+- ✓ an even sum leaves two letters paired with themselves (half the sum, and the letter opposite it); the book pairs those two together to fill the row: אל במ גנ דס הע ופ זצ חק טר יש כת. Ten of these eleven stand twice in the table, once there and once in their own row (ופ's own row is את"בש, below), so the 21 rows hold 221 different pairs
+- ✓ the 22nd sum, 21, is את"בש, printed apart beside the rows (2.5: 'את בש גר דק הצ ופ | זע חס טנ ימ כל', 'וזהו רמז אלף עם כולן וכולן עם א'') : with it every pair of the 22 letters stands, 231 = 22 × 21 / 2
+- ✓ as a figure: the 22 letters on a circle, each row a reflection of the circle (the letters joined across one axis); 22 axes, 11 through two letters (the even sums) and 11 between letters (the odd)
+- ✓ 2.36: each letter with every letter after it round the circle (אב אג … את, בג … בת בא, …): 22 × 21 = 462 ordered pairs, every one once, then the 22 doubled (אא בב …)
+- ✓ 2.25, the alphabet 'הולכת ומתגברת': 21 rows, the alphabet turned one letter further back in each (ת א ב …, ש ת א …, down to ב … ת א): with the alphabet itself, its 22 turnings; 'וזהו סוד חוזר הגלגל פנים ואחור'
+- ✓ 2.47, the 27 letters in nines (איק בכר גלש דמת הנך וסם זען חפף טצץ): the head איק is 111 = אלף, the last טצץ is 999 (תתקצ"ט, with the finals 500-900, 2.17), and with א it is 1000 = תת"ר = אלף: 'שהם אלף כשם האלף'
+- ✓ 2.47-2.54: גימל = 83 = סוד אחד; אבגד = 10 = י, spelled יוד = 20 = כ, and with the א 21 = אך = אהיה; אבגדה = 15 = יה ('כי ביה יי' צור עולמים')
+
+## ספר הצירוף: the building of words, 2 to 7 letters, every order written out
+
+Source: `sefer-hatzeruf-pdf 3.3-3.24`. agrees.
+
+- ✓ 3.3: a word of 2 letters builds 2 words, of 3 6, of 4 24, of 5 120, of 6 720 (תש"כ), of 7 5040 (ה' אלפים מ'), 'ובזה הדרך הולכים ומתגברים עד סוף האלפא ביתא'
+- ✓ the rule of 3.3-3.4: 'תראה מה שבנתה הקודמת לה': the count for n letters is n times the count for n − 1, because each of the n letters heads as many words as the word without it builds ('כל חשבון שתסבול מלת בת ג' אותיות … כך תסבול כל אות ואות ממלת ד' אותיות'): n! = n × (n − 1)!
+- ✓ 3.3, 'ובחזרת חלילה צרוף בן ז' אותיות בניינו מה' (and 3.24, 'או אמור מ"ה בחזרת חלילה'): the thousands turned back into units (ה' אלפים = ה), 5040 is 5 + 40 = 45 = מ"ה
+- ✓ 3.4: a letter twice in the word lessens the count ('לא יעלה צירופן לזה החשבון ויגרע ממנו'): יהוה's 24 orders are 12 words, each twice (3.8, 'היה היה והוה והוה יהיה יהיה')
+- ✓ 3.6: the six orders of אבג in the order of the wheel: אבג אגב בגא באג גאב גבא
+- ✓ 3.9-3.10: the 24 orders of אבגד, a row of six for each head, in the order of the wheel (the row of ד runs over into 3.10)
+- ✓ 3.9: above each row of אבגד stands the same row with יהוה's letters (א=י, ב=ה, ג=ו, ד=ה): 'שמו מעיד על ייחודו' (3.8): each of יהוה's 12 orders is printed twice in its row's place
+- ✓ אבגדה (3.11): as the page prints them, seen and registered (sources/figures.yaml sefer-hatzeruf-orders): בגהאד for בגהדא (page עג, row 5 (head בג), the fourth word (the third printed again))
+- ✓ אבגדה (3.11): all 120 houses of אבגדה, but for the slips above
+- ✓ אבגדה (3.11): the heads and second letters in the order of the wheel (each head, the rest read on from it)
+- ✓ אבגדה (3.11): the group בג holds the slip; the order there is not compared
+- ✓ אבגדה (3.11): within 1 of 20 groups the last letters stand in another order than the wheel's: בד (registered as the list's order)
+- ✓ אבגדהו (3.13): all 720 houses of אבגדהו, none twice
+- ✓ אבגדהו (3.13): the heads and second letters in the order of the wheel (each head, the rest read on from it)
+- ✓ אבגדהו (3.13): every house in the order of the wheel
+- ✓ the wheel's last word is its first turned back: אבגדה … הדגבא, אבגדהו … והדגבא (3.13's last). 3.12: 'ש-גדה בתחילת הגלגל ו-הדג בסופו' (the first ends in גדה, the last begins with הדג); 3.14-3.15: 'אבגדהו זכר והדגבא נקבה … אבגדהו פשוט … והדגבא מורכב מהופך'
+- ✓ 3.7, 'חשבון אבג עולה ו''; 3.24, אבגדהו 'ומספרם כ"א כמניין אהיה' and 'מספרו עולה יהו' (10 + 5 + 6): 1 + 2 + … + 6 = 21
+- ✓ 3.24: in a word of 7 letters 'חשבון הא' סובלת תש"כ', and so every letter: 7 × 720 = 5040
+
+## ספר הצירוף: the partial, the joined and the reckoned combination
+
+Source: `sefer-hatzeruf-pdf 4.7-4.12, 5.4-5.5, 6.2-6.3`. agrees.
+
+- ✓ 4.7, צירוף החלקי: when the whole word is too heavy, combine part of it: the 120 orders of אבגדה with ו set at the head of each ('ויוסיף ו' בראש כל צרוף וצרוף'), or אבגד with the two letters left set at one side, or the word cut in two (אבג דהו) and one or both combined
+- ✓ 4.7's examples, 'ואבגדה ובגדאה וגדהאב ודהאבג והאבגד' (seen on page צג): four are the turnings of אבגדה; the second, בגדאה, is an order of it but not the turning בגדהא (the text does not say the examples are the turnings: noted, not registered)
+- ✓ 4.8, 'ואלה הם ראשי זה הדרך': the six turnings of the circle, אבגדהו בגדהוא גדהואב דהואבג הואבגד ואבגדה
+- ✓ 4.9: going down, אבגדהו בגדהו גדהו דהו הו ו, each part combined as it bears: 720, 120, 24, 6, 2, 'ותשאר הו' שאין לה בניין'; going up, א אב אבג אבגד אבגדה אבגדהו
+- ✓ 4.10, the figure going down: each row the six stretches of its length on the circle אבגדהו, the first beginning so that each column is one turning cut down from its head (בגדהו גדהוא דהואב …); as the page prints it, seen and registered: הואב for הואבגד; אב בג גד דה for הו וא אב בג גד דה
+- ✓ 4.12, the figure going up: each row the six stretches of its length on the circle אבגדהו, the first beginning so that each column is one turning cut down from its head (בגדהו גדהוא דהואב …), every row whole
+- ✓ 5.2-5.4, צירוף השתופי: a letter carried from one word into another, or two words joined into one (אבג דהו → אבגדהו); so יהו and אחד: 'שאם תשתף א' של אחד עם אותיות יהו יבוא הכל אהוי'
+- ✓ 5.5, יהו and אחד joined, יהואחד, 'יעלה תש"כ' as every word of six letters: the table prints the first 48, those headed יה (all 24, in the order of the wheel) and יו (all 24)
+- ✓ 5.5: the rows of יו stand in the order ח א ד ה (the wheel's would be א ח ד ה); within each row the wheel's order
+- ✓ 5.5, 'בצרוף קצת האותיות': יהוא's orders headed by י, in the order of the wheel: יהוא יהאו יואה יוהא יאהו יאוה
+- ✓ 6.2, צירוף המחשבי, 'הנעשה בלב': weigh איק in the mind against a word of its number, אלף (111), set איק aside, and combine אלף: אלף אפל לפא לאף פאל פלא (the wheel's order)
+- ✓ 6.2-6.3: צרוף = 376 (שע"ו) = שלום ('עושה שלו"ם במרומיו … ע"י צרוף האותיות'); 'חשמ"ל שסודה בצרו"ף או בשלו"ם': 378, the ב added; and אבגדהו (21) carried to יהו, the many letters to the few
+
+## ספר הצירוף: the round reckoning (חשבון העגול), the alphabet as a circle of numbers
+
+Source: `sefer-hatzeruf-pdf 7.2-7.76`. agrees.
+
+- ✓ 7.3-7.4: as the page prints it, seen and registered (sources/figures.yaml sefer-hatzeruf-round): רע for קע (page קו, row 3 (110-200), the seventh)
+- ✓ 7.3-7.4: 1 to 10, then 'ואבליע האחדים בעשיריות והעשיריות במאות': the tens of every hundred, 10 … 100, 110 … 200, … 910 … 1000, the hundreds 500-900 by the finals (ך ם ן ף ץ), and the thousand written א: 'אנו משימים לעולם אלף א' בחזרת חלילה'
+- ✓ 7.6-7.7: as the page prints it, seen and registered (sources/figures.yaml sefer-hatzeruf-round): הקתצה for התקצה (page קח, the row of 600, the fifth (its letters in another order, its sum the same))
+- ✓ 7.6-7.7, סוד א"ט ב"ח: the pairs that make 10 (אט בח גז דו הה), then filled in the middle to 20, 30 … 100 (איט ביח …, אכט בכח …, … אצט), then to 200 … 1000 (אקצט …, … אתתקצט): 'לעולם תכלית זה החשבון חוזר לאלף שהוא א'' (7.8)
+- ✓ 7.11-7.13: as the page prints it, seen and registered (sources/figures.yaml sefer-hatzeruf-round): דבה for גבה (page קט, the row headed גז, the sixth (11, not 10)); גבד for דבד (page קט, the row headed דו, the fifth (9, not 10))
+- ✓ 7.11-7.13, 'סימן א"ט ב"ח': every way of writing 10 as a head letter and one or two letters after it, head by head (אט אאח אבז … אחא, בח בזא … באז, … חב חאא, טא): 45 ways, 'ונשאר י'' (the ten itself); the second letter runs up in the row of א and down in the others
+- ✓ 7.14-7.15, 'מ-אק"ט ולמטה': א, a ten or hundred, then the nine ways of 9 (ט אח בז גו דה הד וג זב חא): איט איאח … איחא, אכט …, … אתתקט … אתתקחא; each row one number, 10 more than its middle letter
+- ✓ 7.16-7.17, the heads below אק"ט: א, a hundred, a ten, ט (אקיט … אקצט, … אתיט … אתצט), each the head of its own row as in 7.14 ('אקי"ט ושורתו אקיא"ח ושורתו …')
+- ✓ 7.18-7.20: as the page prints it, seen and registered (sources/figures.yaml sefer-hatzeruf-round): גבר for גבא (page קיב, the orders of אבג, the third)
+- ✓ 7.18-7.20: every two letters in a row and every three (אב, אבג, בג, בגד, … שת, שתא, the circle closing on א): 'חשבונו' its number, 'וצירופו' its 2 or 6 orders, 'וחשבון צרופו' the number times the orders: אב 3 → 6, אבג 6 → ל"ו, … למנ 120 → תש"ך, נסע 180 → תתר"ף (1080), פצק 270 → 'אלף תר"ך', רשת 900 → 'ה' אלפים ת'', שתא 701 → 'ד' אלפים ר"ו'
+- ✓ 7.21: the last three, שתא, carry ת on to א: 'ועיין תכלית כל הצרוף והחשבון ותמצא ת"א', 'שאם תרצה לצרף חשבון הת' לא תוכל לצרפה זולתי בחזרת חלילה לא"ב … תא"ב': the end of the alphabet joined to its beginning
+- ✓ 7.21-7.72, the three chariots: the units set round a circle, א"ט ב"ח ג"ז ד"ו facing one another, ה in the middle, 'עין העגול … שהה' מניעה את כולם'; the tens י"צ כ"פ ל"ע מ"ס round נ; the hundreds ק"ץ ר"ף ש"ן ת"ם round ך (the finals 500-900). Each pair is 10, 100, 1000; the movers הנ"ך 'ה' חצי י' נ' חצי ק' ך' חצי אלף'; the sums 45, 450, 4500
+- ✓ 7.30-7.73: the first chariot four י and ה, 'ייהיי וכלל הכל מ"ה' (45); the second four ק and נ, 'קקנקק שסודה ת"נ' (450); the third four א (thousands) and ך, 'אאךאא' (4000, the thousands as units ד, and ך: כ"ד). 'איק מרובע': ד' יודין, ד' קופין, ד' אלפים, and 'ושמר נפש"ך מא"ד' (דברים ד:ט): נפשך 450 = ת"ן, מאד 45 = מ"ה, their last letters ך ד = כ"ד
+- ✓ 7.76: א with ט makes י, and ה stays in the middle: י"ה; 'שם אהיה הא' ראשית והה' אמצעית והי' בולעת הא' והט''
+
+## ספר הצירוף: the ten reckonings of a word (way 2, parts 2-10)
+
+Source: `sefer-hatzeruf-pdf 8.1-16.3`. agrees, 1 open.
+
+- ✓ 8.2, חשבון הכרחי, the first reckoning of every word: ששה 605 (תרה); ששת 1000, written א; מסתתר 1100, 'ובחזרת חלילה אלף לא' תמנה אותה אק'
+- ✓ 8.2-8.5: 'יש מן המחשבים שחושבים א' במקום י' או במקום ק'': each unit stands for its ten, hundred and thousand (א כנגד י"ק אלף, … ט כנגד צ"ץ), the nines איק בכר … טצץ, 'כי כולם שקולים בכף היושר'
+- ✓ 8.6: בראשית 913 = 'במצות עשה'; בהבראם 250 = ברמח; and by combination בראשית is 'בראת יש', 'ברית אש', 'אב ירשת', 'בא' תשרי', and בהבראם is באברהם
+- ✓ 9.2-9.9, חשבון צירופי, the number of all a word's orders (its number times n!, the thousands back to units): בר רב 404 = ד"ת; ברא's six, 1218 → רי"ט 219 = 'בעב"ד נאמ"ן'; בראש's 24, 12072 → פ"ד 84 = ידע = 'עוז"א' = 'הגלג"ל אח"ד'; בראשי's 120, 61560 → תרכ"א 621 = 'גלגל חכמה ותבונה אחד'. (The figures 1218, 12072 in parentheses in 9.6 and 9.9 are Gross's.)
+- ✓ 10.3, חשבון שמיי: the names of the letters and their numbers, אלף קי"א, בית תי"ב, … (הא and הי, וו and ואו both given), תו ת"ו
+- ✓ 10.4-10.5: בראשית by its letters' names, בית רש אלף שין יוד תו, 1809 → תת"י; יהוה 26, by the names יוד הא ואו הא 45 = מ"ה; the names of כ"ו, כף וו, add פ"ו = אלהים; אלף חת דלת 953 = שמע ישראל with its two words; אלהים by its names 291 = ארץ
+- ✓ 11.9, חשבון מספרי: the names of the numbers and their numbers, אחד י"ג, שנים ת', שלשה תרל"ה, … תשע מאות תתתי"ז; 'הרי יר"ח': תשע מאות 1217 → 218 = ירח, the last of the spheres as ץ the last of the numbers
+- ✓ 11.15-11.16: the Name in the three reckonings: יהוה 26; יו"ד ה"א ו"ו ה"י 53 (ג"ן); עשרה חמשה ששה חמשה 1886 → 887; together 966 = 'ש"ם מפור"ש'
+- ✓ 12.2-12.4, חשבון מוספי: אבג 6, combined ל"ו, by names תר"ו (606), by number names מ"ט (1048 → 49); with its 3 letters and 1 word, 10. יהוה 26 with 4 letters and 2 words 32 = כבוד = ל"ב נתיבות; אלהים 86 with its 5 letters 91 = מלאך, with the word 87 = פ"ז; אחד 13 with its letters and word 17 = וה"ו (the first of the 72), with the word only 14 = 'אחד אמר לעולמו ד"י'
+- ✓ 13.2, חשבון הקדמיי, each letter with all before it (the triangular numbers 1, 3, 6, 10, 15 …, ת' 'אל"ף תצ"ה' 1495): חיים 291 = ארץ; ה 15 = י"ה; אחד 47 = אהיה + יהוה; אהיה 86 = אלהים; יהוה ק"ו
+- ✓ 14.2: as the page prints it, seen and registered (sources/figures.yaml sefer-hatzeruf-reckonings): א×א ב'; ל×ל ת"ק; נ×נ ב' אלפים תת"ק
+- ✓ 14.2, חשבון מרובע, each letter times itself (the thousands back to units): חיים 64 + 100 + 100 + 1600 → 601, תתס"ה; אהיה 151 = ס"ה + פ"ו, אדני and אלהים; יהוה 186 = מקו"ם ('שהוא ית' מקום העולם'); אחד 81 = כס"א
+- ✓ 15.2, the reckoning gathered into few letters: אבגדהו 21, כ"א, אך; אברהם 248, רמ"ח, and by combination 'רח"ם תזכור'; 'ומזה המין הם כ"ו ס"ה פ"ו כ"א' (the numbers of יהוה, אדני, אלהים, אהיה)
+- ✓ 16.2, חשבון פרטי: a word reckoned letter by letter, the one that bears least first: in הכק the ה, built as בג and דא with כק kept (בגכק, דאכק), then כ with ה and ק kept, then ק. 'עד כאן מכתב היד' (16.3): the eleventh part, and the third way (the exchange, four parts), are not in the manuscript
+- ? open: 12.4, 'שמע ישראל מורה כי יש שם ער כשתוסיף המלה והאותיות': not yet computed (951 with 8 letters and 2 words is 961)

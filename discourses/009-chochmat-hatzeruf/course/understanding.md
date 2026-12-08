@@ -77,9 +77,40 @@ text and, where it can be, computed and checked; **not yet** is said plainly.
   "על דמות מלת ברא שית"); the order of אהיה's circles ה-י; 747 and the other signs of 1.213; why each
   seal goes with its direction.
 
-## 4. ספר הצירוף
-Its division only (way 1 combination in five parts, way 2 reckoning in ten, way 3 exchange lost):
-`notes/abulafia-works.md`. **Not yet read.**
+## 4. ספר הצירוף (read whole and understood 2026-12-08; in full in `notes/sefer-hatzeruf.md`, taught in `chapters/tz-00` to `tz-05`)
+Anonymous in the library, of Abulafia's school; Gross prints it with his works (`sefer-hatzeruf-pdf`).
+Its plan (1.47-1.51): three ways, combination in five parts, reckoning in eleven, exchange in four. The
+manuscript ends in the tenth part of the reckoning: "עד כאן מכתב היד וחבל על דאבדין" (16.3).
+- **Way 1, combination: making words from letters.**
+  - *The whole alphabet* (2.1-2.37): the 231 gates in 21 rows of 11 pairs. Row k pairs the places that
+    add to k − 1 round 22, so each row is a reflection of the circle of 22; an even row joins its two
+    letters on the axis (אל במ … כת), and את"בש, the row of the sum 21, is printed apart (2.5). Ordered,
+    462 (2.36); the alphabet turned, the 22 rotations (2.22-2.27).
+  - *The building* (3.2-3.24): n letters build n! houses, each count from the one before ("תראה מה
+    שבנתה הקודמת לה", 3.3); a letter twice lessens it (3.4). Every list runs in the order of the wheel:
+    each letter heads in turn, the rest following round the circle from it; so the last is the first
+    reversed, read as male and female, פשוט and מורכב (3.14-3.15).
+  - *The partial, the joined, the reckoned* (4-6): a stretch of the word's circle, going down and up
+    (4.9-4.12); a letter carried from word to word, יהו with אחד's א gives אהוי (5.4); a word weighed
+    against one of its number and exchanged, איק for אלף, צרוף for שלום (6.2-6.3): "כף מאזנים תלויה
+    באור השכל".
+- **Way 2, reckoning: making numbers from words.**
+  - *The round reckoning* (7.2-7.76): the alphabet as a circle of numbers whose thousand is א again;
+    the pairs of ten filled to every round number; every way of ten (45); every stretch's number,
+    orders and built number; the three chariots, four pairs round a mover that is half their sum
+    (הנ"ך), held in "ושמר נפש"ך מא"ד".
+  - *The reckonings of a word* (8-16): plain, of the orders (× n!), of the letters' names, of the
+    numbers' names, added (letters and words), preceding (prefix sums), squared, the small kind, letter
+    by letter. Before all, the return: "שאם תגיע בחשבונו עד אלף שתסבבם חלילה ותחזירם לאחד" (8.2),
+    which is the remainder by 999.
+  - What they are for (9.2): combine first, then reckon the whole, "ובזה הדרך יתגלה לך כל סוד שיהיה
+    סתום".
+- **Checked:** every table recomputed (`method-checks.py`, five checks of ספר הצירוף); eleven slips of
+  the print seen on the page and registered (`sources/figures.yaml`: `sefer-hatzeruf-orders`,
+  `-partial`, `-round`, `-reckonings`).
+- **Not yet understood:** 12.4, "שמע ישראל מורה כי יש שם ער"; why את"בש is printed apart; the order of
+  5.5's rows headed יו (ח א ד ה); 4.7's example ובגדאה; 7.69-7.70 "אאךאא שסודם בכב"; how 7.73 reads
+  each mover as one moving four; the group בד of the 120 in another order.
 
 ## 5. Who he is, in his words
 - He was born in Saragossa of Aragon ("נולדתי בפרקוסטה של ארגון אשר במלכות ספרד", `otzar-eden-

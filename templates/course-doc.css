@@ -24,6 +24,7 @@ body { margin: 0; font-family: "Frank Ruhl Libre", serif; font-size: 12pt; line-
 .cover .t { font-family: "Frank Ruhl Libre"; font-size: 34pt; font-weight: bold; margin: 0 0 6mm; }
 .cover .s { font-size: 17pt; margin: 0 0 14mm; }
 .cover .parts { font-size: 13pt; margin: 0 auto 14mm; text-align: left; }
+.cover .parts.own { list-style: none; padding-left: 0; }
 .cover .proof { font-size: 10.5pt; color: var(--soft); max-width: 135mm; margin: 0 auto; }
 
 .part { break-before: page; }

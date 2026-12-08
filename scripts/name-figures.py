@@ -20,7 +20,8 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sourcelib as S  # noqa: E402
-from namelib import base, distinct_permutations, gematria, letter_grid, name_grid, unweave  # noqa: E402
+from namelib import (LETTERS, VALUE, base, distinct_houses, distinct_permutations, gematria, houses,  # noqa: E402
+                     letter_grid, name_grid, thousands_to_units, unweave)
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "discourses" / "009-chochmat-hatzeruf" / "course" / "figures"
@@ -196,7 +197,175 @@ def twelve() -> str:
     return svg(W, H, b)
 
 
-FIGURES = {"grid72": grid72, "weave": weave_fig, "corners54": corners54, "seals": seals, "twelve": twelve}
+# --- ספר הצירוף --------------------------------------------------------------------------------------
+
+def ring(cx, cy, R, letters, size=15, start=0.0):
+    """Letters round a circle, the first at the top, going right to left; returns their points."""
+    pts = []
+    for i, _ in enumerate(letters):
+        a = -math.pi / 2 - 2 * math.pi * (i + start) / len(letters)
+        pts.append((cx + R * math.cos(a), cy + R * math.sin(a)))
+    return pts
+
+
+def gates22() -> str:
+    """ספר הצירוף 2.3-2.5: each row of the 231 gates joins the letters across one axis of the 22-gon."""
+    W, H, R = 760, 490, 150
+    b = [text(W / 2, 28, "רל\"א שערים: כל שורה היא קיפול של העיגול על ציר", 17, weight="bold")]
+    for k, (cx, sumv, cap) in enumerate([(570, 11, "שורה י\"ב (סכום המקומות 11): אל בכ גי דט הח וז …, 11 זוגות"),
+                                         (190, 0, "שורה א' (סכום 0): בת גש דר …; א ו-ל עומדות על הציר ומחוברות")]):
+        cy = 235
+        pts = ring(cx, cy, R, LETTERS)
+        b.append(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="{MARK}" stroke-width="1"/>')
+        fixed = [i for i in range(22) if (2 * i) % 22 == sumv]
+        for i in range(22):
+            j = (sumv - i) % 22
+            if i < j:
+                b.append(line(*pts[i], *pts[j], sw=1.1))
+        if fixed:
+            i, j = fixed
+            b.append(line(*pts[i], *pts[j], sw=1.4, dash="5 4"))
+        # the axis
+        a = -math.pi / 2 - 2 * math.pi * (sumv / 2) / 22
+        b.append(line(cx + (R + 22) * math.cos(a), cy + (R + 22) * math.sin(a),
+                      cx - (R + 22) * math.cos(a), cy - (R + 22) * math.sin(a), sw=0.8, stroke=MID, dash="2 3"))
+        for i, (x, y) in enumerate(pts):
+            ox, oy = (x - cx) / R * 18, (y - cy) / R * 18
+            b.append(f'<circle cx="{x + ox:.1f}" cy="{y + oy:.1f}" r="11" fill="{PALE if i in fixed else "white"}" stroke="none"/>')
+            b.append(text(x + ox, y + oy + 5, LETTERS[i], 15, weight="bold"))
+        b.append(text(cx, cy + R + 46, cap, 12))
+    b.append(text(W / 2, H - 12, "22 צירים: 11 בין האותיות (11 זוגות) ו-11 דרך שתי אותיות (10 זוגות + השתיים); "
+                  "יחד כל 231 הזוגות, כל זוג פעם אחת", 11, fill=MID))
+    return svg(W, H, b)
+
+
+def wheel() -> str:
+    """ספר הצירוף 3.9-3.13 (and שערי צדק 5.5): the 24 houses of אבגד in the order of the wheel."""
+    hs = houses("אבגד")
+    W, H = 760, 330
+    b = [text(W / 2, 28, "סדר הגלגל: כ\"ד בתים של אבג\"ד", 17, weight="bold")]
+    cx, cy, R = 650, 170, 62
+    pts = ring(cx, cy, R, "אבגד")
+    b.append(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="{INK}" stroke-width="1"/>')
+    for (x, y), ch in zip(pts, "אבגד"):
+        b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="15" fill="white" stroke="{INK}" stroke-width="0.8"/>')
+        b.append(text(x, y + 6, ch, 17, weight="bold"))
+    b.append(text(cx, cy + R + 40, "אחרי האות שנקבעה,", 12))
+    b.append(text(cx, cy + R + 58, "הנשארות לפי סדר העיגול", 12))
+    x0, y0, cw, ch_ = 520, 70, 72, 44
+    for r in range(4):
+        b.append(text(x0 + 40, y0 + r * ch_ + 30, f"{'אבגד'[r]}'", 13, fill=MID))
+        for c in range(6):
+            w = hs[r * 6 + c]
+            x, y = x0 - c * cw, y0 + r * ch_
+            first, last = (r, c) == (0, 0), (r, c) == (3, 5)
+            fill = PALE if c == 0 else "white"
+            b.append(rect(x - 30, y + 8, 60, 32, fill=fill, stroke=INK if (first or last) else MARK, sw=2 if (first or last) else 0.8))
+            b.append(text(x, y + 31, w, 17, weight="bold" if (first or last) else "normal"))
+    b.append(text(x0 - 2.5 * cw, y0 + 4 * ch_ + 34, "אפור: ראשי השורות, סיבובי העיגול (אבגד בגדא גדאב דאבג). "
+                  "במסגרת: הראשון אבגד והאחרון דגבא, הראשון הפוך", 12))
+    b.append(text(x0 - 2.5 * cw, y0 + 4 * ch_ + 54, "\"אבגדהו זכר והדגבא נקבה … אבגדהו פשוט … והדגבא מורכב מהופך\" (3.14-3.15)", 12, fill=MID))
+    return svg(W, H, b)
+
+
+def circlecut() -> str:
+    """ספר הצירוף 4.9-4.12: the circle אבגדהו cut down, every stretch of every length."""
+    w = "אבגדהו"
+    W, H = 760, 330
+    b = [text(W / 2, 28, "צירוף החלקי: העיגול אבגדה\"ו נחתך מאחת לשש", 17, weight="bold")]
+    cx, cy, R = 640, 175, 80
+    pts = ring(cx, cy, R, w)
+    b.append(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="{MARK}" stroke-width="1"/>')
+    win = [2, 3, 4, 5]                      # גדהו
+    for i in range(len(win) - 1):
+        b.append(line(*pts[win[i]], *pts[win[i + 1]], sw=3, stroke=MID))
+    for i, ((x, y), c) in enumerate(zip(pts, w)):
+        b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="16" fill="{PALE if i in win else "white"}" stroke="{INK}" stroke-width="0.8"/>')
+        b.append(text(x, y + 6, c, 17, weight="bold"))
+    b.append(text(cx, cy + R + 44, "גדהו: ארבע רצופות על העיגול", 12))
+    rows = []
+    for n in (2, 3, 4, 5, 6):
+        rows.append([(w + w)[(6 - n + j) % 6:(6 - n + j) % 6 + n] for j in range(6)])
+    x0, y0 = 470, 60
+    for r, row in enumerate(rows):
+        n = len(row[0])
+        b.append(text(x0 + 46, y0 + r * 40 + 26, f"{n}", 13, fill=MID, rtl=False))
+        for c, s_ in enumerate(row):
+            x = x0 - c * 76
+            b.append(text(x, y0 + r * 40 + 26, s_, 16, weight="bold" if s_ == "גדהו" else "normal"))
+    b.append(text(x0 - 190, y0 + 5 * 40 + 30, "כל שורה: שש הרצופות באורכה; כל עמודה: סיבוב אחד שמוריד אות מראשו (4.12)", 12))
+    b.append(text(x0 - 190, y0 + 5 * 40 + 50, "ובכל אחת צירופה: 2, 6, 24, 120, 720; \"ותשאר הו' שאין לה בניין\" (4.9)", 12, fill=MID))
+    return svg(W, H, b)
+
+
+def chariots() -> str:
+    """ספר הצירוף 7.21-7.73: the three chariots, four pairs round a mover in the middle."""
+    W, H = 780, 360
+    b = [text(W / 2, 28, "שלש המרכבות: ארבעה זוגות סביב המניע", 17, weight="bold")]
+    sets = [("אבגדוזחט", "ה", "ייהיי = מ\"ה (45)", "כל זוג 10 = י"),
+            ("יכלמסעפצ", "נ", "קקנקק = ת\"ן (450)", "כל זוג 100 = ק"),
+            ("קרשתםןףץ", "ך", "אאךאא: ד' אלפים וך' = כ\"ד", "כל זוג 1000 = א")]
+    for k, (ring_letters, mover, cap1, cap2) in enumerate(sets):
+        cx, cy, R = 650 - k * 255, 175, 90
+        # opposite pairs: position i and i+4 sum to the round number
+        order = [ring_letters[0], ring_letters[1], ring_letters[2], ring_letters[3],
+                 ring_letters[7], ring_letters[6], ring_letters[5], ring_letters[4]]
+        pts = ring(cx, cy, R, order)
+        b.append(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="{MARK}" stroke-width="1"/>')
+        for i in range(4):
+            b.append(line(*pts[i], *pts[i + 4], sw=1.1))
+        for (x, y), c in zip(pts, order):
+            b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="16" fill="white" stroke="{INK}" stroke-width="0.8"/>')
+            b.append(text(x, y + 6, c, 17, weight="bold"))
+        b.append(f'<circle cx="{cx}" cy="{cy}" r="19" fill="{PALE}" stroke="{INK}" stroke-width="1.2"/>')
+        b.append(text(cx, cy + 7, mover, 19, weight="bold"))
+        b.append(text(cx, cy + R + 40, cap1, 13, weight="bold"))
+        b.append(text(cx, cy + R + 58, cap2, 12, fill=MID))
+    b.append(text(W / 2, H - 6, "המניעים הנ\"ך: \"ה' חצי י' נ' חצי ק' ך' חצי אלף\" (7.72); \"ושמר נפש\"ך מא\"ד\": נפשך 450, מאד 45", 12, fill=MID))
+    return svg(W, H, b)
+
+
+NAMES = dict(zip(LETTERS, "אלף בית גימל דלת הא וו זין חת טת יוד כף למד מם נון סמך עין פה צדי קוף רש שין תו".split()))
+NUMS = dict(zip(LETTERS, "אחד שנים שלשה ארבעה חמשה ששה שבעה שמנה תשעה עשרה עשרים שלשים ארבעים חמשים ששים "
+                        "שבעים שמנים תשעים מאה מאתים".split() + ["שלש מאות", "ארבע מאות"]))
+
+
+def reckonings(word: str) -> list[tuple[str, str, int]]:
+    """The reckonings of ספר הצירוף way 2 for one word: (part, what is counted, the number), the
+    thousands returned to units where the book does."""
+    u, w = thousands_to_units, base(word)
+    plain_ = gematria(w)
+    orders = len(distinct_houses(w))
+    return [
+        ("הכרחי (8)", "האותיות כפשוטן", u(plain_)),
+        ("צירופי (9)", f"המספר × {orders} הצירופים", u(plain_ * orders)),
+        ("שמיי (10)", " ".join(NAMES[c] for c in w), u(sum(gematria(NAMES[c]) for c in w))),
+        ("מספרי (11)", " ".join(NUMS[c] for c in w), u(sum(gematria(NUMS[c]) for c in w))),
+        ("מוספי (12)", f"ועוד {len(w)} אותיות ומלה אחת", plain_ + len(w) + 1),
+        ("הקדמיי (13)", "כל אות עם הקודמות לה", u(sum(sum(VALUE[x] for x in LETTERS[:LETTERS.index(c) + 1]) for c in w))),
+        ("מרובע (14)", "כל אות כפול עצמה", u(sum(u(VALUE[c] ** 2) for c in w))),
+    ]
+
+
+def reckon() -> str:
+    """ספר הצירוף 8-14 on one word, חיים (the book's own example in 13.2 and 14.2)."""
+    rows = reckonings("חיים")
+    assert rows[5][2] == 291 and rows[6][2] == 865          # the book: 13.2 ארץ, 14.2 תתס"ה
+    W, H = 760, 100 + 44 * len(rows)
+    b = [text(W / 2, 28, "מלה אחת, מספרים רבים: חיים בדרכי החשבון", 17, weight="bold")]
+    for i, (part, how, n) in enumerate(rows):
+        y = 70 + i * 44
+        b.append(rect(40, y - 26, 680, 40, fill=PALE if i in (5, 6) else "white", stroke=MARK, sw=0.8))
+        b.append(text(700, y, part, 14, anchor="start", weight="bold"))
+        b.append(text(560, y, how, 13, anchor="start"))
+        b.append(text(110, y, str(n), 16, weight="bold", rtl=False))
+    b.append(text(W / 2, H - 14, "אפור: שניים שהספר עצמו מחשב לחיים: הקדמיי 291 = ארץ (13.2), המרובע 865 = תתס\"ה (14.2). "
+                  "מעל אלף, האלפים חוזרים לאחדים", 11, fill=MID))
+    return svg(W, H, b)
+
+
+FIGURES = {"grid72": grid72, "weave": weave_fig, "corners54": corners54, "seals": seals, "twelve": twelve,
+           "gates22": gates22, "wheel": wheel, "circlecut": circlecut, "chariots": chariots, "reckon": reckon}
 
 
 def main(argv: list[str]) -> int:

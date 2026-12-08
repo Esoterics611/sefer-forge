@@ -29,6 +29,7 @@ LAT = re.compile(r"[A-Za-z]")
 
 RUN = re.compile(r"[\u05d0-\u05ea](?:[\u05d0-\u05ea\u05b0-\u05c7\s'\"\u05f3\u05f4.,:;()\[\]\-\u2013\u2026?!]*"
                  r"[\u05d0-\u05ea\u05b0-\u05c7'\u05f3\u05f4])?")
+CODE_RUN = re.compile(r"[\u05d0-\u05ea](?:(?:[\u05d0-\u05ea'\u05f3\u05f4 ]|&quot;)*[\u05d0-\u05ea])?")
 
 
 def isolate(body: str) -> str:
@@ -44,14 +45,21 @@ def isolate(body: str) -> str:
                 in_code = False
             out.append(piece)
             continue
-        if in_code or not HEB.search(piece):
+        if not HEB.search(piece):
             out.append(piece)
+            continue
+        if in_code:
+            # in a program only the Hebrew itself (a string, a word in a comment) is set apart, so the
+            # line keeps the program's left-to-right order: ["ק", "ר"] stays in that order
+            out.append(CODE_RUN.sub(lambda m: f'<span dir="rtl">{m.group(0)}</span>', piece))
             continue
         res, i = [], 0
         for m in RUN.finditer(piece):
             j = m.end()
             while piece[m.start():j].count("(") > piece[m.start():j].count(")") and j < len(piece) and piece[j] == ")":
                 j += 1
+            if piece[j - 1] == "'" and piece[j:j + 1] == "s" and not piece[j + 1:j + 2].isalpha():
+                j -= 1                       # an English possessive (יהוה's) stays with the English
             if m.start() < i:
                 continue
             res.append(piece[i:m.start()] + f'<span dir="rtl">{piece[m.start():j]}</span>')
@@ -86,14 +94,15 @@ def part_html(md: Path) -> tuple[str, str]:
         p = (md.parent / m.group(1)).resolve()
         return f'src="file://{raster(p) if p.suffix == ".svg" else p}"'
     body = re.sub(r'src="(?!/|https?:|file:)([^"]+)"', src, body)
+    # marks the house font lacks, in the generated reports and the outlines (before the direction is
+    # decided, since an arrow becomes an English word)
+    body = (body.replace("✓", '<span class="mk">+</span>').replace("✗", '<span class="mk">−</span>')
+            .replace(" → ", " to ").replace("→", " to ").replace(" ← ", " from ").replace("←", " from "))
     # a cell, item or paragraph with Hebrew and no English is set right to left
     body = re.sub(r"<(td|li|p)>((?:(?!</\1>).)*)</\1>",
                   lambda m: (f'<{m.group(1)} dir="rtl">{m.group(2)}</{m.group(1)}>'
                              if HEB.search(m.group(2)) and not LAT.search(re.sub(r"<[^>]+>", "", m.group(2)))
                              else m.group(0)), body, flags=re.S)
-    # marks the house font lacks, in the generated reports and the outlines
-    body = (body.replace("✓", '<span class="mk">+</span>').replace("✗", '<span class="mk">−</span>')
-            .replace(" → ", " to ").replace("→", " to ").replace(" ← ", " from ").replace("←", " from "))
     body = isolate(body)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
     return (re.sub(r"<[^>]+>", "", m.group(1)) if m else md.stem), body
@@ -102,10 +111,12 @@ def part_html(md: Path) -> tuple[str, str]:
 def build(name: str, title: str, subtitle: str, files: list[Path]) -> Path:
     parts = [part_html(f) for f in files]
     items = "".join(f"<li>{html.escape(t)}</li>" for t, _ in parts)
+    # chapters that carry their own numbers ("1. The 231 gates") are listed without the list's
+    own = sum(bool(re.match(r"\d+\.", t)) for t, _ in parts) > len(parts) / 2
     doc = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(title)}</title>'
            f'<link rel="stylesheet" href="../../../templates/course-doc.css"></head><body>'
            f'<section class="cover"><p class="t" dir="rtl">{html.escape(title)}</p>'
-           f'<p class="s">{html.escape(subtitle)}</p><ol class="parts">{items}</ol>'
+           f'<p class="s">{html.escape(subtitle)}</p><ol class="parts{' own' if own else ''}">{items}</ol>'
            f'<p class="proof">First proof, 2026-12-08. Each statement rests on words at an address in the '
            f'library; every number and figure is recomputed by scripts/method-checks.py, which also lists '
            f'what is still open.</p></section>'

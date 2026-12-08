@@ -13,8 +13,14 @@ else is context and more dimensions beyond the core, which is Abulafia."
 0. Done (2026-12-08): the sources, volume 1, in one PDF (`output/reading/009-chochmat-hatzeruf-sources.pdf`);
    the Names of חיי העולם הבא understood, computed and checked (`notes/chayei-haolam-haba-names.md`,
    `scripts/method-checks.py`); the plan for the figures and the practice tools (`plan-tools.md`); both
-   printed as `output/course/009-names-and-plan.pdf`. Next: the open items of the Names (`plan-tools.md`
-   §4, step 3), then ספר הצירוף.
+   printed as `output/course/009-names-and-plan.pdf`. Then the open items of the Names (`plan-tools.md`
+   §4, step 3).
+   Done (2026-12-08): ספר הצירוף read whole, every table computed and checked, eleven slips registered
+   (`notes/sefer-hatzeruf.md`), and its part of the course written: `chapters/tz-00-intro.md` to
+   `tz-05-reckonings.md` (each chapter: the text, what it says, the figure, the program, practice with
+   answers, beyond the book, checked and open), printed as `output/course/009-sefer-hatzeruf.pdf`.
+   Next: the חיי העולם הבא chapters, from `notes/chayei-haolam-haba-names.md`, in the same form; then
+   סולם העליה read whole, and its chapters as the course's introduction.
 1. **Understand Abulafia** (`understanding.md`, kept as it grows): read חיי העולם הבא and ספר
    הצירוף whole, then his other works (`sources/abulafia/README.md`), with the map in
    `notes/abulafia-works.md`. Compute every table and figure they give (the 54 names "from four

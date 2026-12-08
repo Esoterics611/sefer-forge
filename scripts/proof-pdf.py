@@ -18,7 +18,7 @@ stands. Page by page it checks:
                    back to it (a glyph missing from the house fonts); Type 3
                    fonts (bitmap-like, poor in print)
   colours          every text and drawing colour in the stylesheet's palette
-  markup leaks     {dir=  ]{  :::  **  [^  <!--  -->  \\[  >  #  UNCLEAR  TODO in the text
+  markup leaks     {dir=  ]{  :::  **  [^  <!--  -->  \\[  >  #  UNCLEAR  TODO in the text; # and > allowed in a program (a monospace line)
   margins          body text running past the side margins; body-size text in
                    the header or footer band
   stranded heads   a heading or ביאור label in the lowest quarter of a page
@@ -146,8 +146,10 @@ PROFILES = {
                       "fonts": {"EB-Garamond", "EB-Garamond-Bold", "EB-Garamond-Italic", "Frank-Ruhl-Libre",
                                 "Frank-Ruhl-Libre-Bold"}, "heading": 14.5},
 }
-LEAKS = re.compile(r'\{dir|\]\{|\{\.|:::|\*\*|\[\^|<!--|-->|\\\[|\\\]|custom-style|UNCLEAR|TODO'
-                   r'|(?:^|\s)(?:>|#{1,4})(?:\s|$)')        # a blockquote or heading marker printed
+MARKUP = r'\{dir|\]\{|\{\.|:::|\*\*|\[\^|<!--|-->|\\\[|\\\]|custom-style|UNCLEAR|TODO'
+LEAKS = re.compile(MARKUP + r'|(?:^|\s)(?:>|#{1,4})(?:\s|$)')    # a blockquote or heading marker printed
+# a line that opens in a monospace font is a program: its #, >, ** and brackets are its own
+CODE_LEAKS = re.compile(r'\{dir|\]\{|:::|<!--|-->|custom-style|UNCLEAR|TODO')
 LATIN = re.compile(r"[A-Za-z]{2,}")
 HEB_ONES = "אבגדהוזחט"
 HEB_TENS = "יכלמנסעפצ"
@@ -297,7 +299,8 @@ def proof(pdf: Path, profile_name: str) -> tuple[list, list, dict]:
                         fb["pages"].add(pno)
                     if palette and not near(col, palette):
                         bad_text_col[hexs(col)].add(f"p.{pno} “{snippet(s['text'], 20)}”")
-                if LEAKS.search(text):
+                mono = "Mono" in spans[0]["font"] or "Courier" in spans[0]["font"]   # a program's line
+                if (CODE_LEAKS if mono else LEAKS).search(text):
                     errors.append(f"p.{pno}: markup in the print — “{snippet(text, 60)}”")
                 entry = (y0, y1, x0, x1, size, text, spans)
                 if margins and y1 <= top + 1:

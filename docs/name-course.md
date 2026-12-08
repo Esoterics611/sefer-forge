@@ -264,11 +264,16 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
 8. ◐ The computational core and its tests from the sources' tables (`scripts/namelib.py`,
    `scripts/method-checks.py`; section 5 says what is checked and what is open).
 9. ◐ The figures registry (`sources/figures.yaml`, begun) and the course's figures, drawn by code
-   (`scripts/name-figures.py` → `course/figures/*.svg`; five of the Names so far).
+   (`scripts/name-figures.py` → `course/figures/*.svg`; five of the Names and five of ספר הצירוף so far).
 10. ◻ The apps, level by level: planned in `discourses/009-chochmat-hatzeruf/course/plan-tools.md`
    (printed with the Names: `output/course/009-names-and-plan.pdf`, by `scripts/build-course-pdf.py`,
    proof profile `course-doc`).
-11. ◻ The textbook, chapter by chapter, each with its student read and proof.
+11. ◐ The textbook, chapter by chapter, each with its student read and proof. Done (2026-12-08): the part on
+   ספר הצירוף, `course/chapters/tz-00-intro.md` to `tz-05-reckonings.md`, printed as
+   `output/course/009-sefer-hatzeruf.pdf` (student read: `course/notes/student-read-sefer-hatzeruf.md`).
+   A chapter on one work follows the work's own order and opens with its own words; each has the text,
+   what it says, the figure, the program, practice with computed answers, beyond the book (mathematics
+   and computing), and what is checked and what is open. Next: חיי העולם הבא, then סולם העליה.
 
 ## 10. Rules for every session on the course
 
