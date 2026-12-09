@@ -1483,6 +1483,128 @@ def tz_reckonings():
     return r
 
 
+OH, OHG = "or-hasechel", "or-hasechel-gross"
+
+
+@check
+def or_hasechel_hazkara():
+    r = Result("אור השכל: the recitation of the Name (part ח')", "or-hasechel 9.1-9.61; or-hasechel-gross L3323-L3822")
+    fid = "or-hasechel-hazkara"
+    # 9.2-9.3, 9.61: ten whole names, the first letter rolling through the five vowels
+    r.need(math.factorial(5) == 120 and 5 * math.factorial(5) == 600
+           and quoted(OH, "9.3", "ה' אותיות מתגלגלות בצירוף ק\"כ פעמים, גם ה' הנקודים משונים זה מזה עולה לחשבון ו' מאות"),
+           "9.3: 'ה' אותיות מתגלגלות בצירוף ק\"כ פעמים' (5! = 120), 'גם ה' הנקודים משונים זה מזה עולה לחשבון ו' מאות' "
+           "(5 × 120 = 600); 'ואם תגלגלם ה' נקודות עם ה' אותיות … יעלה לחשבון גדול מאד'", "9.3 not found")
+    vowels = "חולם קמץ צירי חירק שורק".split()
+    names = [(v, w) for w in ("קמץ", "סגול") for v in vowels]
+    r.need(len(names) == 10 and quoted(OH, "9.2", "י' שמות שלמים נזכרים בשתי צורות, ובכולן האות הראשון עומד ומתגלגל בנקודן")
+           and quoted(OH, "9.3", "חולם של ה' ראשונה אינו זז ממקומו כלל") and quoted(OH, "9.3", "ו' מנוקדת פעם אחת בקמץ ופעם אחת בסגול")
+           and quoted(OH, "9.61", "י' מתגלגל בניקודים אבל הו\"ה עומדים") and quoted(OH, "9.52", "הנקוד השרשיי הוא חקצחש"),
+           "9.2-9.3, 9.61: the ten whole names are the י through the five root vowels חקצח\"ש (9.52: חולם, קמץ, צירי, "
+           "חירק, שורק) with הו\"ה standing, the first ה with חולם, the ו once with קמץ and once with סגול: 5 × 2 = 10, "
+           "'ה' כנגד ה' זכר ונקבה'. The names as pointed are not in either copy (the typed copy has no points; Gross p. קו "
+           "prints the wheel of 'השם העגול המעושר' with its cells empty, sources/figures.yaml " + fid + ")",
+           "9.2-9.3, 9.61 not found")
+    # 9.4-9.28: the four tables, א with each letter of the Name, face and back
+    heads, shape = [], []
+    for i in range(5, 29):
+        t = S.clean(para(OH, f"9.{i}")).rstrip(":").strip()
+        m = re.match(r"צורת הזכרת אלף עם (\S+) פנים ואחור", t)
+        if m:
+            heads.append(base(m[1].replace('"', "")))
+            shape.append([])
+        else:
+            front, back = [s.split() for s in t.split(" - ")]
+            shape[-1].append((front, back))
+    letter = [h[0] for h in heads]
+    ok = letter == list("יהוה") and all(
+        len(rows) == 5 and all(f == ["א" + c] * 5 and b == [c + "א"] * 5 for f, b in rows)
+        for c, rows in zip(letter, shape))
+    r.need(ok and quoted(OH, "9.4", "הזכרת א', עם כל אות ואות מהשם פנים ואחור")
+           and quoted(OHG, "L3430", "ותתחיל מן י\"א ותוליך י' בראש כל תיבה עד תשלום טור י\"ה"),
+           "9.4-9.28: four tables, א with י, ה, ו, ה ('הזכרת א' עם כל אות ואות מהשם פנים ואחור'), each 5 rows of 5 "
+           "straight pairs (אי) and 5 reversed (יא): 25 + 25 a table, 200 pairs, 400 letters; first the א at the head of "
+           "every word, then 'ותתחיל מן י\"א ותוליך י' בראש כל תיבה' (Gross L3430)",
+           f"9.4-9.28: the tables are not 4 × 5 × (5 + 5): {letter}, {[len(s) for s in shape]}")
+    r.need(5 * 5 == 25 and quoted(OH, "9.39", "והנקוד עולה כ\"ה חשוב ה' פעמים ה'")
+           and quoted(OH, "9.52", "ועלה מספרם בסודם חצי חמשים שהם כ\"ה נקודים"),
+           "9.39, 9.52: 'והנקוד עולה כ\"ה, חשוב ה' פעמים ה'': the vowel of the א times the vowel of the letter, the 25 "
+           "straight pairs of each table, 'חצי חמשים'", "9.39 not found")
+    r.todo("9.4-9.28: the vowels of the four tables are lost: the typed copy has the letters only (אי אי אי …), and "
+           "Gross leaves the page blank (p. צב). Rebuilt from 9.39 and 9.52 (5 × 5, in the order חקצח\"ש) they are a "
+           "reconstruction, not the text: which vowel runs along the row and which down is not stated")
+    # 9.52, 9.50: the dots of the five vowels
+    dots = {"חולם": 1, "קמץ": 1, "צירי": 2, "חירק": 1, "שורק": 3}
+    r.need(sum(dots.values()) == 8 and quoted(OH, "9.52", "והם כוללים ח' נקודים")
+           and quoted(OH, "9.52", "ד' מהנקודים אין להם קו ויש לחמישי שהוא קו נקודה")
+           and quoted(OH, "9.50", "צייר השורק בג' נקודות למטה"),
+           "9.52: the five root vowels 'כוללים ח' נקודים': חולם 1, קמץ 1 (with its line, 'ויש לחמישי שהוא קו נקודה'), "
+           "צירי 2, חירק 1, שורק 3 ('צייר השורק בג' נקודות למטה', 9.50) = 8", "9.52 not found")
+    # 9.39: חלם, ש, חשמל, and the names of ח ל מ (Gross p. צו, read on the page 2026-12-09)
+    g = gematria
+    fill = sum(g(n[1:]) for n in ("חת", "למד", "מם"))
+    r.need(g("חלם") == g("החכמה") == 78 and g("רוחאלהים") == 300 and g("חלם") + 300 == g("חשמל") == g("שעח") == 378
+           and g("חמשה") + 25 == 378 and fill == g("תפד") == g("דעת") + 10 == 484
+           and g("חלם") + fill == g("חתלמדמם") == g("ראשונה") == 562
+           and quoted(OHG, "L3464", "חברם הרי שע\"ח והם חשמ\"ל")
+           and quoted(OHG, "L3464", "ועוד ח\"ת למ\"ד מ\"ם הרי מדת\"ם חל\"ם, והנוסף תפ\"ד והכל החכמ\"ה דע\"ת י' ראשונ\"ה")
+           and quoted(OH, "9.39", "והנוסף הפ\"ה חס\"ד"),
+           "9.39 (Gross L3464, p. צו): חלם 78 = 'החכמ\"ה'; ש 300 = 'רו\"ח אלהי\"ם', the three mothers, 'ועמו נשלם "
+           "חשמ\"ל': 300 + 78 = 378; and 'והנה חמשה והנקוד עולה כ\"ה … חברם הרי שע\"ח': חמשה 353 + 25 = 378 = חשמל. "
+           "The names of ח ל מ, ח\"ת למ\"ד מ\"ם, add מדת\"ם: ת 400 + מד 44 + ם 40 = 'תפ\"ד' 484 = 'דע\"ת י'' (474 + 10), "
+           "and the whole, 78 + 484 = 562 = 'ראשונ\"ה'. The typed copy's 'והנוסף הפ\"ה חס\"ד' (9.39) does not give it",
+           "9.39's reckonings do not hold")
+    # 9.45-9.50: the line, the square and the cube of 1 to 10
+    rows = [S.clean(para(OH, f"9.{i}")).rstrip(":").split() for i in (47, 48, 49)]
+    num = [[1000 if w == "אלף" else g(base(w)) for w in row] for row in rows]
+    want = [[n ** k for n in range(1, 11)] for k in (1, 2, 3)]
+    r.need(num == want, "9.47-9.49: the three rows, א … י; א ד ט יו כה … ק; א ח כז סד … תשכט אלף, are n, n², n³ for 1 to "
+           "10 (Gross p. ק, read on the page 2026-12-09)", f"9.47-9.49 differ: {num}")
+    s1, s2, s3 = (sum(x) for x in want)
+    r.need(s1 == g("הכל") == 55 and s2 == g("שכינה") == 385 and s3 == 3025 == 3000 + g("כה") and g("בא") == g("ג") == 3
+           and quoted(OH, "9.50", "וכלל חיבור האורך הוא הכ\"ל, וכלל חיבור הרוחב שכינ\"ה, וכלל חיבור העמק בסימן ב\"א כ\"ה שהם ג\"א וכ\"ה"),
+           "9.50: the sums: the line 55 'הכ\"ל', the square 385 'שכינ\"ה', the cube 3025 'ב\"א כ\"ה שהם ג\"א וכ\"ה' (בא 3, "
+           "three thousand, and 25)", "9.50's sums do not hold")
+    u = thousands_to_units
+    total = g("לחת")
+    gross_signs = [g("לכה"), g("שלכה"), u(3000 + g("כה"))]
+    typed_signs = [g("לכה"), g("שלנה"), u(3000 + g("כה"))]
+    r.need(total == g("לדרדר") == g("המשיח") + g("כהן") == 438 and sum(gross_signs) == 438 and sum(typed_signs) == 468
+           and u(s1 + s2 + s3) == 468
+           and quoted(OHG, "L3598", "הנה סימן הראשונים לכ\"ה, והשניים שלכ\"ה, והשלישיים גכ\"ה, וסימן כלם המשי\"ח כה\"ן")
+           and quoted(OH, "9.50", "והשניים שלנ\"ה"),
+           "9.50: the signs, 'הראשונים לכ\"ה' 55, 'והשלישיים גכ\"ה' (3 thousand and 25 → 28); the total named three times, "
+           "'לח\"ת', 'לדר דר', 'המשי\"ח כה\"ן', 438. With Gross's 'והשניים שלכ\"ה' (355, read on p. ק) the signs make 438; "
+           "with the typed copy's 'שלנ\"ה' (385, the true sum, = שכינה) they make 468, which is also the three sums "
+           "(3465 → 468). Each reading agrees with one part of the text: a reading difference, registered "
+           "(sources/figures.yaml " + fid + ")", "9.50's signs do not hold")
+    r.todo("9.50: which reading is the author's, שלכ\"ה (the total 438 holds) or שלנ\"ה (the sign equals its sum), is not "
+           "settled; a manuscript would decide it")
+    r.todo("9.32: 'סוד ההזכרה בכלל האותיות מספרו עולה השמות א\"ש, ולו ד' אלפין הרי רא\"ש' (Gross L3376: 'השמות אשר לו "
+           "ד' אלפי\"ן הרי רא\"ש'): what is counted is not yet understood")
+    # 9.59: the breaths
+    rests = [("between the א and the letter joined to it", "ולא תבדיל בין נשימת הא' לנשימת האות הדבק בו כי אם נשימה אחת", 1),
+             ("between one pair and the next", "יש לך יכולת להנשים ב' נשימות בלי מבטא ולא יותר", 2),
+             ("at the end of every row", "ובתשלום כל טור וטור יש לך רשות להנשים ה' נשימות לבד ולא יותר", 5),
+             ("between the table of י and the table of ה", "שבין דף של יו\"ד לדף של ה' תוכל להנשים כ\"ה נשימות לא יותר", 25)]
+    r.need(all(quoted(OH, "9.59", q) for _, q, _ in rests) and [n for *_, n in rests] == [1, 2, 5, 25] and 5 * 5 == 25,
+           "9.59, the rests between the letters, by level: " + "; ".join(f"{w}, {n}" for w, _, n in rests)
+           + " (5 × 5; 'וכן בין ה\"א לו' ובין ו' לה\"א רק פחות מכ\"ה')", "9.59's rests not found")
+    head = [("חולם", "למעלה"), ("חירק", "למטה"), ("שורק", "משיכה אמצעית"), ("צירי", "מהשמאל אל הימין"), ("קמץ", "מהימין אל השמאל")]
+    r.need(quoted(OH, "9.59", "ובצרי תמשיך ראשך מהשמאל אל הימין, ובקמץ מהימין אל השמאל")
+           and quoted(OHG, "L3750", "ובצרי תמשיך ראשך מהשמאל אל הימין, ובקמץ מהימין אל השמאל")
+           and quoted("chayei-haolam-haba", "1.178", "נגן באות והנע ראשך מהשמאל אל הימין")
+           and quoted("chayei-haolam-haba", "1.178", "ונענע ראשך מהימין אל השמאל, היפך מן הקמץ"),
+           "9.59, the head with each vowel: " + "; ".join(f"{v} {d}" for v, d in head) + ". Both copies agree; חיי העולם "
+           "הבא (1.178) gives them the other way round: קמץ 'מהשמאל אל הימין', צרי 'מהימין אל השמאל, היפך מן הקמץ'", "9.59's head movements not found")
+    r.need(quoted(OHG, "L3750", "ובכולם אחר שתשלים אם תראה צורה לפניך תשתחוה מיד כנגדה")
+           and not quoted(OH, "9.59", "אם תראה צורה לפניך"),
+           "9.59: Gross (L3750, p. קה) has the lines the typed copy lost after the head movements: 'ובכולם אחר שתשלים אם "
+           "תראה צורה לפניך תשתחוה מיד כנגדה. ואם תשמע קול … ואמור דבר אדוני כי שומע עבדך'",
+           "9.59: the passage on the form and the voice is in neither or in both copies")
+    return r
+
+
 # --- report -------------------------------------------------------------------------------
 
 def main(argv: list[str]) -> int:

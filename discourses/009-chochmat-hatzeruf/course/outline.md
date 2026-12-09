@@ -46,6 +46,10 @@ else is context and more dimensions beyond the core, which is Abulafia."
    הצירוף whole, then his other works (`sources/abulafia/README.md`), with the map in
    `notes/abulafia-works.md`. Compute every table and figure they give (the 54 names "from four
    corners", the six seals of יה"ו, the ways and parts of ספר הצירוף) and check it against the text.
+   Done (2026-12-09): the other works mapped by where they teach practice (`notes/abulafia-works.md`);
+   אור השכל part ח', the recitation of the Name, read whole in both copies, computed and checked
+   (`notes/or-hasechel.md`, `method-checks.py` `or_hasechel_hazkara`, `sources/figures.yaml`
+   `or-hasechel-hazkara`; understanding §4b). Next: אוצר עדן גנוז, גנוז ח' (`otzar-eden-haganuz` 30).
 2. **The outline of the course**, as lessons in Abulafia's own order: each technique in his words,
    explained, drawn, modelled in code, practised (an exercise and its check), and its applications
    in mathematics, computer science and other fields. סולם העליה as the introduction; the other

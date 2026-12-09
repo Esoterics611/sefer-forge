@@ -45,9 +45,42 @@ sections 7-16); way 3, exchange, in four parts (1.51), lost with the manuscript 
 היד וחבל על דאבדין", 16.3). Who the book and the library name as its author: to check in the
 text before it is written anywhere.
 
+## אור השכל (`or-hasechel`, typed, sections 1-11; `or-hasechel-gross`)
+
+Its own division (the headings): an introduction and ten parts, each signed by letters and a word
+(part ח': "סימני אותיותיו ה'ו'ה' ... והתיבה ז'כ'ר'"). Part ז' is on the ways of the letters
+(צירוף, תמורה, משקל, גימטריא: sections 8.1-, Gross L3128-L3315); part ח' on the recitation of the Name
+(section 9, Gross L3316-L3830), read whole 2026-12-09 and checked: `notes/or-hasechel.md`; part ט'
+on binding and loosing by the Names (sections 10-11, Gross L3831-).
+
+## The other works: where they teach practice (mapped 2026-12-09)
+
+Where the words of practice gather (הזכרה, נשימה, ניקוד, ניגון, התבודדות, מבטא, the head, צירוף,
+גלגול, דילוג, תפילין and טלית), counted per section of the typed works and per 25 paragraphs of
+Gross's, per thousand words. A map of where to read, not yet of what each says: only the works marked
+*read* are understood.
+
+| Density | Where | First words | |
+|---:|---|---|---|
+| 40.5 | `sulam-haaliyah` 10 | "הפרק הט' מדבר בדרכי הנקודות וציורם בלב הפנימי ואופן נענועם" | read |
+| 37.1 | `chayei-haolam-haba-gross` L17841-L18401 | "ואם חס ושלום לא קבלת דבור מפסוק ראשון" | read |
+| 34.1 | `or-hasechel` 9 (Gross L3316-L3830), part ח' | "כולל הזכרת השם" | read |
+| 34.1 | `sulam-haaliyah` 9 | "בדרכי הדילוג והקפיצה" | read |
+| 27.0 | `otzar-eden-haganuz` 30 (`-pdf` 29), גנוז ח' | "מעלת ידיעת השמות וצורת הזכרתם ותועלתם" | **next** |
+| 24.6 | `shaarei-tzedek` 13-14 | "דע כי הנקוד לאות כנשמה לה"; "הדלוג והקפיצה" | school |
+| 23.5 | `imrei-shefer-gross` L59400-L60563 | "עשרה שמות שהיה כהן גדול מזכיר ביום הכפורים" | to read |
+| 21.3 | `or-hasechel` 8 (Gross L3128-L3315), part ז' | "כולל צירוף האותיות" | to read |
+| 19.9 | `matzref-hasechel` L61785-L62020 | "חקי מוצא נתנו עצה" | to read |
+| 16.5 | `get-hashemot` 1 (Gross L103009-L103555) | the verses of Psalm 119, combined | to read |
+| 15.3 | `ner-elohim` L99615-L100243 | "ואלה הם האותיות המשותפות במוצאם מן הפה" | to read |
+| 13.0 | `or-hasechel` 7, part ו' | "כולל אותיות השם המיוחד" | to read |
+| 12.5 | `shomer-mitzvah` L5996-L6200 | "ודע שכבר רחקתי עצמי הרבה לכתוב דברים אלה ברמזים" | to read |
+| 12.4 | `gan-naul-gross` L52244-L52620 | the staff of Aaron | to read |
+| 12.4 | `mafteach-hatochachot` L49302-L49714 | "פרשת וזאת הברכה"; the four elements combined | to read |
+
 ## Next
-1. Read חיי העולם הבא whole (both copies); fill in what each part teaches; compute the 54 and
-   the seals.
-2. Read ספר הצירוף whole: what each part of ways 1 and 2 does, with its examples, as code.
-3. The other works (`sources/abulafia/README.md`): what each teaches of practice.
+1. Done: חיי העולם הבא, ספר הצירוף, סולם העליה, אור השכל part ח' (each in its notes file).
+2. אוצר עדן גנוז, גנוז ח' (`otzar-eden-haganuz` 30, both copies): the Names, the form of their
+   saying and their use.
+3. Then down the table: אמרי שפר, אור השכל parts ז' and ו', מצרף השכל, גט השמות, נר אלהים.
 4. Then rebuild `outline.md` (its banner, steps 2-4).

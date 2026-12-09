@@ -22,12 +22,63 @@
 #                                                        list printed with the one letter for the other
 #                   seen: the date the page image was looked at; until then "to see", and the check
 #                   counts it as an open difference
+#   readings        where two copies of a work differ and the computing does not settle which is
+#                   the author's: {at, where, readings: {copy: text}, seen, note}; kept in each copy
+#                   as it stands, reported by the check as open
 #   status          transcribed | checked (every cell against the rule or the image) | to do
 #
 # python scripts/method-checks.py reads print_errors, so a known slip of the print is reported
 # as known, and anything else as a new difference.
 
 figures:
+  or-hasechel-hazkara:
+    work: or-hasechel
+    at: "9.4-9.28 (the four tables), 9.38 (the vowel samples), 9.46-9.50 (the line, square and cube), 9.60-9.61 (the wheel of the ten names)"
+    page: "Gross ed. (Jerusalem: Barzani, 1999-2003), אור השכל, printed pp. צב (the tables), צו (the samples), ק (the three rows), קו (the wheel); archive.org leaves n97, n101, n105, n111 (leaf = page + 5)"
+    kind: table
+    shows: >-
+      Part ח', the recitation of the Name. Four tables: א with each letter of the Name, י ה ו ה, face
+      and back, five rows of five straight pairs (אי) and five reversed (יא), each pair with its two
+      vowels. The samples of the vowels in their order, אֹ אָ אֵ אִ אֻ and יֹ יָ יֵ יִ יֻ (חקצח"ש, 9.52).
+      The numbers 1-10 in a line, their squares and their cubes, with their sums and signs. The
+      wheel of 'השם העגול המעושר': three circles, ten spokes through the outer two rings, a star of
+      ten points within.
+    image: sources/abulafia/gross/figures/or-hasechel-line-square-cube.png, sources/abulafia/gross/figures/or-hasechel-ten-names-wheel.png
+    text: >-
+      The typed copy (or-hasechel, from grimoar) prints the four tables as letters without a single
+      point (אי אי אי אי אי - יא יא יא יא יא, 9.6), so their vowels are lost; Gross leaves p. צב
+      blank where they stood (seen 2026-12-09). Gross prints the wheel on p. קו with every cell
+      empty (seen 2026-12-09); a spoke of it crosses the line under it, which the OCR read as '8' for
+      'אבל הו"ה עומדים' (the words are there on the page, as in the typed copy, 9.61).
+    computed: "method-checks.py or_hasechel_hazkara: the rows n, n², n³ and their sums; the counts 120, 600, 25, 8; the ten names as 5 × 2; the reckonings of 9.39"
+    readings:
+      - at: "9.50"
+        where: "Gross p. ק, the sign of the sum of the squares"
+        readings: {or-hasechel-gross: "והשניים שלכ\"ה", or-hasechel: "והשניים שלנ\"ה"}
+        seen: 2026-12-09
+        note: >-
+          שלנ"ה is 385, the true sum, which the text has just named שכינ"ה; שלכ"ה is 355. The text
+          names the total of the three signs three times, 'לח"ת', 'לדר דר', 'המשי"ח כה"ן', 438:
+          with שלכ"ה the signs make it (55 + 355 + 28), with שלנ"ה they make 468. One place of the
+          text is off by 30 in either copy.
+      - at: "9.39"
+        where: "Gross p. צו, the letters the names of ח ל מ add"
+        readings: {or-hasechel-gross: "והנוסף תפ\"ד", or-hasechel: "והנוסף הפ\"ה חס\"ד"}
+        seen: 2026-12-09
+        note: >-
+          Settled by the reckoning: the names ח"ת למ"ד מ"ם add ת, מד, ם, 484 = תפ"ד = 'דע"ת י'', and
+          with חלם 78 make 562 = 'ראשונ"ה', as the text goes on. The typed copy's reading does not.
+      - at: "9.59"
+        where: "Gross p. קה, after the head movements"
+        readings: {or-hasechel-gross: "ובכולם אחר שתשלים אם תראה צורה לפניך תשתחוה מיד כנגדה. ואם תשמע קול קטן או גדול …", or-hasechel: "שלא תוכל לסבלו ואפילו ההזכרה תשמע הדבר בכל אותו …"}
+        seen: 2026-12-09
+        note: "The typed copy keeps only pieces of these lines; Gross has them whole."
+    note: >-
+      The head with each vowel (9.59) is the same in both copies, and the opposite of חיי העולם הבא
+      1.178 for קמץ and צירי: here צרי 'מהשמאל אל הימין' and קמץ 'מהימין אל השמאל', there קמץ
+      'מהשמאל אל הימין' and צרי 'מהימין אל השמאל, היפך מן הקמץ'.
+    checked: "method-checks.py: אור השכל: the recitation of the Name (part ח')"
+    status: read
   sulam-462-gates-square:
     work: sulam-haaliyah
     at: "5.9"
