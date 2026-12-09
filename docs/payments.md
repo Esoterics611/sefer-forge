@@ -4,6 +4,10 @@ Decided by Ronnie on 2026-12-06: supporters pay through **PayBox** (from Israel)
 anywhere), both in his own name, never an account in someone else's name. Stripe is not used: it opens
 no accounts for Israeli residents.
 
+No amount prints on the site while `show_prices: false` stands in `dedications/dedications.yaml` (Ronnie,
+2026-12-09: the prices stay in the file, the pages ask for any amount, and the PayPal links carry none);
+what follows about amounts holds once it is set to `true`.
+
 The site is ready: `dedications/dedications.yaml` has a `pay:` block with an empty slot for each link.
 While both are empty the dedications page looks as it did, every button an email. Once a link is in:
 

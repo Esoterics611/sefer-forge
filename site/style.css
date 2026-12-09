@@ -572,3 +572,32 @@ header nav a[aria-current="page"] { font-weight: 700; color: var(--text); }
   .feature-cover { max-width: 210px; margin: 0 auto; }
   .feature h2 .he-big { font-size: 34px; }
 }
+
+/* ── How it is made: Torah scholarship with AI (2026-12) ─────────── */
+.page-eyebrow { margin-top: 32px; }
+.page-eyebrow + h1 { margin-top: 4px; }
+.stats.four { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.stats.four .stat-card b { color: var(--accent); }
+.figs { display: grid; grid-template-columns: 1.45fr 1fr; gap: 22px; margin: 22px 0 6px; align-items: start; }
+.figs figure { margin: 0; }
+.figs img { width: 100%; height: auto; display: block; background: #fff; border-radius: 10px;
+  border: 1px solid var(--border); box-shadow: var(--shadow); }
+.figs figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
+.evidence .entry { margin: 8px 0 0; font-size: 19px; line-height: 1.6; text-align: right; }
+.evidence .entry.quote { padding: 6px 12px; background: var(--paper); border-radius: 8px; }
+.evidence .addr { margin: 8px 0 0; font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ins); }
+.evidence ul.checks { direction: ltr; text-align: left; font-size: 15px; line-height: 1.45; margin-top: 6px; }
+.evidence ul.checks li { padding: 5px 0 5px 22px; position: relative; border-bottom: 1px solid var(--border); }
+.evidence ul.checks li:last-child { border-bottom: 0; }
+.evidence ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(--ins); font-weight: 700; }
+.evidence ul.checks span { display: block; font: 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--muted); }
+[dir="rtl"] .evidence ul.checks { direction: rtl; text-align: right; }
+[dir="rtl"] .evidence ul.checks li { padding: 5px 22px 5px 0; }
+[dir="rtl"] .evidence ul.checks li::before { left: auto; right: 0; }
+[dir="rtl"] .evidence ul.checks span { direction: ltr; text-align: right; }
+[dir="rtl"] .evidence .addr { direction: ltr; text-align: right; }
+@media (max-width: 860px) { .figs { grid-template-columns: 1fr; } .figs figure:last-child { max-width: 420px; } }
+.pillars.two { grid-template-columns: 1fr 1fr; }
+.learn.five { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+@media (max-width: 760px) { .pillars.two { grid-template-columns: 1fr; } }
+[dir="rtl"] code { unicode-bidi: plaintext; }
