@@ -365,3 +365,23 @@ Source: `sefer-hatzeruf-pdf 8.1-16.3`. agrees, 1 open.
 - ✓ 15.2, the reckoning gathered into few letters: אבגדהו 21, כ"א, אך; אברהם 248, רמ"ח, and by combination 'רח"ם תזכור'; 'ומזה המין הם כ"ו ס"ה פ"ו כ"א' (the numbers of יהוה, אדני, אלהים, אהיה)
 - ✓ 16.2, חשבון פרטי: a word reckoned letter by letter, the one that bears least first: in הכק the ה, built as בג and דא with כק kept (בגכק, דאכק), then כ with ה and ק kept, then ק. 'עד כאן מכתב היד' (16.3): the eleventh part, and the third way (the exchange, four parts), are not in the manuscript
 - ? open: 12.4, 'שמע ישראל מורה כי יש שם ער כשתוסיף המלה והאותיות': not yet computed (951 with 8 letters and 2 words is 961)
+
+## אור השכל: the recitation of the Name (part ח')
+
+Source: `or-hasechel 9.1-9.61; or-hasechel-gross L3323-L3822`. agrees, 3 open.
+
+- ✓ 9.3: 'ה' אותיות מתגלגלות בצירוף ק"כ פעמים' (5! = 120), 'גם ה' הנקודים משונים זה מזה עולה לחשבון ו' מאות' (5 × 120 = 600); 'ואם תגלגלם ה' נקודות עם ה' אותיות … יעלה לחשבון גדול מאד'
+- ✓ 9.2-9.3, 9.61: the ten whole names are the י through the five root vowels חקצח"ש (9.52: חולם, קמץ, צירי, חירק, שורק) with הו"ה standing, the first ה with חולם, the ו once with קמץ and once with סגול: 5 × 2 = 10, 'ה' כנגד ה' זכר ונקבה'. The names as pointed are not in either copy (the typed copy has no points; Gross p. קו prints the wheel of 'השם העגול המעושר' with its cells empty, sources/figures.yaml or-hasechel-hazkara)
+- ✓ 9.4-9.28: four tables, א with י, ה, ו, ה ('הזכרת א' עם כל אות ואות מהשם פנים ואחור'), each 5 rows of 5 straight pairs (אי) and 5 reversed (יא): 25 + 25 a table, 200 pairs, 400 letters; first the א at the head of every word, then 'ותתחיל מן י"א ותוליך י' בראש כל תיבה' (Gross L3430)
+- ✓ 9.39, 9.52: 'והנקוד עולה כ"ה, חשוב ה' פעמים ה'': the vowel of the א times the vowel of the letter, the 25 straight pairs of each table, 'חצי חמשים'
+- ✓ 9.52: the five root vowels 'כוללים ח' נקודים': חולם 1, קמץ 1 (with its line, 'ויש לחמישי שהוא קו נקודה'), צירי 2, חירק 1, שורק 3 ('צייר השורק בג' נקודות למטה', 9.50) = 8
+- ✓ 9.39 (Gross L3464, p. צו): חלם 78 = 'החכמ"ה'; ש 300 = 'רו"ח אלהי"ם', the three mothers, 'ועמו נשלם חשמ"ל': 300 + 78 = 378; and 'והנה חמשה והנקוד עולה כ"ה … חברם הרי שע"ח': חמשה 353 + 25 = 378 = חשמל. The names of ח ל מ, ח"ת למ"ד מ"ם, add מדת"ם: ת 400 + מד 44 + ם 40 = 'תפ"ד' 484 = 'דע"ת י'' (474 + 10), and the whole, 78 + 484 = 562 = 'ראשונ"ה'. The typed copy's 'והנוסף הפ"ה חס"ד' (9.39) does not give it
+- ✓ 9.47-9.49: the three rows, א … י; א ד ט יו כה … ק; א ח כז סד … תשכט אלף, are n, n², n³ for 1 to 10 (Gross p. ק, read on the page 2026-12-09)
+- ✓ 9.50: the sums: the line 55 'הכ"ל', the square 385 'שכינ"ה', the cube 3025 'ב"א כ"ה שהם ג"א וכ"ה' (בא 3, three thousand, and 25)
+- ✓ 9.50: the signs, 'הראשונים לכ"ה' 55, 'והשלישיים גכ"ה' (3 thousand and 25 → 28); the total named three times, 'לח"ת', 'לדר דר', 'המשי"ח כה"ן', 438. With Gross's 'והשניים שלכ"ה' (355, read on p. ק) the signs make 438; with the typed copy's 'שלנ"ה' (385, the true sum, = שכינה) they make 468, which is also the three sums (3465 → 468). Each reading agrees with one part of the text: a reading difference, registered (sources/figures.yaml or-hasechel-hazkara)
+- ✓ 9.59, the rests between the letters, by level: between the א and the letter joined to it, 1; between one pair and the next, 2; at the end of every row, 5; between the table of י and the table of ה, 25 (5 × 5; 'וכן בין ה"א לו' ובין ו' לה"א רק פחות מכ"ה')
+- ✓ 9.59, the head with each vowel: חולם למעלה; חירק למטה; שורק משיכה אמצעית; צירי מהשמאל אל הימין; קמץ מהימין אל השמאל. Both copies agree; חיי העולם הבא (1.178) gives them the other way round: קמץ 'מהשמאל אל הימין', צרי 'מהימין אל השמאל, היפך מן הקמץ'
+- ✓ 9.59: Gross (L3750, p. קה) has the lines the typed copy lost after the head movements: 'ובכולם אחר שתשלים אם תראה צורה לפניך תשתחוה מיד כנגדה. ואם תשמע קול … ואמור דבר אדוני כי שומע עבדך'
+- ? open: 9.4-9.28: the vowels of the four tables are lost: the typed copy has the letters only (אי אי אי …), and Gross leaves the page blank (p. צב). Rebuilt from 9.39 and 9.52 (5 × 5, in the order חקצח"ש) they are a reconstruction, not the text: which vowel runs along the row and which down is not stated
+- ? open: 9.50: which reading is the author's, שלכ"ה (the total 438 holds) or שלנ"ה (the sign equals its sum), is not settled; a manuscript would decide it
+- ? open: 9.32: 'סוד ההזכרה בכלל האותיות מספרו עולה השמות א"ש, ולו ד' אלפין הרי רא"ש' (Gross L3376: 'השמות אשר לו ד' אלפי"ן הרי רא"ש'): what is counted is not yet understood

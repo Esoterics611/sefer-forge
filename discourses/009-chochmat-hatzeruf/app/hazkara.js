@@ -121,8 +121,8 @@ vb.innerHTML = `<ellipse cx="330" cy="110" rx="80" ry="84" class="skin"/><path d
 const bPulse = $("#b-pulse");
 
 // ---- the circles -------------------------------------------------------------------------------------
-const arc = (cx, cy, r, a0, a1) => { const p = a => [cx + r * Math.sin(rad(a)), cy - r * Math.cos(rad(a))];
-  const [x0, y0] = p(a0), [x1, y1] = p(a1); return `M${x0.toFixed(2)} ${y0.toFixed(2)} A${r} ${r} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${x1.toFixed(2)} ${y1.toFixed(2)}`; };
+const arc = (cx, cy, r, a0, a1) => { const p = a => [cx - r * Math.sin(rad(a)), cy - r * Math.cos(rad(a))];   // from the top to the left, as every circle (name-figures.py ring())
+  const [x0, y0] = p(a0), [x1, y1] = p(a1); return `M${x0.toFixed(2)} ${y0.toFixed(2)} A${r} ${r} 0 ${a1 - a0 > 180 ? 1 : 0} 0 ${x1.toFixed(2)} ${y1.toFixed(2)}`; };
 function ringSvg(n, gapAt, center, sub) {
   let s = `<svg viewBox="0 0 120 120" role="img">`;
   for (let k = 0; k < n; k++) { const a0 = 360 * k / n, a1 = 360 * (k + 1) / n, g = gapAt(k);

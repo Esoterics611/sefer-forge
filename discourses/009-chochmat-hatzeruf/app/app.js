@@ -59,9 +59,9 @@ function initTwelve() {
     const ws = words(); let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
     ws.forEach((w, i) => {
       if (i >= shown) return;
-      const a = (-90 + i * 30) * Math.PI / 180, xi = cx + r * Math.cos(a), yi = cy + r * Math.sin(a);
+      const a = (-90 - i * 30) * Math.PI / 180, xi = cx + r * Math.cos(a), yi = cy + r * Math.sin(a);
       parents(w).forEach((p, k) => {
-        const b = (-90 + i * 30 + (k ? 6.5 : -6.5)) * Math.PI / 180, xo = cx + R * Math.cos(b), yo = cy + R * Math.sin(b);
+        const b = (-90 - i * 30 - (k ? 6.5 : -6.5)) * Math.PI / 180, xo = cx + R * Math.cos(b), yo = cy + R * Math.sin(b);
         s += `<line x1="${xi + (xo - xi) * .25}" y1="${yi + (yo - yi) * .25}" x2="${xo - (xo - xi) * .22}" y2="${yo - (yo - yi) * .22}" class="ln" style="${i === sel ? "stroke:var(--red);stroke-width:2" : ""}"/>`;
         s += `<text x="${xo}" y="${yo + fs * .35}" font-size="${fs}" text-anchor="middle" class="halo" style="${i === sel ? "font-weight:700" : ""}">${sub(p)}</text>`;
       });
@@ -361,9 +361,9 @@ function initCircles() {
   function draw() {
     const H = Math.min(W, 560), cx = W / 2, cy = H / 2, R = Math.max(60, Math.min(W, H) / 2 - 36), fs = Math.max(15, Math.min(24, W / 24));
     const ws = words(); let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><circle cx="${cx}" cy="${cy}" r="${R}" class="ln" stroke-width="1.5"/>`;
-    for (let k = 0; k < 12; k++) { const a = (-90 + k * 30) * Math.PI / 180;
+    for (let k = 0; k < 12; k++) { const a = (-90 - k * 30) * Math.PI / 180;
       s += `<text x="${cx + (R + 22) * Math.cos(a)}" y="${cy + (R + 22) * Math.sin(a) + 5}" font-size="13" text-anchor="middle" class="lbl">${k + 1}</text>`; }
-    ws.forEach((w, j) => { const a = (-90 + (j - phase) * 30) * Math.PI / 180, x = cx + (R - fs * 1.4) * Math.cos(a), y = cy + (R - fs * 1.4) * Math.sin(a);
+    ws.forEach((w, j) => { const a = (-90 - (j - phase) * 30) * Math.PI / 180, x = cx + (R - fs * 1.4) * Math.cos(a), y = cy + (R - fs * 1.4) * Math.sin(a);
       s += `<text x="${x}" y="${y + fs * .36}" font-size="${fs}" font-weight="700" text-anchor="middle" data-j="${j}" style="cursor:pointer" class="${j === selw ? "red" : ""}">${esc(w)}</text>`; });
     s += `<text x="${cx}" y="${cy - 4}" font-size="${Math.min(40, W / 14)}" font-weight="900" text-anchor="middle">עיגול ${LET[ci]}</text>`;
     s += `<text x="${cx}" y="${cy + 24}" font-size="14" text-anchor="middle" class="lbl">מתחיל ב${esc(ws[offs()[ci]])} · 12 × 26 = 312</text></svg>`;

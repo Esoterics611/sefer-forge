@@ -160,6 +160,12 @@ manuscript ends in the tenth part of the reckoning: "עד כאן מכתב היד
     the pairs of ten filled to every round number; every way of ten (45); every stretch's number,
     orders and built number; the three chariots, four pairs round a mover that is half their sum
     (הנ"ך), held in "ושמר נפש"ך מא"ד".
+  - *Which way the circle runs* (read 2026-12-08, Ronnie asked): the order is what matters, not
+    the side; the book turns the wheel both ways, "מתחיל בתיו ומשלים באלף וזהו סוד חוזר הגלגל פנים
+    ואחור" (2.27, again 7.21). On the page, the one circle of letters it draws (the chariot of the
+    units, Gross p. קטז) runs from the top to the left: א above, ב ג ד down the left, ט below, ו ז ח
+    down the right. That is right to left as Hebrew is written, counterclockwise as a clock is read;
+    every circle of the course is drawn so, and the book says so in its opening.
   - *The reckonings of a word* (8-16): plain, of the orders (× n!), of the letters' names, of the
     numbers' names, added (letters and words), preceding (prefix sums), squared, the small kind, letter
     by letter. Before all, the return: "שאם תגיע בחשבונו עד אלף שתסבבם חלילה ותחזירם לאחד" (8.2),
@@ -186,7 +192,35 @@ manuscript ends in the tenth part of the reckoning: "עד כאן מכתב היד
   seclusion for a month or so; questions in dream, then waking; only then permission to say a Name.
   "כי ידע שמי ... שמע מינה שידיעת השמות מציאותם ומהותם וכוונתם הוא העקר" (10.23).
 - **Not yet understood**: the second order of 2.39-2.55 is described here from its tables, not from a
-  rule the book states; the full sense of 10.15 (why א is paired with each letter of the Name).
+  rule the book states. (Why א is paired with each letter of the Name, 10.15: answered by its source,
+  אור השכל 9.29, §4b.)
+
+## 4b. אור השכל, part ח': the recitation of the Name (read whole 2026-12-09; in full in `notes/or-hasechel.md`)
+- **The Name's letters stand and its vowels move.** "ואין בו שנוי כי אם בנקוד לבד וסודו י' שמות שלמים
+  נזכרים בשתי צורות, ובכולן האות הראשון עומד ומתגלגל בנקודן" (or-hasechel 9.2); "י' מתגלגל בניקודים
+  אבל הו"ה עומדים" (9.61). Ten names: the י through the five root vowels חקצח"ש (9.52) × the ו with קמץ
+  or סגול (9.3), the first ה always חולם. Computed; the pointed names are in neither copy (Gross p. קו
+  prints their wheel, "השם העגול המעושר", empty).
+- **Before the Name, א with each of its letters.** "אין גלגולה הראשון הנקרא גלגול השם כי אם הזכרת א',
+  עם כל אות ואות מהשם פנים ואחור" (9.4): four tables, א with י ה ו ה, five rows of five pairs straight
+  and five reversed; the 25 straight pairs of a table are the 25 pairings of the five vowels ("והנקוד
+  עולה כ"ה, חשוב ה' פעמים ה'", 9.39). The א because it is "אות הייחוד", not of the Name nor of its half,
+  "כדי שלא יהיה הסוד נגלה לעם" (9.29). **סולם העליה 10.15 is this passage**, nearly word for word.
+- **The practice** (9.58-9.59): seclusion, white garments, tallit and tefillin, facing east; a breath
+  to a letter, sung; the head with the vowel ("ולך חמש קצוות להניע בם ראשך"); the rests growing by
+  level, 1 (within a pair), 2 (between pairs), 5 (after a row), 25 (between the tables: 5 × 5). What
+  may come, a form or a voice, and how to answer ("דבר אדוני כי שומע עבדך"), only in Gross's copy
+  (L3750); the typed copy lost those lines.
+- **It reckons its own choices**: חולם first because חלם 78 = החכמה, and with ש of the three mothers
+  378 = חשמל; the names ח"ת למ"ד מ"ם add תפ"ד 484 = דעת י', and the whole is 562 = ראשונה (9.39, Gross
+  p. צו; the typed copy's reading there does not reckon). The line, square and cube of 1-10 (9.45-9.50):
+  הכל 55, שכינה 385, 3025. All computed and checked (`method-checks.py`, `or_hasechel_hazkara`).
+- **Against חיי העולם הבא**: קמץ and צרי move the head the other way (9.59 צרי "מהשמאל אל הימין", קמץ
+  "מהימין אל השמאל"; חיי העולם הבא 1.178 the reverse). Each agrees with itself in both copies.
+- **Not yet understood**: 9.32 ("מספרו עולה השמות א"ש, ולו ד' אלפין הרי רא"ש"); the sign of the squares
+  in 9.50, שלכ"ה (Gross, the total 438 holds) or שלנ"ה (typed, the sign equals its sum); the vowels of
+  the four tables (lost in both copies); what a "טור" is in the rests; how the ten names sit in the
+  wheel's twenty cells.
 
 ## 5. Who he is, in his words
 - He was born in Saragossa of Aragon ("נולדתי בפרקוסטה של ארגון אשר במלכות ספרד", `otzar-eden-
