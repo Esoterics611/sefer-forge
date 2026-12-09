@@ -206,6 +206,10 @@ manuscript ends in the tenth part of the reckoning: "עד כאן מכתב היד
   and five reversed; the 25 straight pairs of a table are the 25 pairings of the five vowels ("והנקוד
   עולה כ"ה, חשוב ה' פעמים ה'", 9.39). The א because it is "אות הייחוד", not of the Name nor of its half,
   "כדי שלא יהיה הסוד נגלה לעם" (9.29). **סולם העליה 10.15 is this passage**, nearly word for word.
+  The vowels of the four tables, lost in both copies of אור השכל, are in the Sulam's copy of the
+  passage (10.12-10.13): א in the row's vowel, the other letter running the five from it, around (a
+  cyclic Latin square, (r + c) mod 5); the back half the other letter first. Checked:
+  `method-checks.py sulam_vowel_tables`.
 - **The practice** (9.58-9.59): seclusion, white garments, tallit and tefillin, facing east; a breath
   to a letter, sung; the head with the vowel ("ולך חמש קצוות להניע בם ראשך"); the rests growing by
   level, 1 (within a pair), 2 (between pairs), 5 (after a row), 25 (between the tables: 5 × 5). What
@@ -219,7 +223,7 @@ manuscript ends in the tenth part of the reckoning: "עד כאן מכתב היד
   "מהימין אל השמאל"; חיי העולם הבא 1.178 the reverse). Each agrees with itself in both copies.
 - **Not yet understood**: 9.32 ("מספרו עולה השמות א"ש, ולו ד' אלפין הרי רא"ש"); the sign of the squares
   in 9.50, שלכ"ה (Gross, the total 438 holds) or שלנ"ה (typed, the sign equals its sum); the vowels of
-  the four tables (lost in both copies); what a "טור" is in the rests; how the ten names sit in the
+  what a "טור" is in the rests; how the ten names sit in the
   wheel's twenty cells.
 
 ## 5. Who he is, in his words

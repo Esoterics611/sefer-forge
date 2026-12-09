@@ -52,13 +52,16 @@ _spec.loader.exec_module(BCP)
 
 WORKS = {"sulam": "sulam-haaliyah", "tz": "sefer-hatzeruf-pdf", "chayei": "chayei-haolam-haba",
          "maf": "mafteach-hashemot-pdf", "sy": "sefer-yetzirah", "pardes": "pardes-rimonim",
-         "or": "or-hasechel", "otzar": "otzar-eden-haganuz-pdf", "st": "shaarei-tzedek"}
+         "or": "or-hasechel", "otzar": "otzar-eden-haganuz-pdf", "st": "shaarei-tzedek",
+         "org": "or-hasechel-gross"}
 TITLES = {"sulam": "סולם העליה", "tz": "ספר הצירוף", "chayei": "חיי העולם הבא", "maf": "מפתח השמות",
           "sy": "ספר יצירה", "pardes": "פרדס רמונים", "or": "אור השכל", "otzar": "אוצר עדן גנוז",
-          "st": "שערי צדק"}
-REF = re.compile(r"\{\{(\w+) ([\d.]+)(?:-([\d.]+))?\}\}")
+          "st": "שערי צדק", "org": "אור השכל"}
+# a work set whole (@) only in part: the paragraphs that must be printed in full
+SCOPE = {"or": "9."}
+REF = re.compile(r"\{\{(\w+) (L?[\d.]+)(?:-([\d.]+))?\}\}")
 PAGE = re.compile(r'<i data-overlay="Pages" data-value="([^"]*)"></i>')
-QUOTE = re.compile(r"“([^”]+)”(\s*)(\{\{\w+ [\d.]+(?:-[\d.]+)?\}\})")
+QUOTE = re.compile(r"“([^”]+)”(\s*)(\{\{\w+ L?[\d.]+(?:-[\d.]+)?\}\})")
 
 
 def heb(n: int, marks: bool = True) -> str:
@@ -116,6 +119,53 @@ def page_of(work: str, addr: str, phrase: str = "") -> str | None:
     return m.group(1) if m and raw.strip().startswith("<i data-overlay") else last
 
 
+_GROSS: list[str] = []
+_HEADS: set[str] = set()
+
+
+def gross_page(addr: str, phrase: str = "") -> str | None:
+    """The printed page of Gross's edition on which a phrase of the paragraph at line `addr` (L3750) stands:
+    the page number printed at the foot of that page in the OCR (a line of one to three letters followed by
+    the running head of the next page)."""
+    if not _GROSS:
+        _GROSS.extend((ROOT / "sources/abulafia/gross/gross-complete.djvu.txt").read_text(encoding="utf-8").split("\n"))
+    lines, start = _GROSS, int(addr[1:]) - 1
+
+    def norm(t):
+        return " ".join(re.sub(r"[^א-ת ]", " ", t.replace("ך", "כ").replace("ם", "מ").replace("ן", "נ")
+                               .replace("ף", "פ").replace("ץ", "צ")).split())
+    at = start
+    words = norm(re.split(r"…|\.\.\.", phrase)[0]).split()[:3] if phrase else []
+    if words:
+        want, joined, where = " ".join(words), "", []
+        for i in range(start, min(start + 600, len(lines))):
+            t = norm(lines[i])
+            if t:
+                where.append((len(joined), i))
+                joined += t + " "
+        k = joined.find(want)
+        if k >= 0:
+            at = max(i for o, i in where if o <= k)
+    if not _HEADS:
+        spec = importlib.util.spec_from_file_location("ag", ROOT / "scripts" / "abulafia-gross.py")
+        ag = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(ag)
+        _HEADS.update(ag.running_heads())
+    heads = 0
+    for i in range(at + 1, min(at + 400, len(lines))):
+        t = lines[i].strip()
+        if t in _HEADS:
+            heads += 1
+        elif re.fullmatch(r"[א-ת]{1,3}", t):          # a page number at the foot of its page
+            nxt = [l.strip() for l in lines[i + 1:i + 6] if l.strip()]
+            if nxt and nxt[0] in _HEADS:
+                val = sum({**{c: (k + 1) for k, c in enumerate("אבגדהוזחט")},
+                           **{c: 10 * (k + 1) for k, c in enumerate("יכלמנסעפצ")},
+                           **{c: 100 * (k + 1) for k, c in enumerate("קרשת")}}[c] for c in t)
+                return heb(val - heads, marks=False)
+    return None
+
+
 def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
     work, title = WORKS[key], TITLES[key]
     span = a + ("-" + b if b else "")
@@ -133,6 +183,13 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
     if key == "sy":
         c, m = a.split(".")[:2]
         return f"{title} {heb(int(c), False)}:{heb(int(m), False)}"
+    if key == "or":
+        sec, n = a.split(".")[:2]
+        part = "הקדמה" if sec == "1" else f"חלק {heb(int(sec) - 1)}"
+        return f"{title}, {part}, פסקה {n}" + ("-" + b.split(".")[-1] if b else "")
+    if key == "org":
+        p = gross_page(a, phrase)
+        return f"{title}, מהדורת גרוס" + (f", עמ' {p}" if p else "")
     if key == "pardes":
         g, c = a.split(".")[:2]
         return f"{title}, שער {heb(int(g))} פרק {heb(int(c))}"
@@ -140,7 +197,7 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
 
 
 PROBLEMS: list[str] = []
-TEXTLINE = re.compile(r"^@(\w+) ([\d.]+)(?:-([\d.]+))?(?: (שיר|טורים))?(?: עד: (.+?))?\s*$")
+TEXTLINE = re.compile(r"^@(\w+) (L?[\d.]+)(?:-([\d.]+))?(?: (שיר|טורים))?(?: עד: (.+?))?\s*$")
 PRINTED: dict[tuple[str, str], int] = {}               # (work key, address) → how far its text is printed
 BEGUN: list[tuple[str, str]] = []                       # the order paragraphs were begun in
 
@@ -180,7 +237,8 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
         if mode == "שיר":
             body = f"<b>{body[0]}</b>{body[1:]}"
         num = f'<span class="pn">{k.split(".")[-1]}</span>' if first else '<span class="pn">…</span>'
-        out.append(f"<p>{num}{body}</p>")
+        short = ' class="short"' if not out and len(piece) < 160 and len(paras) > 1 else ""
+        out.append(f"<p{short}>{num}{body}</p>")    # a short first line stays with what follows it
     return f'\n<div class="{cls}">\n' + "\n".join(out) + "\n</div>\n"
 
 
@@ -189,7 +247,7 @@ def coverage(key: str, complete: bool) -> None:
     if not any(k == key for k, _ in PRINTED):
         return
     work = WORKS[key]
-    keys = list(S.paragraphs(work))
+    keys = [a for a in S.paragraphs(work) if a.startswith(SCOPE.get(key, ""))]
     missing = [a for a in keys if PRINTED.get((key, a), 0) < len(S.text(work, a))]
     order = [a for k, a in BEGUN if k == key]
     if order != sorted(order, key=keys.index):
@@ -278,11 +336,17 @@ def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
         p = (md.parent / m.group(1)).resolve()
         return f'src="file://{BCP.raster(p) if p.suffix == ".svg" else p}"'
     body = re.sub(r'src="(?!/|https?:|file:)([^"]+)"', src, body)
-    body = re.sub(r"⟨(.*?)⟩", r'<span class="eq" dir="ltr">\1</span>', body)
+    # a reckoning is one unit, set left to right; the word joined to it before (ב־) and the
+    # punctuation after it stay on its line
+    body = re.sub(r"([^\s<>⟩]*)⟨(.*?)⟩([.,:;)\]]*)",
+                  r'<span class="eqw">\1<span class="eq" dir="ltr">\2</span>\3</span>', body)
     body = body.replace("<table>", '<table dir="rtl">')
     # a line that leads into a quotation, a table or a figure (it ends with a colon) stays on its page
     body = re.sub(r'(<p>(?:(?!</p>).)*:</p>)\s*(<div class="(?:src|grid|small)">.*?</div>|<figure>.*?</figure>|<table.*?</table>)',
-                  r'<div class="keep">\1\2</div>', body, flags=re.S)
+                  lambda m: f'<div class="keep{"" if m.group(2).startswith(("<table", "<div class=\"small")) else " whole"}">'
+                  f'{m.group(1)}{m.group(2)}</div>', body, flags=re.S)
+    # (a line leading into a quotation, a grid or a figure, which cannot break, goes with it whole; one
+    # leading into a long table keeps only its first rows)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
     title = re.sub(r"<[^>]+>", "", m.group(1)) if m else md.stem
     if m and n is not None:
@@ -362,6 +426,31 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     return pdf, toc
 
 
+def nospace(t: str) -> str:
+    t = re.sub(r"\s+", "", t)
+    if len(t) % 2 == 0 and t[:len(t) // 2] == t[len(t) // 2:]:
+        t = t[:len(t) // 2]
+    return t
+
+
+def fix_outline(pdf: Path) -> None:
+    """Chrome's outline drops the space where a heading wraps, and can give its text twice:
+    write each entry with the heading's own text, as the HTML has it."""
+    import pymupdf
+    h = OUT / "html" / (pdf.stem + ".html")
+    heads = {}
+    for m in re.finditer(r"<h[1-3][^>]*>(.*?)</h[1-3]>", h.read_text(encoding="utf-8"), re.S):
+        t = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+        heads.setdefault(nospace(t), re.sub(r"\s+", " ", t))
+    d = pymupdf.open(pdf)
+    toc = [[lvl, heads.get(nospace(t), t), p] for lvl, t, p in d.get_toc()]
+    d.set_toc(toc)
+    tmp = pdf.with_suffix(".tmp.pdf")
+    d.save(tmp, garbage=3, deflate=True)
+    d.close()
+    tmp.replace(pdf)
+
+
 def main(argv: list[str]) -> int:
     only = int(argv[argv.index("--part") + 1]) if "--part" in argv else None
     pdf, toc = build(only=only)
@@ -378,13 +467,17 @@ def main(argv: list[str]) -> int:
         outline = d.get_toc()
     pages = {}
     for _, t, p in outline:
-        pages.setdefault(re.sub(r"\s+", "", t), p)      # Chrome's outline can drop a space at a line break
+        t = re.sub(r"\s+", "", t)                       # Chrome's outline can drop a space at a line break,
+        if len(t) % 2 == 0 and t[:len(t) // 2] == t[len(t) // 2:]:
+            t = t[:len(t) // 2]                          # and can give a heading's text twice
+        pages.setdefault(t, p)
     want = {t: pages.get(re.sub(r"\s+", "", t)) for _, t in toc}
     missing = [t for t, p in want.items() if not p]
     PROBLEMS.clear()
     pdf, _ = build({t: p for t, p in want.items() if p}, only)
     if missing:
         print("not found in the outline (no page in the contents): " + "; ".join(missing))
+    fix_outline(pdf)
     print(f"→ {pdf.relative_to(ROOT)}")
     return 0
 

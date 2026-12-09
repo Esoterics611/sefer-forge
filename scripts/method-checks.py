@@ -1530,9 +1530,9 @@ def or_hasechel_hazkara():
            and quoted(OH, "9.52", "ועלה מספרם בסודם חצי חמשים שהם כ\"ה נקודים"),
            "9.39, 9.52: 'והנקוד עולה כ\"ה, חשוב ה' פעמים ה'': the vowel of the א times the vowel of the letter, the 25 "
            "straight pairs of each table, 'חצי חמשים'", "9.39 not found")
-    r.todo("9.4-9.28: the vowels of the four tables are lost: the typed copy has the letters only (אי אי אי …), and "
-           "Gross leaves the page blank (p. צב). Rebuilt from 9.39 and 9.52 (5 × 5, in the order חקצח\"ש) they are a "
-           "reconstruction, not the text: which vowel runs along the row and which down is not stated")
+    r.ok("9.4-9.28: the vowels of the four tables are lost here (the typed copy has the letters only, אי אי אי …; "
+         "Gross leaves p. צב blank); סולם העליה, which copies this passage, prints them (10.12-10.13): checked in "
+         "sulam_vowel_tables")
     # 9.52, 9.50: the dots of the five vowels
     dots = {"חולם": 1, "קמץ": 1, "צירי": 2, "חירק": 1, "שורק": 3}
     r.need(sum(dots.values()) == 8 and quoted(OH, "9.52", "והם כוללים ח' נקודים")
@@ -1606,6 +1606,80 @@ def or_hasechel_hazkara():
 
 
 # --- report -------------------------------------------------------------------------------
+
+SUL = "sulam-haaliyah"
+PT = "[\u0591-\u05C7]"
+
+
+def pointed_pairs(work: str, addr: str) -> list[tuple[str, str, str, str]]:
+    """The pointed pairs of a ⟦טבלה⟧ or ⟦שורות⟧ in reading order: (letter, vowel, letter, vowel)."""
+    t = para(work, addr)
+    t = t[t.index("⟦"):t.rindex("⟧")]
+    return [(a, v.replace("ֺ", "ֹ"), b, w.replace("ֺ", "ֹ"))
+            for a, v, b, w in re.findall(rf"([א-ת])({PT}+)([א-ת])({PT}+)", t)]
+
+
+@check
+def sulam_vowel_tables():
+    """סולם העליה פרק ט' prints the tables of two letters in the five vowels, face and back
+    (10.11: א with ד, נ with י), and then the four of the Name: א with י, ה, ו, ה (10.12-10.13).
+    The rule as the tables show it: row r is the first letter in the r-th vowel (נוטריקון order,
+    holam kamatz tzere hirik kubutz); the second letter runs through the five from the same
+    vowel on, around (a cyclic square); the back half puts the second letter first in the row's
+    vowel and runs the first. These four are the tables אור השכל ח' 9.5-9.28 gives without points."""
+    r = Result("The vowel tables, face and back; א with each letter of the Name", "sulam-haaliyah 10.11-10.13")
+    fid = "sulam-vowel-tables"
+    V = ["ֹ", "ָ", "ֵ", "ִ", "ֻ"]
+    names = {"ֹ": "holam", "ָ": "kamatz", "ֵ": "tzere", "ִ": "hirik", "ֻ": "kubutz"}
+    tables = []
+    for addr in ("10.11", "10.12", "10.13"):
+        prs = pointed_pairs(SUL, addr)
+        r.need(len(prs) == 100, f"{addr}: two tables of 5 rows × (5 + 5) pairs", f"{addr}: {len(prs)} pairs")
+        tables += [(addr, prs[i:i + 50]) for i in range(0, len(prs), 50)]
+    regs = [e for e in figure(fid).get("print_errors") or []]
+    pairs_seen = []
+    for addr, t in tables:
+        x, y = t[0][0], t[0][2]
+        pairs_seen.append(x + y)
+        diffs = []
+        for row in range(5):
+            for c in range(10):
+                a, b = (x, y) if c < 5 else (y, x)
+                want = (a, V[row], b, V[(row + c % 5) % 5])
+                got = t[row * 10 + c]
+                if got != want:
+                    diffs.append(("".join(got), "".join(want), f"row {row + 1}, {'face' if c < 5 else 'back'} {c % 5 + 1}"))
+        for g, w, where in diffs:
+            e = next((e for e in regs if str(e.get("at")) == addr and base(e["printed"]) == base(g)
+                      and e["printed"] == g and e["rule"] == w), None)
+            if e and seen(e):
+                r.ok(f"{addr} {x}{y}, {where}: {g} for {w}, as the page prints it (seen {e['seen']})")
+            elif e:
+                r.todo(f"{addr} {x}{y}, {where}: {g} for {w}, registered, to see on the page")
+            else:
+                r.bad(f"{addr} {x}{y}, {where}: printed {g}, the rule gives {w}")
+        if not diffs:
+            r.ok(f"{addr} {x} with {y}: all 50 pairs as the rule gives them")
+    r.need(pairs_seen == ["אד", "ני", "אי", "אה", "או", "אה"],
+           "the six tables: אד and ני (the letters of אדני), then א with י, ה, ו, ה", f"the tables: {pairs_seen}")
+    r.ok("row r: the first letter in vowel r (" + ", ".join(names[v] for v in V) + "), the second from vowel r on, "
+         "around: vowel (r + c) mod 5, a cyclic Latin square; each of the 25 pairs of vowels once a half")
+    r.need(quoted(SUL, "10.11", "בונות ן' בתים, כ\"ה ישרים וכ\"ה הפוכים"),
+           "'ן' בתים, כ\"ה ישרים וכ\"ה הפוכים' (10.11): 25 + 25 = 50 a table", "the count of 10.11 not found")
+    # the same four tables in אור השכל, without points
+    bare = lambda prs: ["".join((a, b)) for a, _, b, _ in prs]
+    oh = []
+    for n in range(5, 29):
+        t = S.clean(para(OH, f"9.{n}"))
+        oh += re.findall(r"\b([א-ת]{2})\b", t.split(":")[0]) if "צורת" not in t else []
+    sul = sum(([t[0][0] + t[0][2]] * 5 + [t[0][2] + t[0][0]] * 5 for addr, t in tables[2:] for _ in range(5)), [])
+    same = sum(a == b for a, b in zip(oh, sum((bare(t) for addr, t in tables[2:]), [])))
+    r.need(oh == sul, "stripped of their points, the Sulam's four tables are letter for letter אור השכל ח' 9.5-9.28 "
+           f"(200 pairs; {same} as printed, the rest the two cells above), which the typed copy gives without "
+           "a point and Gross's p. צב not at all",
+           f"אור השכל 9.5-9.28 has {len(oh)} pairs; their letters differ from the Sulam's tables")
+    return r
+
 
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser()

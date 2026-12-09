@@ -95,9 +95,17 @@ the part on the remembrance (הזכרה) is signed "זכר". The typed copy sign
 - **(b) The typed copy lost lines of 9.59.** After the head movements it has only pieces ("שלא תוכל
   לסבלו ואפילו ההזכרה תשמע הדבר בכל אותו ..."); Gross has the whole passage on the form, the voice,
   the fear and the week (L3750, p. קה, read on the page).
-- **(c) The vowels of the four tables are lost.** The typed copy prints the letters only; Gross's
-  p. צב is blank where they stood. The rules (5 × 5, the order חקצח"ש) allow a reconstruction, which
-  is not the text: which vowel runs along the row and which down is not stated.
+- **(c) The vowels of the four tables: lost here, printed in סולם העליה.** The typed copy prints the
+  letters only; Gross's p. צב is blank where they stood. סולם העליה פרק ט', which copies 9.4 and 9.29
+  nearly word for word, prints the same four tables pointed (10.12-10.13; read 2026-12-09, in the
+  student read of chapter 28): row r is א in the r-th vowel (חקצח"ש), the other letter runs the five
+  from that vowel on, around; the back half puts the other letter first in the row's vowel. Stripped of
+  points they are letter for letter 9.5-9.28. 298 of the 300 pairs of the Sulam's six vowel tables are
+  as that rule gives them; two cells of the א-ו table print י for ו (registered, to see on the page).
+  `method-checks.py sulam_vowel_tables`, figure `sulam-vowel-tables`. The first draft of chapter 28 had
+  reconstructed the tables from the rules with the vowels in a fixed order (not around) and the back
+  half as the face pairs turned over; corrected the same day. Whether the Sulam's tables are the ones
+  אור השכל lost or the Sulam's own, built by its rule, the copies cannot say.
 - **(d) The sign of the squares: שלכ"ה or שלנ"ה.** Gross (p. ק, read on the page) has "והשניים
   שלכ"ה" (355); the typed copy "שלנ"ה" (385). שלנ"ה equals the sum the text has just named, שכינ"ה;
   with שלכ"ה the three signs make the total the text names three times, 438 (55 + 355 + 28), with

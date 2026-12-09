@@ -780,6 +780,89 @@ FIGURES["banners"] = banners
 FIGURES["fiveways"] = fiveways
 
 
+def head_or() -> str:
+    """The head with the five vowels in אור השכל part ח' (or-hasechel 9.59) beside חיי העולם הבא (1.171-1.180):
+    the same for חולם, חיריק and שורק, the other way round for קמץ and צירי. Seen from behind, facing east."""
+    W, H = 780, 450
+    b = [ARROW, text(W / 2, 30, "תנועת הראש עם הנקודה: שני הספרים זה מול זה (מבט מאחורי המזכיר, הפנים למזרח)", 16, weight="bold")]
+
+    def panel(cx, title, src, kamatz_ltr):
+        cy = 228
+        out = [text(cx, 64, title, 16, weight="bold"), text(cx, 84, src, 12, fill=MID)]
+        out.append(f'<circle cx="{cx}" cy="{cy}" r="44" fill="{PALE}" stroke="{INK}" stroke-width="1.3"/>')
+        out.append(text(cx, cy + 5, "ראש", 13, fill=MID))
+        out.append(line(cx, cy - 52, cx, cy - 98, sw=1.6, arrow=True))
+        out.append(text(cx, cy - 106, "חולם: למעלה", 13.5))
+        out.append(line(cx, cy + 52, cx, cy + 98, sw=1.6, arrow=True))
+        out.append(text(cx, cy + 116, "חיריק: למטה", 13.5))
+        out.append(f'<circle cx="{cx + 112}" cy="{cy - 66}" r="11" fill="none" stroke="{INK}" stroke-width="1.4"/>')
+        out.append(f'<circle cx="{cx + 112}" cy="{cy - 66}" r="2.8" fill="{INK}"/>')
+        out.append(text(cx + 112, cy - 86, "שורק: קדימה", 13.5))
+        # קמץ below the head, צירי above it: the two that the books give the other way round, in bold
+        k = (cx - 120, cx + 120) if kamatz_ltr else (cx + 120, cx - 120)
+        z = (cx + 120, cx - 120) if kamatz_ltr else (cx - 120, cx + 120)
+        out.append(line(k[0], cy + 22, k[1], cy + 22, sw=3, arrow=True))
+        out.append(text(cx, cy + 152, "קמץ: " + ("משמאל לימין" if kamatz_ltr else "מימין לשמאל"), 14.5, weight="bold"))
+        out.append(line(z[0], cy - 22, z[1], cy - 22, sw=3, arrow=True))
+        out.append(text(cx, cy + 174, "צירי: " + ("מימין לשמאל" if kamatz_ltr else "משמאל לימין"), 14.5, weight="bold"))
+        out.append(text(cx - 150, cy + 4, "שמאל", 12, fill=MID))
+        out.append(text(cx + 150, cy + 4, "ימין", 12, fill=MID))
+        return out
+    b += panel(W * 0.74, "אור השכל, חלק ח'", "פסקה 59, בשתי ההעתקות", kamatz_ltr=False)
+    b.append(line(W / 2, 60, W / 2, H - 60, sw=0.6, stroke=MID, dash="3 4"))
+    b += panel(W * 0.26, "חיי העולם הבא", "פסקה 178", kamatz_ltr=True)
+    b.append(text(W / 2, H - 22, "החץ העבה מעל הראש: צירי; מתחתיו: קמץ. החולם, החיריק והשורק שוים בשני הספרים", 12.5, fill=MID))
+    return svg(W, H, b)
+
+
+def rests() -> str:
+    """The rests of אור השכל 9.59, by level: one breath within a pair, up to two between pairs, up to five after
+    a row, up to 25 between the table of י and the table of ה, fewer than 25 between the others."""
+    W, H = 780, 340
+    b = [text(W / 2, 30, "הנשימות שבין האותיות (אור השכל, חלק ח', פסקה 59)", 16, weight="bold")]
+    # one row: five straight pairs, then five reversed
+    pairs = ["אי"] * 5 + ["יא"] * 5
+    bw, gap, x0, y = 50, 16, W - 40, 70
+    xs = []
+    for i, p in enumerate(pairs):
+        x = x0 - (i + 1) * bw - i * gap - (24 if i >= 5 else 0)
+        xs.append(x)
+        b.append(rect(x, y, bw, 40, fill=PALE if i < 5 else "#fff", stroke=INK, sw=1))
+        b.append(f'<line x1="{x + bw / 2:.1f}" y1="{y + 6}" x2="{x + bw / 2:.1f}" y2="{y + 34}" stroke="{MID}" stroke-width="0.8" stroke-dasharray="2 3"/>')
+        b.append(text(x + bw * 0.75, y + 27, p[0], 19))
+        b.append(text(x + bw * 0.25, y + 27, p[1], 19))
+    b.append(line(xs[0] + bw / 2, y + 44, xs[0] + bw / 2, y + 54, sw=0.8, stroke=MID))
+    b.append(text(xs[0] + bw / 2, y + 68, "1: בתוך זוג", 12.5, weight="bold"))
+    gx = (xs[1] + bw + xs[0]) / 2
+    b.append(line(gx, y + 44, gx, y + 78, sw=0.8, stroke=MID))
+    b.append(text(gx, y + 94, "עד 2: בין זוג לזוג", 12.5, weight="bold"))
+    b.append(text(xs[9] - 30, y + 27, "עד 5", 14, weight="bold"))
+    b.append(text(xs[9] - 30, y + 46, "בסוף טור", 11.5, fill=MID))
+    b.append(text(xs[2] + bw / 2, y - 10, "ישרים: אי אי אי אי אי", 12.5, fill=MID))
+    b.append(text(xs[7] + bw / 2, y - 10, "הפוכים: יא יא יא יא יא", 12.5, fill=MID))
+    # the four tables
+    y2, tw = 210, 110
+    names = ["א עם י", "א עם ה", "א עם ו", "א עם ה"]
+    between = ["עד 25", "פחות מ־25", "פחות מ־25"]
+    xs2 = []
+    for i, n in enumerate(names):
+        x = W - 40 - (i + 1) * tw - i * 76
+        xs2.append(x)
+        b.append(rect(x, y2, tw, 56, fill=PALE, stroke=INK, sw=1.2))
+        b.append(text(x + tw / 2, y2 + 24, f"לוח {['ראשון', 'שני', 'שלישי', 'רביעי'][i]}", 12, fill=MID))
+        b.append(text(x + tw / 2, y2 + 45, n, 16, weight="bold"))
+    for i, t in enumerate(between):
+        gx = (xs2[i] + xs2[i + 1] + tw) / 2
+        b.append(text(gx, y2 + 33, t, 13, weight="bold"))
+    b.append(text(W / 2, y2 + 88, "כל לוח: חמשה טורים, בכל טור חמשה ישרים וחמשה הפוכים. \u202B1, 2, 5, 25\u202C: המנוחה גדלה עם היחידה", 12.5, fill=MID))
+    b.append(text(W / 2, y2 + 108, "\u201Cובלבד שלא תפסיק בינתיים לא בדבור ולא במחשבה\u201D", 12.5, fill=MID))
+    return svg(W, H, b)
+
+
+FIGURES["head_or"] = head_or
+FIGURES["rests"] = rests
+
+
 def main(argv: list[str]) -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     for name in argv or FIGURES:

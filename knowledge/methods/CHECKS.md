@@ -385,3 +385,22 @@ Source: `or-hasechel 9.1-9.61; or-hasechel-gross L3323-L3822`. agrees, 3 open.
 - ? open: 9.4-9.28: the vowels of the four tables are lost: the typed copy has the letters only (אי אי אי …), and Gross leaves the page blank (p. צב). Rebuilt from 9.39 and 9.52 (5 × 5, in the order חקצח"ש) they are a reconstruction, not the text: which vowel runs along the row and which down is not stated
 - ? open: 9.50: which reading is the author's, שלכ"ה (the total 438 holds) or שלנ"ה (the sign equals its sum), is not settled; a manuscript would decide it
 - ? open: 9.32: 'סוד ההזכרה בכלל האותיות מספרו עולה השמות א"ש, ולו ד' אלפין הרי רא"ש' (Gross L3376: 'השמות אשר לו ד' אלפי"ן הרי רא"ש'): what is counted is not yet understood
+
+## The vowel tables, face and back; א with each letter of the Name
+
+Source: `sulam-haaliyah 10.11-10.13`. agrees, 2 open.
+
+- ✓ 10.11: two tables of 5 rows × (5 + 5) pairs
+- ✓ 10.12: two tables of 5 rows × (5 + 5) pairs
+- ✓ 10.13: two tables of 5 rows × (5 + 5) pairs
+- ✓ 10.11 א with ד: all 50 pairs as the rule gives them
+- ✓ 10.11 נ with י: all 50 pairs as the rule gives them
+- ✓ 10.12 א with י: all 50 pairs as the rule gives them
+- ✓ 10.12 א with ה: all 50 pairs as the rule gives them
+- ✓ 10.13 א with ה: all 50 pairs as the rule gives them
+- ✓ the six tables: אד and ני (the letters of אדני), then א with י, ה, ו, ה
+- ✓ row r: the first letter in vowel r (holam, kamatz, tzere, hirik, kubutz), the second from vowel r on, around: vowel (r + c) mod 5, a cyclic Latin square; each of the 25 pairs of vowels once a half
+- ✓ 'ן' בתים, כ"ה ישרים וכ"ה הפוכים' (10.11): 25 + 25 = 50 a table
+- ✓ stripped of their points, the Sulam's four tables are letter for letter אור השכל ח' 9.5-9.28 (200 pairs; 198 as printed, the rest the two cells above), which the typed copy gives without a point and Gross's p. צב not at all
+- ? open: 10.13 או, row 1, face 4: אֹיִ for אֹוִ, registered, to see on the page
+- ? open: 10.13 או, row 1, face 5: אֹיֻ for אֹוֻ, registered, to see on the page

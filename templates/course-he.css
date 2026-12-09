@@ -9,17 +9,17 @@
 :root { --ink: #000; --soft: #4a4a4a; --rule: #777; --pale: #efefef; --mid: #d6d6d6; }
 @page {
   size: A4;
-  margin: 21mm 23mm 22mm 23mm;
+  margin: 22mm 26mm 24mm 26mm;
   @bottom-center { content: counter(page); font-family: "Frank Ruhl Libre"; font-size: 10.5pt; color: var(--soft); }
 }
 @page :first { @bottom-center { content: none; } }
 
 html { direction: rtl; }
-body { margin: 0; font-family: "David Libre", "Frank Ruhl Libre", serif; font-size: 13pt; line-height: 1.72;
-       color: var(--ink); background: #fff; text-align: justify; }
+body { margin: 0; font-family: "David Libre", "Frank Ruhl Libre", serif; font-size: 13.5pt; line-height: 1.8;
+       color: var(--ink); background: #fff; text-align: justify; hyphens: none; }
 
 /* the cover */
-.cover { height: 252mm; display: flex; flex-direction: column; justify-content: center; text-align: center;
+.cover { height: 246mm; display: flex; flex-direction: column; justify-content: center; text-align: center;
          break-after: page; }
 .cover .bs { position: absolute; top: 0; left: 0; font-size: 11pt; margin: 0; }
 .cover .t { font-family: "Frank Ruhl Libre"; font-weight: bold; font-size: 44pt; line-height: 1.15; margin: 0 0 5mm; }
@@ -48,22 +48,22 @@ body { margin: 0; font-family: "David Libre", "Frank Ruhl Libre", serif; font-si
 
 .chapter { break-before: page; }
 .chno { font-family: "Frank Ruhl Libre"; font-size: 12pt; color: var(--soft); margin: 0 0 1mm; letter-spacing: 0.02em; }
-h1 { font-family: "Frank Ruhl Libre"; font-size: 24pt; line-height: 1.25; margin: 0 0 7mm; padding-bottom: 3mm;
+h1 { font-family: "Frank Ruhl Libre"; font-size: 25pt; line-height: 1.25; margin: 0 0 8mm; padding-bottom: 3.5mm;
      border-bottom: 0.8pt solid var(--ink); text-align: right; }
-h2 { font-family: "Frank Ruhl Libre"; font-size: 16.5pt; line-height: 1.3; margin: 9mm 0 3mm; break-after: avoid;
+h2 { font-family: "Frank Ruhl Libre"; font-size: 17pt; line-height: 1.3; margin: 11mm 0 3.5mm; break-after: avoid;
      text-align: right; }
 h3 { font-family: "Frank Ruhl Libre"; font-size: 14pt; margin: 6mm 0 2mm; break-after: avoid; text-align: right; }
-p { margin: 0 0 3.2mm; orphans: 3; widows: 3; }
+p { margin: 0 0 3.8mm; orphans: 3; widows: 3; }
 ul, ol { margin: 0 0 3.5mm; padding-right: 7mm; padding-left: 0; }
-li { margin: 0 0 1.8mm; }
+li { margin: 0 0 2.2mm; }
 li > ul, li > ol { margin-top: 1.5mm; }
 strong { font-weight: bold; }
 em { font-style: normal; font-weight: bold; }
 h2 + p, h3 + p, h2 + ul, h2 + ol { break-before: avoid; }
 
 /* the sources' words: framed, in Frank Ruhl Libre, the address below */
-.src { font-family: "Frank Ruhl Libre", serif; font-size: 13pt; line-height: 1.7; background: var(--pale);
-       border-right: 2.4pt solid var(--ink); padding: 3mm 5mm 2.5mm 5mm; margin: 2mm 0 4.5mm;
+.src { font-family: "Frank Ruhl Libre", serif; font-size: 13.2pt; line-height: 1.75; background: var(--pale);
+       border-right: 2.4pt solid var(--ink); padding: 3.5mm 6mm 3mm 6mm; margin: 3mm 0 6mm;
        break-inside: avoid; text-align: justify; }
 .src p { margin: 0 0 1.5mm; }
 .src .cite, .src p:last-child .cite { display: block; text-align: left; }
@@ -71,28 +71,34 @@ h2 + p, h3 + p, h2 + ul, h2 + ol { break-before: avoid; }
 .src p:last-child { margin: 0; font-size: 10pt; text-align: left; }
 
 /* the boxes of the course */
-.key { border: 1pt solid var(--ink); padding: 3mm 5mm 1.5mm; margin: 3mm 0 5mm; break-inside: avoid; }
+.key { border: 1pt solid var(--ink); padding: 4mm 6mm 2mm; margin: 5mm 0 6mm; break-inside: avoid; }
 .key::before { content: "העיקר"; display: block; font-family: "Frank Ruhl Libre"; font-weight: bold; font-size: 12pt;
                margin-bottom: 1.5mm; }
-.compute { border: 0.8pt dashed var(--rule); padding: 3mm 5mm 1.5mm; margin: 3mm 0 5mm; font-size: 12pt; line-height: 1.6;
-           break-inside: avoid; }
+.compute { border: 0.8pt dashed var(--rule); padding: 4mm 6mm 2mm; margin: 4mm 0 6mm; font-size: 12.3pt; line-height: 1.7; }
 .compute::before { content: "בחשבון ובמחשב"; display: block; font-family: "Frank Ruhl Libre"; font-weight: bold;
                    font-size: 12pt; margin-bottom: 1.5mm; }
-.practice { border-top: 1pt solid var(--ink); padding-top: 2.5mm; margin: 7mm 0 4mm; break-inside: avoid; }
+.practice { border-top: 1pt solid var(--ink); padding-top: 3mm; margin: 8mm 0 4mm; }
+.practice li { break-inside: avoid; }
+.practice > :first-child, .practice > :first-child > li:first-child { break-before: avoid; }
 .practice::before { content: "תרגול"; display: block; font-family: "Frank Ruhl Libre"; font-weight: bold;
                     font-size: 15pt; margin-bottom: 2mm; }
-.answers { font-size: 11.5pt; line-height: 1.6; border-top: 0.6pt solid var(--rule); padding-top: 2mm; margin: 5mm 0 3mm;
-           orphans: 4; widows: 3; }
-.answers > :first-child { break-before: avoid; }
-.answers, .open { break-inside: avoid; }
+.answers { font-size: 12pt; line-height: 1.55; border-top: 0.6pt solid var(--rule); padding-top: 2.5mm; margin: 6mm 0 3mm;
+           orphans: 3; widows: 2; }
+.key li, .compute li, .answers li, .open li { break-inside: avoid; }
+.answers li, .open li { margin-bottom: 1.4mm; }
+.compute li, .answers li, .practice li, .open li { text-align: right; }
+/* a box that goes on to the next page keeps its title with its first lines */
+.compute > :first-child, .answers > :first-child, .open > :first-child,
+.compute > :first-child > li:first-child, .answers > :first-child > li:first-child { break-before: avoid; }
+.key, .compute, .answers, .open { box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .answers::before { content: "תשובות"; display: block; font-family: "Frank Ruhl Libre"; font-weight: bold;
                    font-size: 13pt; margin-bottom: 1.5mm; }
-.open { font-size: 11.5pt; line-height: 1.6; color: var(--soft); border-right: 1pt solid var(--rule);
-        padding: 0 4mm 0 0; margin: 4mm 0 4mm; }
+.open { font-size: 12pt; line-height: 1.55; color: var(--soft); border-right: 1pt solid var(--rule);
+        padding: 0 5mm 0 0; margin: 6mm 0 4mm; }
 .open::before { content: "עדיין פתוח"; display: block; font-weight: bold; color: var(--ink); margin-bottom: 1mm; }
 
 /* tables; a grid of letters is set large and centred */
-table { border-collapse: collapse; margin: 3mm auto 5mm; font-size: 12pt; line-height: 1.45; break-inside: auto; }
+table { border-collapse: collapse; margin: 4mm auto 6mm; font-size: 12.3pt; line-height: 1.5; break-inside: auto; }
 th { border-bottom: 1pt solid var(--ink); padding: 1.4mm 3mm; font-weight: bold; text-align: right;
      font-family: "Frank Ruhl Libre"; }
 td { border-bottom: 0.5pt solid var(--mid); padding: 1.4mm 3mm; vertical-align: top; text-align: right; }
@@ -103,20 +109,26 @@ tr { break-inside: avoid; }
 .small table { font-size: 10.5pt; }
 .small td, .small th { padding: 0.8mm 1.8mm; }
 
-figure { margin: 4mm 0 6mm; text-align: center; break-inside: avoid; }
+figure { margin: 6mm 0 7mm; text-align: center; break-inside: avoid; }
 figure img { max-width: 100%; max-height: 150mm; }
-figcaption { font-size: 10.5pt; color: var(--soft); margin-top: 2mm; text-align: center; }
+figcaption { font-size: 11pt; line-height: 1.5; color: var(--soft); margin: 2.5mm auto 0; max-width: 140mm; text-align: center; }
 
-.eq { direction: ltr; unicode-bidi: isolate; white-space: nowrap; font-family: "Frank Ruhl Libre"; }
+.eq { direction: ltr; unicode-bidi: isolate; white-space: nowrap; display: inline-block; text-align: left; font-family: "Frank Ruhl Libre"; }
+.eqw { white-space: nowrap; }
 code { font-family: "Frank Ruhl Libre"; }
 hr { border: 0; border-top: 0.6pt solid var(--rule); margin: 5mm 0; }
-.keep, .grid, .small { break-inside: avoid; }
-.keep > p:first-child { margin-bottom: 2mm; }
+.grid { break-inside: avoid; }
+/* a line that leads into a table, a quotation or a figure stays with what it leads into (a long table may
+   still go on to the next page; a frame or a figure is whole anyway) */
+.keep > p:first-child { margin-bottom: 2mm; break-after: avoid; }
+h2 + .keep.whole, h3 + .keep.whole { break-inside: avoid; }
+/* a heading keeps what opens its section: a quotation with the lines after it, a passage's first lines */
+h2 + .src, h3 + .src, .nusach > p.short:first-child { break-after: avoid; }
 /* the work's own text, set whole (@chayei): larger, ruled on the right, its paragraph numbers in the margin;
    it may run on from page to page, as a book does; the explanation follows it in the body type */
-.nusach { font-family: "Frank Ruhl Libre", serif; font-size: 13.6pt; line-height: 1.85; border-right: 1.4pt solid var(--ink);
-          padding: 0.5mm 6mm 0.5mm 0; margin: 4mm 0 4.5mm; text-align: justify; }
-.nusach p { margin: 0 0 2.4mm; orphans: 3; widows: 3; }
+.nusach { font-family: "Frank Ruhl Libre", serif; font-size: 14pt; line-height: 1.9; border-right: 1.4pt solid var(--ink);
+          padding: 0.5mm 6mm 0.5mm 0; margin: 5mm 0 6mm; text-align: justify; }
+.nusach p { margin: 0 0 3mm; orphans: 3; widows: 3; }
 .nusach p:last-child { margin-bottom: 0; }
 .nusach .pn { font-family: "David Libre", serif; font-size: 9pt; color: var(--soft); margin-left: 2mm;
               vertical-align: 0.35em; }
@@ -141,4 +153,6 @@ hr { border: 0; border-top: 0.6pt solid var(--rule); margin: 5mm 0; }
 .circles12 table { font-family: "Frank Ruhl Libre"; font-size: 10.6pt; margin: 0 auto; }
 .circles12 td, .circles12 th { text-align: center; padding: 0.6mm 1.1mm; border: 0.5pt solid var(--rule); }
 .circles12 th { background: var(--pale); font-family: "David Libre"; font-size: 8.5pt; color: var(--soft); }
-table { break-inside: avoid; }
+/* a long table may go on to the next page, a row at a time; a grid of letters stays whole */
+table { break-inside: auto; }
+thead { display: table-header-group; }

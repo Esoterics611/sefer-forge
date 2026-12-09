@@ -50,6 +50,12 @@ else is context and more dimensions beyond the core, which is Abulafia."
    אור השכל part ח', the recitation of the Name, read whole in both copies, computed and checked
    (`notes/or-hasechel.md`, `method-checks.py` `or_hasechel_hazkara`, `sources/figures.yaml`
    `or-hasechel-hazkara`; understanding §4b). Next: אוצר עדן גנוז, גנוז ח' (`otzar-eden-haganuz` 30).
+   Done (2026-12-09): part 4 of the Hebrew book, אור השכל: הזכרת השם (`he/o01`–`o03`, chapters
+   28–30), with the vowel tables taken from סולם העליה 10.11–10.13, where they are printed pointed
+   (`method-checks.py` `sulam_vowel_tables`; two slips at 10.13 registered, to be seen on the page
+   image); the whole book's layout reviewed (reckonings kept left to right on one line, box lists
+   ragged, headings kept with what follows, the PDF's bookmarks). Rebuilt (297 pages), student
+   read (`notes/student-read-he-part4.md`), proofed.
 2. **The outline of the course**, as lessons in Abulafia's own order: each technique in his words,
    explained, drawn, modelled in code, practised (an exercise and its check), and its applications
    in mathematics, computer science and other fields. סולם העליה as the introduction; the other

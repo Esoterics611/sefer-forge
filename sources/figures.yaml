@@ -47,7 +47,8 @@ figures:
     text: >-
       The typed copy (or-hasechel, from grimoar) prints the four tables as letters without a single
       point (אי אי אי אי אי - יא יא יא יא יא, 9.6), so their vowels are lost; Gross leaves p. צב
-      blank where they stood (seen 2026-12-09). Gross prints the wheel on p. קו with every cell
+      blank where they stood (seen 2026-12-09). סולם העליה prints the same four tables pointed
+      (10.12-10.13, figure sulam-vowel-tables). Gross prints the wheel on p. קו with every cell
       empty (seen 2026-12-09); a spoke of it crosses the line under it, which the OCR read as '8' for
       'אבל הו"ה עומדים' (the words are there on the page, as in the typed copy, 9.61).
     computed: "method-checks.py or_hasechel_hazkara: the rows n, n², n³ and their sums; the counts 120, 600, 25, 8; the ten names as 5 × 2; the reckonings of 9.39"
@@ -181,6 +182,29 @@ figures:
       but for two (a house printed twice) all are one kind: ב set where ג belongs, the two letters
       plainly distinct on the page. Whether they come from this edition or from what it was set
       from is not known.
+    status: checked
+
+  sulam-vowel-tables:
+    work: sulam-haaliyah
+    at: "10.11-10.13"
+    page: "צב-צג (PDF pages 167-168 of Abraham-Abulafia-Sharei-Tzedek.pdf)"
+    kind: rows
+    shows: >-
+      פרק ט': two letters in the five vowels, face and back, five rows of five straight pairs and
+      five reversed: אד and ני (10.11), then the four tables of the Name, א with י, ה, ו, ה
+      (10.12-10.13). Row r is the first letter in the r-th vowel (holam, kamatz, tzere, hirik,
+      kubutz); the second runs the five from the same vowel on, around. These are the tables אור
+      השכל ח' 9.5-9.28 gives without points (the typed copy) or not at all (Gross p. צב).
+    text: ⟦טבלה⟧ (10.11), ⟦שורות⟧ (10.12-10.13)
+    computed: "row r, place c: vowel r, then vowel (r + c) mod 5"
+    checked: method-checks.py sulam_vowel_tables
+    print_errors:
+      - {at: "10.13", where: "page צג, א with ו, row 1, face 4 (י set for ו)", printed: אֹיִ, rule: אֹוִ, seen: to see}
+      - {at: "10.13", where: "page צג, א with ו, row 1, face 5 (י set for ו)", printed: אֹיֻ, rule: אֹוֻ, seen: to see}
+    note: >-
+      Read from the edition's own type (pdf-font-decode.py), so the letters are the print's. The
+      two cells of 10.13 were first noted in the course's chapter 9 (2026-12-08); the page image was
+      not reachable from the cloud session of 2026-12-09.
     status: checked
 
   # --- to transcribe ------------------------------------------------------------------------
