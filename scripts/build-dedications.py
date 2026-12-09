@@ -15,6 +15,10 @@ home pages (site/index.html, site/he/index.html, between the give-band
 markers), so a reader who comes from a booklet sees them first. Publish with
 scripts/deploy-site.sh. The money never
 passes through Chayolei, which takes none.
+
+`show_prices: false` in the data keeps every amount off the site (the
+suggested amounts, each item's price, the amount a PayPal.me link carries):
+the prices stay in the data, the pages ask for any amount (Ronnie, 2026-12-09).
 """
 from __future__ import annotations
 
@@ -151,12 +155,18 @@ def mailto(addr: str, subject: str) -> str:
     return f"mailto:{addr}?subject={quote(subject)}"
 
 
+def prices_shown(data: dict) -> bool:
+    """Whether the site prints amounts at all (`show_prices`, default true)."""
+    return data.get("show_prices", True) is not False
+
+
 def page(data: dict, lang: str) -> str:
     t = T[lang]
     contact, cur = data["contact"], data.get("currency", "USD")
     pay = data.get("pay") or {}
     paybox, paypal = (pay.get("paybox") or "").strip(), (pay.get("paypal") or "").strip()
     pay_on = bool(paybox or paypal)
+    prices = prices_shown(data)
     canon = "https://esoterics611.github.io/" + ("he/" if lang == "he" else "") + "dedicate.html"
     out: list[str] = []
     w = out.append
@@ -194,9 +204,10 @@ def page(data: dict, lang: str) -> str:
     w(f'    <a class="lang-toggle" href="{lh}" lang="{ll}" hreflang="{ll}">{lt}</a>\n')
     w(f'    <a class="nav-give" href="dedicate.html" aria-current="page">{e(t["give"])}</a>\n  </nav>\n</header>\n\n<main>\n')
     w(f'  <h1 class="tagline">{e(t["h1"])}</h1>\n  <p class="lead">{e(t["lead"])}</p>\n')
-    sugg = suggestions(data, lang)
-    if pay_on or sugg:
-        line = (data.get("suggest_line") or {}).get(lang)
+    sugg = suggestions(data, lang) if prices else []
+    any_band = pay_on or bool(data.get("suggest"))
+    if any_band:
+        line = (data.get("suggest_line") or {}).get(lang) if prices else None
         w(f'  <div class="cta-band ded-any" id="any">\n    <h3>{e(t["any_h"])}</h3>\n')
         if line:
             w(f'    <p class="sugg-lead">{e(line)}</p>\n')
@@ -222,7 +233,7 @@ def page(data: dict, lang: str) -> str:
     w(f'  <h2 class="ded-h">{e(t["ded_h"])}</h2>\n')
     steps = t["steps_pay"] if pay_on else t["steps"]
     w('  <ol class="ded-steps">\n' + "".join(f"    <li>{e(s)}</li>\n" for s in steps) + "  </ol>\n")
-    if not pay_on and not sugg:
+    if not any_band:
         w(f'  <p class="small ded-how">{e(t["pay_mail"])}</p>\n')
     w('  <nav class="ded-jump" aria-label="' + e(t["ded_h"]) + '">\n')
     for d in data["discourses"]:
@@ -246,14 +257,16 @@ def page(data: dict, lang: str) -> str:
                 w(f'        <p class="ded-taken"><b>{e(t["taken"])}:</b> <span dir="auto">{e(it["dedicated"])}</span></p>\n')
             else:
                 p = it.get("price")
-                w(f'        <p class="ded-price">{price(p, cur, lang) if p is not None else e(t["arrange"])}</p>\n')
+                if prices:
+                    w(f'        <p class="ded-price">{price(p, cur, lang) if p is not None else e(t["arrange"])}</p>\n')
+                link = paypal_link(paypal, p if prices else None, cur, lang)
                 subj = t["subject"].format(d=dl["title"], i=il["title"])
                 if pay_on and p is not None:
                     w('        <div class="ded-buy">\n')
                     if paybox:
                         w(f'          <a class="btn primary" href="{e(paybox)}">{e(t["paybox"])}</a>\n')
                     if paypal:
-                        w(f'          <a class="btn primary" href="{e(paypal_link(paypal, p, cur, lang))}">{e(t["paypal"])}</a>\n')
+                        w(f'          <a class="btn primary" href="{e(link)}">{e(t["paypal"])}</a>\n')
                     w("        </div>\n")
                     w(f'        <a class="ded-wording" href="{e(mailto(contact, subj))}">{e(t["wording"])}</a>\n')
                 else:
@@ -278,7 +291,7 @@ def band(data: dict, lang: str) -> str:
     paybox, paypal = (pay.get("paybox") or "").strip(), (pay.get("paypal") or "").strip()
     out = [f'  <section class="give-band" id="support" aria-label="{e(t["band_h"])}">\n',
            f'    <p class="gb-text"><b>{e(t["band_h"])}</b> {e(t["band_p"])}'
-           + (f'<span class="gb-sugg">{e(data["suggest_line"][lang])}</span>' if (data.get("suggest_line") or {}).get(lang) else "")
+           + (f'<span class="gb-sugg">{e(data["suggest_line"][lang])}</span>' if prices_shown(data) and (data.get("suggest_line") or {}).get(lang) else "")
            + '</p>\n',
            '    <div class="gb-btns">\n']
     if paybox:

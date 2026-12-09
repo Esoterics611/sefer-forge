@@ -29,6 +29,11 @@
 contact: esoterics611@gmail.com
 currency: USD
 
+# false: no amount prints anywhere on the site (the suggested amounts below, each item's price,
+# the amount a PayPal.me link would carry); the pages ask for any amount. The prices stay here
+# for correspondence. Ronnie, 2026-12-09: "remove the pricing from the website".
+show_prices: false
+
 pay:
   paybox: ''
   paypal: ''
