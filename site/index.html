@@ -37,13 +37,30 @@
 </header>
 
 <main>
-  <p class="eyebrow page-eyebrow">Sefer Forge</p>
-  <h1>The esoteric texts of the Torah, studied with an AI agent</h1>
-  <p class="lead">Sefer Forge is an open repository in which an AI agent researches, illustrates
-  and explains the esoteric texts of the Torah: the Kabbalah of the Arizal, Chassidus,
-  Sefer Yetzirah and the works of R. Abraham Abulafia. It rests on one rule: the AI may search,
-  compute, draw and explain, but every word of a source it shows comes from the source itself,
-  at its address, and is checked. Nothing is quoted from memory.</p>
+  <section class="hero3" aria-label="Sefer Forge">
+    <div class="hero3-text">
+      <p class="eyebrow page-eyebrow">Sefer Forge</p>
+      <h1>The esoteric texts of the Torah, studied with an AI agent</h1>
+      <p class="lead">Sefer Forge is an open repository in which an AI agent researches, illustrates and explains
+      the esoteric texts of the Torah: the Kabbalah of the Arizal, Chassidus, Sefer Yetzirah and the works of
+      R. Abraham Abulafia. Every word of a source it shows comes from the source itself, at its address, and is
+      checked. Nothing is quoted from memory.</p>
+      <div class="actions">
+        <a class="btn primary" href="#principles">How it is made</a>
+        <a class="btn" href="#examples">The examples</a>
+      </div>
+    </div>
+    <figure class="wheel-wrap hero3-fig">
+      <svg id="wheel" class="wheel" viewBox="0 0 500 500" data-label="gates" role="img"
+           aria-label="The 22 letters on a wheel. The wheel turns through 22 axes; at each, the letters facing each other pair. In all, 231 pairs, the 231 gates."></svg>
+      <p class="verse he-text" lang="he">עשרים ושתים אותיות יסוד קבועות בגלגל ברל"א שערים</p>
+      <p class="verse-en">“Twenty-two foundation letters, fixed in a wheel, in 231 gates.” Sefer Yetzirah 2:4</p>
+      <figcaption class="wheel-cap">The wheel turns, and at each turn the letters facing each other pair up:
+      “alef with all of them and all of them with alef” (2:5). In 22 turns every letter meets every other once,
+      22 × 21 ÷ 2 = 231. Drawn here by code from that rule. <button id="wheel-again" type="button">Turn it again</button></figcaption>
+    </figure>
+  </section>
+
   <ol class="core" aria-label="The idea of the work">
     <li><b>One text read through the others</b><span>An esoteric text is interpreted with what the other texts say: the
     passages it cites, the works that use the same words, the meanings the lexicon already holds. All of it is done at
@@ -109,7 +126,7 @@
   </section>
 
   <!-- ───────────────────────── Research ───────────────────────── -->
-  <section id="research" class="block">
+  <section id="research" class="block band">
     <p class="eyebrow">Research</p>
     <h2>A library the agent can search, and a reading that can be checked</h2>
     <p class="prose">The library holds the works these texts cite, as their editions print
@@ -222,7 +239,7 @@
             <li>The square of the 462 gates <span>sulam-haaliyah 5.9</span></li>
             <li>The 72-letter Name: three verses, 216 letters <span>chayei-haolam-haba 1.34</span></li>
             <li>The 231 gates in rows, every letter with every letter <span>sefer-hatzeruf-pdf 1.57</span></li>
-            <li>The six seals of <span lang="he" dir="rtl">יה״ו</span>, straight and inverted <span>chayei-haolam-haba 1.198</span></li>
+            <li>The six seals of <bdi lang="he">יה״ו</bdi>, straight and inverted <span>chayei-haolam-haba 1.198</span></li>
           </ul>
         </div>
         <p class="small">Every check agrees. What is not yet settled is listed under it as
@@ -245,7 +262,7 @@
   </section>
 
   <!-- ───────────────────────── Explain ───────────────────────── -->
-  <section id="explain" class="block">
+  <section id="explain" class="block band">
     <p class="eyebrow">Explain</p>
     <h2>Explanation that stands on the text</h2>
     <p class="prose">An explanation is built around the text, not beside it. The text is set
@@ -407,7 +424,7 @@
   </section>
 
   <!-- ───────────────────────── The trail ───────────────────────── -->
-  <section id="trail" class="block">
+  <section id="trail" class="block band">
     <p class="eyebrow">Traceable</p>
     <h2>Every sentence back to its source</h2>
     <p class="small">Every step leaves a file in the repository. Here is the trail of one
@@ -432,7 +449,7 @@
   <section id="examples" class="block examples-head">
     <p class="eyebrow">Examples</p>
     <h2>Small examples of the work</h2>
-    <p class="prose">Four pieces of the work, as the method above produces them: a line of a text opened from the lexicon, one subject followed through each step, a figure computed from its rule, and what prints.</p>
+    <p class="prose">Three pieces of the work, as the method above produces them: a line of a text opened from the lexicon, one subject followed through each step, and what prints.</p>
   </section>
 
   <!-- ───────── A question, and a text that answers it: the reader opens a line of Etz Chaim ───────── -->
@@ -621,25 +638,9 @@
     <p><a class="btn" href="tzeruf.html">The wisdom of the Name: every method, computed and drawn</a></p>
   </section>
 
-  <section class="hero2 wheel-ex" id="gates" aria-labelledby="h-gates">
-    <div>
-      <p class="kicker">Example 3 · the 231 gates</p>
-      <h2 id="h-gates">The wheel of Sefer Yetzirah, drawn from its rule</h2>
-      <p class="verse he-text" lang="he">עשרים ושתים אותיות יסוד קבועות בגלגל ברל"א שערים</p>
-      <p class="verse-en">“Twenty-two foundation letters, fixed in a wheel, in 231 gates.” Sefer Yetzirah 2:4</p>
-      <p class="wheel-cap">The wheel turns, and at each turn the letters facing each other pair up:
-      “alef with all of them and all of them with alef” (2:5). In 22 turns every letter meets every other once,
-      22 × 21 ÷ 2 = 231. Drawn here by code from that rule. <button id="wheel-again" type="button">Turn it again</button></p>
-    </div>
-    <figure class="wheel-wrap" style="margin:0">
-      <svg id="wheel" class="wheel" viewBox="0 0 500 500" data-label="gates" role="img"
-           aria-label="The 22 letters on a wheel. The wheel turns through 22 axes; at each, the letters facing each other pair. In all, 231 pairs, the 231 gates."></svg>
-    </figure>
-  </section>
-
   <!-- ───────── And then it prints ───────── -->
   <section id="prints" aria-labelledby="h-prints">
-    <p class="kicker">Example 4 · in print</p>
+    <p class="kicker">Example 3 · in print</p>
     <h2 id="h-prints" style="font-size:32px;margin:0 0 8px">Booklets and a textbook, from the same files</h2>
     <p class="prose">Booklets folded and stapled for a class, a textbook, handouts, translations and narrated
     lessons, built by scripts and held to a print standard. Tap a cover to turn its pages.</p>
