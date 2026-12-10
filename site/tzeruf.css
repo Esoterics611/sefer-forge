@@ -1,0 +1,83 @@
+/* The wisdom of the Name (tzeruf.html, he/tzeruf.html), over style.css and story.css.
+   Every picture is the course's own app or textbook (scripts/tzeruf-page-assets.js); each sits
+   beside the words of the text it draws, with their address. */
+
+.tz-hero { display: grid; grid-template-columns: 1fr 1.05fr; gap: 40px; align-items: center; margin: 8px 0 40px; }
+.tz-hero h1 { font-size: 46px; line-height: 1.1; margin: 0 0 18px; letter-spacing: -.01em; }
+[dir="rtl"] .tz-hero h1 { font-family: "Frank Ruhl Libre", serif; letter-spacing: 0; }
+.tz-hero .purpose { font-size: 19px; line-height: 1.6; margin: 0 0 14px; }
+.tz-hero .verse { font-size: 26px; color: var(--gold); margin: 22px 0 2px; }
+.tz-hero .verse-en { font-size: 14px; color: var(--muted); margin: 0 0 20px; }
+.tz-hero figure { margin: 0; }
+.tz-hero figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
+
+.shot { padding: 10px; overflow: hidden; }
+.shot img, .shot video { display: block; width: 100%; height: auto; border-radius: 8px; }
+
+/* three books */
+.books { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; counter-reset: book; }
+.book { padding: 22px 22px 18px; position: relative; }
+.book .step { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #8b7550; font-weight: 700; margin: 0 0 4px; }
+[dir="rtl"] .book .step { letter-spacing: 0; font-size: 14px; }
+.book h3 { margin: 0 0 12px; font-size: 21px; }
+.book .he-text { font-size: 21px; line-height: 1.55; margin: 0 0 6px; color: #1b1b1b; }
+.book .en { font-size: 14.5px; color: #5b513f; margin: 0 0 8px; }
+.book p.what { font-size: 15px; color: #3a3428; margin: 12px 0 0; border-top: 1px solid #e6dfcf; padding-top: 10px; }
+
+/* the root verse and the houses */
+.root { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: start; margin-top: 18px; }
+.root .verse-big { font-size: 30px; line-height: 1.5; margin: 0 0 4px; }
+.root .verse-big b { color: #b4483b; }
+.root .card { padding: 22px; }
+.root .card .he-text { color: #1b1b1b; }
+.root .card .en { font-size: 14.5px; color: #5b513f; margin: 4px 0 10px; }
+.houses-t { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 15px; color: #1b1b1b; }
+.houses-t td { padding: 5px 6px; border-bottom: 1px solid #e6dfcf; vertical-align: middle; }
+.houses-t td.n { width: 3.2em; color: #5b513f; white-space: nowrap; }
+.houses-t td.v { width: 4.2em; text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; }
+.houses-t .bar { height: 12px; background: #b4483b; border-radius: 3px; min-width: 2px; }
+.houses-t .he-text { font-size: 16px; color: #5b513f; }
+
+/* the stations */
+.stations { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-top: 24px; }
+.station-card { display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+.station-card .img { background: #fffdf8; border-bottom: 1px solid #e6dfcf; height: 330px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.station-card .img img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; }
+.station-card .img.top { align-items: flex-start; }
+.station-card .body { padding: 16px 20px 18px; }
+.station-card h3 { margin: 0 0 8px; font-size: 19px; color: #1b1b1b; }
+.station-card .he-text { font-size: 19px; line-height: 1.5; margin: 0; color: #1b1b1b; }
+.station-card .en { font-size: 14px; color: #5b513f; margin: 2px 0 8px; }
+.station-card .did { font-size: 15px; color: #3a3428; margin: 8px 0 0; }
+.station-card .did b { color: #1b1b1b; }
+
+/* the recitation on the body */
+.recite { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: start; margin-top: 20px; }
+.recite figure { margin: 0; }
+.recite figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
+
+/* structures */
+.structs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 22px; }
+.struct { padding: 20px 22px; }
+.struct h3 { margin: 0 0 6px; font-size: 18px; color: #1b1b1b; }
+.struct .formula { font: 600 20px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #b4483b; margin: 6px 0 8px; direction: ltr; unicode-bidi: isolate; }
+.struct p { font-size: 15.5px; color: #3a3428; margin: 6px 0 0; }
+.struct .he-text { font-size: 18px; color: #1b1b1b; margin: 8px 0 0; }
+
+/* the textbook pages */
+.pages { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-top: 20px; }
+.pages a { display: block; text-decoration: none; color: var(--muted); font-size: 13px; line-height: 1.35; }
+.pages img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--border); box-shadow: var(--shadow); margin-bottom: 6px; background: #fff; }
+
+.closing-line { text-align: center; padding: 40px 24px; margin-top: 64px; }
+.closing-line .he-text { text-align: center; font-size: 30px; line-height: 1.5; color: #1b1b1b; margin: 0; }
+.closing-line .en { color: #5b513f; font-size: 15px; margin: 6px 0 0; }
+
+@media (max-width: 900px) {
+  .tz-hero, .root, .recite { grid-template-columns: 1fr; }
+  .books { grid-template-columns: 1fr; }
+  .stations, .structs { grid-template-columns: 1fr; }
+  .pages { grid-template-columns: repeat(3, 1fr); }
+  .tz-hero h1 { font-size: 36px; }
+  .station-card .img { height: auto; max-height: 360px; }
+}
