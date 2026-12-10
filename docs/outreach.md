@@ -7,7 +7,7 @@ The counts match the site's "Made so far" line.
 
 **Links**
 
-- Home page, where the booklet can be paged through: https://esoterics611.github.io/he/ (English: https://esoterics611.github.io/)
+- Home page, where the booklet can be paged through: https://esoterics611.github.io/he/give.html (English: https://esoterics611.github.io/give.html); the site itself, from its home page: https://esoterics611.github.io/he/
 - Support page: https://esoterics611.github.io/he/dedicate.html (English: https://esoterics611.github.io/dedicate.html)
 
 Until the PayBox and PayPal links are in (`docs/payments.md`), giving means writing to us: the support
@@ -47,7 +47,7 @@ A message to one person brings in more than a broadcast. Start with a line of yo
 (שומר מצוה, מדברי ההקדשה)
 
 אפשר לדפדף בה כאן:
-https://esoterics611.github.io/he/
+https://esoterics611.github.io/he/give.html
 
 אני רוצה להדפיס אותה ולחלק ללומדים ולבתי כנסת. כל ₪10 מדפיסים חוברת אחת: 10 חוברות ₪100, ח"י חוברות לבית כנסת ₪180. או כל סכום שתרצה.
 https://esoterics611.github.io/he/dedicate.html
@@ -79,7 +79,7 @@ https://esoterics611.github.io/dedicate.html
 (שומר מצוה, השער השלישי)
 
 חוברת חדשה על ברכת כהנים בכתבי ר' אברהם אבולעפיה. לדפדף:
-https://esoterics611.github.io/he/
+https://esoterics611.github.io/he/give.html
 
 כל ₪10 מדפיסים חוברת לחלוקה, או כל סכום שתרצו:
 https://esoterics611.github.io/he/dedicate.html
@@ -110,7 +110,7 @@ In Israel the kohanim bless every day, so a shul with kohanim is a natural place
 (שומר מצוה, השער השלישי)
 
 לדפדף בחוברת:
-https://esoterics611.github.io/he/
+https://esoterics611.github.io/he/give.html
 
 ח"י חוברות לכהנים ולמתפללים של בית הכנסת: ₪180. או כל מספר שתרצו, ₪10 לחוברת.
 https://esoterics611.github.io/he/dedicate.html
@@ -142,7 +142,7 @@ https://esoterics611.github.io/he/dedicate.html
 שומר מצוה, השער הראשון
 
 ארבעה עשר פרקים, 52 עמודים. כל פרק נפתח בעיקרי הדברים בלשון פשוטה, וכל מילה בטקסט נקראה מול הדף המודפס של המהדורה. לדפדף בחוברת:
-https://esoterics611.github.io/he/
+https://esoterics611.github.io/he/give.html
 
 מה כבר נעשה: 8 מתוך 13 פרקי ביאור תפילת השחר על פי האר"י, ובהם 110 קטעי מקור · 211 סיפורי שבחי הבעש"ט בעברית, באנגלית ובצרפתית · 24 פרקים בהקראה, באנגלית ובצרפתית · 7 שיעורים מוקלטים על שער היחוד.
 

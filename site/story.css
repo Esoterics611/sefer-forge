@@ -1,0 +1,248 @@
+/* The story pages (index.html, questions.html and their Hebrew twins), over style.css.
+   Every picture here is from the texts or from the work's own files (the site plan,
+   "nothing for show"); motion only where the text describes motion, and none when the
+   reader asks for reduced motion. */
+
+.story header, .story main, .story footer { max-width: 1100px; }
+.story main > section { margin: 0 0 96px; scroll-margin-top: 16px; }
+.he-text { font-family: "Frank Ruhl Libre", "David Libre", serif; direction: rtl; text-align: right; unicode-bidi: isolate; }
+.kicker {
+  font-size: 13px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--gold); font-weight: 700; margin: 0 0 8px;
+}
+[dir="rtl"] .kicker { letter-spacing: 0; font-size: 15px; }
+.paper {
+  background: #fffdf8; color: #1b1b1b; border: 1px solid #e6dfcf;
+  border-radius: 14px; box-shadow: var(--shadow);
+}
+.addr {
+  display: inline-block; font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color: var(--muted); background: var(--accent-soft); border-radius: 6px; padding: 2px 8px;
+  direction: ltr; unicode-bidi: isolate; white-space: nowrap;
+}
+.paper .addr { background: #efe9dc; color: #5b513f; }
+.ours {
+  border-left: 3px solid var(--accent); padding: 2px 0 2px 14px; color: var(--muted); font-size: 16px;
+}
+[dir="rtl"] .ours { border-left: 0; border-right: 3px solid var(--accent); padding: 2px 14px 2px 0; }
+.ours b { color: var(--text); }
+.next { margin-top: 28px; }
+
+/* ── Hero: the wheel of the 231 gates ── */
+.hero2 {
+  display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center;
+  margin: 8px 0 96px;
+}
+.hero2 .verse { text-align: left; font-size: 22px; color: var(--gold); margin: 0 0 4px; }
+[dir="rtl"] .hero2 .verse { text-align: right; }
+.hero2 .verse-en { font-size: 14px; color: var(--muted); margin: 0 0 22px; }
+.hero2 h1 { font-size: 50px; line-height: 1.08; margin: 0 0 18px; letter-spacing: -.01em; }
+[dir="rtl"] .hero2 h1 { font-family: "Frank Ruhl Libre", serif; letter-spacing: 0; }
+.hero2 .purpose { font-size: 21px; line-height: 1.5; margin: 0 0 14px; }
+.hero2 .how { font-size: 17px; color: var(--muted); margin: 0 0 22px; max-width: 560px; }
+.wheel-wrap { position: relative; }
+.wheel-wrap svg { width: 100%; height: auto; display: block; }
+.wheel .rim { fill: none; stroke: var(--border); stroke-width: 1; }
+.wheel .lt { font: 22px "Frank Ruhl Libre", serif; fill: var(--text); text-anchor: middle; dominant-baseline: central; }
+.wheel .lt.on { fill: var(--accent); font-weight: 700; }
+.wheel line { stroke: var(--muted); stroke-opacity: .32; stroke-width: .8; }
+.wheel line.now { stroke: var(--accent); stroke-opacity: 1; stroke-width: 1.6; }
+.wheel .axis { stroke: var(--gold); stroke-dasharray: 4 4; stroke-opacity: .9; stroke-width: 1; }
+.wheel .count { font: 700 46px system-ui, sans-serif; fill: var(--text); text-anchor: middle; dominant-baseline: central; }
+.wheel .count-l { font: 13px system-ui, sans-serif; fill: var(--muted); text-anchor: middle; }
+.wheel-cap { font-size: 14px; color: var(--muted); margin: 6px 0 0; }
+.wheel-cap button { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
+
+/* ── A question, and a text that answers it ── */
+.question h2 { font-size: 38px; line-height: 1.15; margin: 0 0 10px; max-width: 900px; }
+[dir="rtl"] .question h2 { font-family: "Frank Ruhl Libre", serif; }
+.question .sub { font-size: 18px; color: var(--muted); max-width: 760px; margin: 0 0 26px; }
+.opener { display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px; align-items: start; }
+.passage { padding: 26px 30px 22px; }
+.passage .he-text { font-size: 25px; line-height: 1.95; margin: 0 0 12px; }
+.passage .src { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; color: #6b604c; }
+.passage .hint { font-size: 14px; color: #6b604c; margin: 0 0 10px; }
+button.t {
+  font: inherit; color: inherit; background: #f6ecd2; border: 0; border-bottom: 2px solid #c9a65b;
+  padding: 0 3px; margin: 0; border-radius: 4px 4px 0 0; cursor: pointer;
+}
+button.t:hover, button.t:focus-visible { background: #f0dfb3; outline: none; }
+button.t[aria-pressed="true"] { background: #1f6fe0; color: #fff; border-bottom-color: #1f6fe0; }
+button.t.abbr { background: #eef2f8; border-bottom: 2px dotted #7d8aa3; }
+.passage details { margin-top: 8px; font-size: 16px; color: #3d3729; }
+.passage details summary { cursor: pointer; color: #6b604c; font-size: 14px; }
+.panel {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 20px 22px; position: sticky; top: 16px; min-height: 220px;
+}
+.panel .pk { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin: 0; }
+[dir="rtl"] .panel .pk { letter-spacing: 0; font-size: 14px; }
+.panel h3 { margin: 4px 0 8px; font-size: 26px; }
+.panel h3.he-text { text-align: inherit; }
+.panel p { margin: 0 0 10px; font-size: 16px; }
+.panel blockquote { margin: 8px 0 12px; padding: 8px 12px; background: var(--paper); border-radius: 8px; font-size: 19px; }
+.panel .from { font-size: 13px; color: var(--muted); }
+.answer { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 26px; }
+.answer > div { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+.answer h3 { margin: 0 0 6px; font-size: 16px; }
+.answer p { margin: 0 0 8px; font-size: 16px; }
+.answer blockquote { margin: 6px 0 8px; font-size: 19px; line-height: 1.7; }
+.answer .label { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: var(--gold); font-weight: 700; }
+[dir="rtl"] .answer .label { letter-spacing: 0; font-size: 14px; }
+
+/* ── One text, opened step by step ── */
+.opened h2 { font-size: 34px; line-height: 1.2; margin: 0 0 10px; }
+.opened .sub { font-size: 18px; color: var(--muted); max-width: 780px; margin: 0 0 30px; }
+.stepper { list-style: none; margin: 0; padding: 0; position: relative; }
+.stepper::before { content: ""; position: absolute; left: 21px; top: 8px; bottom: 8px; width: 2px; background: var(--border); }
+[dir="rtl"] .stepper::before { left: auto; right: 21px; }
+.stepper > li { position: relative; padding: 0 0 56px 70px; counter-increment: st; }
+[dir="rtl"] .stepper > li { padding: 0 70px 56px 0; }
+.stepper > li::before {
+  content: counter(st); position: absolute; left: 0; top: 0; width: 44px; height: 44px; border-radius: 50%;
+  background: var(--accent); color: #fff; font-weight: 700; font-size: 19px; display: grid; place-items: center;
+}
+[dir="rtl"] .stepper > li::before { left: auto; right: 0; }
+.stepper { counter-reset: st; }
+.stepper h3 { margin: 6px 0 6px; font-size: 22px; }
+.stepper .row { display: grid; grid-template-columns: 1fr 1.1fr; gap: 26px; align-items: start; }
+.stepper .row > div > p { margin: 0 0 10px; }
+.stepper figure { margin: 0; }
+.stepper figure img, .stepper figure video { width: 100%; height: auto; display: block; border-radius: 10px; }
+.stepper figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
+.textbox { padding: 18px 22px; }
+.textbox .he-text { font-size: 23px; line-height: 1.8; margin: 0 0 8px; }
+.decode { padding: 18px 22px; display: grid; gap: 6px; }
+.decode .garble { font: 24px ui-monospace, Menlo, Consolas, monospace; color: #b4483b; letter-spacing: .04em; direction: ltr; }
+.decode .arrow { font-size: 14px; color: #6b604c; }
+.decode .clean { font: 700 32px "Frank Ruhl Libre", serif; direction: rtl; text-align: right; color: #1b1b1b; }
+.decode .file { font: 12px ui-monospace, Menlo, Consolas, monospace; color: #6b604c; }
+.check {
+  display: flex; gap: 10px; align-items: baseline; margin-top: 10px; padding: 10px 14px;
+  background: #e5f4e4; color: #1d4d2c; border-radius: 10px; font-size: 15px;
+}
+@media (prefers-color-scheme: dark) { .check { background: #183323; color: #bfe8c9; } }
+.check b { font-size: 18px; }
+.figpaper { padding: 14px; }
+.figpaper img { border-radius: 0; }
+.quotes { list-style: none; padding: 0; margin: 10px 0 0; }
+.quotes li { margin: 0 0 10px; padding: 8px 12px; background: var(--paper); border-radius: 8px; }
+.quotes .he-text { font-size: 19px; display: block; }
+.quotes .en { font-size: 14px; color: var(--muted); display: block; }
+
+/* ── Knowledge that grows ── */
+.counters { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 22px 0; }
+.counters a {
+  display: block; text-decoration: none; color: var(--text); background: var(--surface);
+  border: 1px solid var(--border); border-radius: 14px; padding: 18px 18px 16px;
+}
+.counters a:hover { border-color: var(--accent); }
+.counters b { display: block; font-size: 40px; line-height: 1; margin-bottom: 8px; color: var(--accent); }
+.counters span { font-size: 14px; color: var(--muted); display: block; }
+.counters i { font-style: normal; font-size: 13px; color: var(--accent); display: block; margin-top: 8px; }
+.chain { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 10px; align-items: center; margin-top: 10px; }
+.chain > div { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; font-size: 15px; }
+.chain > div b { display: block; margin-bottom: 2px; }
+.chain .arr { color: var(--gold); font-size: 24px; }
+
+/* ── What we do ── */
+.program h2 { font-size: 34px; line-height: 1.2; margin: 0 0 22px; }
+[dir="rtl"] .program h2 { font-family: "Frank Ruhl Libre", serif; }
+.lines { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.lines > div { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 18px 14px; display: flex; flex-direction: column; }
+.lines .ln { width: 30px; height: 30px; border-radius: 50%; background: var(--gold); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 14px; }
+.lines h3 { margin: 10px 0 6px; font-size: 18px; }
+.lines p { margin: 0 0 10px; font-size: 15px; }
+.lines .out { margin-top: auto; font-size: 13.5px; color: var(--gold); font-weight: 600; }
+@media (max-width: 900px) { .lines { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .lines { grid-template-columns: 1fr; } }
+
+/* ── It prints ── */
+.covers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 20px; max-width: 760px; }
+.covers a { text-decoration: none; color: var(--text); }
+.covers img { width: 100%; height: auto; display: block; border-radius: 6px; box-shadow: var(--shadow); border: 1px solid var(--border); background: #fff; }
+.covers b { display: block; margin-top: 10px; }
+.covers span { font-size: 14px; color: var(--muted); }
+.pipeline { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 22px; font-size: 15px; color: var(--muted); }
+.pipeline span { background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; color: var(--text); }
+
+/* ── Closing ── */
+.closing { text-align: center; padding: 56px 24px; }
+.closing .he-text { text-align: center; font-size: 30px; line-height: 1.7; max-width: 820px; margin: 0 auto 10px; }
+.closing .en { font-size: 18px; color: var(--muted); max-width: 720px; margin: 0 auto 8px; }
+.closing .actions { justify-content: center; }
+
+/* ── How it is made: the trail ── */
+.trail2 { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; counter-reset: none; }
+.trail2 li { position: relative; }
+.trail2 li:not(:last-child)::after { content: "→"; position: absolute; right: -10px; top: 34px; color: var(--gold); font-size: 18px; transform: translateX(50%); }
+[dir="rtl"] .trail2 li:not(:last-child)::after { content: "←"; right: auto; left: -10px; transform: translateX(-50%); }
+.trail2 a { display: flex; flex-direction: column; gap: 4px; height: 100%; text-decoration: none; color: var(--text);
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 14px 12px; }
+.trail2 a:hover { border-color: var(--accent); }
+.trail2 .n { width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 14px; }
+@media (prefers-color-scheme: dark) { .trail2 .n { color: #0b1322; } }
+.trail2 b { font-size: 17px; }
+.trail2 span:not(.n) { font-size: 14px; color: var(--muted); }
+.trail2 code { font-size: 12px; color: var(--text); background: var(--accent-soft); border-radius: 6px; padding: 2px 6px; align-self: flex-start; direction: ltr; }
+.trail2 i { font-style: normal; font-size: 12.5px; color: var(--ins); margin-top: auto; }
+.trail2 i::before { content: "✓ "; }
+@media (max-width: 900px) {
+  .trail2 { grid-template-columns: 1fr; }
+  .trail2 li:not(:last-child)::after, [dir="rtl"] .trail2 li:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -16px; transform: translateX(-50%); }
+  .trail2 { gap: 18px; }
+}
+
+/* ── Questions page ── */
+.houses { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; align-items: end; }
+.houses div { background: var(--paper); border-radius: 8px; padding: 8px 4px; text-align: center; }
+.houses b { display: block; font-size: 13px; color: var(--muted); font-weight: 400; }
+.houses span { display: block; font-weight: 700; font-size: 15px; }
+.houses div:last-child { background: var(--accent-soft); }
+.houses div:last-child span { font-size: 12px; }
+.qmap { padding: 18px; }
+.qmap svg { width: 100%; height: auto; display: block; }
+.qlist { display: grid; gap: 22px; margin-top: 24px; }
+.qcard { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px 26px; }
+.qcard > h3 { font-size: 26px; line-height: 1.2; margin: 0 0 14px; }
+[dir="rtl"] .qcard > h3 { font-family: "Frank Ruhl Libre", serif; }
+.qcard .grid3 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 22px; }
+.qcard blockquote { margin: 0 0 10px; padding: 12px 16px; background: var(--paper); border-radius: 10px; }
+.qcard blockquote .he-text { display: block; font-size: 21px; line-height: 1.8; }
+.qcard blockquote .en { display: block; font-size: 15px; color: var(--muted); margin-top: 6px; }
+.qcard .life { margin-top: 12px; font-size: 16px; }
+.qcard .life b { color: var(--gold); }
+.qcard figure { margin: 0; }
+.qcard figure img { width: 100%; height: auto; display: block; border-radius: 8px; background: #fff; }
+.qcard figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+.coming { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.coming span { background: var(--surface); border: 1px dashed var(--border); border-radius: 999px; padding: 6px 14px; font-size: 15px; }
+
+@media (max-width: 900px) {
+  .hero2, .opener, .stepper .row, .qcard .grid3 { grid-template-columns: 1fr; }
+  .hero2 { gap: 18px; }
+  .hero2 .wheel-wrap { max-width: 400px; margin: 0 auto; }
+  .answer { grid-template-columns: 1fr; }
+  .counters { grid-template-columns: repeat(2, 1fr); }
+  .panel { position: static; min-height: 0; }
+  .chain { grid-template-columns: 1fr; }
+  .chain .arr { transform: rotate(90deg); justify-self: center; }
+  [dir="rtl"] .chain .arr { transform: rotate(-90deg); }
+}
+@media (max-width: 560px) {
+  .hero2 h1 { font-size: 36px; }
+  .hero2 .purpose { font-size: 19px; }
+  .question h2 { font-size: 29px; }
+  .opened h2 { font-size: 27px; }
+  .passage { padding: 18px 16px; }
+  .passage .he-text { font-size: 22px; }
+  .covers { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .covers span { display: none; }
+  .stepper::before { left: 15px; }
+  [dir="rtl"] .stepper::before { right: 15px; }
+  .stepper > li { padding-left: 46px; }
+  [dir="rtl"] .stepper > li { padding-left: 0; padding-right: 46px; }
+  .stepper > li::before { width: 32px; height: 32px; font-size: 16px; }
+  .closing .he-text { font-size: 24px; }
+  .story main > section { margin-bottom: 72px; }
+}

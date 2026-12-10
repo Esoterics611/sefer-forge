@@ -601,3 +601,9 @@ header nav a[aria-current="page"] { font-weight: 700; color: var(--text); }
 .learn.five { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
 @media (max-width: 760px) { .pillars.two { grid-template-columns: 1fr; } }
 [dir="rtl"] code { unicode-bidi: plaintext; }
+
+/* Five parts in the header (site plan, 2026-12-10): on a narrow screen the nav takes its own line. */
+@media (max-width: 860px) {
+  header nav { margin-left: 0; width: 100%; gap: 10px 16px; }
+  [dir="rtl"] header nav { margin-right: 0; }
+}

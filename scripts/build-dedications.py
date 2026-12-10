@@ -11,7 +11,7 @@ then an email with the dedication's wording; an item by arrangement, or any
 item while no link is set, an email to the project's address. With a link set,
 a "give any amount" band opens the page. A dedication already taken shows
 instead of the buttons. The same buttons go into a band near the top of the
-home pages (site/index.html, site/he/index.html, between the give-band
+Give pages (site/give.html, site/he/give.html, between the give-band
 markers), so a reader who comes from a booklet sees them first. Publish with
 scripts/deploy-site.sh. The money never
 passes through Chayolei, which takes none.
@@ -61,9 +61,9 @@ T = {
         "pay_mail": "התשלום באתר ייפתח בקרוב. עד אז כתבו לנו: נשלח את הדפים המתאימים, את נוסח ההקדשה כפי שיודפס, ואת דרך התשלום.",
         "other_h": "חלק אחר, או משהו גדול יותר",
         "other_p": "מלמדים, מוסדות, חוקרים והוצאות לאור, ומי שרוצה להקדיש חלק שאינו ברשימה: ספרו לנו מה מדבר אליכם.",
-        "nav": [("./", "לתרום"), ("library.html", "הספרים"), ("how.html", "איך זה נעשה")],
+        "nav": [("tzeruf.html", "חכמת השם"), ("library.html", "הספרים"), ("how.html", "איך זה נעשה")],
         "lang": ("../dedicate.html", "en", "English"),
-        "give": "לתמוך",
+        "give": "לתרום",
         "foot": [("library.html", "הספרים"), ("how.html", "איך זה נעשה"), ("../privacy.html", "מדיניות פרטיות"), ("../terms.html", "תנאי שימוש")],
         "contact": "יצירת קשר",
         "logo_alt": "הסמל של ספר פורג'",
@@ -98,9 +98,9 @@ T = {
         "pay_mail": "Paying on the site opens soon. Until then, write to us: we'll send the pages that fit, the dedication as it will print, and how to pay.",
         "other_h": "Another part, or something larger",
         "other_p": "Teachers, institutions, scholars and publishers, and anyone who wants to dedicate a part not listed here: tell us what speaks to you.",
-        "nav": [("./", "Give"), ("library.html", "The texts"), ("how.html", "How it is made")],
+        "nav": [("tzeruf.html", "The wisdom of the Name"), ("library.html", "The texts"), ("how.html", "How it is made")],
         "lang": ("he/dedicate.html", "he", "עברית"),
-        "give": "Support",
+        "give": "Give",
         "foot": [("library.html", "The texts"), ("how.html", "How it is made"), ("privacy.html", "Privacy policy"), ("terms.html", "Terms")],
         "contact": "Contact",
         "logo_alt": "The Sefer Forge mark",
@@ -202,7 +202,7 @@ def page(data: dict, lang: str) -> str:
         w(f'    <a class="nav-part" href="{href}">{e(label)}</a>\n')
     lh, ll, lt = t["lang"]
     w(f'    <a class="lang-toggle" href="{lh}" lang="{ll}" hreflang="{ll}">{lt}</a>\n')
-    w(f'    <a class="nav-give" href="dedicate.html" aria-current="page">{e(t["give"])}</a>\n  </nav>\n</header>\n\n<main>\n')
+    w(f'    <a class="nav-give" href="give.html">{e(t["give"])}</a>\n  </nav>\n</header>\n\n<main>\n')
     w(f'  <h1 class="tagline">{e(t["h1"])}</h1>\n  <p class="lead">{e(t["lead"])}</p>\n')
     sugg = suggestions(data, lang) if prices else []
     any_band = pay_on or bool(data.get("suggest"))
@@ -368,10 +368,10 @@ def main() -> int:
         return 1
     (ROOT / "site" / "he" / "dedicate.html").write_text(page(data, "he"), encoding="utf-8")
     (ROOT / "site" / "dedicate.html").write_text(page(data, "en"), encoding="utf-8")
-    put_band(ROOT / "site" / "he" / "index.html", band(data, "he"))
-    put_band(ROOT / "site" / "index.html", band(data, "en"))
+    put_band(ROOT / "site" / "he" / "give.html", band(data, "he"))
+    put_band(ROOT / "site" / "give.html", band(data, "en"))
     n = sum(len(d["items"]) for d in data["discourses"])
-    print(f"dedications: {n} items in {len(data['discourses'])} groups -> site/he/dedicate.html, site/dedicate.html; the band on both home pages")
+    print(f"dedications: {n} items in {len(data['discourses'])} groups -> site/he/dedicate.html, site/dedicate.html; the band on both Give pages")
     return 0
 
 

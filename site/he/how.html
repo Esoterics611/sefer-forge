@@ -21,17 +21,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700&display=swap">
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../story.css">
 </head>
 <body class="home">
 <header>
   <img src="../assets/logo.webp" alt="הסמל של ספר פורג'">
   <a class="name" href="./">ספר פורג'</a>
   <nav>
-    <a class="nav-part" href="./">לתרום</a>
+    <a class="nav-part" href="tzeruf.html">חכמת השם</a>
     <a class="nav-part" href="library.html">הספרים</a>
     <a class="nav-part" href="how.html" aria-current="page">איך זה נעשה</a>
     <a class="lang-toggle" href="../how.html" lang="en" hreflang="en">English</a>
-    <a class="nav-give" href="dedicate.html">לתמוך</a>
+    <a class="nav-give" href="give.html">לתרום</a>
   </nav>
 </header>
 
@@ -42,16 +43,20 @@
   פנימיות התורה: קבלת האר"י, החסידות, ספר יצירה וספרי ר' אברהם אבולעפיה. הוא עומד על כלל אחד:
   הבינה המלאכותית רשאית לחפש, לחשב, לצייר ולבאר, אבל כל מילה של מקור שהיא מביאה באה מן המקור
   עצמו, ממקומו, ונבדקת. דבר אינו מצוטט מן הזיכרון.</p>
-  <section class="hero">
-    <img src="../assets/sefer-forge-workshop.webp" width="1408" height="768"
-         alt="ספר פורג': סמל המיזם על שולחן סדנה, בין מגילת סדר העבודה ללוח היכולות">
-  </section>
+  <ol class="trail2" aria-label="מסלול העבודה, מן הספרייה ועד הדפוס">
+    <li><a href="#research"><span class="n">1</span><b>ספרייה</b><span>הספרים שמורים שלמים, כל שורה במקומה</span><code>sources/md/</code><i>לעולם אינם נערכים</i></a></li>
+    <li><a href="#research"><span class="n">2</span><b>קריאה</b><span>מהדורות מפוענחות, כל מראה מקום נבדק, המונחים במילון</span><code>corrections.yaml · lexicon/</code><i>lexicon.py --check</i></a></li>
+    <li><a href="#illustrate"><span class="n">3</span><b>חישוב וציור</b><span>מה שהספרים מונים, מחושב; מה שהם מתארים, מצויר</span><code>namelib.py · figures.yaml</code><i>method-checks.py</i></a></li>
+    <li><a href="#explain"><span class="n">4</span><b>ביאור</b><span>הטקסט מובא בשלמותו, כל קטע עם מה שמבאר אותו</span><code>biur.src.md</code><i>הבנייה נכשלת על מילה שדולגה</i></a></li>
+    <li><a href="#explain"><span class="n">5</span><b>דפוס</b><span>חוברות, דפי לימוד, תרגומים, שיעורים מוקלטים</span><code>output/</code><i>proof-pdf.py, קריאת תלמיד</i></a></li>
+  </ol>
+  <p class="small" style="margin-top:6px">כל שלב משאיר קובץ במאגר ובדיקה שיכולה להיכשל. לחצו על שלב כדי לקרוא איך הוא נעשה.</p>
 
   <div class="stats four">
     <div class="stat-card"><b>63</b><span>ספרים ומהדורות בספרייה, שמורים בשלמותם, כל שורה במקומה</span></div>
     <div class="stat-card"><b>100</b><span>מונחים במילון, כל פירוש נשען על לשון מדויקת של מקור</span></div>
-    <div class="stat-card"><b>29</b><span>לוחות, גלגלים וציורים של המקורות, רשומים, משורטטים מחדש ונבדקים</span></div>
-    <div class="stat-card"><b>22</b><span>דרכי האותיות, מחושבות בקוד ונבדקות מול הלוחות שהמקורות עצמם מדפיסים</span></div>
+    <div class="stat-card"><b>31</b><span>לוחות, גלגלים וציורים של המקורות, רשומים, משורטטים מחדש ונבדקים</span></div>
+    <div class="stat-card"><b>23</b><span>דרכי האותיות, מחושבות בקוד ונבדקות מול הלוחות שהמקורות עצמם מדפיסים</span></div>
   </div>
 
   <!-- ───────────────────────── מה מייחד אותו ───────────────────────── -->
@@ -181,7 +186,7 @@
         <p class="chips"><code>namelib.py</code><code>method-checks.py</code><code>sources/figures.yaml</code></p>
       </div>
       <div>
-        <h3>חמש מתוך 22 הבדיקות</h3>
+        <h3>חמש מתוך 23 הבדיקות</h3>
         <div class="evidence">
           <p class="file">python scripts/method-checks.py (בתרגום)</p>
           <ul class="checks">
@@ -413,7 +418,7 @@
 </main>
 
 <footer>
-  <a href="./">לתרום</a>
+  <a href="give.html">לתרום</a>
   <a href="library.html">הספרים</a>
   <a href="../privacy.html">מדיניות פרטיות</a>
   <a href="../terms.html">תנאי שימוש</a>

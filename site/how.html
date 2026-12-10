@@ -20,17 +20,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="story.css">
 </head>
 <body class="home">
 <header>
   <img src="assets/logo.webp" alt="Sefer Forge logo">
   <a class="name" href="./">Sefer Forge</a>
   <nav>
-    <a class="nav-part" href="./">Give</a>
+    <a class="nav-part" href="tzeruf.html">The wisdom of the Name</a>
     <a class="nav-part" href="library.html">The texts</a>
     <a class="nav-part" href="how.html" aria-current="page">How it is made</a>
     <a class="lang-toggle" href="he/how.html" lang="he" hreflang="he">עברית</a>
-    <a class="nav-give" href="dedicate.html">Support</a>
+    <a class="nav-give" href="give.html">Give</a>
   </nav>
 </header>
 
@@ -42,16 +43,20 @@
   Sefer Yetzirah and the works of R. Abraham Abulafia. It rests on one rule: the AI may search,
   compute, draw and explain, but every word of a source it shows comes from the source itself,
   at its address, and is checked. Nothing is quoted from memory.</p>
-  <section class="hero">
-    <img src="assets/sefer-forge-workshop.webp" width="1408" height="768"
-         alt="Sefer Forge, AI Powered Repository: Build. Validate. Forge. The Sefer Forge emblem over a workshop table, between the workflow scroll and the features board">
-  </section>
+  <ol class="trail2" aria-label="The trail of the work, from the library to print">
+    <li><a href="#research"><span class="n">1</span><b>Library</b><span>The works kept whole, each line at its address</span><code>sources/md/</code><i>Never edited</i></a></li>
+    <li><a href="#research"><span class="n">2</span><b>Read</b><span>Editions decoded, every citation followed, terms in the lexicon</span><code>corrections.yaml · lexicon/</code><i>lexicon.py --check</i></a></li>
+    <li><a href="#illustrate"><span class="n">3</span><b>Compute &amp; draw</b><span>What the texts count, computed; what they describe, drawn</span><code>namelib.py · figures.yaml</code><i>method-checks.py</i></a></li>
+    <li><a href="#explain"><span class="n">4</span><b>Explain</b><span>The text set in whole, each stretch with what explains it</span><code>biur.src.md</code><i>the build fails on a skipped word</i></a></li>
+    <li><a href="#explain"><span class="n">5</span><b>Print</b><span>Booklets, handouts, translations, narrated lessons</span><code>output/</code><i>proof-pdf.py, a student's read</i></a></li>
+  </ol>
+  <p class="small" style="margin-top:6px">Each step leaves a file in the repository and a check that can fail. Tap a step to read how it is done.</p>
 
   <div class="stats four">
     <div class="stat-card"><b>63</b><span>texts and editions in the library, kept whole, each line at its address</span></div>
     <div class="stat-card"><b>100</b><span>terms in the lexicon, every meaning resting on exact words of a source</span></div>
-    <div class="stat-card"><b>29</b><span>tables, wheels and diagrams of the sources registered, redrawn and checked</span></div>
-    <div class="stat-card"><b>22</b><span>methods of the letters computed in code and checked against the sources' own tables</span></div>
+    <div class="stat-card"><b>31</b><span>tables, wheels and diagrams of the sources registered, redrawn and checked</span></div>
+    <div class="stat-card"><b>23</b><span>methods of the letters computed in code and checked against the sources' own tables</span></div>
   </div>
 
   <!-- ───────────────────────── What sets it apart ───────────────────────── -->
@@ -195,7 +200,7 @@
         <p class="chips"><code>namelib.py</code><code>method-checks.py</code><code>sources/figures.yaml</code></p>
       </div>
       <div>
-        <h3>Five of the 22 checks</h3>
+        <h3>Five of the 23 checks</h3>
         <div class="evidence">
           <p class="file">python scripts/method-checks.py</p>
           <ul class="checks">
@@ -463,7 +468,7 @@
 </main>
 
 <footer>
-  <a href="./">Give</a>
+  <a href="give.html">Give</a>
   <a href="library.html">The texts</a>
   <a href="privacy.html">Privacy policy</a>
   <a href="terms.html">Terms of service</a>

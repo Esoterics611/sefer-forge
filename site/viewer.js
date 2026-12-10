@@ -1,4 +1,4 @@
-/* The page viewer of the home pages (site/index.html, site/he/index.html).
+/* The page viewer of the home pages (site/give.html, site/he/give.html, and The texts).
    Each page sets window.SF_VIEWER = { start, t: {page, of}, rtl, docs: {key: {name,
    label, dir, prefix, pdf, ltr, pages: [[title, description], ...]}} } before loading
    this file. Page images: <dir><prefix>-NN.webp, thumbnails <dir><prefix>-NN-t.webp
