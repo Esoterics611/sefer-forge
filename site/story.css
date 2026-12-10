@@ -246,3 +246,14 @@ button.t.abbr { background: #eef2f8; border-bottom: 2px dotted #7d8aa3; }
   .closing .he-text { font-size: 24px; }
   .story main > section { margin-bottom: 72px; }
 }
+
+/* ── Home: the idea of the work, four points under the lead ── */
+.core { list-style: none; padding: 0; margin: 22px 0 28px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; counter-reset: core; }
+.core li { border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px 14px 52px; position: relative; background: var(--card, #fff); }
+[dir="rtl"] .core li { padding: 14px 52px 14px 16px; }
+.core li::before { counter-increment: core; content: counter(core); position: absolute; left: 16px; top: 13px; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: #fff; font: 700 13px/24px system-ui, sans-serif; text-align: center; }
+[dir="rtl"] .core li::before { left: auto; right: 16px; }
+.core b { display: block; font-size: 18px; margin-bottom: 4px; }
+.core span { color: var(--muted); font-size: 15.5px; line-height: 1.5; }
+.wheel-ex .wheel-wrap { max-width: 420px; justify-self: center; width: 100%; }
+@media (max-width: 860px) { .core { grid-template-columns: 1fr; } }
