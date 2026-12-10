@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ספר פורג' · Sefer Forge</title>
-<meta name="description" content="ספר פורג' חוקר, מבאר ומתרגם את פנימיות התורה, קבלת האר&quot;י והחסידות, ומוציא אותה לחוברות, תרגומים, דפי לימוד ושיעורים מוקלטים. כל ציטוט מדויק, וכל מקור מובא לצד המילים המצטטות אותו.">
+<title>ספר פורג' · מכון מחקר לפנימיות התורה ובינה מלאכותית</title>
+<meta name="description" content="ספר פורג' הוא מכון מחקר החוקר את ספרי פנימיות התורה בבינה מלאכותית ובדרך משלו: קבלת האר&quot;י, החסידות, ספר יצירה וכתבי ר' אברהם אבולעפיה, נקראים בדיוק, מחושבים, מצוירים ומבוארים, כדי שידיעתם תדבר אל הפילוסופיה והמדע של זמננו ותגיע לקהל רחב.">
 <link rel="alternate" hreflang="en" href="https://esoterics611.github.io/">
 <link rel="alternate" hreflang="he" href="https://esoterics611.github.io/he/">
-<meta property="og:title" content="ספר פורג': פנימיות התורה, בדיוק ובחיות">
-<meta property="og:description" content="מחקר, ביאור ותרגום של פנימיות התורה, ולימוד תפילה מתוך הבנה. כל ציטוט מדויק, וכל מקור מובא במקומו.">
+<meta property="og:title" content="ספר פורג': פנימיות התורה, נחקרת בבינה מלאכותית">
+<meta property="og:description" content="מכון מחקר החוקר את ספרי פנימיות התורה בבינה מלאכותית, וכל ציטוט נבדק במקומו.">
 <meta property="og:image" content="https://esoterics611.github.io/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,308 +21,321 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700&display=swap">
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../story.css">
 </head>
-<body class="home">
+<body class="home story">
 <header>
   <img src="../assets/logo.webp" alt="הסמל של ספר פורג'">
-  <a class="name" href="./">ספר פורג'</a>
+  <a class="name" href="./" aria-current="page">ספר פורג'</a>
   <nav>
-    <a class="nav-part" href="./" aria-current="page">לתרום</a>
+    <a class="nav-part" href="tzeruf.html">חכמת השם</a>
     <a class="nav-part" href="library.html">הספרים</a>
     <a class="nav-part" href="how.html">איך זה נעשה</a>
     <a class="lang-toggle" href="../" lang="en" hreflang="en">English</a>
-    <a class="nav-give" href="dedicate.html">לתמוך</a>
+    <a class="nav-give" href="give.html">לתרום</a>
   </nav>
 </header>
 
 <main>
-  <!-- ───────── מי שסרק את הקוד בחוברת: אל החבורה של המאמר (docs/onboarding.md) ───────── -->
-  <a class="join-band" href="../padah" lang="he">
-    <span class="jb-text"><b>קראתם את פדה בשלום?</b> הקוראים נפגשים בחבורה: נגיעה אחת, בלי הרשמה.</span>
-    <span class="btn primary">✋ לחבורה</span>
-  </a>
-
-  <h1 class="tagline">פנימיות התורה, מבוארת בדיוק ונלמדת בחיות.</h1>
-  <p class="lead">אנחנו מבארים את קבלת האר"י ז"ל ואת החסידות מתוך מקורותיהן, כל ציטוט
-  מדויק, ומוציאים אותן לחוברות מודפסות, לתרגומים ולשיעורים.</p>
-
-  <!-- give-band:start (scripts/build-dedications.py writes this band from dedications/dedications.yaml) -->
-  <section class="give-band" id="support" aria-label="לתמוך בעבודה">
-    <p class="gb-text"><b>לתמוך בעבודה</b> עוד חוברות בדפוס, ביאור התפילה עד סופו, והתרגומים. אפשר להקדיש חלק לכבוד אדם יקר, לזכותו או לעילוי נשמת.</p>
-    <div class="gb-btns">
-      <a class="btn primary" href="dedicate.html">להקדיש חלק</a>
-      <a class="btn" href="mailto:esoterics611@gmail.com?subject=%D7%94%D7%A7%D7%93%D7%A9%D7%94%3A%20%D7%A1%D7%A4%D7%A8%20%D7%A4%D7%95%D7%A8%D7%92%27%20%C2%B7%20%D7%9C%D7%AA%D7%9E%D7%95%D7%9A%20%D7%91%D7%A2%D7%91%D7%95%D7%93%D7%94">כתבו לנו</a>
-    </div>
-  </section>
-  <!-- give-band:end -->
-
-  <!-- ───────────────────────── כה תברכו ───────────────────────── -->
-  <section id="ko-tevarchu" class="feature">
-    <a class="feature-cover" href="#work" data-open="koTevarchu">
-      <img src="../samples/ko-tevarchu/booklet-01.webp" width="1240" height="1754"
-           alt="שער החוברת כה תברכו: ידי הכהן, ואותיות השם על אצבעותיו">
-    </a>
+  <!-- ───────── הפתיחה: המטרה, וגלגל רל"א השערים מצויר מן הכלל (../story.js) ───────── -->
+  <section class="hero2" aria-labelledby="h-hero">
     <div>
-      <p class="feature-kicker">חדש · חוברת A5 · 52 עמודים</p>
-      <h2><span class="he-big">כה תברכו</span></h2>
-      <p class="feature-sub">כוחה וסודה של ברכת כהנים בכתבי ר' אברהם אבולעפיה</p>
-      <p class="dedication">
-        <span class="he">״למלאת רצון הבחור הנחמד המשכיל [...] שחלה פני לחבר לו חבור על דרכי
-        ברכת כהנים כדי שיהיה יודע ומכיר מה שהוא עושה בשעה שיברך את העם״</span>
-        <cite>שומר מצוה, מדברי ההקדשה</cite>
-      </p>
-      <ul class="pearls">
-        <li><span class="he">״ותהיינה עשר ספירות בשתי ידיך״</span>
-          <cite>שומר מצוה, השער השלישי</cite></li>
-        <li><span class="he">״וסוד הכהנים חמש שמות הקדש. ה' פעמים ה' עולה כ"ה ה' פעמים כ"ה עולה
-          כהני"ם.״</span>
-          <cite>שומר מצוה, השער הראשון</cite></li>
-        <li><span class="he">״ומספר אותיותיה ס' ותיבותיה י"ה והכל כה"ן״</span>
-          <span class="tr">על ברכת כהנים: 60 אותיות ו־15 תיבות, יחד 75, כמספר ״כהן״.</span>
-          <cite>מפתח השמות, סוף פרשת בא</cite></li>
-      </ul>
-      <p class="inside">ארבעה עשר פרקים. בספר <i>שומר מצוה</i>, ספרו על הברכה, ברכת כהנים היא
-      המצוה האחת השקולה כנגד התורה כולה, ונעשית בפה, בלב ובידיים. הכהן פורש עשר אצבעות, חמש כנגד
-      חמש; הברכה באה בשם המפורש, ככתבו, כבמקדש; שלושת הפסוקים נקראים בתיבותיהם, באותיותיהם
-      ובמספריהם; והשלום, אחרון המידות, הוא סוף כל הברכות. חלק שני, מספרים אחרים שלו ומספר
-      <i>נר אלהים</i> המיוחס לו, מביא את השם אל ידי הכהן. כל פרק נפתח בעיקרי הדברים בלשון פשוטה,
-      הערות קצרות מלוות את הקורא המתחיל, וכל מילה בטקסט נקראה מול הדף המודפס של המהדורה.</p>
+      <p class="kicker">מכון מחקר</p>
+      <h1 id="h-hero">פנימיות התורה, נחקרת בבינה מלאכותית.</h1>
+      <p class="purpose">ספר פורג' חוקר את ספרי פנימיות התורה בבינה מלאכותית ובדרך משלו, כדי שידיעתם תדבר אל
+      הפילוסופיה והמדע של זמננו, ותגיע לקהל רחב בחיות חדשה בעבודת ה'.</p>
+      <p class="how">הספרים: קבלת האר"י, החסידות, ספר יצירה וכתבי ר' אברהם אבולעפיה. הבינה המלאכותית מחשבת את מה
+      שהם מונים, מציירת את מה שהם מתארים ומבארת אותם, בכלל אחד: כל מילה שהיא מביאה באה מן המקור עצמו, במקומה,
+      ונבדקת.</p>
       <div class="actions">
-        <a class="btn primary" href="#work" data-open="koTevarchu">לדפדף בחוברת</a>
-        <a class="btn" href="../samples/ko-tevarchu/ko-tevarchu.pdf" target="_blank" rel="noopener">החוברת כולה (PDF)</a>
+        <a class="btn primary" href="#question">לראות טקסט נפתח</a>
+        <a class="btn" href="#program">מה אנו עושים</a>
+      </div>
+    </div>
+    <figure class="wheel-wrap" style="margin:0">
+      <svg id="wheel" class="wheel" viewBox="0 0 500 500" data-label="שערים" role="img"
+           aria-label="כ&quot;ב האותיות על גלגל. הגלגל סובב דרך כ&quot;ב צירים, ובכל ציר מתחברות האותיות שזו מול זו. בסך הכול רל&quot;א זוגות, רל&quot;א שערים."></svg>
+      <p class="verse he-text" style="text-align:center;margin-top:4px">עשרים ושתים אותיות יסוד קבועות בגלגל ברל"א שערים</p>
+      <p class="verse-en" style="text-align:center;margin-bottom:8px">ספר יצירה ב, ד</p>
+      <figcaption class="wheel-cap">הגלגל סובב, ובכל סיבוב מתחברות האותיות העומדות זו מול זו: "אל"ף עם כלם וכלם עם
+      אל"ף" (ב, ה). בכ"ב סיבובים פוגשת כל אות כל אות אחרת פעם אחת: <span dir="ltr">22 × 21 ÷ 2 = 231</span>. מצויר כאן בקוד מתוך הכלל
+      הזה. <button id="wheel-again" type="button">לסובב שוב</button></figcaption>
+    </figure>
+  </section>
+
+  <!-- ───────── שאלה, וטקסט שעונה עליה: הקורא פותח שורה של עץ חיים ───────── -->
+  <section class="question" id="question" aria-labelledby="h-q">
+    <p class="kicker">השיטה, על שורה אחת</p>
+    <h2 id="h-q">שורה של עץ חיים, נפתחת</h2>
+    <p class="sub">עץ חיים נפתח באופן שבו נעשה מקום לעולם בתוך האין סוף. זה הקטע הראשון, כפי שהמהדורה מדפיסה
+    אותו, בראשי התיבות שלו. <b>לחצו על המילים המסומנות</b> והטקסט נפתח, ממה שכבר במילון של המכון.</p>
+
+    <div class="opener" data-panel="panel-ec">
+      <div class="passage paper">
+        <p class="hint">סימון אפור פותח ראשי תיבות; סימון זהוב פותח מונח.</p>
+        <p class="he-text">דע כי טרם שנאצלו הנאצלים ונבראו הנבראים היה <button class="t" data-term="or">אור עליון פשוט</button> ממלא כל המציאות ולא היה שום <button class="t" data-term="makom">מקום פנוי</button> <button class="t abbr" data-term="bchi">בבחי'</button> אויר ריקני וחלל אלא הכל היה ממולא מן אור <button class="t abbr" data-term="as">א"ס</button> פשוט ההוא [...] וכאשר עלה ברצונו הפשוט לברוא העולמות ולהאציל הנאצלים <button class="t" data-term="why">להוציא לאור שלימות פעולותיו ושמותיו וכנוייו</button> [...] והנה אז <button class="t" data-term="tzimtzum">צמצם את עצמו</button> א"ס בנקודה האמצעית אשר בו באמצע אורו ממש [...] וצמצם האור ההוא ונתרחק אל צדדי סביבות הנקודה האמצעית ואז נשאר מקום פנוי ואויר וחלל רקני מנקודה אמצעית ממש</p>
+        <div class="src"><span>עץ חיים, שער א, ענף ב</span> <a class="addr" href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/md/etz-chaim/01.md">etz-chaim 1.2.2</a></div>
+      </div>
+      <aside class="panel" id="panel-ec" aria-live="polite">
+        <p class="pk">הטקסט, פתוח</p>
+        <h3>לחצו על מילה מסומנת</h3>
+        <p>כל אחת פותחת את מה שלומד חדש צריך כדי להבין: ראשי התיבות במלואם, או המונח, עם פירושו מן המילון
+        והמילים המדויקות שהפירוש נשען עליהן.</p>
+      </aside>
+    </div>
+
+    <template id="term-bchi">
+      <p class="pk">ראשי תיבות</p>
+      <h3 class="he-text">בבחי' = בבחינת</h3>
+      <p>"בבחינת", כלומר באופן של, כמין. הספרים האלה כתובים בקיצורים כאלה מתחילתם ועד סופם, ורובם אינם נפתחים
+      במקום שהם מופיעים.</p>
+    </template>
+    <template id="term-as">
+      <p class="pk">ראשי תיבות</p>
+      <h3 class="he-text">א"ס = אין סוף</h3>
+      <p>הקטע עצמו אומר מה פירושו כאן: אור ש"לא היה לו בחי' ראש ולא בחי' סוף אלא הכל היה אור א' פשוט".</p>
+    </template>
+    <template id="term-or">
+      <p class="pk">מונח</p>
+      <h3 class="he-text">אור עליון פשוט</h3>
+      <p>פשוט: בלי חלקים, בלי ראש ובלי סוף. הקטע ממשיך:</p>
+      <blockquote class="he-text">ולא היה לו בחי' ראש ולא בחי' סוף אלא הכל היה אור א' פשוט שוה בהשוואה א'</blockquote>
+      <p class="from"><span class="addr">etz-chaim 1.2.2</span></p>
+    </template>
+    <template id="term-makom">
+      <p class="pk">מונח</p>
+      <h3 class="he-text">מקום פנוי</h3>
+      <p>לפני הבריאה לא היה; אחרי הצמצום יש. במילון הוא שם נוסף לצמצום עצמו, "הצמצום הנק' מק"פ", החלל שבו עומדים
+      כל העולמות.</p>
+      <p class="from">מן המילון: <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/tzimtzum.yaml">tzimtzum.yaml</a>, נשען על <span class="addr">shaar-hayichud 13.1</span></p>
+    </template>
+    <template id="term-why">
+      <p class="pk">הטעם שהטקסט נותן</p>
+      <h3 class="he-text">להוציא לאור שלימות פעולותיו</h3>
+      <p>העולם נברא כדי שמה שבשלמותו יתגלה: שמות וכינויים צריכים מי שיקרא בהם.</p>
+    </template>
+    <template id="term-tzimtzum">
+      <p class="pk">מונח · מן המילון</p>
+      <h3 class="he-text">צמצום</h3>
+      <p>הצמצום הראשון: הסתלקות אור העצמות והעלמו בעצמו, כדי שתוכל להיות אחר כך השפעת אור במידה. אין זה שנסתלק
+      לגמרי: כמי שמלמד עניין עמוק בקיצור, הידיעה כולה עדיין בו, רק אינה נגלית. לגבי עצמותו אין שינוי.</p>
+      <blockquote class="he-text">שזהו בחי' הסתלקות וההעלם לעצמותו כדי שיוכל להיות אח"כ בחי' השפעת אור [...] ולא שנסתלק ונתעלם לגמרי</blockquote>
+      <p class="from">שער היחוד, פרק יג <span class="addr">shaar-hayichud 13.1</span> · <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/tzimtzum.yaml">הערך במילון</a></p>
+    </template>
+
+    <div class="answer">
+      <div>
+        <p class="label">מה הטקסט אומר</p>
+        <p>לפני הכול מילא אור אחד פשוט את הכול. כדי להוציא לאור את שלמותו צמצם האין סוף את עצמו, ונשאר מקום פנוי:
+        מקום לעולם.</p>
+      </div>
+      <div>
+        <p class="label">מה מוסיף שער היחוד</p>
+        <blockquote class="he-text">כך גם אחר הצמצום הרי ישנו לאור העצמיות כמו שהוא בבחי' א"ס ממש רק שלא נגלה למטה</blockquote>
+        <p><span class="addr">shaar-hayichud 13.1</span></p>
       </div>
     </div>
   </section>
 
-  <!-- ───────────────────────── הבקשה ───────────────────────── -->
-  <section id="give" class="ask-top">
-    <h2>עזרו לנו להשלים את ביאור תפילת השחר, להדפיס אותו ולתרגם אותו</h2>
-    <p class="prose">ביאור על כל חלק של תפילת השחר על פי האר"י: מה הוא פועל, ישר מתוך שער
-    הכוונות ופרי עץ חיים, ומה הוא בנפש המתפלל. <b>8 מתוך 13 פרקיו כבר כתובים.</b> תרומתכם
-    תכתוב את השאר, תדפיס אותו ותביא אותו לאנגלית ולצרפתית. אפשר להקדיש כל חלק לכבוד אדם
-    יקר או לעילוי נשמת.</p>
-    <p class="made"><b>מה כבר נעשה:</b> 8 הפרקים שלמעלה, ובהם 110 קטעי מקור ·
-    211 סיפורי שבחי הבעש"ט בעברית, באנגלית ובצרפתית · 24 פרקים בהקראה, באנגלית ובצרפתית ·
-    7 שיעורים מוקלטים על שער היחוד · מילון של 100 מונחים, שכל פירוש בו נשען על מילים מדויקות
-    במקורות.</p>
-    <h3>לאן הולך הכסף</h3>
-    <div class="funds" role="img" aria-label="שימוש בכספים: 35% מחקר, פיתוח ובינה מלאכותית; 30% הדפסת חוברות; 15% תרגום; 10% הוראה והפצה; 10% אחסון והוצאות כלליות">
-      <span class="f1" style="width:35%">35%</span><span class="f2" style="width:30%">30%</span><span class="f3" style="width:15%">15%</span><span class="f5" style="width:10%">10%</span><span class="f4" style="width:10%">10%</span>
-    </div>
-    <ul class="funds-key">
-      <li><i class="f1"></i><b>35% מחקר, פיתוח ובינה מלאכותית.</b> כתיבת הביאורים, והכלים והמחשוב שמאחוריהם.</li>
-      <li><i class="f2"></i><b>30% הדפסת חוברות.</b> חוברות ללומדים, לשיעורים ולבתי הכנסת.</li>
-      <li><i class="f3"></i><b>15% תרגום.</b> אנגלית, צרפתית ושפות נוספות.</li>
-      <li><i class="f5"></i><b>10% הוראה והפצה.</b> דפי לימוד ושיעורים, אל המלמדים והכיתות.</li>
-      <li><i class="f4"></i><b>10% אחסון והוצאות כלליות.</b> האתר, האחסון והניהול.</li>
-    </ul>
-    <div class="actions">
-      <a class="btn primary" href="dedicate.html#kavanot-shacharit">להקדיש חלק</a>
-      <a class="btn" href="#work">לראות קודם את הדפים</a>
-    </div>
-  </section>
-
-  <section id="why" class="why-block">
-    <h2>למה העבודה הזאת</h2>
-    <p class="prose">עץ חיים, פרי עץ חיים ושער הכוונות אומרים מה נעשה בכל חלק של תפילת השחר,
-    בכל מצווה, ובנשמה שעושה אותה. רוב המתפללים בכל יום מעולם לא יכלו לקרוא אותם.</p>
-    <div class="gaps">
-      <div class="gap"><h3>לשון</h3><p>עברית וארמית דחוסות, מלאות ראשי תיבות ומושגים שאינם
-      מוגדרים במקומם. לרובם אין תרגום כלל.</p></div>
-      <div class="gap"><h3>דיוק</h3><p>כל טענה קשורה למילים שהיא נשענת עליהן, מצוטטות אות
-      באות, כך שהקורא יכול לבדוק.</p></div>
-      <div class="gap"><h3>חיות</h3><p>כל רעיון מבואר גם בנפש האדם: מה הוא דורש מן המתפלל,
-      ומה הוא נותן לו.</p></div>
-    </div>
-  </section>
-
-  <!-- ───────────────────────── הדפים ───────────────────────── -->
-  <section id="work" class="block sample">
-    <h2>לראות את הדפים</h2>
-    <p class="prose"><b>כה תברכו</b>: ברכת כהנים בכתבי אבולעפיה, 15 מתוך 52 עמודי החוברת,
-    והחוברת כולה. <b>כוונות תפילת השחר על פי האר"י ז"ל</b>: כל צעד בתפילה, לשון האר"י
-    מובא כפי שהוא נדפס, ולצד כל רעיון, תחת "בנפש האדם", מה הוא במתפלל.
-    <b>לבושי הנשמה</b>: הגהה קצרה בלשון אדמו"ר הזקן, מבוארת הערה אחר הערה בחוברת בת 24
-    עמודים, עם חוברת מקורות ובה 26 הקטעים מעץ חיים ומפרי עץ חיים שהיא מציינת; ודף לימוד בן
-    ארבעה עמודים, בעברית ובאנגלית, על איך התורה והמצוות אורגות את לבושי הנשמה.</p>
-    <div class="viewer" id="viewer" tabindex="0" aria-label="מציג העמודים">
-      <div class="tabs" role="tablist">
-        <button role="tab" aria-selected="true" data-doc="koTevarchu">כה תברכו <span>15 מתוך 52 עמודים · A5</span></button>
-        <button role="tab" aria-selected="false" data-doc="biur">תפילת השחר <span>8 מתוך 67 עמודים · A4</span></button>
-        <button role="tab" aria-selected="false" data-doc="pamphlet">החוברת <span>8 מתוך 24 עמודים · A5</span></button>
-      </div>
-      <div class="stage">
-        <div class="frame">
-          <button class="turn prev" aria-label="העמוד הקודם">‹</button>
-          <a class="sheet" href="../samples/ko-tevarchu/booklet-01.webp" target="_blank" rel="noopener">
-            <img id="page-img" src="../samples/ko-tevarchu/booklet-01.webp" width="1240" height="1754"
-                 alt="עמוד 1 של כה תברכו: השער">
-          </a>
-          <button class="turn next" aria-label="העמוד הבא">›</button>
-        </div>
-        <aside class="info" aria-live="polite">
-          <p class="count" id="page-count">עמוד 1 מתוך 15</p>
-          <h4 id="page-title">השער (עמ׳ א)</h4>
-          <p id="page-desc">ידי הכהן ואותיות השם על אצבעותיו, כפי שהן מצוירות בנר אלהים; ותכלית הספר בלשונו: ״כדי שיהיה יודע ומכיר מה שהוא עושה בשעה שיברך את העם״.</p>
-          <div class="info-actions">
-            <button class="btn small-btn" id="zoom">בגודל מלא</button>
-            <a class="btn small-btn" id="pdf-link" href="#" target="_blank" rel="noopener" style="display:none">לפתוח את ה־PDF</a>
+  <!-- ───────── טקסט אחד, נפתח צעד אחר צעד: שם ע"ב בחיי העולם הבא ───────── -->
+  <section class="opened" id="opened" aria-labelledby="h-opened">
+    <p class="kicker">איך זה נעשה</p>
+    <h2 id="h-opened">טקסט אחד, נפתח צעד אחר צעד: שם ע"ב</h2>
+    <p class="sub">בספר <i>חיי העולם הבא</i> מלמד ר' אברהם אבולעפיה שם הארוג משלושה פסוקים, ואיך מזכירים אותו. כך
+    העבודה פותחת אותו, וכל צעד משאיר קובץ שכל אחד יכול לבדוק.</p>
+    <ol class="stepper">
+      <li>
+        <h3>מוצאים אותו בספרייה</h3>
+        <div class="row">
+          <div>
+            <p>הספרים שמורים שלמים, כל שורה במקומה, כפי שמהדורותיהם מדפיסות אותם. הבינה המלאכותית מחפשת בהם
+            ומביאה מהם; היא אינה מצטטת מן הזיכרון, ובמקום שאין לפניה מקור, היא אומרת זאת.</p>
+            <p class="small">63 ספרים ומהדורות עד כה: כתבי האר"י, הזוהר, ספר יצירה ומפרשיו, מאמרי חב"ד, וספרי
+            אבולעפיה ביותר ממהדורה אחת.</p>
           </div>
-        </aside>
+          <div class="textbox paper">
+            <p class="he-text">זה השם המפורש שם ע"ב יוצא מן הפסוק ויסע ישר ומן פסוק ויבא הפוך ומן פסוק ויט ישר</p>
+            <span class="addr">chayei-haolam-haba 1.34</span>
+          </div>
+        </div>
+      </li>
+      <li>
+        <h3>קוראים את מה שאינו מועתק</h3>
+        <div class="row">
+          <div>
+            <p>כמה מן המהדורות הטובות ביותר הן קובצי PDF שהגופנים שלהם אינם נושאים אותיות. מעתיקים את כותרת
+            השער הראשון של <i>ספר הצירוף</i>, וזה מה שיוצא. הבינה המלאכותית קוראת את הדף, מוצאת איזו אות מייצג
+            כל קוד בגופן, ומפענחת את המהדורה כולה מן האותיות שלה עצמה.</p>
+            <p class="small">ההעתק הגולמי אינו נוגע: כל תיקון נרשם בשורתו.</p>
+          </div>
+          <div class="decode paper">
+            <span class="garble">äùòø äøàùåï</span>
+            <span class="arrow">פוענח מן הגופן של המהדורה</span>
+            <span class="clean">השער הראשון</span>
+            <span class="file">sefer-hatzeruf.corrections.yaml · L1020</span>
+          </div>
+        </div>
+      </li>
+      <li>
+        <h3>מחשבים, ובודקים מול הדף</h3>
+        <div class="row">
+          <div>
+            <p>שלושה פסוקים של ע"ב אותיות: הראשון ישר, השני הפוך, השלישי ישר, אות אחר אות, נותנים ע"ב שמות של
+            שלוש אותיות. הקוד בונה אותם מן הכלל ומעמיד אותם מול הטבלה שהספר מדפיס. הבדל הוא ממצא: טעות דפוס
+            נשמרת כפי שנדפסה ומסומנת, ולעולם אינה מוחלקת.</p>
+            <div class="check"><b>✓</b><span>שם ע"ב: שלושה פסוקים, 216 אותיות, מכ"א אותיות שונות. <b>מתאים</b>
+            לחיי העולם הבא 1.34–1.35. אחת מ-23 שיטות שנבדקו כך.</span></div>
+          </div>
+          <figure>
+            <div class="figpaper paper"><img src="../assets/home/grid72.svg" width="572" height="420" loading="lazy"
+              alt="ע&quot;ב השמות בשלוש מערכות של שלוש שורות, שמונה שמות בשורה, וארבע הפינות מסומנות."></div>
+            <figcaption>ע"ב השמות, שמונה בשורה, כפי שהקורס מצייר אותם מן הכלל; בפינות המוצללות, אומר הספר, יוצאים
+            שמות נוספים (1.35).</figcaption>
+          </figure>
+        </div>
+      </li>
+      <li>
+        <h3>מבארים, ומראים לקורא</h3>
+        <div class="row">
+          <div>
+            <p><b>ההזכרה, כפי שהספר מתאר אותה.</b> כל אות של ע"ב השמות נאמרת על ניקודה, בנשימה ארוכה אחת, והראש
+            נע עם הניקוד. הקטע מראה את שני השמות הראשונים, והו וילי: כל אות על ניקודה, טבעת הנשימה מתמלאת, והראש
+            נראה מלמעלה ומן הצד; בחולם, הנקודה שמעל האות, הראש עולה. בין אות לאות, מנוחה.</p>
+            <ul class="quotes">
+              <li><span class="he-text">והחל להזכיר בכוונה שלימה בניגון ישר ונחמד ונעים</span>
+                <span class="en"><span class="addr">1.169</span></span></li>
+              <li><span class="he-text">תניע ראשך לצד מעלה כנגד השמים, וסגור עיניך ופתח פיך ויאירו דבריך</span>
+                <span class="en">בחולם <span class="addr">1.171</span></span></li>
+              <li><span class="he-text">בין כל אות ואות יש לך רשות להמתין</span>
+                <span class="en"><span class="addr">1.171</span></span></li>
+            </ul>
+            <p class="small">היישום פורש כל שלב שהטקסט מתאר, כדי שהקורא יראה מה פירוש המילים: כל ע"ב השמות
+            בסדרם, כל אות, ניקוד ותנועה כפי שהספר נותן אותם וכפי שמהדורת גרוס מדפיסה את טבלאותיה. זהו לימוד של
+            הטקסט. <a href="tzeruf/hazkara.html">ההזכרה כולה</a> · <a href="tzeruf/">עשר התחנות</a></p>
+          </div>
+          <figure>
+            <video src="../assets/home/recitation.mp4" poster="../assets/home/recitation.jpg" width="800" height="608"
+              muted loop playsinline autoplay preload="none" data-inview
+              aria-label="יישום ההזכרה: האות על ניקודה, טבעת הנשימה מתמלאת, הראש נע."></video>
+            <figcaption>מתוך יישום ההזכרה: שני הראשונים מע"ב השמות. כל אות בנשימה אחת, על ניקודה; הראש נע עם
+            הניקוד.</figcaption>
+          </figure>
+        </div>
+      </li>
+    </ol>
+    <p><a class="btn" href="tzeruf.html">חכמת השם: כל שיטה, מחושבת ומצוירת</a>
+       <a class="btn" href="how.html">השיטה כולה</a></p>
+  </section>
+
+  <!-- ───────── ידע שגדל ───────── -->
+  <section id="knowledge" aria-labelledby="h-know">
+    <p class="kicker">ידע שגדל</p>
+    <h2 id="h-know" style="font-size:32px;margin:0 0 8px">כל טקסט משאיר אחריו הבנה</h2>
+    <p class="prose">מה שהבינה המלאכותית לומדת מטקסט נכתב ונבדק, כדי שהטקסט הבא יתחיל ממקום מתקדם יותר. פירוש
+    הצמצום שפתחתם למעלה נכנס למילון משער היחוד; כשנפתח הקטע של עץ חיים, הוא כבר היה שם.</p>
+    <div class="chain" aria-label="איך מונח עובר מטקסט לטקסט">
+      <div><b>שער היחוד</b>נלמד ומבואר, פרק יג</div>
+      <span class="arr" aria-hidden="true">←</span>
+      <div><b>המילון</b>צמצום: פירושו, והמילים המדויקות שהוא נשען עליהן</div>
+      <span class="arr" aria-hidden="true">←</span>
+      <div><b>עץ חיים 1.2.2</b>נפתח למעלה, ממה שכבר הובן</div>
+    </div>
+    <div class="counters">
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/sources.yaml"><b>63</b><span>ספרים ומהדורות בספרייה, שמורים שלמים</span><i>לספרייה</i></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md"><b>100</b><span>מונחים, כל פירוש נשען על מילים מדויקות של מקור</span><i>למילון</i></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/figures.yaml"><b>31</b><span>טבלאות, גלגלים וציורים של המקורות, רשומים ונבדקים</span><i>לציורים</i></a>
+      <a href="how.html#illustrate"><b>23</b><span>שיטות של האותיות, מחושבות ונבדקות מול טבלאות המקורות</span><i>לבדיקות</i></a>
+    </div>
+  </section>
+
+  <!-- ───────── מה אנו עושים ───────── -->
+  <section class="program" id="program" aria-labelledby="h-prog">
+    <p class="kicker">מה אנו עושים</p>
+    <h2 id="h-prog">ארבעה תחומי עבודה</h2>
+    <div class="lines">
+      <div>
+        <span class="ln">1</span>
+        <h3>הספרים, נקראים</h3>
+        <p>כל ספר נפתח כפי שהעמוד הזה מראה: מפוענח במקום שאינו מועתק, כל מראה מקום נבדק, מה שהוא מונה מחושב, מה
+        שהוא מתאר מצויר, והכול מבואר.</p>
+        <p class="out">מהדורות, ביאורים, ספרי לימוד, ציורים.</p>
       </div>
-      <div class="thumbs" id="thumbs"></div>
+      <div>
+        <span class="ln">2</span>
+        <h3>מסגרת של המושגים</h3>
+        <p>המונחים, השיטות והמבנים של פנימיות התורה מסודרים לגוף ידע אחד, כל פירוש נשען על מילים מדויקות של מקור,
+        בדיוק שמאפשר להעמידם לצד מושגי הפילוסופיה והמדע.</p>
+        <p class="out">המילון, רשימת הציורים והשיטות.</p>
+      </div>
+      <div>
+        <span class="ln">3</span>
+        <h3>עיונים</h3>
+        <p>האין סוף והסופי, האותיות והמספר, הנשמה ולבושיה: כל נושא נחקר בכל הספרים שעוסקים בו, כל טענה בלשון
+        המקורות עצמם, לקוראים בפילוסופיה ובמדעים.</p>
+        <p class="out">עיונים מן המקורות.</p>
+      </div>
+      <div>
+        <span class="ln">4</span>
+        <h3>לקהל רחב</h3>
+        <p>מה שנלמד, נלמד הלאה: חוברות לשיעורים, תרגומים ושיעורים מוקלטים, כדי שפנימיות התורה תביא חיות חדשה ללב
+        ולמוח, ולעבודת ה'.</p>
+        <p class="out">חוברות, דפי לימוד, תרגומים, פרקים מוקלטים.</p>
+      </div>
     </div>
-    <p class="more-pages">ההגהה המלאה, חוברת המקורות, דפי הלימוד ושאר העבודות: <a href="library.html">הספרים</a>.</p>
-
-  </section>
-
-  <!-- ───────────────────────── להקדיש ───────────────────────── -->
-  <section id="partner" class="block">
-    <h2>מה אפשר להקדיש</h2>
-    <ul class="dedicate">
-      <li><b>הערה או שיעור</b>, עד הדפוס</li>
-      <li><b>חלק מן התפילה</b>: הציצית, התפילין, קריאת שמע</li>
-      <li><b>תרגום</b> של חוברת או של ביאור</li>
-      <li><b>סדרת שיעורים מוקלטים</b>, עם כתוביות, לכיתות</li>
-      <li><b>כרך</b>: תפילת השחר, שער היחוד</li>
-      <li><b>שנה של התוכנית</b></li>
-    </ul>
-    <div class="cta-band">
-      <h3>בחרו את החלק שלכם</h3>
-      <p>כל החלקים, מאמר אחר מאמר, ומה כל אחד כולל.</p>
-      <a class="btn primary" href="dedicate.html">לכל ההקדשות</a> <a class="btn" href="mailto:esoterics611@gmail.com?subject=%D7%AA%D7%9E%D7%99%D7%9B%D7%94%20%D7%91%D7%A1%D7%A4%D7%A8%20%D7%A4%D7%95%D7%A8%D7%92%D7%B3">כתבו לנו</a>
-    </div>
-    <p class="small">מלמדים, מוסדות, חוקרים והוצאות לאור שרוצים להשתמש בחומרים או לעבוד על
-    הספרים: אותו כפתור. איך העבודה נעשית, צעד אחר צעד: <a href="how.html">איך זה נעשה</a>.</p>
-  </section>
-  <!-- ───────────────────────── מי ───────────────────────── -->
-  <section id="who" class="block">
-    <h2>מי עומד מאחורי זה</h2>
-    <p class="prose">ספר פורג' הוא עבודתו של <span lang="en" dir="ltr">Ronnie Rendel</span>:
-    <a href="https://esoterics611.github.io/ronnie/">הדף שלו</a> (באנגלית) ·
-    <a href="https://github.com/Esoterics611">הקוד שלו ב־GitHub</a>.</p>
-  </section>
-
-  <!-- ───────────────────────── שני החלקים האחרים ───────────────────────── -->
-  <section id="more" class="block">
-    <div class="parts">
-      <a class="part" href="library.html"><span class="part-kicker">הספרים</span>
-        <b>כל העבודות, עמוד אחר עמוד</b>
-        <span>ביאור תפילת השחר, לבושי הנשמה עם חוברת המקורות ודפי הלימוד, שבחי הבעש"ט בשלוש שפות,
-        השיעורים על שער היחוד, המילון, ומה בא אחר כך.</span></a>
-      <a class="part" href="how.html"><span class="part-kicker">איך זה נעשה</span>
-        <b>משיעור מוקלט לדף מודפס</b>
-        <span>התהליך, הבדיקות וההגהות, סוכן הבינה המלאכותית והכללים שלו, והקוד הפתוח.</span></a>
+    <div class="actions">
+      <a class="btn primary" href="mailto:esoterics611@gmail.com?subject=%D7%9E%D7%97%D7%A7%D7%A8%20%D7%91%D7%A1%D7%A4%D7%A8%20%D7%A4%D7%95%D7%A8%D7%92%D7%B3">לעבוד עם המכון</a>
+      <a class="btn" href="give.html">לתמוך במחקר</a>
     </div>
   </section>
 
-  <!-- ───────────────────────── יוטיוב ───────────────────────── -->
-  <section id="youtube" class="block">
-    <h2>מן החוברות אל יוטיוב</h2>
-    <p class="prose">סיפורי שבחי הבעש"ט נכתבים מחדש בעברית פשוטה, מתורגמים לאנגלית ולצרפתית משפט
-    אחר משפט, נקראים בקול, ונעשים לסרטונים עם כתוביות ופרקים. כלי הוצאה לאור, שרק בעל המיזם
-    משתמש בו ומחובר לחשבון הגוגל שלו, מעלה אותם לערוץ היוטיוב של המיזם (בינתיים כפרטיים, שניים
-    ביום), מוסיף כל אחד לרשימת ההשמעה של שפתו, וקורא את רשימת ההעלאות של הערוץ כדי לשמור את
-    רישום המיזם. הוא אינו קורא, משנה או מוחק סרטונים של אחרים, ואינו מוצע כשירות לאחרים
-    (<a href="../privacy.html">מדיניות הפרטיות</a>, באנגלית).</p>
-    <p class="small">הפרקים עד כה, באנגלית ובצרפתית: <a href="library.html#episodes">הספרים</a>.</p>
-    <p class="small">ספר פורג' משתמש בשירותי ה־API של יוטיוב. בשימוש בו אתם מסכימים ל<a href="https://www.youtube.com/t/terms">תנאי השירות של יוטיוב</a>,
-    ו<a href="https://policies.google.com/privacy">מדיניות הפרטיות של גוגל</a> חלה.</p>
+  <!-- ───────── ומשם לדפוס ───────── -->
+  <section id="prints" aria-labelledby="h-prints">
+    <p class="kicker">ומשם לדפוס</p>
+    <h2 id="h-prints" style="font-size:32px;margin:0 0 8px">מאותם קבצים בדוקים, אל יד הלומד</h2>
+    <p class="prose">חוברות מקופלות ומהודקות לשיעור, ספר לימוד, דפי לימוד, תרגומים ושיעורים מוקלטים, נבנים בתוכנה
+    ונבדקים מול תקן דפוס. לחצו על כריכה כדי לדפדף.</p>
+    <div class="covers">
+      <a href="library.html#ko-tevarchu"><img src="../samples/ko-tevarchu/booklet-01-t.webp" alt="כריכת כה תברכו" loading="lazy"><b>כה תברכו</b><span>ברכת כהנים בכתבי אבולעפיה · 52 עמודים</span></a>
+      <a href="library.html#tzeruf"><img src="../samples/chochmat-hatzeruf/book-01-t.webp" alt="שער חכמת הצירוף" loading="lazy"><b>חכמת הצירוף</b><span>ספר הלימוד של הצירוף · 243 עמודים</span></a>
+      <a href="library.html#padah"><img src="../samples/padah-beshalom/booklet-01-t.webp" alt="כריכת פדה בשלום" loading="lazy"><b>פדה בשלום</b><span>מאמר אדמו"ר האמצעי, מבואר · 72 עמודים</span></a>
+    </div>
+    <div class="pipeline" aria-label="איך שיעור נעשה חוברת">
+      <span>דף מצולם</span>←<span>שיעור מוקלט</span>←<span>מתומלל ומותאם לטקסט</span>←<span>הביאור נכתב</span>←<span>הגהה</span>←<span>חוברת A5</span>
+    </div>
   </section>
 
+  <!-- ───────── הסיום: למה לומדים, בלשון הספרים ───────── -->
+  <section class="closing paper" aria-label="למה לומדים">
+    <p class="kicker" style="color:#8b7550">למה זה חשוב</p>
+    <p class="he-text">ובגין דעתידין ישראל למטעם מאילנא דחיי, דאיהו האי ספר הזהר, יפקון ביה מן גלותא ברחמי</p>
+    <p><span class="addr">Zohar, Nasso 6.1 (רעיא מהימנא)</span></p>
+    <div class="actions">
+      <a class="btn primary" href="library.html">להתחיל ללמוד</a>
+      <a class="btn" href="../padah">להצטרף ללומדי פדה בשלום</a>
+      <a class="btn" href="give.html">לעזור להפיץ</a>
+    </div>
+  </section>
+
+  <!-- ───────── הכול פתוח ───────── -->
+  <section id="open" aria-labelledby="h-open" style="margin-bottom:56px">
+    <h2 id="h-open" style="font-size:24px;margin:0 0 6px">מי אנחנו</h2>
+    <p class="prose">הכול פתוח: הקוד, הכללים שהבינה המלאכותית פועלת לפיהם, הספרייה, המילון והקבצים של כל שיעור נמצאים
+    ב־<a href="https://github.com/Esoterics611/sefer-forge">github.com/Esoterics611/sefer-forge</a>. את ספר פורג' מנהל
+    רוני רנדל. חוקרים, מוסדות, מלמדים ומוציאים לאור שרוצים לקחת חלק במחקר או להשתמש בעבודתו:
+    <a href="mailto:esoterics611@gmail.com?subject=%D7%A1%D7%A4%D7%A8%20%D7%A4%D7%95%D7%A8%D7%92%D7%B3">כתבו לנו</a>.</p>
+  </section>
 </main>
-
-<div class="lightbox" id="lightbox" hidden>
-  <div class="lb-bar">
-    <span><span id="lb-count"></span> <span class="lb-hint">· גררו כדי לזוז</span></span>
-    <span class="lb-buttons">
-      <button id="lb-prev" aria-label="העמוד הקודם">‹</button>
-      <button id="lb-next" aria-label="העמוד הבא">›</button>
-      <button id="lb-close" aria-label="סגירה">✕</button>
-    </span>
-  </div>
-  <div class="lb-scroll"><img id="lb-img" alt=""></div>
-</div>
 
 <footer>
   <a href="library.html">הספרים</a>
   <a href="how.html">איך זה נעשה</a>
+  <a href="give.html">לתרום</a>
   <a href="../privacy.html">מדיניות פרטיות</a>
   <a href="../terms.html">תנאי שימוש</a>
-  <a href="mailto:esoterics611@gmail.com?subject=%D7%AA%D7%9E%D7%99%D7%9B%D7%94%20%D7%91%D7%A1%D7%A4%D7%A8%20%D7%A4%D7%95%D7%A8%D7%92%D7%B3">יצירת קשר (esoterics611@gmail.com)</a>
+  <a href="mailto:esoterics611@gmail.com?subject=%D7%A1%D7%A4%D7%A8%20%D7%A4%D7%95%D7%A8%D7%92%D7%B3">יצירת קשר (esoterics611@gmail.com)</a>
   <a href="../" lang="en">English</a>
   <div>© 2026 Ronnie Rendel · Sefer Forge</div>
 </footer>
-
-<script>
-window.SF_VIEWER = {
-  start: 'koTevarchu',
-  rtl: true,
-  t: { page: 'עמוד', of: 'מתוך' },
-  docs: {
-    koTevarchu: {
-      name: 'החוברת כה תברכו', label: 'כה תברכו',
-      dir: '../samples/ko-tevarchu/', prefix: 'booklet',
-      pdf: '../samples/ko-tevarchu/ko-tevarchu.pdf',
-      pages: [
-        ["השער (עמ׳ א)", "ידי הכהן ואותיות השם על אצבעותיו, כפי שהן מצוירות בנר אלהים; ותכלית הספר בלשונו: ״כדי שיהיה יודע ומכיר מה שהוא עושה בשעה שיברך את העם״."],
-        ["תוכן (עמ׳ ב)", "ארבעה עשר פרקים: תשעה מספר שומר מצוה; ״השם על הידיים״, מנר אלהים המיוחס לו וממספרים אחרים שלו (ספר המלמד, חיי הנפש, אור השכל, מפתח השמות, מצרף השכל); והחתימה."],
-        ["א. כדי שיהיה יודע מה הוא עושה (עמ׳ ג)", "כל פרק נפתח בעיקרי הדברים בלשון פשוטה, ואחריהם הטקסט והערות קצרות באות קטנה. כאן ההקדשה: הספר נכתב לבקשת כהן צעיר מן הגליל."],
-        ["ב. כה תברכו: בשם המפורש (עמ׳ ו)", "הברכה תלויה בשם. אבולעפיה בוחן אותה בארבע השאלות של הפילוסופים: חומרה, צורתה, הפועל אותה ותכליתה."],
-        ["כ״ה וכהני״ם (עמ׳ כב)", "סוד נשיאות כפיים בעשר אצבעות הידיים, חמש כנגד חמש; ה׳ פעמים ה׳ עולה כ״ה, ה׳ פעמים כ״ה עולה כהני״ם. החשבון במסגרת, לצד הטקסט."],
-        ["ו. אור הפנים (עמ׳ כג)", "הפסוק הראשון נקרא באותיותיו: ראשי התיבות עולים 26, כמו השם; סופי התיבות 45, כמו השם במילואו, וכמו ״אדם״."],
-        ["ז. וישם לך שלום (עמ׳ כו)", "השער השלישי: השלום, אחרון המידות, ולכן סוף כל הברכות; ואחרי ברכת כהנים, ״שים שלום״."],
-        ["ידי הכהן (עמ׳ לו)", "מתוך נר אלהים: חלוקת האצבעות בשעת הברכה, שני זוגות בכל יד והאגודלים לבדם; האותיות א, ה, ו, י עליהן, והציור כפי שהוא נדפס במהדורה."],
-        ["שלוש הויות (עמ׳ מ)", "מתוך חיי הנפש: אח״ד, האחד ושתים עשרה הנשפעות ממנו; והשם שלוש פעמים, שם בן שתים עשרה אותיות, ״כמו שהם בעצמם בלא צרוף״, מצויר בטבלה."],
-        ["שלושת הזמנים (עמ׳ מא)", "״היה לפני האדם, והוה עם האדם, ויהיה אחר אדם״. שלושת הפסוקים כנגד העבר, ההווה והעתיד: יברכך ״לברך מה שעבר״, יאר ״להאיר מה שעומד״, ישא ״לישא העתיד״."],
-        ["אחד ומשולש (עמ׳ מג)", "״כמו ששמו אחד משולש, וכמו שעמו אחד ומשולש, כהנים לוים וישראל״. ואחריו, מתוך מפתח השמות, שתים עשרה הדרכים לסדר את אותיות השם, שש בכל שורה, כפי שהן נדפסות."],
-        ["היסודות תחת כה (עמ׳ מו)", "מתוך מצרף השכל, פירושו לספר נבואה שכתב: אש, רוח, מים ועפר, ״כה״ תחת כל אחד, ובתחתית שלושת הזמנים. עמוד לעצמו."],
-        ["ברכתו לקוראו (עמ׳ מט)", "סוף שומר מצוה, אל הכהן הצעיר שבשבילו נכתב; ואחריו, מסוף חיי הנפש, ברכתו השזורה בשלושת הפסוקים: ״ואם תשמור מצותי זאת בלבבך...״."],
-        ["שלושת הפסוקים במניין (עמ׳ נא)", "אחרי סוף המונחים, שלושת הפסוקים בניקוד ובטעמים כפי שהם במסורה, ותיבותיהם ואותיותיהם במניין: 15 תיבות ו־60 אותיות, 75, ״והכל כה״ן״."],
-        ["הכריכה האחורית (עמ׳ נב)", "בלשון הספר עצמו: למה נכתב, גמול יודעי השם במניינו, ו״ותהיינה עשר ספירות בשתי ידיך״."]
-      ]
-    },
-    biur: {
-      name: 'ביאור תפילת השחר', label: 'תפילת השחר',
-      dir: '../samples/kavanot-shacharit/', prefix: 'biur', pdf: null,
-      pages: [
-        ['השער והמבוא (עמ\' 1)', 'תפילת השחר על פי האר"י: סדר אחד מראשו ועד סופו, דרך ארבעת העולמות עד הזיווג העליון וחזרה למטה. ובנפרד, תחת "בנפש האדם", מה הוא בנפש המתפלל.'],
-        ['המבוא, המשך (עמ\' 2)', 'מה התפילה פועלת בימי החול. לשון שער הכוונות מובא כפי שהוא נדפס, והמילים שהביאור נשען עליהן מסומנות.'],
-        ['1. השכמה, נטילת ידיים וברכות השחר (עמ\' 11)', 'היום מתחיל בתחתית העולם התחתון. שני המעשים הראשונים של הבוקר מפרידים את הקליפה משלוש הספירות האחרונות של העשייה, מבחוץ ומבפנים.'],
-        ['2. ציצית וטלית (עמ\' 18)', 'המעשה השני של הבוקר כנגד עולם היצירה: הטלית הקטן והטלית הגדול, ושני המקיפים שבטלית עצמה.'],
-        ['3. תפילין (עמ\' 25)', 'תפילין של ראש כנגד האצילות: מוחין דזעיר אנפין, ארבעת הבתים של הראש והבית האחד של היד.'],
-        ['5. הקדיש ועניית אמן (עמ\' 39)', 'הקדיש כמעבר מעולם אחד לעולם שמעליו, ומה פועלת כל עניית הקהל.'],
-        ['7. ברכות קריאת שמע (עמ\' 53)', 'הברכות מסודרות על שבעת היכלות הבריאה, כמו בזוהר פרשת פקודי, עד היכל האהבה.'],
-        ['8. קריאת שמע (עמ\' 57)', 'למה קריאת שמע בתפילת השחר, ושלושה דברים הנעשים בה; העלייה שאינה נעשית בלי מסירות נפש.']
-      ]
-    },
-    pamphlet: {
-      name: 'החוברת', label: 'החוברת',
-      dir: '../samples/levushei-haneshama/', prefix: 'pamphlet',
-      pdf: '../samples/levushei-haneshama/levushei-haneshama-pamphlet.pdf',
-      pages: [
-        ['שער (עמ\' 1)', 'לשון אדמו"ר נ"ע בעצמו: לבושי הנשמה, מקורותיו בעץ חיים, וביאור.'],
-        ['תוכן (עמ\' 2)', 'הנוסח, ההקדמה, וחלק לכל הערה, בשם קטע עץ החיים שהיא מבארת ובנושאה; ואחריהם הנספח.'],
-        ['הנוסח (עמ\' 3)', 'ההגהה בשלמותה, כפי שהמהדורה מדפיסה אותה. כל אות קטנה מורה על ציון ומובילה להערה המבארת אותו.'],
-        ['הקדמה (עמ\' 8)', 'מקומה של ההגהה: מן הזוהר נשמע כביכול שהתורה והמצוות עצמן הן לבושי הנשמה; ההגהה מדייקת מהם הלבושים.'],
-        ['פתיחת הערה א\' (עמ\' 10)', 'עץ חיים, שער מ"ט, פרק ה\': הגוף האמיתי מקליפת נוגה. קטע ההגהה, המקור שהיא מציינת מובא לעצמו, ומתחת לקו הביאור.'],
-        ['פתיחת הערה ב\' (עמ\' 13)', 'עץ חיים, שער כ"ו, פרק א\': הצורה, הצלם והחומר; ירידת הנשמה, דוגמת גלות השכינה.'],
-        ['פתיחת הערה ג\' (עמ\' 16)', 'עץ חיים, שער ל"ט, דרוש א\': התפילה, העלאת מ"ן; אדם אחד מראשו ועד רגליו, עד ביאת המשיח.'],
-        ['הנספח (עמ\' 19)', 'הוספות לביאור הערה ג\', מודפסות בשלמותן בסוף, כדי שההערות עצמן יישארו קצרות.']
-      ]
-    }
-  }
-};
-</script>
-<script src="../viewer.js"></script>
-<script>
-/* קישורים הפותחים מסמך במציג (data-open = מפתחו ב־SF_VIEWER.docs). */
-document.querySelectorAll('[data-open]').forEach(function (a) {
-  a.addEventListener('click', function () {
-    var tab = document.querySelector('#viewer .tabs [data-doc="' + a.getAttribute('data-open') + '"]');
-    if (tab) tab.click();
-  });
-});
-</script>
+<script src="../story.js"></script>
 </body>
 </html>

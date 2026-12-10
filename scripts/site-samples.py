@@ -4,7 +4,7 @@
     python scripts/site-samples.py            # every sample whose PDF is built
     python scripts/site-samples.py handout-he # one of them, by key in SAMPLES
 
-The home page (site/index.html, and the Hebrew page site/he/index.html) shows
+The Give page (site/give.html, and the Hebrew page site/he/give.html) shows
 the work page by page in one viewer. Each sample here is a printed PDF and the
 pages of it the viewer shows:
 
@@ -144,7 +144,7 @@ def main(argv: list[str]) -> int:
         print("unknown sample(s): " + ", ".join(unknown) + "; known: " + ", ".join(SAMPLES))
         return 2
     ok = [build(k) for k in keys]
-    print("Now check the page captions (DOCS) in site/index.html and site/he/index.html.")
+    print("Now check the page captions (DOCS) in site/give.html, site/he/give.html and the library pages.")
     return 0 if all(ok) else 1
 
 

@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="8zqTUsFKb730rmOPOJ-r7Id1CpSFK6hIFqhZcgQx0J8">
-<title>Sefer Forge</title>
-<meta name="description" content="Sefer Forge researches, explains and translates the inner Torah (Pnimiyut HaTorah), the Kabbalah of the Arizal and Chassidus, and turns it into teaching materials: books, pamphlets, source packs, translations and narrated lessons. Every quotation exact, every source set in.">
+<title>Sefer Forge · a research institute for the esoteric Torah and AI</title>
+<meta name="description" content="Sefer Forge is a research institute studying the esoteric texts of the Torah with AI and a process of its own: the Kabbalah of the Arizal, Chassidus, Sefer Yetzirah and the works of R. Avraham Abulafia, read exactly, computed, drawn and explained, so that what they know can speak to modern philosophy and science, and reach a wide audience.">
 <link rel="alternate" hreflang="en" href="https://esoterics611.github.io/">
 <link rel="alternate" hreflang="he" href="https://esoterics611.github.io/he/">
-<meta property="og:title" content="Sefer Forge: the inner Torah, explained and taught">
-<meta property="og:description" content="Research, explanation and translation of Pnimiyut HaTorah, and the teaching of Tefillah with meaning. Every quotation exact, every source set in.">
+<meta property="og:title" content="Sefer Forge: the esoteric Torah, studied with AI">
+<meta property="og:description" content="A research institute studying the esoteric texts of the Torah with AI, every quotation checked at its address.">
 <meta property="og:image" content="https://esoterics611.github.io/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,227 +21,341 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="story.css">
 </head>
-<body class="home">
+<body class="home story">
 <header>
   <img src="assets/logo.webp" alt="Sefer Forge logo">
-  <a class="name" href="./">Sefer Forge</a>
+  <a class="name" href="./" aria-current="page">Sefer Forge</a>
   <nav>
-    <a class="nav-part" href="./" aria-current="page">Give</a>
+    <a class="nav-part" href="tzeruf.html">The wisdom of the Name</a>
     <a class="nav-part" href="library.html">The texts</a>
     <a class="nav-part" href="how.html">How it is made</a>
     <a class="lang-toggle" href="he/" lang="he" hreflang="he">עברית</a>
-    <a class="nav-give" href="dedicate.html">Support</a>
+    <a class="nav-give" href="give.html">Give</a>
   </nav>
 </header>
 
 <main>
-  <!-- ───────── Readers who scanned the booklet's code: to the discourse's group (docs/onboarding.md) ───────── -->
-  <a class="join-band" href="padah">
-    <span class="jb-text"><b>Read Padah Beshalom?</b> Its readers meet in an open group: one tap, no sign-up.</span>
-    <span class="btn primary">✋ Join the group</span>
-  </a>
-
-  <h1 class="tagline">The inner Torah, explained with exactness and taught with life.</h1>
-  <p class="lead">We explain the Kabbalah of the Arizal and Chassidus from their sources,
-  every quotation exact, and turn it into printed booklets, translations and lessons.</p>
-
-  <!-- give-band:start (scripts/build-dedications.py writes this band from dedications/dedications.yaml) -->
-  <section class="give-band" id="support" aria-label="Support the work">
-    <p class="gb-text"><b>Support the work</b> More booklets in print, the morning prayer explained to its end, and the translations. Dedicate a part in honour of someone dear, for their merit or in memory.</p>
-    <div class="gb-btns">
-      <a class="btn primary" href="dedicate.html">Dedicate a part</a>
-      <a class="btn" href="mailto:esoterics611@gmail.com?subject=Dedication%3A%20Sefer%20Forge%20%C2%B7%20Support%20the%20work">Write to us</a>
-    </div>
-  </section>
-  <!-- give-band:end -->
-
-  <!-- ───────── New: the booklet כה תברכו (008), featured (Ronnie, 2026-12-06). Its words: the text's own
-       first (to its reader; three lines of it), then what is inside; never about the author. ───────── -->
-  <section id="ko-tevarchu" class="feature">
-    <a class="feature-cover" href="#work" data-open="koTevarchu">
-      <img src="samples/ko-tevarchu/booklet-01.webp" width="1240" height="1754"
-           alt="The cover of Ko Tevarchu: the kohen's hands with the letters of the Name on the fingers">
-    </a>
+  <!-- ───────── Hero: the purpose, and the wheel of the 231 gates drawn from its rule (story.js) ───────── -->
+  <section class="hero2" aria-labelledby="h-hero">
     <div>
-      <p class="feature-kicker">New · a booklet in Hebrew · 52 pages</p>
-      <h2><span class="he-big" lang="he" dir="rtl">כה תברכו</span> Ko Tevarchu, “Thus shall you bless”</h2>
-      <p class="feature-sub">The power and the secret of the Priestly Blessing, in the writings of
-      R. Avraham Abulafia</p>
-      <p class="dedication">
-        <span class="he" lang="he">״למלאת רצון הבחור הנחמד המשכיל [...] שחלה פני לחבר לו חבור על דרכי
-        ברכת כהנים כדי שיהיה יודע ומכיר מה שהוא עושה בשעה שיברך את העם״</span>
-        <span class="tr">“To fulfil the wish of the dear and understanding young man [...] who asked me to
-        write him a work on the ways of the Priestly Blessing, so that he would know and recognize what he
-        is doing at the moment he blesses the people.”</span>
-        <cite>Shomer Mitzvah, from the dedication</cite>
-      </p>
-      <ul class="pearls">
-        <li><span class="he" lang="he">״ותהיינה עשר ספירות בשתי ידיך״</span>
-          <span class="tr">“And the ten sefirot shall be in your two hands.”</span>
-          <cite>Shomer Mitzvah, gate 3</cite></li>
-        <li><span class="he" lang="he">״וסוד הכהנים חמש שמות הקדש. ה' פעמים ה' עולה כ"ה ה' פעמים כ"ה עולה
-          כהני"ם.״</span>
-          <span class="tr">“The secret of the kohanim is five holy names. Five times five comes to
-          <bdi lang="he">כ״ה</bdi>; five times <bdi lang="he">כ״ה</bdi> comes to <bdi lang="he">כהנים</bdi>.”</span>
-          <cite>Shomer Mitzvah, gate 1</cite></li>
-        <li><span class="he" lang="he">״ומספר אותיותיה ס' ותיבותיה י"ה והכל כה"ן״</span>
-          <span class="tr">Of the Priestly Blessing: “Its letters number sixty and its words fifteen, and
-          the whole of it, <bdi lang="he">כה״ן</bdi>.” Sixty and fifteen are seventy-five, the number of
-          <bdi lang="he">כהן</bdi>, kohen.</span>
-          <cite>Mafteach HaShemot, end of parashat Bo</cite></li>
-      </ul>
-      <p class="inside">Fourteen chapters. In <i>Shomer Mitzvah</i>, his book on the blessing, it is the
-      one mitzvah that weighs as much as the whole Torah, done with the mouth, the heart and the hands.
-      The kohen spreads ten fingers, five against five; the blessing comes in the Name said as it is
-      written, as in the Temple; the three verses are read word by word, letter by letter and number by
-      number; and peace, the last of the attributes, is the end of every blessing. A second part, from
-      other works of his and from <i>Ner Elohim</i>, attributed to him, brings the Name to the kohen’s
-      hands. Each chapter opens with its bottom line in plain Hebrew, short notes walk a first reader
-      through, and every word of the text was read against the printed page of the edition.</p>
+      <p class="kicker">A research institute</p>
+      <h1 id="h-hero">The esoteric Torah, studied with AI.</h1>
+      <p class="purpose">Sefer Forge studies the esoteric texts of the Torah with AI and a process of its own, so that
+      what they know can speak to modern philosophy and science, and reach a wide audience with new vitality,
+      <i>chayut</i>, in the service of Hashem.</p>
+      <p class="how">The texts: the Kabbalah of the Arizal, Chassidus, Sefer Yetzirah and the works of R. Avraham
+      Abulafia. The AI computes what they count, draws what they describe and explains them, held to one rule: every
+      word it quotes comes from the source, at its address, and is checked.</p>
       <div class="actions">
-        <a class="btn primary" href="#work" data-open="koTevarchu">Turn the pages</a>
-        <a class="btn" href="samples/ko-tevarchu/ko-tevarchu.pdf" target="_blank" rel="noopener">The whole booklet (PDF)</a>
+        <a class="btn primary" href="#question">See a text open</a>
+        <a class="btn" href="#program">What we do</a>
+      </div>
+    </div>
+    <figure class="wheel-wrap" style="margin:0">
+      <svg id="wheel" class="wheel" viewBox="0 0 500 500" data-label="gates" role="img"
+           aria-label="The 22 letters on a wheel. The wheel turns through 22 axes; at each, the letters facing each other pair. In all, 231 pairs, the 231 gates."></svg>
+      <p class="verse he-text" style="text-align:center;margin-top:4px" lang="he">עשרים ושתים אותיות יסוד קבועות בגלגל ברל"א שערים</p>
+      <p class="verse-en" style="text-align:center;margin-bottom:8px">“Twenty-two foundation letters, fixed in a wheel, in 231 gates.” Sefer Yetzirah 2:4</p>
+      <figcaption class="wheel-cap">The wheel turns, and at each turn the letters facing each other pair up:
+      “alef with all of them and all of them with alef” (2:5). In 22 turns every letter meets every other once,
+      22 × 21 ÷ 2 = 231. Drawn here by code from that rule. <button id="wheel-again" type="button">Turn it again</button></figcaption>
+    </figure>
+  </section>
+
+  <!-- ───────── A question, and a text that answers it: the reader opens a line of Etz Chaim ───────── -->
+  <section class="question" id="question" aria-labelledby="h-q">
+    <p class="kicker">The method, on one line</p>
+    <h2 id="h-q">A line of Etz Chaim, opened</h2>
+    <p class="sub">Etz Chaim opens with how a world came to be within the Infinite. Here is its first passage, as the
+    edition prints it, abbreviations and all. <b>Tap the marked words</b> and the text opens, from what the institute's
+    lexicon already holds.</p>
+
+    <div class="opener" data-panel="panel-ec">
+      <div class="passage paper">
+        <p class="hint">Grey marks open an abbreviation; gold marks open a term.</p>
+        <p class="he-text" lang="he">דע כי טרם שנאצלו הנאצלים ונבראו הנבראים היה <button class="t" data-term="or">אור עליון פשוט</button> ממלא כל המציאות ולא היה שום <button class="t" data-term="makom">מקום פנוי</button> <button class="t abbr" data-term="bchi">בבחי'</button> אויר ריקני וחלל אלא הכל היה ממולא מן אור <button class="t abbr" data-term="as">א"ס</button> פשוט ההוא [...] וכאשר עלה ברצונו הפשוט לברוא העולמות ולהאציל הנאצלים <button class="t" data-term="why">להוציא לאור שלימות פעולותיו ושמותיו וכנוייו</button> [...] והנה אז <button class="t" data-term="tzimtzum">צמצם את עצמו</button> א"ס בנקודה האמצעית אשר בו באמצע אורו ממש [...] וצמצם האור ההוא ונתרחק אל צדדי סביבות הנקודה האמצעית ואז נשאר מקום פנוי ואויר וחלל רקני מנקודה אמצעית ממש</p>
+        <div class="src"><span>Etz Chaim, the first gate, the first branch</span> <a class="addr" href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/md/etz-chaim/01.md">etz-chaim 1.2.2</a></div>
+        <details>
+          <summary>Read it in English</summary>
+          <p>“Know that before the emanated were emanated and the created were created, a simple supernal light
+          filled all existence, and there was no vacant place, no empty air or void; everything was filled with
+          that simple light of the Infinite [...] And when it arose in His simple will to create the worlds and to
+          emanate the emanated, to bring to light the perfection of His deeds, His names and His titles [...] then
+          the Infinite contracted Himself into the middle point that was in Him, in the very middle of His light
+          [...] and contracted that light, and it drew away to the sides around the middle point, and then there
+          remained a vacant place, air and empty void, from the very middle point.”</p>
+        </details>
+      </div>
+      <aside class="panel" id="panel-ec" aria-live="polite">
+        <p class="pk">The text, opened</p>
+        <h3>Tap a marked word</h3>
+        <p>Each one opens what a reader of this page would need: the abbreviation spelled out, or the term with
+        its meaning from the lexicon and the exact words that meaning rests on.</p>
+      </aside>
+    </div>
+
+    <template id="term-bchi">
+      <p class="pk">Abbreviation</p>
+      <h3 class="he-text" lang="he">בבחי' = בבחינת</h3>
+      <p>“In the aspect of”, “as a kind of”. These texts are written in such shorthand from end to end, and
+      most of it is never spelled out where it appears.</p>
+    </template>
+    <template id="term-as">
+      <p class="pk">Abbreviation</p>
+      <h3 class="he-text" lang="he">א"ס = אין סוף</h3>
+      <p><i>Ein Sof</i>, “without end”: the Infinite. The passage says what it means here: a light that had
+      “neither head nor end, but all of it was one simple light”.</p>
+    </template>
+    <template id="term-or">
+      <p class="pk">Term</p>
+      <h3 class="he-text" lang="he">אור עליון פשוט</h3>
+      <p>“A simple supernal light.” Simple: with no parts, no beginning and no end. The passage goes on:</p>
+      <blockquote class="he-text" lang="he">ולא היה לו בחי' ראש ולא בחי' סוף אלא הכל היה אור א' פשוט שוה בהשוואה א'</blockquote>
+      <p class="from">“It had no head and no end; all of it was one simple light, even, in one evenness.” <span class="addr">etz-chaim 1.2.2</span></p>
+    </template>
+    <template id="term-makom">
+      <p class="pk">Term</p>
+      <h3 class="he-text" lang="he">מקום פנוי</h3>
+      <p>“A vacant place.” Before creation there was none; after the contraction there is one. In the lexicon it
+      is another name of the contraction itself, <span class="he-text" lang="he">הצמצום הנק' מק"פ</span>, the
+      space in which every world stands.</p>
+      <p class="from">Lexicon: <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/tzimtzum.yaml">tzimtzum.yaml</a>, resting on <span class="addr">shaar-hayichud 13.1</span></p>
+    </template>
+    <template id="term-why">
+      <p class="pk">The reason the text gives</p>
+      <h3 class="he-text" lang="he">להוציא לאור שלימות פעולותיו</h3>
+      <p>“To bring to light the perfection of His deeds, His names and His titles.” The world is made so that
+      what is perfect in Him is revealed: a name needs someone who calls it.</p>
+    </template>
+    <template id="term-tzimtzum">
+      <p class="pk">Term · from the lexicon</p>
+      <h3 class="he-text" lang="he">צמצום</h3>
+      <p>The first contraction: the light of the Essence withdraws and conceals itself, so that afterwards light
+      can be given in measure. It does not withdraw altogether: like one who teaches a deep matter briefly, the
+      whole knowledge is still in him, only it is not shown. For Himself there is no change.</p>
+      <blockquote class="he-text" lang="he">שזהו בחי' הסתלקות וההעלם לעצמותו כדי שיוכל להיות אח"כ בחי' השפעת אור [...] ולא שנסתלק ונתעלם לגמרי</blockquote>
+      <p class="from">Shaar HaYichud, chapter 13 <span class="addr">shaar-hayichud 13.1</span> · <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/tzimtzum.yaml">the lexicon entry</a></p>
+    </template>
+
+    <div class="answer">
+      <div>
+        <p class="label">What the text says</p>
+        <p>Before anything, one simple light filled everything. To bring His perfection to light, the Infinite
+        contracted Himself, and a vacant place remained: room for a world.</p>
+      </div>
+      <div>
+        <p class="label">What Shaar HaYichud adds</p>
+        <blockquote class="he-text" lang="he">כך גם אחר הצמצום הרי ישנו לאור העצמיות כמו שהוא בבחי' א"ס ממש רק שלא נגלה למטה</blockquote>
+        <p>“So too after the contraction, the light of the Essence is there as it is, truly infinite, only it is
+        not revealed below.” <span class="addr">shaar-hayichud 13.1</span></p>
       </div>
     </div>
   </section>
 
-  <!-- ───────────────────────── The ask ───────────────────────── -->
-  <section id="give" class="ask-top">
-    <h2>Help us finish the morning prayer, print it and translate it</h2>
-    <p class="prose">An explanation of every part of Shacharit after the Arizal: what it does,
-    straight from Shaar HaKavanot and Pri Etz Chaim, and what it means for the one who prays.
-    <b>8 of its 13 sections are written.</b> Your gift writes the rest, prints it, and brings it
-    into English and French. Any part can be dedicated, in honor of someone or
-    <span lang="he" dir="rtl">לעילוי נשמת</span> a loved one.</p>
-    <p class="made"><b>Made so far:</b> the 8 sections above, with 110 source passages set in ·
-    211 stories of Shivchei HaBesht in Hebrew, English and French · 24 narrated episodes in
-    English and French · 7 recorded shiurim on Shaar HaYichud · a lexicon of 100 terms, each
-    meaning resting on exact words in the sources.</p>
-    <h3>Where the money goes</h3>
-    <div class="funds" role="img" aria-label="Use of funds: 35% research, development and AI; 30% printing booklets; 15% translation; 10% teaching and distribution; 10% hosting and overhead">
-      <span class="f1" style="width:35%">35%</span><span class="f2" style="width:30%">30%</span><span class="f3" style="width:15%">15%</span><span class="f5" style="width:10%">10%</span><span class="f4" style="width:10%">10%</span>
-    </div>
-    <ul class="funds-key">
-      <li><i class="f1"></i><b>35% Research, development and AI.</b> Writing the explanations, and the tools and computing behind them.</li>
-      <li><i class="f2"></i><b>30% Printing booklets.</b> Booklets for learners, classes and shuls.</li>
-      <li><i class="f3"></i><b>15% Translation.</b> English, French, and more languages.</li>
-      <li><i class="f5"></i><b>10% Teaching and distribution.</b> Handouts and lessons, to teachers and classes.</li>
-      <li><i class="f4"></i><b>10% Hosting and overhead.</b> The site, storage and administration.</li>
-    </ul>
-
-    <div class="actions">
-      <a class="btn primary" href="dedicate.html#kavanot-shacharit">Dedicate a part</a>
-      <a class="btn" href="#work">See the pages first</a>
-    </div>
-  </section>
-
-  <section id="why" class="why-block">
-    <h2>Why this work</h2>
-    <p class="prose">Etz Chaim, Pri Etz Chaim and Shaar HaKavanot say what happens in every part
-    of the morning prayer, in every mitzvah, in the soul that performs it. Most people who pray
-    every day have never been able to read them.</p>
-    <div class="gaps">
-      <div class="gap"><h3>Language</h3><p>Dense Hebrew and Aramaic, full of abbreviations and
-      terms never defined where they appear. Most of it has never been translated.</p></div>
-      <div class="gap"><h3>Exactness</h3><p>Every claim is tied to the words it rests on,
-      quoted letter for letter, so a reader can check it.</p></div>
-      <div class="gap"><h3>Life</h3><p>Each idea is explained as it is in the person: what it
-      asks of the one who prays, and what it gives.</p></div>
-    </div>
-  </section>
-
-  <!-- ───────────────────────── The pages ───────────────────────── -->
-  <section id="work" class="block sample">
-    <h2>See the pages</h2>
-    <p class="prose"><b>Ko Tevarchu</b> (<span lang="he" dir="rtl">כה תברכו</span>): the Priestly
-    Blessing in Abulafia’s writings, 15 of its 52 pages and the whole booklet.
-    <b>The morning prayer</b>
-    (<span lang="he" dir="rtl">כוונות תפילת השחר על פי האר"י ז"ל</span>): each step of
-    Shacharit, the Arizal's words set in exactly as printed, and beside each idea, under
-    <span lang="he" dir="rtl">בנפש האדם</span>, what it is in the one who prays.
-    <b>The garments of the soul</b> (<span lang="he" dir="rtl">לבושי הנשמה</span>): a short
-    gloss in the Alter Rebbe's own words, explained note by note in a 24-page pamphlet, with a
-    reading pack that sets out the 26 passages of Etz Chaim and Pri Etz Chaim it cites; and a
-    four-page class handout, in English and Hebrew, on how Torah and mitzvot weave the garments
-    of the soul.</p>
-    <div class="viewer" id="viewer" tabindex="0" aria-label="Page viewer">
-      <div class="tabs" role="tablist">
-        <button role="tab" aria-selected="true" data-doc="koTevarchu">Ko Tevarchu <span>A5 · 15 of 52 pages</span></button>
-        <button role="tab" aria-selected="false" data-doc="biur">The morning prayer <span>A4 · 8 of 67 pages</span></button>
-        <button role="tab" aria-selected="false" data-doc="pamphlet">The pamphlet <span>A5 · 8 of 24 pages</span></button>
-      </div>
-      <div class="stage">
-        <div class="frame">
-          <button class="turn prev" aria-label="Previous page">‹</button>
-          <a class="sheet" href="samples/ko-tevarchu/booklet-01.webp" target="_blank" rel="noopener">
-            <img id="page-img" src="samples/ko-tevarchu/booklet-01.webp" width="1240" height="1754"
-                 alt="Page 1 of the Ko Tevarchu booklet: the cover">
-          </a>
-          <button class="turn next" aria-label="Next page">›</button>
-        </div>
-        <aside class="info" aria-live="polite">
-          <p class="count" id="page-count">Page 1 of 15</p>
-          <h4 id="page-title">Cover (p. 1)</h4>
-          <p id="page-desc">The kohen’s hands, the letters of the Name on the fingers, as Ner Elohim draws them; and why the book was written, in its own words.</p>
-          <div class="info-actions">
-            <button class="btn small-btn" id="zoom">View full size</button>
-            <a class="btn small-btn" id="pdf-link" href="#" target="_blank" rel="noopener" style="display:none">Open the PDF</a>
+  <!-- ───────── One text, opened step by step: the Name of 72 in Chayei Ha-Olam Ha-Ba ───────── -->
+  <section class="opened" id="opened" aria-labelledby="h-opened">
+    <p class="kicker">How it is done</p>
+    <h2 id="h-opened">One text, opened step by step: the Name of 72</h2>
+    <p class="sub">R. Avraham Abulafia's <i>Chayei Ha-Olam Ha-Ba</i> teaches a Name woven from three verses, and
+    how to say it. Here is what the work does with it, each step leaving a file anyone can check.</p>
+    <ol class="stepper">
+      <li>
+        <h3>Find it in the library</h3>
+        <div class="row">
+          <div>
+            <p>The works are kept whole, each line at its address, as their editions print them. The AI searches
+            them and quotes them; it never quotes from memory, and where no source is in hand it says so.</p>
+            <p class="small">63 texts and editions so far: the Arizal, the Zohar, Sefer Yetzirah with its
+            commentaries, Chabad discourses, and Abulafia's works in more than one edition.</p>
           </div>
-        </aside>
+          <div class="textbox paper">
+            <p class="he-text" lang="he">זה השם המפורש שם ע"ב יוצא מן הפסוק ויסע ישר ומן פסוק ויבא הפוך ומן פסוק ויט ישר</p>
+            <p class="small" style="color:#5b513f">“This is the explicit Name, the Name of 72: it comes from the verse <i>Vayisa</i> read
+            straight, the verse <i>Vayavo</i> reversed, and the verse <i>Vayet</i> straight.”</p>
+            <span class="addr">chayei-haolam-haba 1.34</span>
+          </div>
+        </div>
+      </li>
+      <li>
+        <h3>Read what will not copy</h3>
+        <div class="row">
+          <div>
+            <p>Some of the best editions are PDFs whose fonts carry no letters. Copy out the heading of the first
+            gate of <i>Sefer Ha-Tzeruf</i> and this is what comes out. The AI reads the page, works out which letter
+            each code of the font stands for, and decodes the whole edition from its own type.</p>
+            <p class="small">The raw copy is never touched: each correction is recorded at its line.</p>
+          </div>
+          <div class="decode paper">
+            <span class="garble">äùòø äøàùåï</span>
+            <span class="arrow">decoded from the edition's own font</span>
+            <span class="clean">השער הראשון</span>
+            <span class="file">sefer-hatzeruf.corrections.yaml · L1020</span>
+          </div>
+        </div>
+      </li>
+      <li>
+        <h3>Compute it, and check it against the page</h3>
+        <div class="row">
+          <div>
+            <p>Three verses of 72 letters: the first read straight, the second backwards, the third straight,
+            letter by letter, give 72 names of three letters. The code builds them from that rule and sets them
+            against the table the book prints. A difference is a finding: a slip of the print is kept as printed
+            and marked, never smoothed over.</p>
+            <div class="check"><b>✓</b><span>The 72-letter Name: three verses, 216 letters, made of 21 different letters. <b>Agrees</b> with
+            chayei-haolam-haba 1.34–1.35. One of 23 methods checked this way.</span></div>
+          </div>
+          <figure>
+            <div class="figpaper paper"><img src="assets/home/grid72.svg" width="572" height="420" loading="lazy"
+              alt="The 72 names in three blocks of three rows, eight names to a row, the four corners marked."></div>
+            <figcaption>The 72 names, eight to a row, as the course draws them from the rule; the shaded corners are
+            where, the book says, further names come out (1.35).</figcaption>
+          </figure>
+        </div>
+      </li>
+      <li>
+        <h3>Explain it, and let the reader see it</h3>
+        <div class="row">
+          <div>
+            <p><b>The recitation, as the book describes it.</b> Each letter of the 72 names is said on its vowel, in
+            one long breath, while the head moves with the vowel. The clip shows the first two names,
+            <span class="he-text" lang="he">והו</span> and <span class="he-text" lang="he">ילי</span>: each letter on its vowel,
+            the ring of the breath filling, and the head seen from above and from the side; for the <i>cholam</i>, the dot
+            above the letter, the head turns up. Between letter and letter, a rest.</p>
+            <ul class="quotes">
+              <li><span class="he-text" lang="he">והחל להזכיר בכוונה שלימה בניגון ישר ונחמד ונעים</span>
+                <span class="en">“Begin to recite with full intention, in a straight, pleasant and sweet melody.” <span class="addr">1.169</span></span></li>
+              <li><span class="he-text" lang="he">תניע ראשך לצד מעלה כנגד השמים, וסגור עיניך ופתח פיך ויאירו דבריך</span>
+                <span class="en">For the <i>cholam</i>: “Move your head upward, toward the heavens; close your eyes and open your mouth, and your words will shine.” <span class="addr">1.171</span></span></li>
+              <li><span class="he-text" lang="he">בין כל אות ואות יש לך רשות להמתין</span>
+                <span class="en">“Between each letter you may wait.” <span class="addr">1.171</span></span></li>
+            </ul>
+            <p class="small">The app sets out every step the text describes, so that a reader can see what the words
+            mean: all 72 names in order, each letter, vowel and movement as the book gives it and as Gross's edition
+            prints its tables. It is a study of the text.
+            <a href="he/tzeruf/hazkara.html">Open the whole recitation (Hebrew)</a> ·
+            <a href="he/tzeruf/">the ten stations</a></p>
+          </div>
+          <figure>
+            <video src="assets/home/recitation.mp4" poster="assets/home/recitation.jpg" width="800" height="608"
+              muted loop playsinline autoplay preload="none" data-inview
+              aria-label="The recitation app: the letter yod with its cholam, the ring of the breath filling, the head turning upward."></video>
+            <figcaption>From the recitation app: the first two of the 72 names. Each letter in one breath, on its
+            vowel; the head moves with the vowel.</figcaption>
+          </figure>
+        </div>
+      </li>
+    </ol>
+    <p><a class="btn" href="tzeruf.html">The wisdom of the Name: every method, computed and drawn</a>
+       <a class="btn" href="how.html">The whole method</a></p>
+  </section>
+
+  <!-- ───────── Knowledge that grows ───────── -->
+  <section id="knowledge" aria-labelledby="h-know">
+    <p class="kicker">Knowledge that grows</p>
+    <h2 id="h-know" style="font-size:32px;margin:0 0 8px">Each text leaves understanding behind it</h2>
+    <p class="prose">What the AI learns from a text is written down and checked, so that the next text starts
+    further on. The meaning of <span class="he-text" lang="he">צמצום</span> you opened above entered the lexicon from
+    Shaar HaYichud; when the passage of Etz Chaim was opened, it was already there.</p>
+    <div class="chain" aria-label="How a term travels from one text to the next">
+      <div><b>Shaar HaYichud</b>taught and explained, chapter 13</div>
+      <span class="arr" aria-hidden="true">→</span>
+      <div><b>The lexicon</b><span class="he-text" lang="he">צמצום</span>: its meaning, and the exact words it rests on</div>
+      <span class="arr" aria-hidden="true">→</span>
+      <div><b>Etz Chaim 1.2.2</b>opened above, from what was already understood</div>
+    </div>
+    <div class="counters">
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/sources.yaml"><b>63</b><span>texts and editions in the library, kept whole</span><i>See the library</i></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md"><b>100</b><span>terms, each meaning resting on exact words of a source</span><i>See the lexicon</i></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/figures.yaml"><b>31</b><span>tables, wheels and diagrams of the sources, registered and checked</span><i>See the figures</i></a>
+      <a href="how.html#illustrate"><b>23</b><span>methods of the letters computed and checked against the sources' tables</span><i>See the checks</i></a>
+    </div>
+  </section>
+
+  <!-- ───────── What we do ───────── -->
+  <section class="program" id="program" aria-labelledby="h-prog">
+    <p class="kicker">What we do</p>
+    <h2 id="h-prog">Four lines of work</h2>
+    <div class="lines">
+      <div>
+        <span class="ln">1</span>
+        <h3>The texts, made legible</h3>
+        <p>Each work is opened as this page shows: decoded where it will not copy, every citation followed, what it
+        counts computed, what it describes drawn, the whole explained.</p>
+        <p class="out">Editions, explanations, textbooks, figures.</p>
       </div>
-      <div class="thumbs" id="thumbs"></div>
+      <div>
+        <span class="ln">2</span>
+        <h3>A framework of the concepts</h3>
+        <p>The terms, methods and structures of the inner Torah are organized into one body of knowledge, every meaning
+        resting on the exact words of a source, in a form precise enough to stand beside the concepts of philosophy and
+        science.</p>
+        <p class="out">The lexicon, the registry of figures and methods.</p>
+      </div>
+      <div>
+        <span class="ln">3</span>
+        <h3>Studies</h3>
+        <p>The infinite and the finite, the letters and number, the soul and its garments: each subject is studied
+        across the works that treat it, every claim in the sources' own words, for readers in philosophy and the
+        sciences.</p>
+        <p class="out">Studies from the sources.</p>
+      </div>
+      <div>
+        <span class="ln">4</span>
+        <h3>To a wide audience</h3>
+        <p>What is learned is taught: booklets for classes, translations and narrated lessons, so that the inner Torah
+        brings new vitality to heart and mind, and to the service of Hashem.</p>
+        <p class="out">Booklets, handouts, translations, episodes.</p>
+      </div>
     </div>
-    <p class="more-pages">Every page of these, the reading pack, the class handouts and the other works: <a href="library.html">The texts</a>.</p>
-
-  </section>
-
-  <!-- ───────────────────────── Dedicate ───────────────────────── -->
-  <section id="partner" class="block">
-    <h2>What you can dedicate</h2>
-    <ul class="dedicate">
-      <li><b>A note or a lesson</b>, carried through to print</li>
-      <li><b>A section of the prayer</b>: the tzitzit, the tefillin, Kriat Shema</li>
-      <li><b>A translation</b> of a booklet or an explanation</li>
-      <li><b>A narrated series</b>, with subtitles, for classes</li>
-      <li><b>A volume</b>: the morning prayer, Shaar HaYichud</li>
-      <li><b>A year of the program</b></li>
-    </ul>
-    <div class="cta-band">
-      <h3>Choose your part</h3>
-      <p>Every part, discourse by discourse, and what each one covers.</p>
-      <a class="btn primary" href="dedicate.html">See every dedication</a> <a class="btn" href="mailto:esoterics611@gmail.com?subject=Supporting%20Sefer%20Forge">Write to us</a>
-    </div>
-    <p class="small">Teachers, institutions, scholars and publishers who want to use the
-    materials or work on the texts: the same button. How the work is made, step by step:
-    <a href="how.html">How it is made</a>.</p>
-  </section>
-
-  <!-- ───────────────────────── Who ───────────────────────── -->
-  <section id="who" class="block">
-    <h2>Who is behind it</h2>
-    <p class="prose">Sefer Forge is the work of Ronnie Rendel:
-    <a href="https://esoterics611.github.io/ronnie/">his page</a> ·
-    <a href="https://github.com/Esoterics611">his code on GitHub</a>.</p>
-  </section>
-
-  <!-- ───────────────────────── The two other parts ───────────────────────── -->
-  <section id="more" class="block">
-    <div class="parts">
-      <a class="part" href="library.html"><span class="part-kicker">The texts</span>
-        <b>Every work so far, page by page</b>
-        <span>The morning prayer, the garments of the soul with its reading pack and class
-        handouts, the stories of the Baal Shem Tov in three languages, the shiurim on Shaar
-        HaYichud, the lexicon, and what comes next.</span></a>
-      <a class="part" href="how.html"><span class="part-kicker">How it is made</span>
-        <b>From a recorded lesson to a printed page</b>
-        <span>The process, the checks and proofs, the AI agent and its rules, and the open
-        code.</span></a>
+    <div class="actions">
+      <a class="btn primary" href="mailto:esoterics611@gmail.com?subject=Research%20at%20Sefer%20Forge">Work with the institute</a>
+      <a class="btn" href="give.html">Support the research</a>
     </div>
   </section>
 
-  <!-- ───────────────────────── YouTube (keep on the home page: Google's verification) ───────────────────────── -->
-  <section id="youtube" class="block">
+  <!-- ───────── And then it prints ───────── -->
+  <section id="prints" aria-labelledby="h-prints">
+    <p class="kicker">And then it prints</p>
+    <h2 id="h-prints" style="font-size:32px;margin:0 0 8px">From the same checked files, to the reader's hands</h2>
+    <p class="prose">Booklets folded and stapled for a class, a textbook, handouts, translations and narrated
+    lessons, built by scripts and held to a print standard. Tap a cover to turn its pages.</p>
+    <div class="covers">
+      <a href="library.html#ko-tevarchu"><img src="samples/ko-tevarchu/booklet-01-t.webp" alt="Cover of כה תברכו" loading="lazy"><b class="he-text" lang="he" style="text-align:left">כה תברכו</b><span>The Priestly Blessing in Abulafia's writings · 52 pages</span></a>
+      <a href="library.html#tzeruf"><img src="samples/chochmat-hatzeruf/book-01-t.webp" alt="Title page of חכמת הצירוף" loading="lazy"><b class="he-text" lang="he" style="text-align:left">חכמת הצירוף</b><span>The textbook of letter combination · 243 pages</span></a>
+      <a href="library.html#padah"><img src="samples/padah-beshalom/booklet-01-t.webp" alt="Cover of פדה בשלום" loading="lazy"><b class="he-text" lang="he" style="text-align:left">פדה בשלום</b><span>The Mitteler Rebbe's discourse, explained · 72 pages</span></a>
+    </div>
+    <div class="pipeline" aria-label="How a lesson becomes a booklet">
+      <span>A page photographed</span>→<span>a lesson recorded</span>→<span>transcribed and matched to the text</span>→<span>the explanation written</span>→<span>proofed</span>→<span>an A5 booklet</span>
+    </div>
+  </section>
+
+  <!-- ───────── Closing: why one learns it, in the text's own words ───────── -->
+  <section class="closing paper" aria-label="Why we learn it">
+    <p class="kicker" style="color:#8b7550">Why this matters</p>
+    <p class="he-text" lang="he">ובגין דעתידין ישראל למטעם מאילנא דחיי, דאיהו האי ספר הזהר, יפקון ביה מן גלותא ברחמי</p>
+    <p class="en" style="color:#5b513f">“Because Israel will taste of the Tree of Life, which is this Book of the Zohar,
+    through it they will go out of exile in mercy.”</p>
+    <p><span class="addr">Zohar, Nasso 6.1 (Raaya Mehemna)</span></p>
+    <div class="actions">
+      <a class="btn primary" href="library.html">Start learning</a>
+      <a class="btn" href="padah">Join the readers of Padah Beshalom</a>
+      <a class="btn" href="give.html">Help carry it further</a>
+    </div>
+  </section>
+
+  <!-- ───────── Who ───────── -->
+  <section id="who" aria-labelledby="h-who" style="margin-bottom:56px">
+    <h2 id="h-who" style="font-size:24px;margin:0 0 6px">Who we are</h2>
+    <p class="prose">Everything is open: the code, the rules the AI follows, the library, the lexicon and the files of
+    every lesson are at <a href="https://github.com/Esoterics611/sefer-forge">github.com/Esoterics611/sefer-forge</a>.
+    Sefer Forge is directed by Ronnie Rendel. Scholars, institutions, teachers and publishers who want to
+    take part in the research or use its work: <a href="mailto:esoterics611@gmail.com?subject=Sefer%20Forge">write to us</a>.</p>
+  </section>
+
+  <!-- ───────── YouTube (keep on the home page: Google's verification) ───────── -->
+  <section id="youtube" class="block" style="margin-top:0">
     <h2>From the booklets to YouTube</h2>
     <p class="prose">The stories of Shivchei HaBesht are retold in simple Hebrew, translated
     into English and French sentence by sentence, read aloud, and made into videos with
@@ -256,99 +370,18 @@
     <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the
     <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies.</p>
   </section>
-
 </main>
-
-<div class="lightbox" id="lightbox" hidden>
-  <div class="lb-bar">
-    <span><span id="lb-count"></span> <span class="lb-hint">· drag to move around</span></span>
-    <span class="lb-buttons">
-      <button id="lb-prev" aria-label="Previous page">‹</button>
-      <button id="lb-next" aria-label="Next page">›</button>
-      <button id="lb-close" aria-label="Close">✕</button>
-    </span>
-  </div>
-  <div class="lb-scroll"><img id="lb-img" alt=""></div>
-</div>
 
 <footer>
   <a href="library.html">The texts</a>
   <a href="how.html">How it is made</a>
+  <a href="give.html">Give</a>
   <a href="privacy.html">Privacy policy</a>
   <a href="terms.html">Terms of service</a>
-  <a href="mailto:esoterics611@gmail.com?subject=Supporting%20Sefer%20Forge">Contact (esoterics611@gmail.com)</a>
+  <a href="mailto:esoterics611@gmail.com?subject=Sefer%20Forge">Contact (esoterics611@gmail.com)</a>
   <a href="he/" lang="he">עברית</a>
   <div>© 2026 Ronnie Rendel · Sefer Forge</div>
 </footer>
-
-<script>
-window.SF_VIEWER = {
-  start: 'koTevarchu',
-  t: { page: 'Page', of: 'of', ofDoc: 'of' },
-  docs: {
-    koTevarchu: {
-      name: 'the Ko Tevarchu booklet', label: 'Ko Tevarchu',
-      dir: 'samples/ko-tevarchu/', prefix: 'booklet',
-      pdf: 'samples/ko-tevarchu/ko-tevarchu.pdf',
-      pages: [
-        ["Cover (p. 1)", "The kohen’s hands, the letters of the Name on the fingers, as Ner Elohim draws them; and why the book was written, in its own words: “so that he would know and recognize what he is doing at the moment he blesses the people.”"],
-        ["Contents (p. 2)", "Fourteen chapters: nine from Shomer Mitzvah; then “the Name on the hands”, from Ner Elohim, attributed to him, and from other works of his (Sefer HaMelamed, Chayei HaNefesh, Or HaSechel, Mafteach HaShemot, Matzref HaSechel); and the close."],
-        ["1. So that he knows what he is doing (p. 3)", "Each chapter opens with its bottom line in plain Hebrew; then the text, with short notes in small type. Here the dedication: the book was written at the request of a young kohen of the Galilee."],
-        ["2. Ko tevarchu: in the Name as it is written (p. 6)", "The blessing hangs on the Name. Abulafia examines it by the four questions of the philosophers: its matter, its form, who makes it, and for what."],
-        ["כ״ה and כהנים (p. 22)", "The secret of the raising of the hands in the ten fingers, five against five; five times five comes to כ״ה, five times כ״ה to כהנים. The reckoning set out in a frame beside the text."],
-        ["6. The light of the face (p. 23)", "The first verse read in its letters: its first letters add up to 26, as the Name; its last letters to 45, as the Name spelled out, and as אדם."],
-        ["7. And give you peace (p. 26)", "The third gate: peace, the last of the attributes, and so the end of every blessing; after the Priestly Blessing comes “Sim Shalom”."],
-        ["The kohen’s hands (p. 36)", "From Ner Elohim: the fingers parted in the blessing, two pairs on each hand and the thumbs alone; the letters א, ה, ו, י set on them, and the drawing as the edition prints it."],
-        ["Three times the Name (p. 40)", "From Chayei HaNefesh: אח״ד, one, and the twelve that flow from it; and the Name said three times, a name of twelve letters, “as they are in themselves, without combining”, drawn in a chart."],
-        ["The three times (p. 41)", "He was before man, is with man, and will be after man. The three verses face past, present and future: יברכך “to bless what has passed”, יאר “to light what stands”, ישא “to carry the future”."],
-        ["One and threefold (p. 43)", "As His Name is one and threefold, so is His people: kohanim, levites and Israel. Then, from Mafteach HaShemot, the twelve orders of the letters of the Name, six in a row, as the edition prints them."],
-        ["The elements under כה (p. 46)", "From Matzref HaSechel, on his own book of prophecy: fire, wind, water and earth, כה under each, and at the foot the three times. A page to itself."],
-        ["His blessing to his reader (p. 49)", "The end of Shomer Mitzvah, to the young kohen it was written for; then, from the end of Chayei HaNefesh, his blessing woven into the three verses: “and if you keep this commandment of mine in your heart…”"],
-        ["The three verses, counted (p. 51)", "After the last terms of the glossary, the three verses with the vowels and cantillation of the Masoretic text, their words and letters counted: 15 words and 60 letters, 75, “and the whole of it כה״ן”."],
-        ["Back cover (p. 52)", "The text’s own words: why it was written, the reward of those who know the Name in its own count, and “the ten sefirot in your two hands”."]
-      ]
-    },
-    biur: {
-      name: 'the explanation of the morning prayer', label: 'The morning prayer',
-      dir: 'samples/kavanot-shacharit/', prefix: 'biur', pdf: null,
-      pages: [
-        ['Title and introduction (p. 1)', 'The morning prayer after the Arizal: one order from beginning to end, through the four worlds up to the highest union and back down. Set apart, under “in the soul of man”, what it is in the one who prays.'],
-        ['The introduction, continued (p. 2)', 'What the prayer does on a weekday. The passages of Shaar HaKavanot are set in as they are printed, the words the explanation rests on highlighted.'],
-        ['1. Waking, washing the hands, the morning blessings (p. 11)', 'The day begins at the bottom of the lowest world. The first two acts of the morning separate the husks from the last three sefirot of Asiyah, from outside and from within.'],
-        ['2. Tzitzit and tallit (p. 18)', 'The second act of the morning stands for the world of Yetzirah: the small tallit and the large one, and the two surrounding lights of the tallit itself.'],
-        ['3. Tefillin (p. 25)', 'The tefillin of the head stand for Atzilut: the mochin of Zeir Anpin, the four houses of the head and the one of the arm.'],
-        ['5. The Kaddish and answering Amen (p. 39)', 'The Kaddish as the passage from one world to the one above it, and what each response of the congregation does.'],
-        ['7. The blessings of Kriat Shema (p. 53)', 'The blessings ordered on the seven chambers (heichalot) of Beriah, as in the Zohar on Pekudei, up to the chamber of love.'],
-        ['8. Kriat Shema (p. 57)', 'Why the Shema is said in the morning prayer, and the three things done in it; the rising that cannot happen without mesirut nefesh.']
-      ]
-    },
-    pamphlet: {
-      name: 'the pamphlet', label: 'The pamphlet',
-      dir: 'samples/levushei-haneshama/', prefix: 'pamphlet',
-      pdf: 'samples/levushei-haneshama/levushei-haneshama-pamphlet.pdf',
-      pages: [
-        ['Cover (p. 1)', 'לשון אדמו"ר נ"ע בעצמו: the garments of the soul, their sources in Etz Chaim, and an explanation.'],
-        ['Contents (p. 2)', 'The text, the introduction, and one part for each note (הערה), named by the Etz Chaim passage it explains and its subject; then the addendum.'],
-        ['The text (p. 3)', 'The gloss in full, as the edition prints it. Each small raised letter marks a citation and leads to the note that explains it.'],
-        ['Introduction (p. 8)', 'Where the gloss stands: from the Zohar it sounds as if Torah and mitzvot are themselves the garments of the soul; the gloss says exactly what the garments are.'],
-        ['Note א opens (p. 10)', 'Etz Chaim, gate 49, chapter 5: the true body, from kelipat nogah. The stretch of the gloss, the passage it cites set apart, and below the rule, the explanation.'],
-        ['Note ב opens (p. 13)', 'Etz Chaim, gate 26, chapter 1: the form, the tzelem and the matter; the descent of the soul, a likeness of the exile of the Shechinah.'],
-        ['Note ג opens (p. 16)', 'Etz Chaim, gate 39, derush 1: prayer as the raising of mayin nukvin, and the one Adam, from head to foot, until the coming of Mashiach.'],
-        ['The addendum (p. 19)', 'Additions to the explanation of note ג, printed whole at the end so that the notes themselves stay short.']
-      ]
-    }
-  }
-};
-</script>
-<script src="viewer.js"></script>
-<script>
-/* Links that open a document in the viewer (data-open = its key in SF_VIEWER.docs). */
-document.querySelectorAll('[data-open]').forEach(function (a) {
-  a.addEventListener('click', function () {
-    var tab = document.querySelector('#viewer .tabs [data-doc="' + a.getAttribute('data-open') + '"]');
-    if (tab) tab.click();
-  });
-});
-</script>
+<script src="story.js"></script>
 </body>
 </html>
