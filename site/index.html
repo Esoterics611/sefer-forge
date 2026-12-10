@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="8zqTUsFKb730rmOPOJ-r7Id1CpSFK6hIFqhZcgQx0J8">
-<title>Sefer Forge · a research institute for the esoteric Torah and AI</title>
-<meta name="description" content="Sefer Forge is a research institute studying the esoteric texts of the Torah with AI and a process of its own: the Kabbalah of the Arizal, Chassidus, Sefer Yetzirah and the works of R. Avraham Abulafia, read exactly, computed, drawn and explained, so that what they know can speak to modern philosophy and science, and reach a wide audience.">
+<title>Sefer Forge · the esoteric texts of the Torah, studied with an AI agent</title>
+<meta name="description" content="Sefer Forge is Torah scholarship with AI: an open repository in which an AI agent researches, illustrates and explains the esoteric texts of the Torah (the Kabbalah of the Arizal, Chassidus, Sefer Yetzirah, Abulafia), every word of a source quoted exactly from the source itself and checked by script.">
 <link rel="alternate" hreflang="en" href="https://esoterics611.github.io/">
 <link rel="alternate" hreflang="he" href="https://esoterics611.github.io/he/">
-<meta property="og:title" content="Sefer Forge: the esoteric Torah, studied with AI">
-<meta property="og:description" content="A research institute studying the esoteric texts of the Torah with AI, every quotation checked at its address.">
+<meta property="og:title" content="Sefer Forge: the esoteric texts of the Torah, studied with an AI agent">
+<meta property="og:description" content="An AI agent researches, illustrates and explains the esoteric texts of the Torah. Every quotation from the source itself, every method computed and checked, everything open.">
 <meta property="og:image" content="https://esoterics611.github.io/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,53 +23,424 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="story.css">
 </head>
-<body class="home story">
+<body class="home story method">
 <header>
   <img src="assets/logo.webp" alt="Sefer Forge logo">
   <a class="name" href="./" aria-current="page">Sefer Forge</a>
   <nav>
     <a class="nav-part" href="tzeruf.html">The wisdom of the Name</a>
     <a class="nav-part" href="library.html">The texts</a>
-    <a class="nav-part" href="how.html">How it is made</a>
+    <a class="nav-part" href="./" aria-current="page">How it is made</a>
     <a class="lang-toggle" href="he/" lang="he" hreflang="he">עברית</a>
     <a class="nav-give" href="give.html">Give</a>
   </nav>
 </header>
 
 <main>
-  <!-- ───────── Hero: the purpose, and the wheel of the 231 gates drawn from its rule (story.js) ───────── -->
-  <section class="hero2" aria-labelledby="h-hero">
-    <div>
-      <p class="kicker">A research institute</p>
-      <h1 id="h-hero">The esoteric Torah, studied with AI.</h1>
-      <p class="purpose">Sefer Forge studies the esoteric texts of the Torah with AI and a process of its own, so that
-      what they know can speak to modern philosophy and science, and reach a wide audience with new vitality,
-      <i>chayut</i>, in the service of Hashem.</p>
-      <p class="how">The texts: the Kabbalah of the Arizal, Chassidus, Sefer Yetzirah and the works of R. Avraham
-      Abulafia. The AI computes what they count, draws what they describe and explains them, held to one rule: every
-      word it quotes comes from the source, at its address, and is checked.</p>
-      <div class="actions">
-        <a class="btn primary" href="#question">See a text open</a>
-        <a class="btn" href="#program">What we do</a>
+  <p class="eyebrow page-eyebrow">Sefer Forge</p>
+  <h1>The esoteric texts of the Torah, studied with an AI agent</h1>
+  <p class="lead">Sefer Forge is an open repository in which an AI agent researches, illustrates
+  and explains the esoteric texts of the Torah: the Kabbalah of the Arizal, Chassidus,
+  Sefer Yetzirah and the works of R. Abraham Abulafia. It rests on one rule: the AI may search,
+  compute, draw and explain, but every word of a source it shows comes from the source itself,
+  at its address, and is checked. Nothing is quoted from memory.</p>
+  <ol class="core" aria-label="The idea of the work">
+    <li><b>One text read through the others</b><span>An esoteric text is interpreted with what the other texts say: the
+    passages it cites, the works that use the same words, the meanings the lexicon already holds. All of it is done at
+    the level of the language itself, the words and letters at their addresses.</span></li>
+    <li><b>Joined to the publishing machine</b><span>What is understood goes out as booklets, explanations, translations
+    and narrated lessons, into the conversations where it belongs. What comes back from teaching and from readers is
+    written into the same files, and the body of knowledge keeps growing.</span></li>
+    <li><b>Toward a Hebrew model of its own</b><span>The library, the lexicon and the checked explanations are Hebrew
+    material, organized and addressed. They can later be used to build a language model of its own, in Hebrew, for
+    these texts.</span></li>
+    <li><b>Everything open</b><span>The code, the rules, the library, the lexicon and the files of every lesson are
+    public, <a href="https://github.com/Esoterics611/sefer-forge">on GitHub</a>.</span></li>
+  </ol>
+  <ol class="trail2" aria-label="The trail of the work, from the library to print">
+    <li><a href="#research"><span class="n">1</span><b>Library</b><span>The works kept whole, each line at its address</span><code>sources/md/</code><i>Never edited</i></a></li>
+    <li><a href="#research"><span class="n">2</span><b>Read</b><span>Editions decoded, every citation followed, terms in the lexicon</span><code>corrections.yaml · lexicon/</code><i>lexicon.py --check</i></a></li>
+    <li><a href="#illustrate"><span class="n">3</span><b>Compute &amp; draw</b><span>What the texts count, computed; what they describe, drawn</span><code>namelib.py · figures.yaml</code><i>method-checks.py</i></a></li>
+    <li><a href="#explain"><span class="n">4</span><b>Explain</b><span>The text set in whole, each stretch with what explains it</span><code>biur.src.md</code><i>the build fails on a skipped word</i></a></li>
+    <li><a href="#explain"><span class="n">5</span><b>Print</b><span>Booklets, handouts, translations, narrated lessons</span><code>output/</code><i>proof-pdf.py, a student's read</i></a></li>
+  </ol>
+  <p class="small" style="margin-top:6px">Each step leaves a file in the repository and a check that can fail. Tap a step to read how it is done.</p>
+
+  <div class="stats four">
+    <div class="stat-card"><b>63</b><span>texts and editions in the library, kept whole, each line at its address</span></div>
+    <div class="stat-card"><b>100</b><span>terms in the lexicon, every meaning resting on exact words of a source</span></div>
+    <div class="stat-card"><b>31</b><span>tables, wheels and diagrams of the sources registered, redrawn and checked</span></div>
+    <div class="stat-card"><b>23</b><span>methods of the letters computed in code and checked against the sources' own tables</span></div>
+  </div>
+
+  <!-- ───────────────────────── What sets it apart ───────────────────────── -->
+  <section id="principles" class="block">
+    <p class="eyebrow">The principle</p>
+    <h2>Six rules the work is held to</h2>
+    <p class="prose">Esoteric texts are hard for a machine for the same reason they are hard
+    for a person: they conceal more than they say, they quote one another by allusion, and
+    they teach by number and by form. A language model left alone fills the gaps from memory.
+    This repository is built so that it cannot: every step of the agent's work is tied to the
+    texts themselves, and to a check that can fail.</p>
+    <ol class="pillars two">
+      <li><h3>A library, not a memory</h3>
+      <p>The works are kept whole in the repository, each line at its address. The agent
+      searches them and quotes them; where no source is in hand it says so, and never fills
+      the gap.</p></li>
+      <li><h3>Quotations by address</h3>
+      <p>A passage enters a page as a reference (the work, the address, its first and last
+      words) and the build sets in the exact words. A word of the text skipped is an error the
+      build will not pass.</p></li>
+      <li><h3>Understanding, written down and checked</h3>
+      <p>What a term means in these texts is kept in a lexicon, every meaning resting on exact
+      words that a script finds at their address, so each new text starts from what the last
+      one taught.</p></li>
+      <li><h3>Computation as proof</h3>
+      <p>Where the texts count and combine letters, the agent computes the same thing in code
+      and sets it against the tables the sources print. A difference is a finding, never
+      smoothed over.</p></li>
+      <li><h3>Illustration from the text</h3>
+      <p>The sources' own tables and diagrams are kept and redrawn; new figures are drawn by
+      code from the same rules, and can be practised in web apps.</p></li>
+      <li><h3>The sources apart from their reading</h3>
+      <p>What the sources say, what the teacher says, and what the agent reads into them are
+      kept apart and marked, so a reader always knows which is which.</p></li>
+    </ol>
+  </section>
+
+  <!-- ───────────────────────── Research ───────────────────────── -->
+  <section id="research" class="block">
+    <p class="eyebrow">Research</p>
+    <h2>A library the agent can search, and a reading that can be checked</h2>
+    <p class="prose">The library holds the works these texts cite, as their editions print
+    them: Etz Chaim and the other writings of the Arizal, the Zohar, Sefer Yetzirah with five
+    of its commentaries, Pardes Rimonim, Shaarei Orah, the discourses of Chabad, and
+    Abulafia's works in more than one edition. Each is addressed (gate, chapter and paragraph,
+    or the printed page), exported as searchable text, and never edited: a slip found in a
+    copy is recorded where it is quoted, and the copy stays as it came.</p>
+
+    <div class="split">
+      <div>
+        <h3>Reading what will not copy</h3>
+        <p>Some editions exist only as PDFs whose fonts carry no letters: copied
+        out, the text comes out as gibberish. A script renders each page, reads it with OCR,
+        and lets every word vote on which letter each code of the font stands for; then it
+        decodes the edition from its own type, the vowel points read from the shape of each
+        glyph. A scan's OCR is corrected line by line in a file of its own. The raw copy is
+        never touched.</p>
+        <p class="chips"><code>pdf-font-decode.py</code><code>edition-import.py</code><code>corrections.yaml</code></p>
+      </div>
+      <div>
+        <h3>Every citation followed</h3>
+        <p>Before a text is taught or explained, every source it cites is set under its
+        citation: the passage with the lines before and after, the words it refers to
+        highlighted. For a whole subject, a reading pack gathers every place the discourse
+        touches, work by work, with short guide notes and the threads that run through the
+        works.</p>
+        <p class="chips"><code>references.yaml</code><code>places.yaml</code><code>reading pack (PDF)</code></p>
       </div>
     </div>
-    <figure class="wheel-wrap" style="margin:0">
-      <svg id="wheel" class="wheel" viewBox="0 0 500 500" data-label="gates" role="img"
-           aria-label="The 22 letters on a wheel. The wheel turns through 22 axes; at each, the letters facing each other pair. In all, 231 pairs, the 231 gates."></svg>
-      <p class="verse he-text" style="text-align:center;margin-top:4px" lang="he">עשרים ושתים אותיות יסוד קבועות בגלגל ברל"א שערים</p>
-      <p class="verse-en" style="text-align:center;margin-bottom:8px">“Twenty-two foundation letters, fixed in a wheel, in 231 gates.” Sefer Yetzirah 2:4</p>
-      <figcaption class="wheel-cap">The wheel turns, and at each turn the letters facing each other pair up:
-      “alef with all of them and all of them with alef” (2:5). In 22 turns every letter meets every other once,
-      22 × 21 ÷ 2 = 231. Drawn here by code from that rule. <button id="wheel-again" type="button">Turn it again</button></figcaption>
+    <figure class="closeup">
+      <img src="samples/levushei-haneshama/pack-closeup.webp" width="1260" height="745" loading="lazy"
+           alt="A close-up of a reading pack: a line of the text with its citation, and below it, in a shaded box, the Etz Chaim passage it cites with the referred-to words highlighted">
+      <figcaption>From a reading pack: a line of the text, citation 1, and the passage of
+      Etz Chaim it points to.</figcaption>
     </figure>
+
+    <div class="split">
+      <div>
+        <h3>A lexicon that rests on the sources</h3>
+        <p>One file per term: how the texts write it, each of its meanings in plain words, and
+        under each meaning the exact words it rests on, at their address. A script checks
+        every quotation against the library. The teacher's way of putting a term is kept under
+        it, apart from the meaning; the agent's own reading is marked as a draft until it is
+        checked.</p>
+        <p class="chips"><code>knowledge/lexicon/</code><code>lexicon.py --check</code></p>
+      </div>
+      <div>
+        <h3>From the lexicon</h3>
+        <div class="evidence">
+          <p class="file">knowledge/lexicon/chashmal.yaml</p>
+          <p class="entry" lang="he" dir="rtl"><b>חשמ"ל</b> · חלק הצלם שנשאר מקיף מבחוץ.
+          "חשמל" בגימטריא "מלבוש".</p>
+          <p class="entry quote" lang="he" dir="rtl">"חלק הצלם הנשאר בסוד המקיף מבחוץ הוא
+          הנקרא חשמ"ל שהוא גימטריא מלבו"ש"</p>
+          <p class="addr">rests on: etz-chaim 26.2.1 ✓</p>
+        </div>
+        <p class="small">The meaning is the explanation; the quotation is what it rests on.
+        If the words are not found at that address, the check fails.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── Illustrate ───────────────────────── -->
+  <section id="illustrate" class="block">
+    <p class="eyebrow">Illustrate</p>
+    <h2>Computing what the texts count, drawing what they describe</h2>
+    <p class="prose">Much of the esoteric tradition teaches by number and by form: two stones
+    build two houses and three build six; the 231 gates; a Name of 72 woven from three verses;
+    letters set on a wheel around a middle letter. Sefer Forge treats each as something to
+    compute. A shared library of code builds the combinations from their rule, a check sets
+    the result against the table the source prints, and the figure is drawn from the same
+    code.</p>
+
+    <div class="figs">
+      <figure>
+        <img src="assets/how/chariots.webp" width="950" height="490" loading="lazy"
+             alt="Three wheels of letters, each with four pairs of letters around a middle letter: the units around ה, the tens around נ, the hundreds around ך">
+        <figcaption>The three chariots of Sefer Ha-Tzeruf: four pairs of letters around a
+        middle letter, in units, tens and hundreds, as the book draws them. From the textbook
+        Chochmat Ha-Tzeruf, p. 108.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/how/seals.webp" width="660" height="728" loading="lazy"
+             alt="The six seals of the letters יהו on six arrows: above, below, front, back, right and left, each with its reversal">
+        <figcaption>The six seals of <span lang="he" dir="rtl">יה״ו</span> for the six directions, straight and reversed
+        (Sefer Yetzirah 1:13; Chayei Ha-Olam Ha-Ba). P. 222.</figcaption>
+      </figure>
+    </div>
+
+    <div class="split">
+      <div>
+        <h3>Checked against the page</h3>
+        <p>Each check reads a table or a reckoning from a work by its address and computes it
+        afresh. Where the two differ, the page image is looked at: a slip of the print is
+        registered as the print has it (the text is never corrected to fit), a slip of the
+        decoding is corrected, and a rule not yet understood stays open until it is.</p>
+        <h3>The sources' own figures</h3>
+        <p>Every table, wheel and diagram a work prints is registered: where it stands in the
+        text, its page, a crop of the page, the code that recomputes it, and each place the
+        print departs from the rule. They are kept, marked and reused.</p>
+        <p class="chips"><code>namelib.py</code><code>method-checks.py</code><code>sources/figures.yaml</code></p>
+      </div>
+      <div>
+        <h3>Five of the 23 checks</h3>
+        <div class="evidence">
+          <p class="file">python scripts/method-checks.py</p>
+          <ul class="checks">
+            <li>The houses: n stones build n! houses <span>sefer-yetzirah 4.12</span></li>
+            <li>The square of the 462 gates <span>sulam-haaliyah 5.9</span></li>
+            <li>The 72-letter Name: three verses, 216 letters <span>chayei-haolam-haba 1.34</span></li>
+            <li>The 231 gates in rows, every letter with every letter <span>sefer-hatzeruf-pdf 1.57</span></li>
+            <li>The six seals of <span lang="he" dir="rtl">יה״ו</span>, straight and inverted <span>chayei-haolam-haba 1.198</span></li>
+          </ul>
+        </div>
+        <p class="small">Every check agrees. What is not yet settled is listed under it as
+        open, with what would settle it.</p>
+      </div>
+    </div>
+
+    <h3>A textbook, and apps to practise in</h3>
+    <p class="prose">The ways of letter combination and the holy Names, from Sulam Ha-Aliyah,
+    Sefer Ha-Tzeruf and Chayei Ha-Olam Ha-Ba, are gathered in a Hebrew textbook of 27
+    chapters, its figures drawn by the same code. Beside it are web apps to practise in: ten
+    stations in which each combination of Chayei Ha-Olam Ha-Ba happens before the eye, and the
+    whole recitation, letter by letter, each letter on its vowel with the breath and the
+    movement of the head.</p>
+    <div class="actions">
+      <a class="btn primary" href="samples/chochmat-hatzeruf/chochmat-hatzeruf.pdf">The textbook (PDF, Hebrew)</a>
+      <a class="btn" href="he/tzeruf/">The ten stations</a>
+      <a class="btn" href="he/tzeruf/hazkara.html">The whole recitation</a>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── Explain ───────────────────────── -->
+  <section id="explain" class="block">
+    <p class="eyebrow">Explain</p>
+    <h2>Explanation that stands on the text</h2>
+    <p class="prose">An explanation is built around the text, not beside it. The text is set
+    in whole, stretch by stretch, each stretch followed by what explains it; the sources it
+    rests on stand in their place, quoted exactly, the words that matter in bold. Rules decide
+    what may print, and scripts hold the page to them.</p>
+    <div class="layers">
+      <div class="layer">
+        <span class="tag">The text whole</span>
+        <h3>Nothing skipped</h3>
+        <p>The text is set in from the library stretch by stretch. The build reports how much
+        of it is covered, and fails if a word is skipped.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">What prints</span>
+        <h3>Explanation only</h3>
+        <p>What prints explains the text and connects it to its sources. Notes on method,
+        doubts and open questions go in working notes beside it; the build refuses a page that
+        carries them.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">The middle way</span>
+        <h3>Nothing said twice</h3>
+        <p>Every gloss is decided: one that repeats the text is cut; one that explains what a
+        student would not get alone, or ties the text to its context, is kept. A stretch too
+        long to follow is split into sentences, each with its explanation.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">Quotations</span>
+        <h3>Checked word by word</h3>
+        <p>Every quotation is checked against the library, and a word printed twice by
+        mistake is caught.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">A student's read</span>
+        <h3>Read as a newcomer</h3>
+        <p>Before its proof, the built text is read the way a student meets it for the first
+        time, and whatever would stop him is fixed.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">Proof</span>
+        <h3>Held to a standard</h3>
+        <p>Every PDF is held to a print standard (fonts, margins, stray markup, stranded
+        headings, page numbers), then read spread by spread.</p>
+      </div>
+    </div>
+
+    <div class="split">
+      <div>
+        <h3>When the teacher speaks</h3>
+        <p>A recorded lesson has its own path. It is transcribed at home by a Hebrew speech
+        model, matched against the printed words the speaker read aloud (which corrects both),
+        and cleaned only where the repository holds evidence: the text, a shared glossary, a
+        verse being quoted. Then three passes make it writing (readability, style, and a
+        teaching pass that rewrites the lesson as a commentary on the text), each kept as a
+        list of changes that can be undone, the faithful transcript beside them. The
+        recordings never leave the home machine.</p>
+        <h3>Into other languages</h3>
+        <p>Translations are made sentence by sentence, held by script to the Hebrew's sections,
+        paragraphs and summaries, every term rendered by one table; then read aloud as
+        narrated episodes with subtitles and chapters.</p>
+      </div>
+      <div>
+        <h3>From a review file</h3>
+        <div class="evidence">
+          <p class="file">sessions/002/review.md</p>
+          <p class="stat">Whisper 887 words · cleaned 883 · replaced 32 · <strong class="nowrap">added 0</strong></p>
+          <ul class="he">
+            <li><del>שעמם ט</del> ← <ins>שער מ"ט</ins></li>
+            <li><del>כותנות</del> ← <ins>כתנות</ins></li>
+            <li><del>ויבשם כותנות</del> ← <ins>וילבשם כתנות</ins></li>
+          </ul>
+        </div>
+        <p class="small">Every word of a cleaned transcript traces back to what the speech
+        model heard. A word added without a rule is an error, and the check reports it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── The agent ───────────────────────── -->
+  <section id="agent" class="block">
+    <p class="eyebrow">The agent</p>
+    <h2>An AI agent, held by the repository</h2>
+    <p class="prose">The work is done by <strong>Claude Code</strong> acting as an agent. The
+    author names a goal and the agent carries out every step: it searches the library,
+    computes, writes, checks its own work, rebuilds, and reports what needs the author.
+    Everything it knows lives in the repository, not in a conversation, so every session
+    starts from the same rules and the same understanding, and adds to it.</p>
+
+    <div class="layers">
+      <div class="layer">
+        <span class="tag">Rules</span>
+        <h3><code>CLAUDE.md</code></h3>
+        <p>What may never be edited, the formats, and which procedure answers which
+        request.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">Knowledge</span>
+        <h3><code>knowledge/</code></h3>
+        <p>The lexicon, the teacher's terms, the checks of the methods, and the understanding
+        of a subject written down as it grows, read at the start of a session and added to at
+        its end.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">Procedures</span>
+        <h3><code>prompts/</code></h3>
+        <p>The full steps of each kind of work, and the rules for an explanation, a
+        transcript, a translation and a student's read.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">Skills</span>
+        <h3><code>.claude/skills/</code></h3>
+        <p>24 skills, one per workflow: <code>chassidus-context</code>,
+        <code>references-pack</code>, <code>name-course</code>, <code>lean-biur</code>,
+        <code>decode-pdf-edition</code>, <code>proof-pdf</code>…</p>
+      </div>
+      <div class="layer">
+        <span class="tag">Scripts</span>
+        <h3><code>scripts/</code></h3>
+        <p>Some seventy tools for the deterministic work (looking up, decoding, computing,
+        building, checking, printing), so the agent runs tools instead of improvising.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">Hooks</span>
+        <h3><code>.claude/settings.json</code></h3>
+        <p>After every edit of a session file a check runs; an error goes straight back to
+        the agent before it moves on.</p>
+      </div>
+    </div>
+
+    <div class="split">
+      <div>
+        <h3>You say, the agent does</h3>
+        <table class="say">
+          <tr><th>“what does this term mean here”</th><td>reads the lexicon's entries, each meaning with its sources quoted in context, and adds the terms the work met</td></tr>
+          <tr><th>“bring its sources”</th><td>sets every cited passage under its citation, as a PDF to read from</td></tr>
+          <tr><th>“explain the method”</th><td>computes it, checks it against the source's table, draws it</td></tr>
+          <tr><th>“import this edition”</th><td>decodes the PDF, addresses it by its own sections, marks its printed pages</td></tr>
+          <tr><th>“student read”</th><td>reads the built text as a newcomer, and fixes what would stop him</td></tr>
+          <tr><th>“proof”</th><td>holds the PDF to the print standard, then reviews it spread by spread</td></tr>
+        </table>
+      </div>
+      <div>
+        <h3>Where the author decides</h3>
+        <ul class="ticks">
+          <li>accepting a PDF;</li>
+          <li>replacing a source of truth (a raw transcript, a finished text);</li>
+          <li>overwriting hand-edited text;</li>
+          <li>a change that would alter the argument;</li>
+          <li>anything that leaves the machine or cannot be undone: merging, deleting,
+          publishing.</li>
+        </ul>
+        <h3>Built to resume</h3>
+        <p>Long steps run in the background, and every workflow picks up where it stopped.
+        Each piece of work goes on a branch and reaches <code>main</code> through a pull
+        request.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── The trail ───────────────────────── -->
+  <section id="trail" class="block">
+    <p class="eyebrow">Traceable</p>
+    <h2>Every sentence back to its source</h2>
+    <p class="small">Every step leaves a file in the repository. Here is the trail of one
+    recorded note, <span lang="he" dir="rtl">הערה א</span> of
+    <span lang="he" dir="rtl">לבושי הנשמה</span>, from the sources cited to the page as it
+    prints.</p>
+    <div class="trail">
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/001/references.yaml"><code>references.yaml</code><span>the reading pack's plan: each citation and its passage</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/ocr.md"><code>ocr.md</code><span>the note's stretch of the text, and its Etz Chaim passage</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/tree/main/discourses/004-levushei-haneshama/sessions/002/voicenotes"><code>voicenotes/</code><span>the speech model's transcript, plain and timed (the audio stays home)</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/ocr-match.md"><code>ocr-match.md</code><span>which printed words were read aloud, and when</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/commentary.md"><code>commentary.md</code><span>the faithful transcript, with its passes listed above it</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/review.md"><code>review.md</code><span>every word changed against the speech model</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/section-plan.yaml"><code>section-plan.yaml</code><span>where the text is cut, and what each explanation covers</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/teaching-notes.md"><code>teaching-notes.md</code><span>the note understood in writing before it is rewritten</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/section.teaching.md"><code>section.teaching.md</code><span>the page as it prints</span></a>
+    </div>
+  </section>
+
+
+  <!-- ───────── Examples (index.html) ───────── -->
+  <section id="examples" class="block examples-head">
+    <p class="eyebrow">Examples</p>
+    <h2>Small examples of the work</h2>
+    <p class="prose">Four pieces of the work, as the method above produces them: a line of a text opened from the lexicon, one subject followed through each step, a figure computed from its rule, and what prints.</p>
   </section>
 
   <!-- ───────── A question, and a text that answers it: the reader opens a line of Etz Chaim ───────── -->
   <section class="question" id="question" aria-labelledby="h-q">
-    <p class="kicker">The method, on one line</p>
+    <p class="kicker">Example 1 · a line of Etz Chaim</p>
     <h2 id="h-q">A line of Etz Chaim, opened</h2>
     <p class="sub">Etz Chaim opens with how a world came to be within the Infinite. Here is its first passage, as the
-    edition prints it, abbreviations and all. <b>Tap the marked words</b> and the text opens, from what the institute's
+    edition prints it, abbreviations and all. <b>Tap the marked words</b> and the text opens, from what the
     lexicon already holds.</p>
 
     <div class="opener" data-panel="panel-ec">
@@ -156,7 +527,7 @@
 
   <!-- ───────── One text, opened step by step: the Name of 72 in Chayei Ha-Olam Ha-Ba ───────── -->
   <section class="opened" id="opened" aria-labelledby="h-opened">
-    <p class="kicker">How it is done</p>
+    <p class="kicker">Example 2 · the Name of 72</p>
     <h2 id="h-opened">One text, opened step by step: the Name of 72</h2>
     <p class="sub">R. Avraham Abulafia's <i>Chayei Ha-Olam Ha-Ba</i> teaches a Name woven from three verses, and
     how to say it. Here is what the work does with it, each step leaving a file anyone can check.</p>
@@ -247,78 +618,29 @@
         </div>
       </li>
     </ol>
-    <p><a class="btn" href="tzeruf.html">The wisdom of the Name: every method, computed and drawn</a>
-       <a class="btn" href="how.html">The whole method</a></p>
+    <p><a class="btn" href="tzeruf.html">The wisdom of the Name: every method, computed and drawn</a></p>
   </section>
 
-  <!-- ───────── Knowledge that grows ───────── -->
-  <section id="knowledge" aria-labelledby="h-know">
-    <p class="kicker">Knowledge that grows</p>
-    <h2 id="h-know" style="font-size:32px;margin:0 0 8px">Each text leaves understanding behind it</h2>
-    <p class="prose">What the AI learns from a text is written down and checked, so that the next text starts
-    further on. The meaning of <span class="he-text" lang="he">צמצום</span> you opened above entered the lexicon from
-    Shaar HaYichud; when the passage of Etz Chaim was opened, it was already there.</p>
-    <div class="chain" aria-label="How a term travels from one text to the next">
-      <div><b>Shaar HaYichud</b>taught and explained, chapter 13</div>
-      <span class="arr" aria-hidden="true">→</span>
-      <div><b>The lexicon</b><span class="he-text" lang="he">צמצום</span>: its meaning, and the exact words it rests on</div>
-      <span class="arr" aria-hidden="true">→</span>
-      <div><b>Etz Chaim 1.2.2</b>opened above, from what was already understood</div>
+  <section class="hero2 wheel-ex" id="gates" aria-labelledby="h-gates">
+    <div>
+      <p class="kicker">Example 3 · the 231 gates</p>
+      <h2 id="h-gates">The wheel of Sefer Yetzirah, drawn from its rule</h2>
+      <p class="verse he-text" lang="he">עשרים ושתים אותיות יסוד קבועות בגלגל ברל"א שערים</p>
+      <p class="verse-en">“Twenty-two foundation letters, fixed in a wheel, in 231 gates.” Sefer Yetzirah 2:4</p>
+      <p class="wheel-cap">The wheel turns, and at each turn the letters facing each other pair up:
+      “alef with all of them and all of them with alef” (2:5). In 22 turns every letter meets every other once,
+      22 × 21 ÷ 2 = 231. Drawn here by code from that rule. <button id="wheel-again" type="button">Turn it again</button></p>
     </div>
-    <div class="counters">
-      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/sources.yaml"><b>63</b><span>texts and editions in the library, kept whole</span><i>See the library</i></a>
-      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md"><b>100</b><span>terms, each meaning resting on exact words of a source</span><i>See the lexicon</i></a>
-      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/figures.yaml"><b>31</b><span>tables, wheels and diagrams of the sources, registered and checked</span><i>See the figures</i></a>
-      <a href="how.html#illustrate"><b>23</b><span>methods of the letters computed and checked against the sources' tables</span><i>See the checks</i></a>
-    </div>
-  </section>
-
-  <!-- ───────── What we do ───────── -->
-  <section class="program" id="program" aria-labelledby="h-prog">
-    <p class="kicker">What we do</p>
-    <h2 id="h-prog">Four lines of work</h2>
-    <div class="lines">
-      <div>
-        <span class="ln">1</span>
-        <h3>The texts, made legible</h3>
-        <p>Each work is opened as this page shows: decoded where it will not copy, every citation followed, what it
-        counts computed, what it describes drawn, the whole explained.</p>
-        <p class="out">Editions, explanations, textbooks, figures.</p>
-      </div>
-      <div>
-        <span class="ln">2</span>
-        <h3>A framework of the concepts</h3>
-        <p>The terms, methods and structures of the inner Torah are organized into one body of knowledge, every meaning
-        resting on the exact words of a source, in a form precise enough to stand beside the concepts of philosophy and
-        science.</p>
-        <p class="out">The lexicon, the registry of figures and methods.</p>
-      </div>
-      <div>
-        <span class="ln">3</span>
-        <h3>Studies</h3>
-        <p>The infinite and the finite, the letters and number, the soul and its garments: each subject is studied
-        across the works that treat it, every claim in the sources' own words, for readers in philosophy and the
-        sciences.</p>
-        <p class="out">Studies from the sources.</p>
-      </div>
-      <div>
-        <span class="ln">4</span>
-        <h3>To a wide audience</h3>
-        <p>What is learned is taught: booklets for classes, translations and narrated lessons, so that the inner Torah
-        brings new vitality to heart and mind, and to the service of Hashem.</p>
-        <p class="out">Booklets, handouts, translations, episodes.</p>
-      </div>
-    </div>
-    <div class="actions">
-      <a class="btn primary" href="mailto:esoterics611@gmail.com?subject=Research%20at%20Sefer%20Forge">Work with the institute</a>
-      <a class="btn" href="give.html">Support the research</a>
-    </div>
+    <figure class="wheel-wrap" style="margin:0">
+      <svg id="wheel" class="wheel" viewBox="0 0 500 500" data-label="gates" role="img"
+           aria-label="The 22 letters on a wheel. The wheel turns through 22 axes; at each, the letters facing each other pair. In all, 231 pairs, the 231 gates."></svg>
+    </figure>
   </section>
 
   <!-- ───────── And then it prints ───────── -->
   <section id="prints" aria-labelledby="h-prints">
-    <p class="kicker">And then it prints</p>
-    <h2 id="h-prints" style="font-size:32px;margin:0 0 8px">From the same checked files, to the reader's hands</h2>
+    <p class="kicker">Example 4 · in print</p>
+    <h2 id="h-prints" style="font-size:32px;margin:0 0 8px">Booklets and a textbook, from the same files</h2>
     <p class="prose">Booklets folded and stapled for a class, a textbook, handouts, translations and narrated
     lessons, built by scripts and held to a print standard. Tap a cover to turn its pages.</p>
     <div class="covers">
@@ -331,28 +653,58 @@
     </div>
   </section>
 
-  <!-- ───────── Closing: why one learns it, in the text's own words ───────── -->
-  <section class="closing paper" aria-label="Why we learn it">
-    <p class="kicker" style="color:#8b7550">Why this matters</p>
-    <p class="he-text" lang="he">ובגין דעתידין ישראל למטעם מאילנא דחיי, דאיהו האי ספר הזהר, יפקון ביה מן גלותא ברחמי</p>
-    <p class="en" style="color:#5b513f">“Because Israel will taste of the Tree of Life, which is this Book of the Zohar,
-    through it they will go out of exile in mercy.”</p>
-    <p><span class="addr">Zohar, Nasso 6.1 (Raaya Mehemna)</span></p>
-    <div class="actions">
-      <a class="btn primary" href="library.html">Start learning</a>
-      <a class="btn" href="padah">Join the readers of Padah Beshalom</a>
-      <a class="btn" href="give.html">Help carry it further</a>
+  <!-- ───────────────────────── Learn more ───────────────────────── -->
+  <section id="learn" class="block">
+    <p class="eyebrow">Learn more</p>
+    <h2>Everything is open</h2>
+    <p class="prose">The code, the rules the agent follows, the library, the lexicon and the
+    files of every session are at
+    <a href="https://github.com/Esoterics611/sefer-forge">github.com/Esoterics611/sefer-forge</a>.</p>
+    <div class="learn five">
+      <div class="group">
+        <h3>Start here</h3>
+        <a href="https://github.com/Esoterics611/sefer-forge#readme">README<span>the work at a glance</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/docs/VISION.md">Vision<span>why it is built this way, and where it is going</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/CLAUDE.md">CLAUDE.md<span>the rules every session follows</span></a>
+      </div>
+      <div class="group">
+        <h3>Research</h3>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/README.md">The library<span>every work, its edition and where it came from</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/README.md">The knowledge layer<span>what the repository understands, and its two rules</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md">The lexicon<span>100 terms, by subject</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/scripts/pdf-font-decode.py">Decoding an edition<span>reading a PDF whose fonts carry no letters</span></a>
+      </div>
+      <div class="group">
+        <h3>Illustrate</h3>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/docs/name-course.md">The course of the Name<span>the plan: understand, compute, draw, practise</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/methods/CHECKS.md">The checks<span>each method against the sources' tables</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/figures.yaml">The figures<span>the sources' own tables and diagrams, registered</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/scripts/namelib.py">namelib.py<span>the code that computes the combinations</span></a>
+      </div>
+      <div class="group">
+        <h3>Explain</h3>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/prompts/biur-rules.md">Rules of an explanation<span>what may print, and what may not</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/prompts/student-read.md">The student's read<span>the text read as a newcomer</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/prompts/teaching-pass.md">The teaching pass<span>from a lesson to a written commentary</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/docs/print-standard.md">Print standard<span>the finished page, and the proof</span></a>
+      </div>
+      <div class="group">
+        <h3>The agent</h3>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/docs/agentic-development.md">Agentic development<span>how the agent works, and the road to autonomy</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/tree/main/.claude/skills">Skills<span>one per workflow</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/.claude/settings.json">Hooks<span>the check after every edit</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/tree/main/scripts">scripts/<span>looking up, decoding, computing, building, checking</span></a>
+      </div>
     </div>
+    <p class="prose">Sefer Forge is directed by Ronnie Rendel. To take part in the work or use it: <a href="mailto:esoterics611@gmail.com?subject=Sefer%20Forge">write to us</a>.</p>
   </section>
-
-  <!-- ───────── Who ───────── -->
-  <section id="who" aria-labelledby="h-who" style="margin-bottom:56px">
-    <h2 id="h-who" style="font-size:24px;margin:0 0 6px">Who we are</h2>
-    <p class="prose">Everything is open: the code, the rules the AI follows, the library, the lexicon and the files of
-    every lesson are at <a href="https://github.com/Esoterics611/sefer-forge">github.com/Esoterics611/sefer-forge</a>.
-    Sefer Forge is directed by Ronnie Rendel. Scholars, institutions, teachers and publishers who want to
-    take part in the research or use its work: <a href="mailto:esoterics611@gmail.com?subject=Sefer%20Forge">write to us</a>.</p>
-  </section>
+  <div class="cta-band">
+    <h3>Support the work</h3>
+    <p>Help print the booklets and carry the work forward: give any amount, or dedicate a part
+    in honor of someone or <span lang="he" dir="rtl">לעילוי נשמת</span> a loved one.</p>
+    <a class="btn primary" href="dedicate.html">Support the work</a>
+    <a class="btn" href="mailto:esoterics611@gmail.com?subject=Supporting%20Sefer%20Forge">Write to us</a>
+  </div>
 
   <!-- ───────── YouTube (keep on the home page: Google's verification) ───────── -->
   <section id="youtube" class="block" style="margin-top:0">
@@ -374,7 +726,7 @@
 
 <footer>
   <a href="library.html">The texts</a>
-  <a href="how.html">How it is made</a>
+  <a href="./">How it is made</a>
   <a href="give.html">Give</a>
   <a href="privacy.html">Privacy policy</a>
   <a href="terms.html">Terms of service</a>

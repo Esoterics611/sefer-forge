@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ספר פורג' · מכון מחקר לפנימיות התורה ובינה מלאכותית</title>
-<meta name="description" content="ספר פורג' הוא מכון מחקר החוקר את ספרי פנימיות התורה בבינה מלאכותית ובדרך משלו: קבלת האר&quot;י, החסידות, ספר יצירה וכתבי ר' אברהם אבולעפיה, נקראים בדיוק, מחושבים, מצוירים ומבוארים, כדי שידיעתם תדבר אל הפילוסופיה והמדע של זמננו ותגיע לקהל רחב.">
+<title>ספר פורג' · ספרי פנימיות התורה, נחקרים עם סוכן בינה מלאכותית</title>
+<meta name="description" content="ספר פורג' הוא מחקר תורני בבינה מלאכותית: מאגר פתוח שבו סוכן בינה מלאכותית חוקר, מאייר ומבאר את ספרי פנימיות התורה (קבלת האר&quot;י, החסידות, ספר יצירה, ר' אברהם אבולעפיה), וכל מילה של מקור מובאת מן המקור עצמו ונבדקת בכלי.">
 <link rel="alternate" hreflang="en" href="https://esoterics611.github.io/">
 <link rel="alternate" hreflang="he" href="https://esoterics611.github.io/he/">
-<meta property="og:title" content="ספר פורג': פנימיות התורה, נחקרת בבינה מלאכותית">
-<meta property="og:description" content="מכון מחקר החוקר את ספרי פנימיות התורה בבינה מלאכותית, וכל ציטוט נבדק במקומו.">
+<meta property="og:title" content="ספר פורג': ספרי פנימיות התורה, נחקרים עם סוכן בינה מלאכותית">
+<meta property="og:description" content="סוכן בינה מלאכותית חוקר, מאייר ומבאר את ספרי פנימיות התורה. כל ציטוט מן המקור עצמו, כל שיטה מחושבת ונבדקת, והכול פתוח.">
 <meta property="og:image" content="https://esoterics611.github.io/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,52 +23,372 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../story.css">
 </head>
-<body class="home story">
+<body class="home story method">
 <header>
   <img src="../assets/logo.webp" alt="הסמל של ספר פורג'">
   <a class="name" href="./" aria-current="page">ספר פורג'</a>
   <nav>
     <a class="nav-part" href="tzeruf.html">חכמת השם</a>
     <a class="nav-part" href="library.html">הספרים</a>
-    <a class="nav-part" href="how.html">איך זה נעשה</a>
+    <a class="nav-part" href="./" aria-current="page">איך זה נעשה</a>
     <a class="lang-toggle" href="../" lang="en" hreflang="en">English</a>
     <a class="nav-give" href="give.html">לתרום</a>
   </nav>
 </header>
 
 <main>
-  <!-- ───────── הפתיחה: המטרה, וגלגל רל"א השערים מצויר מן הכלל (../story.js) ───────── -->
-  <section class="hero2" aria-labelledby="h-hero">
-    <div>
-      <p class="kicker">מכון מחקר</p>
-      <h1 id="h-hero">פנימיות התורה, נחקרת בבינה מלאכותית.</h1>
-      <p class="purpose">ספר פורג' חוקר את ספרי פנימיות התורה בבינה מלאכותית ובדרך משלו, כדי שידיעתם תדבר אל
-      הפילוסופיה והמדע של זמננו, ותגיע לקהל רחב בחיות חדשה בעבודת ה'.</p>
-      <p class="how">הספרים: קבלת האר"י, החסידות, ספר יצירה וכתבי ר' אברהם אבולעפיה. הבינה המלאכותית מחשבת את מה
-      שהם מונים, מציירת את מה שהם מתארים ומבארת אותם, בכלל אחד: כל מילה שהיא מביאה באה מן המקור עצמו, במקומה,
-      ונבדקת.</p>
-      <div class="actions">
-        <a class="btn primary" href="#question">לראות טקסט נפתח</a>
-        <a class="btn" href="#program">מה אנו עושים</a>
+  <p class="eyebrow page-eyebrow">ספר פורג'</p>
+  <h1>ספרי פנימיות התורה, נחקרים עם סוכן בינה מלאכותית</h1>
+  <p class="lead">ספר פורג' הוא מאגר פתוח שבו סוכן בינה מלאכותית חוקר, מאייר ומבאר את ספרי
+  פנימיות התורה: קבלת האר"י, החסידות, ספר יצירה וספרי ר' אברהם אבולעפיה. הוא עומד על כלל אחד:
+  הבינה המלאכותית רשאית לחפש, לחשב, לצייר ולבאר, אבל כל מילה של מקור שהיא מביאה באה מן המקור
+  עצמו, ממקומו, ונבדקת. דבר אינו מצוטט מן הזיכרון.</p>
+  <ol class="core" aria-label="רעיון העבודה">
+    <li><b>טקסט אחד נקרא מתוך האחרים</b><span>טקסט של פנימיות התורה מתפרש במה שאומרים הטקסטים האחרים: המקומות שהוא
+    מביא, הספרים המשתמשים באותן מילים, הפירושים שכבר במילון. הכול נעשה ברמת הלשון עצמה, המילים והאותיות
+    במקומן.</span></li>
+    <li><b>מחובר למכונת הדפוס</b><span>מה שהובן יוצא כחוברות, ביאורים, תרגומים ושיעורים מוקלטים, אל השיחות שבהן מקומו.
+    מה שחוזר מן ההוראה ומן הקוראים נכתב באותם קבצים, וגוף הידע ממשיך לגדול.</span></li>
+    <li><b>לקראת מודל עברי משלו</b><span>הספרייה, המילון והביאורים הבדוקים הם חומר עברי, מסודר וממוען. אפשר לבנות מהם
+    בהמשך מודל שפה משלו, בעברית, לספרים האלה.</span></li>
+    <li><b>הכול פתוח</b><span>הקוד, הכללים, הספרייה, המילון והקבצים של כל שיעור פתוחים לכול,
+    <a href="https://github.com/Esoterics611/sefer-forge">ב־GitHub</a>.</span></li>
+  </ol>
+  <ol class="trail2" aria-label="מסלול העבודה, מן הספרייה ועד הדפוס">
+    <li><a href="#research"><span class="n">1</span><b>ספרייה</b><span>הספרים שמורים שלמים, כל שורה במקומה</span><code>sources/md/</code><i>לעולם אינם נערכים</i></a></li>
+    <li><a href="#research"><span class="n">2</span><b>קריאה</b><span>מהדורות מפוענחות, כל מראה מקום נבדק, המונחים במילון</span><code>corrections.yaml · lexicon/</code><i>lexicon.py --check</i></a></li>
+    <li><a href="#illustrate"><span class="n">3</span><b>חישוב וציור</b><span>מה שהספרים מונים, מחושב; מה שהם מתארים, מצויר</span><code>namelib.py · figures.yaml</code><i>method-checks.py</i></a></li>
+    <li><a href="#explain"><span class="n">4</span><b>ביאור</b><span>הטקסט מובא בשלמותו, כל קטע עם מה שמבאר אותו</span><code>biur.src.md</code><i>הבנייה נכשלת על מילה שדולגה</i></a></li>
+    <li><a href="#explain"><span class="n">5</span><b>דפוס</b><span>חוברות, דפי לימוד, תרגומים, שיעורים מוקלטים</span><code>output/</code><i>proof-pdf.py, קריאת תלמיד</i></a></li>
+  </ol>
+  <p class="small" style="margin-top:6px">כל שלב משאיר קובץ במאגר ובדיקה שיכולה להיכשל. לחצו על שלב כדי לקרוא איך הוא נעשה.</p>
+
+  <div class="stats four">
+    <div class="stat-card"><b>63</b><span>ספרים ומהדורות בספרייה, שמורים בשלמותם, כל שורה במקומה</span></div>
+    <div class="stat-card"><b>100</b><span>מונחים במילון, כל פירוש נשען על לשון מדויקת של מקור</span></div>
+    <div class="stat-card"><b>31</b><span>לוחות, גלגלים וציורים של המקורות, רשומים, משורטטים מחדש ונבדקים</span></div>
+    <div class="stat-card"><b>23</b><span>דרכי האותיות, מחושבות בקוד ונבדקות מול הלוחות שהמקורות עצמם מדפיסים</span></div>
+  </div>
+
+  <!-- ───────────────────────── מה מייחד אותו ───────────────────────── -->
+  <section id="principles" class="block">
+    <p class="eyebrow">העיקרון</p>
+    <h2>שישה כללים שהעבודה עומדת בהם</h2>
+    <p class="prose">ספרי הסוד קשים למכונה מאותה סיבה שהם קשים לאדם: הם מכסים יותר משהם מגלים,
+    מביאים זה את זה ברמז, ומלמדים במספר ובצורה. מודל שפה שנשאר לעצמו ממלא את החסר מן הזיכרון.
+    המאגר הזה בנוי כך שלא יוכל: כל צעד בעבודת הסוכן קשור אל הספרים עצמם, ואל בדיקה שיכולה
+    להיכשל.</p>
+    <ol class="pillars two">
+      <li><h3>ספרייה, לא זיכרון</h3>
+      <p>הספרים שמורים במאגר בשלמותם, כל שורה במקומה. הסוכן מחפש בהם ומצטט מהם; במקום שאין לפניו
+      מקור הוא אומר זאת, ואינו ממלא את החסר.</p></li>
+      <li><h3>ציטוט לפי מראה מקום</h3>
+      <p>קטע נכנס לעמוד כהפניה (הספר, המקום, המילים הראשונות והאחרונות), והבנייה מעמידה את
+      הלשון המדויקת. מילה של הספר שדולגה היא שגיאה שהבנייה אינה מעבירה.</p></li>
+      <li><h3>הבנה כתובה ונבדקת</h3>
+      <p>מה פירושו של מונח בספרים האלה נשמר במילון, וכל פירוש נשען על לשון מדויקת שכלי מוצא
+      במקומה, כך שכל ספר חדש מתחיל ממה שלימד הקודם.</p></li>
+      <li><h3>החשבון כראיה</h3>
+      <p>במקום שהספרים מונים ומצרפים אותיות, הסוכן מחשב את אותו הדבר בקוד ומעמיד אותו מול
+      הלוחות שהמקורות מדפיסים. הבדל הוא ממצא, ולעולם אינו מוחלק.</p></li>
+      <li><h3>איור מתוך הספר</h3>
+      <p>הלוחות והציורים של המקורות עצמם נשמרים ומשורטטים מחדש; ציורים חדשים נבנים בקוד מאותם
+      הכללים, ואפשר להתאמן בהם ביישומים באתר.</p></li>
+      <li><h3>המקור לחוד והקריאה בו לחוד</h3>
+      <p>מה שהמקורות אומרים, מה שהמלמד אומר, ומה שהסוכן קורא בהם, נשמרים בנפרד ומסומנים, כך
+      שהקורא יודע תמיד מה הוא מה.</p></li>
+    </ol>
+  </section>
+
+  <!-- ───────────────────────── מחקר ───────────────────────── -->
+  <section id="research" class="block">
+    <p class="eyebrow">מחקר</p>
+    <h2>ספרייה שהסוכן יכול לחפש בה, וקריאה שאפשר לבדוק</h2>
+    <p class="prose">בספרייה נמצאים הספרים שהמקורות האלה מצטטים, כפי שהמהדורות מדפיסות אותם:
+    עץ חיים ושאר כתבי האר"י, הזוהר, ספר יצירה עם חמישה ממפרשיו, פרדס רמונים, שערי אורה, מאמרי
+    חסידות חב"ד, וספרי אבולעפיה ביותר ממהדורה אחת. לכל אחד מראה מקום (שער, פרק וסעיף, או
+    העמוד המודפס), הוא מיוצא כטקסט שאפשר לחפש בו, והוא אינו נערך לעולם: טעות שנמצאה בעותק
+    נרשמת במקום שהוא מצוטט, והעותק נשאר כפי שבא.</p>
+
+    <div class="split">
+      <div>
+        <h3>לקרוא את מה שאי אפשר להעתיק</h3>
+        <p>כמה מהדורות קיימות רק כקובצי PDF שהגופנים שלהם אינם נושאים אותיות:
+        מי שמעתיק מהם מקבל ג'יבריש. כלי מצייר כל עמוד, קורא אותו ב־OCR, ונותן לכל מילה להצביע
+        איזו אות מסמן כל קוד של הגופן; ואחר כך הוא מפענח את המהדורה מן האותיות שלה עצמה, והניקוד
+        נקרא מצורת כל סימן. ה־OCR של סריקה מתוקן שורה אחר שורה בקובץ נפרד. בעותק הגולמי אין
+        נוגעים לעולם.</p>
+        <p class="chips"><code>pdf-font-decode.py</code><code>edition-import.py</code><code>corrections.yaml</code></p>
+      </div>
+      <div>
+        <h3>כל מראה מקום עד מקורו</h3>
+        <p>לפני שספר נלמד או מתבאר, כל מקור שהוא מצטט מובא תחת הציטוט: הקטע עם השורות שלפניו
+        ושאחריו, והמילים שהוא מכוון אליהן מסומנות. לנושא שלם, חוברת מקורות אוספת כל מקום שהדרוש
+        נוגע בו, ספר אחר ספר, עם הערות הדרכה קצרות והחוטים העוברים בין הספרים.</p>
+        <p class="chips"><code>references.yaml</code><code>places.yaml</code><code>חוברת מקורות (PDF)</code></p>
       </div>
     </div>
-    <figure class="wheel-wrap" style="margin:0">
-      <svg id="wheel" class="wheel" viewBox="0 0 500 500" data-label="שערים" role="img"
-           aria-label="כ&quot;ב האותיות על גלגל. הגלגל סובב דרך כ&quot;ב צירים, ובכל ציר מתחברות האותיות שזו מול זו. בסך הכול רל&quot;א זוגות, רל&quot;א שערים."></svg>
-      <p class="verse he-text" style="text-align:center;margin-top:4px">עשרים ושתים אותיות יסוד קבועות בגלגל ברל"א שערים</p>
-      <p class="verse-en" style="text-align:center;margin-bottom:8px">ספר יצירה ב, ד</p>
-      <figcaption class="wheel-cap">הגלגל סובב, ובכל סיבוב מתחברות האותיות העומדות זו מול זו: "אל"ף עם כלם וכלם עם
-      אל"ף" (ב, ה). בכ"ב סיבובים פוגשת כל אות כל אות אחרת פעם אחת: <span dir="ltr">22 × 21 ÷ 2 = 231</span>. מצויר כאן בקוד מתוך הכלל
-      הזה. <button id="wheel-again" type="button">לסובב שוב</button></figcaption>
+    <figure class="closeup">
+      <img src="../samples/levushei-haneshama/pack-closeup.webp" width="1260" height="745" loading="lazy"
+           alt="מתוך חוברת מקורות: שורה מן הספר עם מראה המקום שלה, ומתחתיה, במסגרת מוצללת, הקטע מעץ חיים שהיא מצטטת והמילים המכוונות מסומנות">
+      <figcaption>מתוך חוברת מקורות: שורה מן הלשון, מראה מקום 1, והקטע מעץ חיים שהוא מכוון
+      אליו.</figcaption>
     </figure>
+
+    <div class="split">
+      <div>
+        <h3>מילון שנשען על המקורות</h3>
+        <p>קובץ לכל מונח: איך הספרים כותבים אותו, כל אחד מפירושיו בלשון פשוטה, ותחת כל פירוש
+        הלשון המדויקת שהוא נשען עליה, במקומה. כלי בודק כל ציטוט מול הספרייה. דרכו של המלמד
+        להסביר את המונח נשמרת תחתיו, לחוד מן הפירוש; וקריאת הסוכן עצמו מסומנת כטיוטה עד
+        שתיבדק.</p>
+        <p class="chips"><code>knowledge/lexicon/</code><code>lexicon.py --check</code></p>
+      </div>
+      <div>
+        <h3>מתוך המילון</h3>
+        <div class="evidence">
+          <p class="file">knowledge/lexicon/chashmal.yaml</p>
+          <p class="entry"><b>חשמ"ל</b> · חלק הצלם שנשאר מקיף מבחוץ. "חשמל" בגימטריא
+          "מלבוש".</p>
+          <p class="entry quote">"חלק הצלם הנשאר בסוד המקיף מבחוץ הוא הנקרא חשמ"ל שהוא
+          גימטריא מלבו"ש"</p>
+          <p class="addr">rests on: etz-chaim 26.2.1 ✓</p>
+        </div>
+        <p class="small">הפירוש הוא הביאור; הציטוט הוא מה שהוא נשען עליו. אם המילים אינן נמצאות
+        במקום הזה, הבדיקה נכשלת.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── איור ───────────────────────── -->
+  <section id="illustrate" class="block">
+    <p class="eyebrow">איור</p>
+    <h2>לחשב את מה שהספרים מונים, לצייר את מה שהם מתארים</h2>
+    <p class="prose">חלק גדול מחכמת הסוד מלמד במספר ובצורה: שתי אבנים בונות שני בתים ושלש
+    בונות ששה; רל"א שערים; שם של ע"ב ארוג משלשה פסוקים; אותיות ערוכות בגלגל סביב אות אמצעית.
+    ספר פורג' רואה בכל אחד מאלה דבר שיש לחשב. ספריית קוד משותפת בונה את הצירופים מן הכלל שלהם,
+    בדיקה מעמידה את התוצאה מול הלוח שהמקור מדפיס, והציור נבנה מאותו הקוד.</p>
+
+    <div class="figs">
+      <figure>
+        <img src="../assets/how/chariots.webp" width="950" height="490" loading="lazy"
+             alt="שלשה גלגלי אותיות, בכל אחד ארבעה זוגות אותיות סביב אות אמצעית: האחדים סביב ה, העשרות סביב נ, המאות סביב ך">
+        <figcaption>שלש המרכבות של ספר הצירוף: ארבעה זוגות אותיות סביב אות אמצעית, באחדים,
+        בעשרות ובמאות, כפי שהספר מצייר אותן. מתוך ספר הלימוד חכמת הצירוף, עמ' 108.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/how/seals.webp" width="660" height="728" loading="lazy"
+             alt="ששה חותמות יה&quot;ו על ששה חצים: מעלה ומטה, פנים ואחור, ימין ושמאל, כל אחד עם היפוכו">
+        <figcaption>ששה חותמות יה"ו לששה קצוות, ישרים והפוכים (ספר יצירה א:יג; חיי העולם
+        הבא). עמ' 222.</figcaption>
+      </figure>
+    </div>
+
+    <div class="split">
+      <div>
+        <h3>נבדק מול הדף</h3>
+        <p>כל בדיקה קוראת לוח או חשבון מספר לפי מקומו, ומחשבת אותו מחדש. במקום שהשניים נבדלים,
+        מסתכלים בצילום הדף: טעות דפוס נרשמת כפי שהדפוס מביא אותה (הלשון לעולם אינה מתוקנת כדי
+        שתתאים), טעות פענוח מתוקנת, וכלל שעדיין לא הובן נשאר פתוח עד שיובן.</p>
+        <h3>הציורים של המקורות עצמם</h3>
+        <p>כל לוח, גלגל וציור שספר מדפיס נרשם: היכן הוא עומד בלשון, העמוד, חיתוך מצילום הדף,
+        הקוד שמחשב אותו מחדש, וכל מקום שהדפוס סוטה בו מן הכלל. הם נשמרים, מסומנים וחוזרים
+        לשימוש.</p>
+        <p class="chips"><code>namelib.py</code><code>method-checks.py</code><code>sources/figures.yaml</code></p>
+      </div>
+      <div>
+        <h3>חמש מתוך 23 הבדיקות</h3>
+        <div class="evidence">
+          <p class="file">python scripts/method-checks.py (בתרגום)</p>
+          <ul class="checks">
+            <li>הבתים: "שתי אבנים בונות שני בתים, שלש בונות ששה בתים" <span>sefer-yetzirah 4.12</span></li>
+            <li>ריבוע תס"ב השערים <span>sulam-haaliyah 5.9</span></li>
+            <li>שם ע"ב: שלשה פסוקים, רי"ו אותיות <span>chayei-haolam-haba 1.34</span></li>
+            <li>רל"א השערים בשורות, כל אות עם כל אות <span>sefer-hatzeruf-pdf 1.57</span></li>
+            <li>ששה חותמות יה"ו, ישרים והפוכים <span>chayei-haolam-haba 1.198</span></li>
+          </ul>
+        </div>
+        <p class="small">כל הבדיקות מתאימות. מה שעדיין לא הוכרע רשום תחתיהן כפתוח, עם מה שיכריע
+        אותו.</p>
+      </div>
+    </div>
+
+    <h3>ספר לימוד, ויישומים להתאמן בהם</h3>
+    <p class="prose">דרכי הצירוף והשמות הקדושים, מסולם העליה, ספר הצירוף וחיי העולם הבא,
+    מקובצים בספר לימוד בעברית בן 27 פרקים, וציוריו נבנים מאותו הקוד. לצידו יישומים להתאמן בהם:
+    עשר תחנות שבהן כל צירוף של חיי העולם הבא נעשה לנגד העין, וההזכרה כולה, אות אחר אות, כל
+    אות בנקודתה עם הנשימה ותנועת הראש.</p>
+    <div class="actions">
+      <a class="btn primary" href="../samples/chochmat-hatzeruf/chochmat-hatzeruf.pdf">ספר הלימוד (PDF)</a>
+      <a class="btn" href="tzeruf/">עשר התחנות</a>
+      <a class="btn" href="tzeruf/hazkara.html">ההזכרה כולה</a>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── ביאור ───────────────────────── -->
+  <section id="explain" class="block">
+    <p class="eyebrow">ביאור</p>
+    <h2>ביאור שעומד על הלשון</h2>
+    <p class="prose">הביאור נבנה סביב הלשון, לא לצידה. הלשון מובאת בשלמותה, קטע אחר קטע, ואחרי
+    כל קטע מה שמבאר אותו; המקורות שהוא נשען עליהם עומדים במקומם, מצוטטים במדויק, והמילים
+    שהדבר תלוי בהן מודגשות. כללים קובעים מה רשאי להידפס, וכלים מחזיקים את העמוד בכללים.</p>
+    <div class="layers">
+      <div class="layer">
+        <span class="tag">הלשון בשלמותה</span>
+        <h3>שום דבר אינו מדולג</h3>
+        <p>הלשון מובאת מן הספרייה קטע אחר קטע. הבנייה מדווחת כמה ממנה מכוסה, ונכשלת אם דולגה
+        מילה.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">מה נדפס</span>
+        <h3>ביאור בלבד</h3>
+        <p>מה שנדפס מבאר את הלשון ומקשר אותה למקורותיה. הערות על השיטה, ספקות ושאלות פתוחות
+        נכתבים ברשימות העבודה שלצידו; הבנייה דוחה עמוד שנושא אותם.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">דרך האמצע</span>
+        <h3>שום דבר פעמיים</h3>
+        <p>כל הערה מוכרעת: הערה שחוזרת על הלשון נמחקת; הערה שמבארת מה שתלמיד לא היה מבין לבדו,
+        או קושרת את הלשון להקשרה, נשארת. קטע ארוך מכדי לעקוב אחריו מתחלק למשפטים, כל משפט
+        וביאורו.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">ציטוטים</span>
+        <h3>נבדקים מילה במילה</h3>
+        <p>כל ציטוט נבדק מול הספרייה, ומילה שנדפסה פעמיים בטעות נתפסת.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">קריאת תלמיד</span>
+        <h3>כמו בפעם הראשונה</h3>
+        <p>לפני ההגהה, הלשון הבנויה נקראת כפי שתלמיד פוגש אותה בפעם הראשונה, וכל מה שהיה עוצר
+        אותו מתוקן.</p>
+      </div>
+      <div class="layer">
+        <span class="tag">הגהה</span>
+        <h3>נמדד בתקן</h3>
+        <p>כל PDF נמדד מול תקן דפוס (גופנים, שוליים, סימני עריכה שנשארו, כותרות תלושות, מספרי
+        עמודים), ואחר כך נקרא גיליון אחר גיליון.</p>
+      </div>
+    </div>
+
+    <div class="split">
+      <div>
+        <h3>כשהמלמד מדבר</h3>
+        <p>לשיעור מוקלט יש דרך משלו. הוא מתומלל בבית במודל דיבור עברי, מותאם למילים המודפסות
+        שהמלמד קרא בקול (וכל אחד מתקן את חברו), ומנוקה רק במקום שיש במאגר ראיה: הלשון, מילון
+        משותף, פסוק המצוטט. אחר כך שלושה מעברים עושים אותו לשון כתובה (קריאות, סגנון, ומעבר
+        הוראה שכותב את השיעור מחדש כביאור על הלשון), כל אחד נשמר כרשימת שינויים שאפשר לבטל,
+        והתמלול הנאמן נשאר לצידם. ההקלטות אינן יוצאות לעולם ממחשב הבית.</p>
+        <h3>ללשונות אחרות</h3>
+        <p>התרגומים נעשים משפט אחר משפט, וכלי מחזיק אותם בפרקי העברית, בפסקאותיה ובסיכומיה, וכל
+        מונח מתורגם לפי טבלה אחת; ואחר כך הם נקראים בקול כסרטונים, עם כתוביות וחלוקה
+        לפרקים.</p>
+      </div>
+      <div>
+        <h3>מתוך קובץ בדיקה</h3>
+        <div class="evidence">
+          <p class="file">sessions/002/review.md</p>
+          <p class="stat">Whisper 887 מילים · נוקה 883 · הוחלפו 32 · <strong class="nowrap">נוספו 0</strong></p>
+          <ul class="he">
+            <li><del>שעמם ט</del> ← <ins>שער מ"ט</ins></li>
+            <li><del>כותנות</del> ← <ins>כתנות</ins></li>
+            <li><del>ויבשם כותנות</del> ← <ins>וילבשם כתנות</ins></li>
+          </ul>
+        </div>
+        <p class="small">כל מילה בתמלול המנוקה חוזרת אל מה שמודל הדיבור שמע. מילה שנוספה בלי
+        כלל היא שגיאה, והבדיקה מדווחת עליה.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── הסוכן ───────────────────────── -->
+  <section id="agent" class="block">
+    <p class="eyebrow">הסוכן</p>
+    <h2>סוכן בינה מלאכותית, והמאגר מחזיק אותו</h2>
+    <p class="prose">את העבודה עושה <strong>Claude Code</strong> כסוכן. המחבר אומר מטרה, והסוכן
+    מבצע כל צעד: מחפש בספרייה, מחשב, כותב, בודק את עבודתו, בונה מחדש, ומדווח מה צריך את המחבר.
+    כל מה שהוא יודע נמצא במאגר, לא בשיחה, כך שכל מפגש מתחיל מאותם כללים ומאותה הבנה, ומוסיף
+    עליה.</p>
+    <div class="layers">
+      <div class="layer"><span class="tag">כללים</span><h3><code>CLAUDE.md</code></h3>
+      <p>מה אסור לשנות לעולם, מבנה הקבצים, ואיזה נוהל עונה לאיזו בקשה.</p></div>
+      <div class="layer"><span class="tag">ידע</span><h3><code>knowledge/</code></h3>
+      <p>המילון, מונחי המלמד, בדיקות השיטות, וההבנה של נושא, כתובה כפי שהיא גדלה: נקראת בתחילת
+      מפגש ומתווספת בסופו.</p></div>
+      <div class="layer"><span class="tag">נהלים</span><h3><code>prompts/</code></h3>
+      <p>הצעדים המלאים של כל סוג עבודה, והכללים של ביאור, תמלול, תרגום וקריאת תלמיד.</p></div>
+      <div class="layer"><span class="tag">מיומנויות</span><h3><code>.claude/skills/</code></h3>
+      <p>24 מיומנויות, אחת לכל תהליך: <code>chassidus-context</code>, <code>references-pack</code>,
+      <code>name-course</code>, <code>lean-biur</code>, <code>decode-pdf-edition</code>,
+      <code>proof-pdf</code>…</p></div>
+      <div class="layer"><span class="tag">כלים</span><h3><code>scripts/</code></h3>
+      <p>כשבעים כלים לעבודה הקבועה (חיפוש, פענוח, חישוב, בנייה, בדיקה, הדפסה), כך שהסוכן מריץ
+      כלים ואינו מאלתר.</p></div>
+      <div class="layer"><span class="tag">ווים</span><h3><code>.claude/settings.json</code></h3>
+      <p>אחרי כל עריכה של קובץ מפגש רצה בדיקה; שגיאה חוזרת מיד אל הסוכן לפני שהוא ממשיך.</p></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <h3>אומרים לסוכן, והוא עושה</h3>
+        <table class="say">
+          <tr><th>"מה פירוש המונח כאן"</th><td>קורא את ערכי המילון, כל פירוש ומקורותיו בהקשרם, ומוסיף את המונחים שהעבודה פגשה</td></tr>
+          <tr><th>"הבא את המקורות"</th><td>מביא כל קטע מצוטט תחת הציטוט, כ־PDF לקרוא ממנו</td></tr>
+          <tr><th>"הסבר את השיטה"</th><td>מחשב אותה, בודק אותה מול לוח המקור, ומצייר אותה</td></tr>
+          <tr><th>"ייבא את המהדורה"</th><td>מפענח את ה־PDF, נותן לו מראי מקום לפי חלקיו, ומסמן את עמודיו המודפסים</td></tr>
+          <tr><th>"קריאת תלמיד"</th><td>קורא את הלשון הבנויה כמו מתחיל, ומתקן מה שהיה עוצר אותו</td></tr>
+          <tr><th>"הגהה"</th><td>מודד את ה־PDF בתקן הדפוס, ובודק אותו גיליון אחר גיליון</td></tr>
+        </table>
+      </div>
+      <div>
+        <h3>איפה המחבר מחליט</h3>
+        <ul class="ticks">
+          <li>אישור PDF;</li>
+          <li>החלפת מקור אמת (תמלול גולמי, לשון גמורה);</li>
+          <li>כתיבה על לשון שנערכה ביד;</li>
+          <li>שינוי שהיה משנה את הטענה;</li>
+          <li>כל מה שיוצא מן המחשב או שאי אפשר לבטל: מיזוג, מחיקה, פרסום.</li>
+        </ul>
+        <h3>בנוי להמשיך</h3>
+        <p>צעדים ארוכים רצים ברקע, וכל תהליך ממשיך מן המקום שבו נעצר. כל עבודה נעשית בענף משלה
+        ומגיעה אל <code>main</code> בבקשת מיזוג.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── עקבות ───────────────────────── -->
+  <section id="trail" class="block">
+    <p class="eyebrow">עקבות</p>
+    <h2>כל משפט חוזר אל מקורו</h2>
+    <p class="small">כל צעד משאיר קובץ במאגר. כאן העקבות של הערה מוקלטת אחת, הערה א' של לבושי
+    הנשמה, מן המקורות המצוטטים עד העמוד כפי שהוא נדפס.</p>
+    <div class="trail">
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/001/references.yaml"><code>references.yaml</code><span>התוכנית של חוברת המקורות: כל מראה מקום והקטע שלו</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/ocr.md"><code>ocr.md</code><span>קטע הלשון של ההערה, והקטע מעץ חיים</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/tree/main/discourses/004-levushei-haneshama/sessions/002/voicenotes"><code>voicenotes/</code><span>התמלול של מודל הדיבור, רגיל ומתוזמן (ההקלטה נשארת בבית)</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/ocr-match.md"><code>ocr-match.md</code><span>אילו מילים מודפסות נקראו בקול, ומתי</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/commentary.md"><code>commentary.md</code><span>התמלול הנאמן, והמעברים רשומים מעליו</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/review.md"><code>review.md</code><span>כל מילה ששונתה לעומת מודל הדיבור</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/section-plan.yaml"><code>section-plan.yaml</code><span>היכן נחתכת הלשון, ומה מבאר כל ביאור</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/teaching-notes.md"><code>teaching-notes.md</code><span>ההערה מובנת בכתב לפני שהיא נכתבת מחדש</span></a>
+      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/discourses/004-levushei-haneshama/sessions/002/section.teaching.md"><code>section.teaching.md</code><span>העמוד כפי שהוא נדפס</span></a>
+    </div>
+  </section>
+
+
+  <!-- ───────── Examples (index.html) ───────── -->
+  <section id="examples" class="block examples-head">
+    <p class="eyebrow">דוגמאות</p>
+    <h2>דוגמאות קטנות מן העבודה</h2>
+    <p class="prose">ארבעה חלקים מן העבודה, כפי שהשיטה שלמעלה מוציאה אותם: שורה של טקסט הנפתחת מן המילון, נושא אחד לאורך כל השלבים, ציור המחושב מן הכלל שלו, ומה שנדפס.</p>
   </section>
 
   <!-- ───────── שאלה, וטקסט שעונה עליה: הקורא פותח שורה של עץ חיים ───────── -->
   <section class="question" id="question" aria-labelledby="h-q">
-    <p class="kicker">השיטה, על שורה אחת</p>
+    <p class="kicker">דוגמה 1 · שורה של עץ חיים</p>
     <h2 id="h-q">שורה של עץ חיים, נפתחת</h2>
     <p class="sub">עץ חיים נפתח באופן שבו נעשה מקום לעולם בתוך האין סוף. זה הקטע הראשון, כפי שהמהדורה מדפיסה
-    אותו, בראשי התיבות שלו. <b>לחצו על המילים המסומנות</b> והטקסט נפתח, ממה שכבר במילון של המכון.</p>
+    אותו, בראשי התיבות שלו. <b>לחצו על המילים המסומנות</b> והטקסט נפתח, ממה שכבר במילון.</p>
 
     <div class="opener" data-panel="panel-ec">
       <div class="passage paper">
@@ -139,7 +459,7 @@
 
   <!-- ───────── טקסט אחד, נפתח צעד אחר צעד: שם ע"ב בחיי העולם הבא ───────── -->
   <section class="opened" id="opened" aria-labelledby="h-opened">
-    <p class="kicker">איך זה נעשה</p>
+    <p class="kicker">דוגמה 2 · שם ע"ב</p>
     <h2 id="h-opened">טקסט אחד, נפתח צעד אחר צעד: שם ע"ב</h2>
     <p class="sub">בספר <i>חיי העולם הבא</i> מלמד ר' אברהם אבולעפיה שם הארוג משלושה פסוקים, ואיך מזכירים אותו. כך
     העבודה פותחת אותו, וכל צעד משאיר קובץ שכל אחד יכול לבדוק.</p>
@@ -223,75 +543,29 @@
         </div>
       </li>
     </ol>
-    <p><a class="btn" href="tzeruf.html">חכמת השם: כל שיטה, מחושבת ומצוירת</a>
-       <a class="btn" href="how.html">השיטה כולה</a></p>
+    <p><a class="btn" href="tzeruf.html">חכמת השם: כל שיטה, מחושבת ומצוירת</a></p>
   </section>
 
-  <!-- ───────── ידע שגדל ───────── -->
-  <section id="knowledge" aria-labelledby="h-know">
-    <p class="kicker">ידע שגדל</p>
-    <h2 id="h-know" style="font-size:32px;margin:0 0 8px">כל טקסט משאיר אחריו הבנה</h2>
-    <p class="prose">מה שהבינה המלאכותית לומדת מטקסט נכתב ונבדק, כדי שהטקסט הבא יתחיל ממקום מתקדם יותר. פירוש
-    הצמצום שפתחתם למעלה נכנס למילון משער היחוד; כשנפתח הקטע של עץ חיים, הוא כבר היה שם.</p>
-    <div class="chain" aria-label="איך מונח עובר מטקסט לטקסט">
-      <div><b>שער היחוד</b>נלמד ומבואר, פרק יג</div>
-      <span class="arr" aria-hidden="true">←</span>
-      <div><b>המילון</b>צמצום: פירושו, והמילים המדויקות שהוא נשען עליהן</div>
-      <span class="arr" aria-hidden="true">←</span>
-      <div><b>עץ חיים 1.2.2</b>נפתח למעלה, ממה שכבר הובן</div>
+  <section class="hero2 wheel-ex" id="gates" aria-labelledby="h-gates">
+    <div>
+      <p class="kicker">דוגמה 3 · רל"א השערים</p>
+      <h2 id="h-gates">הגלגל של ספר יצירה, מצויר מן הכלל שלו</h2>
+      <p class="verse he-text">עשרים ושתים אותיות יסוד קבועות בגלגל ברל"א שערים</p>
+      <p class="verse-en">ספר יצירה ב, ד</p>
+      <p class="wheel-cap">הגלגל סובב, ובכל סיבוב מתחברות האותיות העומדות זו מול זו: "אל"ף עם כלם וכלם עם
+      אל"ף" (ב, ה). בכ"ב סיבובים פוגשת כל אות כל אות אחרת פעם אחת: <span dir="ltr">22 × 21 ÷ 2 = 231</span>. מצויר כאן בקוד מתוך הכלל
+      הזה. <button id="wheel-again" type="button">לסובב שוב</button></p>
     </div>
-    <div class="counters">
-      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/sources.yaml"><b>63</b><span>ספרים ומהדורות בספרייה, שמורים שלמים</span><i>לספרייה</i></a>
-      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md"><b>100</b><span>מונחים, כל פירוש נשען על מילים מדויקות של מקור</span><i>למילון</i></a>
-      <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/figures.yaml"><b>31</b><span>טבלאות, גלגלים וציורים של המקורות, רשומים ונבדקים</span><i>לציורים</i></a>
-      <a href="how.html#illustrate"><b>23</b><span>שיטות של האותיות, מחושבות ונבדקות מול טבלאות המקורות</span><i>לבדיקות</i></a>
-    </div>
-  </section>
-
-  <!-- ───────── מה אנו עושים ───────── -->
-  <section class="program" id="program" aria-labelledby="h-prog">
-    <p class="kicker">מה אנו עושים</p>
-    <h2 id="h-prog">ארבעה תחומי עבודה</h2>
-    <div class="lines">
-      <div>
-        <span class="ln">1</span>
-        <h3>הספרים, נקראים</h3>
-        <p>כל ספר נפתח כפי שהעמוד הזה מראה: מפוענח במקום שאינו מועתק, כל מראה מקום נבדק, מה שהוא מונה מחושב, מה
-        שהוא מתאר מצויר, והכול מבואר.</p>
-        <p class="out">מהדורות, ביאורים, ספרי לימוד, ציורים.</p>
-      </div>
-      <div>
-        <span class="ln">2</span>
-        <h3>מסגרת של המושגים</h3>
-        <p>המונחים, השיטות והמבנים של פנימיות התורה מסודרים לגוף ידע אחד, כל פירוש נשען על מילים מדויקות של מקור,
-        בדיוק שמאפשר להעמידם לצד מושגי הפילוסופיה והמדע.</p>
-        <p class="out">המילון, רשימת הציורים והשיטות.</p>
-      </div>
-      <div>
-        <span class="ln">3</span>
-        <h3>עיונים</h3>
-        <p>האין סוף והסופי, האותיות והמספר, הנשמה ולבושיה: כל נושא נחקר בכל הספרים שעוסקים בו, כל טענה בלשון
-        המקורות עצמם, לקוראים בפילוסופיה ובמדעים.</p>
-        <p class="out">עיונים מן המקורות.</p>
-      </div>
-      <div>
-        <span class="ln">4</span>
-        <h3>לקהל רחב</h3>
-        <p>מה שנלמד, נלמד הלאה: חוברות לשיעורים, תרגומים ושיעורים מוקלטים, כדי שפנימיות התורה תביא חיות חדשה ללב
-        ולמוח, ולעבודת ה'.</p>
-        <p class="out">חוברות, דפי לימוד, תרגומים, פרקים מוקלטים.</p>
-      </div>
-    </div>
-    <div class="actions">
-      <a class="btn primary" href="mailto:esoterics611@gmail.com?subject=%D7%9E%D7%97%D7%A7%D7%A8%20%D7%91%D7%A1%D7%A4%D7%A8%20%D7%A4%D7%95%D7%A8%D7%92%D7%B3">לעבוד עם המכון</a>
-      <a class="btn" href="give.html">לתמוך במחקר</a>
-    </div>
+    <figure class="wheel-wrap" style="margin:0">
+      <svg id="wheel" class="wheel" viewBox="0 0 500 500" data-label="שערים" role="img"
+           aria-label="כ&quot;ב האותיות על גלגל. הגלגל סובב דרך כ&quot;ב צירים, ובכל ציר מתחברות האותיות שזו מול זו. בסך הכול רל&quot;א זוגות, רל&quot;א שערים."></svg>
+    </figure>
   </section>
 
   <!-- ───────── ומשם לדפוס ───────── -->
   <section id="prints" aria-labelledby="h-prints">
-    <p class="kicker">ומשם לדפוס</p>
-    <h2 id="h-prints" style="font-size:32px;margin:0 0 8px">מאותם קבצים בדוקים, אל יד הלומד</h2>
+    <p class="kicker">דוגמה 4 · בדפוס</p>
+    <h2 id="h-prints" style="font-size:32px;margin:0 0 8px">חוברות וספר לימוד, מאותם קבצים</h2>
     <p class="prose">חוברות מקופלות ומהודקות לשיעור, ספר לימוד, דפי לימוד, תרגומים ושיעורים מוקלטים, נבנים בתוכנה
     ונבדקים מול תקן דפוס. לחצו על כריכה כדי לדפדף.</p>
     <div class="covers">
@@ -304,31 +578,62 @@
     </div>
   </section>
 
-  <!-- ───────── הסיום: למה לומדים, בלשון הספרים ───────── -->
-  <section class="closing paper" aria-label="למה לומדים">
-    <p class="kicker" style="color:#8b7550">למה זה חשוב</p>
-    <p class="he-text">ובגין דעתידין ישראל למטעם מאילנא דחיי, דאיהו האי ספר הזהר, יפקון ביה מן גלותא ברחמי</p>
-    <p><span class="addr">Zohar, Nasso 6.1 (רעיא מהימנא)</span></p>
-    <div class="actions">
-      <a class="btn primary" href="library.html">להתחיל ללמוד</a>
-      <a class="btn" href="../padah">להצטרף ללומדי פדה בשלום</a>
-      <a class="btn" href="give.html">לעזור להפיץ</a>
+  <!-- ───────────────────────── עוד ───────────────────────── -->
+  <section id="learn" class="block">
+    <p class="eyebrow">עוד</p>
+    <h2>הכול פתוח</h2>
+    <p class="prose">הקוד, הכללים שהסוכן פועל לפיהם, הספרייה, המילון וקבצי כל מפגש נמצאים
+    ב־<a href="https://github.com/Esoterics611/sefer-forge">github.com/Esoterics611/sefer-forge</a> (באנגלית).</p>
+    <div class="learn five">
+      <div class="group">
+        <h3>להתחיל כאן</h3>
+        <a href="https://github.com/Esoterics611/sefer-forge#readme">README<span>העבודה במבט אחד</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/docs/VISION.md">החזון<span>למה היא בנויה כך, ולאן היא הולכת</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/CLAUDE.md">CLAUDE.md<span>הכללים שכל מפגש פועל לפיהם</span></a>
+      </div>
+      <div class="group">
+        <h3>מחקר</h3>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/README.md">הספרייה<span>כל ספר, המהדורה שלו ומאין בא</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/README.md">שכבת הידע<span>מה המאגר מבין, ושני הכללים שלו</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md">המילון<span>100 מונחים, לפי נושא</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/scripts/pdf-font-decode.py">פענוח מהדורה<span>לקרוא PDF שהגופנים שלו אינם נושאים אותיות</span></a>
+      </div>
+      <div class="group">
+        <h3>איור</h3>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/docs/name-course.md">לימוד חכמת השם<span>התוכנית: להבין, לחשב, לצייר, להתאמן</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/methods/CHECKS.md">הבדיקות<span>כל שיטה מול לוחות המקורות</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/sources/figures.yaml">הציורים<span>הלוחות והציורים של המקורות, רשומים</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/scripts/namelib.py">namelib.py<span>הקוד שמחשב את הצירופים</span></a>
+      </div>
+      <div class="group">
+        <h3>ביאור</h3>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/prompts/biur-rules.md">כללי הביאור<span>מה רשאי להידפס, ומה לא</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/prompts/student-read.md">קריאת התלמיד<span>הלשון נקראת כמו בפעם הראשונה</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/prompts/teaching-pass.md">מעבר ההוראה<span>משיעור לביאור כתוב</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/docs/print-standard.md">תקן הדפוס<span>העמוד הגמור, וההגהה</span></a>
+      </div>
+      <div class="group">
+        <h3>הסוכן</h3>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/docs/agentic-development.md">עבודה עם סוכן<span>איך הסוכן עובד, והדרך לעצמאות</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/tree/main/.claude/skills">המיומנויות<span>אחת לכל תהליך</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/blob/main/.claude/settings.json">הווים<span>הבדיקה אחרי כל עריכה</span></a>
+        <a href="https://github.com/Esoterics611/sefer-forge/tree/main/scripts">הכלים<span>חיפוש, פענוח, חישוב, בנייה, בדיקה</span></a>
+      </div>
     </div>
+    <p class="prose">את ספר פורג' מנהל רוני רנדל. לקחת חלק בעבודה או להשתמש בה: <a href="mailto:esoterics611@gmail.com?subject=%D7%A1%D7%A4%D7%A8%20%D7%A4%D7%95%D7%A8%D7%92%D7%B3">כתבו לנו</a>.</p>
   </section>
-
-  <!-- ───────── הכול פתוח ───────── -->
-  <section id="open" aria-labelledby="h-open" style="margin-bottom:56px">
-    <h2 id="h-open" style="font-size:24px;margin:0 0 6px">מי אנחנו</h2>
-    <p class="prose">הכול פתוח: הקוד, הכללים שהבינה המלאכותית פועלת לפיהם, הספרייה, המילון והקבצים של כל שיעור נמצאים
-    ב־<a href="https://github.com/Esoterics611/sefer-forge">github.com/Esoterics611/sefer-forge</a>. את ספר פורג' מנהל
-    רוני רנדל. חוקרים, מוסדות, מלמדים ומוציאים לאור שרוצים לקחת חלק במחקר או להשתמש בעבודתו:
-    <a href="mailto:esoterics611@gmail.com?subject=%D7%A1%D7%A4%D7%A8%20%D7%A4%D7%95%D7%A8%D7%92%D7%B3">כתבו לנו</a>.</p>
-  </section>
+  <div class="cta-band">
+    <h3>לתמוך בעבודה</h3>
+    <p>לעזור להדפיס את החוברות ולהמשיך את העבודה: לתת כל סכום, או להקדיש חלק לכבוד אדם יקר,
+    לזכותו או לעילוי נשמת.</p>
+    <a class="btn primary" href="dedicate.html">לתמוך בעבודה</a>
+    <a class="btn" href="mailto:esoterics611@gmail.com?subject=%D7%AA%D7%9E%D7%99%D7%9B%D7%94%20%D7%91%D7%A1%D7%A4%D7%A8%20%D7%A4%D7%95%D7%A8%D7%92%D7%B3">כתבו לנו</a>
+  </div>
 </main>
 
 <footer>
   <a href="library.html">הספרים</a>
-  <a href="how.html">איך זה נעשה</a>
+  <a href="./">איך זה נעשה</a>
   <a href="give.html">לתרום</a>
   <a href="../privacy.html">מדיניות פרטיות</a>
   <a href="../terms.html">תנאי שימוש</a>
