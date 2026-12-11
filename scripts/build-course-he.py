@@ -375,7 +375,7 @@ def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
         if t.group(0).count("<tr") <= LONG_TABLE:
             return t.group(0)
         tag = t.group(1)
-        tag = re.sub(r'class="', 'class="long ', tag, 1) if 'class="' in tag else tag[:-1] + ' class="long">'
+        tag = re.sub(r'class="', 'class="long ', tag, count=1) if 'class="' in tag else tag[:-1] + ' class="long">'
         return tag + t.group(0)[len(t.group(1)):]
     body = re.sub(r'(<table[^>]*>)(?:(?!</table>).)*</table>', long, body, flags=re.S)
     # a line that leads into a quotation, a table or a figure (it ends with a colon) stays on its page
