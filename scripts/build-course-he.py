@@ -158,10 +158,11 @@ TEXTLINE = re.compile(r"^@(\w+) ([\d.]+)(?:-([\d.]+))?(?: (שיר|טורים))?(
 PRINTED: dict[tuple[str, str], int] = {}               # (work key, address) → how far its text is printed
 BEGUN: list[tuple[str, str]] = []                       # the order paragraphs were begun in
 PROSE: set[tuple[str, str]] = set()                    # book.yaml `prose:`, e.g. "tz 2.17"
-LINES: set[tuple[str, str]] = set()                    # book.yaml `lines:`, e.g. "tz 7.21-7.71"
+LINES: dict[tuple[str, str], int] = {}                 # book.yaml `lines:`, e.g. "tz 7.21-7.71": its run
 FIGURE_LETTER = re.compile(r"[א-ת]")                    # a cell of one bare letter: the figure beside the lines
 CHARTS: dict[tuple[str, str], dict] = {}               # book.yaml `charts:`, a chart the import set short
 APART: dict[tuple[str, str], list[str]] = {}           # book.yaml `apart:`, words the decode ran together
+ABSORBED: set[tuple[str, str]] = set()                 # paragraphs whose chart is set as rows of the one before
 
 
 def mend_chart(piece: str, how: dict) -> str:
@@ -170,16 +171,21 @@ def mend_chart(piece: str, how: dict) -> str:
     m = BCP.RP.CHART.search(piece)
     if not m:
         return piece
-    rows = [[c.strip() for c in r.split("|") if c.strip()] for r in re.split(r"\s+/\s+", m.group(2))]
-    if how.get("split"):
-        rows = [[w for c in r for w in c.split()] for r in rows]
+    cells = lambda body: [[c.strip() for c in r.split("|") if c.strip()] for r in re.split(r"\s+/\s+", body)]
+    rows = cells(m.group(2))
     rest = piece[m.end():]
-    if how.get("more"):
-        width = max(map(len, rows))
+    if how.get("more"):                                # rows the import left as words after the chart
+        width = max(len(r) if not how.get("split") else len(" ".join(r).split()) for r in rows)
         words = rest.split()
-        take = width * how["more"]
+        take = min(len(words), width * how["more"])
         rows += [words[i:i + width] for i in range(0, take, width)]
         rest = " " + " ".join(words[take:])
+    for nk in how.get("_next", []):                    # the next paragraphs' charts, rows of this one
+        n = BCP.RP.CHART.search(S.text(WORKS[nk[0]], nk[1]))
+        rows += cells(n.group(2))
+        ABSORBED.add(nk)
+    if how.get("split"):
+        rows = [[w for c in r for w in c.split()] for r in rows]
     kind = "שורות" if how.get("rows") else m.group(1)
     body = " / ".join(" | ".join(r) for r in rows)
     return piece[:m.start()] + f"⟦{kind}: {body}⟧" + rest
@@ -269,6 +275,8 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
         piece = STRAY.sub("", t[start:end]).strip()
         for glued in APART.get((key, k), []):
             piece = piece.replace(glued.replace("|", ""), glued.replace("|", " "))
+        if (key, k) in ABSORBED and start == 0:
+            piece = BCP.RP.CHART.sub(" ", piece, count=1).strip()
         if (key, k) in CHARTS and start == 0:
             piece = mend_chart(piece, CHARTS[(key, k)])
         line = (key, k) in LINES
@@ -280,11 +288,12 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
             if line and FIGURE_LETTER.fullmatch(piece):
                 piece = ""                 # a line holding only a letter of the figure
         piece = piece if start == 0 else piece.lstrip(".,:; ")
-        if line and paras and paras[-1][3]:  # a line of the text beside a figure runs on from the line before
+        run = LINES.get((key, k))
+        if run is not None and paras and paras[-1][3] == run:  # a line runs on from the line before
             pk, pfirst, ppiece, _ = paras[-1]
-            paras[-1] = (pk, pfirst, (ppiece + " " + piece).strip(), True)
+            paras[-1] = (pk, pfirst, (ppiece + " " + piece).strip(), run)
         elif piece:
-            paras.append((k, start == 0, piece, line))
+            paras.append((k, start == 0, piece, run))
     cls = "nusach" + {"שיר": " shir", "טורים": " cols"}.get(mode or "", "")
     out = []
     for k, first, piece, _ in paras:
@@ -453,10 +462,15 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     APART.clear()
     APART.update({tuple(x.split()): ws for x, ws in (book.get("apart") or {}).items()})
     LINES.clear()
-    for x in book.get("lines") or []:
+    for i, x in enumerate(book.get("lines") or []):
         key, span = x.split()
         a, _, b = span.partition("-")
-        LINES.update((key, k) for k in addresses(WORKS[key], a, b or None))
+        LINES.update({(key, k): i for k in addresses(WORKS[key], a, b or None)})
+    ABSORBED.clear()
+    for (key, k), how in CHARTS.items():
+        if how.get("next"):
+            keys = list(S.paragraphs(WORKS[key]))
+            how["_next"] = [(key, keys[keys.index(k) + j]) for j in range(1, how["next"] + 1)]
     PRINTED.clear()
     BEGUN.clear()
     unwritten = False
