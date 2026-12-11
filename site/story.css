@@ -121,7 +121,6 @@ button.t.abbr { background: #eef2f8; border-bottom: 2px dotted #7d8aa3; }
   display: flex; gap: 10px; align-items: baseline; margin-top: 10px; padding: 10px 14px;
   background: #e5f4e4; color: #1d4d2c; border-radius: 10px; font-size: 15px;
 }
-@media (prefers-color-scheme: dark) { .check { background: #183323; color: #bfe8c9; } }
 .check b { font-size: 18px; }
 .figpaper { padding: 14px; }
 .figpaper img { border-radius: 0; }
@@ -181,7 +180,6 @@ button.t.abbr { background: #eef2f8; border-bottom: 2px dotted #7d8aa3; }
   background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 14px 12px; }
 .trail2 a:hover { border-color: var(--accent); }
 .trail2 .n { width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 14px; }
-@media (prefers-color-scheme: dark) { .trail2 .n { color: #0b1322; } }
 .trail2 b { font-size: 17px; }
 .trail2 span:not(.n) { font-size: 14px; color: var(--muted); }
 .trail2 code { font-size: 12px; color: var(--text); background: var(--accent-soft); border-radius: 6px; padding: 2px 6px; align-self: flex-start; direction: ltr; }
@@ -336,3 +334,9 @@ button.t.abbr { background: #eef2f8; border-bottom: 2px dotted #7d8aa3; }
   .core, .method .pillars.two { grid-template-columns: 1fr; gap: 24px; }
   .method .stats.four .stat-card b { font-size: 34px; }
 }
+.method .mini { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 22px; }
+.method .mini li { font-size: 14.5px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 8px; }
+.method .mini b { display: block; color: var(--text); font-size: 15px; }
+.method .split { align-items: start; }
+.method .stepper .row { align-items: start; }
+@media (max-width: 560px) { .method .mini { grid-template-columns: 1fr; } }
