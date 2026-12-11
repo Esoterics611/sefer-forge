@@ -157,6 +157,7 @@ PROBLEMS: list[str] = []
 TEXTLINE = re.compile(r"^@(\w+) ([\d.]+)(?:-([\d.]+))?(?: (שיר|טורים))?(?: עד: (.+?))?\s*$")
 PRINTED: dict[tuple[str, str], int] = {}               # (work key, address) → how far its text is printed
 BEGUN: list[tuple[str, str]] = []                       # the order paragraphs were begun in
+PROSE: set[tuple[str, str]] = set()                    # book.yaml `prose:`, e.g. "tz 2.17"
 
 
 def square_html(body: str) -> str:
@@ -202,6 +203,11 @@ def nusach_html(piece: str, num: str, mode: str | None) -> str:
     return "\n".join(out)
 
 
+# Remnants of a PDF's type that are not letters (ספר הצירוף 2.47 “ובהƒשלמות”, 2.52 and 9.9 a cantillation mark
+# over a letter): not printed. What the page has there is to be read against its image (sources/scans, local).
+STRAY = re.compile("[ƒ\u0591-\u05af]")
+
+
 def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | None, where: str) -> str:
     """The work's own words, from where the last @ of it stopped, set as the text (not a quotation)."""
     work = WORKS[key]
@@ -229,7 +235,12 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
         if start == 0:
             BEGUN.append((key, k))
         PRINTED[(key, k)] = end if re.search("[א-ת]", t[end:]) else len(t)
-        piece = t[start:end].strip()
+        piece = STRAY.sub("", t[start:end]).strip()
+        if (key, k) in PROSE:      # words of the text the import set as rows of a chart: printed as text
+            piece = BCP.RP.CHART.sub(lambda m: " " + " ".join(
+                c.strip() for row in re.split(r"\s+/\s+", m.group(2)) for c in row.split("|") if c.strip()) + " ",
+                piece)
+            piece = re.sub(r"\s+", " ", piece).strip()
         paras.append((k, start == 0, piece if start == 0 else piece.lstrip(".,:; ")))
     cls = "nusach" + {"שיר": " shir", "טורים": " cols"}.get(mode or "", "")
     out = []
@@ -364,7 +375,7 @@ def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
                   lambda t: t.group(0).replace('<table dir="rtl">', '<table dir="rtl" class="long">', 1)
                   if t.group(0).count("<tr") > LONG_TABLE else t.group(0), body, flags=re.S)
     # a line that leads into a quotation, a table or a figure (it ends with a colon) stays on its page
-    body = re.sub(r'(<p>(?:(?!</p>).)*:</p>)\s*(<div class="(?:src|grid|small)">.*?</div>|<figure>.*?</figure>|<table.*?</table>)',
+    body = re.sub(r'(<p>(?:(?!</p>).)*:</p>)\s*(<div class="(?:src|grid|small)(?: [^"]*)?">.*?</div>|<figure>.*?</figure>|<table.*?</table>)',
                   lambda k: ('<div class="keep long">' if 'class="long"' in k.group(2) else '<div class="keep">')
                   + k.group(1) + k.group(2) + "</div>", body, flags=re.S)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
@@ -385,6 +396,8 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     """The whole book, or with `only` = K one titled part (its chapters keep their numbers in the book; the
     opening goes with the first part, the closing tables with the last) as a draft of its own."""
     book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
+    PROSE.clear()
+    PROSE.update(tuple(x.split()) for x in book.get("prose") or [])
     PRINTED.clear()
     BEGUN.clear()
     unwritten = False
