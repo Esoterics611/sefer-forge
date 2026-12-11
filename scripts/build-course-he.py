@@ -36,6 +36,8 @@ A citation prints the book's chapter and Gross's page where the library has them
                                                        each with its opening, overview, text explained and
                                                        summary (book.yaml `name:` names the PDF)
 Layout: templates/course-he.css; proof: python scripts/proof-pdf.py <pdf> --profile course-he.
+Each build reports the half-empty pages inside a chapter (a table, figure or box carried over and leaving a
+gap; proof-pdf's half_empty, an error in the proof). A table of more than ten rows may break across pages.
 """
 from __future__ import annotations
 
@@ -344,6 +346,9 @@ def prepare(md: Path) -> str:
     return text
 
 
+LONG_TABLE = 9      # rows: a table longer than this may break across pages
+
+
 def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
     body = subprocess.run(["pandoc", "-f", "markdown-smart", "-t", "html5", "--wrap=none"], input=prepare(md),
                           capture_output=True, text=True, check=True).stdout
@@ -354,9 +359,14 @@ def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
     body = re.sub(r'src="(?!/|https?:|file:)([^"]+)"', src, body)
     body = re.sub(r"⟨(.*?)⟩", r'<span class="eq" dir="ltr">\1</span>', body)
     body = body.replace("<table>", '<table dir="rtl">')
+    # a long table may run on to the next page (its header repeated), rather than leave half a page empty
+    body = re.sub(r'<table dir="rtl">(?:(?!</table>).)*</table>',
+                  lambda t: t.group(0).replace('<table dir="rtl">', '<table dir="rtl" class="long">', 1)
+                  if t.group(0).count("<tr") > LONG_TABLE else t.group(0), body, flags=re.S)
     # a line that leads into a quotation, a table or a figure (it ends with a colon) stays on its page
     body = re.sub(r'(<p>(?:(?!</p>).)*:</p>)\s*(<div class="(?:src|grid|small)">.*?</div>|<figure>.*?</figure>|<table.*?</table>)',
-                  r'<div class="keep">\1\2</div>', body, flags=re.S)
+                  lambda k: ('<div class="keep long">' if 'class="long"' in k.group(2) else '<div class="keep">')
+                  + k.group(1) + k.group(2) + "</div>", body, flags=re.S)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
     title = re.sub(r"<[^>]+>", "", m.group(1)) if m else md.stem
     if m and n is not None:
@@ -464,6 +474,15 @@ def main(argv: list[str]) -> int:
     if missing:
         print("not found in the outline (no page in the contents): " + "; ".join(missing))
     print(f"→ {pdf.relative_to(ROOT)}")
+    # Every build reports the pages cut short inside a chapter (Ronnie, 2026-12-11); the proof refuses them.
+    spec = importlib.util.spec_from_file_location("proof_pdf", ROOT / "scripts" / "proof-pdf.py")
+    proof = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(proof)
+    gaps = proof.half_empty(pdf, "course-he")
+    for pno, reach, first in gaps:
+        print(f"  half-empty: p.{pno} ({reach:.0%}), the next page opens “{first[:50]}”")
+    if not gaps:
+        print("  no half-empty page inside a chapter")
     return 0
 
 

@@ -96,7 +96,15 @@ defect, fixed in the stylesheet's font stacks.
      continued explanation opens with its "המשך" line; no page ends with a
      passage and no explanation of it.
    - **Pages:** no heading alone at a foot; no page with a line or two; no
-     single widowed line at a page top where a reflow can avoid it.
+     single widowed line at a page top where a reflow can avoid it; **no
+     half-empty page inside a chapter** (Ronnie, 2026-12-11): a page whose
+     ink stops above 60% of the text area, the next page not opening a
+     chapter or part, means a table, figure or box too tall for the space
+     left was carried over. Let it break (a long table runs on, its header
+     repeated), make it smaller, or move it. `proof-pdf.py` flags every
+     such page (an error in the course book and its edition, a warning
+     elsewhere), and the course build reports them as it builds. A page
+     that ends a chapter may end short.
    - **Running matter:** header on every page but the cover; page numbers in
      sequence; the header text right for every part.
    - **Readability:** comfortable line length and density; white space

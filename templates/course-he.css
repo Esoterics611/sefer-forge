@@ -142,6 +142,10 @@ hr { border: 0; border-top: 0.6pt solid var(--rule); margin: 5mm 0; }
 .circles12 td, .circles12 th { text-align: center; padding: 0.6mm 1.1mm; border: 0.5pt solid var(--rule); }
 .circles12 th { background: var(--pale); font-family: "David Libre"; font-size: 8.5pt; color: var(--soft); }
 table { break-inside: avoid; }
+/* a long table (the build marks one of more than ten rows) runs on to the next page, its header repeated,
+   rather than leave half a page empty; the line that leads into it stays with its first rows */
+table.long, .keep.long, .grid:has(> table.long), .small:has(> table.long) { break-inside: auto; }
+.keep.long > p:first-child { break-after: avoid; }
 
 /* the edition (course/edition/): the three works in full, each section opened, surveyed, explained and summed up.
    A work's own tables (⟦טבלה⟧, ⟦שורות⟧) stand inside its text, in its type. */

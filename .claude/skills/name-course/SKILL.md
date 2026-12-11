@@ -37,4 +37,8 @@ Every time:
   can draw them.
 - **Lexicon**: terms the work meets enter `knowledge/lexicon/` (skill `chassidus-context`).
 - A PDF edition to bring in: skill `decode-pdf-edition`.
+- **The edition** (`course/edition/`, §1 item 13 of the plan): the three works in full, section by
+  section, each cut followed by its explanation; no questions and answers (Ronnie, 2026-12-11: "they're
+  unnecessary and they throw off pages"); no half-empty page inside a chapter (the build reports them,
+  `proof-pdf.py` refuses them); weight on explaining and illustrating, the claims correct.
 - Commit as Esoterics611 on the session's branch after each step.

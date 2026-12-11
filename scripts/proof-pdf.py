@@ -25,6 +25,11 @@ stands. Page by page it checks:
                    with fewer than two lines after it there
   thin pages       blank pages; pages with a line or two; a last page of
                    one or two lines
+  half-empty pages a page inside a chapter whose ink (text, tables, figures)
+                   stops above 60% of the text area, the next page not
+                   opening a chapter or part: a block too tall for the space
+                   left was carried over (an error for course-he, a warning
+                   elsewhere; the course build reports them as it builds)
   running matter   a header on every page but the first; page numbers in
                    sequence (Hebrew letters for pamphlets)
   line starts      a line beginning with a dash, comma, full stop, colon or
@@ -101,7 +106,9 @@ PROFILES = {
                   "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"},
                   # the book's text set in full (@chayei, its poems' first letters large) is a run of
                   # heading-size lines, not a heading
-                  "heading": 14.0, "text_blocks": True},
+                  "heading": 14.0, "text_blocks": True,
+                  # a page cut short inside a chapter is an error here (Ronnie, 2026-12-11)
+                  "half_empty": "error"},
     # A selection printed as a folded booklet (`page: A5` in its plan, scripts/build-reading-selection.py): the
     # same design zoomed onto A5, with A5's own margins (a5_style: 16 15 17 15 mm, the column measured at 15/15).
     "reading-a5": {"css": "templates/reading-pack.css",
@@ -260,6 +267,59 @@ def line_starts(page, top: float, bottom: float, rtl: bool = True) -> list[tuple
     return out
 
 
+FULL = 0.6     # a page inside a chapter whose ink stops above this share of the text area is half-empty
+
+
+def ink_reach(page, top: float, bottom: float) -> float:
+    """How far down the text area the page's ink reaches (text, tables, figures, boxes), as a share of it."""
+    W, H = page.rect.width, page.rect.height
+    top, bottom = (top, bottom) if top or bottom else (0.06 * H, 0.10 * H)
+    clip = pymupdf.Rect(0.06 * W, top, 0.94 * W, H - bottom)
+    pix = page.get_pixmap(dpi=24, clip=clip, colorspace=pymupdf.csGRAY)
+    rows = [pix.samples[y * pix.stride: y * pix.stride + pix.width] for y in range(pix.height)]
+    inked = [y for y, r in enumerate(rows) if min(r, default=255) < 200]
+    return (inked[-1] + 1) / pix.height if inked else 0.0
+
+
+def opens_unit(page, top: float, bottom: float, size: float) -> tuple[bool, str]:
+    """Whether a page opens a chapter or a part (a title at `size` or larger in the upper part of its text
+    area), and its first line."""
+    H = page.rect.height
+    limit = top + 0.4 * (H - top - bottom)
+    first, opens = "", False
+    for block in page.get_text("dict")["blocks"]:
+        for line in block.get("lines", []):
+            spans = [s for s in line["spans"] if s["text"].strip()]
+            if not spans or line["bbox"][3] <= top + 1 or line["bbox"][1] >= H - bottom - 1:   # header, footer
+                continue
+            first = first or "".join(s["text"] for s in line["spans"]).strip()
+            if line["bbox"][1] < limit and max(s["size"] for s in spans) >= size:
+                opens = True
+    return opens, first
+
+
+def half_empty(pdf: Path, profile_name: str) -> list[tuple[int, float, str]]:
+    """Pages inside a chapter that stop short (under FULL of the text area): a table, figure or box too tall
+    for the space left was carried to the next page and left a gap. A page before a new chapter or part, the
+    cover and the last page are free to end short. Returns (page, share filled, the next page's first line)."""
+    prof = PROFILES[profile_name]
+    css = Path(prof["css"]).read_text(encoding="utf-8") if prof["css"] else ""
+    margins = tuple(m * MM for m in prof["margins_mm"]) if prof.get("margins_mm") else \
+        (css_margins(css) if css else None)
+    top, _, bottom, _ = margins or (0, 0, 0, 0)
+    size = prof.get("opening", 1.4 * prof["heading"])
+    out = []
+    with pymupdf.open(pdf) as doc:
+        for i in range(1, doc.page_count - 1):
+            reach = ink_reach(doc[i], top, bottom)
+            if reach >= FULL or reach == 0:
+                continue
+            opens, first = opens_unit(doc[i + 1], top, bottom, size)
+            if not opens:
+                out.append((i + 1, reach, first))
+    return out
+
+
 def proof(pdf: Path, profile_name: str) -> tuple[list, list, dict]:
     prof = PROFILES[profile_name]
     css = Path(prof["css"]).read_text(encoding="utf-8") if prof["css"] else ""
@@ -394,6 +454,13 @@ def proof(pdf: Path, profile_name: str) -> tuple[list, list, dict]:
         if pno == 1 and footer and prof["numerals"] and prof.get("cover", True):
             warns.append("p.1: the cover carries a page number")
 
+    # Half-empty pages inside a chapter (Ronnie, 2026-12-11: "look out for half-empty pages").
+    for pno, reach, first in half_empty(pdf, profile_name):
+        msg = (f"p.{pno}: half-empty page ({reach:.0%} of the text area) inside a chapter; the next page opens "
+               f"“{snippet(first)}” — a table, figure or box too tall for the space left was carried over: "
+               "let it break across the page, make it smaller, or move it")
+        (errors if prof.get("half_empty") == "error" else warns).append(msg)
+
     for font, fb in sorted(fallback.items()):
         chars = " ".join(f"“{c}” U+{ord(c):04X}" for c in sorted(fb["chars"])[:8])
         kind = "Type 3 (bitmap-like) font" if font.startswith("Type3") else f"font {font}"
@@ -461,7 +528,7 @@ def main(argv: list[str]) -> int:
                           "references" if "references" in pdf.parts else
                           ("handout-latin" if pdf.stem.endswith(("-en", "-fr")) else "handout") if "handouts" in pdf.parts else
                           "biur" if "biur" in pdf.parts else
-                          ("course-he" if pdf.stem == "009-chochmat-hatzeruf" else "course-doc") if "course" in pdf.parts else
+                          ("course-he" if pdf.stem == "009-chochmat-hatzeruf" or "-edition" in pdf.stem else "course-doc") if "course" in pdf.parts else
                           "booklet-latin" if "booklets" in pdf.parts and pdf.parent.name in ("en", "fr") else
                           "booklet" if "booklets" in pdf.parts else "book")
     errors, warns, stats = proof(pdf, profile)
