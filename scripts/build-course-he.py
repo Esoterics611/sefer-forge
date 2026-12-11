@@ -19,6 +19,11 @@ order); each chapter is markdown in Hebrew with these marks:
     ⟨4 × 6 = 24⟩                              a reckoning, set left to right
     ::: {.key} / {.practice} / {.answers} / {.compute} / {.grid}   boxes
     ![caption](../figures/x.svg)              a figure drawn by scripts/name-figures.py
+    @overview ../he/s02-batim.md              another chapter set here (the edition, course/edition/): its
+    @body ../he/c03-arbaah-shemot.md          title dropped, its practice and answers held back; @overview
+    @practice ../he/s02-batim.md              lowers its headings one step (it opens under a ## of its own),
+                                              @body keeps them; @practice sets only its practice and answers.
+    A chart in a work's text (⟦טבלה: …⟧, ⟦שורות: …⟧) is set as a table inside the text.
 
 Works: sulam (סולם העליה), tz (ספר הצירוף), chayei (חיי העולם הבא, the typed copy, by paragraph), maf
 (מפתח השמות), sy (ספר יצירה), pardes (פרדס רמונים), or (אור השכל), otzar (אוצר עדן גנוז), st (שערי צדק).
@@ -26,6 +31,10 @@ A citation prints the book's chapter and Gross's page where the library has them
 
     python scripts/build-course-he.py [--check]     → output/course/009-chochmat-hatzeruf.pdf
     python scripts/build-course-he.py --part K       → output/course/009-chochmat-hatzeruf-partK.pdf (one part, a draft)
+    python scripts/build-course-he.py --book discourses/009-chochmat-hatzeruf/course/edition [--part K]
+                                                     → the edition: the three works in full, section by section,
+                                                       each with its opening, overview, text explained and
+                                                       summary (book.yaml `name:` names the PDF)
 Layout: templates/course-he.css; proof: python scripts/proof-pdf.py <pdf> --profile course-he.
 """
 from __future__ import annotations
@@ -145,6 +154,33 @@ PRINTED: dict[tuple[str, str], int] = {}               # (work key, address) →
 BEGUN: list[tuple[str, str]] = []                       # the order paragraphs were begun in
 
 
+def nusach_html(piece: str, num: str, mode: str | None) -> str:
+    """A paragraph of the work as HTML: its words, and any chart in it set as a table where it stands."""
+    out, pos, first = [], 0, True
+    parts = []
+    for m in BCP.RP.CHART.finditer(piece):
+        parts += [("t", piece[pos:m.start()]), ("c", m)]
+        pos = m.end()
+    parts.append(("t", piece[pos:]))
+    for kind, x in parts:
+        if kind == "c":
+            if first:
+                out.append(f'<p class="lead">{num}</p>')
+                first = False
+            out.append(BCP.RP.chart_html(x.group(1), x.group(2), PROBLEMS, "text"))
+            continue
+        x = x.strip()
+        if not x:
+            continue
+        body = html.escape(x, quote=False)
+        body = re.sub(r"\(([^()]*)\)", r'<span class="paren">(\1)</span>', body)
+        if mode == "שיר":
+            body = f"<b>{body[0]}</b>{body[1:]}"
+        out.append(f"<p>{num}{body}</p>" if first else f'<p class="cont">{body}</p>')
+        first = False
+    return "\n".join(out)
+
+
 def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | None, where: str) -> str:
     """The work's own words, from where the last @ of it stopped, set as the text (not a quotation)."""
     work = WORKS[key]
@@ -175,12 +211,8 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
     cls = "nusach" + {"שיר": " shir", "טורים": " cols"}.get(mode or "", "")
     out = []
     for k, first, piece in paras:
-        body = html.escape(piece, quote=False)
-        body = re.sub(r"\(([^()]*)\)", r'<span class="paren">(\1)</span>', body)
-        if mode == "שיר":
-            body = f"<b>{body[0]}</b>{body[1:]}"
         num = f'<span class="pn">{k.split(".")[-1]}</span>' if first else '<span class="pn">…</span>'
-        out.append(f"<p>{num}{body}</p>")
+        out.append(nusach_html(piece, num, mode))
     return f'\n<div class="{cls}">\n' + "\n".join(out) + "\n</div>\n"
 
 
@@ -225,10 +257,31 @@ def check(key: str, a: str, b: str | None, quote: str, where: str) -> None:
             PROBLEMS.append(f"{where}: not at {key} {a}{'-' + b if b else ''}: {piece.strip()[:80]}")
 
 
+INCLUDE = re.compile(r"^@(overview|body|practice) (\S+)\s*$", re.M)
+BOXES = re.compile(r"^::: \{\.(?:practice|answers)\}\n.*?^:::[ \t]*$\n?", re.M | re.S)
+
+
+def included(md: Path, kind: str, rel: str) -> str:
+    """Another chapter's markdown, set inside this one (the edition's sections reuse the course's chapters)."""
+    src = (md.parent / rel).resolve()
+    if not src.exists():
+        PROBLEMS.append(f"{md.name}: @{kind} {rel}: no such file")
+        return ""
+    t = re.sub(r"\A---\n.*?\n---\n", "", src.read_text(encoding="utf-8"), flags=re.S)
+    if kind == "practice":
+        return "\n".join(m.group(0) for m in BOXES.finditer(t))
+    t = BOXES.sub("", t)
+    t = re.sub(r"\A\s*# .*\n", "", t)
+    if kind == "overview":
+        t = re.sub(r"^(#{2,5}) ", lambda m: "#" + m.group(1) + " ", t, flags=re.M)
+    return t
+
+
 def prepare(md: Path) -> str:
     """The chapter's markdown with its quotations checked and its citations rendered."""
     text = md.read_text(encoding="utf-8")
     text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
+    text = INCLUDE.sub(lambda m: included(md, m.group(1), m.group(2)), text)
     out, block = [], []
 
     def flush():
@@ -352,7 +405,8 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
            + cover + f'<section class="toc"><h1 class="tt">תוכן העניינים</h1><ol>{"".join(rows)}</ol></section>'
            + "".join(secs) + "</body></html>")
     (OUT / "html").mkdir(parents=True, exist_ok=True)
-    name = NAME if only is None else f"{NAME}-part{only}"
+    base = book.get("name", NAME)
+    name = base if only is None else f"{base}-part{only}"
     h = OUT / "html" / f"{name}.html"
     h.write_text(doc, encoding="utf-8")
     pdf = OUT / f"{name}.pdf"
@@ -363,7 +417,10 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
 
 
 def main(argv: list[str]) -> int:
+    global BOOK
     only = int(argv[argv.index("--part") + 1]) if "--part" in argv else None
+    if "--book" in argv:
+        BOOK = (Path.cwd() / argv[argv.index("--book") + 1]).resolve()
     pdf, toc = build(only=only)
     if PROBLEMS:
         print("Quotations not found at their address:")
