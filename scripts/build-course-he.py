@@ -222,6 +222,8 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
                 PROBLEMS.append(f"{where}: @{key} {k}: “{upto}” not found after what is already set")
                 continue
             end = span[1]
+            if t.rfind("⟦", 0, end) > t.rfind("⟧", 0, end):   # a cut inside a chart takes the chart whole
+                end = t.index("⟧", end) + 1
         if start == 0:
             BEGUN.append((key, k))
         PRINTED[(key, k)] = end if re.search("[א-ת]", t[end:]) else len(t)
