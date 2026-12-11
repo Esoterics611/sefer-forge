@@ -371,12 +371,16 @@ def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
     body = re.sub(r"⟨(.*?)⟩", r'<span class="eq" dir="ltr">\1</span>', body)
     body = body.replace("<table>", '<table dir="rtl">')
     # a long table may run on to the next page (its header repeated), rather than leave half a page empty
-    body = re.sub(r'<table dir="rtl">(?:(?!</table>).)*</table>',
-                  lambda t: t.group(0).replace('<table dir="rtl">', '<table dir="rtl" class="long">', 1)
-                  if t.group(0).count("<tr") > LONG_TABLE else t.group(0), body, flags=re.S)
+    def long(t):
+        if t.group(0).count("<tr") <= LONG_TABLE:
+            return t.group(0)
+        tag = t.group(1)
+        tag = re.sub(r'class="', 'class="long ', tag, 1) if 'class="' in tag else tag[:-1] + ' class="long">'
+        return tag + t.group(0)[len(t.group(1)):]
+    body = re.sub(r'(<table[^>]*>)(?:(?!</table>).)*</table>', long, body, flags=re.S)
     # a line that leads into a quotation, a table or a figure (it ends with a colon) stays on its page
     body = re.sub(r'(<p>(?:(?!</p>).)*:</p>)\s*(<div class="(?:src|grid|small)(?: [^"]*)?">.*?</div>|<figure>.*?</figure>|<table.*?</table>)',
-                  lambda k: ('<div class="keep long">' if 'class="long"' in k.group(2) else '<div class="keep">')
+                  lambda k: ('<div class="keep long">' if re.search(r'class="long[ "]', k.group(2)) else '<div class="keep">')
                   + k.group(1) + k.group(2) + "</div>", body, flags=re.S)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
     title = re.sub(r"<[^>]+>", "", m.group(1)) if m else md.stem
