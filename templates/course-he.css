@@ -145,6 +145,9 @@ table { break-inside: avoid; }
 /* a long table (the build marks one of more than ten rows) runs on to the next page, its header repeated,
    rather than leave half a page empty; the line that leads into it stays with its first rows */
 table.long, .keep.long, .grid:has(> table.long), .small:has(> table.long) { break-inside: auto; }
+.compute.long { break-inside: auto; }
+.compute.long li { break-inside: avoid; }
+.compute.long::before { break-after: avoid; }
 .keep.long > p:first-child { break-after: avoid; }
 
 /* the edition (course/edition/): the three works in full, each section opened, surveyed, explained and summed up.

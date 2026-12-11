@@ -22,7 +22,10 @@ order); each chapter is markdown in Hebrew with these marks:
     @overview ../he/s02-batim.md              another chapter set here (the edition, course/edition/): its
     @body ../he/c03-arbaah-shemot.md          title dropped, its practice and answers held back; @overview
     @practice ../he/s02-batim.md              lowers its headings one step (it opens under a ## of its own),
-                                              @body keeps them; @practice sets only its practice and answers.
+    @explained ../he/c05-maarachot.md         @body keeps them; @practice sets only its practice and answers;
+                                              @explained (a chapter that is already the text explained, part 3)
+                                              sets it from its first ## on, a step lower, without its key
+                                              points box: the edition's own opening and summary stand there.
     A chart in a work's text (⟦טבלה: …⟧, ⟦שורות: …⟧) is set as a table inside the text.
 
 Works: sulam (סולם העליה), tz (ספר הצירוף), chayei (חיי העולם הבא, the typed copy, by paragraph), maf
@@ -344,8 +347,9 @@ def check(key: str, a: str, b: str | None, quote: str, where: str) -> None:
             PROBLEMS.append(f"{where}: not at {key} {a}{'-' + b if b else ''}: {piece.strip()[:80]}")
 
 
-INCLUDE = re.compile(r"^@(overview|body|practice) (\S+)\s*$", re.M)
+INCLUDE = re.compile(r"^@(overview|body|practice|explained) (\S+)\s*$", re.M)
 BOXES = re.compile(r"^::: \{\.(?:practice|answers)\}\n.*?^:::[ \t]*$\n?", re.M | re.S)
+KEY = re.compile(r"^::: \{\.key\}\n.*?^:::[ \t]*$\n?", re.M | re.S)
 
 
 def included(md: Path, kind: str, rel: str) -> str:
@@ -359,7 +363,9 @@ def included(md: Path, kind: str, rel: str) -> str:
         return "\n".join(m.group(0) for m in BOXES.finditer(t))
     t = BOXES.sub("", t)
     t = re.sub(r"\A\s*# .*\n", "", t)
-    if kind == "overview":
+    if kind == "explained":
+        t = KEY.sub("", t[t.index("\n## ") + 1:] if "\n## " in t else t)
+    if kind in ("overview", "explained"):
         t = re.sub(r"^(#{2,5}) ", lambda m: "#" + m.group(1) + " ", t, flags=re.M)
     return t
 
@@ -413,6 +419,7 @@ def prepare(md: Path) -> str:
 
 
 LONG_TABLE = 9      # rows: a table longer than this may break across pages
+LONG_COMPUTE = 6    # items: a reckoning longer than this may break across pages
 
 
 def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
@@ -433,6 +440,10 @@ def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
         tag = re.sub(r'class="', 'class="long ', tag, count=1) if 'class="' in tag else tag[:-1] + ' class="long">'
         return tag + t.group(0)[len(t.group(1)):]
     body = re.sub(r'(<table[^>]*>)(?:(?!</table>).)*</table>', long, body, flags=re.S)
+    # so may a reckoning of many lines, item by item, its heading kept with its first lines
+    body = re.sub(r'<div class="compute">((?:(?!</div>).)*)</div>',
+                  lambda c: c.group(0) if c.group(1).count("<li") <= LONG_COMPUTE
+                  else '<div class="compute long">' + c.group(1) + "</div>", body, flags=re.S)
     # a line that leads into a quotation, a table or a figure (it ends with a colon) stays on its page
     body = re.sub(r'(<p>(?:(?!</p>).)*:</p>)\s*(<div class="(?:src|grid|small)(?: [^"]*)?">.*?</div>|<figure>.*?</figure>|<table.*?</table>)',
                   lambda k: ('<div class="keep long">' if re.search(r'class="long[ "]', k.group(2)) else '<div class="keep">')
