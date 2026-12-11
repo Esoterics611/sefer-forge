@@ -61,13 +61,14 @@ _spec.loader.exec_module(BCP)
 
 WORKS = {"sulam": "sulam-haaliyah", "tz": "sefer-hatzeruf-pdf", "chayei": "chayei-haolam-haba",
          "maf": "mafteach-hashemot-pdf", "sy": "sefer-yetzirah", "pardes": "pardes-rimonim",
-         "or": "or-hasechel", "otzar": "otzar-eden-haganuz-pdf", "st": "shaarei-tzedek"}
+         "or": "or-hasechel", "otzar": "otzar-eden-haganuz-pdf", "st": "shaarei-tzedek",
+         "chg": "chayei-haolam-haba-gross"}
 TITLES = {"sulam": "סולם העליה", "tz": "ספר הצירוף", "chayei": "חיי העולם הבא", "maf": "מפתח השמות",
           "sy": "ספר יצירה", "pardes": "פרדס רמונים", "or": "אור השכל", "otzar": "אוצר עדן גנוז",
-          "st": "שערי צדק"}
-REF = re.compile(r"\{\{(\w+) ([\d.]+)(?:-([\d.]+))?\}\}")
+          "st": "שערי צדק", "chg": "חיי העולם הבא, מהדורת גרוס"}
+REF = re.compile(r"\{\{(\w+) (L?[\d.]+)(?:-(L?[\d.]+))?\}\}")       # L15730: a line of Gross's OCR
 PAGE = re.compile(r'<i data-overlay="Pages" data-value="([^"]*)"></i>')
-QUOTE = re.compile(r"“([^”]+)”(\s*)(\{\{\w+ [\d.]+(?:-[\d.]+)?\}\})")
+QUOTE = re.compile(r"“([^”]+)”(\s*)(\{\{\w+ L?[\d.]+(?:-L?[\d.]+)?\}\})")
 
 
 def heb(n: int, marks: bool = True) -> str:
@@ -136,6 +137,8 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
     if key in ("tz", "maf", "otzar", "st"):
         p = page_of(work, a, phrase)
         return f"{title}, עמ' {p}" if p else f"{title} {span}"
+    if key == "chg":                                   # Gross's OCR: no pages kept, the title alone
+        return title
     if key == "chayei":
         n = a.split(".")[1] + ("-" + b.split(".")[-1] if b else "")
         return f"{title}, פסקה {n}"
