@@ -43,3 +43,19 @@ parts:
 # Words of a work's text that its import set as rows of a chart (on the page they run beside a chart in
 # narrow lines): printed as text.
 prose: ["tz 2.17", "tz 2.19", "tz 2.21"]
+# Lines of a work's text that the page sets beside a figure, a line to a paragraph (ספר הצירוף 7.21-7.72,
+# beside the three chariots): joined into running text, each run numbered by its first line; the figure's
+# letters, which the import gives as chart cells beside the lines, left out (the overview draws the figure).
+lines: ["tz 7.1-7.2", "tz 7.8-7.9", "tz 7.21-7.72", "tz 7.74-7.75"]
+# Charts the import set short: cells run together split at their spaces (split), the rows it left as
+# words after the chart returned to it (more: how many), a chart of lines of words set as lines (rows).
+charts:
+  "tz 7.4": {split: true, more: 3}
+  "tz 7.15": {more: 1}
+  "tz 7.17": {split: true}
+  "tz 7.18": {rows: true}
+  "tz 7.19": {rows: true}
+  "tz 7.20": {rows: true}
+# Words the decode ran together, set apart in print (a space only; the page image is local).
+apart:
+  "tz 7.20": ['תת"ק|וצירופו', "תשר|וחשבון", "שתא|חשבונו", "תשא|וצירופו"]

@@ -158,6 +158,31 @@ TEXTLINE = re.compile(r"^@(\w+) ([\d.]+)(?:-([\d.]+))?(?: (שיר|טורים))?(
 PRINTED: dict[tuple[str, str], int] = {}               # (work key, address) → how far its text is printed
 BEGUN: list[tuple[str, str]] = []                       # the order paragraphs were begun in
 PROSE: set[tuple[str, str]] = set()                    # book.yaml `prose:`, e.g. "tz 2.17"
+LINES: set[tuple[str, str]] = set()                    # book.yaml `lines:`, e.g. "tz 7.21-7.71"
+FIGURE_LETTER = re.compile(r"[א-ת]")                    # a cell of one bare letter: the figure beside the lines
+CHARTS: dict[tuple[str, str], dict] = {}               # book.yaml `charts:`, a chart the import set short
+APART: dict[tuple[str, str], list[str]] = {}           # book.yaml `apart:`, words the decode ran together
+
+
+def mend_chart(piece: str, how: dict) -> str:
+    """A chart as the page sets it: cells run together split at their spaces (`split`), the rows the
+    import left as words after the chart returned to it (`more`: how many), set as lines (`rows`)."""
+    m = BCP.RP.CHART.search(piece)
+    if not m:
+        return piece
+    rows = [[c.strip() for c in r.split("|") if c.strip()] for r in re.split(r"\s+/\s+", m.group(2))]
+    if how.get("split"):
+        rows = [[w for c in r for w in c.split()] for r in rows]
+    rest = piece[m.end():]
+    if how.get("more"):
+        width = max(map(len, rows))
+        words = rest.split()
+        take = width * how["more"]
+        rows += [words[i:i + width] for i in range(0, take, width)]
+        rest = " " + " ".join(words[take:])
+    kind = "שורות" if how.get("rows") else m.group(1)
+    body = " / ".join(" | ".join(r) for r in rows)
+    return piece[:m.start()] + f"⟦{kind}: {body}⟧" + rest
 
 
 def square_html(body: str) -> str:
@@ -175,6 +200,9 @@ def square_html(body: str) -> str:
     return f'<table class="chart wide square">{"".join(trs)}</table>'
 
 
+WIDE_LETTERS = 44                                      # a chart row of more letters than this is set smaller
+
+
 def nusach_html(piece: str, num: str, mode: str | None) -> str:
     """A paragraph of the work as HTML: its words, and any chart in it set as a table where it stands."""
     out, pos, first = [], 0, True
@@ -188,8 +216,11 @@ def nusach_html(piece: str, num: str, mode: str | None) -> str:
             if first:
                 out.append(f'<p class="lead">{num}</p>')
                 first = False
-            out.append(square_html(x.group(2)) if x.group(1) == "טבלה" and "‖" in x.group(2)
-                       else BCP.RP.chart_html(x.group(1), x.group(2), PROBLEMS, "text"))
+            h = (square_html(x.group(2)) if x.group(1) == "טבלה" and "‖" in x.group(2)
+                 else BCP.RP.chart_html(x.group(1), x.group(2), PROBLEMS, "text"))
+            if max(len(re.sub(r"[^א-ת]", "", r)) for r in re.split(r"\s+/\s+", x.group(2))) > WIDE_LETTERS:
+                h = h.replace('class="chart', 'class="chart wide', 1).replace(" wide wide", " wide")
+            out.append(h)
             continue
         x = x.strip()
         if not x:
@@ -236,15 +267,27 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
             BEGUN.append((key, k))
         PRINTED[(key, k)] = end if re.search("[א-ת]", t[end:]) else len(t)
         piece = STRAY.sub("", t[start:end]).strip()
-        if (key, k) in PROSE:      # words of the text the import set as rows of a chart: printed as text
+        for glued in APART.get((key, k), []):
+            piece = piece.replace(glued.replace("|", ""), glued.replace("|", " "))
+        if (key, k) in CHARTS and start == 0:
+            piece = mend_chart(piece, CHARTS[(key, k)])
+        line = (key, k) in LINES
+        if (key, k) in PROSE or line:      # words of the text the import set as rows of a chart: printed as text
             piece = BCP.RP.CHART.sub(lambda m: " " + " ".join(
-                c.strip() for row in re.split(r"\s+/\s+", m.group(2)) for c in row.split("|") if c.strip()) + " ",
-                piece)
+                c.strip() for row in re.split(r"\s+/\s+", m.group(2)) for c in row.split("|")
+                if c.strip() and not (line and FIGURE_LETTER.fullmatch(c.strip()))) + " ", piece)
             piece = re.sub(r"\s+", " ", piece).strip()
-        paras.append((k, start == 0, piece if start == 0 else piece.lstrip(".,:; ")))
+            if line and FIGURE_LETTER.fullmatch(piece):
+                piece = ""                 # a line holding only a letter of the figure
+        piece = piece if start == 0 else piece.lstrip(".,:; ")
+        if line and paras and paras[-1][3]:  # a line of the text beside a figure runs on from the line before
+            pk, pfirst, ppiece, _ = paras[-1]
+            paras[-1] = (pk, pfirst, (ppiece + " " + piece).strip(), True)
+        elif piece:
+            paras.append((k, start == 0, piece, line))
     cls = "nusach" + {"שיר": " shir", "טורים": " cols"}.get(mode or "", "")
     out = []
-    for k, first, piece in paras:
+    for k, first, piece, _ in paras:
         num = f'<span class="pn">{k.split(".")[-1]}</span>' if first else '<span class="pn">…</span>'
         out.append(nusach_html(piece, num, mode))
     return f'\n<div class="{cls}">\n' + "\n".join(out) + "\n</div>\n"
@@ -280,6 +323,7 @@ def check(key: str, a: str, b: str | None, quote: str, where: str) -> None:
     work = WORKS[key]
     try:
         text = " ".join(S.text(work, k) for k in addresses(work, a, b))
+        text = re.sub(r"⟦(?:טבלה|שורות|ציור):|⟧", " ", text)   # a chart's marker is not the work's words
     except (KeyError, ValueError) as e:
         PROBLEMS.append(f"{where}: {key} {a}: {e}")
         return
@@ -348,6 +392,8 @@ def prepare(md: Path) -> str:
     def inline(m):
         r = REF.match(m.group(3))
         check(r.group(1), r.group(2), r.group(3), m.group(1), md.name)
+        if m.string[m.string.rfind("\n", 0, m.start()) + 1:].startswith("|"):
+            return f"“{m.group(1)}”"      # in a table's cell: checked, its page not printed
         return f"“{m.group(1)}”{m.group(2)}[({cite(r.group(1), r.group(2), r.group(3), m.group(1))})]{{.cite}}"
     text = QUOTE.sub(inline, text)
     text = REF.sub(lambda r: f"[({cite(r.group(1), r.group(2), r.group(3))})]{{.cite}}", text)
@@ -402,6 +448,15 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
     PROSE.clear()
     PROSE.update(tuple(x.split()) for x in book.get("prose") or [])
+    CHARTS.clear()
+    CHARTS.update({tuple(x.split()): how for x, how in (book.get("charts") or {}).items()})
+    APART.clear()
+    APART.update({tuple(x.split()): ws for x, ws in (book.get("apart") or {}).items()})
+    LINES.clear()
+    for x in book.get("lines") or []:
+        key, span = x.split()
+        a, _, b = span.partition("-")
+        LINES.update((key, k) for k in addresses(WORKS[key], a, b or None))
     PRINTED.clear()
     BEGUN.clear()
     unwritten = False
