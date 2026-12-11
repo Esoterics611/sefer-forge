@@ -154,6 +154,21 @@ PRINTED: dict[tuple[str, str], int] = {}               # (work key, address) →
 BEGUN: list[tuple[str, str]] = []                       # the order paragraphs were begun in
 
 
+def square_html(body: str) -> str:
+    """A table in two parts, the cells after ‖ set apart (סולם העליה 5.9: the reversed gates, which the book
+    prints upside down in the left triangle, here transcribed as read with the book turned)."""
+    trs = []
+    for row in re.split(r"\s+/\s+", body.strip()):
+        right, _, left = row.partition("‖")
+        cells = [f"<td>{html.escape(c.strip())}</td>" for c in right.split("|") if c.strip()]
+        cells += [f'<td class="rev">{html.escape(c.strip())}</td>' for c in left.split("|") if c.strip()]
+        if cells and left.strip():
+            cells[len([c for c in right.split("|") if c.strip()])] = cells[len([c for c in right.split("|") if c.strip()])].replace(
+                'class="rev"', 'class="rev diag"', 1)
+        trs.append("<tr>" + "".join(cells) + "</tr>")
+    return f'<table class="chart wide square">{"".join(trs)}</table>'
+
+
 def nusach_html(piece: str, num: str, mode: str | None) -> str:
     """A paragraph of the work as HTML: its words, and any chart in it set as a table where it stands."""
     out, pos, first = [], 0, True
@@ -167,7 +182,8 @@ def nusach_html(piece: str, num: str, mode: str | None) -> str:
             if first:
                 out.append(f'<p class="lead">{num}</p>')
                 first = False
-            out.append(BCP.RP.chart_html(x.group(1), x.group(2), PROBLEMS, "text"))
+            out.append(square_html(x.group(2)) if x.group(1) == "טבלה" and "‖" in x.group(2)
+                       else BCP.RP.chart_html(x.group(1), x.group(2), PROBLEMS, "text"))
             continue
         x = x.strip()
         if not x:

@@ -162,3 +162,7 @@ h1 + h2.sec { border-top: 0; padding-top: 0; margin-top: 2mm; }
 .summary { border: 1pt solid var(--ink); border-right-width: 3pt; padding: 3mm 5mm 1.5mm; margin: 4mm 0 5mm; }
 .summary::before { content: "סיכום"; display: block; font-family: "Frank Ruhl Libre"; font-weight: bold; font-size: 13pt;
                    margin-bottom: 1.5mm; }
+/* the square of the 462 gates (סולם העליה 5.9): the reversed gates, upside down in the book, in grey, the diagonal ruled */
+.nusach table.square td { font-size: 9.6pt; padding: 0.4mm 0.6mm; }
+.nusach table.square td.rev { background: var(--pale); color: var(--soft); }
+.nusach table.square td.diag { border-right: 1.4pt solid var(--ink); }
