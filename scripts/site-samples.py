@@ -42,7 +42,9 @@ The samples (2026-11-17):
   python scripts/build-course-he.py --book discourses/009-chochmat-hatzeruf/course/edition
   python scripts/proof-pdf.py output/course/009-chochmat-hatzeruf-edition.pdf
   Its pages are fixed while the edition stays 442 pages; if it moves, check them against its contents
-  (and the page numbers in site/index.html, site/tzeruf.html and their Hebrew pages).
+  (and the page numbers in site/index.html, site/tzeruf.html and their Hebrew pages). The pages link
+  the PDF as chochmat-hatzeruf.pdf?v=442: a browser that kept the textbook under that name showed
+  its 243 pages (2026-12-13), so when the PDF changes, change the mark in every link with it.
 
 Build and proof the PDFs first (CLAUDE.md: no PDF goes out unproofed):
 
