@@ -39,6 +39,12 @@ The samples (2026-11-17):
   python scripts/build-course-he.py
   python scripts/proof-pdf.py output/course/009-chochmat-hatzeruf.pdf --profile course-he
   Its pages are fixed while the book stays 243 pages; if it moves, check them against its contents.
+- tzeruf-edition: the edition of חכמת הצירוף (009), the three books in their full text, each cut
+  followed by its explanation, 17 chosen pages and the whole PDF (Ronnie, 2026-12-13, "publish the
+  full version of the full text to the website"), in the library beside the textbook:
+  python scripts/build-course-he.py --book discourses/009-chochmat-hatzeruf/course/edition
+  python scripts/proof-pdf.py output/course/009-chochmat-hatzeruf-edition.pdf
+  Its pages are fixed while the edition stays 442 pages; if it moves, check them against its contents.
 
 Build and proof the PDFs first (CLAUDE.md: no PDF goes out unproofed):
 
@@ -104,6 +110,12 @@ SAMPLES = {
     "tzeruf": (ROOT / "output/course/009-chochmat-hatzeruf.pdf", "chochmat-hatzeruf", "book",
                [1, 2, 4, 14, 56, 74, 108, 140, 142, 181, 204, 218, 219, 222, 225], 1240,
                "chochmat-hatzeruf.pdf"),
+    # Published at Ronnie's word, 2026-12-13: the edition of discourse 009, the three books in full
+    # with the explanation after each cut; chosen pages (the form, and each part's figures and
+    # findings) and the whole PDF.
+    "tzeruf-edition": (ROOT / "output/course/009-chochmat-hatzeruf-edition.pdf", "chochmat-hatzeruf",
+                       "edition", [1, 2, 3, 9, 21, 65, 122, 164, 198, 274, 308, 324, 347, 369, 407,
+                                   416, 422], 1240, "chochmat-hatzeruf-edition.pdf"),
 }
 
 
