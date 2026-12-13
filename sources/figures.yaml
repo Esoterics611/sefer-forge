@@ -108,6 +108,24 @@ figures:
       cropped; read as set (pdf-font-decode.py upright()) on 2026-12-07.
     status: checked
 
+  sulam-vowel-pairs:
+    work: sulam-haaliyah
+    at: "10.11-10.13"
+    kind: table
+    shows: >-
+      Two letters in every pair of the five vowels (פרק ט'), straight and reversed, 25 and 25 to a
+      table: א"ד and נ"י of אדנ"י (10.11), and א' with each letter of יהו"ה (10.12-10.13). Row r
+      gives the first letter vowel r of נוטריקון, the second letter vowels r, r+1 … r+4 in turn.
+    text: ⟦טבלה⟧ / ⟦שורות⟧
+    computed: "the rule above (vowels 0-4 in the order of נוטריקון, cell c of row r = (r, r+c mod 5))"
+    checked: "300 cells against the rule, 2026-12-11 (course edition, chapter 9): two differences"
+    print_errors:
+      - {at: "10.13", where: "the table of א with ו, row 1 (חולם), the fourth and fifth", printed: "אֹיִ אֹיֻ", rule: "אֹוִ אֹוֻ", seen: to see}
+    note: >-
+      The text is the PDF's own type, decoded, so the two cells stand so in the print; the page
+      image is still to be looked at. The letter is that of the table before it (א with י).
+    status: checked
+
   shaarei-tzedek-houses-abgd:
     work: shaarei-tzedek
     at: "5.5"

@@ -19,6 +19,14 @@ order); each chapter is markdown in Hebrew with these marks:
     ⟨4 × 6 = 24⟩                              a reckoning, set left to right
     ::: {.key} / {.practice} / {.answers} / {.compute} / {.grid}   boxes
     ![caption](../figures/x.svg)              a figure drawn by scripts/name-figures.py
+    @overview ../he/s02-batim.md              another chapter set here (the edition, course/edition/): its
+    @body ../he/c03-arbaah-shemot.md          title dropped, its practice and answers held back; @overview
+    @practice ../he/s02-batim.md              lowers its headings one step (it opens under a ## of its own),
+    @explained ../he/c05-maarachot.md         @body keeps them; @practice sets only its practice and answers;
+                                              @explained (a chapter that is already the text explained, part 3)
+                                              sets it from its first ## on, a step lower, without its key
+                                              points box: the edition's own opening and summary stand there.
+    A chart in a work's text (⟦טבלה: …⟧, ⟦שורות: …⟧) is set as a table inside the text.
 
 Works: sulam (סולם העליה), tz (ספר הצירוף), chayei (חיי העולם הבא, the typed copy, by paragraph), maf
 (מפתח השמות), sy (ספר יצירה), pardes (פרדס רמונים), or (אור השכל), otzar (אוצר עדן גנוז), st (שערי צדק).
@@ -26,7 +34,13 @@ A citation prints the book's chapter and Gross's page where the library has them
 
     python scripts/build-course-he.py [--check]     → output/course/009-chochmat-hatzeruf.pdf
     python scripts/build-course-he.py --part K       → output/course/009-chochmat-hatzeruf-partK.pdf (one part, a draft)
+    python scripts/build-course-he.py --book discourses/009-chochmat-hatzeruf/course/edition [--part K]
+                                                     → the edition: the three works in full, section by section,
+                                                       each with its opening, overview, text explained and
+                                                       summary (book.yaml `name:` names the PDF)
 Layout: templates/course-he.css; proof: python scripts/proof-pdf.py <pdf> --profile course-he.
+Each build reports the half-empty pages inside a chapter (a table, figure or box carried over and leaving a
+gap; proof-pdf's half_empty, an error in the proof). A table of more than ten rows may break across pages.
 """
 from __future__ import annotations
 
@@ -52,13 +66,14 @@ _spec.loader.exec_module(BCP)
 
 WORKS = {"sulam": "sulam-haaliyah", "tz": "sefer-hatzeruf-pdf", "chayei": "chayei-haolam-haba",
          "maf": "mafteach-hashemot-pdf", "sy": "sefer-yetzirah", "pardes": "pardes-rimonim",
-         "or": "or-hasechel", "otzar": "otzar-eden-haganuz-pdf", "st": "shaarei-tzedek"}
+         "or": "or-hasechel", "otzar": "otzar-eden-haganuz-pdf", "st": "shaarei-tzedek",
+         "chg": "chayei-haolam-haba-gross"}
 TITLES = {"sulam": "סולם העליה", "tz": "ספר הצירוף", "chayei": "חיי העולם הבא", "maf": "מפתח השמות",
           "sy": "ספר יצירה", "pardes": "פרדס רמונים", "or": "אור השכל", "otzar": "אוצר עדן גנוז",
-          "st": "שערי צדק"}
-REF = re.compile(r"\{\{(\w+) ([\d.]+)(?:-([\d.]+))?\}\}")
+          "st": "שערי צדק", "chg": "חיי העולם הבא, מהדורת גרוס"}
+REF = re.compile(r"\{\{(\w+) (L?[\d.]+)(?:-(L?[\d.]+))?\}\}")       # L15730: a line of Gross's OCR
 PAGE = re.compile(r'<i data-overlay="Pages" data-value="([^"]*)"></i>')
-QUOTE = re.compile(r"“([^”]+)”(\s*)(\{\{\w+ [\d.]+(?:-[\d.]+)?\}\})")
+QUOTE = re.compile(r"“([^”]+)”(\s*)(\{\{\w+ L?[\d.]+(?:-L?[\d.]+)?\}\})")
 
 
 def heb(n: int, marks: bool = True) -> str:
@@ -127,6 +142,8 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
     if key in ("tz", "maf", "otzar", "st"):
         p = page_of(work, a, phrase)
         return f"{title}, עמ' {p}" if p else f"{title} {span}"
+    if key == "chg":                                   # Gross's OCR: no pages kept, the title alone
+        return title
     if key == "chayei":
         n = a.split(".")[1] + ("-" + b.split(".")[-1] if b else "")
         return f"{title}, פסקה {n}"
@@ -143,6 +160,92 @@ PROBLEMS: list[str] = []
 TEXTLINE = re.compile(r"^@(\w+) ([\d.]+)(?:-([\d.]+))?(?: (שיר|טורים))?(?: עד: (.+?))?\s*$")
 PRINTED: dict[tuple[str, str], int] = {}               # (work key, address) → how far its text is printed
 BEGUN: list[tuple[str, str]] = []                       # the order paragraphs were begun in
+PROSE: set[tuple[str, str]] = set()                    # book.yaml `prose:`, e.g. "tz 2.17"
+LINES: dict[tuple[str, str], int] = {}                 # book.yaml `lines:`, e.g. "tz 7.21-7.71": its run
+FIGURE_LETTER = re.compile(r"[א-ת]")                    # a cell of one bare letter: the figure beside the lines
+CHARTS: dict[tuple[str, str], dict] = {}               # book.yaml `charts:`, a chart the import set short
+APART: dict[tuple[str, str], list[str]] = {}           # book.yaml `apart:`, words the decode ran together
+ABSORBED: set[tuple[str, str]] = set()                 # paragraphs whose chart is set as rows of the one before
+
+
+def mend_chart(piece: str, how: dict) -> str:
+    """A chart as the page sets it: cells run together split at their spaces (`split`), the rows the
+    import left as words after the chart returned to it (`more`: how many), set as lines (`rows`)."""
+    m = BCP.RP.CHART.search(piece)
+    if not m:
+        return piece
+    cells = lambda body: [[c.strip() for c in r.split("|") if c.strip()] for r in re.split(r"\s+/\s+", body)]
+    rows = cells(m.group(2))
+    rest = piece[m.end():]
+    if how.get("more"):                                # rows the import left as words after the chart
+        width = max(len(r) if not how.get("split") else len(" ".join(r).split()) for r in rows)
+        words = rest.split()
+        take = min(len(words), width * how["more"])
+        rows += [words[i:i + width] for i in range(0, take, width)]
+        rest = " " + " ".join(words[take:])
+    for nk in how.get("_next", []):                    # the next paragraphs' charts, rows of this one
+        n = BCP.RP.CHART.search(S.text(WORKS[nk[0]], nk[1]))
+        rows += cells(n.group(2))
+        ABSORBED.add(nk)
+    if how.get("split"):
+        rows = [[w for c in r for w in c.split()] for r in rows]
+    kind = "שורות" if how.get("rows") else m.group(1)
+    body = " / ".join(" | ".join(r) for r in rows)
+    return piece[:m.start()] + f"⟦{kind}: {body}⟧" + rest
+
+
+def square_html(body: str) -> str:
+    """A table in two parts, the cells after ‖ set apart (סולם העליה 5.9: the reversed gates, which the book
+    prints upside down in the left triangle, here transcribed as read with the book turned)."""
+    trs = []
+    for row in re.split(r"\s+/\s+", body.strip()):
+        right, _, left = row.partition("‖")
+        cells = [f"<td>{html.escape(c.strip())}</td>" for c in right.split("|") if c.strip()]
+        cells += [f'<td class="rev">{html.escape(c.strip())}</td>' for c in left.split("|") if c.strip()]
+        if cells and left.strip():
+            cells[len([c for c in right.split("|") if c.strip()])] = cells[len([c for c in right.split("|") if c.strip()])].replace(
+                'class="rev"', 'class="rev diag"', 1)
+        trs.append("<tr>" + "".join(cells) + "</tr>")
+    return f'<table class="chart wide square">{"".join(trs)}</table>'
+
+
+WIDE_LETTERS = 44                                      # a chart row of more letters than this is set smaller
+
+
+def nusach_html(piece: str, num: str, mode: str | None) -> str:
+    """A paragraph of the work as HTML: its words, and any chart in it set as a table where it stands."""
+    out, pos, first = [], 0, True
+    parts = []
+    for m in BCP.RP.CHART.finditer(piece):
+        parts += [("t", piece[pos:m.start()]), ("c", m)]
+        pos = m.end()
+    parts.append(("t", piece[pos:]))
+    for kind, x in parts:
+        if kind == "c":
+            if first:
+                out.append(f'<p class="lead">{num}</p>')
+                first = False
+            h = (square_html(x.group(2)) if x.group(1) == "טבלה" and "‖" in x.group(2)
+                 else BCP.RP.chart_html(x.group(1), x.group(2), PROBLEMS, "text"))
+            if max(len(re.sub(r"[^א-ת]", "", r)) for r in re.split(r"\s+/\s+", x.group(2))) > WIDE_LETTERS:
+                h = h.replace('class="chart', 'class="chart wide', 1).replace(" wide wide", " wide")
+            out.append(h)
+            continue
+        x = x.strip()
+        if not x:
+            continue
+        body = html.escape(x, quote=False)
+        body = re.sub(r"\(([^()]*)\)", r'<span class="paren">(\1)</span>', body)
+        if mode == "שיר":
+            body = f"<b>{body[0]}</b>{body[1:]}"
+        out.append(f"<p>{num}{body}</p>" if first else f'<p class="cont">{body}</p>')
+        first = False
+    return "\n".join(out)
+
+
+# Remnants of a PDF's type that are not letters (ספר הצירוף 2.47 “ובהƒשלמות”, 2.52 and 9.9 a cantillation mark
+# over a letter): not printed. What the page has there is to be read against its image (sources/scans, local).
+STRAY = re.compile("[ƒ\u0591-\u05af]")
 
 
 def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | None, where: str) -> str:
@@ -167,20 +270,38 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
                 PROBLEMS.append(f"{where}: @{key} {k}: “{upto}” not found after what is already set")
                 continue
             end = span[1]
+            if t.rfind("⟦", 0, end) > t.rfind("⟧", 0, end):   # a cut inside a chart takes the chart whole
+                end = t.index("⟧", end) + 1
         if start == 0:
             BEGUN.append((key, k))
         PRINTED[(key, k)] = end if re.search("[א-ת]", t[end:]) else len(t)
-        piece = t[start:end].strip()
-        paras.append((k, start == 0, piece if start == 0 else piece.lstrip(".,:; ")))
+        piece = STRAY.sub("", t[start:end]).strip()
+        for glued in APART.get((key, k), []):
+            piece = piece.replace(glued.replace("|", ""), glued.replace("|", " "))
+        if (key, k) in ABSORBED and start == 0:
+            piece = BCP.RP.CHART.sub(" ", piece, count=1).strip()
+        if (key, k) in CHARTS and start == 0:
+            piece = mend_chart(piece, CHARTS[(key, k)])
+        line = (key, k) in LINES
+        if (key, k) in PROSE or line:      # words of the text the import set as rows of a chart: printed as text
+            piece = BCP.RP.CHART.sub(lambda m: " " + " ".join(
+                c.strip() for row in re.split(r"\s+/\s+", m.group(2)) for c in row.split("|")
+                if c.strip() and not (line and FIGURE_LETTER.fullmatch(c.strip()))) + " ", piece)
+            piece = re.sub(r"\s+", " ", piece).strip()
+            if line and FIGURE_LETTER.fullmatch(piece):
+                piece = ""                 # a line holding only a letter of the figure
+        piece = piece if start == 0 else piece.lstrip(".,:; ")
+        run = LINES.get((key, k))
+        if run is not None and paras and paras[-1][3] == run:  # a line runs on from the line before
+            pk, pfirst, ppiece, _ = paras[-1]
+            paras[-1] = (pk, pfirst, (ppiece + " " + piece).strip(), run)
+        elif piece:
+            paras.append((k, start == 0, piece, run))
     cls = "nusach" + {"שיר": " shir", "טורים": " cols"}.get(mode or "", "")
     out = []
-    for k, first, piece in paras:
-        body = html.escape(piece, quote=False)
-        body = re.sub(r"\(([^()]*)\)", r'<span class="paren">(\1)</span>', body)
-        if mode == "שיר":
-            body = f"<b>{body[0]}</b>{body[1:]}"
+    for k, first, piece, _ in paras:
         num = f'<span class="pn">{k.split(".")[-1]}</span>' if first else '<span class="pn">…</span>'
-        out.append(f"<p>{num}{body}</p>")
+        out.append(nusach_html(piece, num, mode))
     return f'\n<div class="{cls}">\n' + "\n".join(out) + "\n</div>\n"
 
 
@@ -214,6 +335,7 @@ def check(key: str, a: str, b: str | None, quote: str, where: str) -> None:
     work = WORKS[key]
     try:
         text = " ".join(S.text(work, k) for k in addresses(work, a, b))
+        text = re.sub(r"⟦(?:טבלה|שורות|ציור):|⟧", " ", text)   # a chart's marker is not the work's words
     except (KeyError, ValueError) as e:
         PROBLEMS.append(f"{where}: {key} {a}: {e}")
         return
@@ -225,10 +347,34 @@ def check(key: str, a: str, b: str | None, quote: str, where: str) -> None:
             PROBLEMS.append(f"{where}: not at {key} {a}{'-' + b if b else ''}: {piece.strip()[:80]}")
 
 
+INCLUDE = re.compile(r"^@(overview|body|practice|explained) (\S+)\s*$", re.M)
+BOXES = re.compile(r"^::: \{\.(?:practice|answers)\}\n.*?^:::[ \t]*$\n?", re.M | re.S)
+KEY = re.compile(r"^::: \{\.key\}\n.*?^:::[ \t]*$\n?", re.M | re.S)
+
+
+def included(md: Path, kind: str, rel: str) -> str:
+    """Another chapter's markdown, set inside this one (the edition's sections reuse the course's chapters)."""
+    src = (md.parent / rel).resolve()
+    if not src.exists():
+        PROBLEMS.append(f"{md.name}: @{kind} {rel}: no such file")
+        return ""
+    t = re.sub(r"\A---\n.*?\n---\n", "", src.read_text(encoding="utf-8"), flags=re.S)
+    if kind == "practice":
+        return "\n".join(m.group(0) for m in BOXES.finditer(t))
+    t = BOXES.sub("", t)
+    t = re.sub(r"\A\s*# .*\n", "", t)
+    if kind == "explained":
+        t = KEY.sub("", t[t.index("\n## ") + 1:] if "\n## " in t else t)
+    if kind in ("overview", "explained"):
+        t = re.sub(r"^(#{2,5}) ", lambda m: "#" + m.group(1) + " ", t, flags=re.M)
+    return t
+
+
 def prepare(md: Path) -> str:
     """The chapter's markdown with its quotations checked and its citations rendered."""
     text = md.read_text(encoding="utf-8")
     text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
+    text = INCLUDE.sub(lambda m: included(md, m.group(1), m.group(2)), text)
     out, block = [], []
 
     def flush():
@@ -261,6 +407,8 @@ def prepare(md: Path) -> str:
     def inline(m):
         r = REF.match(m.group(3))
         check(r.group(1), r.group(2), r.group(3), m.group(1), md.name)
+        if m.string[m.string.rfind("\n", 0, m.start()) + 1:].startswith("|"):
+            return f"“{m.group(1)}”"      # in a table's cell: checked, its page not printed
         return f"“{m.group(1)}”{m.group(2)}[({cite(r.group(1), r.group(2), r.group(3), m.group(1))})]{{.cite}}"
     text = QUOTE.sub(inline, text)
     text = REF.sub(lambda r: f"[({cite(r.group(1), r.group(2), r.group(3))})]{{.cite}}", text)
@@ -268,6 +416,10 @@ def prepare(md: Path) -> str:
         if len(q.split()) >= 4 and re.search("[א-ת]", q):
             print(f"  note: {md.name}: a quotation with no address: {q[:60]}", file=sys.stderr)
     return text
+
+
+LONG_TABLE = 9      # rows: a table longer than this may break across pages
+LONG_COMPUTE = 6    # items: a reckoning longer than this may break across pages
 
 
 def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
@@ -280,9 +432,22 @@ def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
     body = re.sub(r'src="(?!/|https?:|file:)([^"]+)"', src, body)
     body = re.sub(r"⟨(.*?)⟩", r'<span class="eq" dir="ltr">\1</span>', body)
     body = body.replace("<table>", '<table dir="rtl">')
+    # a long table may run on to the next page (its header repeated), rather than leave half a page empty
+    def long(t):
+        if t.group(0).count("<tr") <= LONG_TABLE:
+            return t.group(0)
+        tag = t.group(1)
+        tag = re.sub(r'class="', 'class="long ', tag, count=1) if 'class="' in tag else tag[:-1] + ' class="long">'
+        return tag + t.group(0)[len(t.group(1)):]
+    body = re.sub(r'(<table[^>]*>)(?:(?!</table>).)*</table>', long, body, flags=re.S)
+    # so may a reckoning of many lines, item by item, its heading kept with its first lines
+    body = re.sub(r'<div class="compute">((?:(?!</div>).)*)</div>',
+                  lambda c: c.group(0) if c.group(1).count("<li") <= LONG_COMPUTE
+                  else '<div class="compute long">' + c.group(1) + "</div>", body, flags=re.S)
     # a line that leads into a quotation, a table or a figure (it ends with a colon) stays on its page
-    body = re.sub(r'(<p>(?:(?!</p>).)*:</p>)\s*(<div class="(?:src|grid|small)">.*?</div>|<figure>.*?</figure>|<table.*?</table>)',
-                  r'<div class="keep">\1\2</div>', body, flags=re.S)
+    body = re.sub(r'(<p>(?:(?!</p>).)*:</p>)\s*(<div class="(?:src|grid|small)(?: [^"]*)?">.*?</div>|<figure>.*?</figure>|<table.*?</table>)',
+                  lambda k: ('<div class="keep long">' if re.search(r'class="long[ "]', k.group(2)) else '<div class="keep">')
+                  + k.group(1) + k.group(2) + "</div>", body, flags=re.S)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
     title = re.sub(r"<[^>]+>", "", m.group(1)) if m else md.stem
     if m and n is not None:
@@ -301,6 +466,22 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     """The whole book, or with `only` = K one titled part (its chapters keep their numbers in the book; the
     opening goes with the first part, the closing tables with the last) as a draft of its own."""
     book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
+    PROSE.clear()
+    PROSE.update(tuple(x.split()) for x in book.get("prose") or [])
+    CHARTS.clear()
+    CHARTS.update({tuple(x.split()): how for x, how in (book.get("charts") or {}).items()})
+    APART.clear()
+    APART.update({tuple(x.split()): ws for x, ws in (book.get("apart") or {}).items()})
+    LINES.clear()
+    for i, x in enumerate(book.get("lines") or []):
+        key, span = x.split()
+        a, _, b = span.partition("-")
+        LINES.update({(key, k): i for k in addresses(WORKS[key], a, b or None)})
+    ABSORBED.clear()
+    for (key, k), how in CHARTS.items():
+        if how.get("next"):
+            keys = list(S.paragraphs(WORKS[key]))
+            how["_next"] = [(key, keys[keys.index(k) + j]) for j in range(1, how["next"] + 1)]
     PRINTED.clear()
     BEGUN.clear()
     unwritten = False
@@ -352,7 +533,8 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
            + cover + f'<section class="toc"><h1 class="tt">תוכן העניינים</h1><ol>{"".join(rows)}</ol></section>'
            + "".join(secs) + "</body></html>")
     (OUT / "html").mkdir(parents=True, exist_ok=True)
-    name = NAME if only is None else f"{NAME}-part{only}"
+    base = book.get("name", NAME)
+    name = base if only is None else f"{base}-part{only}"
     h = OUT / "html" / f"{name}.html"
     h.write_text(doc, encoding="utf-8")
     pdf = OUT / f"{name}.pdf"
@@ -363,7 +545,10 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
 
 
 def main(argv: list[str]) -> int:
+    global BOOK
     only = int(argv[argv.index("--part") + 1]) if "--part" in argv else None
+    if "--book" in argv:
+        BOOK = (Path.cwd() / argv[argv.index("--book") + 1]).resolve()
     pdf, toc = build(only=only)
     if PROBLEMS:
         print("Quotations not found at their address:")
@@ -386,6 +571,15 @@ def main(argv: list[str]) -> int:
     if missing:
         print("not found in the outline (no page in the contents): " + "; ".join(missing))
     print(f"→ {pdf.relative_to(ROOT)}")
+    # Every build reports the pages cut short inside a chapter (Ronnie, 2026-12-11); the proof refuses them.
+    spec = importlib.util.spec_from_file_location("proof_pdf", ROOT / "scripts" / "proof-pdf.py")
+    proof = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(proof)
+    gaps = proof.half_empty(pdf, "course-he")
+    for pno, reach, first in gaps:
+        print(f"  half-empty: p.{pno} ({reach:.0%}), the next page opens “{first[:50]}”")
+    if not gaps:
+        print("  no half-empty page inside a chapter")
     return 0
 
 

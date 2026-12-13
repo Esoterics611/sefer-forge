@@ -135,8 +135,8 @@ text and, where it can be, computed and checked; **not yet** is said plainly.
   "על דמות מלת ברא שית"); the order of אהיה's circles ה-י; 747 and the other signs of 1.213 (all the
   circles' names are 144 × 26 = 3744, and 1.213 says they come to ארים ותמים, 747); why each seal goes
   with its direction; 1.160's ח"י from מקום in full (358) and אדני + שדי = 379 against 380; 1.161's
-  צ"א בת קול; 1.180's "די די די"; 1.182's 729; 1.228-1.234's rows of single letters; the extra ת of
-  1.236; why ב, ה with בי"ו תקצ"ה; 1.268's "הוי"ה בגימ' חיי" (26 against 28).
+  צ"א בת קול; 1.182's 729; the order of the letters inside the rows of 1.232 and 1.234 (§6); the
+  extra ת of 1.236; why ב, ה with בי"ו תקצ"ה; 1.268's "הוי"ה בגימ' חיי" (26 against 28).
 
 ## 4. ספר הצירוף (read whole and understood 2026-12-08; in full in `notes/sefer-hatzeruf.md`, taught in `chapters/tz-00` to `tz-05`)
 Anonymous in the library, of Abulafia's school; Gross prints it with his works (`sefer-hatzeruf-pdf`).
@@ -176,7 +176,7 @@ manuscript ends in the tenth part of the reckoning: "עד כאן מכתב היד
   the print seen on the page and registered (`sources/figures.yaml`: `sefer-hatzeruf-orders`,
   `-partial`, `-round`, `-reckonings`).
 - **Not yet understood:** 12.4, "שמע ישראל מורה כי יש שם ער"; why את"בש is printed apart; the order of
-  5.5's rows headed יו (ח א ד ה); 4.7's example ובגדאה; 7.69-7.70 "אאךאא שסודם בכב"; how 7.73 reads
+  5.5's rows headed יו (ח א ד ה); 4.7's example ובגדאה; how 7.73 reads
   each mover as one moving four; the group בד of the 120 in another order.
 
 ## 4a. סולם העליה (read whole 2026-12-08; in full in `notes/sulam-haaliyah.md`)
@@ -226,3 +226,38 @@ manuscript ends in the tenth part of the reckoning: "עד כאן מכתב היד
 - He was born in Saragossa of Aragon ("נולדתי בפרקוסטה של ארגון אשר במלכות ספרד", `otzar-eden-
   haganuz-pdf 31.20`); there he names his students, among them "ר' יוסף ג"ק תיל"א ... הצליח הצלחה
   מופלאה במה שלמד לפני והוסיף מכחו ומדעתו הרבה".
+
+## 6. Found while explaining the three works (the edition, 2026-12-09 to 2026-12-11; `course/edition/`)
+Each was computed (the edition's boxes, `method-checks.py`) and is printed in the edition where the
+text stands; the notes of the student read are `notes/student-read-edition.md`.
+- **סולם העליה.** Its practice is חיי העולם הבא's: the preparation, the head with the vowel and the
+  letters sorted by their vowel (sulam 10, its chapter ט') are chayei 1.167-1.171 nearly word for
+  word, and the seclusion (sulam 11, chapter י') is chayei 1.167 again. Its ten reckonings are ספר הצירוף's second way.
+  The vowel pairs of 10.11-10.13 (300 cells against the rule): two cells of 10.13 differ, registered
+  (`sulam-vowel-pairs`), the page still to be seen.
+- **ספר הצירוף, the first way.** The tables of 2.23 and 2.25 are the same twenty-one rotations of the
+  alphabet in reverse order: at 2.23 the piece moved to the end grows from the head (א, אב, אבג), at
+  2.25 the piece moved to the head grows from the end (ת, שת, רשת). The 27 letters in nine rows of three
+  are units, tens and hundreds: every number to 999 is one letter at most from each column (2.47,
+  "בכלל תתקצ"ט"); גימ"ל 83 = "סוד אחד" (70 + 13). א, אב, אבגד = 1, 3, 10 (2.52): each letter the sum of
+  what precedes it. Set in the order of the wheel, the houses of אבג stand against the six seals of
+  יה"ו (sy 1.13; tz 3.7).
+- **ספר הצירוף, the round reckoning and the reckonings (7-14).** "ד' יודין סודם יו"ד יו"ד" (7.34):
+  two on each side, י"י = 20 and ה"א = 6, 26; the chariot 45 = מ"ה. Three chariots give א, מ, ת: "סוד
+  הכל אמ"ת" (7.56), 441 = 21². "אאךאא שסודם בכב" (7.69): two א become ב, ך is כ, בכ"ב = 24, and read as a
+  word, the 22 letters (7.70). "ונמצא א' מניע ד'" (7.73): ה is א and ד, one leading four, the four
+  pairs. A letter exchanged for one of its group changes the number by a multiple of nine, so the weight
+  mod 9 stays: "שקולים בכף היושר" (8.6). "אלף חת דלת" (10.5) = 111 + 408 + 434 = 953 =
+  שמע ישראל 951 with its two words: the beginning testifies to the end. The last number's name (11.9):
+  1217, and returned, 1 + 217 = 218 = ירח; ץ the last letter, "סוד הירח" (11.10). 11.14 repeats 7.76
+  nearly word for word and adds the ט: "והט' כנגד יהיה". In the sums of קדמיי, from ט on, every sum ends in 5: "הה' אינה נעלמת לעולם" (13.2).
+- **חיי העולם הבא.** The Name filled, יו"ד ה"א ו"ו ה"א, is 44 = דם, and אלהים 86 = דם לבי = דן לב = נבדל =
+  מבדיל = בלי דם = לב + מוח (1.134); יקרד 314 = שדי, סח 68 = חכם, and פסח, מילה are the letters of
+  פי המל סח (1.136); כ"ח פעל = יצחק = פח נסי = הויה בפעל = 208, and 180 × 28 = 5040 = 7! (1.140).
+  1.180: ביד יהו"ה 42, and everything it is said to be is 42: אלוה, יחידי, בם, יזכה, לבי, די די די
+  (3 × 14). 1.203 is one exercise: all its fourteen readings are orderings of the thirteen letters of
+  מימינו אש דת למו. 1.226-1.234: the rows of single letters are no corruption; with the readings of
+  1.226 and 1.228 they are exactly the seventy letters of "אנכי … לא יה" (45) and "שמע … אחד" (25), the
+  Name of seventy of 1.134; the row of 1.230 is ר + הוצאתי + נו + יהו.
+- **Not yet**: the order of the letters inside 1.232 and 1.234; the stray marks in ספר הצירוף 2.47,
+  2.52 and 9.9 (to be read on the page); the two cells of sulam 10.13 on the page.

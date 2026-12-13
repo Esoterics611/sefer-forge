@@ -297,6 +297,18 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
    ✓ On the site (Ronnie, 2026-12-08: "publish this webpage and your new animation in a github
    page"): `python scripts/build-course-app.py --site` copies the app to `site/he/tzeruf/`, with a
    card in both library pages, at https://esoterics611.github.io/he/tzeruf/.
+13. ◐ The edition (Ronnie, 2026-12-10: "go section by section and explain it to me ... include the full
+   text of the original, broken up nicely into paragraphs, with your explanation ... use your text as the
+   introduction"): `discourses/009-chochmat-hatzeruf/course/edition/`, built by
+   `python scripts/build-course-he.py --book discourses/009-chochmat-hatzeruf/course/edition [--part K]`.
+   Each section: its opening (מבוא), the course chapter as overview with its figures, the work's text in
+   full in cuts, each followed by its explanation (what the text does not say, tied to the whole system;
+   never a restatement), and a summary (סיכום). Findings of the checks (slips of the print, parallels,
+   computed tables) go into the explanation. The weight is on explaining and illustrating the teaching
+   (tables, diagrams, the meaning) over word-by-word checking, the claims kept correct (Ronnie,
+   2026-12-11). **No questions and answers** in the edition or any later version: they add nothing
+   and throw the pages off (Ronnie, 2026-12-11). **No half-empty page inside a chapter**: every build
+   reports them, the proof refuses them (`docs/print-standard.md`, Pages). Part 1 (סולם העליה) done.
 
 ## 10. Rules for every session on the course
 
@@ -310,5 +322,7 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
   find out why before going on.
 - **The sources' figures are kept, marked and reused**; new figures come from code.
 - **Full texts**: never a summary in place of the text.
+- **No questions and answers** in the printed edition (Ronnie, 2026-12-11), and no half-empty pages
+  inside a chapter: the build reports them, the proof refuses them.
 - What prints follows the house rules for any work that prints (`prompts/biur-rules.md`, the
   print standard); the course's working notes stay apart from what prints.

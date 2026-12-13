@@ -42,6 +42,16 @@ else is context and more dimensions beyond the core, which is Abulafia."
    יהו"ה around ל"ב ע"ב (p. עו) and the five names of the parts (p. פה), now drawn
    (`name-figures.py banners fiveways`) and 1.193 explained by the second; Gross's readings at 1.188
    (p. פב) and 1.192 (p. פד) given. Rebuilt (243 pages), student read, proofed.
+   Done (2026-12-11): **the edition** (Ronnie, 2026-12-09: "go section by section and explain it ... include
+   the full text of the original ... broken up nicely into paragraphs, with your explanation careful not to
+   repeat the original"), `course/edition/` (`book.yaml`, 27 chapters and the opening): סולם העליה,
+   ספר הצירוף and חיי העולם הבא each set in full, cut into paragraphs, every cut followed by its
+   explanation tied to the whole, each chapter with מבוא and סיכום; part 3 takes the course book's
+   chapters through `@explained`. Findings, slips and parallels in the explanation (understanding §6);
+   no questions and answers (Ronnie, 2026-12-10); the build and the proof refuse a half-empty page.
+   `python scripts/build-course-he.py --book discourses/009-chochmat-hatzeruf/course/edition [--part N]`
+   → `output/course/009-chochmat-hatzeruf-edition.pdf` (442 pages), student read
+   (`notes/student-read-edition.md`), proofed (0 errors).
 1. **Understand Abulafia** (`understanding.md`, kept as it grows): read חיי העולם הבא and ספר
    הצירוף whole, then his other works (`sources/abulafia/README.md`), with the map in
    `notes/abulafia-works.md`. Compute every table and figure they give (the 54 names "from four
