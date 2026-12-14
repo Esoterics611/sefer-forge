@@ -32,16 +32,22 @@ traced to Torah Or; the rest as its context. Then three deliverables:
   them, under each passage the Rebbe's maamarim and those they cite, and מילון המונחים (20 terms from the lexicon,
   each with its proof). Lean pass done: no summary that repeats its quotation, nothing from memory (the audit's
   removals are in the session log).
-- **The booklet, Hebrew**: `handouts/vayigash.md` → `output/handouts/vayigash.pdf`, one A4 sheet folded, 12pt.
-- **The booklet, English**: `handouts/vayigash-en.md` → `output/handouts/vayigash-en.pdf`, the Hebrew passage by
-  passage, 11pt; the Hebrew of every quotation checked by the build.
+- **The booklet, Hebrew**: `handouts/vayigash.md` → `output/handouts/vayigash.pdf`, one A4 sheet folded. Since
+  2026-12-14 three ideas, each from its question to its end (Ronnie, on the collection of eight: "mention less
+  things but explain them in complete ideas understandable to an uninitiated student ... better to take 2-3 ideas
+  to completion"): א. הצומח והדומם (Torah Or, with the Rebbe's דיוק in ד"ה ודוד עבדי תשל"ב), ב. הגביע הטמון (the
+  Rebbe, תשכ"ט and תשל"ו), ג. ועבדי דוד: מלך ונשיא (the Rebbe Rayatz in the Rebbe's words; לקוטי שיחות חל"ה); 11pt.
+- **The booklet, English**: `handouts/vayigash-en.md` → `output/handouts/vayigash-en.pdf`, the three ideas sentence by
+  sentence, 10.5pt (the lines a little closer than other English handouts, `.flowq p` in
+  `templates/handout-booklet-latin.css`); the Hebrew of every quotation and quoted phrase checked by the build.
 - Student reads: `handouts/notes/vayigash-student-read.md`. Both booklets' QR goes to
   esoterics611.github.io/vayigash, which forwards to the full source on the library page.
 
 **Published 2026-12-14 (Ronnie: "publish just the full doc to the site, I don't like the short pamphlets, we need
 to think how to bring out the main points clearly and in full in 4 pages; for now publish the big one")**: the full
 source on `library.html` / `he/library.html` (ten pages in the viewer and the whole PDF, `site-samples.py vayigash`),
-and `/vayigash` forwarding to it. The booklets are not published; the 4 pages are to be rethought with Ronnie.
+and `/vayigash` forwarding to it. The booklets, as three ideas, were added beside it the same day (Ronnie: "publish to
+website ... after English edition").
 
 **Lexicon**: 17 new terms from these maamarim, each meaning as the maamar explains it, with the words that prove
 it (the rule and its hook: `knowledge/README.md`, rule 3).

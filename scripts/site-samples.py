@@ -132,9 +132,15 @@ SAMPLES = {
     "kitzur-en": (ROOT / "output/kitzur/009-chayei-haolam-haba-en.pdf", "chayei-haolam-haba", "kitzur-en",
                   None, 1240, "chayei-haolam-haba-en.pdf"),
     # Published at Ronnie's word, 2026-12-14 ("publish just the full doc to the site ... for now publish the
-    # big one"): the VaYigash full source (010), ten chosen pages and the whole PDF; not the booklets.
+    # big one"): the VaYigash full source (010), ten chosen pages and the whole PDF.
     "vayigash": (ROOT / "output/handouts/vayigash-full-source.pdf", "vayigash", "full",
                  [1, 2, 3, 4, 5, 6, 7, 8, 13, 19], 1240, "vayigash.pdf"),
+    # Published at Ronnie's word, 2026-12-14 ("publish to website ... after English edition"): the
+    # VaYigash booklet as three ideas (010), four pages folded, in Hebrew and in English, every page and both PDFs.
+    "vayigash-he": (ROOT / "output/handouts/vayigash.pdf", "vayigash", "booklet-he",
+                    None, 1240, "vayigash-booklet.pdf"),
+    "vayigash-en": (ROOT / "output/handouts/vayigash-en.pdf", "vayigash", "booklet-en",
+                    None, 1240, "vayigash-booklet-en.pdf"),
 }
 
 

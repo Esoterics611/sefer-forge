@@ -72,3 +72,22 @@ blockquote .src { font-family: "David Libre", serif; font-weight: 400; font-size
 img.qr { width: 24mm; height: 24mm; }
 .back p:has(img) { text-align: center; margin: 1mm 0 0; }
 .qrcap { display: block; font-size: 0.74em; }
+
+/* A booklet whose last page carries text to its end (vayigash.md since 2026-12-14): the brand, the QR and the
+   request to keep the sheet close it under a rule, centred. */
+.endfoot { text-align: center; margin-top: 4mm; padding-top: 2.5mm; border-top: 0.8pt solid #000; break-inside: avoid;
+  display: flow-root; }
+.endfoot p { text-align: center; text-align-last: center; margin: 0; }
+.endfoot p:has(img) { float: left; margin: 0 0 0 3mm; }
+.endfoot img.qr { width: 19mm; height: 19mm; }
+.endfoot .wordmark { font-size: 12pt; margin-top: 0.5mm; }
+.endfoot .qrcap { margin: 0.8mm 0 0; }
+.endfoot .kedusha { margin-top: 1.5mm; padding-top: 0; border-top: none; }
+
+/* A collection whose quotations are long (vayigash.md): a quotation may run on over the page, two lines at least on
+   each side, and the line that leads into it stays with it. */
+.flowq blockquote { break-inside: auto; orphans: 2; widows: 2; }
+.flowq p:has(+ blockquote) { break-after: avoid; }
+h3 .who { display: inline; font-family: "David Libre", serif; font-size: 0.74em; font-weight: 700;
+  margin-inline-start: 2mm; }
+h3 .who::before { content: "· "; }
