@@ -397,15 +397,20 @@ works:
     he: מאמר תורה אור לפרשת ויגש, ומאמרי הרבי על "ועבדי דוד" ו"ודוד עבדי" שמאירים אותו
     en: ויגש אליו יהודה · ועבדי דוד מלך עליהם · תורה אור ומאמרי הרבי
   kicker:
-    he: המקור המלא · 23 עמודים · A4
-    en: The full source · A4 · 23 pages · Hebrew
+    he: המקור המלא · 23 עמודים · A4, וחוברת בת ארבעה עמודים
+    en: The full source · A4 · 23 pages, and a four-page booklet
+  badge:
+    he: עברית · English
+    en: English · עברית
   about:
     he: 'מאמר תורה אור, ד"ה ויגש אליו יהודה, קורא את הפרשה ואת ההפטרה כשני זמנים: עכשיו יוסף למעלה מיהודה, ולעתיד
       יתעלה יהודה למעלה מיוסף. הרבי, במאמריו על "ועבדי דוד" ועל "ודוד עבדי", מראה שמעלת יהודה שלעתיד גנוזה כבר בהגשה
       עצמה, וממנה מגיע אל מלך המשיח. שלשה עשר ראשי דברים, כל אחד עם שרשו בתורה אור ובלשון הרבי, ולוח וחמשה ציורים
       של המבנים; אחריהם מאמר תורה אור בשבעה קטעים, ותחת כל קטע מאמרי הרבי עליו, המאמרים שהם מביאים ומאמרי הדורות
       שלפניהם; ומילון של עשרים מונחים, כל אחד כפי שהוא מבואר במאמרים ולשונם בצדו. 23 עמודים; כל מובאה נבדקה מול
-      מקורה.'
+      מקורה. ולצדו חוברת למי שאינו מכיר את החסידות: שלשה רעיונות מן המאמרים, כל אחד מבואר מתחילתו ועד סופו, ולשון
+      המאמרים בתוכו: הצומח והדומם, הגביע הטמון, ו"ועבדי דוד", מלך ונשיא. גליון אחד מקופל לארבעה עמודי A5, בעברית
+      ובתרגום לאנגלית.'
     en: 'The Alter Rebbe’s maamar on Vayigash in Torah Or reads the portion and its haftarah as two times: now Joseph
       is above Judah, and in the future Judah will be above Joseph. The Rebbe’s maamarim on “And My servant David”
       and “And David My servant” show that Judah’s future place is hidden already in his approach to Joseph, and
@@ -413,8 +418,12 @@ works:
       words, with a table and five figures of the structures; then Torah Or in seven passages, under each the Rebbe’s
       maamarim on it, the maamarim they cite and those of the generations before; and a glossary of twenty terms,
       each as the maamarim explain it, with the words that prove it. 23 pages in Hebrew; every quotation checked
-      against its source.'
+      against its source. And beside it a booklet for a reader new to Chassidus: three ideas from these maamarim,
+      each explained from its question to its end, with the maamarim’s own words inside it: the growing and the
+      inanimate, the hidden goblet, and “And My servant David”, king and prince. One sheet folded into four A5 pages,
+      in Hebrew and in English translation.'
   card: [full/1, full/3]
+  en_order: [full, booklet-en, booklet-he]
   docs:
   - key: full
     tab:
@@ -485,6 +494,75 @@ works:
           וכלים, אשת חיל עטרת בעלה, בירור דב"ן ובירור דמ"ה.']
       en: [The glossary (p. 19), 'Each term as the maamarim explain it, and the words that prove it, quoted at their
           place: hidden love, lights and vessels, “a woman of valor is her husband’s crown”, the two refinements.']
+  - key: booklet-he
+    tab:
+      he: ויגש, החוברת
+      en: ויגש, החוברת
+    note:
+      he: 4 עמודים · A5
+      en: Hebrew · A5 · 4 pages
+    name:
+      he: 'ויגש: החוברת, שלשה רעיונות'
+      en: 'Vayigash: the booklet, three ideas, in Hebrew'
+    dir: samples/vayigash/
+    prefix: booklet-he
+    pdf: samples/vayigash/vayigash-booklet.pdf
+    pages:
+    - he: [השער; הצומח והדומם (עמ' א), 'בפרשה יוסף הגדול, ובהפטרה יהודה: מי למעלה? הרעיון הראשון נפתח: המשכן מעצים,
+          והמקדש מאבנים ועפר, ואפילו הגג; הדומם, שלמטה מן הצומח בסדר ההשתלשלות, למעלה ממנו בשרשו, "דסוף מעשה במחשבה
+          תחילה".']
+      en: ['Cover; the growing and the inanimate (p. 1)', 'The Hebrew booklet, page 1: the question, and the first
+          idea, from Torah Or.']
+    - he: ['יוסף ויהודה, עכשיו ולעתיד (עמ'' ב)', 'הארץ מדרס לכל, וזה הביטול שבה. יוסף הצומח ויהודה הדומם; עכשיו יוסף
+          משפיע ויהודה מקבל, "בי אדני"; לעתיד "אשת חיל עטרת בעלה". ודיוקו של הרבי: מעלת יהודה שלעתיד גנוזה כבר
+          בהגשה.']
+      en: ['Joseph and Judah, now and in the future (p. 2)', 'Page 2: Joseph and Judah, now and in the future, and
+          the Rebbe’s reading; the second idea begins.']
+    - he: [הגביע הטמון (עמ' ג), 'יהודה הוא התפלה, העמידה בביטול. למה נגש יהודה אל יוסף ולא יוסף אל יהודה? "לכה
+          דודי": הכח לעלות נמשך תחלה מלמעלה. גביע הכסף שהוטמן באמתחת בנימין הוא האהבה המסותרת שבכל אחד מישראל,
+          טמונה כדי שההתעוררות תהיה של המקבל עצמו.']
+      en: ['The hidden goblet (p. 3)', 'Page 3: prayer, “Come, my beloved”, and the hidden love in every Jew.']
+    - he: ['ועבדי דוד: מלך ונשיא (עמ'' ד)', 'המלך "עליהם", מרומם מן העם; הנשיא "להם", מלמד בדרך קירוב. מלך המשיח
+          נקרא דוד על שם הענוה והביטול, ללמוד גם עם אנשים פשוטים; ועכשיו, הפצת התורה לכל אחד, בשביל המקבלים. וה-QR
+          אל המקור המלא.']
+      en: ['“And My servant David”: king and prince (p. 4)', 'Page 4: king and prince; David’s humility; the QR to
+          the full source.']
+  - key: booklet-en
+    tab:
+      he: Vayigash, the booklet
+      en: Vayigash, the booklet
+    note:
+      he: English · 4
+      en: English · A5 · 4 pages
+    name:
+      he: 'ויגש: החוברת באנגלית'
+      en: 'Vayigash: the booklet, three ideas, in English'
+    dir: samples/vayigash/
+    prefix: booklet-en
+    pdf: samples/vayigash/vayigash-booklet-en.pdf
+    ltr: true
+    pages:
+    - he: ['Cover; the growing and the inanimate', 'התרגום לאנגלית, עמוד 1: השאלה, והרעיון הראשון מתורה אור.']
+      en: ['Cover; the growing and the inanimate (p. 1)', 'In the portion Joseph is the greater, in the haftarah
+          Judah: which is above? The first idea opens: the Tabernacle of wood, the Temple of stones and earth, even
+          its roof; the inanimate, below the growing in the order of things, is above it at its root, “for last in
+          deed is first in thought”.']
+    - he: ['Joseph and Judah, now and in the future', 'עמוד 2: יוסף ויהודה, עכשיו ולעתיד, ודיוקו של הרבי; הרעיון
+          השני מתחיל.']
+      en: ['Joseph and Judah, now and in the future (p. 2)', 'The earth is trodden on by all, and that is its
+          self-nullification. Joseph is the growing, Judah the inanimate; now Joseph gives and Judah receives, “bi
+          adoni”; in the future “a woman of valor is the crown of her husband”. And the Rebbe’s reading: the future
+          is hidden already in the approach.']
+    - he: ['The hidden goblet', 'עמוד 3: התפלה, "לכה דודי", והאהבה המסותרת שבכל אחד מישראל.']
+      en: ['The hidden goblet (p. 3)', 'Judah is prayer, standing in self-nullification. Why did Judah approach
+          Joseph, and not Joseph Judah? “Come, my beloved”: the strength to rise comes first from above. The silver
+          goblet hidden in Benjamin’s sack is the hidden love in every Jew, hidden so that the awakening is the
+          receiver’s own.']
+    - he: ['“And My servant David”: king and prince', 'עמוד 4: מלך ונשיא; ענותו של דוד; וה-QR אל המקור המלא.']
+      en: ['“And My servant David”: king and prince (p. 4)', 'The king “over them”, set apart from the people; the
+          prince “to them”, teaching so that they understand. Moshiach is called David for his humility, to learn
+          also with simple people; and now, spreading the Torah to everyone, for the sake of those who receive. The
+          QR to the full source.']
 - slug: padah
   title:
     he: פדה בשלום נפשי
