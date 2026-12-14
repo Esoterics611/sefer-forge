@@ -109,6 +109,20 @@ PROFILES = {
                   "heading": 14.0, "text_blocks": True,
                   # a page cut short inside a chapter is an error here (Ronnie, 2026-12-11)
                   "half_empty": "error"},
+    # A קיצור (scripts/build-kitzur.py): A5 folded, cover and back without numbers (`back_cover`: the last page is
+    # the outside, its large lines the text's words, not headings), a page per heading; the
+    # work's poems' first letters and the figures' letters are set large, not headings. English: left to right.
+    "kitzur": {"css": "templates/kitzur.css", "script": ["scripts/build-kitzur.py", "scripts/kitzur-figures.py"],
+               "page": "A5", "margins_mm": (12, 13, 15, 13), "numerals": "decimal", "running_header": False,
+               "cover": True, "back_cover": True, "margin_slack": 3.0, "text_blocks": True,
+               "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"},
+               "heading": 17.0},
+    "kitzur-latin": {"css": "templates/kitzur.css", "script": ["scripts/build-kitzur.py", "scripts/kitzur-figures.py"],
+                     "page": "A5", "margins_mm": (12, 13, 15, 13), "numerals": "decimal", "running_header": False,
+                     "cover": True, "back_cover": True, "margin_slack": 3.0, "text_blocks": True, "rtl": False,
+                     "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold",
+                               "EBGaramond-Regular", "EBGaramond-Italic", "EBGaramond-SemiBold"},
+                     "heading": 18.0},
     # A selection printed as a folded booklet (`page: A5` in its plan, scripts/build-reading-selection.py): the
     # same design zoomed onto A5, with A5's own margins (a5_style: 16 15 17 15 mm, the column measured at 15/15).
     "reading-a5": {"css": "templates/reading-pack.css",
@@ -438,13 +452,13 @@ def proof(pdf: Path, profile_name: str) -> tuple[list, list, dict]:
                 # Footnotes and other small print below don't count as the heading's text.
                 after = sum(1 for e in body_lines[i + 1:] if e[0] >= y1 - 1 and e[4] >= 0.9 * body_size)
                 low = (y1 - body_top) / max(1, body_bottom - body_top) > 0.75
-                if low and after < 2:
+                if low and after < 2 and not (prof.get("back_cover") and pno == doc.page_count):
                     msg = f"p.{pno}: {'heading' if is_head else 'box label'} at the foot of the page " \
                           f"with {after} line(s) after it — “{snippet(text)}”"
                     (errors if is_head else warns).append(msg)
 
         # Running matter.
-        if pno > 1 and prof["numerals"]:
+        if pno > 1 and prof["numerals"] and not (prof.get("back_cover") and pno == doc.page_count):
             nums = [t.strip() for *_, t, _ in footer]
             want = hebrew_numeral(pno) if prof["numerals"] == "hebrew" else str(pno)
             if want not in nums:
@@ -524,7 +538,8 @@ def main(argv: list[str]) -> int:
     if not profile and "reading" in pdf.parts:     # a selection's A5 booklet, or the A4 pack
         with pymupdf.open(pdf) as d:
             profile = "reading-a5" if abs(d[0].rect.width - SIZES["A5"][0]) < 2 else "reading"
-    profile = profile or ("reading" if "reading" in pdf.parts else "pamphlet" if "pamphlets" in pdf.parts else
+    profile = profile or (("kitzur-latin" if pdf.stem.endswith("-en") else "kitzur") if "kitzur" in pdf.parts else
+                          "reading" if "reading" in pdf.parts else "pamphlet" if "pamphlets" in pdf.parts else
                           "references" if "references" in pdf.parts else
                           ("handout-latin" if pdf.stem.endswith(("-en", "-fr")) else "handout") if "handouts" in pdf.parts else
                           "biur" if "biur" in pdf.parts else
