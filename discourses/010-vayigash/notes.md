@@ -36,7 +36,12 @@ traced to Torah Or; the rest as its context. Then three deliverables:
 - **The booklet, English**: `handouts/vayigash-en.md` → `output/handouts/vayigash-en.pdf`, the Hebrew passage by
   passage, 11pt; the Hebrew of every quotation checked by the build.
 - Student reads: `handouts/notes/vayigash-student-read.md`. Both booklets' QR goes to
-  esoterics611.github.io/vayigash, which is not live until the site is deployed (at Ronnie's word).
+  esoterics611.github.io/vayigash, which forwards to the full source on the library page.
+
+**Published 2026-12-14 (Ronnie: "publish just the full doc to the site, I don't like the short pamphlets, we need
+to think how to bring out the main points clearly and in full in 4 pages; for now publish the big one")**: the full
+source on `library.html` / `he/library.html` (ten pages in the viewer and the whole PDF, `site-samples.py vayigash`),
+and `/vayigash` forwarding to it. The booklets are not published; the 4 pages are to be rethought with Ronnie.
 
 **Lexicon**: 17 new terms from these maamarim, each meaning as the maamar explains it, with the words that prove
 it (the rule and its hook: `knowledge/README.md`, rule 3).

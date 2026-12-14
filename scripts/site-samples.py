@@ -52,6 +52,11 @@ The samples (2026-11-17):
   python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba.pdf
   python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba-en.pdf
   Its pages point to the edition's pages: if the edition moves, the @ed lines move with it.
+- vayigash: the VaYigash full source (010), Torah Or and the Rebbe's maamarim on "ועבדי דוד", 23 A4 pages:
+  ten chosen pages and the PDF, in the library; /vayigash forwards to its entry (Ronnie, 2026-12-14):
+  python scripts/build-handout.py discourses/010-vayigash/handouts/vayigash-full-source.md
+  python scripts/proof-pdf.py output/handouts/vayigash-full-source.pdf
+  Its pages are fixed while it stays 23 pages; if it moves, check them against the captions.
 
 Build and proof the PDFs first (CLAUDE.md: no PDF goes out unproofed):
 
@@ -124,6 +129,10 @@ SAMPLES = {
                   None, 1240, "chayei-haolam-haba.pdf"),
     "kitzur-en": (ROOT / "output/kitzur/009-chayei-haolam-haba-en.pdf", "chayei-haolam-haba", "kitzur-en",
                   None, 1240, "chayei-haolam-haba-en.pdf"),
+    # Published at Ronnie's word, 2026-12-14 ("publish just the full doc to the site ... for now publish the
+    # big one"): the VaYigash full source (010), ten chosen pages and the whole PDF; not the booklets.
+    "vayigash": (ROOT / "output/handouts/vayigash-full-source.pdf", "vayigash", "full",
+                 [1, 2, 3, 4, 5, 6, 7, 8, 13, 19], 1240, "vayigash.pdf"),
 }
 
 
