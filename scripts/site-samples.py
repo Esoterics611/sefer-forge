@@ -53,7 +53,7 @@ The samples (2026-11-17):
   python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba-en.pdf
   Its pages point to the edition's pages: if the edition moves, the @ed lines move with it.
 - vayigash: the VaYigash full source (010), Torah Or and the Rebbe's maamarim on "ועבדי דוד", 23 A4 pages:
-  ten chosen pages and the PDF, in the library; /vayigash forwards to its entry (Ronnie, 2026-12-14):
+  ten chosen pages and the PDF, in the library; /vayigash forwards to its page (Ronnie, 2026-12-14):
   python scripts/build-handout.py discourses/010-vayigash/handouts/vayigash-full-source.md
   python scripts/proof-pdf.py output/handouts/vayigash-full-source.pdf
   Its pages are fixed while it stays 23 pages; if it moves, check them against the captions.
@@ -71,8 +71,10 @@ Build and proof the PDFs first (CLAUDE.md: no PDF goes out unproofed):
     python scripts/proof-pdf.py output/handouts/levushei-haneshama-mavo.pdf
     python scripts/proof-pdf.py output/handouts/levushei-haneshama-mavo-en.pdf
 
-then run this, check that the page captions in both pages' scripts (DOCS)
-still describe the pages it prints, and publish with scripts/deploy-site.sh.
+then run this, check that the page captions still describe the pages it prints (DOCS in
+the Give pages' scripts; for The texts, catalog/catalog.yaml, then
+python scripts/build-catalog.py, which also redraws each work's picture), and publish
+with scripts/deploy-site.sh.
 Made in a cloud container, the pages show the preview fonts
 (scripts/setup-cloud.sh); made at home, the house fonts.
 
@@ -173,7 +175,8 @@ def main(argv: list[str]) -> int:
         print("unknown sample(s): " + ", ".join(unknown) + "; known: " + ", ".join(SAMPLES))
         return 2
     ok = [build(k) for k in keys]
-    print("Now check the page captions (DOCS) in site/give.html, site/he/give.html and the library pages.")
+    print("Now check the page captions (DOCS) in site/give.html, site/he/give.html, and in catalog/catalog.yaml;")
+    print("then python scripts/build-catalog.py.")
     return 0 if all(ok) else 1
 
 

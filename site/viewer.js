@@ -3,7 +3,9 @@
    label, dir, prefix, pdf, ltr, pages: [[title, description], ...]}} } before loading
    this file. Page images: <dir><prefix>-NN.webp, thumbnails <dir><prefix>-NN-t.webp
    (scripts/site-samples.py). A doc with ltr: true is a left-to-right page (the
-   lightbox opens at its left edge; Hebrew pages open at the right). */
+   lightbox opens at its left edge; Hebrew pages open at the right). With hash: true (a
+   work's own page, scripts/build-catalog.py) the address names the document and page
+   shown, so it can be sent: #5 a page of the first document, #pack or #pack/5 another. */
 (function () {
   var C = window.SF_VIEWER;
   if (!C) return;
@@ -26,6 +28,28 @@
   var lbImg = document.getElementById('lb-img');
   var lbCount = document.getElementById('lb-count');
   var kind = C.start, page = 1;
+  var HASH = !!C.hash && window.history && history.replaceState;
+
+  // "#5", "#pack", "#pack/5" -> {k, n}; null when the address names nothing here
+  function fromHash() {
+    var h = decodeURIComponent(location.hash.slice(1)), k = C.start, n = 1;
+    if (!h) return null;
+    var parts = h.split('/');
+    if (parts.length > 2) return null;
+    if (parts.length === 2 || !/^\d+$/.test(parts[0])) {
+      if (!DOCS[parts[0]]) return null;
+      k = parts[0];
+      if (parts.length === 2) n = parseInt(parts[1], 10) || 1;
+    } else n = parseInt(parts[0], 10) || 1;
+    return { k: k, n: n };
+  }
+  function toHash() {
+    if (!HASH) return;
+    var h = kind !== C.start ? kind : '';
+    if (page > 1) h += (h ? '/' : '') + page;
+    var want = h ? '#' + h : '';
+    if (location.hash !== want) history.replaceState(null, '', location.pathname + location.search + want);
+  }
 
   function total() { return DOCS[kind].pages.length; }
 
@@ -66,13 +90,14 @@
     }
     if (page < total()) { var pre = new Image(); pre.src = file(kind, page + 1); }
     if (!lb.hidden) syncLightbox();
+    toHash();
   }
 
-  function switchDoc(k) {
+  function switchDoc(k, n) {
     kind = k;
     Array.prototype.forEach.call(tabs, function (t) { t.setAttribute('aria-selected', String(t.dataset.doc === k)); });
     buildThumbs();
-    show(1);
+    show(n || 1);
   }
 
   function syncLightbox() {
@@ -124,5 +149,10 @@
     if (Math.abs(dx) > 50) { show(page + ((dx < 0) !== RTL ? 1 : -1)); }
   });
 
-  switchDoc(kind);
+  var at = HASH && fromHash();
+  switchDoc(at ? at.k : kind, at ? at.n : 1);
+  if (HASH) window.addEventListener('hashchange', function () {
+    var a = fromHash() || { k: C.start, n: 1 };
+    if (a.k !== kind) switchDoc(a.k, a.n); else show(a.n);
+  });
 })();
