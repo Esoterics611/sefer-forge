@@ -45,6 +45,13 @@ The samples (2026-11-17):
   (and the page numbers in site/index.html, site/tzeruf.html and their Hebrew pages). The pages link
   the PDF as chochmat-hatzeruf.pdf?v=442: a browser that kept the textbook under that name showed
   its 243 pages (2026-12-13), so when the PDF changes, change the mark in every link with it.
+- kitzur-he, kitzur-en: the condensed חיי העולם הבא (009), 16 pages in Hebrew and in English, every
+  page and the PDFs, in the library beside the edition its pages point to (Ronnie, 2026-12-14):
+  python scripts/build-kitzur.py discourses/009-chochmat-hatzeruf/kitzur/chayei-haolam-haba.md
+  python scripts/build-kitzur.py discourses/009-chochmat-hatzeruf/kitzur/chayei-haolam-haba-en.md
+  python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba.pdf
+  python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba-en.pdf
+  Its pages point to the edition's pages: if the edition moves, the @ed lines move with it.
 
 Build and proof the PDFs first (CLAUDE.md: no PDF goes out unproofed):
 
@@ -111,6 +118,12 @@ SAMPLES = {
     "tzeruf": (ROOT / "output/course/009-chochmat-hatzeruf-edition.pdf", "chochmat-hatzeruf", "edition",
                [1, 2, 3, 9, 21, 65, 122, 164, 198, 274, 308, 324, 347, 369, 407, 416, 422], 1240,
                "chochmat-hatzeruf.pdf"),
+    # Published at Ronnie's word, 2026-12-14: the condensed חיי העולם הבא, 16 pages in Hebrew and in
+    # English, every page and both PDFs, each page pointing to its pages in the edition above.
+    "kitzur-he": (ROOT / "output/kitzur/009-chayei-haolam-haba.pdf", "chayei-haolam-haba", "kitzur-he",
+                  None, 1240, "chayei-haolam-haba.pdf"),
+    "kitzur-en": (ROOT / "output/kitzur/009-chayei-haolam-haba-en.pdf", "chayei-haolam-haba", "kitzur-en",
+                  None, 1240, "chayei-haolam-haba-en.pdf"),
 }
 
 
