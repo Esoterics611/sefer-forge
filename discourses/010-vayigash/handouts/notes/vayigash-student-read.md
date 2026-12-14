@@ -1,4 +1,26 @@
-# Student read — the 4-page booklet (vayigash.md), 2026-12-14
+# Student read — the Hebrew booklet as a collection (vayigash.md), 2026-12-14
+
+Ronnie did not want the short pamphlet; the 4 pages became a collection of the best quotes on the parshah, from the
+Alter Rebbe to the Rebbe, each explained from the sources for a reader who does not know Chassidus, the original
+words below it. Read as such a reader; what would stop him, and the fix.
+
+| Where | What stopped the reader | Fix |
+|---|---|---|
+| p.1, הצומח והדומם | ז"א and "the letters" mean nothing to a newcomer | "ז"א (זעיר אנפין), המדות, האהבה והיראה" (Torah Or's אהוי"ר דמדות; lexicon `zeir-anpin-middot`); "האותיות והדיבור" (the Rebbe, תשל"ב: the מלכות of the soul is speech) |
+| p.1, intro | "רבותינו נשיאינו" does not say whose | "נשיאי חב"ד" |
+| p.2, קול כלה | "צלותא בחשאי" in the quotation, unexplained | the lead-in: "ובשמונה עשרה, שנאמרת בלחש" |
+| p.2, הקנאה | "מרכבה לשכינה" | a gloss from the lexicon (`merkava`): "מה שבטל לגמרי לרצון העליון, כמרכבה לרוכבה" |
+| p.3, התפלה | "בי הוא י"ב", "נפ"א" | "(“בי”: ב' ועוד י', שתים עשרה; נפ"א: נפילת אפים)" |
+| p.3, הגביע | "מל' נכסוף" reads as מלכות, which the same booklet abbreviates "מל'" on p.1 | the Rebbe's spelled-out words, "מלשון נכסוף נכספתה" (תשכ"ט) |
+| p.3, הגביע | בכאו"א, העלאת מ"ן | glossed in the lead-in |
+| everywhere | a "whose words" line under each heading cost a line an idea and the 4 pages | set in the heading, after a dot, smaller |
+
+Left out to fit 4 pages at 11.75pt (in the full source, and in `vayigash-sources-review.md`): "מי בראש" (ירבעם, Torah Or),
+"כי כמוך כפרעה" (the Maharash, the Rebbe תשל"ו), "תלמוד גדול / מעשה גדול" (the Tzemach Tzedek, the Rebbe תשמ"ו).
+
+# The first booklet (replaced 2026-12-14 by the collection above; kept in git history)
+
+## Student read — the 4-page booklet (vayigash.md), 2026-12-14
 
 Read as a student who has not met Torah Or or the Rebbe's maamarim. What would stop him, and the fix.
 

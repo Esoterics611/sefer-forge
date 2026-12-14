@@ -32,7 +32,11 @@ traced to Torah Or; the rest as its context. Then three deliverables:
   them, under each passage the Rebbe's maamarim and those they cite, and מילון המונחים (20 terms from the lexicon,
   each with its proof). Lean pass done: no summary that repeats its quotation, nothing from memory (the audit's
   removals are in the session log).
-- **The booklet, Hebrew**: `handouts/vayigash.md` → `output/handouts/vayigash.pdf`, one A4 sheet folded, 12pt.
+- **The booklet, Hebrew**: `handouts/vayigash.md` → `output/handouts/vayigash.pdf`, one A4 sheet folded. Since
+  2026-12-14 a collection (Ronnie: "just make a collection of the best quotes, explained and elucidated, not from
+  memory, only from source ... make sure each section makes sense to someone that does not know chassidus"): eight
+  ideas from the Alter Rebbe to the Rebbe, each explained for a newcomer, the original words below it; 11.75pt.
+  The English booklet is still the translation of the first version.
 - **The booklet, English**: `handouts/vayigash-en.md` → `output/handouts/vayigash-en.pdf`, the Hebrew passage by
   passage, 11pt; the Hebrew of every quotation checked by the build.
 - Student reads: `handouts/notes/vayigash-student-read.md`. Both booklets' QR goes to
@@ -41,7 +45,7 @@ traced to Torah Or; the rest as its context. Then three deliverables:
 **Published 2026-12-14 (Ronnie: "publish just the full doc to the site, I don't like the short pamphlets, we need
 to think how to bring out the main points clearly and in full in 4 pages; for now publish the big one")**: the full
 source on `library.html` / `he/library.html` (ten pages in the viewer and the whole PDF, `site-samples.py vayigash`),
-and `/vayigash` forwarding to it. The booklets are not published; the 4 pages are to be rethought with Ronnie.
+and `/vayigash` forwarding to it. The booklets are not published.
 
 **Lexicon**: 17 new terms from these maamarim, each meaning as the maamar explains it, with the words that prove
 it (the rule and its hook: `knowledge/README.md`, rule 3).
