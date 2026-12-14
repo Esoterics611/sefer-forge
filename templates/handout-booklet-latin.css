@@ -43,3 +43,17 @@ blockquote p:has(> .he:only-child) { margin: 0.4mm 0 0.6mm; }
 .hw { margin-bottom: 3mm; padding-bottom: 3.5mm; }
 .bl { margin-top: 3.5mm; }
 .foot { margin-top: 6mm; padding-top: 3mm; }
+
+/* Whose words, set in the heading (the collection, vayigash-en.md); the QR at the end of the line, on the right. */
+h3 .who { font-family: "EB Garamond", serif; font-weight: 400; font-style: italic; }
+.endfoot p:has(img) { float: right; margin: 0 0 0 3mm; }
+.endfoot .qrcap, .endfoot .kedusha { font-family: "EB Garamond", serif; }
+/* Long passages in English read better in the regular weight; the rule at their side sets them apart. */
+.flowq blockquote { font-weight: 400; }
+.flowq h3 { margin-top: 2.2mm; padding-top: 1.2mm; }
+.endfoot { margin-top: 2mm; padding-top: 1.5mm; }
+.endfoot .wordmark { font-size: 11pt; margin-top: 0; }
+.endfoot .qrcap { margin-top: 0.4mm; }
+.endfoot img.qr { width: 17mm; height: 17mm; }
+/* The three ideas run long in English: the lines a little closer, so they keep to four pages. */
+.flowq p { line-height: 1.4; }
