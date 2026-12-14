@@ -620,7 +620,7 @@ header nav a[aria-current="page"] { font-weight: 700; color: var(--text); }
 .type-page span { font-size: 12.5px; color: var(--muted); }
 .product-body { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 18px; }
 .product-kicker { margin: 0 0 4px; font-size: 13px; font-weight: 600; color: var(--muted); }
-.product-title { margin: 0; font-size: 21px; line-height: 1.3; }
+.product .product-title { margin: 0; font-size: 21px; line-height: 1.3; }
 .product-title a { color: var(--text); text-decoration: none; }
 .product-title a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .product .he-title { margin: 4px 0 0; font-family: "Frank Ruhl Libre", serif; font-size: 16.5px; line-height: 1.4; color: var(--gold); }
@@ -633,9 +633,29 @@ header nav a[aria-current="page"] { font-weight: 700; color: var(--text); }
 .product .go::after { content: " →"; }
 [dir="rtl"] .product .go::after { content: " ←"; }
 .product:hover .go { filter: brightness(1.08); }
-.products.compact { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; }
-.products.compact .product-title { font-size: 18px; }
+.products.compact { gap: 18px; }
+.products.compact .product .product-title { font-size: 18px; }
 .products.compact .product-about { -webkit-line-clamp: 2; }
+/* No card alone at the end of the grid: the columns are counted (three, two, one), a card
+   left alone on the last row spans it, its picture beside its text, and two left on a row
+   of three share it. */
+@media (min-width: 940px) {
+  .products { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .product { grid-column: span 2; }
+  .product:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
+  .product:nth-last-child(2):nth-child(3n+1), .product:last-child:nth-child(3n+2) { grid-column: span 3; }
+  .product:nth-last-child(2):nth-child(3n+1) .product-img,
+  .product:last-child:nth-child(3n+2) .product-img { aspect-ratio: 16 / 9; }
+  .product:last-child:nth-child(3n+1) { flex-direction: row; }
+  .product:last-child:nth-child(3n+1) .product-img { flex: 0 0 calc((100% - 44px) / 3); align-self: stretch; }
+}
+@media (min-width: 620px) and (max-width: 939px) {
+  .products { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .product { grid-column: span 2; }
+  .product:last-child:nth-child(2n+1) { grid-column: 1 / -1; flex-direction: row; }
+  .product:last-child:nth-child(2n+1) .product-img { flex: 0 0 calc((100% - 22px) / 2); align-self: stretch; }
+}
+@media (max-width: 619px) { .products { grid-template-columns: 1fr; } }
 .shop { margin-top: 28px; }
 
 /* A work's own page: the work, its buttons, the pages, what is inside, more works */
