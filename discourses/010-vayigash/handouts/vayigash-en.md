@@ -1,133 +1,94 @@
 ---
-title: "And My Servant David Shall Be King over Them"
-subtitle: "Judah and Joseph in Torah Or, in the light of the Rebbe’s discourses"
+title: "Then Judah Approached Him"
+subtitle: "Three ideas on the Torah portion from Chabad Chassidus"
 lang: en
 size: A5
 fold: true
 pages: 4
-translation_of: "vayigash.md (the Hebrew booklet), passage by passage"
-from: "every quotation translated from its source; the Hebrew of each passage printed under it, and of each phrase carried in its he= attribute, checked by the build against the files named"
+translation_of: "vayigash.md (the Hebrew, three ideas, 2026-12-14), sentence by sentence"
+from: "every quotation translated from its source; the Hebrew of each, and of each phrase quoted in an explanation, carried in its he= attribute and checked by the build against the files named"
 ---
 
 [בס״ד]{.bsd}
 
-# And My Servant David<br>Shall Be King over Them
+# Then Judah Approached Him
 
-[Judah and Joseph in *Torah Or*, in the light of the Rebbe’s discourses]{.subtitle}
+[Three ideas on the Torah portion from Chabad Chassidus · the discourses’ words, explained]{.subtitle}
 
-[“Then Judah approached him and said: *Bi adoni*, my lord”]{.verse he="ויגש אליו יהודה ויאמר בי אדוני"}
+[“Then Judah approached him and said: *Bi adoni*, my lord”]{.verse he="ויגש אליו יהודה ויאמר בי אדני"}
 [The Torah portion of Vayigash]{.vref}
 
-[“And My servant David shall be king over them …\
-and David My servant shall be a prince to them forever”]{.verse he="ועבדי דוד מלך עליהם ... ודוד עבדי נשיא להם לעולם"}
-[The haftarah of Vayigash]{.vref}
+Joseph, the ruler of Egypt, wanted to take Benjamin as a slave, and Judah, who had pledged himself to his father for Benjamin, approached him. In the Torah portion Joseph is the greater: Judah approaches him because he needs him, opens with [“*Bi adoni*, my lord, let your servant speak”]{he="בי אדוני ידבר נא עבדך"}, and Joseph is king over all his brothers. And in the haftarah it says [“And My servant David shall be king over them … and David My servant shall be a prince to them forever”]{he="ועבדי דוד מלך עליהם ... ודוד עבדי נשיא להם לעולם"}, and David is of the tribe of Judah: here Judah is the greater. Which is above? Three ideas from *Torah Or* and from the words of the Rebbe, each explained from beginning to end, the discourses’ own words within it.
 
-### The Main Points {.part}
+::: {.flowq}
 
-::: {.steps}
-- [Now: Joseph above]{.st} In the order of the worlds now, *Zeir Anpin*, the attributes within G‑dliness, gives, and *Malchut*, kingship, receives from it. Joseph is *Zeir Anpin*, and Judah is *Malchut*; so Judah approaches and says “*bi adoni*”: into me (*bi*) let the flow be drawn from you, my lord.
-- [At the root: Judah above]{.st} [“Last in deed, first in thought”]{he="סוף מעשה במחשבה תחילה"}: the earth, the inanimate, was created last, and in thought it came before the heavens; and the earth is *Malchut*, Judah. So the Tabernacle was built of wood, which grows, as the order of the worlds is now, and the Temple, a foretaste of the world to come, of stones, the inanimate; and so in the time to come David, of the tribe of Judah, will be [“king over them”]{he="מלך עליהם"}.
-- [And already in the approach]{.st} The Rebbe shows that the superiority Judah will have in the time to come lies hidden already in the approach itself, and from it he explains the King Moshiach: king, prince and servant.
+### 1. The Growing and the Inanimate [The Alter Rebbe, *Torah Or*; the Rebbe, “And David My servant”, 5732]{.who}
+
+The Tabernacle in the desert was built of wood: its walls were boards of acacia, and over it curtains and skins; earth was only in the floor. The Holy Temple was built [“of stones and earth specifically”]{he="מאבנים ועפר דוקא"}, [“so that even the roof was of them”]{he="שאפי׳ הגג הי׳ מהן"}. Why?
+
+In every world there are four kinds: the inanimate, the growing, the living and the speaking, each above the one before. If so, [“why is it specifically the earth that brings forth its growth”]{he="מפני מה הארץ דוקא תוציא צמחה"}? The plant is greater than the soil, and yet it comes out of it. But the inanimate has [“an added quality from the side of its root”]{he="מעלה יתירה מצד שרשו"}, [“for last in deed is first in thought”]{he="דסוף מעשה במחשבה תחילה"}: what is made last rose first in thought, and [“in thought the earth came before the heavens, and when He created, He created the heavens first”]{he="במחשבה ארץ קדמה לשמים וכשברא ברא השמים תחלה"}. So there are two orders: in the order of descent, in which things were created from above to below, the growing is above the inanimate; in their root, the inanimate is above them all. The Tabernacle was [“a temporary dwelling of the Holy One, blessed be He”]{he="דירת עראי של הקב״ה"}, and so it was built in the order of descent: the floor earth, inanimate; the walls boards, growing; and the covering skins, living. But the Temple was built according to the root:
+
+> [But in the Temple there was the utmost perfection, for it was a permanent dwelling of the Holy One, blessed be He … which was a foretaste of the world to come … when the supernal earth will be raised … to be above them all]{he="אבל במקדש היה נמצא בו תכלית השלימות כי היה דירת קבע של הקב״ה ... שהי׳ מעין עוה״ב ... שאז תתעלה הארץ עליונה ... להיות למעלה מכולם"}
+>
+> [*Torah Or*, Vayigash, the discourse “Then Judah approached him”]{.src from="sources/md/torah-or/11-vayigash.md"}
+
+And the earth’s quality shows already now: it is [“trodden under the soles of everyone’s feet”]{he="מדרס תחת כפות רגלי הכל"}, and does not raise itself up like the plants. This is its self-nullification, and it comes to it from its root in thought: the letters of *machshavah*, “thought”, are [“*chashav mah*”]{he="חשב מ״ה"}, [“which is the utmost self-nullification”]{he="שהוא תכלית הבטול"}, as Moses our teacher said, [“*v’nachnu mah*”]{he="ונחנו מ״ה"}, “and what are we”.
+
+This is Joseph and Judah. In the language of the Kabbalah, Joseph is *Zeir Anpin*, the attributes, love and fear, and Judah is *Malchut*, the letters; [“for the attributes have sprouting and growth, but the letters are the inanimate”]{he="שהמדות יש בהם צמיחה וגידול אבל האותיות הן בחי׳ דומם"}. And their names bear witness:
+
+> [For Joseph (*Yosef*) means addition and increase, growing ever greater and higher … and Judah is the earth … and so Judah (*Yehudah*) means acknowledgment and self-nullification, for the inanimate has the most self-nullification]{he="כי יוסף לשון תוספת ורבוי שמתוסף והולך בהגדלה והגבהה למעלה ... ויהודה הוא בחי׳ ארץ ... ולכן יהודה ל׳ הודאה ובטול שהדומם יש בו בחי׳ הבטול ביותר"}
+>
+> [Ibid.]{.src}
+
+Now, in the order of descent, [“*Malchut* receives its flow and its life from *Zeir Anpin*”]{he="המל׳ מקבלת שפעה וחיותה מן הז״א"}, and so Joseph was the king in Egypt, [“the provider and giver to all”]{he="המשביר והמשפיע לכולם"}, and Judah comes to him as a receiver: [“*bi adoni*”]{he="בי אדני"}, [“that into him the flow be drawn from Joseph the Righteous”]{he="שבו יומשך השפע מיוסף הצדיק"}. But in the time to come, when the root is revealed, [“Judah will be raised to be above the level of Joseph”]{he="יתעלה יהודה להיות למעלה מבחי׳ יוסף"}, as it says, [“a woman of valor is the crown of her husband”]{he="אשת חיל עטרת בעלה"}: the receiver will be a crown to the giver. And this is the haftarah, in which [“the stick of Joseph”]{he="עץ יוסף"} and [“the stick of Judah”]{he="עץ יהודה"} become one, [“and so then, ‘And My servant David shall be king over all Israel’”]{he="ולכן אז ועבדי דוד מלך על כל ישראל"}.
+
+Hence the Rebbe’s close reading ([“And David My servant”, 5732]{.src from="discourses/010-vayigash/sources/rebbe-5732-vayigash.md"}): a discourse that opens [“Then Judah approached him”]{he="ויגש אליו יהודה"}, where Joseph is above, explains why the Temple was of the inanimate, which is Judah’s superiority in the time to come. So in the approach itself there is, [“inwardly and hidden, the superiority of *Malchut* over *Zeir Anpin*”]{he="בפנימיות ובהעלם, המעלה דמלכות לגבי ז״א"}, as it will be revealed in the time to come.
+
+### 2. The Hidden Goblet [The Rebbe, “Then Judah approached him”, 5729 and 5736]{.who}
+
+The Zohar says that Judah’s approach to Joseph is [“joining redemption to prayer”]{he="סמיכת גאולה לתפלה"}: in the order of the prayers the redemption is joined to the Shemoneh Esrei, [“for one does not interrupt between redemption and prayer”]{he="שאין מפסיקין בין גאולה לתפלה"}. Joseph is the redemption, [“for through him came the redemption from the famine”]{he="שהרי על ידו היתה הגאולה מהרעב"}. And Judah is prayer: his name is from [“This time I will thank G‑d”]{he="הפעם אודה את ה׳"}, and [“acknowledgment is self-nullification”]{he="הודאה הוא בחי׳ ביטול"}. At the start of the prayers one contemplates, [“how many are Your works, O G‑d”]{he="מה רבו מעשיך ה׳"}, until the heart is stirred with love and fear, [“the heart’s excitement from comprehension”]{he="התפעלות הלב מצד ההשגה"}. And after that the Shemoneh Esrei, [“the standing in great self-nullification, like a servant before his master”]{he="העמידה בביטול גדול, כעבדא קמי מרי׳"}, [“until he is nullified from his own existence entirely”]{he="עד שמתבטל ממציאותו לגמרי"}. This is Judah.
+
+But in joining redemption to prayer, the prayer stays in its place and the redemption comes to it. If so, Joseph, the redemption, should have approached Judah, the prayer; [“so why did Judah approach Joseph”]{he="ולמה נגש יהודה אל יוסף"}?
+
+The answer is in the hymn said every Friday night, [“Come, my beloved, to meet the bride”]{he="לכה דודי לקראת כלה"}. Prayer is a rising from below to above, [“a ladder set on the ground, and its top reaches heaven”]{he="סולם מוצב ארצה וראשו מגיע השמימה"}, and in the Zohar, [“the ladder: this is prayer”]{he="סולם דא צלותא"}. But [“for there to be the rising from below to above, the strength for it must be drawn from above”]{he="כדי שיוכל להיות העלי׳ מלמטה למעלה, צריך להיות נמשך הכח על זה מלמעלה"}. And so the Community of Israel, the bride, says to the Holy One, blessed be He, [“Come, my beloved”]{he="לכה דודי"}: first the drawing from above to the bride, and through it she can rise.
+
+And this is the goblet. Before Judah approached, Joseph hid the silver goblet in Benjamin’s sack. Silver (*kesef*) is love, [“from the words *nichsof nichsafta*”]{he="מלשון נכסוף נכספתה"}, longing, and in the goblet Joseph drew into Benjamin [“love for G‑dliness”]{he="ענין האהבה לאלקות"}.
+
+> [And this is the hidden love that is in every single Jew: that is why Joseph hid the silver goblet, meaning that the love is not revealed, that he does not feel the love, but it is a hidden love.]{he="והו״ע האהבה המסותרת שיש בכאו״א מישראל, שזהו שיוסף הטמין את גביע הכסף, היינו שהאהבה אינה בהתגלות, שאינו מרגיש את האהבה, אלא היא אהבה מסותרת."}
+>
+> [*Torat Menachem*, 5729, vol. 2, p. 112]{.src from="discourses/010-vayigash/sources/rebbe-5729-vayigash-tm.md"}
+
+And why hidden, [“and Benjamin and the tribes did not know of it”]{he="ובנימין והשבטים לא ידעו מזה"}? So that the awakening be the receiver’s own. (*Mayin nukvin*, “feminine waters”: the awakening that rises from the receiver to the giver.)
+
+> [For in order that the receiver’s raising of *mayin nukvin* come from the receiver himself, the drawing down from the giver that awakens the receiver must be hidden … and then, “Then Judah approached him”: his raising of *mayin nukvin* \[and that of all the tribes\] was complete.]{he="כי בכדי שהעלאת מ״ן דהמקבל תהי׳ מצד המקבל, הוא כשההמשכה מהמשפיע שמעוררת את המקבל היא בהעלם ... ואז ויגש אליו יהודה, העלאת מ״ן שלו [ודכל השבטים] היתה בשלימות."}
+>
+> [*Maamarim Melukatim*, vol. 2, p. 218]{.src from="discourses/010-vayigash/sources/rebbe-5736-vayigash.md"}
+
+So it is with each person’s prayer: the love is hidden in him even when he does not feel it, and from it he rises, [“until he is raised to the level of Joseph”]{he="עד שמתעלה למדריגת יוסף"}.
+
+### 3. “And My Servant David”: King and Prince [The Rebbe Rayatz, in the Rebbe’s words; [*Likkutei Sichot* 35]{.src from="discourses/010-vayigash/sources/rebbe-likkutei-sichos-35-vayigash-3.md"}]{.who}
+
+In the haftarah it says [“And My servant David shall be king over them”]{he="ועבדי דוד מלך עליהם"}, and afterwards [“and David My servant shall be a prince to them forever”]{he="ודוד עבדי נשיא להם לעולם"}: once [“king”]{he="מלך"} and once [“prince”]{he="נשיא"}, once [“over them”]{he="עליהם"} and once [“to them”]{he="להם"}. The Rebbe explains: the king is [“exalted and set apart from the people”]{he="מרומם ונבדל מן העם"}, and so [“king over them”]{he="מלך עליהם"}, above them. The prince teaches the people [“by way of closeness to them, striving that the people understand and take in his words”]{he="בדרך קירוב אליהם, שמשתדל שהעם יבין ויקלוט את דבריו"}, and so [“a prince to them”]{he="נשיא להם"}.
+
+Why is the King Moshiach called David? The Rebbe Rayatz, in the Rebbe’s words:
+
+> [For David’s quality is humility and self-nullification: though he was king, he called himself “poor and needy”. And so it is with the King Moshiach: though he will be at the height of greatness … and will learn Torah with the Patriarchs and with Moses our teacher, nevertheless he will be utterly humble and self-nullified, to learn also with simple people.]{he="כי ענינו של דוד הוא ענוה וביטול. דהגם שהי׳ מלך, מ״מ קרא עצמו עני ואביון. וכן הוא במלך המשיח, דהגם שיהי׳ בתכלית הגדלות ... וילמוד תורה עם האבות ומשה רבינו ע״ה, מ״מ יהי׳ בתכלית הענוה והביטול ללמוד גם עם אנשים פשוטים."}
+>
+> [*Maamarim Melukatim*, vol. 2, p. 214]{.src from="discourses/010-vayigash/sources/rebbe-5732-vayigash.md"}
+
+This is Judah’s self-nullification, [“acknowledgment and self-nullification”]{he="ל׳ הודאה ובטול"}: because of it the earth [“will be raised in the time to come to be the crown of her husband”]{he="תתעלה לע״ל להיות עט״ב"}, and the king of the time to come is called David for humility and self-nullification. And now? [“All the revelations of the time to come depend on our deeds and our service now”]{he="כל הגילויים דלעתיד תלויים במעשינו ועבודתינו עכשיו"}, and so:
+
+> [among the things that bring near and hasten the coming of Moshiach is the study and spreading of the Torah, its revealed part and its inner part, to everyone, also to simple people … meaning that the study and the spreading must be not for the elevation it brings to the one who teaches and spreads … but for the sake of those who receive.]{he="שמהענינים שמקרבים וממהרים את ביאת המשיח הוא לימוד והפצת התורה, נגלה דתורה ופנימיות התורה, לכל אחד, גם לאנשים פשוטים ... היינו שהלימוד וההפצה צריכה להיות לא בשביל העילוי שנעשה עי״ז בהמלמד והמפיץ ... אלא בשביל המקבלים."}
+>
+> [Ibid.]{.src}
+
 :::
 
-[Please guard the sanctity of this page]{.kedusha}
-
-::: {.newpage}
-:::
-
-## What the Rebbe Reveals
-
-### The Temple of Stone: The Secret Within the Approach
-
-[The discourse “And David My servant”, 5732]{.who}
-
-In the Torah portion Joseph is the king, and Judah approaches him because he needs him. Why, then, does the Alter Rebbe, in *Torah Or*, open a discourse on “Vayigash” with the Temple, which was [“of stones and earth specifically”]{he="מאבנים ועפר דוקא"}? Because the Temple shows the superiority of the inanimate, *Malchut*, as it will be revealed in the time to come; and from this:
-
-> [There is in it (in “Judah approached him”), inwardly and hidden, the superiority of *Malchut* over *Zeir Anpin*]{he="יש בו (בויגש אליו יהודה), בפנימיות ובהעלם, המעלה דמלכות לגבי ז״א"}
->
-> [*Maamarim Melukatim*, vol. 2, p. 208]{.src from="discourses/010-vayigash/sources/rebbe-5732-vayigash.md"}
-
-### “For You Are Like Pharaoh”: The Giver Rises in the Giving
-
-[The discourses “And David My servant”, 5732, and “Then Judah approached him”, 5736]{.who}
-
-Pharaoh is *Keter*, the crown, above the whole order of levels. Judah says to Joseph: when you give to me, you will not descend; you will rise up to the crown. And precisely when the giving is for the sake of the receiver himself, “*bi adoni*”, the receiver’s root, in the crown itself, is revealed in him, and with it the giver rises.
-
-> [For Joseph, as he is in himself, begins from *Chochmah*, wisdom, the beginning of revelation; and by giving to your servant, *Malchut*, he will be like Pharaoh, *Keter*]{he="דיוסף כמו שהוא מצד עצמו מתחיל מחכמה שהיא ראשית הגילוי, וע״י שישפיע לעבדך, מלכות, יהי׳ כפרעה, כתר"}
->
-> [*Maamarim Melukatim*, vol. 2, pp. 218–219]{.src from="discourses/010-vayigash/sources/rebbe-5736-vayigash.md"}
-
-### Speech: A Power That Exists for Another
-
-[The discourse “And David My servant”, 5732]{.who}
-
-*Malchut* in the soul is speech, whose power is to go out from a person to another, and this power comes from the essence of the soul. This is the self-nullification in “Judah” (*Yehudah*), a word of acknowledgment (*hodaah*).
-
-> [For all the powers of a person are for his own need, while the power of speech is (not for his own need but) for the sake of another.]{he="דכל הכחות שבאדם הם לצורך עצמו, וכח הדיבור הוא (לא לצורך עצמו אלא) בשביל הזולת."}
->
-> [Ibid., p. 210]{.src}
-
-### The Hidden Goblet: The Love in Every Jew
-
-[The discourses “Then Judah approached him”, 5729 and 5736]{.who}
-
-Joseph hid a silver goblet in Benjamin’s sack; silver is love, a love the person does not feel. It was hidden so that the awakening would be his own, and after it, “Judah approached him”.
-
-> [And this is the hidden love that is in every single Jew; this is why Joseph hid the silver goblet]{he="והו״ע האהבה המסותרת שיש בכאו״א מישראל, שזהו שיוסף הטמין את גביע הכסף"}
->
-> [*Torat Menachem*, vol. 55, p. 112]{.src from="discourses/010-vayigash/sources/rebbe-5729-vayigash-tm.md"}
-
-### Now Study, in the Future Deed
-
-[The discourse “And My servant David”, 5746]{.who}
-
-Joseph (*Yosef*), “addition”, is the intellect and the study of Torah; Judah, “acknowledgment”, is the deed, keeping the commandments even without understanding. Now [“study is greater, for study leads to deed”]{he="תלמוד גדול שהתלמוד מביא לידי מעשה"}; and in the time to come:
-
-> [But all this is only in the present time; in the time to come, deed will be greater.]{he="אמנם כ״ז הוא רק בזמן הזה, אבל לע״ל יהי׳ מעשה גדול."}
->
-> [*Maamarim Melukatim*, vol. 3, p. 211]{.src from="discourses/010-vayigash/sources/rebbe-5746-acharon-shel-pesach.md"}
-
-### The King Moshiach: King, Prince, Servant
-
-[*Likkutei Sichot*, vol. 35; the discourses of 5746 and 5732]{.who}
-
-As king, [“over them”]{he="עליהם"}, he is exalted above the people, and his work is [“by way of renewal, not according to nature”]{he="בדרך חידוש, שלא ע״פ טבע"}; as prince, [“to them”]{he="להם"}, he is close to them: he [“will teach all the people”]{he="ילמד כל העם"}, and in this he is [“forever”]{he="לעולם"}. “And David My servant”: [“a faithful servant”]{he="עבד נאמן"}, [“without any motive of his own”]{he="בלי שום פניות"}. And what brings his coming closer: spreading the Torah, its revealed and its inner teaching, to everyone, for the sake of those who receive, like “*bi adoni*”. And in the discourse of the Rebbe Rabbi Yosef Yitzchak: he is called David for his humility; and though he will learn Torah with the Patriarchs and with Moses our teacher,
-
-> [nevertheless he will be utterly humble and self-effacing, to learn also with simple people.]{he="מ״מ יהי׳ בתכלית הענוה והביטול ללמוד גם עם אנשים פשוטים."}
->
-> [The discourse “And David My servant”, *Maamarim Melukatim*, vol. 2, p. 214]{.src}
-
-::: {.back}
-[“But Joseph the Righteous and Judah will be joined\
-in the time to come in perfect union”]{.headline}
-[אבל יוסף הצדיק ויהודה יתחברו לע״ל בתכלית היחוד]{.he}
-[[*Torah Or*, Vayigash]{.src from="sources/md/torah-or/11-vayigash.md"}]{.hw}
-
-[“In thought, the earth came before the heavens”]{.bl}
-[במחשבה ארץ קדמה לשמים]{.he}
-[*Torah Or*, Vayigash]{.bw}
-
-[“Through the bride He gladdens the groom”]{.bl}
-[על ידי הכלה הוא משמח את החתן]{.he}
-[*Torah Or*, Vayigash, “An Explanation of the Above”]{.bw}
-
-[“All Israel are truly one essence”]{.bl}
-[כל ישראל הם עצם אחד ממש]{.he}
-[The Rebbe, the discourse “And David My servant”, 5732]{.bw}
-
-[“The chief task of the King Moshiach will be\
-to teach the people and to show them the way of G‑d”]{.bl}
-[עיקר תפקידו של מלך המשיח יהי׳ ללמד את העם ולהורותם דרך ה׳]{.he}
-[[The Rebbe, *Likkutei Sichot*, vol. 35, Vayigash]{.src from="discourses/010-vayigash/sources/rebbe-likkutei-sichos-35-vayigash-3.md"}]{.bw}
-
-::: {.foot}
-[SEFER FORGE]{.wordmark}
-[The inner Torah, explained with exactness and taught with life]{.tagline}
-
+::: {.foot .endfoot}
 ![](qr-vayigash.svg){.qr}
 
-[The full source, in Hebrew: *Torah Or* in passages with the Rebbe’s discourses\
-under them, and a glossary of the terms. Scan the code.\
-[esoterics611.github.io/vayigash]{dir="ltr"}]{.qrcap}
-:::
+[SEFER FORGE]{.wordmark}
+[The full source, in Hebrew, with the Rebbe’s discourses and a glossary of the terms:]{.qrcap}
+[esoterics611.github.io/vayigash]{.qrcap}
+[Please guard the sanctity of this page]{.kedusha}
 :::

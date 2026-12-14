@@ -1,4 +1,40 @@
-# Student read — the Hebrew booklet as a collection (vayigash.md), 2026-12-14
+# Student read — the Hebrew booklet as three ideas (vayigash.md), 2026-12-14
+
+Ronnie, on the collection of eight: "mention less things but explain them in complete ideas understandable to an
+uninitiated student ... better to take 2-3 ideas to completion, maybe 5". Three kept, each from its question to its
+end, the original words inside it: א. הצומח והדומם (Torah Or, with the Rebbe's דיוק, תשל"ב), ב. הגביע הטמון (the Rebbe,
+תשכ"ט and תשל"ו), ג. ועבדי דוד: מלך ונשיא (the Rebbe Rayatz in the Rebbe's words, תשל"ב; לקוטי שיחות חל"ה). Read as
+a reader who does not know Chassidus; what would stop him, and the fix.
+
+| Where | What stopped the reader | Fix |
+|---|---|---|
+| p.1, opening | "ועבדי דוד" does not say why that is Judah | "ודוד משבט יהודה" (the Rebbe, תשמ"ו: "ורועה זה יהי' דוד, משבט יהודה"; תורת חיים: "ועבדי דוד שהוא מיהודה") |
+| p.1, א | "סוף מעשה במח' תחלה": the abbreviation | the Rebbe's spelled-out "דסוף מעשה במחשבה תחילה" (תשל"ב) |
+| p.2, א | "חשב מ"ה" means nothing alone | "אותיות “מחשבה” הן “חשב מ"ה”", and "ונחנו מ"ה", "ומה אנחנו" |
+| p.2, א | ז"א and מלכות named before they are tied to Joseph and Judah; "מל' דאצילות", "דאצי'" in the quotation | Joseph is ז"א, the attributes, love and fear; Judah the מלכות, the letters, with Torah Or's "שהמדות יש בהם צמיחה וגידול אבל האותיות הן בחי' דומם"; the quotation cut past אצילות |
+| p.2, א | "עץ יהודה ועץ יוסף": the reader never met the two sticks | "ההפטרה, שבה “עץ יוסף” ו“עץ יהודה” נעשים לאחד" |
+| p.2, א | "ע"ד הגילוי דלע"ל" closing the Rebbe's words | the quotation ends at "לגבי ז"א", then "כמו שתתגלה לעתיד" |
+| p.2, ב | "סמיכת גאולה לתפלה": which redemption, which prayer | "בסדר התפלה הגאולה נסמכת לשמונה עשרה" (תשכ"ט: Judah is "תפלה דשמו"ע") |
+| p.3, ב | "סולם דא צלותא" is Aramaic | the verse, and "הסולם הוא התפלה" |
+| p.3, ב | why hidden: the quotation's logic (מ"ן, משפיע) carried it alone | "כדי שההתעוררות תהיה של המקבל עצמו", and the gloss of העלאת מ"ן |
+| p.4, ג | "לע"ל", "עט"ב" | opened in brackets: "(לעתיד לבוא, עטרת בעלה)" |
+
+Left out with the other five ideas: קול כלה, הנותן והמקבל, קנאת השבטים, כל התפלה בפסוק אחד, כל ישראל עצם אחד; and in
+ג the "לעולם" of the נשיא (לקוטי שיחות חל"ה), a fourth step the idea does not need. All in the full source.
+
+## The English of the three ideas (vayigash-en.md), 2026-12-14
+
+Read as an English reader new to Chassidus, after the Hebrew's fixes were carried over. *Machshavah* / *chashav
+mah* / *v'nachnu mah* are transliterated so the letters can be seen to match, and "and what are we" gives *mah*;
+*Zeir Anpin* and *Malchut* are named with what they are (the attributes, love and fear; the letters); *mayin
+nukvin* keeps the Hebrew's gloss. "Haftarah", "Shemoneh Esrei" and "the Zohar" stay unglossed, as in the Hebrew:
+a translation adds nothing. To fit four pages the English lost no step: two sentences tightened ("Why is the King
+Moshiach called David?", "because of it the earth"), and the Hebrew and English both dropped the sentence on
+Moshiach's main task, left hanging once "לעולם" was cut, and said the earth's rising once instead of twice.
+
+# The collection of eight (replaced the same day by the three ideas above)
+
+## Student read — the Hebrew booklet as a collection (vayigash.md), 2026-12-14
 
 Ronnie did not want the short pamphlet; the 4 pages became a collection of the best quotes on the parshah, from the
 Alter Rebbe to the Rebbe, each explained from the sources for a reader who does not know Chassidus, the original
