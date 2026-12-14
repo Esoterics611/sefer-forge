@@ -1,0 +1,152 @@
+/* A קיצור (scripts/build-kitzur.py): A5, printed black and white on A4 sheets folded and stapled. The work's
+   own words framed in Frank Ruhl Libre with their paragraph below; the editor's few words in David Libre;
+   a page per heading, each pointing to the full edition. English: the same page left to right in EB
+   Garamond, the letters of the Names in Frank Ruhl Libre. Checked by scripts/proof-pdf.py --profile kitzur. */
+
+@font-face { font-family: "Frank Ruhl Libre"; src: url("fonts/FrankRuhlLibre-Regular.ttf") format("truetype"); }
+@font-face { font-family: "Frank Ruhl Libre"; font-weight: bold; src: url("fonts/FrankRuhlLibre-Bold.ttf") format("truetype"); }
+@font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-Regular.ttf") format("truetype"); }
+@font-face { font-family: "EB Garamond"; font-style: italic; src: url("fonts/EBGaramond-Italic.ttf") format("truetype"); }
+@font-face { font-family: "EB Garamond"; font-weight: bold; src: url("fonts/EBGaramond-SemiBold.ttf") format("truetype"); }
+
+:root { --ink: #000; --soft: #4a4a4a; --rule: #7a7a7a; --pale: #eeeeee; --mid: #d4d4d4; }
+@page {
+  size: A5;
+  margin: 12mm 13mm 15mm 13mm;
+  @bottom-center { content: counter(page); font-family: "Frank Ruhl Libre"; font-size: 9.5pt; color: var(--soft); }
+}
+@page outside { margin: 11mm 12mm 11mm 12mm; @bottom-center { content: none; } }
+
+html { direction: rtl; }
+html[lang="en"] { direction: ltr; }
+body { margin: 0; font-family: "David Libre", "Frank Ruhl Libre", serif; font-size: 11pt; line-height: 1.5;
+       color: var(--ink); background: #fff; text-align: justify; }
+html[lang="en"] body { font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-size: 10.5pt; line-height: 1.32;
+                       hyphens: auto; }
+
+/* a page per heading */
+h2 { break-before: page; font-family: "Frank Ruhl Libre", serif; font-size: 17pt; line-height: 1.2;
+     margin: 0 0 1.2mm; padding-bottom: 1.6mm; border-bottom: 0.9pt solid var(--ink); text-align: start; }
+html[lang="en"] h2 { font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-size: 18pt; }
+h2.cont { break-before: avoid; margin-top: 5mm; }
+h3 { font-family: "Frank Ruhl Libre", serif; font-size: 12pt; margin: 3mm 0 1mm; break-after: avoid; }
+html[lang="en"] h3 { font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-size: 12.5pt; }
+p { margin: 0 0 2mm; orphans: 2; widows: 2; }
+ul, ol { margin: 0 0 2mm; padding-inline-start: 5mm; }
+li { margin: 0 0 0.8mm; }
+
+/* where it is in the full edition */
+.ed { font-size: 9pt; color: var(--soft); margin: 0 0 3mm; text-align: start; }
+.ed .edk { display: inline-block; border: 0.6pt solid var(--soft); border-radius: 1.2mm; padding: 0 1.4mm;
+           font-weight: bold; margin-inline-end: 1mm; line-height: 1.35; }
+
+/* the work's own words */
+.src { font-family: "Frank Ruhl Libre", serif; font-size: 11pt; line-height: 1.55; background: var(--pale);
+       border-inline-start: 2.2pt solid var(--ink); padding: 2mm 3.5mm 1.8mm; margin: 1.5mm 0 3mm;
+       break-inside: avoid; text-align: justify; }
+html[lang="en"] .src { font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-size: 10.8pt; line-height: 1.32;
+                      padding: 1.6mm 3mm 1.4mm; margin: 1.2mm 0 2.4mm; }
+html[lang="en"] .src .he, html[lang="en"] .src { font-feature-settings: "liga" 1; }
+.src p { margin: 0; }
+.src strong { font-weight: bold; }
+.cite { font-family: "David Libre", serif; font-size: 8.5pt; color: var(--soft); white-space: nowrap; }
+html[lang="en"] .cite { font-family: "EB Garamond", serif; }
+.eq { direction: ltr; unicode-bidi: isolate; white-space: nowrap; font-family: "Frank Ruhl Libre", serif; }
+html[lang="en"] .eq { font-family: "EB Garamond", "Frank Ruhl Libre", serif; }
+.he { font-family: "Frank Ruhl Libre", serif; direction: rtl; unicode-bidi: isolate; }
+
+/* figures */
+.fig { margin: 1.5mm auto 3mm; break-inside: avoid; text-align: center; }
+.fig svg { display: block; width: 100%; height: auto; margin: 0 auto; }
+.fig figcaption { font-size: 9pt; line-height: 1.35; color: var(--soft); margin-top: 1mm; text-align: center; }
+
+/* boxes */
+.calc { border: 0.7pt dashed var(--rule); padding: 2mm 3.5mm 1mm; margin: 1.5mm 0 3mm; font-size: 10.5pt;
+        line-height: 1.5; break-inside: avoid; text-align: center; }
+.calc p { margin: 0 0 0.4mm; font-size: 9.5pt; color: var(--soft); }
+.calc p:has(.eq) { font-size: 11.5pt; color: var(--ink); margin-top: 1.2mm; }
+.calc .eq { font-weight: bold; }
+.row { display: flex; gap: 4mm; align-items: center; }
+.row > div { flex: 1; min-width: 0; }
+.row > div.narrow { flex: 0 0 52%; }
+.small { font-size: 9.5pt; line-height: 1.4; color: var(--soft); }
+.center { text-align: center; }
+
+/* the first letters of a poem */
+.acrostic { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6mm 0.4mm; margin: 1mm 0 2mm;
+            direction: rtl; }
+.acrostic .ac { display: flex; flex-direction: column; align-items: center; width: 7.9mm; }
+.acrostic .ac b { font-family: "Frank Ruhl Libre", serif; font-size: 22pt; line-height: 1.1; border-bottom: 0.6pt solid var(--rule); }
+.acrostic .ac i { font-style: normal; font-family: "Frank Ruhl Libre", serif; font-size: 6.4pt; color: var(--soft);
+                  line-height: 1.6; white-space: nowrap; }
+.acrostic .ac.gap { width: 3mm; }
+
+/* the readings of one verse */
+.readings { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.2mm; margin: 1.5mm 0 3mm; direction: rtl; }
+.readings .rd { border: 0.6pt solid var(--mid); border-radius: 1mm; padding: 1.2mm 1mm; text-align: center;
+                display: flex; flex-direction: column; justify-content: center; }
+.readings .rd b { font-family: "Frank Ruhl Libre", serif; font-size: 10.5pt; line-height: 1.25; }
+.readings .rd i { font-family: "EB Garamond", serif; font-size: 7.6pt; line-height: 1.2; color: var(--soft); direction: ltr; margin-top: 0.4mm; }
+.readings .rd.verse { grid-column: 1 / -1; background: var(--pale); border: 1pt solid var(--ink); }
+.readings .rd.verse b { font-size: 15pt; }
+.readings .rd.verse i { font-size: 9pt; }
+
+/* the cover */
+.cover, .back { page: outside; break-after: page; height: 187mm; display: flex; flex-direction: column;
+                align-items: center; text-align: center; }
+.cover { justify-content: space-between; }
+.cover .ctop { align-self: stretch; text-align: right; }
+html[lang="en"] .cover .ctop { text-align: right; }
+.cover .bsd { font-family: "Frank Ruhl Libre", serif; font-size: 10pt; font-weight: bold; direction: rtl; }
+.cover h1 { font-family: "Frank Ruhl Libre", serif; font-size: 36pt; line-height: 1.05; margin: 0 0 1.5mm; }
+html[lang="en"] .cover h1 { font-family: "EB Garamond", serif; font-size: 31pt; letter-spacing: 0.01em; }
+.cover .sub { font-family: "Frank Ruhl Libre", serif; font-size: 15pt; margin: 0; }
+html[lang="en"] .cover .sub { font-family: "EB Garamond", serif; font-size: 15pt; }
+.cover .byline { font-size: 11.5pt; color: var(--soft); margin: 1mm 0 0; }
+.cover .cfig { margin: 0; width: 98mm; }
+.cover .cfig svg { width: 100%; height: auto; display: block; }
+.cover figcaption { font-size: 8.5pt; color: var(--soft); margin-top: 0.5mm; line-height: 1.35; }
+.cover .cq p { margin: 0; font-family: "Frank Ruhl Libre", serif; font-size: 11.5pt; line-height: 1.45; font-weight: bold; }
+html[lang="en"] .cover .cq p { font-family: "EB Garamond", serif; font-size: 12pt; }
+.cover .cq p.qs, .back p.qs { font-family: "David Libre", serif; font-size: 8.5pt; font-weight: normal; color: var(--soft); margin-top: 0.6mm; }
+html[lang="en"] .cover .cq p.qs, html[lang="en"] .back p.qs { font-family: "EB Garamond", serif; }
+.cover .cline { font-size: 9.5pt; line-height: 1.4; color: var(--soft); margin: 0; }
+.cover .kedusha { font-size: 9.5pt; color: var(--soft); letter-spacing: 0.04em; margin: 0;
+                  border-top: 0.6pt solid var(--rule); padding-top: 1.5mm; align-self: stretch; }
+
+/* the back */
+.back { break-before: page; break-after: auto; justify-content: space-between; }
+.back .lead p { font-family: "Frank Ruhl Libre", serif; font-size: 13pt; line-height: 1.5; margin: 0; }
+html[lang="en"] .back .lead p { font-family: "EB Garamond", serif; font-size: 11pt; }
+.back .lead p.qs { font-size: 8.5pt; }
+.back .gains { border-top: 0.6pt solid var(--rule); border-bottom: 0.6pt solid var(--rule); padding: 2mm 0 1.5mm; align-self: stretch; }
+.back .gains .gt { font-family: "Frank Ruhl Libre", serif; font-weight: bold; font-size: 10.5pt; margin: 0 0 1mm; color: var(--soft); }
+html[lang="en"] .back .gains .gt { font-family: "EB Garamond", serif; }
+.back .gains ul { list-style: none; padding: 0; margin: 0; }
+.back .gains li { font-family: "Frank Ruhl Libre", serif; font-size: 13pt; line-height: 1.45; margin: 0; }
+html[lang="en"] .back .gains li { font-family: "EB Garamond", serif; font-size: 13pt; }
+.back .bhead p { font-family: "Frank Ruhl Libre", serif; font-weight: bold; font-size: 20pt; line-height: 1.2; margin: 0; }
+html[lang="en"] .back .bhead p { font-family: "EB Garamond", serif; font-size: 19pt; }
+.back .bhead p.qs { font-size: 8.5pt; }
+.back .bq p { font-family: "Frank Ruhl Libre", serif; font-size: 13.5pt; font-weight: bold; line-height: 1.45; margin: 0; }
+html[lang="en"] .back .bq p { font-family: "EB Garamond", serif; font-size: 12pt; }
+.back .foot { align-self: stretch; display: flex; align-items: center; gap: 4mm; border-top: 0.6pt solid var(--rule);
+              padding-top: 2.5mm; text-align: start; }
+.back .qr { width: 21mm; flex: none; }
+.back .qr svg { width: 100%; height: auto; display: block; }
+.back .brand p { margin: 0; }
+.back .qrcap { font-size: 8.5pt; color: var(--soft); line-height: 1.35; }
+.back .bn { font-family: "Frank Ruhl Libre", serif; font-weight: bold; font-size: 12pt; margin-top: 1mm !important; }
+.back .tg { font-size: 9pt; color: var(--soft); }
+.rcap { font-size: 9pt; line-height: 1.35; color: var(--soft); text-align: center; margin: -1.5mm 0 3mm; }
+.back div p.qs, .cover div p.qs { font-family: "David Libre", serif; font-size: 8.5pt; font-weight: normal;
+  color: var(--soft); margin-top: 0.6mm; line-height: 1.3; }
+html[lang="en"] .back div p.qs, html[lang="en"] .cover div p.qs { font-family: "EB Garamond", serif; }
+html[lang="en"] .cover .cfig { width: 86mm; }
+html[lang="en"] .cover figcaption { font-size: 8pt; }
+html[lang="en"] .cover .cq p { font-size: 11pt; line-height: 1.3; }
+.cover, .back { overflow: hidden; }
+/* the "where from" line under a quotation on the outside pages stays small, whatever the quotation's size */
+html[lang] .back div p.qs, html[lang] .cover div p.qs { font-family: "David Libre", serif; font-size: 8.5pt;
+  font-weight: normal; color: var(--soft); margin-top: 0.6mm; line-height: 1.3; }
+html[lang="en"] .back div p.qs, html[lang="en"] .cover div p.qs { font-family: "EB Garamond", serif; }
