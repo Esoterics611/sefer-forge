@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אהבה מסותרת
+forms:
+- אהבה מסותרת
+- אהבה המסותרת
+- אה"ר המסותרת
+- אהבה מוסתרת
+category: הנשמה ולבושיה
+senses:
+- meaning: אהבה רבה שבכל נפש מישראל, ששרשה גבוה מן האהבה הנולדת מהתבוננות; היא מבחינת יוסף, ונמצאת בהעלם, "סוד", עד שיוצאת
+    לגלוי.
+  rests_on:
+  - work: torah-or
+    ref: Vayigash.2.4
+    quote: והנה בחי' ומדרגת יוסף הצדיק עליון הוא בחי' אה"ר המסותרת שיש בכל נפש מישראל ששרשה גבוה מאד
+- meaning: 'גביע הכסף שהטמין יוסף באמתחת בנימין: כסף מלשון "נכסוף", אהבה; והוא טמון, אהבה שאינה מורגשת.'
+  rests_on:
+  - work: rebbe-vayigash-5729
+    ref: '112.1'
+    quote: שזהו שיוסף הטמין את גביע הכסף, היינו שהאהבה אינה בהתגלות, שאינו מרגיש את האהבה, אלא היא אהבה מסותרת
+related:
+- yesod
+- smichat-geula-litefila
+status: draft
+learned_from:
+- discourses/010-vayigash

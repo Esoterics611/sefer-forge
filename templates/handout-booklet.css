@@ -1,0 +1,74 @@
+/* A handout printed as a booklet (scripts/build-handout.py, front matter `size: A5`, `fold: true`): A5 pages, so
+   that an A4 sheet printed in booklet mode and folded once holds it (four pages: the front, the inside spread,
+   the back cover). Laid over templates/handout.css. The look of skill `booklet-typography`: black and white,
+   structure from weight, size, rules and white space; every size is the size it prints at. The body size is
+   set by the build (12.5pt down to 10.5pt) so that the text comes to exactly `pages:`; the rest is in em.
+   First made for discourses/010-vayigash/handouts/vayigash.md (2026-12-14). */
+
+@font-face { font-family: "David Libre"; src: local("David Libre"); }
+@font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-SemiBold.ttf"); font-weight: 700; }
+
+@page {
+  size: A5;
+  margin: 14mm 14mm 15mm 14mm;
+  @top-right { content: none; }
+  @top-left { content: "Sefer Forge"; font-family: "EB Garamond", serif; font-size: 8pt; letter-spacing: 0.12em; color: #333; }
+  @bottom-center { content: counter(page, hebrew); font-family: "Frank Ruhl Libre", serif; font-size: 10pt; color: #000; }
+}
+@page :first { @top-left { content: none; } @bottom-center { content: none; } }
+@page bare { @top-left { content: none; } @bottom-center { content: none; } }
+
+:root { --ink: #000; --soft: #333; --rule: #000; }
+body { font-family: "David Libre", serif; line-height: 1.55; color: #000; }
+p { margin: 0 0 1.8mm; hyphens: none; }
+
+/* The front page: the title, the verse, the base in three steps, and the request to keep the sheet. */
+.bsd { font-size: 0.8em; margin: 0 0 1mm; }
+h1 { font-family: "Frank Ruhl Libre", serif; font-size: 2.35em; margin: 1mm 0 1mm; line-height: 1.15; }
+.subtitle { color: #000; font-size: 0.86em; line-height: 1.45; margin: 0 0 3mm; padding-bottom: 2.5mm;
+  border-bottom: 1.6pt solid #000; }
+.verse { display: block; text-align: center; font-family: "Frank Ruhl Libre", serif; font-weight: 700;
+  font-size: 1.3em; line-height: 1.45; margin: 1mm 0 0; }
+.vref { display: block; text-align: center; font-size: 0.78em; margin: 0 0 3.5mm; }
+h3.part { text-align: center; font-family: "Frank Ruhl Libre", serif; font-size: 1.08em; margin: 4mm 0 3.5mm;
+  border-top: none; padding-top: 0; }
+h3.part::after { content: ""; display: block; width: 20mm; margin: 1.2mm auto 0; border-bottom: 1.2pt solid #000; }
+.steps ul { list-style: none; padding: 0; margin: 0; counter-reset: step; }
+.steps li { counter-increment: step; position: relative; padding-right: 8.5mm; margin: 0 0 3.4mm;
+  text-align: justify; line-height: 1.5; }
+.steps li::before { content: counter(step, hebrew); position: absolute; right: 0; top: -0.8mm; width: 7mm;
+  text-align: right; font-family: "Frank Ruhl Libre", serif; font-weight: 700; font-size: 1.55em; line-height: 1.2; }
+.st { display: block; font-family: "Frank Ruhl Libre", serif; font-weight: 700; font-size: 1.02em; line-height: 1.35;
+  margin-bottom: 0.4mm; }
+.kedusha { display: block; text-align: center; font-size: 0.78em; margin-top: 5mm; padding-top: 1.5mm;
+  border-top: 0.5pt solid #000; }
+
+/* The inside: each explanation a heading over a rule, whose it is, the explanation, the passage. */
+.newpage { break-before: page; }
+h2 { font-family: "Frank Ruhl Libre", serif; font-size: 1.3em; text-align: center; margin: 0 0 2.5mm;
+  padding-bottom: 1.6mm; border-bottom: 1.6pt solid #000; }
+h3 { font-family: "Frank Ruhl Libre", serif; font-size: 1.08em; line-height: 1.3; margin: 3mm 0 0.6mm;
+  padding-top: 1.6mm; border-top: 1pt solid #000; }
+h2 + h3 { border-top: none; padding-top: 0; margin-top: 1mm; }
+.who { display: block; font-size: 0.8em; font-weight: 700; margin: 0 0 1mm; }
+blockquote { font-family: "Frank Ruhl Libre", serif; font-weight: 700; font-size: 0.9em; line-height: 1.5;
+  margin: 1mm 0 1.5mm; padding: 0 3mm 0 0; border-inline-start: 1.6pt solid #000; break-inside: avoid; }
+blockquote .src { font-family: "David Libre", serif; font-weight: 400; font-size: 0.82em; color: #000; margin-top: 0.4mm; }
+.inside .verse { font-size: 1.18em; margin-top: 2.5mm; }
+
+/* The back cover: the sources' own lines, each with where it is from; the brand and the QR under a rule. */
+.back { page: bare; break-before: page; text-align: center; }
+.back p { text-align: center; text-align-last: center; }
+.headline { display: block; font-family: "Frank Ruhl Libre", serif; font-weight: 700; font-size: 1.5em;
+  line-height: 1.35; margin: 9mm 2mm 1.5mm; }
+.hw { display: block; font-size: 0.78em; margin: 0 0 4mm; padding-bottom: 4.5mm; border-bottom: 1.6pt solid #000; }
+.bl { display: block; font-family: "Frank Ruhl Libre", serif; font-weight: 700; font-size: 1.08em; line-height: 1.45;
+  margin: 5mm 3mm 0.6mm; }
+.bw { display: block; font-size: 0.76em; margin: 0 0 1mm; }
+.foot { margin-top: 10mm; padding-top: 4mm; border-top: 0.8pt solid #000; }
+.wordmark { display: block; direction: ltr; text-align: center; font-family: "EB Garamond", serif; font-weight: 700;
+  font-size: 14pt; letter-spacing: 0.18em; }
+.tagline { display: block; font-size: 0.78em; margin: 0.5mm 0 2mm; }
+img.qr { width: 24mm; height: 24mm; }
+.back p:has(img) { text-align: center; margin: 1mm 0 0; }
+.qrcap { display: block; font-size: 0.74em; }

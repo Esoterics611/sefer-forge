@@ -1,0 +1,45 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: דומם וצומח
+forms:
+- דומם
+- צומח
+- בחי' הדומם
+- בחי' צומח
+category: פרצופים ועולמות
+senses:
+- meaning: 'דומם הוא מה שאין בו תוספת וגידול; צומח גדל ומתנשא. בספירות: ז"א, המדות, נקרא צומח, כי יש בו צמיחה וגידול, קטנות
+    וגדלות; המלכות, האותיות, נקראת דומם.'
+  rests_on:
+  - work: torah-or
+    ref: Vayigash.1.5
+    quote: שאין בו תוספת וגידול כלל
+  - work: torah-or
+    ref: Vayigash.1.9
+    quote: והיינו בחי' ז"א דאצי' שנק' צומח לגבי המל' שנק' דומם
+  - work: torah-or
+    ref: Vayigash.1.9
+    quote: שהמדות יש בהם צמיחה וגידול אבל האותיות הן בחי' דומם
+- meaning: בסדר ההשתלשלות הדומם למטה מן הצומח; בשרשו הוא למעלה ממנו, ולכן דווקא הארץ מוציאה את הצומח.
+  rests_on:
+  - work: torah-or
+    ref: Vayigash.1.2
+    quote: שאע"פ שהדומם למטה במדרגה מן הצומח עכ"ז יש בו מעלה יתירה מצד שרשו שלמעלה מבחי' צומח וחי
+  - work: rebbe-vedovid-avdi-5732
+    ref: '207.3'
+    quote: כי זה שדומם הוא למטה מצומח הוא ע"פ סדר ההשתלשלות, אבל בשרשם, שורש הדומם הוא למעלה משורש הצומח
+- meaning: 'מעלת הדומם היא הביטול: הארץ מדרס לכל; ובתפלה, ההשתחוויות ואותיות התפלה הן דומם.'
+  rests_on:
+  - work: torah-or
+    ref: Vayigash.1.8
+    quote: והוא בחי' הבטול שיש בה שהיא מדרס תחת כפות רגלי הכל
+  - work: torah-or
+    ref: Vayigash.1.8
+    quote: בחי' דומם ואותיות התפלה הם בחינת דומם
+related:
+- sof-maaseh-bemachshava
+- zeir-anpin-middot
+- nukva
+- hodaa-hosafa
+status: draft
+learned_from:
+- discourses/010-vayigash

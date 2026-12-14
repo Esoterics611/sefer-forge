@@ -1,0 +1,29 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אשת חיל עטרת בעלה
+forms:
+- אשת חיל עטרת בעלה
+- א"ח עט"ב
+- עטרת בעלה
+- עט"ב
+category: פרצופים ועולמות
+senses:
+- meaning: לעתיד המלכות תתעלה למעלה מז"א ותהיה לו עטרה, מצד שרשה, שעלה ראשון במחשבה; אז יתגלה שורש המלכות, שלמעלה משורש ז"א.
+  rests_on:
+  - work: torah-or
+    ref: Vayigash.1.7
+    quote: וכמ"ש אשת חיל עט"ב שתהי' עטרת לע"ל לז"א דאצילות. והיינו מצד שרשה שעלתה במחשבה הקדומה תחלה
+  - work: rebbe-vedovid-avdi-5732
+    ref: '208.1'
+    quote: ולכן לע"ל תהי' המלכות למעלה מז"א, אשת חיל עטרת בעלה, כי אז יהי' בגילוי שורש המלכות
+- meaning: 'מכאן "קול כלה": עכשיו המלכות מקבלת והכלה שותקת; לעתיד, כשתתעלה, תהיה גם משפיעה.'
+  rests_on:
+  - work: torah-or
+    ref: Vayigash.3.7
+    quote: אבל לעתיד כשתתעלה מעלה מעלה אז תהיה ג"כ משפעת ונק' קול כלה
+related:
+- sof-maaseh-bemachshava
+- nukva
+- dirat-arai-keva
+status: draft
+learned_from:
+- discourses/010-vayigash

@@ -21,3 +21,22 @@ two equal (Tzemach Tzedek; the Rebbe 5725: דעת עליון and דעת תחתו
 already carrying the future in hiding (Torat Chaim; the Rebbe 5725, 5732, 5736); כי כמוך כפרעה,
 Pharaoh = כתר (Maharash 5627; the Rebbe 5732); who is to be the servant (Rashab 5670); the cup
 (Maharash 5629, Rashab, the Rebbe 5736).
+
+**Step 2, given 2026-12-14 (Ronnie): the spine is the Rebbe's "ועבדי דוד / ודוד עבדי"**, from 5752 back,
+traced to Torah Or; the rest as its context. Then three deliverables:
+
+- **The full source** (Hebrew, to be published digitally): `handouts/vayigash-full-source.md` (written from working
+  templates that set every quotation by script; from now on edit this file itself, and rebuild: the build checks
+  every quotation and figure label against the files named) → `output/handouts/vayigash-full-source.pdf`
+  (23 A4 pages): ראשי הדברים with five figures of the structures, Torah Or VaYigash in passages with a bridge between
+  them, under each passage the Rebbe's maamarim and those they cite, and מילון המונחים (20 terms from the lexicon,
+  each with its proof). Lean pass done: no summary that repeats its quotation, nothing from memory (the audit's
+  removals are in the session log).
+- **The booklet, Hebrew**: `handouts/vayigash.md` → `output/handouts/vayigash.pdf`, one A4 sheet folded, 12pt.
+- **The booklet, English**: `handouts/vayigash-en.md` → `output/handouts/vayigash-en.pdf`, the Hebrew passage by
+  passage, 11pt; the Hebrew of every quotation checked by the build.
+- Student reads: `handouts/notes/vayigash-student-read.md`. Both booklets' QR goes to
+  esoterics611.github.io/vayigash, which is not live until the site is deployed (at Ronnie's word).
+
+**Lexicon**: 17 new terms from these maamarim, each meaning as the maamar explains it, with the words that prove
+it (the rule and its hook: `knowledge/README.md`, rule 3).

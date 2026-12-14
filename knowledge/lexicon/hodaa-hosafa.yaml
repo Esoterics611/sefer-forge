@@ -1,0 +1,36 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: הודאה והוספה (יהודה ויוסף)
+forms:
+- ל' הודאה
+- לשון תוספת
+- מלשון הודאה
+- מלשון הוספה
+category: תורה, מצוות ותפילה
+senses:
+- meaning: יוסף לשון תוספת ורבוי, שמתוסף והולך בהגדלה; יהודה לשון הודאה וביטול.
+  rests_on:
+  - work: torah-or
+    ref: Vayigash.1.9
+    quote: כי יוסף לשון תוספת ורבוי שמתוסף והולך בהגדלה והגבהה למעלה
+  - work: torah-or
+    ref: Vayigash.1.9
+    quote: ולכן יהודה ל' הודאה ובטול שהדומם יש בו בחי' הבטול ביותר
+- meaning: 'בכחות הנפש: הוספה היא כח השכל; הודאה היא כח המעשה, שבו האדם מודה ועושה גם מה שאינו מובן בשכלו.'
+  rests_on:
+  - work: rebbe-veavdi-david-5746
+    ref: '209.3'
+    quote: ובכחות הנפש הוא החילוק בין כח העשי' שבאדם לכח השכל שבו
+  - work: rebbe-veavdi-david-5746
+    ref: '209.3'
+    quote: שהרי ענין ההודאה בפשטות הוא שמודה לדבר מסויים אף שאינו מובן בשכלו
+- meaning: 'ההודאה של יהודה היא התפלה: שמונה עשרה, ההשתחוויות, ביטול.'
+  rests_on:
+  - work: rebbe-vayigash-5729
+    ref: '110.3'
+    quote: ויהודה הוא בחי' תפלה דשמו"ע, כי יהודה הוא מלשון הפעם אודה את ה', והודאה הוא בחי' ביטול
+related:
+- domem-tzomeach
+- talmud-maaseh
+status: draft
+learned_from:
+- discourses/010-vayigash

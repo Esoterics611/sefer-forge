@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: ערבות
+forms:
+- ערבות
+- ערבים זה לזה
+category: תורה, מצוות ותפילה
+senses:
+- meaning: ערבותו של יהודה לבנימין באה מצד שכל ישראל עצם אחד, למעלה מזה שמעורבים זה בזה; ולכן היא אצל יהודה, המלכות, ששרשה
+    בכתר, שלמעלה מהתחלקות.
+  rests_on:
+  - work: rebbe-vedovid-avdi-5732
+    ref: '213.2'
+    quote: היא באה מצד זה שכל ישראל הם עצם אחד ממש (שלמעלה מזה שמעורבים זה בזה)
+  - work: rebbe-vedovid-avdi-5732
+    ref: '213.2'
+    quote: ולכן היתה ערבות זו אצל יהודה דוקא, כי יהודה הוא בחינת מלכות, דשורש המלכות הוא בכתר
+- meaning: 'יהודה ובנימין קרובים זה לזה משאר האחים: יהודה מרכבה למלכות, ובנימין צדיק תחתון; ולכן יהודה ערב לבנימין.'
+  rests_on:
+  - work: torat-shmuel-vayigash-5627
+    ref: '69.3'
+    quote: כי יהודה הוא מרכבה לבחי' מלכות, ובנימין הוא בחי' רוחא דשביק בגוה ז"א, ונק' צדיק תחתון
+related:
+- tzaddik-elyon-tachton
+status: draft
+learned_from:
+- discourses/010-vayigash

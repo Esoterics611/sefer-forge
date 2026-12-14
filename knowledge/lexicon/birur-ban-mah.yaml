@@ -1,0 +1,28 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: בירור דב"ן ובירור דמ"ה
+forms:
+- בירור דב"ן
+- בירור דמ"ה
+- בירור שני
+category: שבירה, קליפות ובירור
+senses:
+- meaning: בירור דב"ן הוא מלמטה למעלה, העלאת מ"ן, ביטול היש, בדרך מלחמה, כבירור שבתפלה; בירור דמ"ה, "בירור שני", הוא מלמעלה
+    למטה, המשכת מ"ד, ובו הניצוצות נכללים באלקות, בדרך שלום, כבירור שבתורה. השבטים בררו בירור דב"ן, יוסף בירור דמ"ה.
+  rests_on:
+  - work: rebbe-vayigash-5736
+    ref: '215.3'
+    quote: כי הבירור שע"י השבטים הוא בירור בדרך מלמטה למעלה (בירור דב"ן), דבירור זה הוא רק ביטול היש
+  - work: rebbe-vayigash-5736
+    ref: '216.1'
+    quote: שהבירור דתפלה שהוא מלמטלמ"ע הוא בדרך מלחמה, והבירור דתורה שהוא מלמעלמ"ט הוא בדרך מנוחה ושלום
+  - work: torah-or
+    ref: Vayeshev.2.28
+    quote: שעי"ז מדרגתו הוא להוריד מ"ד לברר בירור שני את המ"ן שכבר העלו במל'
+related:
+- birur
+- mayin-nukvin
+- mayin-duchrin
+- dira-betachtonim
+status: draft
+learned_from:
+- discourses/010-vayigash

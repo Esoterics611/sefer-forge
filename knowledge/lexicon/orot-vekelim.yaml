@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אורות וכלים (ז"א ומלכות)
+forms:
+- אורות וכלים
+category: אורות וכלים
+senses:
+- meaning: האורות נמשכים להתלבש בכלים מפני ששורש הכלים למעלה משורש האורות; ועל ידי הכלים נמשכים האורות גם בבי"ע, עד העולם
+    הזה. כך ז"א רוצה להשפיע למלכות.
+  rests_on:
+  - work: rebbe-vedovid-avdi-5732
+    ref: '211.3'
+    quote: דזה שהאורות נמשכים להתלבש בכלים הוא מפני ששורש הכלים הוא למעלה משורש האורות
+  - work: rebbe-vedovid-avdi-5732
+    ref: '211.3'
+    quote: דע"י שהאורות מתלבשים בכלים, הם נמשכים גם בעולמות בי"ע, ועד בעולם הזה הגשמי
+  - work: rebbe-vedovid-avdi-5732
+    ref: '211.3'
+    quote: דזה שז"א רוצה להשפיע למלכות
+related:
+- kelim
+- paroh-keter
+status: draft
+learned_from:
+- discourses/010-vayigash

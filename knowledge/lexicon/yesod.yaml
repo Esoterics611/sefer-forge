@@ -1,0 +1,32 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: יסוד (יוסף)
+forms:
+- יסוד
+- בחי' יסוד
+category: פרצופים ועולמות
+senses:
+- meaning: 'היסוד הוא בחינת יוסף הצדיק: הוא עולה עד הדעת, והדעת עד הכתר. והוא "י'' סוד": ממנו נזרעת בכל אחד מישראל אהבה רבה
+    מסותרת.'
+  rests_on:
+  - work: torah-or
+    ref: Vayigash.1.9
+    quote: ויוסף בפרט הוא בחי' יסוד שעולה עד הדעת ודעת עולה עד הכתר
+  - work: torah-or
+    ref: Vayigash.2.4
+    quote: שזהו בחי' יוסף שהוא בחי' יסוד דהיינו בחי' י' סוד
+- meaning: 'הגאולה היא בחינת יסוד: "אם יגאלך טוב", וטוב, בגימטריא י"ז, הוא יוסף, "בן שבע עשרה שנה".'
+  rests_on:
+  - work: rebbe-vayigash-5736
+    ref: '215.2'
+    quote: דגאולה היא בחינת יסוד כמ"ש אם יגאלך טוב יגאל וטוב הוא בחינת יסוד
+  - work: rebbe-vayigash-5736
+    ref: '215.2'
+    quote: כי יוסף בן שבע עשרה שנה בגימטריא טוב הוא יסוד
+related:
+- zeir-anpin-middot
+- tzaddik-elyon-tachton
+- ahava-mesuteret
+- smichat-geula-litefila
+status: draft
+learned_from:
+- discourses/010-vayigash

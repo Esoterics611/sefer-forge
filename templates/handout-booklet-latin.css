@@ -1,0 +1,45 @@
+/* An English or French handout folded as a booklet (front matter `lang: en|fr`, `size: A5`, `fold: true`): laid
+   last, over handout.css, handout-latin.css and handout-booklet.css (scripts/build-handout.py). The booklet's
+   look turned left to right: EB Garamond for the text, Frank Ruhl Libre for the Hebrew a passage rests on (`.he`,
+   printed under its translation), page numbers in figures. First made for
+   discourses/010-vayigash/handouts/vayigash-en.md (2026-12-14). */
+
+@page {
+  @top-left { content: none; }
+  @top-right { content: "Sefer Forge"; font-family: "EB Garamond", serif; font-size: 8pt; letter-spacing: 0.12em; color: #333; }
+  @bottom-center { content: counter(page); font-family: "EB Garamond", serif; font-size: 10pt; color: #000; }
+}
+@page :first { @top-right { content: none; } }
+@page bare { @top-right { content: none; } }
+
+body { font-family: "EB Garamond", "Frank Ruhl Libre", serif; line-height: 1.45; }
+p { hyphens: auto; }
+h1, h2, h3, h3.part, .verse, .st, blockquote, .headline, .bl, .steps li::before { font-family: "EB Garamond", "Frank Ruhl Libre", serif; }
+h1 { font-size: 1.8em; line-height: 1.1; margin-bottom: 1.5mm; }
+.verse { font-size: 1.12em; line-height: 1.35; }
+.vref { margin-bottom: 2.5mm; }
+h3.part { margin: 3mm 0 2.5mm; }
+.subtitle { font-style: italic; }
+
+/* The steps: the numeral at the left. */
+.steps li { padding-right: 0; padding-left: 7.5mm; hyphens: auto; line-height: 1.42; margin-bottom: 2.6mm; }
+.steps li::before { content: counter(step); right: auto; left: 0; text-align: left; font-size: 1.45em; top: -0.6mm; }
+
+/* A passage: its translation, the Hebrew it translates, where it is from. */
+blockquote { padding: 0 0 0 3mm; }
+blockquote p { text-align: left; hyphens: auto; }
+blockquote .src { font-family: "EB Garamond", serif; }
+.he { display: block; font-family: "Frank Ruhl Libre", serif; font-weight: 400; direction: rtl; text-align: right;
+  font-size: 0.9em; line-height: 1.45; }
+blockquote p:has(> .he:only-child) { margin: 0.4mm 0 0.6mm; }
+
+/* The back cover: under each line, its Hebrew. */
+.back .he { text-align: center; font-size: 0.86em; margin: 0.4mm 0 0.6mm; }
+.back .headline + .he { font-size: 0.95em; }
+.hw, .bw, .qrcap { font-family: "EB Garamond", serif; }
+.tagline { font-style: italic; }
+.headline { margin-top: 4mm; font-size: 1.32em; }
+.bl { font-size: 1.0em; }
+.hw { margin-bottom: 3mm; padding-bottom: 3.5mm; }
+.bl { margin-top: 3.5mm; }
+.foot { margin-top: 6mm; padding-top: 3mm; }

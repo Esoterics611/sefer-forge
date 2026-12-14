@@ -26,6 +26,14 @@ senses:
   - work: tanya
     ref: Part V; Kuntres Acharon.2.5
     quote: הבירורים דעשיה עולין ליצירה על ידי שם ב"ן, ומיצירה לבריאה ולאצילות
+- meaning: הגשת יהודה היא העלאת מ"ן של השבטים אל יוסף, לעורר המשכת מ"ד; ועיקר העלאת המ"ן של המלכות היא על ידי בנימין.
+  rests_on:
+  - work: rebbe-vayigash-5736
+    ref: '215.4'
+    quote: דהגשת יהודה ליוסף הוא העלאת מ"ן דהשבטים
+  - work: rebbe-vayigash-5736
+    ref: '218.3'
+    quote: ועיקר העלאת מ"ן דהמלכות הוא ע"י בנימין
 caution: בהגהה "מ"ן עצמן דנוקבא" הן סוג מסוים של נשמות (אלו שלא נכללו באדם הראשון), לא כל מ"ן. ראה neshamot-chadashot.
 related:
 - mayin-duchrin
@@ -36,6 +44,7 @@ status: draft
 learned_from:
 - discourses/004-levushei-haneshama
 - discourses/004-levushei-haneshama/biur
+- discourses/010-vayigash
 teacher:
 - said: העלאת מ"ן, המים נוקבים, היא ההתעוררות מלמטה, בתפילה כבמצוות, ביחיד ובעולם כולו
   where: discourses/004-levushei-haneshama/sessions/004/section.teaching.md

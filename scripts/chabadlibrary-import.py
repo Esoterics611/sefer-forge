@@ -18,9 +18,16 @@ mid-sentence: a quotation that runs over a column break takes both addresses ("4
 A work taken in chapter by chapter, one session each (`raw:` a glob, `address: chapter`), is addressed by
 chapter and printed page within it: "12.2" is the second page of פרק יב (its heading names the page, 'פרק
 יב, קיט ע"ב'), so a citation "שער היחוד פי"ב" is ref "12". Sessions are read in order, the Nth is פרק N.
+
+A maamar fetched whole into a discourse's sources/ (`address: page`; discourses/010-vayigash/sources/: one
+"## Source: <url>" section per printed page, the page under it as the site heads it, <!-- 207 --> or
+<!-- רל, א -->) is addressed by printed page and paragraph: "207.3"; a page headed by folio and side is
+"230a.2". The site's markup (the editor's footnote numbers, [cup], a Word page's field codes and tags) is
+taken out; the words stay as they are.
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 import sys
@@ -62,8 +69,61 @@ def build_chapters(work: str, entry: dict) -> tuple[dict, list]:
     return text, nodes
 
 
+PAGE = re.compile(r"(?m)^## Source: (\S+)\n<!--\s*(.*?)\s*-->")
+
+
+def page_key(label: str) -> str:
+    """'207' → '207'; 'רל, א' → '230a'; 'קל' → '130'."""
+    label = label.strip()
+    if re.fullmatch(r"\d+", label):
+        return label
+    m = re.fullmatch(r"([א-ת\"']+)(?:,\s*([אבגד]))?", label)
+    if not m:
+        raise SystemExit(f"a page heading this importer cannot read: {label!r}")
+    return f"{S.numeral(m.group(1).replace(chr(34), '').replace(chr(39), ''))}{SIDES[m.group(2)] if m.group(2) else ''}"
+
+
+def page_paragraphs(chunk: str) -> list[str]:
+    """A page's paragraphs as they read, without the site's markup."""
+    chunk = re.sub(r"<!--.*?-->", "", chunk, flags=re.S)                  # comments, Word's field codes
+    chunk = re.sub(r"<sup>.*?</sup>", "", chunk, flags=re.S)              # the editor's footnote numbers
+    chunk = re.sub(r"\[/?[a-z]+(?:_[a-z0-9*_]+)?\]", "", chunk)            # [cup] [ftnref_12_3] [tochen_begin]
+    chunk = re.sub(r"(?i)</(p|h\d|div|li)>|<br\s*/?>", "\n", chunk)
+    chunk = re.sub(r"<[^>]+>", " ", chunk)
+    chunk = re.sub(r"SEQ tum \d+", " ", chunk)
+    chunk = html.unescape(chunk).replace("\u00ad", "")
+    out = []
+    for line in chunk.split("\n"):
+        line = re.sub(r"\s+([,.:;])", r"\1", re.sub(r"\s+", " ", line)).strip()
+        if line and not re.fullmatch(r"[\d\s*_l]+", line):
+            out.append(line)
+    return out
+
+
+def build_pages(work: str, entry: dict) -> tuple[dict, list]:
+    raw = (S.ROOT / entry["raw"]).read_text(encoding="utf-8")
+    marks = list(PAGE.finditer(raw))
+    if not marks:
+        raise SystemExit(f"{work}: no page sections (## Source: ... <!-- page -->) in {entry['raw']}")
+    text, nodes = {}, []
+    for i, m in enumerate(marks):
+        key = page_key(m.group(2))
+        if key in text:
+            raise SystemExit(f"{work}: page {key} appears twice")
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(raw)
+        text[key] = page_paragraphs(raw[m.end():end])
+        nodes.append({"enTitle": key, "heTitle": m.group(2), "url": m.group(1)})
+    return text, nodes
+
+
 def build(work: str) -> dict:
     entry = S.catalog()[work]
+    if entry.get("address") == "page":
+        text, nodes = build_pages(work, entry)
+        return {"title": entry.get("en_title", work), "heTitle": entry["title"], "language": "he",
+                "versionTitle": entry.get("version", ""), "versionSource": entry.get("from", ""),
+                "generated_by": "scripts/chabadlibrary-import.py (do not edit; rerun the script)",
+                "generated_from": entry["raw"], "schema": {"nodes": nodes}, "text": text}
     if entry.get("address") == "chapter":
         text, nodes = build_chapters(work, entry)
         return {"title": entry.get("en_title", work), "heTitle": entry["title"], "language": "he",

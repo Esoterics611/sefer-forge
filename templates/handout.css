@@ -57,3 +57,56 @@ blockquote { margin: 1mm 0 3mm; padding: 0.6mm 3.5mm 0.6mm 0; border-inline-star
 blockquote p { margin: 0; }
 .note { display: block; color: var(--soft); font-size: 0.9em; margin: 0 0 2.5mm; }
 blockquote .src { display: block; text-align: end; font-size: 0.82em; color: var(--soft); margin-top: 0.6mm; }
+
+/* The full source of a discourse (e.g. discourses/010-vayigash/handouts/vayigash-full-source.md): an outline
+   (.root, .where under each teaching), the text in segments (.nusach, with .bridge between them), and under
+   each segment the maamarim on it (h4, the entries' .who line); then the glossary from the lexicon (.glossary). */
+.root, .where { font-size: 0.9em; margin: 0 0 1.2mm; }
+.root p, .where p { margin: 0 0 1mm; text-align: start; }
+.where { color: var(--soft); margin-bottom: 3mm; }
+.nusach blockquote { font-size: 1em; line-height: 1.68; border-inline-start: 2.2pt solid var(--ink);
+  padding: 1mm 4mm 1mm 0; margin: 1.5mm 0 3mm; }
+.nusach blockquote p { margin: 0 0 1.6mm; text-align: justify; }
+.bridge p { font-size: 0.9em; color: var(--soft); font-style: normal; margin: 2mm 0 1.5mm; }
+h3 + .bridge p, h3 + .nusach blockquote { margin-top: 1mm; }
+h4 { font-size: 0.95em; font-weight: 700; color: var(--soft); margin: 4mm 0 1.5mm; padding-bottom: 0.6mm;
+  border-bottom: 0.5pt solid var(--rule); break-after: avoid; }
+.who { font-weight: 400; font-size: 0.85em; color: var(--soft); margin-inline-start: 1.5mm; }
+p:has(> strong:first-child + .who) { break-after: avoid; margin-top: 2.5mm; margin-bottom: 0.8mm; }
+.glossary { break-before: page; }
+.glossary h3 { margin-top: 3.5mm; }
+.glossary p { margin: 0 0 1mm; }
+.proof { display: block; font-size: 0.86em; color: var(--soft); margin: 0 0 0.8mm; padding-inline-start: 4mm; text-align: start; }
+
+/* Figures of the structures (the full source's outline): boxes, rules and arrows drawn in CSS, so no glyph
+   from another font (the arrows are small SVG pictures); every label in the sources' own words, and what is in “…” checked by the build. */
+.fig { margin: 3mm 0 4mm; padding: 2.5mm 0 2.5mm; border-top: 0.6pt solid var(--rule); border-bottom: 0.6pt solid var(--rule);
+  break-inside: avoid; font-size: 0.88em; line-height: 1.4; }
+.fig .figt { text-align: center; font-weight: 700; margin: 0 0 2.5mm; color: var(--ink); }
+.fig .cap { text-align: center; color: var(--soft); font-size: 0.92em; margin: 2.5mm 8mm 0; }
+.fig .box { border: 0.8pt solid var(--ink); padding: 1.2mm 2.5mm; text-align: center; }
+.fig .box.hi { background: #f6f2e9; border-width: 1.2pt; }
+.fig .box b { display: block; }
+.fig .box small { display: block; color: var(--soft); font-size: 0.92em; }
+.fig table.two { width: 86%; min-width: 0; margin: 0 auto; }
+.fig table.two td { width: 50%; border: none; padding: 0 5mm; vertical-align: top; }
+.fig .colh { text-align: center; font-weight: 700; color: var(--soft); font-size: 0.92em; margin-bottom: 1.8mm;
+  padding-bottom: 0.8mm; border-bottom: 0.5pt solid var(--rule); }
+.fig .lbl { text-align: center; color: var(--soft); font-size: 0.92em; }
+.fig .arrow { height: 6.5mm; margin: 0.6mm 0; background-position: center; background-size: auto 100%;
+  background-repeat: no-repeat; }
+.fig .arrow.down { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 26'><line x1='5' y1='0' x2='5' y2='19' stroke='%238c7a5b' stroke-width='1.1' fill='none'/><polygon points='1.6,18.5 8.4,18.5 5,26' fill='%238c7a5b'/></svg>"); }
+.fig .arrow.up { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 26'><line x1='5' y1='7' x2='5' y2='26' stroke='%238c7a5b' stroke-width='1.1' fill='none'/><polygon points='1.6,7.5 8.4,7.5 5,0' fill='%238c7a5b'/></svg>"); }
+.fig table.lad { width: 90%; min-width: 0; margin: 0 auto; }
+.fig table.lad td { border: none; padding: 0.5mm 0; vertical-align: middle; }
+.fig table.lad td.lv { width: 55%; }
+.fig table.lad td.side { color: var(--soft); font-size: 0.92em; text-align: start; padding-inline-start: 5mm; }
+.fig .in { border-top: 0.5pt solid var(--rule); margin-top: 1mm; padding-top: 0.8mm; }
+.fig .arrow + .in { border-top: none; margin-top: 0; padding-top: 0; }
+.fig .in + .arrow { height: 4.5mm; }
+.fig table { margin: 0 auto; width: auto; min-width: 72%; font-size: 1em; }
+.fig th, .fig td { padding: 0.7mm 3mm; }
+.fig td.hi { background: #f6f2e9; vertical-align: middle; }
+.fig td small { color: var(--soft); }
+.fig .see { color: var(--soft); font-size: 0.86em; font-weight: 400; }
+blockquote p:has(> .src:only-child) { break-before: avoid; }   /* a quotation's source line stays with its last line */

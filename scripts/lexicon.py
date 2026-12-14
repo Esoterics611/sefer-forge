@@ -128,6 +128,12 @@ def check() -> int:
             srcs = sense.get("rests_on") or []
             if not srcs and not e.get("open"):
                 errors.append(f"{tag}: rests on nothing; give sources or say why under 'open:'")
+            elif srcs and not any(s.get("work") and s.get("quote") for s in srcs if isinstance(s, dict)):
+                # The meaning is what the text says where it explains the term: its proof is a quotation found at
+                # its address in sources/ (Ronnie, 2026-12-14: "explained based on the context in the maamar, not
+                # made up ... include the proof"). A `cite:` is listed but not checked, so it proves nothing alone.
+                errors.append(f"{tag}: no proof; rest the meaning on the words that explain it, quoted at their "
+                              f"address in sources/ (a 'cite:' alone is not checked)")
             for j, src in enumerate(srcs, 1):
                 stag = f"{tag} source {j}"
                 for k in set(src) - SOURCE_KEYS:

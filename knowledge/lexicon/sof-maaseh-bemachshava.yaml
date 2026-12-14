@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: סוף מעשה במחשבה תחלה
+forms:
+- סוף מעשה במחשבה תחלה
+- סוף מעשה במח' תחלה
+- סוף מעשה במחשבה תחילה
+category: פרצופים ועולמות
+senses:
+- meaning: 'מה שנעשה באחרונה עלה ראשון במחשבה. הארץ, סוף המעשה, היא תחלת המחשבה: בבריאה "שמים קדמו", במחשבה "ארץ קדמה". מכאן
+    שהמלכות, האחרונה בהשתלשלות, שרשה למעלה מכולן.'
+  rests_on:
+  - work: torah-or
+    ref: Vayigash.1.3
+    quote: כי הארץ לפי שהיא סוף מעשה ע"כ שרשה במח' היא בבחי' תחלת המחשבה
+  - work: torah-or
+    ref: Vayigash.1.2
+    quote: שבמחשבה ארץ קדמה לשמים וכשברא ברא השמים תחלה
+  - work: rebbe-vedovid-avdi-5732
+    ref: '207.3'
+    quote: דזה גופא שהארץ נבראת לבסוף מורה שבמחשבה היא קדמה לשמים, דסוף מעשה במחשבה תחילה
+related:
+- domem-tzomeach
+- eshet-chayil-ateret-baala
+status: draft
+learned_from:
+- discourses/010-vayigash
