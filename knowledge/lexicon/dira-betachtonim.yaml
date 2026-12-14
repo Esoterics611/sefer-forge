@@ -1,0 +1,20 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: דירה בתחתונים
+forms:
+- דירה בתחתונים
+category: תורה, מצוות ותפילה
+senses:
+- meaning: כוונת הבריאה, דירה לו יתברך בתחתונים, נשלמת דווקא בבירור שמלמטה למעלה, שבו התחתון עצמו נעשה כלי לאלקות; הבירור
+    שמלמעלה בא מצד גילוי האור, ואינו שייך כל כך לתחתון. לכן לעתיד יהודה למעלה מיוסף.
+  rests_on:
+  - work: rebbe-vayigash-5736
+    ref: '216.2'
+    quote: והכוונה דדירה בתחתונים נשלמת דוקא ע"י הבירור בדרך מלמטלמ"ע, שהתחתון נעשה כלי לאלקות
+  - work: rebbe-vayigash-5736
+    ref: '216.2'
+    quote: כיון שהבירור הוא מצד הגילוי אור (ולא מצד התחתון גופא), אין זה שייך כ"כ להתחתון עצמו
+related:
+- birur-ban-mah
+status: draft
+learned_from:
+- discourses/010-vayigash

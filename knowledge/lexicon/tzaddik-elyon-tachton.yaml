@@ -1,0 +1,27 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: צדיק עליון וצדיק תחתון
+forms:
+- צדיק עליון
+- צדיק תחתון
+- צ"ע
+- צ"ת
+category: פרצופים ועולמות
+senses:
+- meaning: יוסף הוא צדיק עליון, בחינת ההשפעה וההמשכה; בנימין הוא צדיק תחתון, בחינת ההעלאה והתקשרות המקבל במשפיע, ועל ידו עיקר
+    העלאת המ"ן של המלכות.
+  rests_on:
+  - work: ayin-beis-vayigash-5670
+    ref: '802.2'
+    quote: יוסף הוא בחי' צ"ע שהוא בחי' ההשפעה וההמשכה
+  - work: ayin-beis-vayigash-5670
+    ref: '802.2'
+    quote: ובנימין בחי' צ"ת שהוא בחי' העלאה והתקשרות המקבל בהמשפיע
+  - work: rebbe-vayigash-5736
+    ref: '218.3'
+    quote: דבנימין הוא צדיק תחתון שמעלה המקבל מלמטה למעלה ומקשרו בהמשפיע
+related:
+- yesod
+- mayin-nukvin
+status: draft
+learned_from:
+- discourses/010-vayigash

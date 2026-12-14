@@ -1,0 +1,31 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: פרעה — הכתר ("כי כמוך כפרעה")
+forms:
+- כי כמוך כפרעה
+- כמוך כפרעה
+category: פרצופים ועולמות
+senses:
+- meaning: 'פרעה הוא בחינת הכתר שלמעלה מן ההשתלשלות: ארבע הידות הן חו"ב וזו"ן, והחמישית, לפרעה, הכתר. יוסף מצד עצמו מתחיל
+    מחכמה; כשהוא משפיע למלכות, נעשה "כפרעה": נמשך בו הכתר, ובכתר עצמו פנימיותו.'
+  rests_on:
+  - work: rebbe-vedovid-avdi-5732
+    ref: '209.1'
+    quote: דפרעה הוא בחינת הכתר שלמעלה מהשתלשלות
+  - work: rebbe-vedovid-avdi-5732
+    ref: '209.1'
+    quote: דארבע הידות הם חו"ב וזו"ן, והחמישית הוא הכתר שלמעלה מהשתלשלות
+  - work: rebbe-vayigash-5736
+    ref: '218.4'
+    quote: דיוסף כמו שהוא מצד עצמו מתחיל מחכמה
+  - work: torat-shmuel-vayigash-5627
+    ref: '71.1'
+    quote: ויוסף מתחיל מבחי' חכמה ראשית הגילוי ממכ"ע
+  - work: rebbe-vayigash-5736
+    ref: '219.1'
+    quote: וע"י שישפיע לעבדך, מלכות, יהי' כפרעה, כתר, ובכתר גופא
+related:
+- yesod
+- orot-vekelim
+status: draft
+learned_from:
+- discourses/010-vayigash

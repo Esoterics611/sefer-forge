@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: דעת עליון ודעת תחתון (יוסף ויהודה)
+forms:
+- דעת עליון
+- דעת תחתון
+category: פרצופים ועולמות
+senses:
+- meaning: יוסף, ז"א, מלמעלה למטה, הוא דעת עליון, שלמעלה יש ולמטה אין; יהודה, מלכות, מלמטה למעלה, הוא דעת תחתון, שלמטה יש
+    ולמעלה אין. ההגשה היא חיבורם, "אין ויגש אלא לשון שלום".
+  rests_on:
+  - work: rebbe-vayigash-5725
+    ref: '199.3'
+    quote: דביוסף (ז"א), שהוא מלמעלה למטה, הוא דעת עליון שלמעלה יש ולמטה אין
+  - work: rebbe-vayigash-5725
+    ref: '199.3'
+    quote: וביהודה (מלכות), שהוא מלמטה למעלה, הוא דעת תחתון שלמטה יש ולמעלה אין
+  - work: rebbe-vayigash-5725
+    ref: '200.1'
+    quote: דענין השלום הוא החיבור דדעת עליון ודעת תחתון
+related:
+- zeir-anpin-middot
+- nukva
+status: draft
+learned_from:
+- discourses/010-vayigash

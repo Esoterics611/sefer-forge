@@ -1,0 +1,28 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: עבד נאמן ("ודוד עבדי")
+forms:
+- עבד נאמן
+- ודוד עבדי
+- ועבדי דוד
+category: משיח וגאולה
+senses:
+- meaning: '"ודוד עבדי" דווקא: עבד נאמן, שאינו מציאות בפני עצמו כלל, בחינת יחידה, בלי שום פניה.'
+  rests_on:
+  - work: rebbe-veavdi-david-5746
+    ref: '212.1'
+    quote: וזהו גם הדיוק ודוד עבדי דוקא, שיהי' בבחי' עבד, עבד נאמן, תכלית השלימות, בחי' יחידה ליחדך
+  - work: rebbe-veavdi-david-5746
+    ref: '212.3'
+    quote: בחי' עבד נאמן שאינו מציאות בפני עצמו כלל
+- meaning: המשיח נקרא דוד על שם הענוה והביטול (מאמר אדמו"ר מוהריי"צ, ד"ה ועבדי דוד מלך עליהם).
+  rests_on:
+  - work: rebbe-vedovid-avdi-5732
+    ref: '214.3'
+    quote: דהטעם על זה שמלך המשיח נקרא בשם דוד, הוא, כי ענינו של דוד הוא ענוה וביטול
+related:
+- melech-nasi
+- talmud-maaseh
+- chaya-yechida
+status: draft
+learned_from:
+- discourses/010-vayigash

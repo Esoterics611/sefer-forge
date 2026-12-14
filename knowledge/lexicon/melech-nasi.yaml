@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מלך ונשיא (במשיח)
+forms:
+- מלך עליהם
+- נשיא להם
+- קיסר ופלגי קיסר
+category: משיח וגאולה
+senses:
+- meaning: 'שני גדרים במלך המשיח, "קיסר ופלגי קיסר": מלך, מרומם ונבדל מן העם ("עליהם"); נשיא, המלמד את העם ומורה להם דרך ה''
+    בדרך קירוב ("להם"). והנצחי שבמלכותו הוא הנשיאות.'
+  rests_on:
+  - work: likkutei-sichos-35-vayigash-3
+    ref: '209.2'
+    quote: הנהגת המלוכה היא בדרך רוממות מהעם, שהמלך צ"ל מרומם ונבדל מן העם
+  - work: likkutei-sichos-35-vayigash-3
+    ref: '209.2'
+    quote: משא"כ השפעת הנשיא, ללמד את העם ולהורות להם דרך ה', היא בדרך קירוב אליהם
+  - work: likkutei-sichos-35-vayigash-3
+    ref: '210.7'
+    quote: כי עיקר ענין הנצחיות של מלכות משיח אינו בפעולת הנהגת המלכות שלו, אלא בהשפעתו בתור נשיא
+related:
+- eved-neeman
+status: draft
+learned_from:
+- discourses/010-vayigash

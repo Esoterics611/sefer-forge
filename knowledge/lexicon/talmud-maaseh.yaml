@@ -1,0 +1,30 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: תלמוד גדול ומעשה גדול
+forms:
+- תלמוד גדול
+- מעשה גדול
+category: תורה, מצוות ותפילה
+senses:
+- meaning: מעלת התלמוד היא הגילויים; מעלת המעשה היא שבקיום המצוות דווקא נמשך העצמות. עכשיו "תלמוד גדול", מפני שהוא מביא לידי
+    מעשה; לעתיד "מעשה גדול".
+  rests_on:
+  - work: rebbe-vayigash-5736
+    ref: '216.4'
+    quote: דמעלת התלמוד הוא בענין הגילויים ומעלת המעשה הוא שע"י קיום המצוות דוקא הוא המשכת העצמות
+  - work: rebbe-vayigash-5736
+    ref: '217.2'
+    quote: דבענין תלמוד ומעשה, עכשיו הוא תלמוד גדול ורק לע"ל יהי' מעשה גדול
+- meaning: יוסף הוא התורה, יהודה המצוות; ולעתיד גם לימוד התורה יהיה באופן של מעשה וקבלת עול, "ועבדי דוד מלך עליהם, מעשה גדול".
+  rests_on:
+  - work: rebbe-veavdi-david-5746
+    ref: '210.2'
+    quote: והם ב' הענינים דיוסף (תורה) ויהודה (מצוות)
+  - work: rebbe-veavdi-david-5746
+    ref: '212.1'
+    quote: דאעפ"כ עבדי דוד מלך עליהם, מעשה גדול
+related:
+- hodaa-hosafa
+- eved-neeman
+status: draft
+learned_from:
+- discourses/010-vayigash

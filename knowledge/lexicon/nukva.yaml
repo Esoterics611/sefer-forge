@@ -17,12 +17,28 @@ senses:
   - work: shaar-hagilgulim
     ref: '12.5'
     quote: הם צריכות בתחלה לבא בעבור במעי של המלכות נקבה העליונה, כדי להטהר
+- meaning: המלכות מקבלת את שפעה וחייתה מז"א; יהודה הוא מלכות דאצילות, הדומם שבאצילות. בסדר ההשתלשלות ז"א למעלה מן המלכות,
+    ובשרשן שורש המלכות למעלה.
+  rests_on:
+  - work: torah-or
+    ref: Vayigash.1.10
+    quote: שהרי המל' מקבלת שפעה וחיותה מן הז"א
+  - work: torah-or
+    ref: Vayigash.1.9
+    quote: ויהודה הוא בחי' ארץ מל' דאצילות שהיא בחי' הדומם דאצי'
+  - work: rebbe-vedovid-avdi-5732
+    ref: '207.3'
+    quote: שבסדר ההשתלשלות, ז"א הוא למעלה ממלכות
+  - work: rebbe-vedovid-avdi-5732
+    ref: '208.1'
+    quote: המלכות הוא למעלה משורש הז"א. ולכן לע"ל תהי' המלכות למעלה מז"א
 related:
 - mayin-nukvin
 - ibur-haneshama
 status: draft
 learned_from:
 - discourses/004-levushei-haneshama
+- discourses/010-vayigash
 teacher:
 - said: והמלכות זה איך שהוא מגלה את עצמו לזולת
   where: discourses/002-shaar-hayichud/sessions/011/transcript.md

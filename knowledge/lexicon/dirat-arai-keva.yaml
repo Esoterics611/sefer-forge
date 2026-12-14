@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: דירת עראי ודירת קבע
+forms:
+- דירת עראי
+- דירת קבע
+category: פרצופים ועולמות
+senses:
+- meaning: המשכן, דירת עראי, נעשה כסדר ההשתלשלות שעכשיו, הצומח למעלה מן הדומם; בית המקדש, דירת קבע, היה מעין עולם הבא, ולכן
+    כולו אבנים ועפר, דומם, כפי שיהיה לעתיד.
+  rests_on:
+  - work: torah-or
+    ref: Vayigash.1.4
+    quote: והנה במשכן לא היה נמצא עדיין תכלית השלימות שהיה רק דירת עראי של הקב"ה
+  - work: torah-or
+    ref: Vayigash.1.6
+    quote: אבל במקדש היה נמצא בו תכלית השלימות כי היה דירת קבע של הקב"ה
+  - work: rebbe-vedovid-avdi-5732
+    ref: '208.1'
+    quote: אבל בית המקדש שהי' דירת קבע של הקב"ה, הי' מעין עולם הבא, שאז תהי' המלכות (דומם) למעלה מכל הספירות
+related:
+- domem-tzomeach
+- eshet-chayil-ateret-baala
+status: draft
+learned_from:
+- discourses/010-vayigash

@@ -16,7 +16,7 @@ folder is the understanding built on it.
 | Citations | `citations.yaml` | every citation met in any text → the address it resolves to, how sure, and the edition's numbering where it differs | planned (today: `sources/sources.yaml` `numbering:` and each discourse's `biur/notes/citations.md`) |
 | The teacher | `teacher/terms.yaml`, generated `teacher/TERMS.md` | Ronnie's meaning of each term in the soul and in service (the second dimension of every term, 002 introduction): `said:` his words, quoted from the shiur and checked; `applied:` Claude's application of his frame, to confirm. Read by `scripts/teacher-terms.py` (`--check`, `--in <file>`; a plain run writes TERMS.md and syncs each lexicon entry's `teacher:`); printed as the "בנפש האדם" layer of an explanation (`prompts/biur-rules.md`) | **started** (2026-11-16, from 002 and 004) |
 
-Two rules hold across all four:
+Three rules hold across all four:
 
 1. **What the sources say and what the teacher says are kept apart.** A lexicon
    meaning rests on `sources/`; the teacher's way of putting it goes under the
@@ -25,6 +25,15 @@ Two rules hold across all four:
 2. **Nothing from memory.** Every quotation is set by address and checked by
    script. Where no source is in hand, say so (`open:`, or a `cite:` outside
    `sources/`), never fill the gap.
+3. **A meaning is what the text says, with its proof.** A term is explained as the
+   work explains it in its own context, never from general knowledge, and the
+   meaning rests on the words that prove it, quoted at their address in `sources/`
+   (Ronnie, 2026-12-14: "the terms should be explained based on the context in the
+   maamar - not made up by you ... include the proof"). `lexicon.py --check` refuses
+   a meaning with no such quotation (a `cite:` alone is listed, not checked), and a
+   project hook (`.claude/hooks/check-lexicon.py`) runs the check after every edit
+   of an entry and hands back its errors. A handout prints entries with their proofs
+   by `glossary:` (`scripts/build-handout.py`), each proof found again at build.
 
 ## The lexicon
 

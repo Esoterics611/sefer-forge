@@ -168,6 +168,23 @@ PROFILES = {
                 # WeasyPrint names the same faces by family for the Latin digits and punctuation.
                 "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "Frank-Ruhl-Libre", "Frank-Ruhl-Libre-Bold"},
                 "heading": 16.0},
+    # A handout printed as a folded booklet (size: A5, fold; templates/handout-booklet.css over handout.css): one
+    # A4 sheet folded, black, white and one grey; the back cover carries no page number.
+    "handout-booklet": {"css": "templates/handout-booklet.css",
+                        "script": ["scripts/build-handout.py", "templates/handout.css"],
+                        "page": "A5", "numerals": "hebrew", "running_header": True, "cover": False,
+                        "margin_slack": 3.0,
+                        "fonts": {"Frank-Ruhl-Libre", "Frank-Ruhl-Libre-Bold", "David-Libre", "David-Libre-Bold",
+                                  "EB-Garamond", "EB-Garamond-Bold"}, "heading": 14.0},
+    # Its English or French edition (lang: en|fr): handout-latin.css between, left to right, page numbers in digits.
+    "handout-booklet-latin": {"css": "templates/handout-booklet.css",
+                              "script": ["scripts/build-handout.py", "templates/handout.css",
+                                         "templates/handout-latin.css"],
+                              "page": "A5", "numerals": "decimal", "rtl": False, "running_header": True,
+                              "cover": False, "margin_slack": 3.0,
+                              "fonts": {"EB-Garamond", "EB-Garamond-Bold", "EB-Garamond-Italic",
+                                        "EB-Garamond-Bold-Italic", "Frank-Ruhl-Libre", "Frank-Ruhl-Libre-Bold",
+                                        "David-Libre", "David-Libre-Bold"}, "heading": 14.0},
     # English and French handouts: handout.css plus handout-latin.css, EB Garamond, left to right.
     "handout-latin": {"css": "templates/handout.css", "script": ["scripts/build-handout.py", "templates/handout-latin.css"],
                       "page": "A4", "numerals": "decimal", "rtl": False, "running_header": False, "cover": False,
@@ -535,6 +552,10 @@ def main(argv: list[str]) -> int:
     if not pdf.exists():
         print(f"No such PDF: {pdf}")
         return 1
+    if not profile and "handouts" in pdf.parts:   # a handout folded into an A5 booklet
+        with pymupdf.open(pdf) as d:
+            if abs(d[0].rect.width - SIZES["A5"][0]) < 2:
+                profile = "handout-booklet-latin" if pdf.stem.endswith(("-en", "-fr")) else "handout-booklet"
     if not profile and "reading" in pdf.parts:     # a selection's A5 booklet, or the A4 pack
         with pymupdf.open(pdf) as d:
             profile = "reading-a5" if abs(d[0].rect.width - SIZES["A5"][0]) < 2 else "reading"
