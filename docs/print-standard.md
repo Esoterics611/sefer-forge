@@ -80,7 +80,8 @@ defect, fixed in the stylesheet's font stacks.
    `:::`, `**`, `[^`, `<!--`, UNCLEAR, TODO); text running into the margins;
    a heading or box label stranded at the foot of a page; blank and
    near-empty pages; the running header and the page-number sequence; Latin
-   words in the Hebrew text. It writes `<pdf>.proof.md` and two-page spread
+   words in the Hebrew text; a line where the document describes itself, its
+   method or its reader (`prompts/no-self-description.md`). It writes `<pdf>.proof.md` and two-page spread
    images (right-to-left, as the printed pamphlet opens) for step 2.
 
 2. **By eye:** read every spread at proof resolution against this list.

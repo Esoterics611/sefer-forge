@@ -35,6 +35,10 @@ stands. Page by page it checks:
   line starts      a line beginning with a dash, comma, full stop, colon or
                    semicolon
   Latin words      in the Hebrew text (not for booklet-latin)
+  self-description a line where the document describes itself, its method or
+                   its reader ("each explained from beginning to end", "every
+                   quotation exact": scripts/check-self-description.py,
+                   prompts/no-self-description.md)
 
 Writes <pdf without .pdf>.proof.md (findings, fonts, sizes and colours used,
 and a "Visual review" section for step 2 of the proof) and, unless
@@ -502,7 +506,20 @@ def proof(pdf: Path, profile_name: str) -> tuple[list, list, dict]:
         errors.append(f"text colour {col} is not in the palette: {', '.join(sorted(where)[:4])}")
     for col, where in sorted(bad_draw_col.items()):
         errors.append(f"drawing colour {col} is not in the palette: {', '.join(sorted(where)[:6])}")
+    # A line where the document describes itself (Ronnie, 2026-12-15: "a normal person would never explain
+    # the deliverable to match the original prompt ... we always have this in one or few places in every doc").
+    for pno, ctx in self_description(pdf):
+        errors.append(f"p.{pno}: the document describes itself — “{ctx}”: cut it (prompts/no-self-description.md)")
     return errors, warns, stats
+
+
+def self_description(pdf: Path) -> list[tuple[int, str]]:
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("check_self_description",
+                                                  Path(__file__).with_name("check-self-description.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.scan_pdf(pdf)
 
 
 def spreads(pdf: Path, rtl: bool = True) -> list[Path]:

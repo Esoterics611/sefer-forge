@@ -34,6 +34,12 @@ reads, deliberately as this student.
    explanation (skill `lean-biur`: repeats / explains / ties to context).
 7. **A claim the student cannot check**: a statement about a letter, a number or a verse that the text
    does not make and no source given supports. Take it out or give the source.
+8. **A line where the document describes itself** (Ronnie, 2026-12-15): what it is, how it was made,
+   how it meets the request or whom it is for ("כל אחד מבואר מתחילתו ועד סופו", "every quotation
+   exact", "for a reader who does not know Chassidus"). Read the places it hides: the subtitle, the
+   last sentence of the opening, the first sentence of each part, the line before a quotation, the
+   cover and back cover, the captions. Cut it (`prompts/no-self-description.md`); a new form goes
+   into `prompts/self-description.yaml`. `scripts/check-self-description.py` finds the known forms.
 
 ## Record and fix
 
