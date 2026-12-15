@@ -1,3 +1,12 @@
+# After the read — the booklet described itself (2026-12-15)
+
+Ronnie: "this is ai slop — כל אחד מבואר מתחילתו ועד סופו, ולשון המאמרים בתוכו — a normal person would never explain
+the deliverable to match the original prompt". Cut in both editions: the opening's last sentence ("שלשה רעיונות מתורה
+אור ומדברי הרבי, כל אחד מבואר מתחילתו ועד סופו, ולשון המאמרים בתוכו"; the opening now ends "מי למעלה?") and the
+subtitle's "לשון המאמרים, ועמה ביאור" ("the discourses' words, explained"). The read above had not stopped at it: it
+asked what would stop a student, not what the booklet says about itself. Now item 8 of `prompts/student-read.md`, and
+`scripts/check-self-description.py` (run by proof-pdf and by a hook; `prompts/no-self-description.md`). Hebrew 11.25pt.
+
 # Student read — the Hebrew booklet as three ideas (vayigash.md), 2026-12-14
 
 Ronnie, on the collection of eight: "mention less things but explain them in complete ideas understandable to an

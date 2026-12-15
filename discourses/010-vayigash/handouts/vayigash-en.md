@@ -13,12 +13,12 @@ from: "every quotation translated from its source; the Hebrew of each, and of ea
 
 # Then Judah Approached Him
 
-[Three ideas on the Torah portion from Chabad Chassidus · the discourses’ words, explained]{.subtitle}
+[Three ideas on the Torah portion from Chabad Chassidus]{.subtitle}
 
 [“Then Judah approached him and said: *Bi adoni*, my lord”]{.verse he="ויגש אליו יהודה ויאמר בי אדני"}
 [The Torah portion of Vayigash]{.vref}
 
-Joseph, the ruler of Egypt, wanted to take Benjamin as a slave, and Judah, who had pledged himself to his father for Benjamin, approached him. In the Torah portion Joseph is the greater: Judah approaches him because he needs him, opens with [“*Bi adoni*, my lord, let your servant speak”]{he="בי אדוני ידבר נא עבדך"}, and Joseph is king over all his brothers. And in the haftarah it says [“And My servant David shall be king over them … and David My servant shall be a prince to them forever”]{he="ועבדי דוד מלך עליהם ... ודוד עבדי נשיא להם לעולם"}, and David is of the tribe of Judah: here Judah is the greater. Which is above? Three ideas from *Torah Or* and from the words of the Rebbe, each explained from beginning to end, the discourses’ own words within it.
+Joseph, the ruler of Egypt, wanted to take Benjamin as a slave, and Judah, who had pledged himself to his father for Benjamin, approached him. In the Torah portion Joseph is the greater: Judah approaches him because he needs him, opens with [“*Bi adoni*, my lord, let your servant speak”]{he="בי אדוני ידבר נא עבדך"}, and Joseph is king over all his brothers. And in the haftarah it says [“And My servant David shall be king over them … and David My servant shall be a prince to them forever”]{he="ועבדי דוד מלך עליהם ... ודוד עבדי נשיא להם לעולם"}, and David is of the tribe of Judah: here Judah is the greater. Which is above?
 
 ::: {.flowq}
 

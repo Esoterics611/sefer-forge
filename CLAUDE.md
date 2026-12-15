@@ -56,11 +56,12 @@ Two kinds of discourse (`type:` in its `meta.yaml`):
 - ❌ **Do NOT auto-overwrite `discourse.md`** if it has content beyond the frontmatter skeleton (the assemble script enforces this; respect it).
 - ✅ **DO** preserve `[...]{.underline}` markers and `...` snapshot markers verbatim.
 - ✅ **DO** flag unclear text in `ocr.md` as `<!-- UNCLEAR: ... -->` rather than guessing.
+- ❌ **A document never describes itself**: no line saying what it is, how it was made or how it meets the request ("כל אחד מבואר מתחילתו ועד סופו, ולשון המאמרים בתוכו", "every quotation exact", "for a reader who does not know Chassidus", "in its own words"). The request is carried out in the text, never repeated in it (Ronnie, 2026-12-15: "a normal person would never explain the deliverable to match the original prompt ... we always have this in one or few places in every doc"). `prompts/no-self-description.md`; `python scripts/check-self-description.py [file]`, run by `proof-pdf.py` on every PDF and by a hook after every edit of a document; a new form he flags goes into `prompts/self-description.yaml`.
 
 ## Checking work
 - `python scripts/session-status.py [path]` — where each session stands and its next step (also after a crash: an interrupted transcription resumes by rerunning `transcribe.py`).
 - `python scripts/check-session.py [path]` — every rule above that a script can check; run it after changing a session. A project hook runs it after each edit of a session file and reports errors.
-- `python scripts/proof-pdf.py <pdf>` — a printed PDF against `docs/print-standard.md` (fonts, palette, leaks, margins, stranded headings, page numbers), plus spread images for the visual review. The book's PDF comes from `bash scripts/docx-to-pdf.sh output/<book>.docx`.
+- `python scripts/proof-pdf.py <pdf>` — a printed PDF against `docs/print-standard.md` (fonts, palette, leaks, margins, stranded headings, page numbers, lines where the document describes itself), plus spread images for the visual review. The book's PDF comes from `bash scripts/docx-to-pdf.sh output/<book>.docx`.
 
 ## Steps the user can follow
 Every request of more than a couple of steps (a session's ingest, an addition, a teaching pass, a pamphlet, a book build) starts with its steps listed in the task list (TaskCreate), one task per step of the skill or prompt that governs it, in its order, named as the user knows them (e.g. "Clean the transcript", "Readability and style passes", "Teaching pass"). Mark each step in progress when it starts and done only when it is finished and checked; a step that is blocked stays in progress and says what it waits for. Add a task when the user adds a step mid-way. The user follows the work by this list.

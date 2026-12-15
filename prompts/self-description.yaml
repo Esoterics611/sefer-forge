@@ -1,0 +1,65 @@
+# The forms of a document describing itself (prompts/no-self-description.md), as regular expressions
+# (Python), matched against the document's own words: quotations, `>` blocks and he= attributes are
+# taken out first, and Hebrew is matched without niqqud. English is matched case-blind.
+# Add each new form Ronnie flags, with the date and his words.
+
+# Ronnie, 2026-12-15 (VaYigash booklet): "כל אחד מבואר מתחילתו ועד סופו, ולשון המאמרים בתוכו" and the
+# subtitle "לשון המאמרים, ועמה ביאור": "this is ai slop ... a normal person would never explain the
+# deliverable to match the original prompt ... we always have this in one or few places in every doc".
+he:
+  # its own method
+  - 'מבואר\S* מתחילת\S* ועד סופ'
+  - 'כל (?:אחד|אחת|רעיון|ענין|עניין|קטע|מאמר)\S* (?:מבואר|מוסבר|מפורש)'
+  - '(?:לשון|דברי) (?:המאמרים|המאמר|המקור|המקורות|הספר|החיבור|הכתבים|המחבר) (?:בתוכ|עמ|ועמ)'
+  - '(?:ועמה|ועמו|ועמם|ועמהם|ובצדם|ובצדו) (?:ה)?ביאור'      # not "בתוספת ביאור": the texts' own phrase
+  - 'בלשונ(?:ו|ה|ם|ן) (?:שלו|שלה|שלהם|עצמו|עצמה|עצמם|הוא|היא)\b'
+  - 'בלשון (?:הספר|המאמר|המקור|החיבור|הכתוב|המחבר) (?:עצמ|שלו|שלה)'
+  - '(?:מבוארים|מבוארות|מבואר|מבוארת) ו(?:מוסבר|מפורש|מפורט|מוארים)'
+  - '(?:בצורה|באופן|בשפה) (?:ברורה|בהירה|פשוטה|נגישה|קלה|מובנת)'
+  # vouching for itself
+  - '(?:^|\s)כל (?:ציטוט|מובאה|ציטטה|הציטוטים|המובאות)'
+  - '(?:נבדק|נבדקו|בדוק|בדוקים|בדוקה|מדויק|מדויקים|מדויקת|מדוייק)\S* (?:מול|כנגד|על פי|לפי|במקור) ?(?:ה)?מקור'
+  - '(?:מן ה|מה)זי?כרון'
+  - 'נאמנ(?:ה|ים|ות)? למקור'
+  # the reader named to match the request
+  - 'למי שאינו (?:מכיר|יודע|בקי|למד)|למי שלא (?:למד|מכיר|יודע)'
+  - 'לקורא (?:שאינו|שלא|חדש|המתחיל|מתחיל)'      # not "למתחילים" alone: a text may say whom it writes for
+  - '(?:מובן|מובנת|מובנים|ברור|ברורה|ברורים|נגיש|נגישה)\S* (?:גם )?ל(?:כל )?(?:קורא|מתחיל|תלמיד|מי ש|אדם ש)'
+  # announcing its contents
+  - '(?:בחוברת|בדף|בדפים|בעמודים|בגליון|בליקוט|בקובץ) (?:זו|זה|הזה|הזו|הזאת|אלו|אלה|האלה)\b'   # not "בקונטרס זה": the text explained
+  - '(?:חוברת|ליקוט|קובץ|דף|גליון) (?:זו|זה|הזה|הזו|הזאת) (?:מביא|מכיל|כולל|מבאר|אוס|נועד|מוקדש)'
+  - '(?:^|\s)כאן (?:נבאר|נביא|מובאים|מובאות|יובאו|תמצא)|להלן (?:נבאר|נביא|יובאו|מובאים|מובאות)'
+  - '(?:לפניך|לפניכם) (?:ליקוט|אוסף|קובץ|חוברת|מבחר|דף|קונטרס|שלשה|שלושה|כמה)'
+  - '(?:אוסף|מבחר|ליקוט) (?:של )?(?:ה)?(?:מובאות|ציטוטים|רעיונות|פנינים|מובחר)'
+  # the request quoted back
+  - 'כפי שהתבקש'      # not "לבקשת": "נכתב לבקשת כהן צעיר" is the book's history
+
+en:
+  # its own method
+  - '\b(?:in|with|from|through) (?:its|their|his|her|the (?:discourse|text|work|book|source|author)s?[’'']?s?) own words\b'
+  - '\bthe (?:discourse|text|source|work|book|author)s?[’'']?s? (?:own )?words(?:,? explained|,? within| within| with (?:an? )?(?:explanation|commentary))'
+  - '\beach (?:one |idea |section |part |passage )?(?:is )?(?:explained|clarified|elucidated)\b'
+  - '\bexplained (?:from beginning to end|to (?:its )?completion|in full|clearly|simply|plainly|step by step)\b'
+  - '\b(?:explained|clarified) and (?:elucidated|explained|clarified)\b'
+  - '\b(?:clearly|simply|plainly) (?:explained|laid out|presented|set out)\b'
+  # vouching for itself
+  - '\b(?:every|each|all) (?:the )?quotations?\b[^.]{0,40}\b(?:exact|checked|verified|accurate)'
+  - '\bquoted (?:exactly|verbatim)\b'
+  - '\b(?:checked|verified) against the (?:sources?|texts?|original)'
+  - '\b(?:nothing|not) from memory\b'
+  - '\bfaithful to the (?:original|source|text)'
+  # the reader named to match the request
+  - '\bfor (?:a|the|an) (?:reader|student|newcomer|beginner|layman)s? (?:who|new to|unfamiliar)'
+  - '\b(?:newcomers?|uninitiated|laym[ae]n|beginners?)\b'
+  - '\b(?:understandable|accessible) (?:to|for)\b'
+  # announcing its contents
+  - '\b(?:this|these|the present) (?:booklet|pamphlet|handout|leaflet|document|edition|collection|selection|anthology|summary|page|pages)\b'
+  - '\bin these pages\b|\bhere (?:we|you will find|are (?:the|some|three|two|a few))\b|\bbelow (?:we|you will find)\b'
+  - '\b(?:a|this) collection of\b|\bthe best (?:quotes|quotations|passages|pearls)\b'
+  # the request quoted back
+  - '\bas (?:you )?(?:requested|asked)\b|\bper (?:the|your) request\b'
+
+# A find inside one of these is not counted (the kedusha line, the brand's own name).
+allow:
+  - 'sanctity of (?:this|the)'
+  - 'קדושת ה'
