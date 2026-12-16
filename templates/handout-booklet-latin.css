@@ -44,9 +44,9 @@ blockquote p:has(> .he:only-child) { margin: 0.4mm 0 0.6mm; }
 .bl { margin-top: 3.5mm; }
 .foot { margin-top: 6mm; padding-top: 3mm; }
 
-/* Whose words, set in the heading (the collection, vayigash-en.md); the QR at the end of the line, on the right. */
-h3 .who { font-family: "EB Garamond", serif; font-weight: 400; font-style: italic; }
-.endfoot p:has(img) { float: right; margin: 0 0 0 3mm; }
+/* Whose words, set in the heading (the collection, vayigash-en.md). */
+h3 .who { font-family: "EB Garamond", serif; font-weight: 400; font-style: italic; white-space: nowrap; }   /* moves down whole */
+.endgrid > p:has(img) { grid-column: 3; }   /* the QR on the right */
 .endfoot .qrcap, .endfoot .kedusha { font-family: "EB Garamond", serif; }
 /* Long passages in English read better in the regular weight; the rule at their side sets them apart. */
 .flowq blockquote { font-weight: 400; }

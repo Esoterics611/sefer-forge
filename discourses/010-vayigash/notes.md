@@ -36,7 +36,9 @@ traced to Torah Or; the rest as its context. Then three deliverables:
   2026-12-14 three ideas, each from its question to its end (Ronnie, on the collection of eight: "mention less
   things but explain them in complete ideas understandable to an uninitiated student ... better to take 2-3 ideas
   to completion"): א. הצומח והדומם (Torah Or, with the Rebbe's דיוק in ד"ה ודוד עבדי תשל"ב), ב. הגביע הטמון (the
-  Rebbe, תשכ"ט and תשל"ו), ג. ועבדי דוד: מלך ונשיא (the Rebbe Rayatz in the Rebbe's words; לקוטי שיחות חל"ה); 11.25pt.
+  Rebbe, תשכ"ט and תשל"ו), ג. ועבדי דוד: מלך ונשיא (לקוטי שיחות חל"ה; the Rebbe Rayatz as the Rebbe brings him in ד"ה ודוד עבדי
+  תשל"ב); 11pt. Read as a scholar would before print on 2026-12-16 (the notes below); the back page's foot sits at
+  the foot of the page.
 - **The booklet, English**: `handouts/vayigash-en.md` → `output/handouts/vayigash-en.pdf`, the three ideas sentence by
   sentence, 10.5pt (the lines a little closer than other English handouts, `.flowq p` in
   `templates/handout-booklet-latin.css`); the Hebrew of every quotation and quoted phrase checked by the build.

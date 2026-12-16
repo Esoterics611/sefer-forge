@@ -1,3 +1,30 @@
+# Read as a scholar in shul would, before print (2026-12-16)
+
+Ronnie: "review one last time (as one of my potential readers, fellow scholars in shul)". Every attribution and
+phrase read against the maamarim; what such a reader would stop at, and the fix (both editions).
+
+| Where | What would stop him | Fix |
+|---|---|---|
+| Under the verse | "פרשת ויגש" where an address is expected | בראשית מד, יח; the haftarah's (יחזקאל לז, כד–כה) at its first mention |
+| Opening | "ויוסף מלך על כל אחיו" without its point | "ויהודה בכללם" (r32: "כולל יהודה"); "בי אדוני" as the opening of his words |
+| א, the Temple | "only stones and earth": the cedar beams of the roof left out | "ולא היו בו עצים אלא “כלונסאות של ארז”, “טפלים לעיקר הבנין”" (Torah Or) |
+| א, the order of creation | The dispute behind "במחשבה ארץ קדמה" unnamed | "“אלו ואלו דא"ח” במחלוקת התנאים (חגיגה יב, א)" (Torah Or) |
+| א, Joseph | ז"א opened as "(זעיר אנפין)": a gloss a learned reader does not need; Torah Or's own word missing | the gloss cut; "ו“בפרט הוא בחי' יסוד”" |
+| א, the Rebbe's דיוק | Read as a claim of ours | the Rebbe's words: "“אין ענינו (לכאורה) לבאר”", and the inference from them |
+| ב, the question | Put in our words | the maamar's: "“בגאולה ותפלה הסדר הוא שסומכים גאולה לתפלה (ולא תפלה לגאולה)”" |
+| ב, glosses | "כעבד לפני רבו", "הסולם הוא התפלה", "(בכאו"א: …)", "(העלאת מ"ן: …)" open what he reads at sight | cut in the Hebrew (the English keeps the translation of the Aramaic and opens *mayin nukvin* in a word) |
+| ב, תורת מנחם | An unedited talk cited as if edited | "(בלתי מוגה)" / "(unedited)" |
+| ג, the heading | The Rayatz's explanation set as the section's source | כ"ק אדמו"ר, לקוטי שיחות חל"ה; ד"ה ודוד עבדי תשל"ב |
+| ג, the Rayatz | "in the Rebbe's words" vague | "הרבי מביא את ביאור אדמו"ר מוהריי"צ, במאמרו ד"ה ועבדי דוד מלך עליהם" (r32 §יא) |
+| ג, the end | The maamar cut before its own end, the link to Joseph and Judah missing | the quotation runs to "בביאת משיח צדקנו בקרוב ממש", with "[וע"ד שנתבאר לעיל בענין בי אדוני]"; before it, the spreading as Joseph's flow "“בשביל המלכות”" |
+| ג, מלך עליהם | "ממעל להם" repeats the verse | cut |
+
+Checked, and kept: "ונחנו מ"ה" as Moses' words, "והמכסה עורות, חי", "יוסף היה המלך במצרים" (all Torah Or); the
+Zohar for סמיכת גאולה לתפלה and every phrase of ב (r29, r36); מלך and נשיא (LS35).
+
+Print: the back page's foot (brand, QR, the request to keep the sheet) set at the foot of the page, the QR beside
+it; Hebrew 11pt, English 10.5pt, four pages each; proof clean (the Hebrew's one warning is the site's address).
+
 # After the read — the booklet described itself (2026-12-15)
 
 Ronnie: "this is ai slop — כל אחד מבואר מתחילתו ועד סופו, ולשון המאמרים בתוכו — a normal person would never explain

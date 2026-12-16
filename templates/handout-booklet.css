@@ -83,6 +83,22 @@ img.qr { width: 24mm; height: 24mm; }
 .endfoot .wordmark { font-size: 12pt; margin-top: 0.5mm; }
 .endfoot .qrcap { margin: 0.8mm 0 0; }
 .endfoot .kedusha { margin-top: 1.5mm; padding-top: 0; border-top: none; }
+/* It sits at the foot of the back page, whatever the text above it leaves (the print review of 2026-12-16: the
+   back page ended halfway down): set as that page's footnote, unnumbered, so that the build's fit counts its room. */
+.endfoot { float: footnote; footnote-display: block; margin-top: 0; }
+/* A float does not print in a footnote: the QR and the lines beside it are set in a grid inside it, the lines
+   centred on the page, the QR on the left (in English on the right, handout-booklet-latin.css). The grid is laid
+   out left to right whatever the direction, so column 1 is the left. */
+.endgrid { display: grid; grid-template-columns: 21mm 1fr 21mm; align-items: center; }
+.endgrid > p:has(img) { float: none; margin: 0; grid-column: 1; grid-row: 1; }
+.endgrid > .endtext { grid-column: 2; grid-row: 1; }
+/* WeasyPrint gives the whitespace between the foot's tags a line of its own (and the grid an empty row): with no
+   line height they take no room; the lines themselves get theirs back. */
+.endfoot, .endgrid, .endtext { line-height: 0; }
+.endfoot p { line-height: 1.35; }
+.endfoot::footnote-call { content: none; }
+.endfoot::footnote-marker { content: none; }
+@page { @footnote { border-top: none; padding-top: 0; margin-top: 4mm; } }
 
 /* A collection whose quotations are long (vayigash.md): a quotation may run on over the page, two lines at least on
    each side, and the line that leads into it stays with it. */
