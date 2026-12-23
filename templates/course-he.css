@@ -182,7 +182,7 @@ h1 + h2.sec { border-top: 0; padding-top: 0; margin-top: 2mm; }
 .nusach .add { color: var(--ink); }
 .compute h4 { font-family: "Frank Ruhl Libre"; margin: 0 0 1mm; font-size: 12pt; }
 /* a reckoning in that volume: the phrases of one number, one number to a line */
-.heshbon { border: 0.8pt solid var(--rule); padding: 2.5mm 5mm 1.5mm; margin: 3mm 0 5mm; font-size: 12.4pt; line-height: 1.6; }
+.heshbon { break-inside: avoid; border: 0.8pt solid var(--rule); padding: 2.5mm 5mm 1.5mm; margin: 3mm 0 5mm; font-size: 12.4pt; line-height: 1.6; }
 .heshbon::before { content: "בחשבון"; display: block; font-family: "Frank Ruhl Libre"; font-weight: bold; font-size: 12pt;
                    margin-bottom: 1mm; break-after: avoid; }
 .heshbon ul { list-style: none; padding: 0; margin: 0; }
@@ -199,3 +199,8 @@ h1 + h2.sec { border-top: 0; padding-top: 0; margin-top: 2mm; }
 .flow td:first-child, .flow th:first-child { white-space: nowrap; }
 .cover .m { max-width: none; }
 .flow td:last-child { white-space: nowrap; }
+/* a volume of one work (book.yaml `completions:`): its text comes in short pieces, so it is set a little closer */
+.volume .nusach { line-height: 1.74; }
+.volume .names10 table { font-size: 16pt; }
+.volume .names10 td, .volume .names10 th { padding: 0.7mm 3.6mm; }
+.volume .nusach.shir { break-inside: avoid; }

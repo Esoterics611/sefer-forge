@@ -172,4 +172,4 @@ State: ☐ to write · ◐ written · ☑ checked.
 | 208.1 | 8 | no piece over 60 words; the lines between explain or connect |  | ☑ |
 | 209.1 | 9 | no piece over 60 words; the lines between explain or connect |  | ☑ |
 | 210.1 | 10 | no piece over 60 words; the lines between explain or connect |  | ☑ |
-| 220.1 | all | read page by page at reading size (notes/read-through.md) |  | ☐ |
+| 220.1 | all | read page by page at reading size (notes/read-through.md) | 156 pages, twice; findings in read-through.md | ☑ |

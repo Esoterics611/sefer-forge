@@ -22,7 +22,7 @@ CROP = {
 }
 CUT = {"limbs": ([482], 464), "seals": ([444, 461], 426)}     # a line under the drawing that says the caption again
 # The figure's printed height in mm where the page sets one, else the text's width decides: no letter under 8 points.
-HEIGHT = {"twelve": 84, "grid72": 80, "corners54": 72, "square462": 128, "keter": 74, "head": 96, "seals": 88}
+HEIGHT = {"twelve": 84, "grid72": 80, "corners54": 72, "square462": 128, "keter": 60, "head": 80, "ladder": 66, "seals": 88}
 LEAST, WIDTH = 8.0, 480.0
 
 
@@ -44,6 +44,8 @@ def main() -> None:
         t = t.replace("נמשך", "יוצא")                  # the text's own word (פסקה 100)
         t = re.sub(r'viewBox="[^"]+"', f'viewBox="0 {top:g} {w:g} {bottom - top:g}"', t, count=1)
         t = re.sub(r'(<svg[^>]*?) height="[\d.]+"', rf'\1 height="{bottom - top:g}"', t, count=1)
+        if name == "ten72":                            # the label stands under the dashed line, not on it
+            t = re.sub(r'(<text[^>]*\by=")([\d.]+)("[^>]*>)(?=נארג)', lambda m: f"{m.group(1)}{float(m.group(2)) + 9:.1f}{m.group(3)}", t)
         (OUT / f"{name}.svg").write_text(t, encoding="utf-8")
     print(f"{len(CROP)} figures → {OUT.relative_to(ROOT)}")
 

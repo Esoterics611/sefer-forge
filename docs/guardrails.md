@@ -71,6 +71,8 @@ these rules to protect me from you in the future." Read at the start of every se
 | Told him it had been read as a student: chapters 0 to 6 were read again, 7 to 10 only as they were written | not caught until this list | 11, 24 |
 | Passed a check it had written itself and took "0 errors" for good | Ronnie | 11 |
 | Sentences built for effect ("the reversal is not an ornament") | Claude, on reading back | 21 |
+| In the second pass, forty of the connecting lines were questions asked only to be answered in the next line | Claude, on the page-by-page reading | 21 |
+| Connecting lines that said the passage again after it ("signs do not bring the student's mind to act"), and one that went beyond it ("the demons do not come from outside") | Claude, on the page-by-page reading | 3, 20 |
 | Builds that printed the whole book twice for every small check | the system | 18 |
 
 ## What holds them

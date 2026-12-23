@@ -199,6 +199,10 @@ def load_completions(path: Path | None) -> None:
                 PROBLEMS.append(f"completions {e['at']}: “{e['instead']}” does not follow “{e.get('after', '')}”")
                 continue
             pos, end = hit
+            if e["instead"].startswith("("):             # the brackets round what is replaced go with it
+                pos = t.rindex("(", 0, pos + 1)
+            if re.search(r"\)[,.]?$", e["instead"]):
+                end = t.index(")", end - 1) + 1
         by.setdefault(e["at"], []).append((pos, end, e["add"]))
     for at, edits in by.items():
         t = _ORIGINAL(work, at)
@@ -333,6 +337,7 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
                 continue
             end = span[1]
             end += len(re.match(r"[\])\"'.,:;?!]*", t[end:]).group(0))     # the marks that close the words
+            end += len(re.match(r"(?:\s*\([א-ת]+(?: [א-ת]+)?,? [א-ת]{1,3}['\"״׳]?[א-ת]?['׳]?(?:, ?[א-ת]{1,3})?\)[.,:]?)?", t[end:]).group(0))   # its verse
             if t.rfind("⟦", 0, end) > t.rfind("⟧", 0, end):   # a cut inside a chart takes the chart whole
                 end = t.index("⟧", end) + 1
         if start == 0:
@@ -355,9 +360,10 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
                 piece = ""                 # a line holding only a letter of the figure
         piece = piece if start == 0 else piece.lstrip(".,:; ")
         for o, c in ("[]", "()"):                    # an addition cut in two is closed and opened again
-            if t[:start].count(o) > t[:start].count(c) and start:
+            inside = re.escape(o) + "[^" + re.escape(o + c) + "]*$"
+            if start and re.search(inside, t[:start]):
                 piece = o + piece
-            if t[:end].count(o) > t[:end].count(c):
+            if re.search(inside, t[:end]):
                 piece += c
         run = LINES.get((key, k))
         if run is not None and paras and paras[-1][3] == run:  # a line runs on from the line before
@@ -615,7 +621,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
              + f'<p class="d">{html.escape(book.get("draft", ""))}</p></section>')
     doc = (f'<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">'
            f'<title>{html.escape(book["title"])}</title>'
-           f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body>'
+           f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body{' class="volume"' if COMPLETED else ""}>'
            + cover + f'<section class="toc"><h1 class="tt">תוכן העניינים</h1><ol>{"".join(rows)}</ol></section>'
            + "".join(secs) + "</body></html>")
     (OUT / "html").mkdir(parents=True, exist_ok=True)
