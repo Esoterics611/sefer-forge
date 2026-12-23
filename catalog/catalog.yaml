@@ -171,7 +171,7 @@ works:
     - he: ['שלשה פסוקים (עמ׳ 25)', 'ויסע ישר, ויבא הפוך, ויט ישר: אות מכל פסוק, ומהן שם ע״ב.']
       en: ['Three verses (p. 25)', 'ויסע forward, ויבא backward, ויט forward: a letter from each, and from them the Name of seventy-two.']
     - he: ['ארבע הזוויות (עמ׳ 30)', 'רי״ו אותיות השם, ומארבע זוויות הלוח מדתו, מהוה, בכמו, הראשונים מנ״ד השמות.']
-      en: ['The four corners (p. 30)', 'The 216 letters of the Name, and from the four corners of the table מדתו, מהוה, בכמו, among the 54 names.']
+      en: ['The four corners (p. 30)', 'The 216 letters of the Name, and from the four corners of the table מדתו, מהוה, בכמו, the first of the 54 names.']
     - he: ['עשרה שמות (עמ׳ 37)', 'איך יוצאים משם ע״ב עוד תשעה, מובן ויוצא לסירוגין.']
       en: ['Ten names (p. 37)', 'How nine more come from the Name of seventy-two, by two steps in turn.']
     - he: ['משה ואליהו (עמ׳ 54)', 'שמותיהם יחד הם אותיות שם האלוהי, 397; ומה שנעלם בשמות האותיות.']
@@ -188,8 +188,8 @@ works:
       en: ['The nine points of the body (p. 122)', 'Head, trunk and belly, three points in each, and a letter on every point, in the order they are recited.']
     - he: ['אנכי ושמע (עמ׳ 144)', 'שבעים אותיות משני הפסוקים בחמש קבוצות, ומה שנקרא מאותיותיה של כל אחת.']
       en: ['אנכי and שמע (p. 144)', 'Seventy letters of the two passages in five groups, and what is read from the letters of each.']
-    - he: ['השיר החותם (עמ׳ 155)', 'ראשי השורות הם שם הספר: רזי חיי העולם הבא.']
-      en: ['The closing poem (p. 155)', 'The first letters of its lines are the book’s name: רזי חיי העולם הבא.']
+    - he: ['השיר החותם (עמ׳ 155)', 'ראשי השורות הם שם הספר, רזי חיי העולם הבא, ועוד שתי ההי״ן של שתי השורות האחרונות.']
+      en: ['The closing poem (p. 155)', 'The first letters of its lines are the book’s name, רזי חיי העולם הבא, and the ה of each of the last two lines.']
 - slug: tzeruf
   title:
     he: חכמת הצירוף
