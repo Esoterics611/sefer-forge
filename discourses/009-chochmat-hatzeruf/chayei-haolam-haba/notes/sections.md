@@ -47,9 +47,9 @@ State: ☐ to write · ◐ written · ☑ checked.
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
-| 4.1 | 35b | "בד' זוויותיו": the condition, חכם ומבין מדעתו | technique and understanding |  | ☐ |
-| 4.2 | 36-90 | The 54 lines | how one line is read; the corners |  | ☐ |
-| 4.3 | — | Why 54 | the count from the table's symmetry |  | ☐ |
+| 4.1 | 35b | "בד' זוויותיו": the condition, חכם ומבין מדעתו | technique and understanding |  | ☑ |
+| 4.2 | 36-90 | The 54 lines | how one line is read; the corners |  | ☑ |
+| 4.3 | — | Why 54 | the count from the table's symmetry |  | ☑ |
 
 ## 5. המערכות
 

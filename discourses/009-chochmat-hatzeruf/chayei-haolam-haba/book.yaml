@@ -6,8 +6,8 @@
 name: "chayei-haolam-haba"
 title: "חיי העולם הבא"
 subtitle: "לרבי אברהם אבולעפיה, עם ביאור"
-motto: "והתרגום מעיד ואומר, \"ומן קדם יי מתעני ליה בקול\""
-motto_ref: "chayei 1.20"
+motto: "אשר הוא השורש והעיקר, ואלו כולם הם הפירושים עליו, להודיע סוד יחודו"
+motto_ref: "chayei 1.19"
 main: chayei
 completions: completions.yaml
 parts:

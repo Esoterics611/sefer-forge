@@ -188,3 +188,9 @@ h1 + h2.sec { border-top: 0; padding-top: 0; margin-top: 2mm; }
 .heshbon ul { list-style: none; padding: 0; margin: 0; }
 .heshbon li { break-inside: avoid; margin: 0 0 1.6mm; text-align: right; }
 .heshbon p { break-inside: avoid; margin: 0 0 1.6mm; text-align: right; }
+/* the three verses of the 72: the verses' words in the sources' type, each a paragraph */
+.verses { font-family: "Frank Ruhl Libre", serif; font-size: 13pt; line-height: 1.7; background: var(--pale); padding: 3mm 5mm 1.5mm;
+          border-right: 2.4pt solid var(--ink); margin: 2mm 0 4.5mm; break-inside: avoid; }
+.verses p { margin: 0 0 1.5mm; }
+/* a table of words that may run from page to page rather than leave a page empty */
+.flow table { break-inside: auto; }
