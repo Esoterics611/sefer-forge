@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חקיקה (האותיות בנפש)
+forms:
+- חקיקה
+- אותיות חקוקות
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: שקיעת האותיות בנפש. החקוק בחומר נמחק עם הזמן, והחקוק בנפש אינו נמחק והוא שמעמיד אותה, "צורת הדעת". האות
+    עולה מן הדיו אל העין, הדמיון, מחשבות הלב והבנת הנפש.
+  rests_on:
+  - work: sulam-haaliyah
+    ref: '8.5'
+    quote: החקיקה עניינה היא שקיעת האותיות הנחצבות בנפש
+  - work: sulam-haaliyah
+    ref: '8.6'
+    quote: שהצורה ההיא החקוקה היא המעמדת את הנפש
+  - work: chayei-haolam-haba
+    ref: '1.158'
+    quote: וממחשבות הלב יבואו במעלות הבנת הנפש
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

@@ -1,0 +1,20 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חשבון מרובע
+forms:
+- חשבון המרובע
+- בחשבון מרובע
+- חשבון מרובע
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: חשבון שכל אות או מספר נכפל בו בעצמו. יהוה 186, מקום; אהיה 151, אלהים אדני; המספרים מאחד עד עשרה 385,
+    שכינה.
+  rests_on:
+  - work: sefer-hatzeruf-pdf
+    ref: '14.2'
+    quote: יהוה בזה החשבון סודו קפ"ו ששסודו מקו"ם
+  - work: chayei-haolam-haba
+    ref: '1.160'
+    quote: והנה י' בחשבון מרובע שכינה עם כל המספר אשר לפניו
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

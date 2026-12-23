@@ -93,15 +93,15 @@ State: ☐ to write · ◐ written · ☑ checked.
 | 7.3 | 145-147 | The ten names, written out | how each table is read |  | ☑ |
 | 7.4 | 148-150 | What the names are for | the medicine; what they are not for |  | ☑ |
 | 7.5 | 151-153 | Prophet, sage and proof | two senses of מופת |  | ☑ |
-| 7.6 | 154 | The plan of what follows | sixteen phrases of 860 (new) |  | ☐ |
-| 7.7 | 155-157 | Three beginnings: letters, combinations, vowels | who moves whom |  | ☐ |
-| 7.8 | 158-159 | The letter from ink to the soul |  | engraving (סולם 8.5-8.6) | ☐ |
-| 7.9 | 160 | המפתח: מקום, זמן, שכינה | 186, 385, 390, 358, 185 (three were open: solved) | the square and the preceding reckonings (ספר הצירוף 14.2, 13.2; figure) | ☐ |
-| 7.10 | 161 | י and ו; head, middle, end | 629, 454 (629 was open: solved) |  | ☐ |
-| 7.11 | 162 | Five intentions | for himself, for others, only when commanded |  | ☐ |
-| 7.12 | 163 | ויסע | 146; one line in three orders |  | ☐ |
-| 7.13 | 164 | 21 letters | 543, 99, 78, 66 |  | ☐ |
-| 7.14 | 165-166 | The Name written as a triangle | 72; 32, 64, 110 |  | ☐ |
+| 7.6 | 154 | The plan of what follows | sixteen phrases of 860 (new) |  | ☑ |
+| 7.7 | 155-157 | Three beginnings: letters, combinations, vowels | who moves whom |  | ☑ |
+| 7.8 | 158-159 | The letter from ink to the soul |  | engraving (סולם 8.5-8.6) | ☑ |
+| 7.9 | 160 | המפתח: מקום, זמן, שכינה | 186, 385, 390, 358, 185 (three were open: solved) | the square and the preceding reckonings (ספר הצירוף 14.2, 13.2; figure) | ☑ |
+| 7.10 | 161 | י and ו; head, middle, end | 629, 454 (629 was open: solved) |  | ☑ |
+| 7.11 | 162 | Five intentions | for himself, for others, only when commanded |  | ☑ |
+| 7.12 | 163 | ויסע | 146; one line in three orders |  | ☑ |
+| 7.13 | 164 | 21 letters | 543, 99, 78, 66 |  | ☑ |
+| 7.14 | 165-166 | The Name written as a triangle | 72; 32, 64, 110 |  | ☑ |
 
 ## 8. ההזכרה
 

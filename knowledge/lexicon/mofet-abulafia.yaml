@@ -1,0 +1,20 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מופת מורגש ומופת מושכל
+forms:
+- מופת מורגש
+- מופתים מורגשים
+- מופת שכלי
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: מופת מורגש הוא אות לעיניים, ואינו מבאר את האמת לבדו. מופת מושכל הוא הוכחת השכל, ואינו זז גם מפני אלף
+    מורגשים; אותו על המלמד למסור.
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.153'
+    quote: כי האמת אינה מתבארת לעולם במופתים מורגשים לבד
+  - work: chayei-haolam-haba
+    ref: '1.153'
+    quote: לא יזוז מושכל בעבור אלף מורגשים
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf
