@@ -130,7 +130,7 @@ SAMPLES = {
     "tzeruf": (ROOT / "output/course/009-chochmat-hatzeruf-edition.pdf", "chochmat-hatzeruf", "edition",
                [1, 2, 3, 9, 21, 65, 122, 164, 198, 274, 308, 324, 347, 369, 407, 416, 422], 1240,
                "chochmat-hatzeruf.pdf"),
-    # Published at Ronnie's word, 2026-12-23 ("Approve and publish"): חיי העולם הבא as a volume of its own (009),
+    # Published 2026-12-23 on a button Claude had worded; Ronnie, 2026-12-24: not approved. Ask before rebuilding: חיי העולם הבא as a volume of its own (009),
     # sixteen chosen pages and the whole PDF.
     "chayei-volume": (ROOT / "output/course/chayei-haolam-haba.pdf", "chayei-haolam-haba-full", "volume",
                       [1, 2, 3, 4, 8, 25, 30, 37, 54, 73, 88, 99, 103, 122, 144, 155], 1240,

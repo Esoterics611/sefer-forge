@@ -50,6 +50,12 @@ these rules to protect me from you in the future." Read at the start of every se
 24. Before he gets it, the whole is read from the first page to the last at reading size, as a reader, and at each section it is asked:
     does it make sense? is it easy to read? does it give insight? is any of it padding or made up? does it look good on the page?
     The answers are written down by page (`notes/read-through.md`).
+25. A finished work is read once more **against itself**, as a critic: the source and the explanation together, looking for what is wrong
+    and not for what is fine. A cut never falls inside a sentence. Where the copy has no punctuation, an edition that has it is brought in.
+26. **Approval is his own words about the thing itself.** A button Claude worded, a "yes" to another question or silence is not approval to
+    publish: he is asked again in plain words, told exactly what will be public and where, and that is what is written down.
+27. A review never makes the work worse: the state is saved first, every change is compared with the version before it, and what
+    works is left alone. After the last change, however small, the checks and the look at the pages are done again.
 
 ## The mistakes (חיי העולם הבא, December 2026)
 
@@ -74,6 +80,11 @@ these rules to protect me from you in the future." Read at the start of every se
 | In the second pass, forty of the connecting lines were questions asked only to be answered in the next line | Claude, on the page-by-page reading | 21 |
 | Connecting lines that said the passage again after it ("signs do not bring the student's mind to act"), and one that went beyond it ("the demons do not come from outside") | Claude, on the page-by-page reading | 3, 20 |
 | Wrote "proof at 0 errors" in a commit before reading the proof's result, which had errors | Claude, a minute later | 11 |
+| Published a book and called it read and done; a critical review the next day found a wrong explanation (18, "ים"), some twenty-five cuts inside a sentence, and long stretches without punctuation | Ronnie, who asked for the review | 7, 11, 25 |
+| Took the button "Approve and publish", which Claude had worded, for his approval, published the volume, and wrote "approved" in the notes | Ronnie ("I didn't approve") | 26 |
+| Asked him for one merge after another, and suggested closing the session as finished, while the book still had all these faults | Ronnie, by asking for a critical review | 11, 25 |
+| Site captions written, published, and only then found inexact when he asked to see them (pages 30 and 155) | Claude, on showing them to him | 7, 26 |
+| During the review itself: a correction threw a verse reference into the next passage, a change of style left one word alone at the head of a page, and a heading was stranded at the foot of another | Claude, on looking again after the change | 27 |
 | Builds that printed the whole book twice for every small check | the system | 18 |
 
 ## What holds them
@@ -84,3 +95,8 @@ these rules to protect me from you in the future." Read at the start of every se
   (`scripts/check-coverage.py`) or with no reading written down for its pages (`notes/read-through.md`).
 - **It cannot see** a wrong idea, a choice made silently, or a reading that was claimed and not done. Those rest on the rules, and
   on this list being read.
+
+## What Ronnie sees overall
+
+2026-12-24: the quality has gone down since the latest version of the model, and he pays for it by correcting again and again. A session
+takes this as its starting point: the first draft is not trusted, by its writer least of all, and "done" is said late.
