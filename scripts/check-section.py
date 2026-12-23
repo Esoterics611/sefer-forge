@@ -41,6 +41,7 @@ def check(path: Path) -> list[str]:
     b, r = module("build-course-he"), module("check-reckonings")
     b.MAIN[0] = book.get("main")
     b.load_completions(path.parent / book["completions"] if book.get("completions") else None)
+    b.load_nusach(path.parent / book["nusach"] if book.get("nusach") else None, b.WORKS[book["main"]] if book.get("main") else "")
     b.load_pointing(path.parent / book["pointing"] if book.get("pointing") else None, b.WORKS[book["main"]] if book.get("main") else "")
     with contextlib.redirect_stderr(io.StringIO()):
         b.prepare(path)

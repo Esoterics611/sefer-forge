@@ -1,4 +1,4 @@
-# חיי העולם הבא as a volume of its own (Ronnie, 2026-12-23): the whole text, completed from Gross's edition, with
+# חיי העולם הבא as a volume of its own (Ronnie, 2026-12-23): the whole text, in Amnon Gross's edition, with
 # the explanation; from סולם העליה and ספר הצירוף only the teachings a passage needs, each set just before it.
 # python scripts/build-course-he.py --book discourses/009-chochmat-hatzeruf/chayei-haolam-haba [--check]
 # → output/course/chayei-haolam-haba.pdf. The three-work book (course/edition/) is separate and is not touched.
@@ -6,11 +6,10 @@
 name: "chayei-haolam-haba"
 title: "חיי העולם הבא"
 subtitle: "לרבי אברהם אבולעפיה, עם ביאור"
-motto: "אשר הוא השורש והעיקר, ואלו כולם הם הפירושים עליו, להודיע סוד יחודו"
+motto: "אשר הוא השורש והעיקר ואשר כולם הם פירושים עליו להודיע סוד יחודו"
 motto_ref: "chayei 1.19"
 main: chayei
-completions: completions.yaml
-pointing: pointing.txt
+nusach: nusach.txt
 parts:
   - numbered: false
     files: [00-petach.md]

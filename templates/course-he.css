@@ -209,3 +209,7 @@ h2.newpage { break-before: page; }
 .volume .nusach:not(.cols) { border-right: 0; padding: 0; }
 .volume .nusach:not(.cols):not(.shir) p { border-right: 1.4pt solid var(--ink); padding: 0.5mm 6mm 2.2mm 0; margin: 0; break-inside: avoid; }
 .volume .nusach:not(.cols):not(.shir) p:last-child { padding-bottom: 0.5mm; }
+/* letters set in lines (פסקאות 4, 224-236): in the middle of the page, letter under letter */
+.volume .nusach .chart.rows .cr { justify-content: center; gap: 0 2.5mm; }
+.volume .nusach .chart.rows .cr span { min-width: 6mm; text-align: center; }
+.volume .nusach .chart.rows .cr span:only-child { margin: 0; }
