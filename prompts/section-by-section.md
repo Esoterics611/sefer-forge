@@ -32,7 +32,10 @@ session that stops can be taken up from the next line.
    for its sound, no line about the document itself.
 6. **Check** by script (quotations, reckonings, self-description), and mark the section in the tracker.
 7. **Give back**: a term the section explained enters the lexicon with its proof; what was newly understood enters the
-   understanding file, at its address. Then the next section.
+   understanding file, at its address.
+8. **Save**: `python scripts/section-done.py <work> <section> --note "..."` checks, marks, commits and pushes. What was found and
+   is not yet used goes into the work's `notes/knowledge.md` the moment it is found, never kept in the head (Ronnie, 2026-12-23:
+   "write frequently to disk so ... you don't lose intelligence and knowledge"). Then the next section.
 
 ## Each chapter, when its sections are checked
 

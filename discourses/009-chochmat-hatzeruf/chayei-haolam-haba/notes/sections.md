@@ -8,8 +8,8 @@ State: ☐ to write · ◐ written · ☑ checked.
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
-| 0.1 | — | How Abulafia is read | the signs of his writing and what each asks, with one passage opened step by step (187: every name of the fire is 359, שטן) |  | ☐ |
-| 0.2 | — | The book's path; the signs of the print | the movement of the ten chapters by paragraph; brackets, frames, margin numbers |  | ☐ |
+| 0.1 | — | How Abulafia is read | the signs of his writing and what each asks, with one passage opened step by step (187: every name of the fire is 359, שטן) |  | ☑ |
+| 0.2 | — | The book's path; the signs of the print | the movement of the ten chapters by paragraph; brackets, frames, margin numbers |  | ☑ |
 
 ## 1. פתיחת הספר
 
