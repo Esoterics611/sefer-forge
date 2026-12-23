@@ -285,3 +285,6 @@ The line numbers are Gross's; the first words say the paragraph.
 [L19635] אתה בן אדם אם תבקש את
    552 בשר ודם · מלאכי המות · פרטי החמר · כל אבר פרטי · חמר הפרידה · חמר מים רוח · והחכמה רוח מרוח · החכמה דעת · הדעת חכמה
    666 יתרון · כל התורה · הגלגל העשירי
+
+- 1.181 (Gross p. עה, seen): "והנה אש"ר אזכי"ר א"ת שמ"י, באש"ר תזכי"ר שמ"י, והסוד ברא"ש תזכי"ר שמ"י", without את: all three 1490. The typed copy added את.
+- 1.180 (Gross p. עד, his note): קמץ and צירי are lines (ו), 12; חולם, חיריק, שורק are points (י), 30; together 42.

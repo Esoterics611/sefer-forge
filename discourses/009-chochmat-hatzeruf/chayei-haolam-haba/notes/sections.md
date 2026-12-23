@@ -114,11 +114,11 @@ State: ☐ to write · ◐ written · ☑ checked.
 | 8.5 | 169 | Six names, eighteen breaths | 320, 314, 84, 246 |  | ☑ |
 | 8.6 | 170 | Breath and vowel | each letter's own vowel; the first six names pointed | the five vowels (סולם 10.2-10.3; head figure) | ☑ |
 | 8.7 | 171 | One letter: three stages |  | the rests (סולם 10.18-10.19) | ☑ |
-| 8.8 | 172-174 | Twelve breaths | 818, 828 (new; corrects the old explanation) |  | ☐ |
-| 8.9 | 175-177 | The two nostrils, the two כרובים | 824, 678, 445 (new) |  | ☐ |
-| 8.10 | 178 | קמץ and צירי | fourteen phrases of 230; the open one solved |  | ☐ |
-| 8.11 | 179-180 | חיריק, שורק, and six ends | 42 |  | ☐ |
-| 8.12 | 181-182 | When nothing comes | אבו"א = 10, the ten names (was open: solved) |  | ☐ |
+| 8.8 | 172-174 | Twelve breaths | 818, 828 (new; corrects the old explanation) |  | ☑ |
+| 8.9 | 175-177 | The two nostrils, the two כרובים | 824, 678, 445 (new) |  | ☑ |
+| 8.10 | 178 | קמץ and צירי | fourteen phrases of 230; the open one solved |  | ☑ |
+| 8.11 | 179-180 | חיריק, שורק, and six ends | 42 |  | ☑ |
+| 8.12 | 181-182 | When nothing comes | אבו"א = 10, the ten names (was open: solved) |  | ☑ |
 
 ## 9. החותמות והעיגולים
 
