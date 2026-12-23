@@ -124,21 +124,21 @@ State: ☐ to write · ◐ written · ☑ checked.
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
-| 9.1 | 183 | Five circles; the banners | 476; ל"ב ע"ב = 104 = four times the Name (was open: solved) |  | ☐ |
-| 9.2 | 184 | תלי, גלגל, לב |  |  | ☐ |
-| 9.3 | 185 | The letters in the vision | the mountain, 216; the prophet's משל |  | ☐ |
-| 9.4 | 186 | פרוזדור and טרקלין | 307, 558 |  | ☐ |
-| 9.5 | 187 | The fire; the body's measures; the first point | 359, 814 (new) |  | ☐ |
-| 9.6 | 188-192 | The points of the body | the nine in order; 417 (new) |  | ☐ |
-| 9.7 | 193-194 | The names of the parts in five ways | figure |  | ☐ |
-| 9.8 | 195a | The numbers of a house | 1080, 1296, 135, 234 |  | ☐ |
-| 9.9 | 195b | Why the last is in Aramaic | קמא = מצוה, מציעא = סוד מצוה, בתרא = סבת מצוה (new: his own question answered) |  | ☐ |
-| 9.10 | 195c-201 | The six seals, straight | the table |  | ☐ |
-| 9.11 | 202-203 | The five and the one; מימינו אש דת למו | 105, 25, 26 = 156 (was open: solved); 937; 430 |  | ☐ |
-| 9.12 | 204-212 | The seals inverted; twelve in all | 744; the circles of יהו"ה |  | ☐ |
-| 9.13 | 213 | The numbers of the circles | 747 from 3744 (was open: solved); 372, 144, 576 |  | ☐ |
-| 9.14 | 214 | חול וקודש, and the warning to study them | 484, 1134 |  | ☐ |
-| 9.15 | 215-216 | The circles of אהי"ה; half a Name | 453 proves תמו"ז |  | ☐ |
+| 9.1 | 183 | Five circles; the banners | 476; ל"ב ע"ב = 104 = four times the Name (was open: solved) |  | ☑ |
+| 9.2 | 184 | תלי, גלגל, לב |  |  | ☑ |
+| 9.3 | 185 | The letters in the vision | the mountain, 216; the prophet's משל |  | ☑ |
+| 9.4 | 186 | פרוזדור and טרקלין | 307, 558 |  | ☑ |
+| 9.5 | 187 | The fire; the body's measures; the first point | 359, 814 (new) |  | ☑ |
+| 9.6 | 188-192 | The points of the body | the nine in order; 417 (new) |  | ☑ |
+| 9.7 | 193-194 | The names of the parts in five ways | figure |  | ☑ |
+| 9.8 | 195a | The numbers of a house | 1080, 1296, 135, 234 |  | ☑ |
+| 9.9 | 195b | Why the last is in Aramaic | קמא = מצוה, מציעא = סוד מצוה, בתרא = סבת מצוה (new: his own question answered) |  | ☑ |
+| 9.10 | 195c-201 | The six seals, straight | the table |  | ☑ |
+| 9.11 | 202-203 | The five and the one; מימינו אש דת למו | 105, 25, 26 = 156 (was open: solved); 937; 430 |  | ☑ |
+| 9.12 | 204-212 | The seals inverted; twelve in all | 744; the circles of יהו"ה |  | ☑ |
+| 9.13 | 213 | The numbers of the circles | 747 from 3744 (was open: solved); 372, 144, 576 |  | ☑ |
+| 9.14 | 214 | חול וקודש, and the warning to study them | 484, 1134 |  | ☑ |
+| 9.15 | 215-216 | The circles of אהי"ה; half a Name | 453 proves תמו"ז |  | ☑ |
 
 ## 10. השמות העצמיים
 

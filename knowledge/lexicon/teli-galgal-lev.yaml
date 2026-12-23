@@ -1,0 +1,19 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: תלי, גלגל, לב
+forms:
+- תלי וגלגל ולב
+- תלי גלגל לב
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'שלשה עדים: תלי בעולם, גלגל בשנה, לב בנפש. בחיי העולם הבא הלב לבדו במלחמה: מנצח והוא מלך על כולם, או
+    עבד נמכר לכולם.'
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.184'
+    quote: שלש עדים נאמנים יש לאלוה ית"ש בעולמו והם תלי וגלגל ולב
+  - work: chayei-haolam-haba
+    ref: '1.184'
+    quote: ואם ינצחוהו הוא עבד נמכר לכולם
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

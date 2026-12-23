@@ -288,3 +288,8 @@ The line numbers are Gross's; the first words say the paragraph.
 
 - 1.181 (Gross p. עה, seen): "והנה אש"ר אזכי"ר א"ת שמ"י, באש"ר תזכי"ר שמ"י, והסוד ברא"ש תזכי"ר שמ"י", without את: all three 1490. The typed copy added את.
 - 1.180 (Gross p. עד, his note): קמץ and צירי are lines (ו), 12; חולם, חיריק, שורק are points (י), 30; together 42.
+
+- 1.183 (Gross p. עו, seen): לח"ש בקו"ל, בדע"ת, עת"ו, משקו"ל, משקל"ו, מנפש"ו, ומנפ"ש, מנש"ם בד"ם: all 476, with כד בתים and עבד משכיל. The typed copy's words hid it.
+- 1.195 "ובכלל צור ישראל": the total of the five letters, 216 × 27 = 5832 → 837 = צור ישראל. Then house by house: 45, 135, 189 = מחנה אלהים, 234 = דרכי, 243 = חק הכללים, each sum added to the last.
+- 1.202: five whole names 5 × 26 = 130 = סיני = סלם = כל היהודים = הכל בחכמה.
+- 1.186: why פרוזדור (503) "שוה למלך וגבור" (307) is not found; 307 is הבקר.
