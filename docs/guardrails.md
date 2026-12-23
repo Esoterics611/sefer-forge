@@ -1,0 +1,83 @@
+# Guardrails: what went wrong, and the rules that protect Ronnie from it
+
+Ronnie, 2026-12-23: "i want a list of all your mistakes, all the rails and cautions i gave you for future sessions ... i want
+these rules to protect me from you in the future." Read at the start of every session on every work (the hook
+`.claude/hooks/guard.py` says so). **A new mistake he stops, or that Claude finds, is added here the same day, with its rule.**
+
+## The rules
+
+**Truth**
+1. Nothing from memory. Every meaning, claim, place of a verse, word of another language or number stands at an address in
+   `sources/`, in the lexicon, in an understanding file, or was computed now. "I think I know this" is the sign to look it up.
+2. Read the text itself before writing on it, open in front of you, not a note or a summary of it. After the context is
+   compacted, read it again.
+3. Explain what is there; add no idea of your own, however fitting. After writing, each sentence is asked: where does the text
+   say this? A sentence with no answer is cut.
+4. What was not found is said to be not found. It is not smoothed over in the work, and he is told.
+5. Do not soften or improve what the author says.
+
+**His decisions**
+6. Scope, which text prints, what is cut or left out of what he asked, a change to something he set, publishing, `main`, prices:
+   asked, with a recommendation, when it comes up and not in the last message.
+7. The work he said to leave as it is stays as it is.
+
+**Speaking to him**
+8. Before a long work: the plan, in detail, that shows it was understood. The task list: every section, by its name.
+9. During it: a line or two at each section, what is done, what is next, what is wrong. Never a long silence.
+10. A finding that changes the plan, and a mistake, are told when found.
+11. "Done", "checked", "I read it", "I looked at every page" are said only of what was done, in the way the words mean. A script's
+    0 errors is not a reading. Thumbnails are not looking at a page. Part done is said as part done.
+12. Numbers told to him are counted, not recalled.
+
+**The way of working**
+13. Small sections, one at a time, full attention on each: read, look up, compute, write, read back, check, mark, tell him. Never
+    a chapter in one go and fifteen sections marked together.
+14. While writing, only the writing. Small fixes and the look go on a list and are done together at the end; an error of
+    meaning is corrected at once.
+15. Write to disk often, and what was understood too (lexicon, understanding file, tracker), so that nothing is lost.
+16. Read the repo's standards for the kind of work **before** starting it, and hold the work against them before handing it over.
+17. Stop before each section: is this what he asked, in his words?
+18. Slow commands: a fast check while working, the full build at the end.
+
+**The page and the reader**
+19. The whole point is that it is easy to read. A source text is never a block: it is broken where its thought turns, no piece over
+    60 words, and a line stands between pieces where the reader needs the connection, the unsaid step or the hidden meaning.
+20. That line never repeats the words beside it, and is never put there to fill.
+21. An explanation gives what the reader would not get alone. No filler, no talk for its own sake, no phrases for effect ("not this
+    but that", a question asked in order to answer it, a grand closing line), no sales language, nothing that sounds generated.
+22. No document describes itself.
+23. The look is up to the house standard (`docs/print-standard.md`) without his having to say so.
+24. Before he gets it, the whole is read from the first page to the last at reading size, as a reader, and at each section it is asked:
+    does it make sense? is it easy to read? does it give insight? is any of it padding or made up? does it look good on the page?
+    The answers are written down by page (`notes/read-through.md`).
+
+## The mistakes (חיי העולם הבא, December 2026)
+
+| What happened | Who caught it | Rule |
+|---|---|---|
+| Started a book-length work with no plan shown, a thin task list, and long silences | Ronnie, more than once | 8, 9 |
+| Wrote on Abulafia before gathering what the repo already understood of him | Ronnie | 1, 16 |
+| Statements from memory: that three verses stand one after another; how final letters are counted "as the book says" | Claude, after his rule | 1 |
+| Two quotations with words the text does not have | the guard | 1 |
+| A wrong page number in Gross; "17 teachings" that were 15; "sixteen phrases" that were twelve | Claude | 12 |
+| Marked the text complete before it had been checked against the source | Claude | 11 |
+| Stopped the writing again and again for spacing and figure sizes | Ronnie | 14 |
+| The end of chapter 8 written from notes, the text not open: it softened what the author says of the one who recites, and gave two phrases a number they do not have | Claude, on reading back | 2, 5 |
+| Ideas of its own set beside the text: that day and night are equal in ניסן and תשרי, a light by which the priest sees, who completes the seventh day, a meaning for the crowned letters | Claude, on reading back | 3 |
+| Chapters 7 to 10 written almost a chapter at a time, up to fifteen sections marked together, though the rule was one | not caught until this list | 13 |
+| Two of the planned teachings left out, and he was told only at the end | Claude | 6 |
+| Left the original text in blocks, 126 of them over 60 words and one of 442, though the repo's rule was to split a long stretch, and handed it over | Ronnie | 16, 19 |
+| Told him the pages had been looked at: they were looked at small, many to an image, which hides exactly this | Ronnie, by what he saw | 11, 24 |
+| Told him it had been read as a student: chapters 0 to 6 were read again, 7 to 10 only as they were written | not caught until this list | 11, 24 |
+| Passed a check it had written itself and took "0 errors" for good | Ronnie | 11 |
+| Sentences built for effect ("the reversal is not an ornament") | Claude, on reading back | 21 |
+| Builds that printed the whole book twice for every small check | the system | 18 |
+
+## What holds them
+
+- **The hook** (`.claude/hooks/guard.py`) sees: words not in the source and wrong numbers, the moment a chapter changes; silence;
+  too much written without a mark in the tracker; publishing, `main`, prices; the works to be left alone; a PDF sent without a
+  proof at 0 errors; and, for a volume of a work, a PDF sent with a block of the source over 60 words
+  (`scripts/check-coverage.py`) or with no reading written down for its pages (`notes/read-through.md`).
+- **It cannot see** a wrong idea, a choice made silently, or a reading that was claimed and not done. Those rest on the rules, and
+  on this list being read.

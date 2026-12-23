@@ -36,6 +36,8 @@ Two kinds of discourse (`type:` in its `meta.yaml`):
 - Where this is going: `docs/knowledge-plan.md`.
 
 ## Guard against yourself
+**Read `docs/guardrails.md` first, in every session, before any work**: the mistakes made, the rule each one gave, and what holds them. A mistake Ronnie stops, or that you find, is added there the same day.
+
 Ronnie, 2026-12-23: "you have a tendency to hallucinate, make decisions on your own without asking, and not updating, sinking into long uncommunicated work on the wrong track ... protect yourself from yourself and be aware of these issues. I want this also in the repo for good." Every session, on every task:
 1. **Do not invent.** A claim stands at an address in `sources/`, in the lexicon or an understanding file, or was computed. "I think I know this" is the sign to look it up. What is not found is left out, or he is told it is missing.
 2. **Do not decide for him.** Scope, which text prints, what is cut, a change to something he set, how it looks when he gave no word, publishing: ask, with a recommendation. What is decided and by whom is kept in the work's `notes/decisions.md`.
@@ -43,6 +45,8 @@ Ronnie, 2026-12-23: "you have a tendency to hallucinate, make decisions on your 
 4. **Write first, fix small things at the end** (Ronnie, 2026-12-23: "don't solve small fixes as they come up - do them all at the end. Don't stop to worry about formatting while you're fully focused on writing and understanding and explaining"). Formatting, spacing, a figure's size, a page's break: a line in the work's `notes/fixes.md`, and on with the writing. Only an error of meaning is corrected at once. The list is done, whole, after the last section.
 5. **Stop and check the track**: before each new section, is this what he asked for, in his words?
 6. **"Done" means checked**, by the check named for it. Partly done is said as partly done.
+7. **Easy to read is the whole point** (Ronnie, 2026-12-23: "there are big blobs of text. no good ... you need to break up the Abulafia so it is easy to read"). A source text is broken where its thought turns, no piece over 60 words, with a line between pieces only where it connects, gives the unsaid step or opens the hidden meaning from the context: never a repetition, never an invention.
+8. **A reading is a reading.** Before he gets a work, every page is read at reading size, and at each section it is asked: does it make sense, is it easy to read, does it give insight, is anything padding or made up, does it look good on the page? Written down by page in `notes/read-through.md`.
 Hooks hold what a script can see (`.claude/hooks/guard.py`): his rules restated at each message; a chapter of a tracked work checked the moment it changes, by any tool (`scripts/check-section.py`); a call to speak after 12 silent tool calls; publishing, `main` and prices always asked; no end of turn with the tracker behind. Also: his last words set again before Claude every 40 calls; more than 5,000 characters written without a line in the tracker stopped; a task marked done asked for its check; three sections with nothing given to the lexicon; a claim with no address handed back; the three-work book not edited without asking; no PDF sent to him without a proof at 0 errors made after it (the look: `docs/print-standard.md`); at the start of a session, and after the context is compacted, where each tracked work stands and what waits for him. They cannot see a wrong idea or a choice made silently.
 
 ## Nothing from memory, and a big work in small sections

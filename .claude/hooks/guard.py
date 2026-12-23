@@ -17,7 +17,9 @@ What each event does (.claude/settings.json):
                      "Done": a task marked completed must name the check that proved it. Knowledge: SECTIONS sections
                      checked and nothing given to the lexicon. Works that are not to change (KEEP): any change is reported.
 - PreToolUse (files) a file under KEEP is not edited without asking him.
-- PreToolUse (send)  a PDF of output/ goes to him only with a proof (scripts/proof-pdf.py) made after it, at 0 errors.
+- PreToolUse (send)  a PDF of output/ goes to him only with a proof (scripts/proof-pdf.py) made after it, at 0 errors; a volume
+                     of a work also with no block of the source over 60 words, whole (scripts/check-coverage.py), and with the
+                     reading of its pages written down after the last change (notes/read-through.md).
 - SessionStart       (also after the context is compacted) where each tracked work stands, its next section, and what waits
                      for his decision.
 - Stop               a chapter changed and its tracker did not: the turn does not end until the tracker says where it stands.
@@ -40,7 +42,10 @@ RULES = ("Guard (Ronnie, 2026-12-23; CLAUDE.md, Guard against yourself): 1. Noth
          "his (scope, text, wording he set, what is cut, publishing) is asked, not made. 3. Tell him where the work stands "
          "as it goes, in a line or two, also what went wrong; done means checked. 4. Small sections, one at a time, "
          "the tracker kept current. 5. While writing, only the writing: small fixes and the look go to notes/fixes.md and are "
-         "done together at the end; an error of meaning is corrected at once.")
+         "done together at the end; an error of meaning is corrected at once. 6. Easy to read is the whole point: a source text "
+         "is broken where its thought turns, no piece over 60 words, a line between pieces only where it connects or explains. "
+         "7. 'Checked', 'read', 'looked at' are said only of what was really done; before he gets it, every page is read at "
+         "reading size. All of it, with the mistakes that made it: docs/guardrails.md.")
 HIS = re.compile(r"deploy-site\.sh|git\s+push\b[^\n;|&]*\b(?:main|master)\b|git\s+merge\b|/pulls/\d+/merge|dedications\.yaml")
 
 
@@ -140,7 +145,8 @@ def main() -> int:
         say(name, RULES)
         return 0
     if name == "SessionStart":
-        say(name, RULES + "\n" + standing())
+        say(name, RULES + "\nRead docs/guardrails.md now, before any work: the mistakes made and the rules that came of them. "
+            "A new mistake is added there the same day.\n" + standing())
         return 0
     if name == "PreToolUse" and ev.get("tool_name") == "SendUserFile":
         bad = []
@@ -153,6 +159,17 @@ def main() -> int:
                 bad.append(f"{p.name}: no proof made after it")
             elif not re.search(r"\b0 error\(s\)", r.read_text(encoding="utf-8")):
                 bad.append(f"{p.name}: its proof has errors")
+            for w in works():
+                bk = w / "book.yaml"
+                if not bk.exists() or not re.search(rf"^name: *{re.escape(p.stem)} *$", bk.read_text(encoding="utf-8"), flags=re.M):
+                    continue
+                c = subprocess.run([sys.executable, str(ROOT / "scripts" / "check-coverage.py"), str(w)], cwd=ROOT,
+                                   capture_output=True, text=True, timeout=60)
+                if c.returncode:
+                    bad.append(f"{p.name}: " + (c.stdout or c.stderr).strip()[-400:])
+                log = w / "notes" / "read-through.md"
+                if not log.exists() or max(x.stat().st_mtime for x in chapters(w)) > log.stat().st_mtime:
+                    bad.append(f"{p.name}: no reading of its pages written down after the last change (notes/read-through.md)")
         if bad:
             print(json.dumps({"hookSpecificOutput": {"hookEventName": name, "permissionDecision": "deny",
                               "permissionDecisionReason": "Not ready for Ronnie (docs/print-standard.md): " + "; ".join(bad)}}))

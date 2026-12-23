@@ -60,6 +60,17 @@ for k in keys:
         print(f"  {k}: {diff or 'the words are not in their order'}")
 src = [w for k in keys for w in W(S.text(work, k))]
 got = [w for v in got.values() for w in v]
+LONG = 60          # words: a piece of the text longer than this is a block the reader is lost in (Ronnie, 2026-12-23)
+long = []
+for d in re.findall(r'<div class="nusach">(.*?)</div>', page, re.S):
+    for x in re.findall(r"<p[^>]*>(.*?)</p>", d, re.S):
+        n = len(re.sub(r"<[^>]+>", " ", x).split())
+        m = re.search(r'class="pn">(\d+)', x)
+        now = m[1] if m else now
+        if n > LONG:
+            long.append(f"{now} ({n})")
+print(f"pieces over {LONG} words: {len(long)}" + (": " + ", ".join(long) if long else ""))
+bad += len(long)
 print(f"{len(S.paragraphs(work))} paragraphs, {len(src)} words of the source, {len(got)} printed; {bad} paragraph(s) differ "
       "from the source with its completions")
 sys.exit(1 if bad else 0)

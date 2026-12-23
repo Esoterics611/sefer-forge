@@ -332,6 +332,7 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
                 PROBLEMS.append(f"{where}: @{key} {k}: “{upto}” not found after what is already set")
                 continue
             end = span[1]
+            end += len(re.match(r"[\])\"'.,:;?!]*", t[end:]).group(0))     # the marks that close the words
             if t.rfind("⟦", 0, end) > t.rfind("⟧", 0, end):   # a cut inside a chart takes the chart whole
                 end = t.index("⟧", end) + 1
         if start == 0:
@@ -353,6 +354,11 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
             if line and FIGURE_LETTER.fullmatch(piece):
                 piece = ""                 # a line holding only a letter of the figure
         piece = piece if start == 0 else piece.lstrip(".,:; ")
+        for o, c in ("[]", "()"):                    # an addition cut in two is closed and opened again
+            if t[:start].count(o) > t[:start].count(c) and start:
+                piece = o + piece
+            if t[:end].count(o) > t[:end].count(c):
+                piece += c
         run = LINES.get((key, k))
         if run is not None and paras and paras[-1][3] == run:  # a line runs on from the line before
             pk, pfirst, ppiece, _ = paras[-1]
@@ -362,7 +368,7 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
     cls = "nusach" + {"שיר": " shir", "טורים": " cols"}.get(mode or "", "")
     out = []
     for k, first, piece, _ in paras:
-        num = f'<span class="pn">{k.split(".")[-1]}</span>' if first else '<span class="pn">…</span>'
+        num = f'<span class="pn">{k.split(".")[-1]}</span>' if first else ("" if COMPLETED else '<span class="pn">…</span>')
         out.append(nusach_html(piece, num, mode))
     return f'\n<div class="{cls}">\n' + "\n".join(out) + "\n</div>\n"
 
@@ -437,6 +443,17 @@ def prepare(md: Path) -> str:
     text = md.read_text(encoding="utf-8")
     text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
     text = INCLUDE.sub(lambda m: included(md, m.group(1), m.group(2)), text)
+    lines, last = [], None
+    for line in text.split("\n"):
+        m = TEXTLINE.match(line)
+        if m:
+            last = (m.group(1), m.group(3) or m.group(2))
+        elif last and line.startswith("@| "):
+            line = f"@{last[0]} {last[1]} עד: {line[3:].strip()}"
+        elif last and line.strip() == "@.":
+            line = f"@{last[0]} {last[1]}"
+        lines.append(line)
+    text = "\n".join(lines)
     out, block = [], []
 
     def flush():
@@ -465,6 +482,8 @@ def prepare(md: Path) -> str:
         out.append(line)
     flush()
     text = "\n".join(out)
+    # pieces of the text with nothing between them stand along one rule
+    text = re.sub(r'\n</div>\s*<div class="nusach">\n', "\n", text)
 
     def inline(m):
         r = REF.match(m.group(3))
@@ -605,14 +624,21 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     h = OUT / "html" / f"{name}.html"
     h.write_text(doc, encoding="utf-8")
     pdf = OUT / f"{name}.pdf"
+    if HTML_ONLY:
+        return pdf, toc
     subprocess.run([BCP.RP.R.chrome(), "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--no-sandbox",
                     "--allow-file-access-from-files", "--generate-pdf-document-outline",
+                    "--disable-background-networking", "--disable-component-update",
                     f"--print-to-pdf={pdf.resolve()}", str(h.resolve())], check=True, capture_output=True)
     return pdf, toc
 
 
+HTML_ONLY = False          # --html: the pages written and checked, not printed
+
+
 def main(argv: list[str]) -> int:
-    global BOOK
+    global BOOK, HTML_ONLY
+    HTML_ONLY = "--html" in argv or "--check" in argv
     only = int(argv[argv.index("--part") + 1]) if "--part" in argv else None
     if "--book" in argv:
         BOOK = (Path.cwd() / argv[argv.index("--book") + 1]).resolve()
@@ -622,7 +648,7 @@ def main(argv: list[str]) -> int:
         for p in dict.fromkeys(PROBLEMS):
             print("  " + p)
         return 1
-    if "--check" in argv:
+    if HTML_ONLY:
         print("every quotation found at its address")
         return 0
     import pymupdf

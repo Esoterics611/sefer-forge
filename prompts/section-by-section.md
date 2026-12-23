@@ -37,6 +37,14 @@ session that stops can be taken up from the next line.
    is not yet used goes into the work's `notes/knowledge.md` the moment it is found, never kept in the head (Ronnie, 2026-12-23:
    "write frequently to disk so ... you don't lose intelligence and knowledge"). Then the next section.
 
+## The text itself is broken up
+
+A paragraph of the source over 60 words is set in pieces, cut where its thought turns (Ronnie, 2026-12-23). In a volume built by
+`scripts/build-course-he.py`: `@chayei 1.N עד: <last words>` opens it, `@| <last words>` carries it on, `@.` sets its rest; pieces
+with nothing between them stand as paragraphs along one rule. Between two pieces a line stands only where the reader needs one:
+the step the text leaves out, what a word points back to, what a number has just said, why the next thing follows. It rests on the
+text, does not repeat it, and is not put there to fill. `scripts/check-coverage.py` refuses a longer piece.
+
 ## The look, at the end
 
 While the sections are written, nothing stops for the look: a fault seen in passing (a break, a size, a caption) is a line in the
