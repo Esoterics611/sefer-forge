@@ -161,7 +161,7 @@ def main() -> int:
                 bad.append(f"{p.name}: its proof has errors")
             for w in works():
                 bk = w / "book.yaml"
-                if not bk.exists() or not re.search(rf"^name: *{re.escape(p.stem)} *$", bk.read_text(encoding="utf-8"), flags=re.M):
+                if not bk.exists() or not re.search(rf'^name: *"?{re.escape(p.stem)}"? *$', bk.read_text(encoding="utf-8"), flags=re.M):
                     continue
                 c = subprocess.run([sys.executable, str(ROOT / "scripts" / "check-coverage.py"), str(w)], cwd=ROOT,
                                    capture_output=True, text=True, timeout=60)

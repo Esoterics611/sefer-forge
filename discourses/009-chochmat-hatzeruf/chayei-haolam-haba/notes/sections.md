@@ -157,3 +157,19 @@ State: ☐ to write · ◐ written · ☑ checked.
 | 10.11 | 244-249 | The priests' blessing |  |  | ☑ |
 | 10.12 | 250-265 | The closing poem | the acrostic |  | ☑ |
 | 10.13 | 266-268 | The seal | 151 |  | ☑ |
+
+## Second pass (Ronnie, 2026-12-23): the text broken up and connected
+
+| # | Chapter | What | Findings | State |
+|---|---|---|---|---|
+| 201.1 | 1 | no piece over 60 words; the lines between explain or connect |  | ☑ |
+| 202.1 | 2 | no piece over 60 words; the lines between explain or connect |  | ☑ |
+| 203.1 | 3 | no piece over 60 words; the lines between explain or connect |  | ☑ |
+| 204.1 | 4 | no piece over 60 words; the lines between explain or connect |  | ☑ |
+| 205.1 | 5 | no piece over 60 words; the lines between explain or connect |  | ☑ |
+| 206.1 | 6 | no piece over 60 words; the lines between explain or connect |  | ☑ |
+| 207.1 | 7 | no piece over 60 words; the lines between explain or connect |  | ☑ |
+| 208.1 | 8 | no piece over 60 words; the lines between explain or connect |  | ☑ |
+| 209.1 | 9 | no piece over 60 words; the lines between explain or connect |  | ☑ |
+| 210.1 | 10 | no piece over 60 words; the lines between explain or connect |  | ☑ |
+| 220.1 | all | read page by page at reading size (notes/read-through.md) |  | ☐ |
