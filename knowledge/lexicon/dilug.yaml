@@ -1,0 +1,19 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: דילוג וקפיצה
+forms:
+- דילוג וקפיצה
+- דילוג המחשבה
+- הדילוג והקפיצה
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'המעבר מדרך לדרך: צירוף, גימטריא, נוטריקון, חילוף ומילוי, זה אחר זה. תכלית הדרכים כולן.'
+  rests_on:
+  - work: sulam-haaliyah
+    ref: '9.1'
+    quote: ולדלג בכל אלו הדרכים ולקפוץ בהם מדרך אחת אל דרך אחר
+  - work: chayei-haolam-haba
+    ref: '1.137'
+    quote: ועוד מודיעים בדילוג המחשבה ציורם
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

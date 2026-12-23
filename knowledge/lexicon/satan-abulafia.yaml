@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שטן (שכל, טבע, נפש)
+forms:
+- שט"ן
+- משטין
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'נוטריקון שכל טבע נפש: שלשת כחות האדם עצמו כשהם מונעים את השפע. מונע הכל הוא שטן גמור; מונע מעט הוא מלאך
+    ששב להיות עוזר. המזכיר את השם כדי להכריח את הטבע נקרא בשמו.'
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.139'
+    quote: בנוטריקון שכל טבע נפש והוא שט"ן
+  - work: chayei-haolam-haba
+    ref: '1.139'
+    quote: ואם ימנע את השפע מכל השגה לגמרי הוא שט"ן גמור
+  - work: chayei-haolam-haba
+    ref: '1.140'
+    quote: כי אין דרכו אלא ניסיון
+related:
+- nisayon
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

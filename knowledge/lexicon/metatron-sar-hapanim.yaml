@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מטטרון, שר הפנים
+forms:
+- מטטרון
+- מטטרו"ן
+- שר הפנים
+- שרו של עולם
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: שמו של השכל הפועל. מטטרון שוה לשדי, 314; אל"ף למ"ד שי"ן יו"ד דל"ת שוה למטטרון שר הפנים, 999. השר השולט
+    על דעת האדם, הדן אותו, והוא תכלית ההשגה.
+  rests_on:
+  - work: sefer-hatzeruf-pdf
+    ref: '1.11'
+    quote: מטטרון הידוע הנקרא שכל הפועל ושר הפנים
+  - work: chayei-haolam-haba
+    ref: '1.124'
+    quote: גימ' מטטרו"ן שר הפנים
+  - work: chayei-haolam-haba
+    ref: '1.140'
+    quote: שר שולט ומושל על דעת האדם
+related:
+- sechel-hapoel
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

@@ -78,11 +78,11 @@ State: ☐ to write · ◐ written · ☑ checked.
 | 6.7 | 130-132 | The tools; the two orders of the alphabet; the river | 233, 255, 623 (was open: solved) |  | ☑ |
 | 6.8 | 133 | סנדלפון | 280, 162, 192 |  | ☑ |
 | 6.9 | 134 | The Name in the blood, heart and brain | מ"ה and כ"ה letters; 44, 86 |  | ☑ |
-| 6.10 | 135 | The birth of the body and of the letters | הצנור / הרצון / הנוצר, the same letters |  | ☐ |
-| 6.11 | 136 | The turning of letters; three מילות | 541, 314, 233 |  | ☐ |
-| 6.12 | 137 | How thought leaps | יעקב, ישראל | skipping (סולם 9.1; figure) | ☐ |
-| 6.13 | 138-139 | Turning letters every day; שטן | 450; ענג / נגע | right and left: the six houses of כתר (ספר הצירוף 1.7-1.11; figure) | ☐ |
-| 6.14 | 140 | The one who rules the mind; the trial | 860, 208, 623 (860 was open: solved) |  | ☐ |
+| 6.10 | 135 | The birth of the body and of the letters | הצנור / הרצון / הנוצר, the same letters |  | ☑ |
+| 6.11 | 136 | The turning of letters; three מילות | 541, 314, 233 |  | ☑ |
+| 6.12 | 137 | How thought leaps | יעקב, ישראל | skipping (סולם 9.1; figure) | ☑ |
+| 6.13 | 138-139 | Turning letters every day; שטן | 450; ענג / נגע | right and left: the six houses of כתר (ספר הצירוף 1.7-1.11; figure) | ☑ |
+| 6.14 | 140 | The one who rules the mind; the trial | 860, 208, 623 (860 was open: solved) |  | ☑ |
 
 ## 7. מסירת החכמה
 
