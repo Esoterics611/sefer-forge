@@ -107,13 +107,13 @@ State: ☐ to write · ◐ written · ☑ checked.
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
-| 8.1 | 167a | The preparation | why each thing | the ladder and the order of training (סולם 11.4, 11.10; figure) | ☐ |
-| 8.2 | 167b | Combining in writing | the sign that it has reached him |  | ☐ |
-| 8.3 | 167c | What is seen, and its solving |  |  | ☐ |
-| 8.4 | 168 | The fear and the return |  | the return to the body (סולם 11.8) | ☐ |
-| 8.5 | 169 | Six names, eighteen breaths | 320, 314, 84, 246 |  | ☐ |
-| 8.6 | 170 | Breath and vowel | each letter's own vowel; the first six names pointed | the five vowels (סולם 10.2-10.3; head figure) | ☐ |
-| 8.7 | 171 | One letter: three stages |  | the rests (סולם 10.18-10.19) | ☐ |
+| 8.1 | 167a | The preparation | why each thing | the ladder and the order of training (סולם 11.4, 11.10; figure) | ☑ |
+| 8.2 | 167b | Combining in writing | the sign that it has reached him |  | ☑ |
+| 8.3 | 167c | What is seen, and its solving |  |  | ☑ |
+| 8.4 | 168 | The fear and the return |  | the return to the body (סולם 11.8) | ☑ |
+| 8.5 | 169 | Six names, eighteen breaths | 320, 314, 84, 246 |  | ☑ |
+| 8.6 | 170 | Breath and vowel | each letter's own vowel; the first six names pointed | the five vowels (סולם 10.2-10.3; head figure) | ☑ |
+| 8.7 | 171 | One letter: three stages |  | the rests (סולם 10.18-10.19) | ☑ |
 | 8.8 | 172-174 | Twelve breaths | 818, 828 (new; corrects the old explanation) |  | ☐ |
 | 8.9 | 175-177 | The two nostrils, the two כרובים | 824, 678, 445 (new) |  | ☐ |
 | 8.10 | 178 | קמץ and צירי | fourteen phrases of 230; the open one solved |  | ☐ |
