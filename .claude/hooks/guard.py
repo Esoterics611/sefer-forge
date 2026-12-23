@@ -17,6 +17,7 @@ What each event does (.claude/settings.json):
                      "Done": a task marked completed must name the check that proved it. Knowledge: SECTIONS sections
                      checked and nothing given to the lexicon. Works that are not to change (KEEP): any change is reported.
 - PreToolUse (files) a file under KEEP is not edited without asking him.
+- PreToolUse (send)  a PDF of output/ goes to him only with a proof (scripts/proof-pdf.py) made after it, at 0 errors.
 - SessionStart       (also after the context is compacted) where each tracked work stands, its next section, and what waits
                      for his decision.
 - Stop               a chapter changed and its tracker did not: the turn does not end until the tracker says where it stands.
@@ -139,6 +140,21 @@ def main() -> int:
         return 0
     if name == "SessionStart":
         say(name, RULES + "\n" + standing())
+        return 0
+    if name == "PreToolUse" and ev.get("tool_name") == "SendUserFile":
+        bad = []
+        for f in (ev.get("tool_input") or {}).get("files", []):
+            p = (ROOT / f) if not Path(f).is_absolute() else Path(f)
+            if p.suffix != ".pdf" or not p.exists() or not p.resolve().is_relative_to(ROOT / "output"):
+                continue
+            r = p.with_suffix(".proof.md")
+            if not r.exists() or r.stat().st_mtime < p.stat().st_mtime:
+                bad.append(f"{p.name}: no proof made after it")
+            elif not re.search(r"\b0 error\(s\)", r.read_text(encoding="utf-8")):
+                bad.append(f"{p.name}: its proof has errors")
+        if bad:
+            print(json.dumps({"hookSpecificOutput": {"hookEventName": name, "permissionDecision": "deny",
+                              "permissionDecisionReason": "Not ready for Ronnie (docs/print-standard.md): " + "; ".join(bad)}}))
         return 0
     if name == "PreToolUse" and ev.get("tool_name") in ("Edit", "Write", "MultiEdit"):
         f = (ev.get("tool_input") or {}).get("file_path", "")

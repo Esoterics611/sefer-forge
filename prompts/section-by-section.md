@@ -33,3 +33,8 @@ session that stops can be taken up from the next line.
 6. **Check** by script (quotations, reckonings, self-description), and mark the section in the tracker.
 7. **Give back**: a term the section explained enters the lexicon with its proof; what was newly understood enters the
    understanding file, at its address. Then the next section.
+
+## Each chapter, when its sections are checked
+
+Print it, and look at every page against `docs/print-standard.md` ("a volume of a work with its explanation"): type, spacing,
+breaks, tables, figures, white space. Fix, print again, and tell him in a line. The look is part of the writing, not a last step.
