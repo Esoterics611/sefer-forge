@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מערכה ובית (בשם ע"ב)
+forms:
+- המערכה
+- ט' אותיות הבית
+- אותיות הבית
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: מערכה היא שם שלם ערוך כסדרו בלוח. בית הוא תשע אותיות, שלשה שמות העומדים זה תחת זה (כגון הראשון, התשיעי
+    והשבעה עשר); בשם ע"ב כ"ד בתים. מן הבית יוצא השם הבא, ואותיותיו מונחות על נקודות הגוף.
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.93'
+    quote: נשלמה המערכה הזאת של זה השם המפורש
+  - work: chayei-haolam-haba
+    ref: '1.96'
+    quote: מכל בית ובית מט' אותיות הבית
+  - work: chayei-haolam-haba
+    ref: '1.107'
+    quote: והם הראשון והו והתשיעי הזי ובשבעה עשר שהוא לאו
+related:
+- shem-ayin-bet
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

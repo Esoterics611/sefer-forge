@@ -55,15 +55,15 @@ State: ☐ to write · ◐ written · ☑ checked.
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
-| 5.1 | 91-92 | How one combines | head, middle, end; what comes to the one who combines | the gates and the wheel, ענג / נגע (סולם 5.4; the square of 462) | ☐ |
-| 5.2 | 93-96 | המערכה and הבית | nine letters; 24 houses |  | ☐ |
-| 5.3 | 97-99 | The letters and the limbs | fire, water, wind and their signs |  | ☐ |
-| 5.4 | 100 | Ten combinations, five against five | מובן and נמשך |  | ☐ |
-| 5.5 | 101-102 | רי"ו: אנכי, ירושלם, בצלם | 1080, 2160; הר יהו"ה read as a reckoning (corrects the old explanation) |  | ☐ |
-| 5.6 | 103-104 | The mistake; how the flow begins | והו … מום |  | ☐ |
-| 5.7 | 105-106 | The chain from ויסע to סמר | סמר אלי הוה / אליהו מסרה |  | ☐ |
-| 5.8 | 107-108 | From the house to the second name | the first house worked |  | ☐ |
-| 5.9 | 109-111 | The second step: writing and weaving | where each word stands |  | ☐ |
+| 5.1 | 91-92 | How one combines | head, middle, end; what comes to the one who combines | the gates and the wheel, ענג / נגע (סולם 5.4; the square of 462) | ☑ |
+| 5.2 | 93-96 | המערכה and הבית | nine letters; 24 houses |  | ☑ |
+| 5.3 | 97-99 | The letters and the limbs | fire, water, wind and their signs |  | ☑ |
+| 5.4 | 100 | Ten combinations, five against five | מובן and נמשך |  | ☑ |
+| 5.5 | 101-102 | רי"ו: אנכי, ירושלם, בצלם | 1080, 2160; הר יהו"ה read as a reckoning (corrects the old explanation) |  | ☑ |
+| 5.6 | 103-104 | The mistake; how the flow begins | והו … מום |  | ☑ |
+| 5.7 | 105-106 | The chain from ויסע to סמר | סמר אלי הוה / אליהו מסרה |  | ☑ |
+| 5.8 | 107-108 | From the house to the second name | the first house worked |  | ☑ |
+| 5.9 | 109-111 | The second step: writing and weaving | where each word stands |  | ☑ |
 
 ## 6. דרך הנבואה
 

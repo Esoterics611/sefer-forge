@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מובנים ויוצאים (עשרת השמות)
+forms:
+- עשרה צירופים
+- חמש כנגד חמש
+- מובנים
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: שם ע"ב נכתב עשר פעמים. בחמשה מובנים אותיות כל בית נסדרו למלים שאפשר לקרוא, בלי סדר קבוע; חמשה יוצאים
+    מהם באריגה, כמו שע"ב נארג משלשה פסוקים.
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.100'
+    quote: הדרכים החמשה יוצאים מן החמשה וחמשה מהם מובנים
+  - work: chayei-haolam-haba
+    ref: '1.107'
+    quote: ואז יהיה שלשתן בצירוף האלוה זיוו
+  - work: chayei-haolam-haba
+    ref: '1.109'
+    quote: ותחלקהו ג"כ לשלשה חלקים
+related:
+- maaracha-bayit
+- shem-ayin-bet
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

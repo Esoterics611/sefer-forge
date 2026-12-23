@@ -1,0 +1,23 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שער (בצירוף), פנים ואחור
+forms:
+- רל"א שערים
+- תס"ב שערים
+- פנים ואחור
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'שער הוא זוג אותיות. רל"א זוגות יש בכ"ב האותיות; כשהאות הקודמת באלפ"א בית"א עומדת ראשונה הוא פנים, והפוכו
+    אחור, וביחד תס"ב. ההיפוך הופך את הענין: ענג ונגע.'
+  rests_on:
+  - work: sulam-haaliyah
+    ref: '5.4'
+    quote: וזהו הנקרא שער כל תיבה מב' אותיות
+  - work: sulam-haaliyah
+    ref: '5.4'
+    quote: כי אותיות ענג הם עצמם אותיות נג"ע אלא כשהם ישרות
+  - work: chayei-haolam-haba
+    ref: '1.92'
+    quote: יגלגל כל אות פנים ואחור
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

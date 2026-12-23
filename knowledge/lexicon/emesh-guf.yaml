@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: 'אמ"ש באדם: ראש, בטן, גויה'
+forms:
+- ראש ובטן וגויה
+- אמות אמ"ש
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'שלשת חלקי האדם בחיי העולם הבא, כנגד שלש האמות: הראש מאש, הבטן ממים, הגויה מרוח המכרעת ביניהם. עליהם
+    בנויה ההזכרה באברים; הגויה היא מקום הלב.'
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.98'
+    quote: והנה ראש נברא מאש
+  - work: chayei-haolam-haba
+    ref: '1.98'
+    quote: והרוח מכריע בינתיים
+  - work: chayei-haolam-haba
+    ref: '1.187'
+    quote: והוא כדמות גויה ששם מקום הלב
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf
