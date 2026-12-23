@@ -11,7 +11,7 @@
 | 2026-12-23 | The first PDF (136 pages) | Not approved: the text stands in blocks. Break it up, connect the pieces from the context, then read the whole | Ronnie |
 | 2026-12-23 | The mistakes and the rules | One document in the repo, for every session: docs/guardrails.md | Ronnie |
 | 2026-12-23 | Merge the branch into `main`, so the guardrails apply to every session | Yes | Ronnie (asked) |
+| 2026-12-23 | The PDF of 156 pages | Approved, and published on the site as its own work | Ronnie |
 
 ## Waiting for him
-- The PDF of 156 pages: does he approve it, for the site as its own work?
 - Two of the fifteen planned teachings were left out (the preceding reckoning; the rests of סולם העליה): no passage here needs them. To be put back if he wants them.

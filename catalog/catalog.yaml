@@ -123,6 +123,73 @@ works:
           ידיך״.']
       en: [Back cover (p. 52), 'The text’s own words: why it was written, the reward of those who know the Name
           in its own count, and “the ten sefirot in your two hands”.']
+- slug: chayei-haolam-haba-full
+  title:
+    he: חיי העולם הבא, עם ביאור
+    en: Chayei Ha-Olam Ha-Ba, explained
+  subtitle:
+    he: לרבי אברהם אבולעפיה, הספר כולו
+    en: חיי העולם הבא · לרבי אברהם אבולעפיה, הספר כולו עם ביאור
+  kicker:
+    he: ספר · 156 עמודים · A4
+    en: Book · A4 · 156 pages · Hebrew
+  about:
+    he: 'ספרו של ר'' אברהם אבולעפיה על השם בן ע"ב: איך מצרפים את אותיותיו, איך מזכירים אותו בקול, בנשימה ובתנועות הראש,
+      ולמי הוא נמסר. הספר כולו, פסקה אחר פסקה, מחולק לקטעים קצרים, וביניהם ביאור: מה מחבר קטע לקטע, ומה אומרים המספרים
+      והצירופים. הפרק הפותח מלמד איך קוראים באבולעפיה. מה שמהדורת גרוס מוסיפה על הנוסח בא בסוגריים מרובעים.'
+    en: 'R. Avraham Abulafia''s book on the Name of seventy-two: how its letters are combined, how it is recited with
+      the voice, the breath and the movements of the head, and to whom it is given over. The whole book, paragraph
+      by paragraph, in short passages with an explanation between them: what joins one to the next, and what the
+      numbers and the combinations say. The opening chapter teaches how to read Abulafia. What Gross''s edition adds
+      to the text stands in square brackets. In Hebrew.'
+  card: [volume/1, volume/7]
+  docs:
+  - key: volume
+    tab:
+      he: חיי העולם הבא
+      en: Chayei Ha-Olam Ha-Ba
+    note:
+      he: 16 מתוך 156 עמודים · A4
+      en: A4 · 16 of 156 pages
+    name:
+      he: הספר חיי העולם הבא עם ביאור
+      en: Chayei Ha-Olam Ha-Ba, explained
+    dir: samples/chayei-haolam-haba-full/
+    prefix: volume
+    pdf: samples/chayei-haolam-haba-full/chayei-haolam-haba-full.pdf
+    pages:
+    - he: ['השער (עמ׳ 1)', 'על השם בן ארבע אותיות: ״אשר הוא השורש והעיקר, ואלו כולם הם הפירושים עליו, להודיע סוד יחודו״.']
+      en: ['Title (p. 1)', 'On the Name of four letters: “which is the root and the main thing, and all these are the explanations of it, to make known the secret of His oneness.”']
+    - he: ['תוכן העניינים (עמ׳ 2)', 'פרק פותח, ואחריו עשרה פרקים.']
+      en: ['Contents (p. 2)', 'An opening chapter, and ten chapters after it.']
+    - he: ['איך קוראים באבולעפיה (עמ׳ 3)', 'הגרשיים מסמנים מלה שנמנית או מצטרפת; והמלים שפותחות את הרמז, כל אחת ודוגמתה.']
+      en: ['How to read Abulafia (p. 3)', 'The double marks show a word that is counted or combined; and the words that open a hint, each with its example.']
+    - he: ['מספר אחד לאורך המשפט (עמ׳ 4)', 'משפט אחד מפסקה 187: כל תיאור שבו הוא 359.']
+      en: ['One number through a sentence (p. 4)', 'One sentence of paragraph 187: every description in it is 359.']
+    - he: ['השיר (עמ׳ 8)', 'ראשי השורות של שיר הפתיחה: שם המפורש יהוה.']
+      en: ['The poem (p. 8)', 'The first letters of the opening poem’s lines: שם המפורש יהוה.']
+    - he: ['שלשה פסוקים (עמ׳ 25)', 'ויסע ישר, ויבא הפוך, ויט ישר: אות מכל פסוק, ומהן שם ע״ב.']
+      en: ['Three verses (p. 25)', 'ויסע forward, ויבא backward, ויט forward: a letter from each, and from them the Name of seventy-two.']
+    - he: ['ארבע הזוויות (עמ׳ 30)', 'רי״ו אותיות השם, ומארבע זוויות הלוח מדתו, מהוה, בכמו, הראשונים מנ״ד השמות.']
+      en: ['The four corners (p. 30)', 'The 216 letters of the Name, and from the four corners of the table מדתו, מהוה, בכמו, among the 54 names.']
+    - he: ['עשרה שמות (עמ׳ 37)', 'איך יוצאים משם ע״ב עוד תשעה, מובן ויוצא לסירוגין.']
+      en: ['Ten names (p. 37)', 'How nine more come from the Name of seventy-two, by two steps in turn.']
+    - he: ['משה ואליהו (עמ׳ 54)', 'שמותיהם יחד הם אותיות שם האלוהי, 397; ומה שנעלם בשמות האותיות.']
+      en: ['Moses and Elijah (p. 54)', 'Their names together are the letters of שם האלוהי, 397; and what is hidden in the names of the letters.']
+    - he: ['השם הראשון והשני (עמ׳ 73)', 'שני הראשונים מעשרת השמות. כל בית בשני עשוי מתשע האותיות של אותו בית בראשון.']
+      en: ['The first name and the second (p. 73)', 'The first two of the ten names. Each house of the second is made of the nine letters of the same house in the first.']
+    - he: ['זמן ומקום (עמ׳ 88)', 'השם הוא מקום בחשבון המרובע, ונקרא גם זמן; ושניהם יחד הם החומר, 283.']
+      en: ['Time and place (p. 88)', 'The Name is place, in the squared reckoning, and is called time too; the two together are matter, 283.']
+    - he: ['הדרך הראשונה: בכתב (עמ׳ 99)', 'מצרפים במהירות עד שהלב מתחמם, ואז מפסיקים לצרף ומתחילים לצייר.']
+      en: ['The first way: in writing (p. 99)', 'The letters are combined quickly until the heart grows warm; then the combining stops and the picturing begins.']
+    - he: ['הנקודות ותנועת הראש (עמ׳ 103)', 'חמש הנקודות, האותיות שנאמרות בכל אחת, ואיך הראש נע עמה.']
+      en: ['The vowels and the head (p. 103)', 'The five vowels, the letters said with each, and how the head moves with it.']
+    - he: ['תשע הנקודות שבגוף (עמ׳ 122)', 'ראש, גויה ובטן, שלש נקודות בכל אחד, ואות על כל נקודה, בסדר ההזכרה.']
+      en: ['The nine points of the body (p. 122)', 'Head, trunk and belly, three points in each, and a letter on every point, in the order they are recited.']
+    - he: ['אנכי ושמע (עמ׳ 144)', 'שבעים אותיות משני הפסוקים בחמש קבוצות, ומה שנקרא מאותיותיה של כל אחת.']
+      en: ['אנכי and שמע (p. 144)', 'Seventy letters of the two passages in five groups, and what is read from the letters of each.']
+    - he: ['השיר החותם (עמ׳ 155)', 'ראשי השורות הם שם הספר: רזי חיי העולם הבא.']
+      en: ['The closing poem (p. 155)', 'The first letters of its lines are the book’s name: רזי חיי העולם הבא.']
 - slug: tzeruf
   title:
     he: חכמת הצירוף
