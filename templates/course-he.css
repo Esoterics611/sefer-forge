@@ -173,3 +173,35 @@ h1 + h2.sec { border-top: 0; padding-top: 0; margin-top: 2mm; }
 .nusach table.square td { font-size: 9.6pt; padding: 0.4mm 0.6mm; }
 .nusach table.square td.rev { background: var(--pale); color: var(--soft); }
 .nusach table.square td.diag { border-right: 1.4pt solid var(--ink); }
+
+/* a volume of one work (discourses/009-chochmat-hatzeruf/chayei-haolam-haba/): a teaching brought from another work,
+   ruled above and below, before the passage that needs it; words completed from a fuller edition, in brackets */
+.teach { border-top: 1.4pt solid var(--ink); border-bottom: 0.6pt solid var(--ink); padding: 2.5mm 0 1mm; margin: 6mm 0 6mm; }
+.teach > :first-child { margin-top: 0; }
+.teach h3 { margin-top: 0; }
+.nusach .add { color: var(--ink); }
+.compute h4 { font-family: "Frank Ruhl Libre"; margin: 0 0 1mm; font-size: 12pt; }
+/* a reckoning in that volume: the phrases of one number, one number to a line */
+.heshbon { break-inside: avoid; border: 0.8pt solid var(--rule); padding: 2.5mm 5mm 1.5mm; margin: 3mm 0 5mm; font-size: 12.4pt; line-height: 1.6; }
+.heshbon::before { content: "בחשבון"; display: block; font-family: "Frank Ruhl Libre"; font-weight: bold; font-size: 12pt;
+                   margin-bottom: 1mm; break-after: avoid; }
+.heshbon ul { list-style: none; padding: 0; margin: 0; }
+.heshbon li { break-inside: avoid; margin: 0 0 1.6mm; text-align: right; }
+.heshbon p { break-inside: avoid; margin: 0 0 1.6mm; text-align: right; }
+/* the three verses of the 72: the verses' words in the sources' type, each a paragraph */
+.verses { font-family: "Frank Ruhl Libre", serif; font-size: 13pt; line-height: 1.7; background: var(--pale); padding: 3mm 5mm 1.5mm;
+          border-right: 2.4pt solid var(--ink); margin: 2mm 0 4.5mm; break-inside: avoid; }
+.verses p { margin: 0 0 1.5mm; }
+/* a table of words that may run from page to page rather than leave a page empty */
+.flow table { break-inside: auto; }
+/* a comparison table in a volume takes the width of the text, so its rows stay short */
+.flow table { width: 100%; font-size: 11.5pt; line-height: 1.38; }
+.flow td:first-child, .flow th:first-child { white-space: nowrap; }
+.cover .m { max-width: none; }
+.flow td:last-child { white-space: nowrap; }
+/* a volume of one work (book.yaml `completions:`): its text comes in short pieces, so it is set a little closer */
+.volume .nusach { line-height: 1.74; }
+.volume .names10 table { font-size: 16pt; }
+.volume .names10 td, .volume .names10 th { padding: 0.7mm 3.6mm; }
+.volume .nusach.shir { break-inside: avoid; }
+h2.newpage { break-before: page; }

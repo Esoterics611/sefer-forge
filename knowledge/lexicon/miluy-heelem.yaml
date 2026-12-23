@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מילוי, והעלמת השם
+forms:
+- מילוי
+- העלמת שם
+- העלמות שם
+- במילואו
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'מילוי: האות נכתבת בשמה המלא (י'' יו"ד). העלמת השם: מה שנשאר משמות האותיות כשמסירים את האותיות עצמן;
+    במשה מאין, באליהו לף מד וד א ו.'
+  rests_on:
+  - work: sulam-haaliyah
+    ref: '7.3'
+    quote: יו"ד ה"א מלא במבטא אשר הכלל מהם עולים כ"ו
+  - work: chayei-haolam-haba
+    ref: '1.128'
+    quote: העלמות שם משה הוא מאין
+  - work: chayei-haolam-haba
+    ref: '1.128'
+    quote: העלמת שם אליהו הוא לפ'מד' וד'א'ו
+caution: '"מלא" בא בחיי העולם הבא גם כמלה שנמנית בעצמה: "אלהי"ם הוא י"ה מלא" (1.134), 86.'
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

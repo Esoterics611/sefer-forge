@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: תשע נקודות הגוף (ראש, תוך, סוף)
+forms:
+- ראש התוך
+- תוך התוך
+- סוף התוך
+- ראש הסוף
+- סוף הסוף
+- תוך הסוף
+- ראש הראש
+- סוף הראש
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: ראש, גויה ובטן, ובכל אחד פנים, אמצע ואחור. על כל נקודה נאמרת אות אחת של בית בן תשע אותיות; הבית הראשון
+    הוא האל והז יוו.
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.190'
+    quote: פנים שהוא ראש הראש ואמצע שהוא תוך הראש ואחור שהוא סוף הראש
+  - work: chayei-haolam-haba
+    ref: '1.195'
+    quote: ויושלמו לך בהם תשעה מלכי מדע
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

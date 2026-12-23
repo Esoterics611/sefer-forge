@@ -1,0 +1,23 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: 'שלש ההתחלות: אותיות, צירופים, נקודות'
+forms:
+- התחלת הקבלה
+- ההתחלות הללו
+- גלגלה התורה
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'שלש התחלות הקבלה בחיי העולם הבא, כל אחת מניעה את שלפניה: הצירוף מגלגל את האותיות, הניקוד את הצירוף,
+    ורוח האדם את הניקוד. הנקודה באות כנשמה בגוף, ולכן היא נקראת רוח הקודש.'
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.157'
+    quote: והצירוף מגלגל האותיות והניקוד מגלגל הצירוף ורוח האדם אשר אלהים נתנה מגלגל הניקוד
+  - work: chayei-haolam-haba
+    ref: '1.156'
+    quote: וההתחלה השניה הנקראה גלגלה התורה
+  - work: sulam-haaliyah
+    ref: '10.2'
+    quote: כי הניקוד לאות, הוא כנשמה לה והוא המניעה
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

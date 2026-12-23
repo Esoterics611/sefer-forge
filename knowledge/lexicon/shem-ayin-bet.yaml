@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שם בן ע"ב
+forms:
+- שם בן ע"ב
+- שם ע"ב
+- ע"ב שמות
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'השם הארוך בחיי העולם הבא: שבעים ושנים שמות של שלש אותיות, אות מכל אחד משלשה פסוקים (ויסע ישר, ויבא הפוך,
+    ויט ישר), מאתים ושש עשרה אותיות. הוא פירוש שם בן מ"ב, ודרכו של שם בן ד''.'
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.34'
+    quote: שם ע"ב יוצא מן הפסוק ויסע ישר ומן פסוק ויבא הפוך ומן פסוק ויט ישר
+  - work: chayei-haolam-haba
+    ref: '1.101'
+    quote: עולים כולם יחד רי"ו אותיות
+  - work: chayei-haolam-haba
+    ref: '1.19'
+    quote: והוא פירוש שם בן מ"ב אותיות
+related:
+- shem-mem-bet
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

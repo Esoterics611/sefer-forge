@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 460 402" width="460" height="402" font-family="Frank Ruhl Libre, David Libre, serif">
+
+<circle cx="230" cy="238" r="168" fill="none" stroke="#c9c9c9" stroke-width="1"/>
+<circle cx="230.0" cy="70.0" r="27" fill="#e8e8e8" stroke="#111" stroke-width="0.8"/>
+<text x="230.0" y="76.0" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">יהוה</text>
+<circle cx="146.0" cy="92.5" r="27" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="146.0" y="98.5" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">הוהי</text>
+<circle cx="84.5" cy="154.0" r="27" fill="#e8e8e8" stroke="#111" stroke-width="0.8"/>
+<text x="84.5" y="160.0" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">והיה</text>
+<circle cx="62.0" cy="238.0" r="27" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="62.0" y="244.0" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">היהו</text>
+<circle cx="84.5" cy="322.0" r="27" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="84.5" y="328.0" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">יההו</text>
+<circle cx="146.0" cy="383.5" r="27" fill="#e8e8e8" stroke="#111" stroke-width="0.8"/>
+<text x="146.0" y="389.5" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">הויה</text>
+<circle cx="230.0" cy="406.0" r="27" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="230.0" y="412.0" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">וההי</text>
+<circle cx="314.0" cy="383.5" r="27" fill="#e8e8e8" stroke="#111" stroke-width="0.8"/>
+<text x="314.0" y="389.5" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">היוה</text>
+<circle cx="375.5" cy="322.0" r="27" fill="#e8e8e8" stroke="#111" stroke-width="0.8"/>
+<text x="375.5" y="328.0" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">יוהה</text>
+<circle cx="398.0" cy="238.0" r="27" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="398.0" y="244.0" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ההיו</text>
+<circle cx="375.5" cy="154.0" r="27" fill="#e8e8e8" stroke="#111" stroke-width="0.8"/>
+<text x="375.5" y="160.0" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ויהה</text>
+<circle cx="314.0" cy="92.5" r="27" fill="white" stroke="#111" stroke-width="0.8"/>
+<text x="314.0" y="98.5" font-size="16.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">ההוי</text>
+<text x="230.0" y="228.0" font-size="15.0" text-anchor="middle" font-weight="bold" fill="#111" direction="rtl">12 × 26 = 312 = חדש</text>
+<text x="230.0" y="252.0" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111" direction="rtl">48 אותיות = כוכב = יובל = חיל</text>
+<text x="230.0" y="272.0" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#666" direction="rtl">(פסקאות 210, 213)</text>
+<defs><marker id="turn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#666"/></marker></defs><path d="M216.0,116.8 A122.0,122.0 0 0 0 181.5,126.0" fill="none" stroke="#666" stroke-width="1.3" marker-end="url(#turn)"/>
+
+</svg>

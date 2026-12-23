@@ -50,3 +50,6 @@ discourses/*/biur/review/*/voicenotes/*.flac
 discourses/*/biur/review/*/voicenotes/*.amr
 discourses/*/biur/review/*/voicenotes/*.partial.txt
 discourses/*/biur/review/*/voicenotes/*.lock
+
+# The guard hook's memory of what it has seen (.claude/hooks/guard.py)
+.claude/state/

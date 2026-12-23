@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: ניקוד השוה לאות
+forms:
+- ניקוד השיווי
+- ניקוד השוה
+- ניקוד שווה
+- פתוחי חותם
+- פיתחי חותם
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'התנועה שבה אומרים את שם האות: יוד וקוף בחולם, אלף ודלת בקמץ, בית והא בצירי, שין בחיריק, נון בשורק. בה
+    מזכירים את אותיות שם ע"ב, וצורת הנקודה קובעת את תנועת הראש. סימן חמש התנועות: פתוחי חותם.'
+  rests_on:
+  - work: sulam-haaliyah
+    ref: '10.3'
+    quote: שנזכרת האות במוצא הפה ובדבור כפי ניקודה העצמי שהיא נקראת
+  - work: chayei-haolam-haba
+    ref: '1.170'
+    quote: ונענע ראשך בציור הנקודה אשר באות שאתה מזכירה
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

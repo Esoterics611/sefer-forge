@@ -63,3 +63,9 @@ en:
 allow:
   - 'sanctity of (?:this|the)'
   - 'קדושת ה'
+  # Abulafia's own words to his student (חיי העולם הבא 1.113)
+  - 'כאשר הוא מיוחד ומבואר ומפורש'
+  # his words on the Names and on medicines (1.148)
+  - 'למי שמבינם'
+  - 'למי.{0,4}שאינו.{0,4}מכיר'
+  - 'שאינו מכיר'

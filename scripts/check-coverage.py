@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""A printed volume of a work against the work itself: every word of the source, in its order, once; what the page has
+beyond it are exactly the additions of `completions:`, and what it lacks are exactly the words they replace.
+Reads the built HTML, apart from the build's own bookkeeping.
+
+    python scripts/check-coverage.py discourses/009-chochmat-hatzeruf/chayei-haolam-haba
+"""
+import difflib
+import html
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sourcelib as S  # noqa: E402
+
+BOOK = Path(sys.argv[1])
+book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
+work = {"chayei": "chayei-haolam-haba"}.get(book["main"], book["main"])
+W = lambda s: re.findall(r"[א-ת]+", re.sub(r"[\"״'׳\u0591-\u05c7]", "", s))
+page = (Path("output/course/html") / f"{book['name']}.html").read_text(encoding="utf-8")
+got: dict[str, list[str]] = {}
+order, now = [], None
+for d in re.findall(r'<div class="nusach[^"]*">(.*?)</div>', page, re.S):
+    for x in re.split(r'(<span class="pn">.*?</span>)', d, flags=re.S):
+        m = re.match(r'<span class="pn">(.*?)</span>', x)
+        if m:
+            if m[1] != "…":
+                now = f"1.{m[1]}"
+                order.append(now)
+            continue
+        x = re.sub(r"</?(?:b|span|i|em|strong)[^>]*>", "", x)
+        words = W(html.unescape(re.sub(r"<[^>]+>", " ", x)))
+        if words:
+            got.setdefault(now, []).extend(words)
+comp = {}
+for e in yaml.safe_load((BOOK / book["completions"]).read_text(encoding="utf-8"))["completions"]:
+    comp.setdefault(str(e["at"]), []).append((Counter(W(e.get("instead", ""))), Counter(W(e.get("add", "")))))
+keys = list(S.paragraphs(work))
+bad = 0
+if order != keys:
+    bad += 1
+    print("  the paragraphs are not each once, in order:", [k for k in keys if order.count(k) != 1][:10])
+for k in keys:
+    src, page_words = W(S.text(work, k)), got.get(k, [])
+    net, want = Counter(), Counter()
+    for op, a, b, c, e in difflib.SequenceMatcher(None, src, page_words, autojunk=False).get_opcodes():
+        if op != "equal":
+            net.subtract(Counter(src[a:b]))
+            net.update(Counter(page_words[c:e]))
+    for gone, add in comp.get(k, []):
+        want.subtract(gone)
+        want.update(add)
+    diff = {w: net[w] - want[w] for w in set(net) | set(want) if net[w] != want[w]}
+    if diff or (k not in comp and src != page_words):
+        bad += 1
+        print(f"  {k}: {diff or 'the words are not in their order'}")
+src = [w for k in keys for w in W(S.text(work, k))]
+got = [w for v in got.values() for w in v]
+LONG = 60          # words: a piece of the text longer than this is a block the reader is lost in (Ronnie, 2026-12-23)
+long = []
+for d in re.findall(r'<div class="nusach">(.*?)</div>', page, re.S):
+    for x in re.findall(r"<p[^>]*>(.*?)</p>", d, re.S):
+        n = len(re.sub(r"<[^>]+>", " ", x).split())
+        m = re.search(r'class="pn">(\d+)', x)
+        now = m[1] if m else now
+        if n > LONG:
+            long.append(f"{now} ({n})")
+print(f"pieces over {LONG} words: {len(long)}" + (": " + ", ".join(long) if long else ""))
+bad += len(long)
+print(f"{len(S.paragraphs(work))} paragraphs, {len(src)} words of the source, {len(got)} printed; {bad} paragraph(s) differ "
+      "from the source with its completions")
+sys.exit(1 if bad else 0)

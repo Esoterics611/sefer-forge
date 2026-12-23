@@ -1,0 +1,21 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חותמות יה"ו
+forms:
+- חותם מעלה
+- חותם מטה
+- חותמות
+- חותם בתוך חותם
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'ששת צירופי יה"ו שבהם נחתמות שש קצוות הגוף והעולם. הישרה וההפוכה: כל חותם עובר לקצה שכנגדו. עם ה'' אחרי
+    כל אחד הם ששה מצירופי יהו"ה.'
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.189'
+    quote: צורת יה"ו בשש פאותיו
+  - work: chayei-haolam-haba
+    ref: '1.197'
+    quote: אלה הם דרכי שתי הצורות הישרה וההפוכה אשר בם כל גוף העולם נחתם
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

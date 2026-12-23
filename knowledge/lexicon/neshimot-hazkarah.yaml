@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: נשימות ההזכרה
+forms:
+- י"ב נשימות
+- ח"י נשימות
+- כ"ב נשימות
+- נשימות
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: בהזכרה כל אות היא נשימה אחת, שש תיבות י"ח נשימות. י"ב נשימות שוות לע"ב שמות ולחותם השטן, 818; ח"י נשימות
+    לשנות חיים ולחיות הנשמה, 824. הנשימה היא חיות הנשמה.
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.169'
+    quote: ששה ששה שמות משמות הקדושים בשמונה-עשר נשימות
+  - work: chayei-haolam-haba
+    ref: '1.172'
+    quote: סוד י"ב נשימות הוא ע"ב שמות
+  - work: chayei-haolam-haba
+    ref: '1.176'
+    quote: שנות חיים, שהם ח"י נשימות
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

@@ -1,0 +1,18 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: לעשות נפשות
+forms:
+- לעשות נפשות
+- עשיית נפשות
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'ללמד: למסור לזולתו את מה שהשיג מהשגות השכל, המעשה הגדול שבכל המעשים, ותכלית המעשים הטובים.'
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.26'
+    quote: והמעשה הגדול שבכל המעשים הוא לעשות נפשות
+  - work: chayei-haolam-haba
+    ref: '1.26'
+    quote: חייב כל משכיל אשר השיג דבר מהשגות השכליות למסור מהם קבלה אמיתית
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

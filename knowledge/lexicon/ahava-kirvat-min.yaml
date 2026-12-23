@@ -1,0 +1,19 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אהבה ושנאה (קרבה וריחוק)
+forms:
+- תכלית אהבה
+- תכלית שנאה
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: אהבה היא קרבת מין, ושנאה ריחוק. האדם רחוק מן השם ביצרו וקרוב אליו בשכלו, ולכן שכלו נמשך להידבק כאש אל
+    מקומה.
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.238'
+    quote: כי מפני שיש תכלית קירוב ביניהם יש תכלית אהבה ביניהם
+  - work: chayei-haolam-haba
+    ref: '1.240'
+    quote: מצד שכלו הוא בתכלית הקירבה אל השם
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

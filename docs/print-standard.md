@@ -71,6 +71,23 @@ Typography changes go in the stylesheet, never in a PDF or the generated HTML.
 A glyph missing from both fonts makes Chrome pull in a third font; that is a
 defect, fixed in the stylesheet's font stacks.
 
+## House style: a volume of a work with its explanation (`templates/course-he.css`)
+Ronnie, 2026-12-23: "make sure the font, format, layout and readability is up to our high standards - they should be written and
+I shouldn't have to remind you." For the course's books and חיי העולם הבא (`scripts/build-course-he.py`), A4, black and one grey:
+
+- **Three voices, told apart at a glance.** The work's text: Frank Ruhl Libre 13.6 pt, line 1.85, a rule at its right, its paragraph
+  number small in the margin side. The explanation: David Libre 13 pt, line 1.72. Another work's words: Frank Ruhl Libre 13 pt on a
+  pale ground, its address below. A teaching brought from another work stands between two rules.
+- **Broken for reading.** No long run of the text without a stop where a student needs one; an explanation paragraph says one
+  thing; what is a list is a list, what is compared is a table, what is counted stands in the reckoning box, one number to a line.
+- **Headings** say the subject in a few words, in Frank Ruhl Libre bold, and never stand at the foot of a page.
+- **Figures and tables**: whole on one page, near the words they serve, their letters readable at the printed size, a caption that
+  adds. A long table may run on with its head repeated.
+- **Pages**: no half-empty page inside a chapter; no line of a paragraph alone at the top or foot of a page.
+- **When**: after the last section is written, never during the writing (`prompts/section-by-section.md`): the whole is printed, every
+  page looked at, the list of `notes/fixes.md` done, then the proof (below). A PDF goes to him only after its proof stands at 0 errors and was made after the PDF
+  itself (the guard hook holds this).
+
 ## The proof
 
 1. **Automatic:** `python scripts/proof-pdf.py <pdf>` must report no errors.

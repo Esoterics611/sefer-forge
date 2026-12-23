@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: כח המדמה (הדמיון)
+forms:
+- כח המדמה
+- כח הדמיון
+- הדמיון
+- ציור הדמיוני
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: הכח שבאדם שאינו מצייר אלא גוף. הוא מטעה את השכל כשהוא מצייר מה שאינו גוף, והוא שמלביש את הדיבור הנבואי
+    בצורת גוף מדבר; הנביא יודע שאין לגוף זה מציאות גופנית.
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.23'
+    quote: בכח הדמיון המתעה השכל האנושי
+  - work: chayei-haolam-haba
+    ref: '1.24'
+    quote: שהציור הדמיוני הוא גופני מאד
+  - work: chayei-haolam-haba
+    ref: '1.24'
+    quote: מפני מציאות כח המדמה שבו
+related:
+- sechel-hapoel
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

@@ -1,0 +1,21 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שם בן י"ב
+forms:
+- שם בן י"ב
+- י"ב תיבות
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'בחיי העולם הבא אינו שם של י"ב אותיות אלא של י"ב תיבות: שנים עשר סדריהן של ארבע אותיות השם, כל תיבה כ"ו,
+    כולן שי"ב, ואותיותיהן מ"ח.'
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.32'
+    quote: שם בן י"ב אותיות זה רצה לומר י"ב תיבות
+  - work: chayei-haolam-haba
+    ref: '1.210'
+    quote: צירופם י"ב ומספרים שי"ב ואותיותיהם מ"ח
+related:
+- shem-ayin-bet
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf
