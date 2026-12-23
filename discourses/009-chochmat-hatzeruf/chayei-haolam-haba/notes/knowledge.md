@@ -293,3 +293,8 @@ The line numbers are Gross's; the first words say the paragraph.
 - 1.195 "ובכלל צור ישראל": the total of the five letters, 216 × 27 = 5832 → 837 = צור ישראל. Then house by house: 45, 135, 189 = מחנה אלהים, 234 = דרכי, 243 = חק הכללים, each sum added to the last.
 - 1.202: five whole names 5 × 26 = 130 = סיני = סלם = כל היהודים = הכל בחכמה.
 - 1.186: why פרוזדור (503) "שוה למלך וגבור" (307) is not found; 307 is הבקר.
+
+- 1.218 (Gross p. צח, seen): six blocks א-ו of the six seals, each day starting one seal later (block ב prints הוי twice for היו; the count needs היו).
+- 1.224-1.235: five groups of 16, 14, 12, 14, 14 letters, 70 in all, and every phrase beside a group is exactly its letters (Gross's readings שכינ"ה, וצורתנ"ו, מבל"י דע"ת). The rows of 1.232 and 1.234 are solved.
+- 1.236: Gross ג"ו, not גו"ת: exactly the 42 letters. The extra ת is solved.
+- Not found: זטכס ספקש (1.260); הוי"ה against חיי (1.268); ב and ה over שקוצי"ת in בי"ו תקצ"ה (1.237).

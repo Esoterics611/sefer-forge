@@ -144,16 +144,16 @@ State: ☐ to write · ◐ written · ☑ checked.
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
-| 10.1 | 217 | את השמים ואת הארץ | 796 נשמות, 703 אוצרות (new) |  | ☐ |
-| 10.2 | 218-220 | The seals in the days | six times six; יערב, יבקר |  | ☐ |
-| 10.3 | 221 | יהי אור | the table of 235 (new: it was read as disorder) |  | ☐ |
-| 10.4 | 222 | The seventh day has no seal | 497 |  | ☐ |
-| 10.5 | 223 | כי טוב; how the end is given over | 47 |  | ☐ |
-| 10.6 | 224-235 | אנכי and שמע: seventy letters | the rows of single letters |  | ☐ |
-| 10.7 | 236-237 | The 42 read as words; the new month | 506, 837, 361 |  | ☐ |
-| 10.8 | 238-239 | Love and hatred, near and far |  |  | ☐ |
-| 10.9 | 240-242 | Man near and far; the one who flees | 1126, 685 |  | ☐ |
-| 10.10 | 243 | The warning | 552, 666 |  | ☐ |
-| 10.11 | 244-249 | The priests' blessing |  |  | ☐ |
-| 10.12 | 250-265 | The closing poem | the acrostic |  | ☐ |
-| 10.13 | 266-268 | The seal | 151 |  | ☐ |
+| 10.1 | 217 | את השמים ואת הארץ | 796 נשמות, 703 אוצרות (new) |  | ☑ |
+| 10.2 | 218-220 | The seals in the days | six times six; יערב, יבקר |  | ☑ |
+| 10.3 | 221 | יהי אור | the table of 235 (new: it was read as disorder) |  | ☑ |
+| 10.4 | 222 | The seventh day has no seal | 497 |  | ☑ |
+| 10.5 | 223 | כי טוב; how the end is given over | 47 |  | ☑ |
+| 10.6 | 224-235 | אנכי and שמע: seventy letters | the rows of single letters |  | ☑ |
+| 10.7 | 236-237 | The 42 read as words; the new month | 506, 837, 361 |  | ☑ |
+| 10.8 | 238-239 | Love and hatred, near and far |  |  | ☑ |
+| 10.9 | 240-242 | Man near and far; the one who flees | 1126, 685 |  | ☑ |
+| 10.10 | 243 | The warning | 552, 666 |  | ☑ |
+| 10.11 | 244-249 | The priests' blessing |  |  | ☑ |
+| 10.12 | 250-265 | The closing poem | the acrostic |  | ☑ |
+| 10.13 | 266-268 | The seal | 151 |  | ☑ |
