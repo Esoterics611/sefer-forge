@@ -39,7 +39,8 @@ RULES = ("Guard (Ronnie, 2026-12-23; CLAUDE.md, Guard against yourself): 1. Noth
          "address, in the lexicon, or computed; what is not found is left out or said to be missing. 2. A choice that is "
          "his (scope, text, wording he set, what is cut, publishing) is asked, not made. 3. Tell him where the work stands "
          "as it goes, in a line or two, also what went wrong; done means checked. 4. Small sections, one at a time, "
-         "the tracker kept current.")
+         "the tracker kept current. 5. While writing, only the writing: small fixes and the look go to notes/fixes.md and are "
+         "done together at the end; an error of meaning is corrected at once.")
 HIS = re.compile(r"deploy-site\.sh|git\s+push\b[^\n;|&]*\b(?:main|master)\b|git\s+merge\b|/pulls/\d+/merge|dedications\.yaml")
 
 

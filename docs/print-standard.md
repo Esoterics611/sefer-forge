@@ -84,8 +84,8 @@ I shouldn't have to remind you." For the course's books and חיי העולם ה
 - **Figures and tables**: whole on one page, near the words they serve, their letters readable at the printed size, a caption that
   adds. A long table may run on with its head repeated.
 - **Pages**: no half-empty page inside a chapter; no line of a paragraph alone at the top or foot of a page.
-- **When**: each chapter is printed as soon as its sections are checked and every page of it is looked at, not only at the end;
-  then the whole is proofed (below). A PDF goes to him only after its proof stands at 0 errors and was made after the PDF
+- **When**: after the last section is written, never during the writing (`prompts/section-by-section.md`): the whole is printed, every
+  page looked at, the list of `notes/fixes.md` done, then the proof (below). A PDF goes to him only after its proof stands at 0 errors and was made after the PDF
   itself (the guard hook holds this).
 
 ## The proof

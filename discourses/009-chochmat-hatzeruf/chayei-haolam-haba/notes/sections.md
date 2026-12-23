@@ -88,11 +88,11 @@ State: ☐ to write · ◐ written · ☑ checked.
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
-| 7.1 | 141-142 | Who is tested, and in what | the completed text; three ways of giving over |  | ☐ |
-| 7.2 | 143-144 | Teacher and student | אב ובן against angel; three times |  | ☐ |
-| 7.3 | 145-147 | The ten names, written out | how each table is read |  | ☐ |
-| 7.4 | 148-150 | What the names are for | the medicine; what they are not for |  | ☐ |
-| 7.5 | 151-153 | Prophet, sage and proof | two senses of מופת |  | ☐ |
+| 7.1 | 141-142 | Who is tested, and in what | the completed text; three ways of giving over |  | ☑ |
+| 7.2 | 143-144 | Teacher and student | אב ובן against angel; three times |  | ☑ |
+| 7.3 | 145-147 | The ten names, written out | how each table is read |  | ☑ |
+| 7.4 | 148-150 | What the names are for | the medicine; what they are not for |  | ☑ |
+| 7.5 | 151-153 | Prophet, sage and proof | two senses of מופת |  | ☑ |
 | 7.6 | 154 | The plan of what follows | sixteen phrases of 860 (new) |  | ☐ |
 | 7.7 | 155-157 | Three beginnings: letters, combinations, vowels | who moves whom |  | ☐ |
 | 7.8 | 158-159 | The letter from ink to the soul |  | engraving (סולם 8.5-8.6) | ☐ |

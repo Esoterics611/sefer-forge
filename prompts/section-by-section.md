@@ -37,7 +37,8 @@ session that stops can be taken up from the next line.
    is not yet used goes into the work's `notes/knowledge.md` the moment it is found, never kept in the head (Ronnie, 2026-12-23:
    "write frequently to disk so ... you don't lose intelligence and knowledge"). Then the next section.
 
-## Each chapter, when its sections are checked
+## The look, at the end
 
-Print it, and look at every page against `docs/print-standard.md` ("a volume of a work with its explanation"): type, spacing,
-breaks, tables, figures, white space. Fix, print again, and tell him in a line. The look is part of the writing, not a last step.
+While the sections are written, nothing stops for the look: a fault seen in passing (a break, a size, a caption) is a line in the
+work's `notes/fixes.md` (Ronnie, 2026-12-23). After the last section, the whole is printed, every page is looked at against
+`docs/print-standard.md`, and the list is done together with what the pages show.

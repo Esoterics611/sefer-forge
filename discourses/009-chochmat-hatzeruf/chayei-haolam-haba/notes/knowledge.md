@@ -37,6 +37,10 @@ or read at its address; what is a reading says so.
 - 1.217: 796, 703. 1.221: Gross p. צט prints a table of two columns; nearly every pair is 235. 1.222-1.223: 497. 1.237: 506, 837, 361.
 - 1.240: 1126, 685 (שר הפנים = נר הנפש). 1.243: 552, 666.
 
+- The ten names: 3, 5, 7 come from 2, 4, 6 by the weave exactly (72 of 72) only when each band of the understood name is read house by house
+  (down its columns), not row by row. Computed 2026-12-23 on the printed tables.
+- ספר הצירוף 1.11: מטטרון "הנקרא שכל הפועל ושר הפנים". 14.2: אהיה squared 151 = אלהים אדני; יהוה squared 186 = מקום.
+
 ## The phrases of one number, paragraph by paragraph (scripts/number-chains.py, from Gross's text; chance pairs stand in it too)
 The line numbers are Gross's; the first words say the paragraph.
 
