@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: נוטריקון
+forms:
+- נוטריקון
+- בנוטריקון
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'תיבה שכל אות ממנה מורה על תיבה אחרת, או תיבה הנאספת מראשי תיבות, מסופיהן או מתוכן. גן עדן: גוף, נפש,
+    עצם, דעת, נצחי. שטן: שכל, טבע, נפש.'
+  rests_on:
+  - work: sulam-haaliyah
+    ref: '6.90'
+    quote: שכל אות ממנה מורה על תיבה ומלה אחרת
+  - work: chayei-haolam-haba
+    ref: '1.116'
+    quote: וזה סוד גן עדן בנוטריקון
+  - work: chayei-haolam-haba
+    ref: '1.139'
+    quote: בנוטריקון שכל טבע נפש והוא שט"ן
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

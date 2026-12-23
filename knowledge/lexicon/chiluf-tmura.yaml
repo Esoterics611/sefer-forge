@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חילוף (א"ת ב"ש)
+forms:
+- א"ת ב"ש
+- את"ב ש
+- חילוף ותמורה
+- בחילוף
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'אות הבאה במקום אות. בא"ת ב"ש הראשונה מתחלפת באחרונה והשנייה בלפני האחרונה: יהו"ה הוא מצפ"ץ, ובק"ם, סופי
+    שמות האבות, הוא שדי.'
+  rests_on:
+  - work: sulam-haaliyah
+    ref: '7.1'
+    quote: החלוף הוא תמורת אות באות
+  - work: chayei-haolam-haba
+    ref: '1.122'
+    quote: בק"ם והם בא"ת ב"ש שד"י
+  - work: chayei-haolam-haba
+    ref: '1.125'
+    quote: הנה מצפ"ץ יוצא מן יהו"ה בחילוף א"ת ב"ש
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

@@ -6,3 +6,4 @@
 - 2026-12-23 · 3.1, 3.2, 3.3 · Chapter 3. The acrostic of the 42 and the 72 names recomputed from the printed verses. Teaching: stones and houses (sulam 2.2, 3.3), wheel figure.
 - 2026-12-23 · 4.1, 4.2, 4.3 · Chapter 4. The 54 recomputed on the corrected text: every one of the 216 letters once; 38 of 54 from a rectangle's corners. A misquotation of 1.35 caught by the guard and corrected.
 - 2026-12-23 · 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9 · Chapter 5. 1.101 corrected (הר יהוה as a reckoning); the eighth name read in the text's own words, אליהו מסרה. The word for the drawn names is the text's: יוצאים. Teaching: the gates (sulam 5.4), square of 462.
+- 2026-12-23 · 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9 · 6.1-6.9. New: 999, 397, 171/223/446/669, 233/255/623, 280/192. Two statements with no source (sun and moon; the blood as life) written and cut on the read-back. Teachings: notarikon, את"ב ש, filling.

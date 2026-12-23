@@ -69,15 +69,15 @@ State: ☐ to write · ◐ written · ☑ checked.
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
-| 6.1 | 112-113 | The place of combination among the ways |  |  | ☐ |
-| 6.2 | 114-117 | Three worlds in man | גן עדן as initials; 200, 144 | notarikon (סולם 6.90) | ☐ |
-| 6.3 | 118-121 | Three Names, three fathers | 177, 151, 91, 182; the fourth letter that is the first |  | ☐ |
-| 6.4 | 122-123 | בקם, שדי | ש, ד, י and the three fathers; 456 | את"ב ש (סולם 7.1; figure) | ☐ |
-| 6.5 | 124-126 | שדי, מטטרון, מצפ"ץ | 999 (was open: solved); 253 |  | ☐ |
-| 6.6 | 127-129 | משה ואליהו | 397; the hidden letters; 223, 446, and eleven phrases of 669 (all new) | filling a letter (סולם 7.3) | ☐ |
-| 6.7 | 130-132 | The tools; the two orders of the alphabet; the river | 233, 255, 623 (was open: solved) |  | ☐ |
-| 6.8 | 133 | סנדלפון | 280, 162, 192 |  | ☐ |
-| 6.9 | 134 | The Name in the blood, heart and brain | מ"ה and כ"ה letters; 44, 86 |  | ☐ |
+| 6.1 | 112-113 | The place of combination among the ways |  |  | ☑ |
+| 6.2 | 114-117 | Three worlds in man | גן עדן as initials; 200, 144 | notarikon (סולם 6.90) | ☑ |
+| 6.3 | 118-121 | Three Names, three fathers | 177, 151, 91, 182; the fourth letter that is the first |  | ☑ |
+| 6.4 | 122-123 | בקם, שדי | ש, ד, י and the three fathers; 456 | את"ב ש (סולם 7.1; figure) | ☑ |
+| 6.5 | 124-126 | שדי, מטטרון, מצפ"ץ | 999 (was open: solved); 253 |  | ☑ |
+| 6.6 | 127-129 | משה ואליהו | 397; the hidden letters; 223, 446, and eleven phrases of 669 (all new) | filling a letter (סולם 7.3) | ☑ |
+| 6.7 | 130-132 | The tools; the two orders of the alphabet; the river | 233, 255, 623 (was open: solved) |  | ☑ |
+| 6.8 | 133 | סנדלפון | 280, 162, 192 |  | ☑ |
+| 6.9 | 134 | The Name in the blood, heart and brain | מ"ה and כ"ה letters; 44, 86 |  | ☑ |
 | 6.10 | 135 | The birth of the body and of the letters | הצנור / הרצון / הנוצר, the same letters |  | ☐ |
 | 6.11 | 136 | The turning of letters; three מילות | 541, 314, 233 |  | ☐ |
 | 6.12 | 137 | How thought leaps | יעקב, ישראל | skipping (סולם 9.1; figure) | ☐ |
