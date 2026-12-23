@@ -145,6 +145,10 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
     if key == "chg":                                   # Gross's OCR: no pages kept, the title alone
         return title
     if key == "chayei":
+        n = a.split(".")[1]
+        if MAIN[0] == key:                             # the volume is this work: its paragraph number is enough
+            n += "-" + b.split(".")[-1] if b else ""
+            return f"פסק{'אות' if b else 'ה'} {n}"
         n = a.split(".")[1] + ("-" + b.split(".")[-1] if b else "")
         return f"{title}, פסקה {n}"
     if key == "sy":
@@ -157,6 +161,62 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
 
 
 PROBLEMS: list[str] = []
+MAIN: list[str | None] = [None]                        # book.yaml `main:`, the one work the volume prints
+COMPLETED: dict[tuple[str, str], str] = {}             # (work, address) → its text with `completions:` set in
+_ORIGINAL = S.text
+
+
+def _text(work: str, addr: str) -> str:
+    return COMPLETED.get((work, addr)) or _ORIGINAL(work, addr)
+
+
+S.text = _text                                         # this process only: the library's files are not touched
+
+
+def load_completions(path: Path | None) -> None:
+    """The words of a fuller edition set into the text in square brackets, from a completions file: each entry
+    `at` (paragraph), `after` (the text's words it follows; empty: at the head), `instead` (a slip or a shortened
+    wording it replaces; optional), `add`. An entry whose words are not found stops the build."""
+    COMPLETED.clear()
+    if not path:
+        return
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    work = data["work"]
+    by: dict[str, list[tuple[int, int, str]]] = {}
+    for e in data["completions"]:
+        t = _ORIGINAL(work, e["at"])
+        pos = 0
+        if e.get("after"):
+            hit = S.locate(t, e["after"])
+            if hit is None:
+                PROBLEMS.append(f"completions {e['at']}: “{e['after']}” not found")
+                continue
+            pos = hit[1]
+        end = pos
+        if e.get("instead"):
+            hit = S.locate(t, e["instead"], pos)
+            if hit is None or re.search("[א-ת]", t[pos:hit[0]]):
+                PROBLEMS.append(f"completions {e['at']}: “{e['instead']}” does not follow “{e.get('after', '')}”")
+                continue
+            pos, end = hit
+        by.setdefault(e["at"], []).append((pos, end, e["add"]))
+    for at, edits in by.items():
+        t = _ORIGINAL(work, at)
+        edits.sort(key=lambda x: (x[0], x[1]))
+        for x, y in zip(edits, edits[1:]):
+            if y[0] < x[1]:
+                PROBLEMS.append(f"completions {at}: “{x[2][:30]}” and “{y[2][:30]}” overlap")
+        out, last = [], 0
+        for pos, end, add in edits:
+            if t[end:end + 1] in (".", ",", ":"):       # the text's own stop follows
+                add = add.rstrip(".")
+            out += [t[last:pos].rstrip() if end == pos else t[last:pos], "" if pos != end or not pos else " ",
+                    f"[{add}]", "" if pos != end or t[end:end + 1] in " .,:;" else " "]
+            last = end
+        done = re.sub(r"  +", " ", "".join(out) + t[last:])
+        COMPLETED[(work, at)] = re.sub(r"\((\[[^\]]*\])\)", r"\1", done)   # a gloss in brackets replaced whole
+
+
 TEXTLINE = re.compile(r"^@(\w+) ([\d.]+)(?:-([\d.]+))?(?: (שיר|טורים))?(?: עד: (.+?))?\s*$")
 PRINTED: dict[tuple[str, str], int] = {}               # (work key, address) → how far its text is printed
 BEGUN: list[tuple[str, str]] = []                       # the order paragraphs were begun in
@@ -236,6 +296,8 @@ def nusach_html(piece: str, num: str, mode: str | None) -> str:
             continue
         body = html.escape(x, quote=False)
         body = re.sub(r"\(([^()]*)\)", r'<span class="paren">(\1)</span>', body)
+        if COMPLETED:
+            body = re.sub(r"\[([^\[\]]*)\]", r'<span class="add">[\1]</span>', body)
         if mode == "שיר":
             body = f"<b>{body[0]}</b>{body[1:]}"
         out.append(f"<p>{num}{body}</p>" if first else f'<p class="cont">{body}</p>')
@@ -466,6 +528,8 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     """The whole book, or with `only` = K one titled part (its chapters keep their numbers in the book; the
     opening goes with the first part, the closing tables with the last) as a draft of its own."""
     book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
+    MAIN[0] = book.get("main")
+    load_completions(BOOK / book["completions"] if book.get("completions") else None)
     PROSE.clear()
     PROSE.update(tuple(x.split()) for x in book.get("prose") or [])
     CHARTS.clear()

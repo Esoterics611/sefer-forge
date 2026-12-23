@@ -261,3 +261,30 @@ text stands; the notes of the student read are `notes/student-read-edition.md`.
   Name of seventy of 1.134; the row of 1.230 is ר + הוצאתי + נו + יהו.
 - **Not yet**: the order of the letters inside 1.232 and 1.234; the stray marks in ספר הצירוף 2.47,
   2.52 and 9.9 (to be read on the page); the two cells of sulam 10.13 on the page.
+
+## 7. How Abulafia is read (2026-12-23, from חיי העולם הבא whole, in both copies, every number computed)
+Ronnie: "we teach the reader how to read and learn Abulafia." He names the tools himself: "במשלים ובשיתוף שמות ובצירוף
+אותיות בנוטריקון ובגימטריאות" (1.35); "צירוף האותיות וגילגולם וצירוף תיבותיהם והתהפכותם וחשבון גימטריאות ונוטריקון שלהם" (1.130).
+And he gives over in three ways, "ברמזים ... בראשי פרקים ... מפורשים" (1.141): each paragraph is read by the way it is written in.
+- **גרשיים on a word: it is counted or combined, not only said.** A sentence can run in both: its grammar says one
+  thing, and the number of its words says that the things named are one.
+- **וסודו, סודם, בגימ', עולה: an equal number, and the equality is the claim.** What follows interprets what came before.
+- **ונסתרו, והנסתר, וסתרו: another phrase of that number** (1.127 בנשמה 397; 1.134 לב ומוח 86; 1.163 מלאך האדמה 146; 1.164 ראשו
+  וידיו 543; 1.186 החכמה והירח 307). In 1.121 כסהו is 91, half of what precedes it.
+- **העלמת: the letters hidden in the letters' names** (1.128): מ"ם שי"ן ה"א hide ם ין א, מאין; אליהו's hide 171, אדם ומלמדו.
+- **מלא has two senses**, and he uses both in one line (1.134): the words "י"ה מלא" are 86, אלהים; the letters filled, יו"ד ה"א, are 26.
+- **חבר, בצירוף, חלקם: the same letters in another order** (1.123 בקם שדי, דבקי שם; 1.217 את שמי הם).
+- **A dense passage carries one number from its first phrase to its last.** Find it in the first phrase and the rest opens.
+  All computed: 860 (1.140, 1.154, 1.203); 669 (1.128-1.129, eleven phrases); 629 and 454 (1.161); 385 and 390 (1.160); 818, 828,
+  824, 678, 445 (1.172-1.176); 230 (1.178); 476 (1.183); 307, 558 (1.186); 359, 814 (1.187); 417 (1.189); 1006, 1037, 845, 141, 211, 603
+  (1.195); 105, 25, 26 = 156 = 6 × 26 (1.202-1.203); 937, 430 (1.203); 744 (1.210); 484 (1.214); 453 (1.216); 796, 703 (1.217); 235
+  (1.221, a table of two columns in Gross, p. צט); 497 (1.222-1.223); 837, 506, 361 (1.237); 1126, 685 (1.240); 552, 666 (1.243).
+- **The reckoning is exact.** No unit is added for the word; final letters are plain unless he says so; a thousand returns as one
+  (1.121; אותיות הקדש 1232 → 233 = עץ החיים, 1.31, 1.131; 144 × 26 = 3744 → 747 = ארים ותמים, 1.213). A sum off by one is a sign of a
+  slip or of a word not yet read: 1.178's 229 is 230 in Gross's אדונ"י קט"ן; 1.160's 379 is 385, אדני ושדי with its ו.
+- **Spelling decides**: קדש and קודש are both his, and only one of them holds in each place (1.161 הקודש 629, 1.131 הקדש 623).
+- **He explains one place by another**: שר of 1.140 is taken up at 1.154 ("כמו שרמזתי בסוד שר").
+- **So these are no longer open** (§3, §6): 1.124's 999 (the text's own words, מטטרו"ן שר הפנים, are 999); 1.131's נהר and רוח הקדש;
+  1.140's שי"ן ר"ש; 1.160's ח"י (מקום filled is 358, שם חי), אדני ושדי, כ"ף פ"ה (185, הפנים); 1.161's צ"א בת קול; 1.178; 1.182 (Gross: "במספר
+  אבו"א", 10, the ten names); 1.183's ל"ב ע"ב (104 = 4 × 26, דגלי חמדה); 1.202-1.203 נכה"ל; 1.213's 747 and שבע (372).
+- **Still open**: 1.34's sign; the order inside 1.232 and 1.234; the ת of 1.236; 1.268's הוי"ה and חיי.

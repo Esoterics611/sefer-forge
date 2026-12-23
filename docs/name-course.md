@@ -309,6 +309,13 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
    2026-12-11). **No questions and answers** in the edition or any later version: they add nothing
    and throw the pages off (Ronnie, 2026-12-11). **No half-empty page inside a chapter**: every build
    reports them, the proof refuses them (`docs/print-standard.md`, Pages). Part 1 (סולם העליה) done.
+14. ◐ **חיי העולם הבא as a volume of its own** (Ronnie, 2026-12-23): `discourses/009-chochmat-hatzeruf/chayei-haolam-haba/`,
+   → `output/course/chayei-haolam-haba.pdf`. Chayei is the main work, the other two only serve it: a teaching of theirs is
+   set just before the passage that needs it. Its text is the typed copy completed from Gross's edition (Ronnie's choice, 2026-12-23):
+   the typed copy is a shortened text, and where Gross has more of Abulafia's words, or reads clearly where the copy slips, his
+   words stand in square brackets (`completions.yaml`, each read on the scan). Every explanation is written anew, section by
+   section (`prompts/section-by-section.md`, tracker `notes/sections.md`), and the volume **teaches how to read Abulafia**
+   (`course/understanding.md` §7). After Ronnie approves the PDF it goes on the site as its own work.
 
 ## 10. Rules for every session on the course
 
@@ -318,6 +325,9 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
   Do not wander into general Kabbalah.
 - **Nothing from memory.** A claim about a text rests on its words at an address; a claim about
   authorship or dates is made only from what the library holds, or marked as not settled.
+- **Section by section, from the knowledge base** (Ronnie, 2026-12-23): `prompts/section-by-section.md`; the terms in the
+  lexicon and the understanding file are read before a section is written and added to after it.
+- **Teach how to read him** (Ronnie, 2026-12-23): `course/understanding.md` §7, the signs of his writing and what each asks.
 - **Understand before writing, and check by computing.** Where the code and the source disagree,
   find out why before going on.
 - **The sources' figures are kept, marked and reused**; new figures come from code.

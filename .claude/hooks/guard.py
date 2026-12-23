@@ -1,0 +1,229 @@
+#!/usr/bin/env python3
+"""The guard: hooks that protect a long work from the session doing it.
+
+Ronnie, 2026-12-23: "you have a tendency to hallucinate, make decisions on your own without asking, and not
+updating, sinking into long uncommunicated work on the wrong track. Put hooks or something to protect yourself
+from yourself ... I want this also in the repo for good." The rules: CLAUDE.md, "Guard against yourself".
+
+What each event does (.claude/settings.json):
+- UserPromptSubmit   restates the four rules in a few lines, at every message of his.
+- PostToolUse (all)  silence: after QUIET tool calls with no word to him, says to stop and tell him where the work
+                     stands. Invention: a chapter of a tracked work (a folder with notes/sections.md) that changed, by
+                     any tool, the shell too, is checked at once (scripts/check-section.py) and its errors handed back.
+- PreToolUse (Bash)  decisions that are his: publishing the site, pushing to or merging into main, a price or a payment
+                     link: he is asked each time.
+                     Track: every LONG tool calls since his last message, his own last words are set before Claude again.
+                     Too much at once: more than BIG characters added to a chapter since its tracker was last touched.
+                     "Done": a task marked completed must name the check that proved it. Knowledge: SECTIONS sections
+                     checked and nothing given to the lexicon. Works that are not to change (KEEP): any change is reported.
+- PreToolUse (files) a file under KEEP is not edited without asking him.
+- SessionStart       (also after the context is compacted) where each tracked work stands, its next section, and what waits
+                     for his decision.
+- Stop               a chapter changed and its tracker did not: the turn does not end until the tracker says where it stands.
+It cannot see a wrong idea, or a choice made silently: those rest on the rules.
+"""
+import json
+import re
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+STATE = ROOT / ".claude" / "state" / "guard.json"
+LONG, BIG, SECTIONS = 40, 5000, 3
+KEEP = ("discourses/009-chochmat-hatzeruf/course/edition/", "discourses/009-chochmat-hatzeruf/course/he/")
+QUIET = 12                                              # tool calls without a word to him
+RULES = ("Guard (Ronnie, 2026-12-23; CLAUDE.md, Guard against yourself): 1. Nothing from memory: every claim at an "
+         "address, in the lexicon, or computed; what is not found is left out or said to be missing. 2. A choice that is "
+         "his (scope, text, wording he set, what is cut, publishing) is asked, not made. 3. Tell him where the work stands "
+         "as it goes, in a line or two, also what went wrong; done means checked. 4. Small sections, one at a time, "
+         "the tracker kept current.")
+HIS = re.compile(r"deploy-site\.sh|git\s+push\b[^\n;|&]*\b(?:main|master)\b|git\s+merge\b|/pulls/\d+/merge|dedications\.yaml")
+
+
+def load() -> dict:
+    try:
+        return json.loads(STATE.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def save(d: dict) -> None:
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(d))
+
+
+def quiet_calls(transcript: str) -> int | None:
+    """Tool calls since Claude last wrote to him, or he to Claude."""
+    try:
+        lines = Path(transcript).read_text(encoding="utf-8", errors="ignore").splitlines()[-400:]
+    except OSError:
+        return None
+    n = 0
+    for line in reversed(lines):
+        try:
+            e = json.loads(line)
+        except ValueError:
+            continue
+        content = (e.get("message") or {}).get("content")
+        if e.get("type") == "assistant" and isinstance(content, list):
+            if any(c.get("type") == "text" and c.get("text", "").strip() for c in content):
+                return n
+            n += sum(c.get("type") == "tool_use" for c in content)
+        elif e.get("type") == "user" and (isinstance(content, str) or (isinstance(content, list) and any(
+                c.get("type") == "text" for c in content))):
+            return n
+    return n
+
+
+def last_words(transcript: str) -> tuple[str, int]:
+    """His last message, and the tool calls made since."""
+    try:
+        lines = Path(transcript).read_text(encoding="utf-8", errors="ignore").splitlines()
+    except OSError:
+        return "", 0
+    n = 0
+    for line in reversed(lines):
+        try:
+            e = json.loads(line)
+        except ValueError:
+            continue
+        c = (e.get("message") or {}).get("content")
+        if e.get("type") == "assistant" and isinstance(c, list):
+            n += sum(x.get("type") == "tool_use" for x in c)
+        elif e.get("type") == "user":
+            t = c if isinstance(c, str) else " ".join(x.get("text", "") for x in c or [] if x.get("type") == "text")
+            t = re.sub(r"<system-reminder>.*?</system-reminder>", "", t, flags=re.S).strip()
+            if t:
+                return t[:600], n
+    return "", n
+
+
+def standing() -> str:
+    out = []
+    for w in works():
+        t = (w / "notes" / "sections.md").read_text(encoding="utf-8")
+        rows = [r for r in t.splitlines() if re.match(r"\| \d", r)]
+        left = [r for r in rows if "☑" not in r]
+        line = f"{w.relative_to(ROOT)}: {len(rows) - len(left)} of {len(rows)} sections checked."
+        if left:
+            line += f" Next: {left[0]}"
+        d = w / "notes" / "decisions.md"
+        if d.exists() and "## Waiting for him" in d.read_text(encoding="utf-8"):
+            line += "\nWaiting for Ronnie:" + d.read_text(encoding="utf-8").split("## Waiting for him")[1].rstrip()
+        out.append(line)
+    return "\n".join(out)
+
+
+def works() -> list[Path]:
+    return [p.parent.parent for p in ROOT.glob("discourses/*/**/notes/sections.md")]
+
+
+def chapters(work: Path) -> list[Path]:
+    return sorted(work.glob("[0-9]*.md"))
+
+
+def say(event: str, text: str) -> None:
+    print(json.dumps({"hookSpecificOutput": {"hookEventName": event, "additionalContext": text}}, ensure_ascii=False))
+
+
+def main() -> int:
+    try:
+        ev = json.load(sys.stdin)
+    except ValueError:
+        return 0
+    name = ev.get("hook_event_name")
+    if name == "UserPromptSubmit":
+        say(name, RULES)
+        return 0
+    if name == "SessionStart":
+        say(name, RULES + "\n" + standing())
+        return 0
+    if name == "PreToolUse" and ev.get("tool_name") in ("Edit", "Write", "MultiEdit"):
+        f = (ev.get("tool_input") or {}).get("file_path", "")
+        if any(k in f for k in KEEP):
+            print(json.dumps({"hookSpecificOutput": {"hookEventName": name, "permissionDecision": "ask",
+                              "permissionDecisionReason": "Ronnie: leave the 442-page book as it is."}}))
+        return 0
+    if name == "PreToolUse":
+        cmd = (ev.get("tool_input") or {}).get("command", "")
+        m = HIS.search(cmd)
+        if m and not (m.group(0) == "dedications.yaml" and not re.search(r"sed -i|>|write", cmd)):
+            print(json.dumps({"hookSpecificOutput": {
+                "hookEventName": name, "permissionDecision": "ask",
+                "permissionDecisionReason": f"This is Ronnie's decision (publishing, main, prices): {m.group(0)}"}}))
+        return 0
+    if name == "PostToolUse":
+        st, out = load(), []
+        seen = st.setdefault("seen", {})
+        for w in works():
+            for c in chapters(w):
+                key, mt = str(c.relative_to(ROOT)), c.stat().st_mtime
+                if seen.get(key) == mt:
+                    continue
+                seen[key] = mt
+                r = subprocess.run([sys.executable, str(ROOT / "scripts" / "check-section.py"), str(c)],
+                                   capture_output=True, text=True, timeout=50)
+                if r.returncode:
+                    out.append(f"{key}: words or numbers that do not hold; correct them from the source, not by "
+                               f"dropping the check:\n{(r.stdout or r.stderr)[-3000:]}")
+        size, done = st.setdefault("size", {}), 0
+        for w in works():
+            tr = w / "notes" / "sections.md"
+            now, k = sum(len(c.read_text(encoding="utf-8")) for c in chapters(w)), str(w.relative_to(ROOT))
+            was = size.get(k)
+            if was is None or was[1] != tr.stat().st_mtime:
+                size[k] = [now, tr.stat().st_mtime]
+            elif now - was[0] > BIG:
+                size[k] = [now, was[1]]
+                out.append(f"{k}: {now - was[0]} characters written with no line in the tracker. Stop; one section at a time: "
+                           "read back what was written, check it, mark it, tell Ronnie.")
+            done += tr.read_text(encoding="utf-8").count("☑")
+        lex = max([p.stat().st_mtime for p in (ROOT / "knowledge" / "lexicon").glob("*.yaml")] or [0])
+        if st.get("lex") != lex or "done" not in st or done < st["done"]:
+            st["lex"], st["done"] = lex, done
+        elif done - st["done"] >= SECTIONS:
+            st["done"] = done
+            out.append(f"{SECTIONS} sections checked and nothing added to the lexicon. Which terms did they explain? Give them "
+                       "back with their proofs (knowledge/lexicon/), and what was understood to the understanding file.")
+        if ev.get("tool_name") == "TaskUpdate" and (ev.get("tool_input") or {}).get("status") == "completed":
+            out.append("A task was marked completed. Which check proved it, and did it pass on the present files? If none, or "
+                       "only in part, reopen it and say what is left.")
+        kept = subprocess.run(["git", "status", "--porcelain", "--", *KEEP], cwd=ROOT, capture_output=True, text=True).stdout
+        if kept and kept != st.get("kept"):
+            out.append("Changed, and Ronnie said to leave it as it is:\n" + kept)
+        st["kept"] = kept
+        words, since = last_words(ev.get("transcript_path", ""))
+        if words and since // LONG > st.get("asked", {}).get(words[:40], 0):
+            st["asked"] = {words[:40]: since // LONG}
+            out.append(f"{since} tool calls since his last message, which was: “{words}”. Is this still that? If the work has "
+                       "turned elsewhere, say so to him now.")
+        n = quiet_calls(ev.get("transcript_path", ""))
+        if n is not None and n >= QUIET and time.time() - st.get("told", 0) > 60:
+            st["told"] = time.time()
+            out.append(f"{n} tool calls without a word to Ronnie. Before the next one, tell him in a line or two what is "
+                       "done, what is next, and what is not right; and ask yourself whether this is still what he asked for.")
+        save(st)
+        if out:
+            say(name, "\n\n".join(out))
+        return 0
+    if name == "Stop" and not ev.get("stop_hook_active"):
+        late = []
+        for w in works():
+            cs = chapters(w)
+            if cs and max(c.stat().st_mtime for c in cs) > (w / "notes" / "sections.md").stat().st_mtime + 1:
+                late.append(str((w / "notes" / "sections.md").relative_to(ROOT)))
+        dirty = subprocess.run(["git", "status", "--porcelain", "--", *late], cwd=ROOT, capture_output=True,
+                               text=True).stdout if late else ""
+        changed = [x for x in late if subprocess.run(["git", "status", "--porcelain", "--", str(Path(x).parents[1])],
+                                                     cwd=ROOT, capture_output=True, text=True).stdout] if late else []
+        if changed or dirty:
+            print(json.dumps({"decision": "block", "reason": "Chapters changed after their tracker. Bring it up to date "
+                              "(each section's state, what is left), then tell Ronnie where the work stands: "
+                              + ", ".join(changed or late)}, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -30,6 +30,66 @@
             "statusMessage": "Checking that the document does not describe itself"
           }
         ]
+      },
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && for PY in .venv/bin/python .venv/Scripts/python.exe python3 python; do command -v \"$PY\" >/dev/null 2>&1 && break; done; \"$PY\" .claude/hooks/guard.py",
+            "timeout": 60,
+            "statusMessage": "Guard: checking the section, and that Ronnie was told"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && for PY in .venv/bin/python .venv/Scripts/python.exe python3 python; do command -v \"$PY\" >/dev/null 2>&1 && break; done; \"$PY\" .claude/hooks/guard.py",
+            "timeout": 10,
+            "statusMessage": "Guard: is this Ronnie's decision?"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && for PY in .venv/bin/python .venv/Scripts/python.exe python3 python; do command -v \"$PY\" >/dev/null 2>&1 && break; done; \"$PY\" .claude/hooks/guard.py",
+            "timeout": 10,
+            "statusMessage": "Guard: the rules"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && for PY in .venv/bin/python .venv/Scripts/python.exe python3 python; do command -v \"$PY\" >/dev/null 2>&1 && break; done; \"$PY\" .claude/hooks/guard.py",
+            "timeout": 20,
+            "statusMessage": "Guard: is the tracker current?"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && for PY in .venv/bin/python .venv/Scripts/python.exe python3 python; do command -v \"$PY\" >/dev/null 2>&1 && break; done; \"$PY\" .claude/hooks/guard.py",
+            "timeout": 10,
+            "statusMessage": "Guard: where the work stands"
+          }
+        ]
       }
     ]
   }

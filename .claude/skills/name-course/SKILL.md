@@ -17,6 +17,10 @@ Every time:
 
 - **The goal (Ronnie, 2026-12-07):** "Your goal is to teach me and help me practice these techniques, understanding them and the Names and everything, to a mastery level. The teachings are in חיי העולם הבא and ספר הצירוף and the rest of Abulafia; סולם העליה is a handy introduction; everything else is context and more dimensions beyond the core, which is Abulafia." So the work is measured by his mastery: each technique and each Name understood, practised and checked, from Abulafia's own texts; the textbook, the apps and the figures serve that.
 - **The deliverable (Ronnie, 2026-12-08):** "a single PDF in Hebrew, spaced and formatted, that explains to me in detail, with illustrations in Hebrew, and teaches the entire content and message of חיי העולם הבא, ספר הצירוף and סולם העליה ... and afterwards a website that shows all these combinations graphically." One Hebrew book (`course/he/`, `scripts/build-course-he.py`), figures labelled in Hebrew; English is working material only.
+- **How he is read** (Ronnie, 2026-12-23: "we teach the reader how to read and learn Abulafia"): `understanding.md` §7, before
+  explaining any passage of his: the marks of his writing (גרשיים, וסודו, ונסתרו, העלמת, בצירוף, מלא), and the number a dense
+  passage carries from its first phrase to its last. A passage is computed whole before a word of explanation is written.
+- **Section by section, nothing from memory**: `prompts/section-by-section.md`; the lexicon's entries read first, added to after.
 - **The library**: `sources/sources.yaml` (the works on the Name: the Abulafia block, the editions
   read from PDF, ספר יצירה and its commentaries, the reference works). Look up with
   `python scripts/source-lookup.py <work> <address>` and `--find '<words>'`. Quote nothing from

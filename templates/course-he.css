@@ -173,3 +173,11 @@ h1 + h2.sec { border-top: 0; padding-top: 0; margin-top: 2mm; }
 .nusach table.square td { font-size: 9.6pt; padding: 0.4mm 0.6mm; }
 .nusach table.square td.rev { background: var(--pale); color: var(--soft); }
 .nusach table.square td.diag { border-right: 1.4pt solid var(--ink); }
+
+/* a volume of one work (discourses/009-chochmat-hatzeruf/chayei-haolam-haba/): a teaching brought from another work,
+   ruled above and below, before the passage that needs it; words completed from a fuller edition, in brackets */
+.teach { border-top: 1.4pt solid var(--ink); border-bottom: 0.6pt solid var(--ink); padding: 2.5mm 0 1mm; margin: 6mm 0 6mm; }
+.teach > :first-child { margin-top: 0; }
+.teach h3 { margin-top: 0; }
+.nusach .add { color: var(--ink); }
+.compute h4 { font-family: "Frank Ruhl Libre"; margin: 0 0 1mm; font-size: 12pt; }
