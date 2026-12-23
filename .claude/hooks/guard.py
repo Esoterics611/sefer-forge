@@ -195,7 +195,7 @@ def main() -> int:
                 size[k] = [now, was[1]]
                 out.append(f"{k}: {now - was[0]} characters written with no line in the tracker. Stop; one section at a time: "
                            "read back what was written, check it, mark it, tell Ronnie.")
-            done += tr.read_text(encoding="utf-8").count("☑")
+            done += len(re.findall(r"^\| \d+\.\d+ \|.*☑", tr.read_text(encoding="utf-8"), flags=re.M))
         lex = max([p.stat().st_mtime for p in (ROOT / "knowledge" / "lexicon").glob("*.yaml")] or [0])
         if st.get("lex") != lex or "done" not in st or done < st["done"]:
             st["lex"], st["done"] = lex, done

@@ -47,7 +47,8 @@ def main(argv: list[str]) -> int:
            "Claude-Session: https://claude.ai/code/session_01Dc2LeA5zvTxEJ47pKks1og")
     c = run("git", "commit", "-q", "-m", msg)
     q = run("git", "push", "-q")
-    print(f"{t.count('☑')} of {len(re.findall(r'^[|] [0-9]+[.]', t, flags=re.M))} sections checked"
+    rows = re.findall(r"^\| \d+\.\d+ \|.*$", t, flags=re.M)
+    print(f"{sum('☑' in x for x in rows)} of {len(rows)} sections checked"
           + ("" if c.returncode == 0 else " · commit: " + (c.stdout + c.stderr)[-200:])
           + ("" if q.returncode == 0 else " · NOT pushed: " + q.stderr[-200:]))
     return 0

@@ -15,13 +15,13 @@ State: ☐ to write · ◐ written · ☑ checked.
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
-| 1.1 | 1-2 | Two warnings: the person, and exactness | where each comes back (141-144; 97, 103) |  | ☐ |
-| 1.2 | 3-5 | Three words of the Name's letters; the prayer | the Aramaic of the prayer in plain Hebrew |  | ☐ |
-| 1.3 | 6-17 | The poem | the acrostic; ע"ב משולש |  | ☐ |
-| 1.4 | 18 | The book's name | ירו = 216; ים | letters and their numbers (סולם 6.74) | ☐ |
-| 1.5 | 19 | The chain: 72 explains 42, 42 explains 12, 12 explains 4 | the table of the Names and where each is made; המן = המים |  | ☐ |
-| 1.6 | 20 | The long Name in three verses | ידבר = 216; "יהוה מלא" = והאלהים |  | ☐ |
-| 1.7 | 21-22 | The seal of the introduction | one line at most, or none |  | ☐ |
+| 1.1 | 1-2 | Two warnings: the person, and exactness | where each comes back (141-144; 97, 103) |  | ☑ |
+| 1.2 | 3-5 | Three words of the Name's letters; the prayer | the Aramaic of the prayer in plain Hebrew |  | ☑ |
+| 1.3 | 6-17 | The poem | the acrostic; ע"ב משולש |  | ☑ |
+| 1.4 | 18 | The book's name | ירו = 216; ים | letters and their numbers (סולם 6.74) | ☑ |
+| 1.5 | 19 | The chain: 72 explains 42, 42 explains 12, 12 explains 4 | the table of the Names and where each is made; המן = המים |  | ☑ |
+| 1.6 | 20 | The long Name in three verses | ידבר = 216; "יהוה מלא" = והאלהים |  | ☑ |
+| 1.7 | 21-22 | The seal of the introduction | one line at most, or none |  | ☑ |
 
 ## 2. האמונה, הדמיון והנבואה
 
