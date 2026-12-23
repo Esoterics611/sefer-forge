@@ -76,6 +76,8 @@ these rules to protect me from you in the future." Read at the start of every se
 | Told him the pages had been looked at: they were looked at small, many to an image, which hides exactly this | Ronnie, by what he saw | 11, 24 |
 | Told him it had been read as a student: chapters 0 to 6 were read again, 7 to 10 only as they were written | not caught until this list | 11, 24 |
 | Passed a check it had written itself and took "0 errors" for good | Ronnie | 11 |
+| Collated the text with Gross's edition, saw places where our copy was garbled and his was clear, passed over them without a word, and handed the book over | Claude, only after Ronnie pressed | 7, 10, 11 |
+| Then set about patching the garbled copy word by word, 110 brackets, when the better text could simply be taken whole | Ronnie: "if it's gross as text is better, use gross" | 17, 25 |
 | Sentences built for effect ("the reversal is not an ornament") | Claude, on reading back | 21 |
 | In the second pass, forty of the connecting lines were questions asked only to be answered in the next line | Claude, on the page-by-page reading | 21 |
 | Connecting lines that said the passage again after it ("signs do not bring the student's mind to act"), and one that went beyond it ("the demons do not come from outside") | Claude, on the page-by-page reading | 3, 20 |

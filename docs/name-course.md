@@ -313,7 +313,7 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
    → `output/course/chayei-haolam-haba.pdf`. Chayei is the main work, the other two only serve it: a teaching of theirs is
    set just before the passage that needs it. Its text is the typed copy completed from Gross's edition (Ronnie's choice, 2026-12-23):
    the typed copy is a shortened text, and where Gross has more of Abulafia's words, or reads clearly where the copy slips, his
-   words stand in square brackets (`completions.yaml`, each read on the scan). Every explanation is written anew, section by
+   words stood in square brackets; since 2026-12-23 the text is Gross's, whole (`nusach.txt`, `notes/nusach.md`). Every explanation is written anew, section by
    section (`prompts/section-by-section.md`, tracker `notes/sections.md`), and the volume **teaches how to read Abulafia**
    (`course/understanding.md` §7). After Ronnie approves the PDF it goes on the site as its own work.
 

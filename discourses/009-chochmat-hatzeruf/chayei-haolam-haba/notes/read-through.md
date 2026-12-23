@@ -41,3 +41,8 @@ on 2026-12-23 had these, and they are corrected here:
 - **Look**: the rule beside the text ran on below the words at a page's end; a passage is no longer split between pages.
 
 Every page seen at reading size, then once more, smaller, in the final layout. Coverage 0, reckonings 0 wrong, proof 0 errors and 0 warnings.
+
+## 2026-12-23: after the text was replaced
+Every chapter read again whole, text and explanation together, from the built page; about forty corrections (cuts that broke a sentence,
+explanations that quoted the old wording: 203 מהלב and מהמח are 130, 214 the lists of 484 and 650, 156, 217). Then all 157 pages
+viewed, eight to an image at a size where the text reads; changed: the near-empty p. 131, the letter groups of 224-236.

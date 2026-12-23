@@ -213,3 +213,5 @@ h2.newpage { break-before: page; }
 .volume .nusach .chart.rows .cr { justify-content: center; gap: 0 2.5mm; }
 .volume .nusach .chart.rows .cr span { min-width: 6mm; text-align: center; }
 .volume .nusach .chart.rows .cr span:only-child { margin: 0; }
+.volume .nusach:not(.cols) p.lead { border-right: 0; padding-right: 0; margin: 2.5mm 0 0; break-after: avoid; }
+.volume .nusach .chart.rows { font-size: 16.5pt; margin: 0 0 4mm; }
