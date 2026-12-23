@@ -287,4 +287,12 @@ And he gives over in three ways, "ברמזים ... בראשי פרקים ... מ�
 - **So these are no longer open** (§3, §6): 1.124's 999 (the text's own words, מטטרו"ן שר הפנים, are 999); 1.131's נהר and רוח הקדש;
   1.140's שי"ן ר"ש; 1.160's ח"י (מקום filled is 358, שם חי), אדני ושדי, כ"ף פ"ה (185, הפנים); 1.161's צ"א בת קול; 1.178; 1.182 (Gross: "במספר
   אבו"א", 10, the ten names); 1.183's ל"ב ע"ב (104 = 4 × 26, דגלי חמדה); 1.202-1.203 נכה"ל; 1.213's 747 and שבע (372).
-- **Still open**: 1.34's sign; the order inside 1.232 and 1.234; the ת of 1.236; 1.268's הוי"ה and חיי.
+- **A row of single letters is a set, and the phrases beside it are its readings** (1.224-1.235): five groups, 16 + 14 + 12 + 14 + 14 = 70 letters
+  of אנכי and שמע, and every phrase uses its group's letters exactly, in Gross's readings (שכינ"ה, וצורתנ"ו, מבל"י דע"ת). 1.236 with Gross's ג"ו is
+  exactly the 42 letters. So §6's "not yet" on 1.232 and 1.234, and the ת of 1.236, are solved.
+- **A sum can be the whole of what came before it**: 1.195 "ובכלל צור ישראל" is 216 × 27 = 5832 → 837; then each house's letters added one by one,
+  135 קהל, 189 מחנה אלהים, 234 דרכי, 243 חק הכללים.
+- **More chains**: 1.183, ten phrases of 476 (Gross p. עו); 1.202-1.203, 130 = 5 × 26 = סיני, סלם; 1.181, 1490 three times (Gross p. עה, without את).
+- **1.218 is the six seals six times** (Gross p. צח), a table for each day of creation, each day beginning one seal later, as the circles do.
+- **The ten names**: a name that יוצא is woven from the one before it read house by house, not row by row (72 of 72).
+- **Still open**: 1.34's sign; why פרוזדור equals מלך וגבור (1.186); ב and ה in 1.237's בי"ו תקצ"ה; זטכס ספקש (1.260); 1.268's הוי"ה and חיי.

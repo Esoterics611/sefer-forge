@@ -11,3 +11,7 @@
 
 ## Waiting for him
 - Nothing now.
+
+## Waiting for Ronnie (2026-12-23)
+- The PDF, 136 pages: does he approve it, for the site as its own work?
+- Two of the fifteen planned teachings were left out (the preceding reckoning; the rests of סולם העליה): no passage here needs them. To be put back if he wants them.
