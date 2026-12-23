@@ -69,6 +69,8 @@ def main(argv: list[str]) -> int:
         spec.loader.exec_module(b)
         comp = files[0].parent / "completions.yaml"
         b.load_completions(comp if comp.exists() else None)
+        marks = files[0].parent / "pointing.txt"
+        b.load_pointing(marks if marks.exists() else None, work)
         corpus = "".join(re.sub(r"[^א-ת]", "", bare(S.text(work, k))) for k in S.paragraphs(work))
     n = m = 0
     failed, distant = [], []

@@ -10,6 +10,7 @@ motto: "אשר הוא השורש והעיקר, ואלו כולם הם הפירו
 motto_ref: "chayei 1.19"
 main: chayei
 completions: completions.yaml
+pointing: pointing.txt
 parts:
   - numbered: false
     files: [00-petach.md]

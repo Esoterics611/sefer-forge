@@ -20,7 +20,8 @@ import sourcelib as S  # noqa: E402
 BOOK = Path(sys.argv[1])
 book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
 work = {"chayei": "chayei-haolam-haba"}.get(book["main"], book["main"])
-W = lambda s: re.findall(r"[א-ת]+", re.sub(r"[\"״'׳\u0591-\u05c7]", "", s))
+# (a word the typed copy splits before its last letter, "בגלגוליה ם", is one word)
+W = lambda s: re.findall(r"[א-ת]+", re.sub(r"(?<=[א-ת]{3}) ([םןץףך])(?![א-ת\"'])", r"\1", re.sub(r"[\"״'׳\u0591-\u05c7]", "", s)))
 page = (Path("output/course/html") / f"{book['name']}.html").read_text(encoding="utf-8")
 got: dict[str, list[str]] = {}
 order, now = [], None

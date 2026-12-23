@@ -221,6 +221,22 @@ def load_completions(path: Path | None) -> None:
         COMPLETED[(work, at)] = re.sub(r"\((\[[^\]]*\])\)", r"\1", done)   # a gloss in brackets replaced whole
 
 
+def load_pointing(path: Path | None, work: str) -> None:
+    """The text's stops and quotation marks from a pointing file (`[address] text` a line), after the completions:
+    only marks and spaces may differ from the text; a paragraph with another letter or bracket stops the build."""
+    if not path:
+        return
+    letters = lambda s: re.sub(r"[^א-ת\[\]()]", "", s)   # noqa: E731
+    for line in path.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"\[([\d.]+)\] (.+)$", line)
+        if not m:
+            continue
+        if letters(m[2]) != letters(S.text(work, m[1])):
+            PROBLEMS.append(f"pointing {m[1]}: its letters are not the text's")
+        else:
+            COMPLETED[(work, m[1])] = m[2]
+
+
 TEXTLINE = re.compile(r"^@(\w+) ([\d.]+)(?:-([\d.]+))?(?: (שיר|טורים))?(?: עד: (.+?))?\s*$")
 PRINTED: dict[tuple[str, str], int] = {}               # (work key, address) → how far its text is printed
 BEGUN: list[tuple[str, str]] = []                       # the order paragraphs were begun in
@@ -337,7 +353,7 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
                 continue
             end = span[1]
             end += len(re.match(r"[\])\"'.,:;?!]*", t[end:]).group(0))     # the marks that close the words
-            end += len(re.match(r"(?:\s*\([א-ת]+(?: [א-ת]+)?,? [א-ת]{1,3}['\"״׳]?[א-ת]?['׳]?(?:, ?[א-ת]{1,3})?\)[.,:]?)?", t[end:]).group(0))   # its verse
+            end += len(re.match(r"(?:\s*\([א-ת]+(?: [א-ת]+)?,? [א-ת]{1,3}['\"״׳]?[א-ת]?['׳]?(?:, ?[א-ת]{1,3})?\)(?![א-ת])[.,:]?)?", t[end:]).group(0))   # its verse
             if t.rfind("⟦", 0, end) > t.rfind("⟧", 0, end):   # a cut inside a chart takes the chart whole
                 end = t.index("⟧", end) + 1
         if start == 0:
@@ -558,6 +574,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
     MAIN[0] = book.get("main")
     load_completions(BOOK / book["completions"] if book.get("completions") else None)
+    load_pointing(BOOK / book["pointing"] if book.get("pointing") else None, WORKS[book["main"]] if book.get("main") else "")
     PROSE.clear()
     PROSE.update(tuple(x.split()) for x in book.get("prose") or [])
     CHARTS.clear()
