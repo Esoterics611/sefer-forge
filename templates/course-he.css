@@ -194,3 +194,8 @@ h1 + h2.sec { border-top: 0; padding-top: 0; margin-top: 2mm; }
 .verses p { margin: 0 0 1.5mm; }
 /* a table of words that may run from page to page rather than leave a page empty */
 .flow table { break-inside: auto; }
+/* a comparison table in a volume takes the width of the text, so its rows stay short */
+.flow table { width: 100%; font-size: 11.5pt; line-height: 1.38; }
+.flow td:first-child, .flow th:first-child { white-space: nowrap; }
+.cover .m { max-width: none; }
+.flow td:last-child { white-space: nowrap; }

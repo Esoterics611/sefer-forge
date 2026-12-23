@@ -16,10 +16,14 @@ CROP = {
     "wheel": ([28, 280, 300], 40, 300), "twelve": ([26, 452], 40, 442), "hands42": ([28, 522], 40, 505),
     "weave": ([26, 318], 38, 305), "grid72": ([24, 398, 414], 34, 384), "corners54": ([24], 34, 348),
     "square462": ([28, 50, 651], 58, 640), "ten72": ([30, 626], 42, 614), "chiluf": ([28], 40, 420),
-    "dilug": ([30, 481], 42, 466), "keter": ([28], 40, 380), "reckon": ([28, 394], 44, 372),
-    "ladder": ([30], 42, 516), "head": ([30, 532], 44, 520), "banners": (None, 0, 0), "limbs": (None, 0, 0),
+    "dilug": ([30, 481], 42, 466), "keter": ([28, 364], 40, 346), "reckon": ([28, 394], 44, 372),
+    "ladder": ([30], 42, 516), "head": ([30, 508, 532], 44, 492), "banners": (None, 0, 0), "limbs": (None, 0, 0),
     "fiveways": (None, 0, 0), "seals": (None, 0, 0),
 }
+CUT = {"limbs": ([482], 464), "seals": ([444, 461], 426)}     # a line under the drawing that says the caption again
+# The figure's printed height in mm where the page sets one, else the text's width decides: no letter under 8 points.
+HEIGHT = {"twelve": 84, "grid72": 80, "corners54": 72, "square462": 128, "keter": 74, "head": 96, "seals": 88}
+LEAST, WIDTH = 8.0, 480.0
 
 
 def main() -> None:
@@ -30,6 +34,10 @@ def main() -> None:
         if ys is None:                                 # the title alone
             first = min((float(y) for y in re.findall(r'<text[^>]*\by="([\d.]+)"', t)))
             ys, top, bottom = [first], first + 8, h
+        if name in CUT:
+            ys, bottom = ys + CUT[name][0], CUT[name][1]
+        scale = min(WIDTH / w, HEIGHT.get(name, 150) * 72 / 25.4 / (bottom - top), 0.75)
+        t = re.sub(r'font-size="([\d.]+)"', lambda m: f'font-size="{max(float(m.group(1)), min(LEAST / scale, float(m.group(1)) * 1.5)):.1f}"', t)
         t = re.sub(r"<text([^>]*)>.*?</text>", lambda m: "" if float(re.search(r'\by="([\d.]+)"', m.group(1)).group(1)) in ys
                    else m.group(0), t, flags=re.S)
         t = re.sub(r" \(חלק [א-ת](?:'|&#x27;)\)", "", t)
