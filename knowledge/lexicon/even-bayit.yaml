@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אבן ובית (בצירוף)
+forms:
+- אבנים ובתים
+- בונות ב' בתים
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'בצירוף: אבן היא אות, ובית הוא תיבה, סדר אחד של אותיות נתונות. מספר הבתים של כל תיבה הוא המספר הקודם
+    כפול מספר אותיותיה (ב'', ו'', כ"ד, ק"ך); אות כפולה מפחיתה חצי.'
+  rests_on:
+  - work: sulam-haaliyah
+    ref: '2.2'
+    quote: ג' בונות ששה בתים, ד' בונות כ"ד בתים
+  - work: sulam-haaliyah
+    ref: '2.2'
+    quote: ופי' בתים רצונו לומר תיבות שהורכבו מאותם האותיות
+  - work: sulam-haaliyah
+    ref: '3.3'
+    quote: שאם תמצא אות אחת כפולה אז יגרע החצי
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

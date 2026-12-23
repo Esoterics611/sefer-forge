@@ -39,9 +39,9 @@ State: ☐ to write · ◐ written · ☑ checked.
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
-| 3.1 | 32 | The Name of 4 and of 12 | why 12 and not 24 | stones and houses, the doubled letter (סולם 2.2, 3.3; wheel figure) | ☐ |
-| 3.2 | 33 | The Name of 42 | the Torah's first 42 letters; the prayer's initials |  | ☐ |
-| 3.3 | 34-35a | The Name of 72: three verses woven | the weave, letter by letter; the table |  | ☐ |
+| 3.1 | 32 | The Name of 4 and of 12 | why 12 and not 24 | stones and houses, the doubled letter (סולם 2.2, 3.3; wheel figure) | ☑ |
+| 3.2 | 33 | The Name of 42 | the Torah's first 42 letters; the prayer's initials |  | ☑ |
+| 3.3 | 34-35a | The Name of 72: three verses woven | the weave, letter by letter; the table |  | ☑ |
 
 ## 4. נ"ד שמות
 

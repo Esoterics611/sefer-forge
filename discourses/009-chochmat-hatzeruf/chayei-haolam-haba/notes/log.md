@@ -3,3 +3,4 @@
 - 2026-12-23 · 0.1, 0.2 · Opening written. The rule about final letters counted as hundreds was cut: the book does not say it.
 - 2026-12-23 · 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7 · Chapter 1. New: 97 (יהוה מלא), 561, 95. Teaching: letters and numbers (sulam 6.74).
 - 2026-12-23 · 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7 · Chapter 2. 233 closed with 1232 returned. Teaching: weighing words (tz 6.2), the thousand returned (8.2).
+- 2026-12-23 · 3.1, 3.2, 3.3 · Chapter 3. The acrostic of the 42 and the 72 names recomputed from the printed verses. Teaching: stones and houses (sulam 2.2, 3.3), wheel figure.
