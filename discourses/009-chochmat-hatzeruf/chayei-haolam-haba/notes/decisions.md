@@ -12,5 +12,6 @@
 | 2026-12-23 | The mistakes and the rules | One document in the repo, for every session: docs/guardrails.md | Ronnie |
 
 ## Waiting for him
+- The PDF of 156 pages: does he approve it, for the site as its own work?
 - The guardrails reach every session only once they are on `main`: may this branch be merged into it?
 - Two of the fifteen planned teachings were left out (the preceding reckoning; the rests of סולם העליה): no passage here needs them. To be put back if he wants them.

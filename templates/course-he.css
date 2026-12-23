@@ -204,3 +204,4 @@ h1 + h2.sec { border-top: 0; padding-top: 0; margin-top: 2mm; }
 .volume .names10 table { font-size: 16pt; }
 .volume .names10 td, .volume .names10 th { padding: 0.7mm 3.6mm; }
 .volume .nusach.shir { break-inside: avoid; }
+h2.newpage { break-before: page; }

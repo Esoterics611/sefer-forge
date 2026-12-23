@@ -73,6 +73,7 @@ these rules to protect me from you in the future." Read at the start of every se
 | Sentences built for effect ("the reversal is not an ornament") | Claude, on reading back | 21 |
 | In the second pass, forty of the connecting lines were questions asked only to be answered in the next line | Claude, on the page-by-page reading | 21 |
 | Connecting lines that said the passage again after it ("signs do not bring the student's mind to act"), and one that went beyond it ("the demons do not come from outside") | Claude, on the page-by-page reading | 3, 20 |
+| Wrote "proof at 0 errors" in a commit before reading the proof's result, which had errors | Claude, a minute later | 11 |
 | Builds that printed the whole book twice for every small check | the system | 18 |
 
 ## What holds them

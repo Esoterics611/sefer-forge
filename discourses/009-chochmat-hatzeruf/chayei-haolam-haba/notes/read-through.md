@@ -23,3 +23,5 @@ What the first reading found, and what was done:
 
 Left as they are, and hard to read because the text is: 203, 214, 221, 237. The number or the letters that hold each together are given;
 what could not be found is not explained (34 יהי אור, 125 יאר"ר, 186 פרוזדור, 237 בי"ו תקצ"ה, 260 זטכס ספקש, 268 הוי"ה and חיי).
+
+After the last build (156 pages): the pages whose breaks moved, 27-31 and 135-139, were looked at again. Proof: 0 errors, 0 warnings.
