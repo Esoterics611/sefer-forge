@@ -1,0 +1,23 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: סתרי עריות
+forms:
+- סתרי עריות
+- סתרי בראשית
+- סתרי מרכבה
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'השלישי בשלשת הסתרים (בראשית היא חכמת הטבע, מרכבה חכמת האלהות): אדם וחוה כצורה וחומר שבכל אדם, והנחש,
+    המפתה את השכל טרם יצא לפועל ומונע ממנו את האמת. התורה מפסיקה את זוהמתו.'
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.28'
+    quote: סתרי בראשית שהם חכמת הטבע וסתרי מרכבה שהם חכמת אלהים
+  - work: chayei-haolam-haba
+    ref: '1.29'
+    quote: שהם בכל אדם כדמיון החומר והצורה
+  - work: chayei-haolam-haba
+    ref: '1.30'
+    quote: והוא דבר מפתה הכח השכלי האנושי טרם צאתו לפועל
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

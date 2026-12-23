@@ -27,13 +27,13 @@ State: ☐ to write · ◐ written · ☑ checked.
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
-| 2.1 | 23 | What cannot be pictured | ציור, השכל והדמיון |  | ☐ |
-| 2.2 | 24 | Prophecy comes as combinations of letters | why the way passes through letters; the body that is seen |  | ☐ |
-| 2.3 | 25 | השכל הפועל, and what a soul attains | the term in the text's own words |  | ☐ |
-| 2.4 | 26-28 | Making souls; the three סתרים | what each סתר is |  | ☐ |
-| 2.5 | 29-30 | סתרי עריות: man, woman, snake | form and matter; גלם / גמל |  | ☐ |
-| 2.6 | 31a | עץ החיים and the numbers 233, 541 | how וסודו is read, first time | weighing words (ספר הצירוף 6.2); the thousand returns to one (8.2) | ☐ |
-| 2.7 | 31b | The garden, Eden, the player | same letters: גן עדן / עד נגן |  | ☐ |
+| 2.1 | 23 | What cannot be pictured | ציור, השכל והדמיון |  | ☑ |
+| 2.2 | 24 | Prophecy comes as combinations of letters | why the way passes through letters; the body that is seen |  | ☑ |
+| 2.3 | 25 | השכל הפועל, and what a soul attains | the term in the text's own words |  | ☑ |
+| 2.4 | 26-28 | Making souls; the three סתרים | what each סתר is |  | ☑ |
+| 2.5 | 29-30 | סתרי עריות: man, woman, snake | form and matter; גלם / גמל |  | ☑ |
+| 2.6 | 31a | עץ החיים and the numbers 233, 541 | how וסודו is read, first time | weighing words (ספר הצירוף 6.2); the thousand returns to one (8.2) | ☑ |
+| 2.7 | 31b | The garden, Eden, the player | same letters: גן עדן / עד נגן |  | ☑ |
 
 ## 3. ארבעה שמות
 

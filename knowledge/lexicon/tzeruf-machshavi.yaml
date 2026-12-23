@@ -1,0 +1,19 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: צירוף מחשבי
+forms:
+- צרוף המחשבי
+- צירוף המחשבי
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'צירוף הנעשה בלב: שוקלים מלה במספרה, מולידים מלה אחרת באותו מספר ומניחים את הראשונה. חותם חלקי הצירוף
+    ותכליתו.'
+  rests_on:
+  - work: sefer-hatzeruf-pdf
+    ref: '6.2'
+    quote: שהוא כף מאזנים תלויה באור השכל לא באור ההרגש
+  - work: sefer-hatzeruf-pdf
+    ref: '6.2'
+    quote: הרי לך שעבר איק ונשאר אל"ף
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf
