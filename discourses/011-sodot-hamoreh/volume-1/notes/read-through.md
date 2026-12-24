@@ -239,3 +239,8 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | 8 | 21 (sodot-hamoreh-1-08.pdf) | a box of the Rambam broken in the middle of a sentence: moved |
 | 9 | 13 (sodot-hamoreh-1-09.pdf) | our note on the ר"ע phrase cut to the words themselves |
 | 10 | 16 (sodot-hamoreh-1-10.pdf) | a small table and a line of ours that only repeated the text taken out; the four redemptions put under their own heading |
+| 0 | 11 (sodot-hamoreh-1-00.pdf) | a line left dangling, a table a paragraph too low and a clause on why he wrote: mended. What is passed over: his two songs, the lists of the Guide's chapters and of the 36 secrets, how he came to write, his students (listed by check-coverage.py --passed) |
+| 11 | 33 (sodot-hamoreh-1-11.pdf) | the seventh name of the 42 letters stood outside its grid: set in it |
+| 12 | 8 (sodot-hamoreh-1-12.pdf) | our note on the colours cut to the letters |
+| 13 | 5 (sodot-hamoreh-1-13.pdf) | the Rambam's words on the camp above set over Abulafia's |
+| 14 | 15 (sodot-hamoreh-1-14.pdf) | nothing to change after the first print |
