@@ -123,7 +123,7 @@ def extract(pdf: Path, first: int, last: int) -> str:
             if out[-1] and not out[-1].startswith("===") and (l["head"] or l["cap"]):
                 out.append("")
             t = l["text"]
-            if i in (0, len(lines) - 1) and re.fullmatch(r"<small>[א-ת\"']{1,5}</small>", t):
+            if i in (0, len(lines) - 1) and re.fullmatch(r"<small>(?:[א-ת\"']{1,5}|\d{1,3})</small>", t):
                 t = re.sub(r"</?small>", "", t)                   # the page number, not a note
             out.append(t)
             nxt = lines[i + 1] if i + 1 < len(lines) else None

@@ -1,0 +1,31 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: צלם ודמות (אבולעפיה)
+forms:
+- צלם ודמות
+- צל"ם ודמו"ת
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'צלם הוא השכל, דמות היא הדמיון: שני כחות באדם, האחד אלהי והאחד טבעי. צלם הוא גם שם הנפש הנשארת אחר המות.
+    במורה שתי המילים נאמרו באדם מפני השכל.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '3.3'
+    quote: האחד טבעי והוא הדמות, והשני אלהי והוא השכל הנקרא צלם
+  - work: chayei-hanefesh-pdf
+    ref: '3.4'
+    quote: ועניין צלם צורת שכל ועניין דמות דמיון דעת
+  - work: sitrei-torah-pdf
+    ref: '3.4'
+    quote: שהוא שם הנפש הנשארת אחר המות
+  - work: sitrei-torah-pdf
+    ref: '29.11'
+    quote: וכן למוד מצות בגימ' צלם ודמות
+  - work: moreh-nevuchim
+    ref: Part 1.1.9
+    quote: מפני השכל האלהי המדובק בו
+related:
+- sechel-hapoel
+- koach-hamedameh
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

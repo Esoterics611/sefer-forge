@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מפורסמות ומושכלות
+forms:
+- מפורסמות
+- מושכלות
+- המפורסם
+- המושכל
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'מושכלות: מה שנאמר בו אמת ושקר, והשכל העיוני משיג אותו. מפורסמות: מה שנאמר בו טוב ורע, נאה ומגונה; לפי
+    אבולעפיה הן נולדות מן השכל המעשי המשותף עם הדמיון.'
+  rests_on:
+  - work: moreh-nevuchim
+    ref: Part 1.2.5
+    quote: אמנם המגונה והנאה – הוא במפורסמות לא במושכלות
+  - work: chayei-hanefesh-pdf
+    ref: '3.4'
+    quote: העניין המפורסם כולו נולד מן השכל המעשי המשותף עם הדמיון
+  - work: chayei-hanefesh-pdf
+    ref: '3.4'
+    quote: והמושכל כולו נולד מן השכל העיוני
+related:
+- koach-hamedameh
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

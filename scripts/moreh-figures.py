@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""The figures of סודות מורה הנבוכים (discourse 011), drawn by code: black and greys, Hebrew, right to left.
+
+    python scripts/moreh-figures.py      → discourses/011-sodot-hamoreh/volume-1/figures/*.svg
+
+grasps       the three grasps and the three joinings of חיי הנפש 3.3
+lamud        the letters of צלם ודמות moved to למוד מצות (סתרי תורה 3.4), each letter's line computed
+"""
+from pathlib import Path
+
+OUT = Path(__file__).resolve().parents[1] / "discourses" / "011-sodot-hamoreh" / "volume-1" / "figures"
+VAL = dict(zip("אבגדהוזחטיכלמנסעפצקרשתךםןףץ", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300,
+                                               400, 20, 40, 50, 80, 90]))
+PLAIN = str.maketrans("ךםןףץ", "כמנפצ")
+INK, SOFT, PALE = "#111", "#777", "#e8e8e8"
+
+
+def text(x, y, s, size=15, bold=False, fill=INK, anchor="middle"):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" text-anchor="{anchor}" direction="rtl" fill="{fill}"'
+            f'{" font-weight=" + chr(34) + "bold" + chr(34) if bold else ""}>{s}</text>')
+
+
+def svg(w, h, body):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
+            f'font-family="Frank Ruhl Libre, David Libre, serif">\n' + "\n".join(body) + "\n</svg>\n")
+
+
+def lamud():
+    a, b = "צלם ודמות", "למוד מצות"
+    assert sorted(a.translate(PLAIN)) == sorted(b.translate(PLAIN))
+    assert sum(VAL.get(c, 0) for c in a) == sum(VAL.get(c, 0) for c in b) == 616
+    w, step, size = 470, 48, 36
+    def places(s, y):
+        x, out = w - 38, []
+        for c in s:
+            if c == " ":
+                x -= 22
+                continue
+            out.append((c, x, y))
+            x -= step
+        return out
+    top, low = places(a, 44), places(b, 190)
+    body, used = [], set()
+    for c, x, y in top:
+        k = next(i for i, (d, _, _) in enumerate(low) if i not in used and d.translate(PLAIN) == c.translate(PLAIN))
+        used.add(k)
+        body.append(f'<line x1="{x}" y1="{y + size / 2}" x2="{low[k][1]}" y2="{low[k][2] - size / 2}" stroke="{SOFT}" stroke-width="1.1"/>')
+    for row, fill, ly in ((top, "white", -26), (low, PALE, 34)):
+        for c, x, y in row:
+            body.append(f'<rect x="{x - size / 2}" y="{y - size / 2}" width="{size}" height="{size}" fill="{fill}" stroke="{INK}" stroke-width="0.9"/>')
+            body.append(text(x, y + 8, c, 23, True))
+            body.append(text(x, y + ly, VAL[c], 12, fill="#444"))
+    return svg(w, 236, body)
+
+
+def grasps():
+    w, body = 470, []
+    rows = [("שכל", "צלם", "שכל", "נפש", "לא ייפרד", True), ("דמיון", "דמות", "צורה", "חומר", "ייפרד", False),
+            ("הרגש", "", "איש", "אשתו", "ייפרד", False)]
+    heads = [(405, "ההשגה"), (330, "שמה בתורה"), (190, "החיבור"), (52, "וסופו")]
+    body += [text(x, 18, s, 13, fill="#444") for x, s in heads]
+    for i, (g, name, p, q, end, one) in enumerate(rows):
+        y = 58 + i * 66
+        body.append(f'<line x1="8" y1="{y + 33}" x2="{w - 8}" y2="{y + 33}" stroke="#c9c9c9" stroke-width="0.8"/>' if i < 2 else "")
+        body.append(text(405, y + 6, g, 19, True))
+        body.append(text(330, y + 6, name or "—", 19, bool(name)))
+        r = 27
+        xs = (208, 172) if one else (226, 154)
+        if not one:
+            body.append(f'<line x1="{xs[1] + r}" y1="{y}" x2="{xs[0] - r}" y2="{y}" stroke="{INK}" stroke-width="1" stroke-dasharray="3 3"/>')
+        for x in xs:
+            body.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{PALE if one else "white"}" fill-opacity="0.75" stroke="{INK}" stroke-width="0.9"/>')
+        body.append(text(xs[0] + (9 if one else 0), y + 5, p, 14))
+        body.append(text(xs[1] - (9 if one else 0), y + 5, q, 14))
+        body.append(text(52, y + 5, end, 14))
+    return svg(w, 232, body)
+
+
+if __name__ == "__main__":
+    OUT.mkdir(parents=True, exist_ok=True)
+    for f in (lamud, grasps):
+        (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
+    print("2 figures →", OUT)

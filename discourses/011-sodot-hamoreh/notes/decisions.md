@@ -5,7 +5,10 @@
 | 2026-12-24 | The books | The three works of Abulafia on the Guide; the Rambam's text first, the related teaching after it | Ronnie |
 | 2026-12-24 | Language | Hebrew only, nothing English | Ronnie |
 | 2026-12-24 | The site of Yad Ben-Zvi opened for this environment | Yes (it then refused automated reading by itself) | Ronnie |
-| 2026-12-24 | The folder's name and the title "סודות מורה הנבוכים" | Working title, from his own words (חיי הנפש, פתיחה) | Claude, until Ronnie chooses |
+| 2026-12-24 | The title | סודות מורה הנבוכים | Ronnie (asked) |
+| 2026-12-24 | How much of Abulafia prints | Every word of חיי הנפש and סתרי תורה, three volumes by the Guide's three parts; given to him one secret at a time, each its own PDF | Ronnie (asked) |
+| 2026-12-24 | How much of the Rambam prints | The passages the secret rests on, his own words in whole sentences, at the head of each secret, with the reference of every other chapter Abulafia names; short chapters whole | Ronnie (asked) |
+| 2026-12-24 | ספר הגאולה | Go on with the two books; if its Hebrew turns up its passages are added to their secrets | Ronnie (asked) |
 
 ## Waiting for him
-- The size and form of the work; how much of the Rambam prints; ספר הגאולה without a Hebrew text; the title.
+- Secret א (17 pages, output/course/sodot-hamoreh-1-01.pdf): his word on the form before the next ones are written the same way.

@@ -28,12 +28,15 @@ order); each chapter is markdown in Hebrew with these marks:
                                               points box: the edition's own opening and summary stand there.
     A chart in a work's text (⟦טבלה: …⟧, ⟦שורות: …⟧) is set as a table inside the text.
 
-Works: sulam (סולם העליה), tz (ספר הצירוף), chayei (חיי העולם הבא, the typed copy, by paragraph), maf
+Works: nefesh (חיי הנפש), sitrei (סתרי תורה), moreh (מורה נבוכים: {{moreh 1.2.5}} = part, chapter,
+paragraph; part 0 = the Rambam's own introduction),
+sulam (סולם העליה), tz (ספר הצירוף), chayei (חיי העולם הבא, the typed copy, by paragraph), maf
 (מפתח השמות), sy (ספר יצירה), pardes (פרדס רמונים), or (אור השכל), otzar (אוצר עדן גנוז), st (שערי צדק).
 A citation prints the book's chapter and Gross's page where the library has them.
 
     python scripts/build-course-he.py [--check]     → output/course/009-chochmat-hatzeruf.pdf
     python scripts/build-course-he.py --part K       → output/course/009-chochmat-hatzeruf-partK.pdf (one part, a draft)
+    python scripts/build-course-he.py --book <folder> --chapter N   → output/course/<name>-NN.pdf (one chapter)
     python scripts/build-course-he.py --book discourses/009-chochmat-hatzeruf/course/edition [--part K]
                                                      → the edition: the three works in full, section by section,
                                                        each with its opening, overview, text explained and
@@ -67,10 +70,12 @@ _spec.loader.exec_module(BCP)
 WORKS = {"sulam": "sulam-haaliyah", "tz": "sefer-hatzeruf-pdf", "chayei": "chayei-haolam-haba",
          "maf": "mafteach-hashemot-pdf", "sy": "sefer-yetzirah", "pardes": "pardes-rimonim",
          "or": "or-hasechel", "otzar": "otzar-eden-haganuz-pdf", "st": "shaarei-tzedek",
-         "chg": "chayei-haolam-haba-gross"}
+         "chg": "chayei-haolam-haba-gross", "nefesh": "chayei-hanefesh-pdf", "sitrei": "sitrei-torah-pdf",
+         "moreh": "moreh-nevuchim"}
 TITLES = {"sulam": "סולם העליה", "tz": "ספר הצירוף", "chayei": "חיי העולם הבא", "maf": "מפתח השמות",
           "sy": "ספר יצירה", "pardes": "פרדס רמונים", "or": "אור השכל", "otzar": "אוצר עדן גנוז",
-          "st": "שערי צדק", "chg": "חיי העולם הבא, מהדורת גרוס"}
+          "st": "שערי צדק", "chg": "חיי העולם הבא, מהדורת גרוס",
+          "nefesh": "חיי הנפש", "sitrei": "סתרי תורה", "moreh": "מורה נבוכים"}
 REF = re.compile(r"\{\{(\w+) (L?[\d.]+)(?:-(L?[\d.]+))?\}\}")       # L15730: a line of Gross's OCR
 PAGE = re.compile(r'<i data-overlay="Pages" data-value="([^"]*)"></i>')
 QUOTE = re.compile(r"“([^”]+)”(\s*)(\{\{\w+ L?[\d.]+(?:-L?[\d.]+)?\}\})")
@@ -97,6 +102,9 @@ def heb(n: int, marks: bool = True) -> str:
 
 def addresses(work: str, a: str, b: str | None) -> list[str]:
     """The paragraph addresses from a to b (same chapter), or a alone."""
+    if work == WORKS["moreh"]:                         # {{moreh 1.2.5}} = part I, chapter 2, paragraph 5
+        part = lambda x: "Prefatory Remarks" + x[1:] if x.startswith("0.") else "Part " + x      # noqa: E731
+        a, b = part(a), b and (part(b) if "." in b else b)
     if not b:
         return [a]
     keys = list(S.paragraphs(work))
@@ -139,7 +147,10 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
         where = "הקדמה" if ch == 1 else f"פרק {heb(ch - 1)}"
         p = page_of(work, a, phrase)
         return f"{title}, {where}" + (f", עמ' {p}" if p else "")
-    if key in ("tz", "maf", "otzar", "st"):
+    if key == "moreh":
+        g, c = a.split(".")[:2]
+        return f"{title}, פתיחה" if g == "0" else f"{title}, חלק {heb(int(g))} פרק {heb(int(c))}"
+    if key in ("tz", "maf", "otzar", "st", "nefesh", "sitrei"):
         p = page_of(work, a, phrase)
         return f"{title}, עמ' {p}" if p else f"{title} {span}"
     if key == "chg":                                   # Gross's OCR: no pages kept, the title alone
@@ -160,8 +171,15 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
     return f"{title} {span}"
 
 
+def short(c: str) -> str:
+    """A citation of the Guide inside a line: מורה א, ב."""
+    c = c.replace("מורה נבוכים, פתיחה", "מורה, פתיחה")
+    return re.sub(r"^מורה נבוכים, חלק (\S+?)' פרק (.+)$", lambda m: f"מורה {m[1]}, " + re.sub(r"['\"]", "", m[2]), c)
+
+
 PROBLEMS: list[str] = []
 MAIN: list[str | None] = [None]                        # book.yaml `main:`, the one work the volume prints
+#                                                        (`also:` more of them; `prints: {nefesh: 1-16}` the sections it prints)
 COMPLETED: dict[tuple[str, str], str] = {}             # (work, address) → its text with `completions:` set in
 _ORIGINAL = S.text
 
@@ -412,17 +430,24 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
     cls = "nusach" + {"שיר": " shir", "טורים": " cols"}.get(mode or "", "")
     out = []
     for k, first, piece, _ in paras:
-        num = f'<span class="pn">{k.split(".")[-1]}</span>' if first else ("" if COMPLETED else '<span class="pn">…</span>')
+        num = f'<span class="pn">{k.split(".")[-1]}</span>' if first else ("" if COMPLETED or MAIN[0] else '<span class="pn">…</span>')
         out.append(nusach_html(piece, num, mode))
     return f'\n<div class="{cls}">\n' + "\n".join(out) + "\n</div>\n"
 
 
-def coverage(key: str, complete: bool) -> None:
-    """Every paragraph of the work set whole, once, in its order."""
+def coverage(key: str, complete: bool, prints: str | None = None) -> None:
+    """Every paragraph of the work set whole, once, in its order; with `prints` ("1-16") only those sections of it, and
+    a section begun must be whole even while other chapters are not written."""
     if not any(k == key for k, _ in PRINTED):
         return
     work = WORKS[key]
     keys = list(S.paragraphs(work))
+    if prints:
+        lo, _, hi = str(prints).partition("-")
+        keys = [a for a in keys if int(lo) <= int(a.split(".")[0]) <= int(hi or lo)]
+        if not complete:
+            begun = {a.split(".")[0] for k, a in BEGUN if k == key}
+            keys, complete = [a for a in keys if a.split(".")[0] in begun], True
     missing = [a for a in keys if PRINTED.get((key, a), 0) < len(S.text(work, a))]
     order = [a for k, a in BEGUN if k == key]
     if order != sorted(order, key=keys.index):
@@ -534,9 +559,9 @@ def prepare(md: Path) -> str:
         check(r.group(1), r.group(2), r.group(3), m.group(1), md.name)
         if m.string[m.string.rfind("\n", 0, m.start()) + 1:].startswith("|"):
             return f"“{m.group(1)}”"      # in a table's cell: checked, its page not printed
-        return f"“{m.group(1)}”{m.group(2)}[({cite(r.group(1), r.group(2), r.group(3), m.group(1))})]{{.cite}}"
+        return f"“{m.group(1)}”{m.group(2)}[({short(cite(r.group(1), r.group(2), r.group(3), m.group(1)))})]{{.cite}}"
     text = QUOTE.sub(inline, text)
-    text = REF.sub(lambda r: f"[({cite(r.group(1), r.group(2), r.group(3))})]{{.cite}}", text)
+    text = REF.sub(lambda r: f"[({short(cite(r.group(1), r.group(2), r.group(3)))})]{{.cite}}", text)
     for q in re.findall(r"“([^”]+)”(?!\s*\[\()", text):
         if len(q.split()) >= 4 and re.search("[א-ת]", q):
             print(f"  note: {md.name}: a quotation with no address: {q[:60]}", file=sys.stderr)
@@ -547,7 +572,7 @@ LONG_TABLE = 9      # rows: a table longer than this may break across pages
 LONG_COMPUTE = 6    # items: a reckoning longer than this may break across pages
 
 
-def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
+def chapter_html(md: Path, n: int | None, label: str | None = None) -> tuple[str, str]:
     body = subprocess.run(["pandoc", "-f", "markdown-smart", "-t", "html5", "--wrap=none"], input=prepare(md),
                           capture_output=True, text=True, check=True).stdout
 
@@ -579,7 +604,7 @@ def chapter_html(md: Path, n: int | None) -> tuple[str, str]:
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
     title = re.sub(r"<[^>]+>", "", m.group(1)) if m else md.stem
     if m and n is not None:
-        body = body.replace(m.group(0), f'<p class="chno">פרק {n}</p>' + m.group(0), 1)
+        body = body.replace(m.group(0), f'<p class="chno">{f"{label} {heb(n)}" if label else f"פרק {n}"}</p>' + m.group(0), 1)
     return title, body
 
 
@@ -590,9 +615,10 @@ def motto_cite(book: dict) -> str:
     return cite(key, addr, None, book["motto"])
 
 
-def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple[Path, list[tuple[str, str]]]:
+def build(pages: dict[str, int] | None = None, only: int | None = None, chapter: int | None = None) -> tuple[Path, list[tuple[str, str]]]:
     """The whole book, or with `only` = K one titled part (its chapters keep their numbers in the book; the
-    opening goes with the first part, the closing tables with the last) as a draft of its own."""
+    opening goes with the first part, the closing tables with the last) as a draft of its own; with `chapter` = N
+    that chapter alone, behind the cover, without a contents page."""
     book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
     MAIN[0] = book.get("main")
     load_completions(BOOK / book["completions"] if book.get("completions") else None)
@@ -617,6 +643,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     PRINTED.clear()
     BEGUN.clear()
     unwritten = False
+    one = ""
     secs, toc, n = [], [], 0
     titled = [i for i, p in enumerate(book["parts"]) if p.get("title")]
     for i, part in enumerate(book["parts"]):
@@ -632,6 +659,10 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
             secs.append(f'<section class="parttitle"><p class="pn">{html.escape(part.get("label", ""))}</p>'
                         f'<h1>{html.escape(part["title"])}</h1>{intro}</section>')
         for f in files:
+            if chapter is not None and (not part.get("numbered", True) or n + 1 != chapter):
+                n += 1 if part.get("numbered", True) else 0
+                unwritten = True
+                continue
             if not (BOOK / f).exists():
                 print(f"  not written yet: {f}", file=sys.stderr)
                 unwritten = True
@@ -639,11 +670,14 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
             numbered = part.get("numbered", True)
             if numbered:
                 n += 1
-            t, b = chapter_html(BOOK / f, n if numbered else None)
+            t, b = chapter_html(BOOK / f, n if numbered else None, book.get("label"))
+            if chapter is not None:
+                one = t
             toc.append(("ch" if numbered else "un", t))
             secs.append(f'<section class="chapter">{b}</section>')
     for key in WORKS:
-        coverage(key, complete=not unwritten)
+        if key != "moreh":                             # the Guide is quoted, not printed whole
+            coverage(key, complete=not unwritten, prints=(book.get("prints") or {}).get(key))
     rows = []
     k = 0
     for kind, t in toc:
@@ -656,17 +690,19 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     cover = (f'<section class="cover"><p class="bs">בס"ד</p><p class="t">{html.escape(book["title"])}</p>'
              f'<p class="s">{html.escape(book["subtitle"])}</p>'
              + "".join(f'<p class="w">{html.escape(w)}</p>' for w in book.get("works", []))
+             + (f'<p class="w">{html.escape(book.get("label", "פרק"))} {heb(chapter)}: {html.escape(one)}</p>' if chapter is not None else "")
              + (f'<p class="m">{html.escape(book["motto"])}</p>' if book.get("motto") else "")
              + (f'<p class="mc">{html.escape(motto_cite(book))}</p>' if book.get("motto_ref") else "")
              + f'<p class="d">{html.escape(book.get("draft", ""))}</p></section>')
     doc = (f'<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">'
            f'<title>{html.escape(book["title"])}</title>'
-           f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body{' class="volume"' if COMPLETED else ""}>'
-           + cover + f'<section class="toc"><h1 class="tt">תוכן העניינים</h1><ol>{"".join(rows)}</ol></section>'
+           f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body{' class="volume"' if COMPLETED or MAIN[0] else ""}>'
+           + cover + ("" if chapter is not None else
+                      f'<section class="toc"><h1 class="tt">תוכן העניינים</h1><ol>{"".join(rows)}</ol></section>')
            + "".join(secs) + "</body></html>")
     (OUT / "html").mkdir(parents=True, exist_ok=True)
     base = book.get("name", NAME)
-    name = base if only is None else f"{base}-part{only}"
+    name = f"{base}-{chapter:02}" if chapter is not None else base if only is None else f"{base}-part{only}"
     h = OUT / "html" / f"{name}.html"
     h.write_text(doc, encoding="utf-8")
     pdf = OUT / f"{name}.pdf"
@@ -688,7 +724,8 @@ def main(argv: list[str]) -> int:
     only = int(argv[argv.index("--part") + 1]) if "--part" in argv else None
     if "--book" in argv:
         BOOK = (Path.cwd() / argv[argv.index("--book") + 1]).resolve()
-    pdf, toc = build(only=only)
+    chapter = int(argv[argv.index("--chapter") + 1]) if "--chapter" in argv else None
+    pdf, toc = build(only=only, chapter=chapter)
     if PROBLEMS:
         print("Quotations not found at their address:")
         for p in dict.fromkeys(PROBLEMS):
@@ -697,6 +734,8 @@ def main(argv: list[str]) -> int:
     if HTML_ONLY:
         print("every quotation found at its address")
         return 0
+    if chapter is not None:                            # no contents page to number
+        return report(pdf)
     import pymupdf
     with pymupdf.open(pdf) as d:
         outline = d.get_toc()
@@ -709,6 +748,10 @@ def main(argv: list[str]) -> int:
     pdf, _ = build({t: p for t, p in want.items() if p}, only)
     if missing:
         print("not found in the outline (no page in the contents): " + "; ".join(missing))
+    return report(pdf)
+
+
+def report(pdf: Path) -> int:
     print(f"→ {pdf.relative_to(ROOT)}")
     # Every build reports the pages cut short inside a chapter (Ronnie, 2026-12-11); the proof refuses them.
     spec = importlib.util.spec_from_file_location("proof_pdf", ROOT / "scripts" / "proof-pdf.py")

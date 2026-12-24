@@ -161,9 +161,10 @@ def main() -> int:
                 bad.append(f"{p.name}: its proof has errors")
             for w in works():
                 bk = w / "book.yaml"
-                if not bk.exists() or not re.search(rf'^name: *"?{re.escape(p.stem)}"? *$', bk.read_text(encoding="utf-8"), flags=re.M):
+                if not bk.exists() or not re.search(rf'^name: *"?{re.escape(re.sub(r"-[0-9][0-9]$", "", p.stem))}"? *$', bk.read_text(encoding="utf-8"), flags=re.M):
                     continue
-                c = subprocess.run([sys.executable, str(ROOT / "scripts" / "check-coverage.py"), str(w)], cwd=ROOT,
+                c = subprocess.run([sys.executable, str(ROOT / "scripts" / "check-coverage.py"), str(w),
+                                    *(["--chapter", p.stem[-2:]] if re.search(r"-\d\d$", p.stem) else [])], cwd=ROOT,
                                    capture_output=True, text=True, timeout=60)
                 if c.returncode:
                     bad.append(f"{p.name}: " + (c.stdout or c.stderr).strip()[-400:])
