@@ -14,9 +14,9 @@
 | 2026-12-23 | The PDF of 156 pages put on the site | Published on the message "Approve and publish", the wording of a button Claude had made | Claude, taking the button for his approval |
 | 2026-12-24 | The same | **Not approved** ("I didn't approve"). The site still shows that version until he says what to do with it | Ronnie |
 | 2026-12-24 | The PDF of 157 pages, Gross's text, on the site in place of the old one | Yes: "yes update the website, replace the old one" (told first that the edition's rights were not checked) | Ronnie |
+| 2026-12-24 | The branch into `main` | "Merge into main" | Ronnie |
 
 ## Waiting for him
-- May this branch go into `main`, so that the new rules (25-27 of `docs/guardrails.md`) reach every session?
 - An independent reader for it, who did not write it: does he want one?
 - Two of the fifteen planned teachings were left out (the preceding reckoning; the rests of סולם העליה): no passage here needs them. To be put back if he wants them.
 
