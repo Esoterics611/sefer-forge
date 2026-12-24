@@ -1209,3 +1209,141 @@ works:
     fetched: 2026-12-07
     numbering:
       - "Part N.gate.paragraph ('Part 3.6.2' = חלק ג' שער ו'). Part 4 here is only its opening: the whole fourth part is shaarei-kedusha-4."
+  moreh-nevuchim:
+    title: "מורה נבוכים"
+    en_title: "Guide of the Perplexed"
+    file: sources/rambam/moreh-nevuchim.he.json
+    cite_as: ['מו"נ', "מורה", "מורה נבוכים", "מורה הנבוכים"]
+    gates: named
+    from: "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Guide%20for%20the%20Perplexed/Hebrew/Moreh%20Nevuchim%2C%20translated%20by%20Ibn%20Tibon.json"
+    sefaria: https://www.sefaria.org/Guide_for_the_Perplexed
+    version: "The Rambam's Guide in R. Shmuel Ibn Tibbon's Hebrew, from http://mobile.tora.ws/ (Public Domain)"
+    fetched: 2026-12-24
+    numbering:
+      - "Address = part.chapter.paragraph: 'Part 1.1.1' = חלק א' פרק א'; 'Part 1.Introduction', 'Part 2.Introduction' (the 25 הקדמות) and 'Part 3.Introduction' are the parts' openings, 'Prefatory Remarks' the Rambam's own. All 76 + 48 + 54 chapters are there."
+      - "This is the version Abulafia quotes (410 six-word runs shared with סתרי תורה, 204 for the modern translation Sefaria also has; 2026-12-24)."
+      - "Abulafia's chapter numbers in part I above 26 are one lower than ours (see sitrei-torah-pdf)."
+  chayei-hanefesh-pdf:
+    title: "חיי הנפש"
+    en_title: "Chayei HaNefesh"
+    raw: sources/abulafia/gross/pdftext/chayei-hanefesh.txt
+    file: sources/abulafia/gross/chayei-hanefesh-pdf.he.json
+    importer: edition
+    layout: headings
+    md: one-file
+    cite_as: ["חיי הנפש"]
+    gates: named
+    from: "https://archive.org/details/abulafiacompletewritingshebrew"
+    version: "R. Abraham Abulafia, his second commentary on the secrets of the Guide; Amnon Gross ed. (Jerusalem, 2001), from the PDF's own text. Kept for study."
+    fetched: 2026-12-24
+    edition:
+      pages: 179-341
+      printed: [181, 1, hebrew]
+      head_re: "^חיי\\s*הנפש$"
+      headings:
+        - {at: "בשם יי' אל עולם", title: "הקדמת המחבר"}
+        - {at: "החלק הראשון-שמו", title: "פתיחת חלק א'"}
+        - {at: "סוד ראשון-נודע", title: "חלק א', סוד א': צלם ודמות"}
+        - {at: "סוד שני-נודע", title: "חלק א', סוד ב': שיתוף שם בן"}
+        - {at: "סוד שלישי-נודע", title: "חלק א', סוד ג': הכסא"}
+        - {at: "סוד רביעי-נודע", title: "חלק א', סוד ד': פקידה וזכירה"}
+        - {at: "סוד חמישי-נודע", title: "חלק א', סוד ה': התחלה וסבה"}
+        - {at: "סוד ששי-נודע", title: "חלק א', סוד ו': מלאך ושכל"}
+        - {at: "סוד שביעי-נודע", title: "חלק א', סוד ז': פנים ואחור"}
+        - {at: "סוד שמיני-נודע", title: "חלק א', סוד ח': חיי הנפש"}
+        - {at: "סוד תשיעי-נודע", title: "חלק א', סוד ט': כנפיים"}
+        - {at: "סוד עשירי-נודע", title: "חלק א', סוד י': שם התואר"}
+        - {at: "סוד י\"א-נודע", title: "חלק א', סוד י\"א: שם העצם"}
+        - {at: "סוד שנים עשר-נודע", title: "חלק א', סוד י\"ב: דיבור וחבריו"}
+        - {at: "סוד שלשה עשר-נודע", title: "חלק א', סוד י\"ג: ממשלת הרוכב"}
+        - {at: "סוד ארבעה עשר-נודע", title: "חלק א', סוד י\"ד: בלבול הדתות"}
+        - {at: "החלק השני-חיי הנפש", title: "פתיחת חלק ב'"}
+        - {at: "סוד ראשון-נודע", title: "חלק ב', סוד א': כח ופועל"}
+        - {at: "סוד שני-נודע", title: "חלק ב', סוד ב': השבח האמיתי"}
+        - {at: "סוד שלישי-נודע", title: "חלק ב', סוד ג': שפע"}
+        - {at: "סוד רביעי-נודע", title: "חלק ב', סוד ד': חידוש העולם"}
+        - {at: "סוד חמישי-נודע", title: "חלק ב', סוד ה': מעשה בראשית"}
+        - {at: "סוד ששי-נודע", title: "חלק ב', סוד ו': שמים וארץ"}
+        - {at: "סוד ז'-נודע", title: "חלק ב', סוד ז': קריאת שם"}
+        - {at: "סוד שמיני-נודע", title: "חלק ב', סוד ח': אבני שיש טהור"}
+        - {at: "סוד ט'-נודע", title: "חלק ב', סוד ט': מים עליונים"}
+        - {at: "סוד י'-נודע", title: "חלק ב', סוד י': גן עדן ועציו"}
+        - {at: "סוד י\"א-נודע", title: "חלק ב', סוד י\"א: מועד ושבת וכפור"}
+        - {at: "סוד י\"ב-נודע", title: "חלק ב', סוד י\"ב: הנבואה"}
+        - {at: "הקדמה", title: "פתיחת חלק ג'"}
+        - {at: "סוד ראשון-נודע", title: "חלק ג', סוד א': סתרי תורה"}
+        - {at: "סוד ב'-נודע", title: "חלק ג', סוד ב': מעשה מרכבה"}
+        - {at: "סוד ג'-נודע", title: "חלק ג', סוד ג': החומר והצורה"}
+        - {at: "סוד ד'-נודע", title: "חלק ג', סוד ד': הרעות והטובות"}
+        - {at: "סוד ה'-נודע", title: "חלק ג', סוד ה': תכלית היצירה"}
+        - {at: "סוד ו'-נודע", title: "חלק ג', סוד ו': ידיעת השם והשגחתו"}
+        - {at: "סוד ז'-נודע", title: "חלק ג', סוד ז': הנסיון"}
+        - {at: "סוד ח'-נודע", title: "חלק ג', סוד ח': טעמי המצוות"}
+        - {at: "סוד ט'-נודע", title: "חלק ג', סוד ט': סיפורי התורה"}
+        - {at: "סוד עשירי-נודע", title: "חלק ג', סוד י': עבודת השם מאהבה"}
+    numbering:
+      - "The text of the PDF itself (Unicode in its fonts), read by scripts/pdf-text-extract.py: not OCR. The OCR copy of the same print is chayei-hanefesh (addresses L<line>), which earlier works cite. <small>: the editor's references and notes; <b>: what the edition sets bold (quotations)."
+      - "Both works have the 36 secrets in one order, so a secret has one section number in both: part I secret k = section 2+k (3-16), part II = 17+k (18-29), part III = 30+k (31-40); 1 the author's introduction, 2, 17 and 30 the parts' openings."
+      - "Abulafia counts 75 chapters in part I of the Guide (the chapter אונקלוס הגר, our 27, is to him part of 26): his I:n above 26 is our I:n+1 (sitrei-torah-pdf 1; checked against the opening words of his own list, 2026-12-24)."
+  sitrei-torah-pdf:
+    title: "סתרי תורה"
+    en_title: "Sitrei Torah"
+    raw: sources/abulafia/gross/pdftext/sitrei-torah.txt
+    file: sources/abulafia/gross/sitrei-torah-pdf.he.json
+    importer: edition
+    layout: headings
+    md: one-file
+    cite_as: ["סתרי תורה"]
+    gates: named
+    from: "https://archive.org/details/abulafiacompletewritingshebrew"
+    version: "R. Abraham Abulafia, his third commentary on the secrets of the Guide; Amnon Gross ed. (Jerusalem, Kislev 5762), from the PDF's own text. Kept for study."
+    fetched: 2026-12-24
+    edition:
+      pages: 2161-2364
+      printed: [2166, 1, hebrew]
+      head_re: "^סתרי\\s"
+      headings:
+        - {at: "בשם יי' אלהי ישראל אכתוב", title: "הקדמת המחבר"}
+        - {at: "החלק הראשון שמו אורח", title: "פתיחת חלק א'"}
+        - {at: "סוד א' צלם", title: "חלק א', סוד א': צלם ודמות"}
+        - {at: "סוד ב' שיתוף שם בן", title: "חלק א', סוד ב': שיתוף שם בן"}
+        - {at: "סוד ג' עניין כסא", title: "חלק א', סוד ג': הכסא"}
+        - {at: "סוד ד' פקידה", title: "חלק א', סוד ד': פקידה וזכירה"}
+        - {at: "סוד ה' התחלה", title: "חלק א', סוד ה': התחלה וסבה"}
+        - {at: "סוד ו' מלאך", title: "חלק א', סוד ו': מלאך ושכל"}
+        - {at: "סוד ז' פנים", title: "חלק א', סוד ז': פנים ואחור"}
+        - {at: "סוד ח' חיי הנפש", title: "חלק א', סוד ח': חיי הנפש"}
+        - {at: "סוד ט' כנפיים", title: "חלק א', סוד ט': כנפיים"}
+        - {at: "סוד י' שם התואר", title: "חלק א', סוד י': שם התואר"}
+        - {at: "סוד י\"א שם העצם", title: "חלק א', סוד י\"א: שם העצם"}
+        - {at: "סוד י\"ב דיבור", title: "חלק א', סוד י\"ב: דיבור וחבריו"}
+        - {at: "סוד י\"ג ממשלת", title: "חלק א', סוד י\"ג: ממשלת הרוכב"}
+        - {at: "סוד י\"ד בלבול", title: "חלק א', סוד י\"ד: בלבול הדתות"}
+        - {at: "החלק השני שמו מקור", title: "פתיחת חלק ב'"}
+        - {at: "סוד א' כח ופעל", title: "חלק ב', סוד א': כח ופועל"}
+        - {at: "סוד ב' השבח", title: "חלק ב', סוד ב': השבח האמיתי"}
+        - {at: "סוד ג' שפע", title: "חלק ב', סוד ג': שפע"}
+        - {at: "סוד ד' חידוש", title: "חלק ב', סוד ד': חידוש העולם"}
+        - {at: "סוד ה' מעשה בראשית", title: "חלק ב', סוד ה': מעשה בראשית"}
+        - {at: "סוד ו' שמים", title: "חלק ב', סוד ו': שמים וארץ"}
+        - {at: "סוד ז' קריאת", title: "חלק ב', סוד ז': קריאת שם"}
+        - {at: "סוד ח' אבני", title: "חלק ב', סוד ח': אבני שיש טהור"}
+        - {at: "סוד ט' מים", title: "חלק ב', סוד ט': מים עליונים"}
+        - {at: "סוד י' גן עדן", title: "חלק ב', סוד י': גן עדן ועציו"}
+        - {at: "סוד יא' מועד", title: "חלק ב', סוד י\"א: מועד ושבת וכפור"}
+        - {at: "סוד יב' הנבואה", title: "חלק ב', סוד י\"ב: הנבואה"}
+        - {at: "החלק השלישי שמו תוכחת", title: "פתיחת חלק ג'"}
+        - {at: "סוד א' סתרי", title: "חלק ג', סוד א': סתרי תורה"}
+        - {at: "סוד ב' מעשה מרכבה", title: "חלק ג', סוד ב': מעשה מרכבה"}
+        - {at: "סוד ג' החמר", title: "חלק ג', סוד ג': החומר והצורה"}
+        - {at: "סוד ד' הרעות", title: "חלק ג', סוד ד': הרעות והטובות"}
+        - {at: "סוד ה' תכליות", title: "חלק ג', סוד ה': תכלית היצירה"}
+        - {at: "סוד ו' ידיעת", title: "חלק ג', סוד ו': ידיעת השם והשגחתו"}
+        - {at: "סוד ז' עניין הנסיון", title: "חלק ג', סוד ז': הנסיון"}
+        - {at: "סוד ח' טעמי", title: "חלק ג', סוד ח': טעמי המצוות"}
+        - {at: "סוד ט' סיפורי", title: "חלק ג', סוד ט': סיפורי התורה"}
+        - {at: "סוד י' עבודת", title: "חלק ג', סוד י': עבודת השם מאהבה"}
+    numbering:
+      - "The text of the PDF itself (Unicode in its fonts), read by scripts/pdf-text-extract.py: not OCR. The OCR copy of the same print is sitrei-torah (addresses L<line>), which earlier works cite. <small>: the editor's references and notes; <b>: what the edition sets bold (quotations)."
+      - "Both works have the 36 secrets in one order, so a secret has one section number in both: part I secret k = section 2+k (3-16), part II = 17+k (18-29), part III = 30+k (31-40); 1 the author's introduction, 2, 17 and 30 the parts' openings."
+      - "Abulafia counts 75 chapters in part I of the Guide (the chapter אונקלוס הגר, our 27, is to him part of 26): his I:n above 26 is our I:n+1 (sitrei-torah-pdf 1; checked against the opening words of his own list, 2026-12-24)."
