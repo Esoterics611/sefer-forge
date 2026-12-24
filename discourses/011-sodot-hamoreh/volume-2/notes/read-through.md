@@ -23,3 +23,10 @@ page breaks alone, and was looked at once more.
 | 19 | a sentence of teaching passed over by mistake | put back |
 
 Not done: a reading by someone who did not write it.
+
+## New form (Ronnie, 2026-12-24): Abulafia under the words of the Rambam
+Each woven from the chapter as it was read before, its texts read whole again, and every page of the new print read, by the one who wrote it. Not done: a reading by someone who did not write it.
+
+| Secret | Pages | Found, and done |
+|---|---|---|
+| 0 | 11 (sodot-hamoreh-2-00.pdf) | passed over: his songs, the names of the part, the pointer to the Rambam's commentary on פרק חלק; the Rambam's words on wealth cut to two |
