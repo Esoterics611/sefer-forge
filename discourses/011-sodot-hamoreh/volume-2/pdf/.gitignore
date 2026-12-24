@@ -1,0 +1,3 @@
+# the proof reports and spreads are made again by scripts/proof-pdf.py; only the PDFs are kept here
+proof/
+*.proof.md

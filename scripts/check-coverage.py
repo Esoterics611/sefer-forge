@@ -41,11 +41,13 @@ if book.get("also"):                                   # a volume of two works, 
     got, want, at = letters(" ".join(pieces)), "", 0
     files = [f for part in book["parts"] if part.get("numbered", True) for f in part["files"]]
     first = [0] if any((BOOK / f).exists() for p in book["parts"] if not p.get("numbered", True) for f in p["files"]) else []
+    opening, after = book.get("opening_sections", [1, 2]), book.get("sections_after", 2)      # secret k is section k + `sections_after`
     for k in [int(n)] if n else first + [i for i, f in enumerate(files, 1) if (BOOK / f).exists()]:
-        for key in (book["main"], *book["also"]):      # secret k is section k + 2 in both works; 0, the opening, is 1 and 2
-            t = letters(re.sub(r"⟦\w+:", " ", " ".join(x for j in ([k + 2] if k else [1, 2]) for _, x in S.under(WORKS[key], str(j)))))
+        for key in (book["main"], *book["also"]):      # the same section in both works; 0 is the opening
+            t = letters(re.sub(r"⟦\w+:", " ", " ".join(x for j in ([k + after] if k else opening) for a, x in S.under(WORKS[key], str(j))
+                                                                if f"{key} {a}" not in (book.get("twice") or {}))))      # printed twice in the edition
             i = next((i for i, (x, y) in enumerate(zip(t, got[at:])) if x != y), None)
-            print(f"{key} {k + 2}: {len(t)} letters,", "each once, in order" if got[at:at + len(t)] == t else f"DIFFER at letter {i}: {t[i or 0:][:40]}")
+            print(f"{key} {k + after if k else opening[-1]}: {len(t)} letters,", "each once, in order" if got[at:at + len(t)] == t else f"DIFFER at letter {i}: {t[i or 0:][:40]}")
             want, at = want + t, at + len(t)
     over = [f"{len(x.split())}: {' '.join(x.split()[:3])}" for x in pieces + paras("src") if len(x.split()) > 60]
     print(f"pieces over 60 words: {len(over)}", *over)

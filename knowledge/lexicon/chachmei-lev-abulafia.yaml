@@ -1,0 +1,21 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חכמי לב וחוקרי מדע (אבולעפיה)
+forms:
+- חכמי לב
+- חכמי הלב
+- חוקרי מדע
+- חוקרי המדע
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'שלושה מיני חכמים: נביאים, שהשפע מכריחם לדבר או לחבר; חכמי לב, שמדברים ברוח הקודש וכותבים מה שקיבלו מן
+    הנביאים; וחוקרי מדע, שהשתדלו מדעתם, הם הפילוסופים, אוהבי החכמה. מי שרוצה לדעת דבר שלם לומד משלושתם.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '17.5'
+    quote: מיני החכמים שלשה. והם נביאים, וחכמי לב, וחוקרי מדע
+  - work: sitrei-torah-pdf
+    ref: '17.7'
+    quote: אבל למד והתחכם משלשתם
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

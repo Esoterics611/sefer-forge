@@ -23,3 +23,5 @@
   mine on it, and one reckoning of it left out of the box. Whether it goes to the public site as it stands is his to say.
 - **Volume 1 as a book** (2026-12-24, chosen by Claude, he was away): a back page of the text's own lines, by his standing rule for every printed work; which lines, Claude's choice (`back:` in
   `volume-1/book.yaml`). The front page is plain: a figure on it, as he asked for חיי העולם הבא, is his to ask for.
+- **Volume 2, the opening**: Gross's edition prints three pages of חיי הנפש twice (פא-פג, פד-פו), letter for letter. They are printed once (Claude, 2026-12-24; to be told to him). Nothing of the text is left
+  out.

@@ -95,6 +95,7 @@ these rules to protect me from you in the future." Read at the start of every se
 | (same) The live site held a booklet published the same day from another branch, in neither main nor this copy: publishing from here would have taken it off | Claude, comparing with the live site before publishing | `scripts/deploy-site.sh` refuses to publish from a branch that does not contain the last commit published |
 | (same) Finished six secrets while the tracker went on saying "in progress" for all of them: the command that marks the rows changed nothing and said nothing | Claude, from the notice at the start of the session | 15: `notes/tools/mark.py` runs the checks again, marks the rows, and stops if none was marked |
 | (same) The contents page of volume 1 sent one secret to the wrong page, and the proof said 0 errors | Claude, looking at the page | 11: the contents page is read line by line against the pages; the build now takes the titles in their order |
+| (same) Wrote the opening of volume 2 after reading three of the nine paragraphs of חיי הנפש 17: the command that printed the text was given a range | Claude, by the letter check, before printing | 2: a section is printed whole for reading, and the number of its paragraphs is compared before writing |
 
 ## What holds them
 

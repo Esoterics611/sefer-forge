@@ -295,3 +295,17 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - The parts are "ימים": מועד, שבת, כפור (cn 1.17); in st אורח חיים, מקור מים חיים, תוכחת חיים. The song that opens part I spells חלק א (its lines 1, 3, 5, 7); so do those of parts II and III.
 - He signs רזיאל (248 = אברהם), ten years after leaving Spain, in the city "פונון", for four students (st 2.10-2.11).
 - Not settled: how "בששו"ן" witnesses to צירוף (st 2.8); "פונון", which city. Gross gives בראשית א, כח for "זה ינחמנו"; the verse is ה, כט.
+
+# Part II
+
+## ב, the opening (cn 17, st 17)
+- **Gross prints his pages פא-פג again as פד-פו** (cn 17.1-17.3 = 17.4-17.6, letter for letter): printed once in the volume (`twice:` in book.yaml, the build compares the two).
+- cn: what a child receives of the World to Come is imagination, and habit holds it (mn 1.31.7). Even the wise are lulled by wealth and honour, the lowest of the four perfections (mn 3.54.5).
+  Books, wings, ladders in heaven are likenesses (mn 2.47.5). Beside a hidden thing there is always a hint: God's tefillin hold a verse ours do not (Berakhot 6a), so they are not tefillin.
+  The soul has no mouth; its delight is what it grasps, like the angels' and near the spheres' (mn 2.5.1). The World to Come is "אצלנו בכח ובפעל": this leads into secret א.
+- st: three kinds of the wise, prophets, wise of heart (receivers), inquirers (philosophers); one who would know learns from all three.
+- **What hinders wisdom is matter in potential**: it strips a form and wears a form. The wife of 3.8.2 (זונה) becomes a poor woman whose husband cannot feed her, and One arranges who feeds her each day:
+  "מנהיג הצורות".
+- "שבת ודינין במרה": the חוק is Shabbat (mn 3.32.8), witness to creation; its number is the proof: 815 = חק השבת = החמר הראשון = נברא העולם יש מאין = מנהיג הצורות = חכמה מצורתו = צורתו מחכמה =
+  נשפע מראה הנבואה. 805 = חמר ראשון = חמר מצוי יש מאין. 315 = יצירה = מראה הנבואה. 454 = חול וקדש = דם ודת = חותם. 796 = צורות הגוף = בשני כחות = תורה על פה = לשון קדוש = שעשועים.
+- Not settled: "הצורות" (707) is not 702 with שבת; "אמת השכל בכח לשון קדוש".

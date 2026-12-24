@@ -74,7 +74,11 @@ WORKS = {"sulam": "sulam-haaliyah", "tz": "sefer-hatzeruf-pdf", "chayei": "chaye
          "or": "or-hasechel", "otzar": "otzar-eden-haganuz-pdf", "st": "shaarei-tzedek",
          "chg": "chayei-haolam-haba-gross", "nefesh": "chayei-hanefesh-pdf", "sitrei": "sitrei-torah-pdf",
          "moreh": "moreh-nevuchim"}
-BAVLI = {"berakhot": "ברכות", "shabbat": "שבת", "chagigah": "חגיגה", "sanhedrin": "סנהדרין", "chullin": "חולין"}
+BAVLI = {"berakhot": "ברכות", "shabbat": "שבת", "chagigah": "חגיגה", "sanhedrin": "סנהדרין", "chullin": "חולין",
+         "pesachim": "פסחים", "rosh": "ראש השנה", "yevamot": "יבמות", "kiddushin": "קידושין", "yoma": "יומא", "sukkah": "סוכה",
+         "menachot": "מנחות", "megillah": "מגילה", "taanit": "תענית", "nedarim": "נדרים", "bava_batra": "בבא בתרא", "makkot": "מכות",
+         "avodah": "עבודה זרה", "ketubot": "כתובות", "gittin": "גיטין", "sotah": "סוטה", "eruvin": "עירובין", "niddah": "נידה"}
+BAVLI_NAMES = {"rosh": "Rosh_Hashanah", "bava_batra": "Bava_Batra", "avodah": "Avodah_Zarah"}      # the name in the library, where not the key's own
 WORKS.update({k: "bavli" for k in BAVLI})              # {{shabbat 49.1.7}}: daf, side, segment (scripts/bavli-passages.py)
 TITLES = {"sulam": "סולם העליה", "tz": "ספר הצירוף", "chayei": "חיי העולם הבא", "maf": "מפתח השמות",
           "sy": "ספר יצירה", "pardes": "פרדס רמונים", "or": "אור השכל", "otzar": "אוצר עדן גנוז",
@@ -299,6 +303,7 @@ LINES: dict[tuple[str, str], int] = {}                 # book.yaml `lines:`, e.g
 FIGURE_LETTER = re.compile(r"[א-ת]")                    # a cell of one bare letter: the figure beside the lines
 CHARTS: dict[tuple[str, str], dict] = {}               # book.yaml `charts:`, a chart the import set short
 APART: dict[tuple[str, str], list[str]] = {}           # book.yaml `apart:`, words the decode ran together
+TWICE: set[tuple[str, str]] = set()                     # paragraphs the edition prints a second time, letter for letter (`twice:`)
 WITHIN: set[tuple[str, str]] = set()                    # paragraphs set whole in the list of the one before (`all:`, `with:`)
 ABSORBED: set[tuple[str, str]] = set()                 # paragraphs whose chart is set as rows of the one before
 
@@ -496,7 +501,7 @@ def coverage(key: str, complete: bool, prints: str | None = None) -> None:
     keys = list(S.paragraphs(work))
     if prints:
         lo, _, hi = str(prints).partition("-")
-        keys = [a for a in keys if int(lo) <= int(a.split(".")[0]) <= int(hi or lo)]
+        keys = [a for a in keys if int(lo) <= int(a.split(".")[0]) <= int(hi or lo) and (key, a) not in TWICE]
         if not complete:
             begun = {a.split(".")[0] for k, a in BEGUN if k == key}
             keys, complete = [a for a in keys if a.split(".")[0] in begun], True
@@ -522,7 +527,7 @@ def coverage(key: str, complete: bool, prints: str | None = None) -> None:
 
 def check(key: str, a: str, b: str | None, quote: str, where: str) -> None:
     work = WORKS[key]
-    a = f"{key.capitalize()}.{a}" if key in BAVLI else a
+    a = f"{BAVLI_NAMES.get(key, key.capitalize())}.{a}" if key in BAVLI else a
     try:
         text = " ".join(S.text(work, k) for k in addresses(work, a, b))
         text = re.sub(r"⟦(?:טבלה|שורות|ציור):|⟧", " ", text)   # a chart's marker is not the work's words
@@ -724,6 +729,12 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
         key, span = x.split()
         a, _, b = span.partition("-")
         LINES.update({(key, k): i for k in addresses(WORKS[key], a, b or None)})
+    TWICE.clear()
+    for again, before in (book.get("twice") or {}).items():       # printed once, and only if the two are one text
+        key, a = again.split()
+        one, two = (re.sub("[^א-ת]", "", S.text(WORKS[key], x)) for x in (str(before), a))
+        assert one == two, f"twice: {key} {a} is not {before}"
+        TWICE.add((key, a))
     ABSORBED.clear()
     WITHIN.clear()
     for (key, k), how in CHARTS.items():

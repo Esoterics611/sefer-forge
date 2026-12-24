@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The figures of סודות מורה הנבוכים (discourse 011), drawn by code: black and greys, Hebrew, right to left.
 
-    python scripts/moreh-figures.py      → discourses/011-sodot-hamoreh/volume-1/figures/*.svg
+    python scripts/moreh-figures.py      → discourses/011-sodot-hamoreh/volume-<N>/figures/*.svg
 
 mitnabim     the letters of בנים אתם moved to מתנבאים (חיי הנפש 4.6)
 shefa        כי לא ישא לפשעכם turned to כי מלאך שפע לאיש (סתרי תורה 8.5)
@@ -28,7 +28,7 @@ lamud        the letters of צלם ודמות moved to למוד מצות (סתר
 """
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parents[1] / "discourses" / "011-sodot-hamoreh" / "volume-1" / "figures"
+OUT = Path(__file__).resolve().parents[1] / "discourses" / "011-sodot-hamoreh"
 VAL = dict(zip("אבגדהוזחטיכלמנסעפצקרשתךםןףץ", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300,
                                                400, 20, 40, 50, 80, 90]))
 PLAIN = str.maketrans("ךםןףץ", "כמנפצ")
@@ -351,8 +351,11 @@ def grasps():
 
 
 if __name__ == "__main__":
-    OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim)
-    for f in FIGURES:
-        (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
-    print(len(FIGURES), "figures →", OUT)
+    VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
+               2: ()}
+    for n, figures in VOLUMES.items():
+        out = OUT / f"volume-{n}" / "figures"
+        out.mkdir(parents=True, exist_ok=True)
+        for f in figures:
+            (out / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
+        print(len(figures), "figures →", out)
