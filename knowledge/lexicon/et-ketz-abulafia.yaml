@@ -1,0 +1,19 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: עת קץ (אבולעפיה)
+forms:
+- עת קץ
+- קץ הימין
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: הזמן שבו החכמה מתגלה ולבות הישנים מתעוררים; אחד משני ההכרחים שבשבילם הוא מגלה את סודות המורה. עת קץ עולה
+    ככף זכות וכף חובה וכמשקל נעלם (660).
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '2.9'
+    quote: ובהתגלות החכמה יוודע כי הגיע עת קץ
+  - work: sitrei-torah-pdf
+    ref: '2.9'
+    quote: ע"ת ק"ץ, שסודו כ"ף זכו"ת וכ"ף חוב"ה, שהוא משק"ל נעל"ם
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

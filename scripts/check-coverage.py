@@ -29,12 +29,21 @@ if book.get("also"):                                   # a volume of two works, 
     paras = lambda cls: [html.unescape(re.sub(r'<span class="pn">.*?</span>|<[^>]+>', " ", x))                      # noqa: E731
                          for d in re.findall(rf'<div class="{cls}[^"]*">(.*?)</div>', page, re.S)
                          for x in re.findall(r"<(?:p|td)\b[^>]*>(.*?)</(?:p|td)>", d, re.S)]      # a chart of the text: its cells
+    cells = lambda t: list(zip(*[iter(re.split(r"\s+[|/]\s+", t))] * 2))                                         # noqa: E731
+    for how in (book.get("charts") or {}).values():    # a list set in the order of its numbers: read back in the edition's order
+        if how.get("sort"):
+            for t in re.findall(r'<table class="[^"]*\blist\b[^>]*>.*?</table>', page, re.S):
+                have = [html.unescape(re.sub(r"<[^>]+>", "", c)).strip() for c in re.findall(r"<td[^>]*>(.*?)</td>", t, re.S)]
+                have = [c for c in have if c]
+                if sorted(zip(have[::2], have[1::2])) == sorted(cells(how["all"])):
+                    page = page.replace(t, "<table>" + "".join(f"<td>{c}</td>" for p in cells(how["all"]) for c in p) + "</table>")
     pieces = paras("nusach")
     got, want, at = letters(" ".join(pieces)), "", 0
     files = [f for part in book["parts"] if part.get("numbered", True) for f in part["files"]]
-    for k in [int(n)] if n else [i for i, f in enumerate(files, 1) if (BOOK / f).exists()]:
-        for key in (book["main"], *book["also"]):      # secret k is section k + 2 in both works
-            t = letters(re.sub(r"⟦\w+:", " ", " ".join(x for _, x in S.under(WORKS[key], str(k + 2)))))
+    first = [0] if any((BOOK / f).exists() for p in book["parts"] if not p.get("numbered", True) for f in p["files"]) else []
+    for k in [int(n)] if n else first + [i for i, f in enumerate(files, 1) if (BOOK / f).exists()]:
+        for key in (book["main"], *book["also"]):      # secret k is section k + 2 in both works; 0, the opening, is 1 and 2
+            t = letters(re.sub(r"⟦\w+:", " ", " ".join(x for j in ([k + 2] if k else [1, 2]) for _, x in S.under(WORKS[key], str(j)))))
             i = next((i for i, (x, y) in enumerate(zip(t, got[at:])) if x != y), None)
             print(f"{key} {k + 2}: {len(t)} letters,", "each once, in order" if got[at:at + len(t)] == t else f"DIFFER at letter {i}: {t[i or 0:][:40]}")
             want, at = want + t, at + len(t)

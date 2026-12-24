@@ -198,3 +198,18 @@ Every page read at reading size; page 8 once more by its text after a line on it
 | 18 | his song in two charts | one, its four lines |
 
 Not done: a reading by someone who did not write it.
+
+## The opening, פתח הספר (sodot-hamoreh-1-00.pdf, 29 pages), 2026-12-24, by the one who wrote it
+Every page of the last print read at reading size.
+
+| Pages | Found | Done |
+|---|---|---|
+| 3, 5 | two breaks inside a sentence of the Guide | moved to where the sentence ends |
+| 7, 14-19 | the lists of secrets and chapters torn by the import; the edition's two columns run down page by page, so the numbers jumped | set whole, the 177 chapters number after number; each cell compared with the edition's |
+| 10, 20 | lines of mine that said what the text says | cut |
+| 12 | a verse cut in two by the import | one line |
+| 21 | the song's last half-line in a column of its own | the two halves as in the print |
+| 27 | a reference torn from its verse | not cut there |
+| 30 | the summary alone on a page | now under the text, 29 pages |
+
+Not done: a reading by someone who did not write it.

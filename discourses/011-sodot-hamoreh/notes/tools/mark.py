@@ -24,13 +24,14 @@ def run(*a: str) -> tuple[int, str]:
 def main() -> None:
     vol = D / sys.argv[1]
     book = yaml.safe_load((vol / "book.yaml").read_text(encoding="utf-8"))
+    first = [f for p in book["parts"] if not p.get("numbered", True) for f in p["files"]]      # secret 0: the opening
     files = [f for p in book["parts"] if p.get("numbered", True) for f in p["files"]]
     track = vol / "notes" / "sections.md"
     reads = (vol / "notes" / "read-through.md").read_text(encoding="utf-8")
     for n in map(int, sys.argv[2:]):
         nn = f"{n:02d}"
         pdf = f"{book['name']}-{nn}.pdf"
-        jobs = [("scripts/check-section.py", str(vol / files[n - 1])), ("scripts/check-coverage.py", str(vol), "--chapter", nn),
+        jobs = [("scripts/check-section.py", str(vol / (files[n - 1] if n else first[0]))), ("scripts/check-coverage.py", str(vol), "--chapter", nn),
                 ("scripts/proof-pdf.py", str(vol / "pdf" / pdf), "--profile", "course-he")]
         with ThreadPoolExecutor(3) as ex:
             out = list(ex.map(lambda j: run(*j), jobs))

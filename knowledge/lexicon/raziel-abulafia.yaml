@@ -1,0 +1,14 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: רזיאל (אבולעפיה)
+forms:
+- רזיאל
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: השם שבו אבולעפיה חותם בסתרי תורה. רזיאל עולה כאברהם (248).
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '2.10'
+    quote: הכריחוני אני רזיאל בן שמואל אבו אל עפיא
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

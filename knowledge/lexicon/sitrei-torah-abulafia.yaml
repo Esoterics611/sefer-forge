@@ -1,0 +1,18 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: סתרי תורה (אבולעפיה)
+forms:
+- סתרי תורה
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'הדרך השנייה בידיעת התורה: סודות שמותיה וטעמי מצוותיה, כנגד הדרך הראשונה, הבנתה כפשוטה עם התלמוד. במורה
+    מעשה בראשית ומעשה מרכבה הם מכלל סתרי תורה, ושכר המעלים אותם גדול.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '2.8'
+    quote: והשניה דרך ידיעת התורה לפי הבנתה בנסתריה בענייני סודות שמותיה ובטעמי מצוותיה הנקראים סתרי תורה
+  - work: moreh-nevuchim
+    ref: Part 3.Introduction.2
+    quote: ששכר מעלים
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

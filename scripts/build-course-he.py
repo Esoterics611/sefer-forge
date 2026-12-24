@@ -85,6 +85,11 @@ PAGE = re.compile(r'<i data-overlay="Pages" data-value="([^"]*)"></i>')
 QUOTE = re.compile(r"“([^”]+)”(\s*)(\{\{\w+ L?[\d.]+(?:-L?[\d.]+)?\}\})")
 
 
+def numeral(s: str) -> int:
+    """The number a Hebrew numeral writes: נ"ד = 54."""
+    return sum(dict(zip("אבגדהוזחטיכלמנסעפצקרשת", [*range(1, 11), *range(20, 100, 10), 100, 200, 300, 400])).get(c, 0) for c in s)
+
+
 def heb(n: int, marks: bool = True) -> str:
     """A number as Hebrew letters, with geresh or gershayim (9 → ט', 15 → ט"ו, 21 → כ"א)."""
     ones, tens, hund = "אבגדהוזחט", "יכלמנסעפצ", "קרשת"
@@ -294,6 +299,7 @@ LINES: dict[tuple[str, str], int] = {}                 # book.yaml `lines:`, e.g
 FIGURE_LETTER = re.compile(r"[א-ת]")                    # a cell of one bare letter: the figure beside the lines
 CHARTS: dict[tuple[str, str], dict] = {}               # book.yaml `charts:`, a chart the import set short
 APART: dict[tuple[str, str], list[str]] = {}           # book.yaml `apart:`, words the decode ran together
+WITHIN: set[tuple[str, str]] = set()                    # paragraphs set whole in the list of the one before (`all:`, `with:`)
 ABSORBED: set[tuple[str, str]] = set()                 # paragraphs whose chart is set as rows of the one before
 
 
@@ -303,6 +309,23 @@ def mend_chart(piece: str, how: dict) -> str:
     m = BCP.RP.CHART.search(piece)
     if not m:
         return piece
+    if how.get("all"):                                 # the whole paragraph (and the `with` after it) is a list the import tore:
+        text = " ".join([re.sub(r"⟦\w+:|⟧", " ", piece)] + [re.sub(r"⟦\w+:|⟧", " ", t) for t in how["_with"]])      # its rows, letters checked
+        want, i = re.sub("[^א-ת]", "", how["all"]), 0
+        for j, c in enumerate(text):
+            if i == len(want):
+                break
+            if re.match("[א-ת]", c):
+                if c != want[i]:
+                    PROBLEMS.append(f"charts: the letters of the list part from the text at “{text[j:j + 30]}”")
+                    return piece
+                i += 1
+        if how.get("sort"):                             # the edition's columns run down page by page: here number after number, across
+            c = re.split(r"\s+[|/]\s+", how["all"])
+            pairs = sorted(zip(c[::2], c[1::2]), key=lambda p: numeral(p[0].split()[1]))
+            rows = [" | ".join(x for p in pairs[i:i + 2] for x in p) for i in range(0, len(pairs), 2)]
+            return "⟦טבלה: " + " / ".join(rows) + "⟧ " + text[j:].lstrip("'\"⟧ .|/")
+        return f"⟦טבלה: {how['all']}⟧ " + text[j:].lstrip("'\"⟧ .|/")
     if how.get("set"):                                 # the rows as the page has them (`_` an empty cell), letters checked
         if re.sub("[^א-ת]", "", how["set"]) != re.sub("[^א-ת]", "", m.group(2)):
             PROBLEMS.append(f"charts: the letters of “{how['set']}” are not the chart's")
@@ -356,10 +379,13 @@ def nusach_html(piece: str, num: str, mode: str | None) -> str:
     for kind, x in parts:
         if kind == "c":
             if first:
-                out.append(f'<p class="lead">{num}</p>')
+                listed = " only" if re.match(r"\s*(?:פרק|סוד)\b", x.group(2)) else ""
+                out.append(f'<p class="lead{listed}">{num}</p>')
                 first = False
             h = (square_html(x.group(2)) if x.group(1) == "טבלה" and "‖" in x.group(2)
                  else BCP.RP.chart_html(x.group(1), x.group(2), PROBLEMS, "text"))
+            if re.match(r"\s*(?:פרק|סוד)\b", x.group(2)):               # a list of chapters or secrets, not a chart of letters
+                h = h.replace('class="chart', 'class="chart list', 1)
             if len(re.split(r"\s+/\s+", x.group(2))) <= 14:              # a short chart is not torn between two pages
                 h = h.replace('class="chart', 'class="chart whole', 1)
             if max(len(re.sub(r"[^א-ת]", "", r)) for r in re.split(r"\s+/\s+", x.group(2))) > WIDE_LETTERS:
@@ -426,6 +452,8 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
         piece = STRAY.sub("", t[start:end]).strip()
         for glued in APART.get((key, k), []):
             piece = piece.replace(glued.replace("|", ""), glued.replace("|", " "))
+        if (key, k) in WITHIN and start == 0:
+            piece = ""
         if (key, k) in ABSORBED and start == 0:
             piece = BCP.RP.CHART.sub(" ", piece, count=1).strip()
         if (key, k) in CHARTS and start == 0:
@@ -697,7 +725,13 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
         a, _, b = span.partition("-")
         LINES.update({(key, k): i for k in addresses(WORKS[key], a, b or None)})
     ABSORBED.clear()
+    WITHIN.clear()
     for (key, k), how in CHARTS.items():
+        if how.get("all"):
+            keys = list(S.paragraphs(WORKS[key]))
+            after = [keys[keys.index(k) + j] for j in range(1, how.get("with", 0) + 1)]
+            how["_with"] = [S.text(WORKS[key], x) for x in after]
+            WITHIN.update((key, x) for x in after)
         if how.get("next"):
             keys = list(S.paragraphs(WORKS[key]))
             how["_next"] = [(key, keys[keys.index(k) + j]) for j in range(1, how["next"] + 1)]
@@ -720,7 +754,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
             secs.append(f'<section class="parttitle"><p class="pn">{html.escape(part.get("label", ""))}</p>'
                         f'<h1>{html.escape(part["title"])}</h1>{intro}</section>')
         for f in files:
-            if chapter is not None and (not part.get("numbered", True) or n + 1 != chapter):
+            if chapter is not None and (chapter != 0 if not part.get("numbered", True) else n + 1 != chapter):
                 n += 1 if part.get("numbered", True) else 0
                 unwritten = True
                 continue
@@ -752,7 +786,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
     cover = (f'<section class="cover{" pic" if fig else ""}"><p class="bs">בס"ד</p><p class="t">{html.escape(book["title"])}</p>'
              f'<p class="s">{html.escape(book["subtitle"])}</p>'
              + fig + "".join(f'<p class="w">{html.escape(w)}</p>' for w in book.get("works", []))
-             + (f'<p class="w">{html.escape(book.get("label", "פרק"))} {heb(chapter)}: {html.escape(one)}</p>' if chapter is not None else "")
+             + (f'<p class="w">{html.escape((book.get("label", "פרק") + " " + heb(chapter) + ": " if chapter else "") + one)}</p>' if chapter is not None else "")
              + (f'<p class="m">{html.escape(book["motto"])}</p>' if book.get("motto") else "")
              + (f'<p class="mc">{html.escape(motto_cite(book))}</p>' if book.get("motto_ref") else "")
              + f'<p class="d">{html.escape(book.get("draft", ""))}</p></section>')

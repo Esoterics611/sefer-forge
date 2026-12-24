@@ -151,8 +151,11 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 14.4 | s 16.1-16.5 | The philosophers' errors; what makes a nation; those who change |  |  | ☑ |
 | 14.5 | s 16.6-16.13 | Abraham the first of a nation; the fathers' names; confusion made new; the song | 243, 759, 317, 633, 475, 69; a figure |  | ☑ |
 
-## 0: to read and plan
-
-| # | Paragraphs | What the text says | What the student needs | Brought in | State |
-|---|---|---|---|---|---|
-| 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
+## 0. פתח הספר (the opening)
+| 0.1 | m 0.4, 0.6, 0.8, 0.16, 0.21, 2.39, 0.27, 0.28, 3.0.2-3.0.3 | What the Guide is for; hidden and seen; the oath not to explain it, and what may not be lost | grid of the three parts | ☑ |
+| 0.2 | n 1.1-1.15 | "לו עיני איש"; the 36 secrets | lists as Gross prints them | ☑ |
+| 0.3 | n 1.16-2.2 | The song of the soul; why the book, how it hints, its three days | | ☑ |
+| 0.4 | s 1.1-1.19 | Two purposes from two; 177 chapters and their openings; the 36 secrets | lists; box 177 | ☑ |
+| 0.5 | s 1.20-1.21 | Can letters prove anything? | | ☑ |
+| 0.6 | s 2.1-2.8 | The Torah's opening; the ways of the letters; two ways in the Torah | figure bereshit; table of the ways | ☑ |
+| 0.7 | s 2.9-2.11 | The answer to the oath; who asked and who writes | figure moznayim | ☑ |

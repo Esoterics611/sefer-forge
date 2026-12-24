@@ -18,6 +18,8 @@ mieleh       מי אלה turned to אלהים (חיי הנפש 12.8)
 chatzi       יוד הא turned to הוא די, and the Name made of it (חיי הנפש 13.4)
 shalosh      the first six of the 72, from the three verses (סתרי תורה 13.15-13.16)
 zachar       זכר ונקבה turned to ברכה ונזק (סתרי תורה 16.6)
+bereshit     בראשית turned to שבראתי (סתרי תורה 2.7)
+moznayim     the scales of עת קץ (סתרי תורה 2.9) with the tongue between (ספר יצירה ג:א)
 tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
 kanfayim     שש כנפים turned to כשש פנים (סתרי תורה 11.3)
@@ -148,6 +150,28 @@ def shalosh():
 
 def zachar():
     return turn("זכר ונקבה", "ברכה ונזק", 390)
+
+
+def bereshit():
+    return turn("בראשית", "שבראתי", 913)
+
+
+def moznayim():
+    """The two pans level and the tongue between them; the words are one number."""
+    value = lambda t: sum(VAL.get(c, 0) for c in t)
+    assert value("כף זכות וכף חובה") == value("עת קץ") == value("משקל נעלם") == 660
+    w, mid, body = 470, 235, []
+    body.append(f'<line x1="75" y1="52" x2="395" y2="52" stroke="{INK}" stroke-width="2.4"/>')
+    body.append(f'<path d="M{mid - 6} 52 L{mid} 20 L{mid + 6} 52 Z" fill="{INK}"/>')
+    body.append(f'<line x1="{mid}" y1="52" x2="{mid}" y2="176" stroke="{INK}" stroke-width="2.4"/>')
+    body.append(f'<line x1="{mid - 48}" y1="176" x2="{mid + 48}" y2="176" stroke="{INK}" stroke-width="2.4"/>')
+    for x, word in ((395, "כף זכות"), (75, "כף חובה")):
+        body.append(f'<path d="M{x - 58} 118 L{x} 52 L{x + 58} 118" fill="none" stroke="{SOFT}" stroke-width="1"/>')
+        body.append(f'<path d="M{x - 62} 118 H{x + 62} Q{x} 152 {x - 62} 118 Z" fill="{PALE}" stroke="{INK}" stroke-width="1"/>')
+        body.append(text(x, 108, word, 19, True))
+    body.append(text(mid, 13, "לשון חק", 14))
+    body.append(text(mid, 200, "עת קץ", 19, True))
+    return svg(w, 208, body)
 
 
 def tnuot():
@@ -328,7 +352,7 @@ def grasps():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar)
+    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim)
     for f in FIGURES:
         (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
     print(len(FIGURES), "figures →", OUT)

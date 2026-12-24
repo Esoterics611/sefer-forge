@@ -280,3 +280,18 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - st 16.10 speaks of the founder of Christianity, by name; "אלהי נכר" is 316, as the name he gives. The text is printed whole; the reckoning is not printed (for Ronnie, before anything is
   published).
 - The song that closes the part: "איש נבוך אל תהיה נחרד ... מורה בלבול כל הדתות".
+
+## א, the opening (cn 1-2, st 1-2)
+- **Why he may reveal.** The Rambam closes his opening with an oath: what a reader understood that no sage had said, "לא יבארהו לזולתו" (mn 0.27). Abulafia names the oath (st 2.9) and
+  answers with "שני הכרחיים": the time of the end has come and wisdom grows; and to wake "הישנים בעפר". The Rambam himself wrote on "שתי הקדמות" (mn 0.28). In cn 1.17 he answers from the
+  Guide: one may not hide a hint from one God gave understanding, "פן תאבד החכמה ממי שראוי לה"; mn 3.0.3: "וכאילו עושק האמת מן הראוי לה". The way between is to hint near the mind.
+- **For whom**: "אחד מעולה" (st 2.8), the Rambam's own word (mn 0.28).
+- **Two purposes from two** (st 1.3): shared names and parables (mn 0.4, 0.6) give birth to the life of the soul (secret 8) and the service from love (secret 36).
+- **The count of chapters** (st 1.4): 75 + 48 + 54 = 177; the chapter אונקלוס is counted by him inside כ"ו, so in part I our number is one more than his from רגל on. His list of the 177
+  openings agrees with the Guide's chapters one by one (compared by script against Ibn Tibbon's text, four of them by eye). 177 = מדע החן = גן עדן = the three Names; שלש מעלות = שלש סעודות = 1176, whose
+  thousand counted as one gives 177 ("כל אחד הוא אלף וכל אלף אחד", st 29.14).
+- **The objection to letters** (st 1.20-1.21): with combination one can prove anything. His answer: three kinds of proof hold it, and the opposites in it are there to try the heart.
+- **Two ways in the Torah** (st 2.8): plain, and hidden = the secrets of its names and the reasons of the commandments. In the days of the Messiah "לימוד חדש", which is צירוף האותיות.
+- The parts are "ימים": מועד, שבת, כפור (cn 1.17); in st אורח חיים, מקור מים חיים, תוכחת חיים. The song that opens part I spells חלק א (its lines 1, 3, 5, 7); so do those of parts II and III.
+- He signs רזיאל (248 = אברהם), ten years after leaving Spain, in the city "פונון", for four students (st 2.10-2.11).
+- Not settled: how "בששו"ן" witnesses to צירוף (st 2.8); "פונון", which city. Gross gives בראשית א, כח for "זה ינחמנו"; the verse is ה, כט.
