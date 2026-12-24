@@ -32,13 +32,13 @@ def main() -> None:
         nn = f"{n:02d}"
         pdf = f"{book['name']}-{nn}.pdf"
         jobs = [("scripts/check-section.py", str(vol / (files[n - 1] if n else first[0]))), ("scripts/check-coverage.py", str(vol), "--chapter", nn),
-                ("scripts/proof-pdf.py", str(vol / "pdf" / pdf), "--profile", "course-he")]
+                ("scripts/proof-pdf.py", str(ROOT / "output" / "course" / pdf), "--profile", "course-he")]
         with ThreadPoolExecutor(3) as ex:
             out = list(ex.map(lambda j: run(*j), jobs))
         assert out[0][0] == 0 and out[1][0] == 0, out[0][1] + out[1][1]
         assert " 0 error(s)" in out[2][1], out[2][1]
         built = ROOT / "output" / "course" / pdf
-        assert not built.exists() or built.read_bytes() == (vol / "pdf" / pdf).read_bytes(), f"{pdf}: the kept PDF is not the one built"
+        assert built.read_bytes() == (vol / "pdf" / pdf).read_bytes(), f"{pdf}: the kept PDF is not the one built"
         assert pdf in reads, f"{pdf}: no reading written down"
         t = track.read_text(encoding="utf-8")
         new, k = re.subn(rf"^(\| {n}\.\d+ \|.*\| )[◐☐☑] \|$", r"\1☑ |", t, flags=re.M)

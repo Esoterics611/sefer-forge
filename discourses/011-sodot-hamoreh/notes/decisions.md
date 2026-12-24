@@ -18,6 +18,8 @@
 | 2026-12-24 | "Should each new secret go onto the site and into main as soon as it is finished?" | **"Only when I say"**: a finished secret is committed and pushed on its working branch, its PDF kept and sent to him; nothing goes to the site or into main without his word for it, each time | Ronnie (asked) |
 
 ## Waiting for him
-- Nothing to decide now ("keep working autonomously ... dont ask me", 2026-12-24). Finished and not on the site or in main, waiting for his word: secrets ז to יד. (Before that, told him that "done" is read as the whole work, or a whole volume if he says so; he can have the finished secrets go up sooner.)
+- Nothing to decide now ("keep working autonomously ... dont ask me", 2026-12-24). Finished and not on the site or in main, waiting for his word: secrets ז to יד, the opening (פתח הספר), and volume 1 whole. (Before that, told him that "done" is read as the whole work, or a whole volume if he says so; he can have the finished secrets go up sooner.)
 - **Secret יד before it is published**: סתרי תורה 16.10 speaks at length, by name, against the founder of Christianity. It is printed whole, as he decided ("every word"), with no word of
   mine on it, and one reckoning of it left out of the box. Whether it goes to the public site as it stands is his to say.
+- **Volume 1 as a book** (2026-12-24, chosen by Claude, he was away): a back page of the text's own lines, by his standing rule for every printed work; which lines, Claude's choice (`back:` in
+  `volume-1/book.yaml`). The front page is plain: a figure on it, as he asked for חיי העולם הבא, is his to ask for.

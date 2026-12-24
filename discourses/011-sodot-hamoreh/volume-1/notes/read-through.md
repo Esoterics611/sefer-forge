@@ -213,3 +213,13 @@ Every page of the last print read at reading size.
 | 30 | the summary alone on a page | now under the text, 29 pages |
 
 Not done: a reading by someone who did not write it.
+
+## Volume 1 whole (sodot-hamoreh-1.pdf, 293 pages), 2026-12-24
+Compared by script, page against page, with the prints of the opening and the fourteen secrets: pages 3 to 292 are those pages, word for word and break for break, each read in its place
+above. The cover, the contents and the back page were read here.
+
+| Pages | Found | Done |
+|---|---|---|
+| 2 | the contents sent חיי הנפש to page 7, where the same words are a heading, not to 171 | the build takes the titles alone, in their order; each number compared with its title's page; the published חיי העולם הבא never had it |
+| 2 | the secrets numbered 1, 2, 3 | א, ב, ג, as they are called |
+| 293 | | the text's own lines, each checked at its place |

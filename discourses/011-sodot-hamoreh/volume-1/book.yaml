@@ -36,3 +36,25 @@ parts:
   - files: [01-tzelem-udmut.md, 02-shituf-shem-ben.md, 03-hakise.md, 04-pekida-uzechira.md, 05-hatchala-vesiba.md,
             06-malach-vesechel.md, 07-panim-veachor.md, 08-chayei-hanefesh.md, 09-kenafayim.md, 10-shem-hatoar.md,
             11-shem-haetzem.md, 12-dibur.md, 13-memshelet-harochev.md, 14-bilbul-hadatot.md]
+back:                      # the outside of the last page: the text's own lines (CLAUDE.md, "back page"); lines chosen by Claude
+  lines:
+    - as: lead
+      at: sitrei 1.14
+      text: "וכלל הסודות הם ל\"ו, ואשר ישים דעתו עליהם להבינם בעיון ולהשיג הכוונה מהם, גאולה תהיה לו"
+      breaks: ["ואשר ישים", "להבינם", "גאולה תהיה"]
+    - as: bhead
+      at: nefesh 10.11
+      text: "חיי הנפש באמת הם השכל והמדע והחסד והצדק"
+      breaks: ["הם השכל"]
+    - as: gains
+      at: sitrei 1.20
+      text: "למי שהוא חפץ"
+      items: ["להחיות הוד הנפש", "ולהמשיך אורה", "ולהתמיד הדרה"]
+    - at: sitrei 6.13
+      text: "ובעל הדעת מכבד מאהבה הכוללת גם יראה"
+    - at: sitrei 2.9
+      text: "ואם לא ילמד אדם חכמה איך ישכיל, ואם לא ישכיל איך יזהיר, ואם לא יזהיר איך יהיה נצחי וקיים ככוכבים לעולם ועד"
+      breaks: ["ואם לא ישכיל", "ואם לא יזהיר"]
+  qr: qr-sefer-forge-he.svg
+  brand: "ספר פורג׳"
+  tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"

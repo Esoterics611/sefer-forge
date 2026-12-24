@@ -779,7 +779,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
         pg = (pages or {}).get(t, "")
         if kind == "ch":
             k += 1
-        label = f'<span class="n">{k}</span>' if kind == "ch" else ""
+        label = f'<span class="n">{heb(k, False) if book.get("label") == "סוד" else k}</span>' if kind == "ch" else ""
         rows.append(f'<li class="{kind}">{label}<span class="t">{html.escape(t)}</span>'
                     f'<span class="dots"></span><span class="pg">{pg}</span></li>')
     fig = cover_figure(book["cover_figure"]) if book.get("cover_figure") else ""
@@ -836,10 +836,12 @@ def main(argv: list[str]) -> int:
     import pymupdf
     with pymupdf.open(pdf) as d:
         outline = d.get_toc()
-    pages = {}
-    for _, t, p in outline:
-        pages.setdefault(re.sub(r"\s+", "", t), p)      # Chrome's outline can drop a space at a line break
-    want = {t: pages.get(re.sub(r"\s+", "", t)) for _, t in toc}
+    # A chapter's title can stand again as a heading inside another (חיי הנפש, 2026-12-24): only the titles, in their order.
+    bare = lambda t: re.sub(r"\s+", "", t)               # Chrome's outline can drop a space at a line break
+    titles = iter([(bare(t), p) for lv, t, p in outline if lv == 1])
+    want = {}
+    for _, t in toc:
+        want[t] = next((p for x, p in titles if x == bare(t)), None)
     missing = [t for t, p in want.items() if not p]
     PROBLEMS.clear()
     pdf, _ = build({t: p for t, p in want.items() if p}, only)
