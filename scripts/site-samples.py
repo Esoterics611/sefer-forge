@@ -45,18 +45,26 @@ The samples (2026-11-17):
   (and the page numbers in site/index.html, site/tzeruf.html and their Hebrew pages). The pages link
   the PDF as chochmat-hatzeruf.pdf?v=442: a browser that kept the textbook under that name showed
   its 243 pages (2026-12-13), so when the PDF changes, change the mark in every link with it.
-- chayei-volume: חיי העולם הבא as its own volume (009), 157 A4 pages: sixteen chosen pages and the PDF
+- chayei-volume: חיי העולם הבא as its own volume (009), 158 A4 pages: seventeen chosen pages and the PDF
   (Ronnie, 2026-12-23):
   python scripts/build-course-he.py --book discourses/009-chochmat-hatzeruf/chayei-haolam-haba
-  python scripts/proof-pdf.py output/course/chayei-haolam-haba.pdf --profile course-he
-  Its pages are fixed while it stays 157 pages; if it moves, check them against the captions.
-- kitzur-he, kitzur-en: the condensed חיי העולם הבא (009), 16 pages in Hebrew and in English, every
+  python scripts/proof-pdf.py output/course/chayei-haolam-haba.pdf --profile course-volume
+  Its pages are fixed while it stays 158 pages; if it moves, check them against the captions.
+- arbaah-shemot: the booklet on the four Names (009), 16 pages, every page and the PDF (Ronnie, 2026-12-24):
+  python scripts/build-kitzur.py discourses/009-chochmat-hatzeruf/kitzur/arbaah-shemot.md
+- kitzur-en (its Hebrew left the site on 2026-12-24): the condensed חיי העולם הבא (009), 16 pages in Hebrew and in English, every
   page and the PDFs, in the library beside the edition its pages point to (Ronnie, 2026-12-14):
   python scripts/build-kitzur.py discourses/009-chochmat-hatzeruf/kitzur/chayei-haolam-haba.md
   python scripts/build-kitzur.py discourses/009-chochmat-hatzeruf/kitzur/chayei-haolam-haba-en.md
   python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba.pdf
   python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba-en.pdf
   Its pages point to the edition's pages: if the edition moves, the @ed lines move with it.
+- sodot-1 ... sodot-6: סודות מורה הנבוכים (011), volume 1, the first six secrets, each its own A4 PDF:
+  chosen pages and the PDFs (Ronnie, 2026-12-24: "publish them to the site", "Publish the six now").
+  The printed PDFs are kept in git, in the volume's pdf/; built by
+  python scripts/build-course-he.py --book discourses/011-sodot-hamoreh/volume-1 --chapter N
+  python scripts/proof-pdf.py output/course/sodot-hamoreh-1-0N.pdf --profile course-he
+  A secret built again: check its pages against the captions.
 - vayigash: the VaYigash full source (010), Torah Or and the Rebbe's maamarim on "ועבדי דוד", 23 A4 pages:
   ten chosen pages and the PDF, in the library; /vayigash forwards to its page (Ronnie, 2026-12-14):
   python scripts/build-handout.py discourses/010-vayigash/handouts/vayigash-full-source.md
@@ -133,14 +141,21 @@ SAMPLES = {
     # Published at Ronnie's word, 2026-12-24 ("yes update the website, replace the old one"): חיי העולם הבא as a volume of its own (009),
     # sixteen chosen pages and the whole PDF.
     "chayei-volume": (ROOT / "output/course/chayei-haolam-haba.pdf", "chayei-haolam-haba-full", "volume",
-                      [1, 2, 3, 4, 8, 25, 30, 37, 54, 73, 88, 99, 103, 122, 145, 156], 1240,
+                      [1, 2, 3, 4, 8, 25, 30, 37, 54, 73, 88, 99, 103, 122, 145, 156, 158], 1240,
                       "chayei-haolam-haba-full.pdf"),
     # Published at Ronnie's word, 2026-12-14: the condensed חיי העולם הבא, 16 pages in Hebrew and in
     # English, every page and both PDFs, each page pointing to its pages in the edition above.
-    "kitzur-he": (ROOT / "output/kitzur/009-chayei-haolam-haba.pdf", "chayei-haolam-haba", "kitzur-he",
-                  None, 1240, "chayei-haolam-haba.pdf"),
+    # The Hebrew one gave its place to the booklet on the four Names, at Ronnie's word, 2026-12-24 ("publish to the site").
+    "arbaah-shemot": (ROOT / "output/kitzur/009-arbaah-shemot.pdf", "arbaah-shemot", "names",
+                      None, 1240, "arbaah-shemot.pdf"),
     "kitzur-en": (ROOT / "output/kitzur/009-chayei-haolam-haba-en.pdf", "chayei-haolam-haba", "kitzur-en",
                   None, 1240, "chayei-haolam-haba-en.pdf"),
+    # Published at Ronnie's word, 2026-12-24 ("Publish the six now"): סודות מורה הנבוכים (011), the first
+    # six secrets, each its own PDF; the opening page, and the pages of its figures and findings.
+    **{f"sodot-{n}": (ROOT / f"discourses/011-sodot-hamoreh/volume-1/pdf/sodot-hamoreh-1-{n:02d}.pdf", "sodot-hamoreh",
+                      f"sod-{n}", pages, 1240, f"sodot-hamoreh-1-{n:02d}.pdf")
+       for n, pages in ((1, [1, 2, 4, 11, 13, 16]), (2, [2, 11, 15, 19, 21]), (3, [2, 9, 13, 18, 20, 24]),
+                        (4, [2, 5, 12, 20, 21, 34, 37]), (5, [2, 5, 9, 15]), (6, [2, 4, 9, 11, 13]))},
     # Published at Ronnie's word, 2026-12-14 ("publish just the full doc to the site ... for now publish the
     # big one"): the VaYigash full source (010), ten chosen pages and the whole PDF.
     "vayigash": (ROOT / "output/handouts/vayigash-full-source.pdf", "vayigash", "full",

@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: ארבע החיות וארבעת הדגלים (אבולעפיה)
+forms:
+- ארבע חיות
+- ארבעה דגלים
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: ארבע הפנים הן ארבעה מיני אדם, כנגד ארבעת הדגלים והרוחות. אדם, דן, צפון; אריה, יהודה, מזרח; שור, אפרים,
+    מערב; נשר, ראובן, דרום. מחנה הלויים בתוך.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '5.7'
+    quote: ודמות פניהם פני אדם ואם כן הם ד' מיני אדם
+  - work: chayei-hanefesh-pdf
+    ref: '5.8'
+    quote: והנה דן צפוני ודגל מחנהו ברוח צפון
+related:
+- merkava
+- kise-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

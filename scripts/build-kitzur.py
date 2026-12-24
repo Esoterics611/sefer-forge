@@ -21,7 +21,11 @@ The source (front matter: lang, work, name, edition, cover, back; then the pages
     @readings                  the readings of 1.203 (computed; English: their glosses from `readings:`)
     ⟨12 × 26 = 312⟩            a reckoning, set left to right; every side that can be computed is computed,
                                and the build stops if they differ
+    > … {pardes 21.16.1}       another work, by a key of the front matter's `works:` (key: {work, cite, chapters})
     ::: {.calc} / {.row}       a box of reckonings / two columns
+
+Front matter for a booklet that rests on more than one text: `nusach:` a file of the work's text to quote in
+place of the typed copy ("[1.N] …" a line), `works:` as above, `edition:` the words before @ed's pages.
 
 The English file (`<name>-en.md`, `base:` the Hebrew) must have the Hebrew's pages, figures, pointers and
 addresses in the same order (checked), so the two editions stay one booklet.
@@ -50,6 +54,9 @@ _spec.loader.exec_module(KF)
 OUT = ROOT / "output" / "kitzur"
 PROBLEMS: list[str] = []
 WORK = "chayei-haolam-haba"
+ADDR = r"(?:[a-z]+ [^{}]+|1\.\d+(?:-1\.\d+)?)"            # 1.N of the work, or `key address` of another
+NUSACH: dict[str, str] = {}                               # `nusach:`: the work's text from this file
+WORKS: dict[str, dict] = {}                               # `works:`
 
 
 # --- checking -----------------------------------------------------------------------------------------
@@ -65,7 +72,13 @@ def span(addr: str) -> list[str]:
 def check(addr: str, quote: str, where: str) -> None:
     """Every piece of a quotation (pieces split at …) must stand in the work at its address."""
     try:
-        text = " ".join(S.text(WORK, k) for k in span(addr))
+        if " " in addr:
+            key, ref = addr.split(" ", 1)
+            text = S.text(WORKS[key]["work"], ref)
+        elif NUSACH:
+            text = " ".join(NUSACH[k] for k in span(addr))
+        else:
+            text = " ".join(S.text(WORK, k) for k in span(addr))
     except (KeyError, ValueError):
         PROBLEMS.append(f"{where}: no paragraph {addr}")
         return
@@ -107,14 +120,32 @@ def read(md: Path) -> tuple[dict, str]:
     return (yaml.safe_load(m.group(1)), t[m.end():]) if m else ({}, t)
 
 
+def hebnum(n: int) -> str:
+    out = ""
+    for v, c in ((400, "ת"), (300, "ש"), (200, "ר"), (100, "ק"), (90, "צ"), (80, "פ"), (70, "ע"), (60, "ס"), (50, "נ"),
+                 (40, "מ"), (30, "ל"), (20, "כ"), (10, "י"), (9, "ט"), (8, "ח"), (7, "ז"), (6, "ו"), (5, "ה"), (4, "ד"),
+                 (3, "ג"), (2, "ב"), (1, "א")):
+        while n >= v:
+            out, n = out + c, n - v
+    out = out.replace("יה", "טו").replace("יו", "טז")
+    return out + "'" if len(out) == 1 else out[:-1] + '"' + out[-1]
+
+
 def cite(addr: str, lang: str) -> str:
+    if " " in addr:
+        key, ref = addr.split(" ", 1)
+        w = WORKS[key]
+        if w.get("chapters"):
+            a, b = ref.split(".")[:2]
+            return f"{w['cite']} {hebnum(int(a))}, {hebnum(int(b))}"
+        return w["cite"]
     n = "-".join(a.split(".")[1] for a in addr.split("-"))
     return f"פסקה {n}" if lang == "he" else f"§{n}"
 
 
 HEB_RUN = re.compile(r"[א-ת][א-ת\"'״׳]*(?:[ \u05be][א-ת][א-ת\"'״׳]*)*")
-QUOTE_END = re.compile(r"\s*\{(1\.\d+(?:-1\.\d+)?)\}\s*$")
-INLINE = re.compile(r"“([^”]+)”\{(1\.\d+(?:-1\.\d+)?)\}")
+QUOTE_END = re.compile(r"\s*\{(" + ADDR + r")\}\s*$")
+INLINE = re.compile(r"“([^”]+)”\{(" + ADDR + r")\}")
 EQ = re.compile(r"⟨([^⟩]+)⟩")
 
 
@@ -129,7 +160,7 @@ def skeleton(body: str) -> list[str]:
             out.append(" ".join(["@fig", parts[0]] + sorted(p for p in parts[1:] if p.split("=")[0] not in ("w", "la", "lb", "glosses"))))
         elif line.startswith("@"):
             out.append(line.strip())
-        for m in re.finditer(r"\{(1\.\d+(?:-1\.\d+)?)\}", line):
+        for m in re.finditer(r"\{(" + ADDR + r")\}", line):
             out.append(m.group(1))
     return out
 
@@ -165,7 +196,7 @@ def prepare(body: str, lang: str, meta: dict, where: str) -> tuple[str, dict[str
             out.append(ln)
         elif ln.startswith("@ed "):
             pages = ln[4:].strip().replace("-", "–")
-            label = ("בהרחבה", "חכמת הצירוף, עמ' ") if lang == "he" else ("Full edition", "pp. ")
+            label = ("בהרחבה", meta.get("edition", "חכמת הצירוף, עמ' ")) if lang == "he" else ("Full edition", "pp. ")
             if "–" not in pages and "," not in pages and lang == "en":
                 label = (label[0], "p. ")
             out.append(slot(f'<p class="ed"><span class="edk">{label[0]}</span> {label[1]}'
@@ -307,6 +338,14 @@ def build(md: Path, png: bool = False) -> Path:
     meta, body = read(md)
     lang = meta.get("lang", "he")
     where = md.name
+    NUSACH.clear()
+    WORKS.clear()
+    WORKS.update(meta.get("works") or {})
+    if meta.get("nusach"):
+        for ln in (md.parent / meta["nusach"]).read_text(encoding="utf-8").splitlines():
+            m = re.match(r"\[(1\.\d+)\] (.*)", ln)
+            if m:
+                NUSACH[m.group(1)] = m.group(2)
     if meta.get("base"):
         bmeta, bbody = read((md.parent / meta["base"]).resolve())
         a, b = skeleton(bbody), skeleton(body)

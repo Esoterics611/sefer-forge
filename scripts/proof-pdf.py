@@ -113,6 +113,11 @@ PROFILES = {
                   "heading": 14.0, "text_blocks": True,
                   # a page cut short inside a chapter is an error here (Ronnie, 2026-12-11)
                   "half_empty": "error"},
+    # A volume of one work with a back page (`back:` in its book.yaml): the last page is the outside, unnumbered.
+    "course-volume": {"css": "templates/course-he.css", "script": "scripts/build-course-he.py", "page": "A4",
+                      "numerals": "decimal", "running_header": False, "cover": True, "back_cover": True,
+                      "margin_slack": 3.0, "heading": 14.0, "text_blocks": True, "half_empty": "error",
+                      "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"}},
     # A קיצור (scripts/build-kitzur.py): A5 folded, cover and back without numbers (`back_cover`: the last page is
     # the outside, its large lines the text's words, not headings), a page per heading; the
     # work's poems' first letters and the figures' letters are set large, not headings. English: left to right.
@@ -563,7 +568,7 @@ def main(argv: list[str]) -> int:
     else:
         profile = None
     if len(args) != 1:
-        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|reading-a5|source-pack|course-doc|course-he|biur|handout|handout-latin|book] [--no-images]")
+        print("Usage: python scripts/proof-pdf.py <pdf> [--profile pamphlet|booklet|booklet-latin|references|reading|reading-a5|source-pack|course-doc|course-he|course-volume|biur|handout|handout-latin|book] [--no-images]")
         return 1
     pdf = Path(args[0])
     if not pdf.exists():
@@ -581,7 +586,7 @@ def main(argv: list[str]) -> int:
                           "references" if "references" in pdf.parts else
                           ("handout-latin" if pdf.stem.endswith(("-en", "-fr")) else "handout") if "handouts" in pdf.parts else
                           "biur" if "biur" in pdf.parts else
-                          ("course-he" if pdf.stem == "009-chochmat-hatzeruf" or "-edition" in pdf.stem else "course-doc") if "course" in pdf.parts else
+                          ("course-volume" if pdf.stem == "chayei-haolam-haba" else "course-he" if pdf.stem == "009-chochmat-hatzeruf" or "-edition" in pdf.stem else "course-doc") if "course" in pdf.parts else
                           "booklet-latin" if "booklets" in pdf.parts and pdf.parent.name in ("en", "fr") else
                           "booklet" if "booklets" in pdf.parts else "book")
     errors, warns, stats = proof(pdf, profile)

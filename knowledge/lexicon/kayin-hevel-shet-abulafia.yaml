@@ -1,0 +1,29 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: קין, הבל ושת (אבולעפיה)
+forms:
+- קין והבל
+- קין הבל ושת
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'שלושה כחות הנולדים מאדם וחוה: כחות קין בעלי צמיחה, כחות הבל חיים, ושת נולד בצלם ורק הוא נקרא בן. קין
+    מלשון קניין, ולפי הסוד קנאה; הבל העדר הקניין, ולפי הסוד אבל.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '4.5'
+    quote: וכל כוחותיו מתים בחייו, אך הם בעלי צמיחה
+  - work: chayei-hanefesh-pdf
+    ref: '4.5'
+    quote: ולא נקרא אחד מהם בן אלא שת לבדו
+  - work: sitrei-torah-pdf
+    ref: '4.5'
+    quote: ולפי הסוד מלשון קנאה שקנא על אחיו והרגו
+  - work: moreh-nevuchim
+    ref: Part 2.30.27
+    quote: ושלא התקים המציאות אלא לשת
+related:
+- tzelem-udmut-abulafia
+- sitrei-arayot
+- satan-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

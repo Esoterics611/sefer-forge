@@ -15,6 +15,14 @@ senses:
   - work: chayei-haolam-haba
     ref: '1.160'
     quote: והנה י' בחשבון מרובע שכינה עם כל המספר אשר לפניו
+- meaning: שם המיוחד בחשבון המרובע הוא כ"ו פעמים כ"ו, 676, וכן אנכי העשירי, שמש האל, דם שופר האיל.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '6.15'
+    quote: כמו כן תריעו שסודו בחשבון המרובע שם המיוחד
 status: draft
 learned_from:
 - discourses/009-chochmat-hatzeruf
+- discourses/011-sodot-hamoreh
+related:
+- tekiat-shofar-abulafia

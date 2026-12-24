@@ -114,11 +114,20 @@ correct against the page images:
 The decoded text of parts 1-3 of שערי קדושה is poor and not imported; Sefaria has them
 (`shaarei-kedusha`). Gross prints his own notes in the text, in parentheses or after "הערות".
 
+## 4. The exact text of Gross's whole edition (`gross/pdftext/`) — discourse 011, 2026-12-24
+
+The PDF of the set in section 2 (`abulafiacompletewritingshebrew.pdf`, 18 MB, 2,707 pages, on ia803206.us.archive.org) was printed
+from the files themselves: its fonts carry Unicode, so its text is exact, not OCR. `python scripts/pdf-text-extract.py <pdf> <first>
+<last> <out.txt>` reads pages into a raw copy (never edited), `edition-import.py` makes the JSON. The editor's references and notes,
+in smaller type, are kept as `<small>`. Done so far: חיי הנפש (PDF pages 179-341, `chayei-hanefesh-pdf`) and סתרי תורה (2161-2364,
+`sitrei-torah-pdf`). **Quote these two from here**; in the OCR copy about one word in fifty is not as printed. The other works can be
+taken the same way when a work needs them.
+
 ## Looked for and not found (2026-12-01)
 
 Hebrew Wikisource has none of his works (its page of the Guide's commentators names סתרי תורה
 and חיי הנפש without text). Other archive.org items hold the same works: the commentaries on the
 prophetic books (`abraham-abulafia-prophetic-writings`), Levy's 1955 and Gross's חיי הנפש
 (`chayeihanefesh`), Jellinek's ספר האות (`seferhaot`), manuscripts of אור השכל. Not online:
-ספר הגאולה, and the works Gross lists as not yet printed (his list in the גן נעול volume,
+ספר הגאולה in Hebrew (again 2026-12-24: printed by Raphael Cohen, Jerusalem 2001; see `discourses/011-sodot-hamoreh/notes.md`), and the works Gross lists as not yet printed (his list in the גן נעול volume,
 L49776-49950).

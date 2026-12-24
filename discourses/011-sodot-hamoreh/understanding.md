@@ -1,0 +1,151 @@
+# What is understood of Abulafia on the Guide (discourse 011)
+
+Read first, add last. Every statement at an address: `cn` = chayei-hanefesh-pdf, `st` = sitrei-torah-pdf, `mn` = moreh-nevuchim.
+How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/understanding.md` §7.
+
+## Read so far (2026-12-24)
+- Whole: cn 1 (his introduction), cn 3, cn 4; st 1, 2, 3, 4. The openings (lists of chapters) of all 36 secrets in both. mn 1.1, 1.2, 1.6, 1.7, 1.14, 1.17, 1.41.
+- In the parts that speak of צלם, דמות, צורת האדם: mn 1.46, 1.56, 1.69, 1.72, 2.12, 2.30, 3.1, 3.7, 3.8, 3.22, 3.54.
+- **Not read yet: secrets א, ג to the end in either book (sections 5-16, 18-29, 31-40), and the openings of parts II and III.**
+
+## The two books
+- What the Guide is for him: the Rambam revealed what must be revealed, hid what must be hidden, and hinted enough for one who looks
+  (cn 1.17). The Guide's two purposes, the explanation of shared names and of the prophets' parables, give birth to the two purposes of
+  סתרי תורה: "ביאור סבת חיי הנפש המשכלת וביאור עבודת השם מאהבה" (st 1).
+- Each secret holds the whole: "וכל חלק ממנו ... הוא כל פרי השרש בכח"; one who looks well "ישיג שהוא הכל" (cn 1.17).
+- He proves by three kinds of proof: of the senses, of the intellect, and received; צירוף serves to tell true from false (st 1).
+- How a chapter points to a secret: st 3.3 (one word in it, many, or nothing at first sight, until "גלגול שם אחד מורה על שם אחר").
+- סתרי תורה was written at his students' asking, four of them, whom he calls דניאל חנניה מישאל and זכריה (st 2.10-2.11). He signs
+  "רזיאל בן שמואל אבו אל עפיא" (st 2.10).
+- The parts of חיי הנפש are three days "בלתי זמן": מועד, שבת, כפור (cn 1.17). Those of סתרי תורה: אורח חיים, מקור מים חיים, תוכחת חיים (st 2, 17, 30).
+
+## א, סוד א: צלם ודמות (cn 3, st 3)
+- **The thought**: צלם is the intellect, דמות the imagination: "ועניין צלם צורת שכל ועניין דמות דמיון דעת" (cn 3.4, again st 3.5). He does not
+  say that the letters spell this out; do not say it for him.
+- It is the first secret and the last: "גם אני בזה הסוד התחלתי חבורי זה והוא סוד צלם ודמות ... ובו אני חותמו גם כן" (cn 40.2).
+- "למוד מצות בגימ' צלם ודמות" is his own word (st 29.11), and "צל"ם ודמו"ת אשר עליהם ניתנה התור"ה" (st 13.7).
+- The face of a man in the Guide III:1 is his grasp, not his looks, by what I:1 says of צלם (cn 32.2).
+- He goes one step past the Rambam. To the Rambam both words say the intellect (mn 1.1.7, 1.1.9: "בצלם אלהים ובדמותו" because of the
+  intellect that cleaves to him). Abulafia gives each word its own power: "האחד טבעי והוא הדמות, והשני אלהי והוא השכל הנקרא צלם" (cn 3.3).
+- Three ways of grasping: sense, imagination, intellect; and three joinings: man and wife, form and matter, intellect and soul. The first
+  two come apart, "והחבור השלישי כשחובר לא ייפרד מעולם" (cn 3.3). Then he counts again from דמות and צלם: "ושני החבורים האלה", form in
+  matter and intellect in soul, are God's act alone; "החיבור השלישי", the one left, man and wife, is man's free act. (Read at first the
+  other way round; the words "האלה" and the subject settle it.)
+- What a dream, a mirror and water show is not the thing, only like it; the clearer the body it shows in, the nearer (cn 3.3). What the
+  intellect engraves is the true one: "והוא האדם באמת".
+- צלם is the name of the soul that remains after death, whose lasting depends on its likeness to its maker, until its name is called by its
+  master's name, the active intellect: "עד שישוב צל"ם זה להיות שמו נקרא כשם רבו" (st 3.4). The verse says it twice, "בצלמו, בצלם אלהים",
+  for the one who acts and the one acted on, who are one (st 3.4).
+- **His hints and their place in the Guide**
+  | Abulafia | The Guide |
+  |---|---|
+  | "כמו שנזכר בפרק י"ד": the three senses of אדם (cn 3.3) | mn 1.14: the first man, the species, the many. He has: the species, the many, "ולשם המיוחד" |
+  | "הקושיא ופרוקה אשר בפרק ב'": good and evil of the known things, true and false of the intellect (cn 3.4) | mn 1.2.4-1.2.5 |
+  | "ושת לעד נאמן" (cn 3.2); "במציאות שת" (st 3.5) | mn 1.7.3: "ויולד בדמותו כצלמו"; before him, no true man |
+  | male and female, "מפרק ו' ומפרק יז'" (cn 3.2) | mn 1.6; mn 1.17.1: Plato called matter the female and form the male |
+  | the serpent, the wife who strays, the filth that stops at Sinai (cn 3.3) | mn 3.8.2: matter is Solomon's "אשת איש זונה"; 3.8.3: the form called צלם אלהים ודמותו was given rule over it |
+  | "חשמל, חי שמל, חי שממלל ומדבר ... וחש ומל, ורץ ושב" (cn 3.3) | mn 3.7.7: "חש מל", swiftness and stop; "פעמים חשות פעמים ממללות"; mn 3.2.2: "רץ ושב כמראה הבזק", lightning; and "בליל חשוך": the parable of the lightning in the dark night, mn 0.10 (the Rambam's introduction) |
+  | "דמות ארבע חיות", "דמות כמראה אדם על הכסא" (cn 3.3) | mn 3.7.3: דמות said of each; 3.1.1: all four faces are פני אדם |
+  | the soul named in איוב (st 3.5) | mn 3.22.6: the soul that remains, over which the Satan has no rule |
+  | "השלמות האחרון" (st 3.5, quoting mn 1.2.5) | mn 1.2.5; 3.54.8: "ובה האדם אדם" |
+- **His reckonings, computed**: צלם ודמות = 616 = דורות; the same letters = למוד מצות; השכל והדמיון ידועים = 616 (st 3.5, "ידועים שהם צלם ודמות");
+  הצלם והדמות = 626 = מפורש (st 3.5).
+- The soul's name called by its master's name (st 3.4) rests on mn 1.68.4, the intellect and what it grasps are one: his ס"ז, in his list.
+- Not settled: "ומדרגותיו למטה מן הכסא ולמעלה מן הכסא" (cn 3.3): man is among the living beings under the throne (mn 3.1.1) and on it (mn 1.46.11); more in
+  סוד א, ג (הכסא). לילית is opened in st 4.6; יומית (cn 3.3) and "ועליהם בנה חדרי בינה" (st 3.4): no source in hand says.
+
+## א, סוד ב: שיתוף שם בן (cn 4, st 4)
+- "The greatest of the secrets of part I", built on the knowledge of the Name (cn 4.2).
+- **The thought**: why a Name is called "שם **בן** ארבע אותיות", and why it is given to a son or a student. שם is שממה, בן is בניין and בינה
+  (st 4.3; cn 4.6 "בנין השמם וקיום החרב"). Man is made of both. The student who grasps what the letters teach is the true son, and lasts
+  as long as his cause lasts (cn 4.6: עילה, עלול, דבוק).
+- A son is any effect, overflow or strong power; a daughter a weak one, as בת קול to prophecy (st 4.4, cn 4.6).
+- Three ways of "בן" in the Torah: plain (קין, בני נח); the plain sense impossible ("בני בכורי ישראל"); both possible ("רוח בני האדם") (st 4.4-4.7).
+  Beside it cn's rule for a story (4.2-4.4): natural, plain first and a second sense allowed; against nature with no word of wonder, seek the
+  hidden; the Torah says it is a wonder, deny nothing.
+- One saying is said so that the hearer will beget others from it (cn 4.2): how he wants his own books read.
+- **The Guide's closed lines opened** (mn 2.30.27, 2.30.21-22): the names of קין and הבל, "בשדה", the pardon, that only שת remained;
+  the serpent the size of a camel and its rider; "ראש ועקב" = first and last.
+  The three brothers are the growing, the living and the speaking powers of mn 2.10.4; this is why ב, י is in his list. (The match is ours,
+  from his words "בעלי צמיחה", "חיים עמו", "בצלם".)
+- The two intentions (cn 4.6): nature's, מעשה בראשית, keeps the species always and the single for a time, in the Guide's words (mn 2.10.4); the
+  divine, מעשה מרכבה, keeps the single man always.
+- **543** = בנים אתם = מתנבאים (the same letters) = אהיה אשר אהיה = אנכי הייתי ואהיה = חק ומשפט. In חיי העולם הבא 1.164 the first saying is
+  "דברי השם" and the other "דברי אדם". **480** = לילית = נפש האדם; **75** = יללה = לילה.
+- Not settled: "בסוד כ' הוויות" (cn 4.6). "האחד מלך" of קין (cn 4.5) stands so in Gross; the Munich copy could not be read there; the
+  Guide calls יצר הרע "מלך גדול" and יצר הטוב "ילד" (mn 3.22.8). "וקוץ ודרדר" is said of אדם (mn 1.2.7), he reads it on קין.
+
+## א, סוד ג: הכסא (cn 5, st 5)
+- **cn proves it, st reads the word.** cn: a throne carries; every carrier and carried are composed; He is one; so nothing carries Him, and
+  "כסא" said of Him is rank and perfection (cn 5.4, 5.7; mn 1.9.3). st: כסא from כיסוי: said of Himself it encompasses and is not
+  encompassed; said of what He made (the heavens) it is encompassed by His knowledge (st 5.3). cn ends with st's sense in one line (5.9).
+- **Three compositions** (cn 5.5): matter and form; מזג, the elements mixed; שכנות, composed things dwelling together, the only one sensed.
+- **Rank grows in two opposite ways** (cn 5.6): below, with composing, up to man; above, with stripping, up to Him.
+- Four perfections (cn 5.6; mn 3.54.5-8): riches and the body's beauty, human; the virtues, shared; the intellect, divine. Solomon had riches and
+  wisdom: "וישב שלמה על כסא יהוה".
+- **Four carry it**: living beings, banners, winds, elements, rows of the breastplate, legs (the three fathers and דוד) (cn 5.7-5.8, st 5.4, 5.7).
+  The Rambam's own number: mn 2.9.3 "שורש גדול מאד", 2.10.5, 1.70.7, 1.72.7.
+- The world is a ladder, its top כסא and its bottom הדום רגלים (st 5.4); man is a small world.
+- **42**: a quarter of the week, 12+12+12+6; "מועד מועדים וחצי" the same, 12+24+6; יחידי, יחי דוד, כבודי, כי בי (st 5.6). 18 and 24 are the two
+  halves, ח"י and יד"י, in "כי אשא אל שמים ידי ואמרתי חי אנכי". חנוך = 84 = 42 × 2; מטטרון = שדי = 314.
+- **The signs** (st 5.7): pairs whose day is the other's night, computed: the same distance on either side of an equinox.
+- כסא in את"ב ש = לחת, the tablets (st 5.10).
+- "העניינים המקריים אינם תמידיים ולא מאודיים" (st 5.8) is Aristotle's in mn 2.20.1 (Gross's note says ב, ב).
+- **A reading, ours**: ט"מ (st 5.9) = טלה and מאזנים, the two equinoxes. It rests on his initials for the signs in 5.7, his words "שתי תקופות השמש
+  בשיווי אחד", and cn 6.6. ט"מ with ה is also the letters of מטה, his next word; not written in the chapter.
+- Not settled: "הו"א הו"א" beside חנוך and מטטרון; "סוד הללויה וסוד הללוהו" (86 and 82); "בכ"ף ו"ו" (st 5.6, 5.9).
+
+## א, סוד ד: פקידה וזכירה (cn 6, st 6)
+- The two names meet in one thing, His watching over man, and part in others: פקידה also counts and appoints; זכירה is of the forgotten and the
+  kept (cn 6.2; mn 1.10.6 on the same verse, "מה אנוש כי תזכרנו"). In the curses פקידה, in the return זכירה (cn 6.15-6.16).
+- The two remembrances, יציאת מצרים and מעשה בראשית, are the two reasons of שבת in mn 2.31.2 (cn 6.2 names the chapter).
+- **The dispute settled** (cn 6.3, 6.8): the world made in תשרי or in ניסן, both true: judged in תשרי, freed in ניסן; the one who did not merit waits to
+  the next תשרי. ר' אליעזר and ר' יהושע are "החכמים שבישראל" of mn 2.33.4.
+- **"היום הרת עולם"** (cn 6.5): "today" is only ever the day one stands in; so the world is made new each year. Times of renewal: א daily, ד turnings, נ
+  jubilee, י for the soul: אדנ"י (cn 6.7).
+- Three deaths, by nature, will and chance (cn 6.12), on the three causes of mn 2.48.3; his "עניין המשותף בין הטבע והרצון" is the Guide's own
+  phrase on chance.
+- "אימרא" (cn 6.5, 6.14): the Greek word for day, and the Targum's for the ram: day and shofar joined. (The joining is ours, from his two uses.)
+- **The letters of the תקופות** (cn 6.14) are hours; opened by himself in otzar 13.41, and computed: each turning 91 days and 7½ hours after the last.
+  Gross prints "וו' שעות" in cn 6.6; otzar 13.41 and st 32.6 have "וז'", and only 7½ gives his signs.
+- **st: remembering is waking** (6.15). The shofar wakes the sleeper from סתרי תורה; mn 3.43.7 "הערת בני אדם משכחתם". The one remembered above is the one
+  whose soul holds the intellect (6.8); His watching follows the intellect (6.13; mn 3.17.13, 3.18.2).
+- The wisdom was forgotten, and wisdom is now called Greek (6.4; mn 1.71.1). The open is מצוה, the hidden תורה (6.6); the act is the body, its
+  understanding the soul (6.14; mn 3.26.1).
+- The book one is blotted from: a figure in mn 2.47.5; here opened: "משמי החקוק על לבו" (6.15).
+- **Reckonings, all computed**: 207, 620, 812 (three orders of היום הרת עולם), 751, 640, 1131 (four orders), 411, 512, 462 = 2 × 231, 1180; 1572, 586,
+  976; תריעו 686 less 10 = 26 × 26 = 676, and eight phrases of 676; חרות על הלוחת and עלול תחת הרוח, the same letters; 1080 = תשרי ניסן, 540 twice.
+- Differences in the lists: cn has I 23 and II 45 where st has I 53 (our 54) and II 47. The passages fit st's II 47 ("ימחו מספר חיים"); what of II 45 he
+  meant is not found.
+- Slips of the print, left as printed: "וכן אמר יתרו למשה" (cn 6.13), the verse has the Name (an opened ית'?); "עשרה פעמים לרעה" (cn 6.18), his own
+  verses have six, and he halves ו' for the three.
+- Not settled: "ז' שנות העיבור ד"ד" (cn 6.14); "סוד מ"ן הפ"ט ... די"ן המשפ"ט" (st 6.12), hidden by him on purpose; "כ"ל המצו"ת רו"ח הקד"ש" (st 6.8): not
+  equal in number (591, 623).
+
+## א, סוד ה: התחלה וסבה (cn 7, st 7)
+- Short in both, and he says why: the Rambam opened it himself (st 7.3). So the Guide's chapters carry this secret.
+- **cn teaches how to read the lists** (7.2): when a chapter he names has neither word, look for what in it is a cause. Chapter 5 is his example: one
+  must prepare causes in learning before gazing at "המחנה הקדוש האלהי" (the Rambam's own words, mn 1.5.5). "שמור רגלך": רגל is סיבה (mn 1.28.1).
+  This is a rule for every list in both books.
+- **The seventeen chapters**, a phrase of each, are in a table in the secret.
+- God is maker, form and end of the world (mn 1.69.3); st 7.6 says the three of the active intellect toward man's intellect.
+- st 7.3: six degrees (as the throne's, cn 5.2); privation is a beginning only by accident (mn 1.17.2); separate things are not counted but as causes and
+  effects (premise 16, mn 2.0.22).
+- **Four powers** (st 7.5): חיבור, צמח, חיות, דיבור = mn 2.10.4's four. What is joined returns to them, "חוזרים חלילה כגלגל" (mn 1.72.4).
+- **What remains after death** (st 7.6): neither body nor any of the four, but the intellect in act; mn 1.70.4, which is why ס"ט (our 70) is in his list.
+- Reckonings, computed: 216 = חבור, גבורה, אריה, רי"ו, זוג קדמון, בחור, ברוח, סבוב מציאה, בכח הממציא, פועל בכח, פעלו בכח = 72 × 3; 138 = צמח, חלק,
+  נפח; 354 = חבור צמח = רוח בצמח (this last is ours: he sets the words side by side without marks, "ושניהם חיבור צמח רוח בצמח").
+- Not settled: "כ"ו פעמים הפעולה בידו" (st 7.4).
+- Sefaria's text of mn 2.30.1, 2.30.4 and 2.30.7 repeats a line; the passage printed steps around it.
+
+## א, סוד ו: מלאך ושכל (cn 8, st 8)
+- Angel is messenger: every power, every body, every being but Him, "ואפילו השד" (cn 8.2; mn 2.6.2, 2.6.4; the Satan among "בני האלהים", 3.22.8).
+  Intellect is the highest of the angels' names: every intellect is an angel, not the other way (st 8.5).
+- **The three parts of the world** (mn 2.10.6) in the three "מלאכתו" that close creation (cn 8.2-8.3): ויכל, the intellects, no rest said of them;
+  וישבת, the spheres; כי בו שבת ... לעשות, the lower world, always being made. מלאך from מלאכה; ויכולו from כליון, longing (as the sphere's in mn 2.4.1).
+- **Potency to act** (st 8.4; mn 1.68.3, the tree): he writes so that the reader's intellect go out to act as his did.
+- The active intellect's names: 314, 541, 999, 52 (all computed). "מדע קדמון" also is 314, and so he says "ולא": it is created, "אני נברא".
+- **"אל תמר בו"**: do not put the messenger in his Sender's place. אל תמירני בו = בראתיו למין = יאמתני רב לו, the same ten letters (he does not say so;
+  computed). כי לא ישא לפשעכם = כי מלאך שפע לאיש = כי שפע מלאך לאיש. כי שמי בקרבו = כי שמו מטטרון, 690.
+- The first cause has no name but intellect, and that only by a shared word (st 8.5).
+- cn names "חלק ב' פרק עשירי" for words that stand in ch. 6; st "פרק פ"ט" for words of our 70 (his ס"ט).

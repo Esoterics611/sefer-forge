@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שלוש ההרכבות (אבולעפיה)
+forms:
+- הרכבת מזג
+- הרכבת שכנות
+- הרכבה הראשונה
+category: פילוסופיה (אבולעפיה)
+senses:
+- meaning: חומר וצורה; מזג, ערוב היסודות; שכנות, עצמים מורכבים השוכנים יחד בגוף אחד. שתי הראשונות מושגות בשכל והשלישית
+    בהרגש. השם אינו מורכב באחת מהן.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '5.5'
+    quote: אשר הם הרכבת מזג כלומר ערוב היסודות זה עם זה
+  - work: chayei-hanefesh-pdf
+    ref: '5.5'
+    quote: ואלה שתי ההרכבות מושגות בשכל לא בחושים
+  - work: chayei-hanefesh-pdf
+    ref: '5.6'
+    quote: הרכבת השכנות היא מושגת בהרגש
+related:
+- kise-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

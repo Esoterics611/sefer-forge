@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חשמל (המורה ואבולעפיה)
+forms:
+- חשמל
+- חש מל
+category: מרכבה (אבולעפיה)
+senses:
+- meaning: 'במורה: חש מל, מהירות והפסק, או שתיקה ודיבור. אצל אבולעפיה: החי המדבר, חי שממלל, והוא האדם.'
+  rests_on:
+  - work: moreh-nevuchim
+    ref: Part 3.7.7
+    quote: המהירות המורה עליו ׳חש׳, וההפסק המורה עליו ׳מל׳
+  - work: moreh-nevuchim
+    ref: Part 3.7.7
+    quote: פעמים חשות פעמים ממללות
+  - work: chayei-hanefesh-pdf
+    ref: '3.3'
+    quote: החי המדבר הנקרא חשמל, חי שמל, חי שממלל ומדבר
+related:
+- chashmal
+- merkava
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

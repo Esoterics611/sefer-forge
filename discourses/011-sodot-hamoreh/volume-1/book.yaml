@@ -1,0 +1,21 @@
+# סודות מורה הנבוכים, volume 1: Abulafia's two introductions and the 14 secrets known from part I of the Guide
+# (Ronnie, 2026-12-24: every word of חיי הנפש and סתרי תורה, three volumes, one secret at a time, each its own PDF;
+# the Rambam's passages a secret rests on stand first). Built by
+#   python scripts/build-course-he.py --book discourses/011-sodot-hamoreh/volume-1 [--chapter N] [--check]
+# -> output/course/sodot-hamoreh-1.pdf, or sodot-hamoreh-1-NN.pdf (one secret).
+name: "sodot-hamoreh-1"
+title: "סודות מורה הנבוכים"
+subtitle: "חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה, על מורה הנבוכים לרמב\"ם, עם ביאור"
+works: ["חלק ראשון"]
+main: nefesh
+also: [sitrei]
+prints: {nefesh: "1-16", sitrei: "1-16"}
+label: "סוד"
+keep_pdf: true        # every built PDF is also kept in pdf/, in git
+points: drop          # Gross points a few verses; their marks do not come out of the PDF in order, and they are not the author's
+parts:
+  - numbered: false
+    files: [00-petach.md]
+  - files: [01-tzelem-udmut.md, 02-shituf-shem-ben.md, 03-hakise.md, 04-pekida-uzechira.md, 05-hatchala-vesiba.md,
+            06-malach-vesechel.md, 07-panim-veachor.md, 08-chayei-hanefesh.md, 09-kenafayim.md, 10-shem-hatoar.md,
+            11-shem-haetzem.md, 12-dibur.md, 13-memshelet-harochev.md, 14-bilbul-hadatot.md]

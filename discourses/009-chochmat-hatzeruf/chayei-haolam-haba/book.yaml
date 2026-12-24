@@ -8,6 +8,29 @@ title: "חיי העולם הבא"
 subtitle: "לרבי אברהם אבולעפיה, עם ביאור"
 motto: "אשר הוא השורש והעיקר ואשר כולם הם פירושים עליו להודיע סוד יחודו"
 motto_ref: "chayei 1.19"
+cover_figure: rings        # the four Names, one round another (scripts/kitzur-figures.py), as on the booklet
+back:                      # the outside of the last page: the text's own lines (CLAUDE.md, "back page")
+  lines:
+    - as: lead
+      at: chayei 1.246
+      text: "כבר גליתי לך כל דעתי וכל כוונתי וכל דרכי קבלותי בכל מה שידעתיו מעניין ידיעת השם בדרכי נבואות אותיות הקודש"
+      breaks: ["וכל כוונתי", "וכל דרכי", "בכל מה", "בדרכי נבואות"]
+    - as: bhead
+      at: chayei 1.246
+      text: "לך ועשה כן והחיה את נפשך המשכלת בשם המפורש"
+      breaks: ["והחיה"]
+    - as: gains
+      at: chayei 1.19
+      text: "וכל היודע וזהיר בו ומשמרו בטהרה"
+      items: ["הוא אהוב למעלה", "ונחמד למטה", "ואימתו מוטלת על הבריות", "ותלמודו מתקיים בידו", "ונוחל שני עולמות עוה\"ז ועוה\"ב"]
+    - at: chayei 1.246
+      text: "ואם באתה לטהר יסייעוך מן השמים, ובחרת בחיים ותחיה"
+      breaks: ["ובחרת"]
+    - at: chayei 1.248
+      text: "והצדיקים יאירו באור החיים"
+  qr: qr-sefer-forge-he.svg
+  brand: "ספר פורג׳"
+  tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"
 main: chayei
 nusach: nusach.txt
 parts:

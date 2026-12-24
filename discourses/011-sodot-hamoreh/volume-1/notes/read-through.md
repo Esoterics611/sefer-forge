@@ -1,0 +1,96 @@
+# The reading, page by page
+
+## Secret א (sodot-hamoreh-1-01.pdf, 17 pages), 2026-12-24, by the one who wrote it
+Every page read twice on spreads at reading size: the first print, then again after the changes. Asked at each: does it make sense, is it
+easy, does it give insight, is anything padding or made up, does it look good.
+
+| Pages | Found | Done |
+|---|---|---|
+| 2 | long references stretched a line | a reference to the Guide inside a line is now "(מורה א, ב)" |
+| 2-8 | seven passages of the Rambam one after another with no word why | a lead line of a few words before each |
+| 7 | **an error of meaning**: "הנביא אומר דמות על כל מה שראה"; the Rambam says he did not say it of the אופנים (ג, ז) | corrected |
+| 8 | after the last change: the closing "…" alone on a line | shortened by a word; the page looked at again |
+| 9 | "כמראה הבזק בליל חשוך": the dark night is the Rambam's parable in his introduction, and "רץ ושב" is ג, ב | both passages brought and named |
+| 10 | "שת, הראשון": he is the first of the sons, not the first of all | corrected |
+| 11 | which joinings are God's: first noted the other way round, corrected from the words "החבורים האלה" before printing | |
+| 13 | a line that only announced a table | cut |
+| 15-16 | the box carried the course's heading of mathematics and computing | the volume's own reckoning box |
+| 17 | a claim on how the next secret opens, not yet read | cut |
+
+Left as it is, not explained because no source in hand says it: why the names are לילית and יומית (n 3.3); "ועליהם בנה חדרי בינה" (s 3.4).
+Not done: a reading by someone who did not write it.
+
+Later the same day: p. 11, his word on the name לילית brought from סוד ב (s 4.6); the page looked at again.
+
+## Secret ב (sodot-hamoreh-1-02.pdf, 21 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; the pages changed after it (8-13) looked at again.
+
+| Pages | Found | Done |
+|---|---|---|
+| before printing | seven lines of explanation that repeated the text or went beyond it (the father says, the son answers; קין "not alive"; eating by both senses) | cut or corrected |
+| 7 | a line that did not say clearly what it meant, and was not his | cut |
+| 8-9 | a long run with no stop | two headings, from the text's own words |
+| 11-12 | the heading הנחש stood before the last words on קין; "וקוץ ודרדר" given to קין with no word | moved; a line with the Guide's use of the verse |
+| 13 | a table inside a sentence of the source | moved after its stop |
+
+Left open, and written in understanding.md: "כ' הוויות"; "האחד מלך".
+
+## Secret ג (sodot-hamoreh-1-03.pdf, 24 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size, and every page whose words or place changed read again after the corrections.
+
+| Pages | Found | Done |
+|---|---|---|
+| before printing | a table of the six principles that repeated the text; a line on the fathers and דוד that repeated it | cut |
+| 7 | "ג' מינין", and only the first is given there | a line saying where the other two come |
+| 12-13, 20-21 | two pages a third empty, the figure having jumped | the camps' figure moved after the מערב, the signs' figure made smaller |
+| 19 | "וזה מחזה שדי": more than the text says | only what stands there: שד"י comes again |
+| 22 | "ט"מ" unexplained | טלה and מאזנים, from his own initials; marked as our reading in understanding.md |
+| 23 | the serpent's head and tail, with no word that it is the תלי | his own words from מפתח השמות and אוצר עדן גנוז |
+| 23 | תלי, גלגל ולב: the line broke off before the heart | the saying quoted to its end |
+
+Left open, and written in understanding.md: "הו"א הו"א"; הללויה and הללוהו; "בכ"ף ו"ו".
+Not done: a reading by someone who did not write it.
+
+## Secret ד (sodot-hamoreh-1-04.pdf, 39 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size in the first print; after the corrections the whole book looked at page by page, and the ten pages changed last read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 4 | on מקרה only the list of causes; the Guide's own phrase that he quotes was missing | brought, to the end of its sentence |
+| 7 | a sentence cut in its middle | joined |
+| 10 | "לעד" left alone after a line of mine | back in its sentence |
+| 11 | "וו' שעות ומחצה" against the reckoning | the right measure from אוצר עדן גנוז and the sum; the print left as it is |
+| 14 | "כיצד, הנה" alone on a line | joined |
+| 24 | the count of אף explained only at the end of the paragraph | moved to the count |
+| 24 | the heading סתרי תורה at the foot of a page (the proof) | moved with the text |
+| 25 | the Guide's words on the lost wisdom brought at the head and not tied | a line |
+| 34 | the drawing of the sounds on the next page | made smaller, under its words |
+| 39-40 | the closing alone on a page; a box that said nothing | the box cut, the closing on 39 |
+
+Left open, and written in understanding.md: II 45 in the list; "ד"ד"; "מ"ן הפ"ט".
+Not done: a reading by someone who did not write it.
+
+## Secret ה (sodot-hamoreh-1-05.pdf, 16 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; the pages changed after it (2, 5, 8, 11) read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| before printing | a table of the chair's four causes, which the Rambam lists in one line | cut |
+| 2 | loose lines, the citations breaking them | reworded, shorter |
+| 3, 8 | three lines beginning with a dash (the proof) | the dash kept with the word before it |
+| 5 | a caption that repeated the drawing's labels | it now says what the drawing shows |
+| 8 | a passage whose "הוא" was Aristotle, unnamed; a line doubled in the digital text of ב, ל | begun later; stepped around |
+
+Left open, and written in understanding.md: "כ"ו פעמים הפעולה בידו".
+Not done: a reading by someone who did not write it.
+
+## Secret ו (sodot-hamoreh-1-06.pdf, 15 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; after the corrections every page that moved (3-15) looked at again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 4 | "הוא" with no name (Aristotle), and the line that calls the intellects angels missing | begun earlier |
+| 4 | a passage opening with a clause about another question | begun at its matter |
+| 11 | a line on "שרו של עולם" before the words it speaks of | moved after them |
+
+Not done: a reading by someone who did not write it.

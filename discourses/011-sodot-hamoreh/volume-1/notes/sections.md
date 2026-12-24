@@ -1,0 +1,80 @@
+# סודות מורה הנבוכים, volume 1: the sections, one by one
+
+The tracker (`prompts/section-by-section.md`). A section is done when it was read whole in both books and in the Guide, computed,
+written, read back, checked by script, and its terms given back to the lexicon. State: ☐ to write · ◐ written · ☑ checked.
+Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
+
+## 1. צלם ודמות
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 1.1 | m 1.1, 1.2, 1.7, 1.14, 1.72, 1.17, 3.8, 2.30, 3.7, 3.22, 3.54 | The Rambam's words the secret rests on | which word of his each part of the secret comes from |  | ☑ |
+| 1.2 | n 3.1-3.2 | Creation of the whole, the part, and man; male and female; soul and body | why only one of the two is "in the image"; whole and part |  | ☑ |
+| 1.3 | n 3.3 | The serpent; three grasps and three joinings; dream, mirror, water; חשמל | the parable opened by the Guide; which two joinings are God's |  | ☑ |
+| 1.4 | n 3.4 | Good and evil, true and false; the species, the many, the one | which power each comes from |  | ☑ |
+| 1.5 | s 3.1-3.3 | How a chapter of the Guide points to a secret | how to use his lists |  | ☑ |
+| 1.6 | s 3.4-3.5 | צלם is the soul that remains; its name and its master's name; the reckonings | the numbers written out |  | ☑ |
+
+## 2. שיתוף שם בן
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 2.1 | m 1.7, 1.62, 1.63, 1.8, 1.10, 1.18, 2.30, 3.22, 2.10, 2.48, 1.30, 1.54, 2.4 | The Rambam's words the secret rests on, also the chapters he quotes and does not list | the three closed lines of ב, ל on the brothers |  | ☑ |
+| 2.2 | n 4.1-4.4 | One saying begets others; when a story is plain, hidden, or both | the parable of the sons is on the saying; the three cases in a table |  | ☑ |
+| 2.3 | n 4.5 | קין, הבל ושת; the serpent and its rider | the three powers of the soul (ב, י); "מלך" (ג, כב) | חיי העולם הבא 30 | ☑ |
+| 2.4 | n 4.6 | Two intentions, the species and the one; שם and בן; 543; the true son | nature in the Guide's words; whose words the two sayings are | חיי העולם הבא 164 | ☑ |
+| 2.5 | s 4.1-4.7 | Three ways of reading "בן"; what the names of the sons say | the names in a table; the rider is "אדם" by a shared name only |  | ☑ |
+
+## 3. הכסא
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 3.1 | m 1.9, 1.28, 2.26, 1.70, 2.9, 1.72, 2.10, 3.2, 3.6, 2.20, 1.46 | The Rambam's words the secret rests on | what carries the throne: the number four |  | ☑ |
+| 3.2 | n 5.1-5.5 | Nothing carries Him: the three compositions | the three in a table |  | ☑ |
+| 3.3 | n 5.6-5.7 | Man's rank and Solomon's; the man over the throne and the four faces | rank grows with composing below, with stripping above; the four perfections |  | ☑ |
+| 3.4 | n 5.8-5.9 | The four banners; speaking of Him in bodily words | the camp drawn |  | ☑ |
+| 3.5 | s 5.1-5.5 | The throne that encompasses and is encompassed; the world a ladder; four in man | iyov's verse by the four kinds |  | ☑ |
+| 3.6 | s 5.6 | 42 hours, a quarter of the week, and its verses | each reckoning written out | Metatron | ☑ |
+| 3.7 | s 5.7-5.8 | The twelve signs by element and by pairs; what always is and what perishes | the wheel drawn; the reference to the Guide put right (ב, כ) |  | ☑ |
+| 3.8 | s 5.9-5.10 | The two equal letters, the staff, the tablets | ט"מ; כסא and לחת | n 6.6; חיי העולם הבא 184 | ☑ |
+
+## 4. פקידה וזכירה
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 4.1 | m 1.10, 1.23, 1.36, 1.54, 1.71, 2.31, 2.47, 2.48, 3.17, 3.18, 3.26, 3.41, 3.43 | The Rambam's words the secret rests on | the shofar as waking from forgetting; the two reasons of שבת |  | ☑ |
+| 4.2 | n 6.1-6.4 | The two names; the six days and the seventh; the two ה | the two remembrances are the Guide's two reasons |  | ☑ |
+| 4.3 | n 6.5-6.7 | 'Today' is always today; the two lights; the world made new in its times | what follows from 'today'; א ד נ י in a table | otzar 13.41 (the quarter of the year) | ☑ |
+| 4.4 | n 6.8-6.13 | Judged in תשרי, freed in ניסן; dust; three deaths; פקידה to death, evil, good | the dispute settled; the three causes of the Guide |  | ☑ |
+| 4.5 | n 6.14-6.18 | The shofar; the letters of the תקופות; day and year; the scales | the letters opened and the hours in a table; the year drawn | otzar 13.41 | ☑ |
+| 4.6 | s 6.1-6.7 | The wisdom forgotten; the Torah's and the Greeks'; open and hidden |  | the Guide's words on what was lost | ☑ |
+| 4.7 | s 6.8-6.12 | Letter-joining; 620; 'היום הרת עולם' and its orders | each reckoning written out |  | ☑ |
+| 4.8 | s 6.13-6.14 | Sons and servants; the shapes of the sounds; the command's body and soul | the sounds drawn |  | ☑ |
+| 4.9 | s 6.15 | The secret of the תקיעות; waking; Amalek; the book | 26 x 26 and its eight phrases |  | ☑ |
+
+## 5. התחלה וסבה
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 5.1 | m 1.5, 1.13, 1.16, 1.17, 1.28, 1.43, 1.69 | Preparation before gazing; רגל as cause; צור; matter, form, privation; the first cause: maker, form, end | the four causes in the chair and in the world | the chair of 1.69 | ☑ |
+| 5.2 | m 1.70, 1.72, 2.0, 2.4, 2.10, 2.12, 2.20, 2.21, 2.30 | The sphere as beginning; the active intellect; no chance; first and beginning | the chain of causes drawn; the 17 chapters in a table, a phrase of each | סוד ג and ד for 2.26 and 2.48 | ☑ |
+| 5.3 | n 7.1-7.2 | How to read a chapter that names neither word; 'רגלך', your cause | which words of chapter 5 answer him |  | ☑ |
+| 5.4 | s 7.1-7.4 | The hindrances as causes; six degrees; the body and its joining | the premise he builds on; 216 | 2.0.22; סוד ג | ☑ |
+| 5.5 | s 7.5-7.7 | Four powers; what remains after death; the acquisition that is not lost | the four beside the Guide's four; the Guide on what remains | 1.70.4, 2.4.3 | ☑ |
+
+## 6. מלאך ושכל
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 6.1 | m 1.2, 1.49, 1.64, 1.68, 2.6, 2.7, 2.10, 3.22, 3.45 | The name angel: messenger, power, separate intellect; the intellect in potency and act; 'My name is in him' | every power is an angel; what sets the intellect apart |  | ☑ |
+| 6.2 | n 8.1-8.2 | Every being but Him is an angel; מלאך from מלאכה; the three parts of the world in the end of creation | the three verses beside the Guide's three parts | 2.10.6 | ☑ |
+| 6.3 | n 8.3 | Rest and act; 'לעשות'; the three blessings and the three kings | the three parts in a table | ספר יצירה 6.2 | ☑ |
+| 6.4 | s 8.1-8.4 | The intellect from potency to act; the active intellect's names | 314, 999, 541 | lexicon מטטרון | ☑ |
+| 6.5 | s 8.5-8.6 | יהואל; 'אל תמר בו' and its turnings; the first cause has no name but intellect | the turnings drawn; 52, 912, 690 |  | ☑ |
+
+## 0, 7-14: to read and plan
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
+| 7.1 | n 9, s 9 | פנים ואחור (to read) |  |  | ☐ |

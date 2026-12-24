@@ -4,6 +4,7 @@ beyond it are exactly the additions of `completions:`, and what it lacks are exa
 Reads the built HTML, apart from the build's own bookkeeping.
 
     python scripts/check-coverage.py discourses/009-chochmat-hatzeruf/chayei-haolam-haba
+    python scripts/check-coverage.py discourses/011-sodot-hamoreh/volume-1 --chapter 01     # one secret, letter by letter
 """
 import difflib
 import html
@@ -19,6 +20,26 @@ import sourcelib as S  # noqa: E402
 
 BOOK = Path(sys.argv[1])
 book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
+if book.get("also"):                                   # a volume of two works, chapter by chapter (discourse 011)
+    WORKS = {"nefesh": "chayei-hanefesh-pdf", "sitrei": "sitrei-torah-pdf"}
+    n = sys.argv[sys.argv.index("--chapter") + 1] if "--chapter" in sys.argv else None
+    page = (Path("output/course/html") / f"{book['name']}{'-' + n if n else ''}.html").read_text(encoding="utf-8")
+    letters = lambda s: re.sub(r"[^א-ת]", "", re.sub(r"[\u0591-\u05c7]", "", s))      # noqa: E731
+    paras = lambda cls: [html.unescape(re.sub(r'<span class="pn">.*?</span>|<[^>]+>', " ", x))                      # noqa: E731
+                         for d in re.findall(rf'<div class="{cls}[^"]*">(.*?)</div>', page, re.S)
+                         for x in re.findall(r"<p[^>]*>(.*?)</p>", d, re.S)]
+    pieces = paras("nusach")
+    got, want, at = letters(" ".join(pieces)), "", 0
+    files = [f for part in book["parts"] if part.get("numbered", True) for f in part["files"]]
+    for k in [int(n)] if n else [i for i, f in enumerate(files, 1) if (BOOK / f).exists()]:
+        for key in (book["main"], *book["also"]):      # secret k is section k + 2 in both works
+            t = letters(re.sub(r"⟦\w+:", " ", " ".join(x for _, x in S.under(WORKS[key], str(k + 2)))))
+            i = next((i for i, (x, y) in enumerate(zip(t, got[at:])) if x != y), None)
+            print(f"{key} {k + 2}: {len(t)} letters,", "each once, in order" if got[at:at + len(t)] == t else f"DIFFER at letter {i}: {t[i or 0:][:40]}")
+            want, at = want + t, at + len(t)
+    over = [f"{len(x.split())}: {' '.join(x.split()[:3])}" for x in pieces + paras("src") if len(x.split()) > 60]
+    print(f"pieces over 60 words: {len(over)}", *over)
+    sys.exit(0 if got == want and not over else 1)
 work = {"chayei": "chayei-haolam-haba"}.get(book["main"], book["main"])
 # (a word the typed copy splits before its last letter, "בגלגוליה ם", is one word)
 W = lambda s: re.findall(r"[א-ת]+", re.sub(r"(?<=[א-ת]{3}) ([םןץףך])(?![א-ת\"'])", r"\1", re.sub(r"[\"״'׳\u0591-\u05c7]", "", s)))

@@ -5,6 +5,9 @@ forms:
 - מטטרו"ן
 - שר הפנים
 - שרו של עולם
+- יהואל
+- שר צבאות
+- מלאך הירח
 category: נבואה והשגה (אבולעפיה)
 senses:
 - meaning: שמו של השכל הפועל. מטטרון שוה לשדי, 314; אל"ף למ"ד שי"ן יו"ד דל"ת שוה למטטרון שר הפנים, 999. השר השולט
@@ -19,8 +22,22 @@ senses:
   - work: chayei-haolam-haba
     ref: '1.140'
     quote: שר שולט ומושל על דעת האדם
+- meaning: שמות השכל הפועל בסתרי תורה. 314, שדי, מלאך הירח, אני נברא, חכם מדבר, הרוח הכללי, מנטטור; 541, שכל הפועל,
+    רואה ואינו נראה; יהואל, הראשון בשבעים שמותיו, 52. הוא נברא ואינו קדמון.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '8.4'
+    quote: והוא שרו של עולם והוא מטטרו"ן ש"ר הפני"ם
+  - work: sitrei-torah-pdf
+    ref: '8.4'
+    quote: אבל מעיד על עצמו ואומר אנ"י נבר"א
+  - work: sitrei-torah-pdf
+    ref: '8.5'
+    quote: שם הראשון של מטטרו"ן משבעים שמותיו הוא יהוא"ל
 related:
 - sechel-hapoel
+- malach-abulafia
 status: draft
 learned_from:
 - discourses/009-chochmat-hatzeruf
+- discourses/011-sodot-hamoreh
