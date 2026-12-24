@@ -13,6 +13,7 @@
 | 2026-12-24 | How to go on after secret ב | "continue autonomously keeping me updated in detail": secret after secret, each checked and sent, a detailed word at each step | Ronnie |
 | 2026-12-24 | The PDFs | "i hope you saving thse pdf to the repo": kept in `volume-1/pdf/`, in git, at every build | Ronnie |
 | 2026-12-24 | Publishing | "when yuo are done publish them to the site": to the site when the work is done; his own words, so his approval to publish then | Ronnie |
+| 2026-12-24 | When to publish, asked "wait for the whole work, or take the six finished secrets now?" | "Publish the six now": secrets א-ו to the site, one work with six parts (`catalog/catalog.yaml`, `sodot-hamoreh`) | Ronnie (his own words the same day, "publish them to the site"; the time by a button) |
 
 ## Waiting for him
-- Nothing now. (Told him that "done" is read as the whole work, or a whole volume if he says so; he can have the finished secrets go up sooner.)
+- Nothing now. (Before that, told him that "done" is read as the whole work, or a whole volume if he says so; he can have the finished secrets go up sooner.)

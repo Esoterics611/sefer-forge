@@ -59,6 +59,12 @@ The samples (2026-11-17):
   python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba.pdf
   python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba-en.pdf
   Its pages point to the edition's pages: if the edition moves, the @ed lines move with it.
+- sodot-1 ... sodot-6: סודות מורה הנבוכים (011), volume 1, the first six secrets, each its own A4 PDF:
+  chosen pages and the PDFs (Ronnie, 2026-12-24: "publish them to the site", "Publish the six now").
+  The printed PDFs are kept in git, in the volume's pdf/; built by
+  python scripts/build-course-he.py --book discourses/011-sodot-hamoreh/volume-1 --chapter N
+  python scripts/proof-pdf.py output/course/sodot-hamoreh-1-0N.pdf --profile course-he
+  A secret built again: check its pages against the captions.
 - vayigash: the VaYigash full source (010), Torah Or and the Rebbe's maamarim on "ועבדי דוד", 23 A4 pages:
   ten chosen pages and the PDF, in the library; /vayigash forwards to its page (Ronnie, 2026-12-14):
   python scripts/build-handout.py discourses/010-vayigash/handouts/vayigash-full-source.md
@@ -144,6 +150,12 @@ SAMPLES = {
                       None, 1240, "arbaah-shemot.pdf"),
     "kitzur-en": (ROOT / "output/kitzur/009-chayei-haolam-haba-en.pdf", "chayei-haolam-haba", "kitzur-en",
                   None, 1240, "chayei-haolam-haba-en.pdf"),
+    # Published at Ronnie's word, 2026-12-24 ("Publish the six now"): סודות מורה הנבוכים (011), the first
+    # six secrets, each its own PDF; the opening page, and the pages of its figures and findings.
+    **{f"sodot-{n}": (ROOT / f"discourses/011-sodot-hamoreh/volume-1/pdf/sodot-hamoreh-1-{n:02d}.pdf", "sodot-hamoreh",
+                      f"sod-{n}", pages, 1240, f"sodot-hamoreh-1-{n:02d}.pdf")
+       for n, pages in ((1, [1, 2, 4, 11, 13, 16]), (2, [2, 11, 15, 19, 21]), (3, [2, 9, 13, 18, 20, 24]),
+                        (4, [2, 5, 12, 20, 21, 34, 37]), (5, [2, 5, 9, 15]), (6, [2, 4, 9, 11, 13]))},
     # Published at Ronnie's word, 2026-12-14 ("publish just the full doc to the site ... for now publish the
     # big one"): the VaYigash full source (010), ten chosen pages and the whole PDF.
     "vayigash": (ROOT / "output/handouts/vayigash-full-source.pdf", "vayigash", "full",

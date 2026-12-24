@@ -123,6 +123,171 @@ works:
           ידיך״.']
       en: [Back cover (p. 52), 'The text’s own words: why it was written, the reward of those who know the Name
           in its own count, and “the ten sefirot in your two hands”.']
+- slug: sodot-hamoreh
+  title:
+    he: סודות מורה הנבוכים
+    en: The Secrets of the Guide of the Perplexed
+  subtitle:
+    he: 'חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה, על מורה הנבוכים לרמב"ם, עם ביאור'
+    en: 'סודות מורה הנבוכים · חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה, עם ביאור'
+  kicker:
+    he: שש חוברות · 132 עמודים · A4
+    en: Six booklets · A4 · 132 pages · Hebrew
+  about:
+    he: 'שניים מספריו של ר'' אברהם אבולעפיה, חיי הנפש וסתרי תורה, פותחים את סודות מורה הנבוכים לרמב"ם: שלושים ושישה סודות, אותם הסודות בשני הספרים. כל סוד כאן בחוברת לעצמה: תחילה דברי הרמב"ם מן הפרקים שאבולעפיה מפנה אליהם, ואחריהם חיי הנפש וסתרי תורה במלואם, בקטעים קצרים, וביניהם ביאור: מה מחבר כל קטע אל המורה, ומה אומרים המספרים והצירופים. ששת הסודות הראשונים: צלם ודמות, שיתוף שם בן, הכסא, פקידה וזכירה, התחלה וסבה, מלאך ושכל. נוסח אבולעפיה הוא של מהדורת אמנון גרוס, והמורה בתרגום אבן תיבון.'
+    en: 'Two of R. Avraham Abulafia''s books, Chayei Ha-Nefesh and Sitrei Torah, open the secrets of the Rambam''s Guide of the Perplexed: thirty-six secrets, the same in both. Each secret here is a booklet of its own: first the Rambam''s words, from the chapters Abulafia sends the reader to, then Chayei Ha-Nefesh and Sitrei Torah in full, in short passages with an explanation between them: what ties each to the Guide, and what the numbers and the combinations say. The first six: image and likeness, the shared name “son”, the throne, counting and remembering, beginning and cause, angel and intellect. Abulafia''s text is that of Amnon Gross''s edition; the Guide is in Ibn Tibbon''s translation. In Hebrew.'
+  card: [sod-1/1, sod-3/3]
+  docs:
+  - key: sod-1
+    tab:
+      he: 'א׳ · צלם ודמות'
+      en: '1 · Image and likeness'
+    note:
+      he: 6 מתוך 17 עמודים · A4
+      en: A4 · 6 of 17 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד א׳: צלם ודמות'
+      en: 'The Secrets of the Guide, secret 1: Image and likeness'
+    dir: samples/sodot-hamoreh/
+    prefix: sod-1
+    pdf: samples/sodot-hamoreh/sodot-hamoreh-1-01.pdf
+    pages:
+    - he: ['השער (עמ׳ 1)', 'חיי הנפש וסתרי תורה, על מורה הנבוכים. כל סוד בחוברת לעצמה.']
+      en: ['Title (p. 1)', 'Chayei Ha-Nefesh and Sitrei Torah, on the Guide of the Perplexed. Each secret in a booklet of its own.']
+    - he: ['הסוד נפתח (עמ׳ 2)', 'מבוא קצר, ואחריו דברי הרמב״ם על צלם ודמות, מן הפרק הראשון של המורה.']
+      en: ['The secret opens (p. 2)', 'A short introduction, then the Rambam’s words on image and likeness, from the Guide’s first chapter.']
+    - he: ['הקושיא והתשובה (עמ׳ 4)', 'הקושיא בפרק ב׳: איך קנה האדם שכל מן החטא? ותשובת הרמב״ם: אמת ושקר, טוב ורע.']
+      en: ['The question and the answer (p. 4)', 'The question of chapter 2: how did man gain intellect by his sin? And the Rambam’s answer: true and false, good and evil.']
+    - he: ['שלוש השגות, שלושה חיבורים (עמ׳ 11)', 'שכל, דמיון והרגש, ומה מתחבר בכל אחד: שכל ונפש, צורה וחומר, איש ואשתו.']
+      en: ['Three apprehensions, three joinings (p. 11)', 'Intellect, imagination and sense, and what is joined in each: intellect and soul, form and matter, man and wife.']
+    - he: ['עץ הדעת ועץ החיים (עמ׳ 13)', 'טוב ורע כנגד אמת ושקר, דמות כנגד צלם.']
+      en: ['The tree of knowledge and the tree of life (p. 13)', 'Good and evil beside true and false, likeness beside image.']
+    - he: ['צלם ודמות, למוד מצות (עמ׳ 16)', 'אותיות צלם ודמות נעשות למוד מצות, אות אחר אות; שניהם 616.']
+      en: ['צלם ודמות and למוד מצות (p. 16)', 'The letters of “image and likeness” become “the study of the commandments”, letter by letter; both are 616.']
+  - key: sod-2
+    tab:
+      he: 'ב׳ · שיתוף שם בן'
+      en: '2 · The shared name “son”'
+    note:
+      he: 5 מתוך 21 עמודים · A4
+      en: A4 · 5 of 21 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד ב׳: שיתוף שם בן'
+      en: 'The Secrets of the Guide, secret 2: The shared name “son”'
+    dir: samples/sodot-hamoreh/
+    prefix: sod-2
+    pdf: samples/sodot-hamoreh/sodot-hamoreh-1-02.pdf
+    pages:
+    - he: ['הסוד נפתח (עמ׳ 2)', 'למה נקרא השם ״שם בן ארבע אותיות״, ולמה נמסר לבן ולתלמיד.']
+      en: ['The secret opens (p. 2)', 'Why the Name is called “the son of four letters”, and why it is given to a son and to a student.']
+    - he: ['קין, הבל ושת (עמ׳ 11)', 'שלושת הבנים כנגד הנפש הצומחת, החיה והמדברת שבמורה.']
+      en: ['Kayin, Hevel and Shet (p. 11)', 'The three sons beside the growing, the living and the speaking soul of the Guide.']
+    - he: ['בנים אתם, מתנבאים (עמ׳ 15)', 'אותן אותיות, ואותו מספר, 543, כמו אהיה אשר אהיה.']
+      en: ['בנים אתם and מתנבאים (p. 15)', '“You are sons” and “prophesying”: the same letters, and the same number, 543, as “I will be what I will be”.']
+    - he: ['השמות הראשונים (עמ׳ 19)', 'אדם, חוה, קין, הבל, שת ולילית: פשוטו של כל שם וסודו.']
+      en: ['The first names (p. 19)', 'Adam, Chavah, Kayin, Hevel, Shet and Lilit: the plain sense of each name, and its secret.']
+    - he: ['שלוש דרכים של ״בן״ בתורה (עמ׳ 21)', 'פשוטו קיים, פשוטו נמנע, וסובל שניהם.']
+      en: ['Three ways of “son” in the Torah (p. 21)', 'Where the plain sense stands, where it cannot, and where both are possible.']
+  - key: sod-3
+    tab:
+      he: 'ג׳ · הכסא'
+      en: '3 · The throne'
+    note:
+      he: 6 מתוך 24 עמודים · A4
+      en: A4 · 6 of 24 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד ג׳: הכסא'
+      en: 'The Secrets of the Guide, secret 3: The throne'
+    dir: samples/sodot-hamoreh/
+    prefix: sod-3
+    pdf: samples/sodot-hamoreh/sodot-hamoreh-1-03.pdf
+    pages:
+    - he: ['הסוד נפתח (עמ׳ 2)', 'כסא נושא את היושב עליו, והקדוש ברוך הוא אינו נישא על דבר.']
+      en: ['The secret opens (p. 2)', 'A throne carries the one who sits on it, and nothing carries the Holy One.']
+    - he: ['שלוש ההרכבות (עמ׳ 9)', 'חומר וצורה, מזג היסודות, ושכנות: מה מתחבר בכל אחת, ואיך היא מושגת.']
+      en: ['The three compositions (p. 9)', 'Matter and form, the mixing of the elements, and dwelling together: what is joined in each, and how it is grasped.']
+    - he: ['ארבעת הדגלים וארבע הפנים (עמ׳ 13)', 'אריה ליהודה במזרח, נשר לראובן בדרום, שור לאפרים במערב, אדם לדן בצפון, ומחנה הלויים בתוך.']
+      en: ['The four banners and the four faces (p. 13)', 'The lion for Yehudah in the east, the eagle for Reuven in the south, the ox for Ephraim in the west, man for Dan in the north, and the camp of the Levites within.']
+    - he: ['ארבעים ושתים שעות (עמ׳ 18)', 'רביעית השבוע היא מ״ב שעות, וכן ״מועד מועדים וחצי״.']
+      en: ['Forty-two hours (p. 18)', 'A quarter of the week is 42 hours, and so is “a time, times and a half”.']
+    - he: ['שנים עשר המזלות (עמ׳ 20)', 'המזלות לפי ארבעת היסודות, וכל שניים שיומו של זה כלילו של זה.']
+      en: ['The twelve signs (p. 20)', 'The signs by the four elements, and the pairs in which the day of one is the night of the other.']
+    - he: ['הכסא והלוחות (עמ׳ 24)', 'כסא באת״ב ש הוא לחת.']
+      en: ['The throne and the tablets (p. 24)', 'כסא, “throne”, turns by the exchange of את״ב ש into לחת, “tablets”.']
+  - key: sod-4
+    tab:
+      he: 'ד׳ · פקידה וזכירה'
+      en: '4 · Counting and remembering'
+    note:
+      he: 7 מתוך 39 עמודים · A4
+      en: A4 · 7 of 39 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד ד׳: פקידה וזכירה'
+      en: 'The Secrets of the Guide, secret 4: Counting and remembering'
+    dir: samples/sodot-hamoreh/
+    prefix: sod-4
+    pdf: samples/sodot-hamoreh/sodot-hamoreh-1-04.pdf
+    pages:
+    - he: ['הסוד נפתח (עמ׳ 2)', 'הדין בתשרי והיציאה לחירות בניסן; והזכירה היא התעוררות.']
+      en: ['The secret opens (p. 2)', 'The judgment in Tishrei and the going free in Nisan; and remembering is waking.']
+    - he: ['ראש השנה במורה (עמ׳ 5)', '״יום תשובה והערת בני אדם משכחתם״: דברי הרמב״ם על השופר, ואחריהם נפתח חיי הנפש.']
+      en: ['Rosh Hashanah in the Guide (p. 5)', '“A day of return, and of waking men from their forgetting”: the Rambam on the shofar; then Chayei Ha-Nefesh begins.']
+    - he: ['חידוש העולם בזמניו (עמ׳ 12)', 'בכל יום, בארבע התקופות, ביובל ובעשרת ימי תשובה: א, ד, נ, י.']
+      en: ['The world made new in its times (p. 12)', 'Each day, the four turnings of the year, the jubilee, and the ten days of return: א, ד, נ, י.']
+    - he: ['שעות התקופות (עמ׳ 20)', 'הסימן אזג״י ואט״ד נפתח: השעה שבה נופלת כל תקופה.']
+      en: ['The hours of the turnings (p. 20)', 'The sign אזג״י ואט״ד opened: the hour at which each turning of the year falls.']
+    - he: ['השנה כיום אחד (עמ׳ 21)', 'ניסן ראש היום, תמוז חצי היום, תשרי ראש הלילה, טבת חצי הלילה.']
+      en: ['The year as one day (p. 21)', 'Nisan the start of the day, Tammuz midday, Tishrei the start of the night, Tevet midnight.']
+    - he: ['צורות הקולות (עמ׳ 34)', 'תקיעה, שברים ותרועה, כפי שסתרי תורה מצייר אותן.']
+      en: ['The shapes of the sounds (p. 34)', 'Tekiah, shevarim and teruah, as Sitrei Torah draws them.']
+    - he: ['תתקעו ותריעו (עמ׳ 37)', 'תתקעו הוא השם המפורש, 976; ותריעו, בהסרת י׳, הוא כ״ו פעמים כ״ו, 676.']
+      en: ['תתקעו and תריעו (p. 37)', 'תתקעו is השם המפורש, 976; and תריעו, less ten, is 26 times 26, 676.']
+  - key: sod-5
+    tab:
+      he: 'ה׳ · התחלה וסבה'
+      en: '5 · Beginning and cause'
+    note:
+      he: 4 מתוך 16 עמודים · A4
+      en: A4 · 4 of 16 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד ה׳: התחלה וסבה'
+      en: 'The Secrets of the Guide, secret 5: Beginning and cause'
+    dir: samples/sodot-hamoreh/
+    prefix: sod-5
+    pdf: samples/sodot-hamoreh/sodot-hamoreh-1-05.pdf
+    pages:
+    - he: ['הסוד נפתח (עמ׳ 2)', 'לכל דבר סיבה, ולסיבתו סיבה, עד הסיבה הראשונה.']
+      en: ['The secret opens (p. 2)', 'Everything has a cause, and its cause a cause, up to the first cause.']
+    - he: ['ארבע הסיבות (עמ׳ 5)', 'הכסא, חומרו, פועלו, צורתו ותכליתו; וסיבה אחר סיבה, אות מניעה אות, בלשון המורה.']
+      en: ['The four causes (p. 5)', 'The chair, its matter, maker, form and end; and cause behind cause, letter moving letter, in the Guide’s words.']
+    - he: ['שבעה עשר פרקים (עמ׳ 9)', 'הפרקים שאבולעפיה מפנה אליהם, ומה אומר כל אחד מהם על הסיבה.']
+      en: ['Seventeen chapters (p. 9)', 'The chapters Abulafia sends the reader to, and what each of them says of the cause.']
+    - he: ['ארבעת הכוחות, ומה נשאר (עמ׳ 15)', 'חיבור, צמח, חיות ודיבור כנגד ארבעת הכוחות שבמורה; ומה נשאר מן האדם אחר המוות.']
+      en: ['The four powers, and what remains (p. 15)', 'Joining, growth, life and speech beside the four powers of the Guide; and what remains of man after death.']
+  - key: sod-6
+    tab:
+      he: 'ו׳ · מלאך ושכל'
+      en: '6 · Angel and intellect'
+    note:
+      he: 5 מתוך 15 עמודים · A4
+      en: A4 · 5 of 15 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד ו׳: מלאך ושכל'
+      en: 'The Secrets of the Guide, secret 6: Angel and intellect'
+    dir: samples/sodot-hamoreh/
+    prefix: sod-6
+    pdf: samples/sodot-hamoreh/sodot-hamoreh-1-06.pdf
+    pages:
+    - he: ['הסוד נפתח (עמ׳ 2)', 'מלאך הוא שליח: כל שכל מלאך, ולא כל מלאך שכל.']
+      en: ['The secret opens (p. 2)', 'An angel is a messenger: every intellect is an angel, and not every angel is an intellect.']
+    - he: ['דברי המורה על המלאכים (עמ׳ 4)', 'השכלים, הגלגלים והיסודות ״כולם עושים מצוה״; ושלושת חלקי העולם.']
+      en: ['The Guide on the angels (p. 4)', 'The intellects, the spheres and the elements “all carry out a command”; and the three parts of the world.']
+    - he: ['שלוש פעמים מלאכתו (עמ׳ 9)', 'הפסוקים החותמים את מעשה בראשית כנגד שלושת חלקי העולם.']
+      en: ['“His work”, three times (p. 9)', 'The verses that close the account of creation, beside the three parts of the world.']
+    - he: ['שמות השכל הפועל (עמ׳ 11)', 'מטטרון, שדי, אני נברא, חכם מדבר: 314; שכל הפועל, רואה ואינו נראה: 541.']
+      en: ['The names of the active intellect (p. 11)', 'מטטרון, שדי, אני נברא, חכם מדבר: 314; שכל הפועל, רואה ואינו נראה, “sees and is not seen”: 541.']
+    - he: ['אל תמר בו (עמ׳ 13)', '״כי לא ישא לפשעכם״ נעשה ״כי מלאך שפע לאיש״, אות אחר אות.']
+      en: ['“Do not exchange him” (p. 13)', 'The letters of כי לא ישא לפשעכם become כי מלאך שפע לאיש, one by one.']
 - slug: chayei-haolam-haba-full
   title:
     he: חיי העולם הבא, עם ביאור
