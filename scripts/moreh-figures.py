@@ -20,6 +20,7 @@ shalosh      the first six of the 72, from the three verses (סתרי תורה 1
 zachar       זכר ונקבה turned to ברכה ונזק (סתרי תורה 16.6)
 bereshit     בראשית turned to שבראתי (סתרי תורה 2.7)
 moznayim     the scales of עת קץ (סתרי תורה 2.9) with the tongue between (ספר יצירה ג:א)
+rayon        the eye, the sun and the book, in potential and in act (סתרי תורה 18.5)
 tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
 kanfayim     שש כנפים turned to כשש פנים (סתרי תורה 11.3)
@@ -350,9 +351,41 @@ def grasps():
     return svg(w, 232, body)
 
 
+def rayon():
+    """The eye, the sun and the book: three things in potential; the bar taken away, one act in the three."""
+    w, body = 470, []
+    def eye(x, y):
+        return (f'<path d="M{x - 30} {y} Q{x} {y - 26} {x + 30} {y} Q{x} {y + 26} {x - 30} {y} Z" fill="white" stroke="{INK}" stroke-width="1.2"/>'
+                f'<circle cx="{x}" cy="{y}" r="8" fill="{INK}"/>')
+    def sun(x, y, shining):
+        rays = "".join(f'<line x1="{x + 17 * c}" y1="{y + 17 * d}" x2="{x + 25 * c}" y2="{y + 25 * d}" stroke="{INK}" stroke-width="1.1"/>'
+                       for c, d in ((1, 0), (0, -1), (-1, 0), (.7, .7), (.7, -.7), (-.7, .7), (-.7, -.7), (0, 1)))
+        return f'<circle cx="{x}" cy="{y}" r="13" fill="{"white" if shining else PALE}" stroke="{INK}" stroke-width="1.2"/>' + rays
+    def book(x, y):
+        return (f'<path d="M{x} {y - 16} Q{x - 16} {y - 24} {x - 32} {y - 16} V{y + 16} Q{x - 16} {y + 8} {x} {y + 16} Q{x + 16} {y + 8} {x + 32} {y + 16} V{y - 16} '
+                f'Q{x + 16} {y - 24} {x} {y - 16} V{y + 16}" fill="white" stroke="{INK}" stroke-width="1.2"/>')
+    for row, (cx, head, tags) in enumerate(((352, "בכח", ("רואה בכח", "נראה בכח")), (118, "בפועל", ("רואה", "נראה")))):
+        acts = row == 1
+        body.append(text(cx, 18, head, 17, True))
+        sx, sy, ex, bx, y = cx, 62, cx + 66, cx - 66, 168
+        dash = "" if acts else ' stroke-dasharray="3 4"'
+        tone = INK if acts else "#aaa"
+        body.append(f'<line x1="{sx + 14}" y1="{sy + 24}" x2="{ex - 8}" y2="{y - 20}" stroke="{tone}" stroke-width="1.2"{dash}/>')
+        body.append(f'<line x1="{sx - 14}" y1="{sy + 24}" x2="{bx + 8}" y2="{y - 26}" stroke="{tone}" stroke-width="1.2"{dash}/>')
+        body.append(f'<line x1="{ex - 33}" y1="{y}" x2="{bx + 36}" y2="{y}" stroke="{tone}" stroke-width="1.2"{dash}/>')
+        body += [sun(sx, sy, acts), eye(ex, y), book(bx, y)]
+        if not acts:
+            body.append(f'<rect x="{sx - 52}" y="{sy + 34}" width="104" height="20" fill="{INK}"/>')
+            body.append(text(sx, sy + 49, "המונע", 14, True, "white"))
+        body.append(text(ex, y + 40, tags[0], 14))
+        body.append(text(bx, y + 40, tags[1], 14))
+    body.append(f'<line x1="235" y1="10" x2="235" y2="212" stroke="#c9c9c9" stroke-width="0.8"/>')
+    return svg(w, 218, body)
+
+
 if __name__ == "__main__":
     VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
-               2: ()}
+               2: (rayon,)}
     for n, figures in VOLUMES.items():
         out = OUT / f"volume-{n}" / "figures"
         out.mkdir(parents=True, exist_ok=True)

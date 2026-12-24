@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 218" width="470" height="218" font-family="Frank Ruhl Libre, David Libre, serif">
+<text x="352.0" y="18.0" font-size="17" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">בכח</text>
+<line x1="366" y1="86" x2="410" y2="148" stroke="#aaa" stroke-width="1.2" stroke-dasharray="3 4"/>
+<line x1="338" y1="86" x2="294" y2="142" stroke="#aaa" stroke-width="1.2" stroke-dasharray="3 4"/>
+<line x1="385" y1="168" x2="322" y2="168" stroke="#aaa" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="352" cy="62" r="13" fill="#e8e8e8" stroke="#111" stroke-width="1.2"/><line x1="369" y1="62" x2="377" y2="62" stroke="#111" stroke-width="1.1"/><line x1="352" y1="45" x2="352" y2="37" stroke="#111" stroke-width="1.1"/><line x1="335" y1="62" x2="327" y2="62" stroke="#111" stroke-width="1.1"/><line x1="363.9" y1="73.9" x2="369.5" y2="79.5" stroke="#111" stroke-width="1.1"/><line x1="363.9" y1="50.1" x2="369.5" y2="44.5" stroke="#111" stroke-width="1.1"/><line x1="340.1" y1="73.9" x2="334.5" y2="79.5" stroke="#111" stroke-width="1.1"/><line x1="340.1" y1="50.1" x2="334.5" y2="44.5" stroke="#111" stroke-width="1.1"/><line x1="352" y1="79" x2="352" y2="87" stroke="#111" stroke-width="1.1"/>
+<path d="M388 168 Q418 142 448 168 Q418 194 388 168 Z" fill="white" stroke="#111" stroke-width="1.2"/><circle cx="418" cy="168" r="8" fill="#111"/>
+<path d="M286 152 Q270 144 254 152 V184 Q270 176 286 184 Q302 176 318 184 V152 Q302 144 286 152 V184" fill="white" stroke="#111" stroke-width="1.2"/>
+<rect x="300" y="96" width="104" height="20" fill="#111"/>
+<text x="352.0" y="111.0" font-size="14" text-anchor="middle" direction="rtl" fill="white" font-weight="bold">המונע</text>
+<text x="418.0" y="208.0" font-size="14" text-anchor="middle" direction="rtl" fill="#111">רואה בכח</text>
+<text x="286.0" y="208.0" font-size="14" text-anchor="middle" direction="rtl" fill="#111">נראה בכח</text>
+<text x="118.0" y="18.0" font-size="17" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">בפועל</text>
+<line x1="132" y1="86" x2="176" y2="148" stroke="#111" stroke-width="1.2"/>
+<line x1="104" y1="86" x2="60" y2="142" stroke="#111" stroke-width="1.2"/>
+<line x1="151" y1="168" x2="88" y2="168" stroke="#111" stroke-width="1.2"/>
+<circle cx="118" cy="62" r="13" fill="white" stroke="#111" stroke-width="1.2"/><line x1="135" y1="62" x2="143" y2="62" stroke="#111" stroke-width="1.1"/><line x1="118" y1="45" x2="118" y2="37" stroke="#111" stroke-width="1.1"/><line x1="101" y1="62" x2="93" y2="62" stroke="#111" stroke-width="1.1"/><line x1="129.9" y1="73.9" x2="135.5" y2="79.5" stroke="#111" stroke-width="1.1"/><line x1="129.9" y1="50.1" x2="135.5" y2="44.5" stroke="#111" stroke-width="1.1"/><line x1="106.1" y1="73.9" x2="100.5" y2="79.5" stroke="#111" stroke-width="1.1"/><line x1="106.1" y1="50.1" x2="100.5" y2="44.5" stroke="#111" stroke-width="1.1"/><line x1="118" y1="79" x2="118" y2="87" stroke="#111" stroke-width="1.1"/>
+<path d="M154 168 Q184 142 214 168 Q184 194 154 168 Z" fill="white" stroke="#111" stroke-width="1.2"/><circle cx="184" cy="168" r="8" fill="#111"/>
+<path d="M52 152 Q36 144 20 152 V184 Q36 176 52 184 Q68 176 84 184 V152 Q68 144 52 152 V184" fill="white" stroke="#111" stroke-width="1.2"/>
+<text x="184.0" y="208.0" font-size="14" text-anchor="middle" direction="rtl" fill="#111">רואה</text>
+<text x="52.0" y="208.0" font-size="14" text-anchor="middle" direction="rtl" fill="#111">נראה</text>
+<line x1="235" y1="10" x2="235" y2="212" stroke="#c9c9c9" stroke-width="0.8"/>
+</svg>
