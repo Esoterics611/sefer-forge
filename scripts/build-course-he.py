@@ -472,6 +472,8 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
             if line and FIGURE_LETTER.fullmatch(piece):
                 piece = ""                 # a line holding only a letter of the figure
         piece = piece if start == 0 else piece.lstrip(".,:; ")
+        if PASSED_TO.pop((key, k), None) == start and start and not re.search(r"[.!?]\W*$", t[:start]):
+            piece = "… " + piece                 # the words before it, of the same sentence, were passed over
         for o, c in ("[]", "()"):                    # an addition cut in two is closed and opened again
             inside = re.escape(o) + "[^" + re.escape(o + c) + "]*$"
             if start and re.search(inside, t[:start]):
@@ -571,6 +573,43 @@ WAVE = ('<svg width="34" height="9" viewBox="0 0 34 9" style="vertical-align:mid
         + '" fill="none" stroke="#111" stroke-width="1.4"/></svg>')
 
 
+WOVEN = [False]      # `woven: true`: the works set under the Guide's words, each stretch named at its end (Ronnie, 2026-12-24)
+PASSED_TO: dict[tuple[str, str], int] = {}
+PASSLINE = re.compile(r"^@- (?:(nefesh|sitrei|chayei) (\d[\d.]*(?:-(\d[\d.]*))?)(?:\s+עד: .+)?\s*$|\S)")
+
+
+def named(text: str) -> str:
+    """The name of the work, small, under the last piece of each stretch of it (a stretch ends at a heading, at the Guide's
+    words, or where the other work begins); its pieces with nothing between them stand along one rule."""
+    text = re.sub(r'<span class="pn">.*?</span>', "", text)
+    text = re.sub(r'\n</div>\s*<div data-work="(\w+)" class="nusach">\n', lambda m: f"\n\x01{m.group(1)}\x01\n", text)
+    text = re.sub(r'(<div data-work="(\w+)" class="nusach">)((?:(?!</div>).)*)</div>', _runs, text, flags=re.S)
+    parts = re.split(r'(<div data-work="\w+" class="nusach">(?:(?!</div>).)*</div>)', text, flags=re.S)
+    for i in range(1, len(parts), 2):
+        work = re.match(r'<div data-work="(\w+)"', parts[i]).group(1)
+        after = parts[i + 1] if i + 1 < len(parts) else ""
+        nxt = re.match(r'<div data-work="(\w+)"', parts[i + 2]).group(1) if i + 2 < len(parts) else None
+        if nxt != work or re.search(r"^#|::: \{\.src\}", after, re.M):
+            parts[i] = parts[i][:-6].rstrip() + f'\n<p class="work">{NAMES[work]}</p>\n</div>'
+    return "".join(parts)
+
+
+NAMES = {"nefesh": "חיי הנפש", "sitrei": "סתרי תורה"}
+
+
+def _runs(m) -> str:
+    """Stretches of two works that met with nothing between them, each in its own block."""
+    out, work = [], m.group(2)
+    for piece in re.split("(\x01\\w+\x01)", m.group(3)):
+        if piece.startswith("\x01"):
+            if piece.strip("\x01") != work:
+                work = piece.strip("\x01")
+                out.append(f'\n</div>\n\n<div data-work="{work}" class="nusach">\n')
+            continue
+        out.append(piece)
+    return m.group(1) + "".join(out) + "</div>"
+
+
 def prepare(md: Path) -> str:
     """The chapter's markdown with its quotations checked and its citations rendered."""
     text = md.read_text(encoding="utf-8")
@@ -585,6 +624,13 @@ def prepare(md: Path) -> str:
             line = f"@{last[0]} {last[1]} עד: {line[3:].strip()}"
         elif last and line.strip() == "@.":
             line = f"@{last[0]} {last[1]}"
+        elif p := PASSLINE.match(line):                  # words passed over: named, not printed (`woven:`)
+            if p.group(1):
+                last = (p.group(1), p.group(3) or p.group(2))
+                line = "@-" + line[2:].strip()
+            else:
+                rest = line[2:].strip()
+                line = f"@-{last[0]} {last[1]}" + ("" if rest == "." else f" עד: {rest}")
         lines.append(line)
     text = "\n".join(lines)
     out, block = [], []
@@ -608,15 +654,25 @@ def prepare(md: Path) -> str:
             block.append(line)
             continue
         flush()
-        m = TEXTLINE.match(line)
+        passed = line.startswith("@-") and WOVEN[0]
+        m = TEXTLINE.match("@" + line[2:] if passed else line)
         if m:
-            out.append(text_block(*m.groups(), md.name))
+            block_html = text_block(*m.groups(), md.name)
+            if passed:
+                PASSED_TO.update({x: PRINTED[x] for x in PRINTED if x[0] == m.group(1)})
+            if passed:                                   # kept in the page's source, unseen, so that the letters can be counted
+                words = re.sub(r"\s+", " ", re.sub(r'<span class="pn">.*?</span>|<[^>]+>', " ", block_html)).strip()
+                out.append(f'\n<div class="passed" data-work="{m.group(1)}" hidden="hidden">{words}</div>\n')
+            else:
+                out.append(block_html.replace('<div class="nusach', f'<div data-work="{m.group(1)}" class="nusach', 1) if WOVEN[0] else block_html)
             continue
         out.append(line)
     flush()
     text = "\n".join(out)
     # pieces of the text with nothing between them stand along one rule
     text = re.sub(r'\n</div>\s*<div class="nusach">\n', "\n", text)
+    if WOVEN[0]:
+        text = named(text)
 
     def inline(m):
         r = REF.match(m.group(3))
@@ -634,6 +690,17 @@ def prepare(md: Path) -> str:
 
 LONG_TABLE = 9      # rows: a table longer than this may break across pages
 LONG_COMPUTE = 6    # items: a reckoning longer than this may break across pages
+
+
+def _under_passed(k, under):
+    """The same where words were passed over between the Guide's words and the text: those stand first."""
+    cut = k.group(2).rindex('<div class="nusach"')
+    hidden, head = k.group(2)[:cut], k.group(2)[cut:]
+
+    class Part:
+        def group(self, i):
+            return {1: k.group(1), 2: head, 3: k.group(3), 4: k.group(4)}[i]
+    return hidden + under(Part())
 
 
 def chapter_html(md: Path, n: int | None, label: str | None = None) -> tuple[str, str]:
@@ -665,6 +732,15 @@ def chapter_html(md: Path, n: int | None, label: str | None = None) -> tuple[str
     body = re.sub(r'(<p>(?:(?!</p>).)*:</p>)\s*(<div class="(?:src|grid|small|verses|heshbon)(?: [^"]*)?">.*?</div>|<figure>.*?</figure>|<table.*?</table>)',
                   lambda k: ('<div class="keep long">' if re.search(r'class="long[ "]', k.group(2)) else '<div class="keep">')
                   + k.group(1) + k.group(2) + "</div>", body, flags=re.S)
+    if WOVEN[0]:                                       # the Guide's words stay with the first of the teaching under them
+        def under(k):
+            head, first, rest = k.group(2), k.group(3), k.group(4)
+            more = head + rest + "</div>" if re.search(r"[א-ת]", re.sub(r"<[^>]+>", "", rest)) else ""
+            if re.fullmatch(r'\s*<p class="work">.*?</p>\s*', rest, re.S):
+                first, more = first + rest, ""
+            return f'<div class="keep under">{k.group(1)}{head}{first}</div></div>{more}'
+        body = re.sub(r'(<div class="src">(?:(?!</div>).)*</div>\s*)((?:<div class="passed"[^>]*>(?:(?!</div>).)*</div>\s*)*<div class="nusach"[^>]*>)(\s*<p>(?:(?!</p>).)*</p>)((?:(?!</div>).)*)</div>',
+                      lambda k: under(k) if "passed" not in k.group(2) else _under_passed(k, under), body, flags=re.S)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
     title = re.sub(r"<[^>]+>", "", m.group(1)) if m else md.stem
     if m and n is not None:
@@ -729,6 +805,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
         key, span = x.split()
         a, _, b = span.partition("-")
         LINES.update({(key, k): i for k in addresses(WORKS[key], a, b or None)})
+    WOVEN[0] = bool(book.get("woven"))
     TWICE.clear()
     for again, before in (book.get("twice") or {}).items():       # printed once, and only if the two are one text
         key, a = again.split()
@@ -803,7 +880,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
              + f'<p class="d">{html.escape(book.get("draft", ""))}</p></section>')
     doc = (f'<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">'
            f'<title>{html.escape(book["title"])}</title>'
-           f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body{' class="volume"' if COMPLETED or MAIN[0] else ""}>'
+           f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body{' class="volume woven"' if WOVEN[0] else ' class="volume"' if COMPLETED or MAIN[0] else ""}>'
            + cover + ("" if chapter is not None else
                       f'<section class="toc"><h1 class="tt">תוכן העניינים</h1><ol>{"".join(rows)}</ol></section>')
            + "".join(secs)

@@ -11,3 +11,15 @@ Every page read at reading size; pages 8 to 14 again after the last change.
 | 11 | "חק השבת עולה כשמו של החומר, וכמי שמעיד": not clear | written again |
 
 Not done: a reading by someone who did not write it.
+
+## Secret א, כח ופועל, woven (sodot-hamoreh-2-01.pdf, 20 pages), 2026-12-24, by the one who wrote it
+The first in the form Ronnie asked for: the Rambam's words and under them the teaching. Every page read at reading size; the last print differs from the one read in its
+page breaks alone, and was looked at once more.
+
+| Pages | Found | Done |
+|---|---|---|
+| 6-7 | the Rambam's words torn between two pages; at the foot of a page without the teaching | kept with the first of the teaching under them |
+| 8 | a sentence of bare references | passed over |
+| 19 | a sentence of teaching passed over by mistake | put back |
+
+Not done: a reading by someone who did not write it.

@@ -13,6 +13,7 @@ prints: {nefesh: "17-29", sitrei: "17-29"}
 opening_sections: [17]
 sections_after: 17
 label: "סוד"
+woven: true           # the works under the Guide's words, topic by topic (Ronnie, 2026-12-24: "I want the Abulafia explanation to follow the Rambam's words")
 keep_pdf: true        # every built PDF is also kept in pdf/, in git
 twice:                 # Gross prints his pages פא-פג again as פד-פו, letter for letter (the build compares them): printed once
   nefesh 17.4: "17.1"

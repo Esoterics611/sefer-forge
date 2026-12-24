@@ -26,8 +26,8 @@ if book.get("also"):                                   # a volume of two works, 
     n = sys.argv[sys.argv.index("--chapter") + 1] if "--chapter" in sys.argv else None
     page = (Path("output/course/html") / f"{book['name']}{'-' + n if n else ''}.html").read_text(encoding="utf-8")
     letters = lambda s: re.sub(r"[^א-ת]", "", unicodedata.normalize("NFKD", s))      # noqa: E731
-    paras = lambda cls: [html.unescape(re.sub(r'<span class="pn">.*?</span>|<[^>]+>', " ", x))                      # noqa: E731
-                         for d in re.findall(rf'<div class="{cls}[^"]*">(.*?)</div>', page, re.S)
+    paras = lambda cls: [html.unescape(re.sub(r'(?s)<p class="work">.*?</p>|<span class="pn">.*?</span>|<[^>]+>', " ", x))                      # noqa: E731
+                         for d in re.findall(rf'<div (?:data-work="\w+" )?class="{cls}[^"]*"(?: data-work="\w+")?>(.*?)</div>', page, re.S)
                          for x in re.findall(r"<(?:p|td)\b[^>]*>(.*?)</(?:p|td)>", d, re.S)]      # a chart of the text: its cells
     cells = lambda t: list(zip(*[iter(re.split(r"\s+[|/]\s+", t))] * 2))                                         # noqa: E731
     for how in (book.get("charts") or {}).values():    # a list set in the order of its numbers: read back in the edition's order
@@ -42,6 +42,24 @@ if book.get("also"):                                   # a volume of two works, 
     files = [f for part in book["parts"] if part.get("numbered", True) for f in part["files"]]
     first = [0] if any((BOOK / f).exists() for p in book["parts"] if not p.get("numbered", True) for f in p["files"]) else []
     opening, after = book.get("opening_sections", [1, 2]), book.get("sections_after", 2)      # secret k is section k + `sections_after`
+    if book.get("woven"):                              # the two works woven: each read by itself, what was passed over in its place
+        ok = True
+        for key in (book["main"], *book["also"]):
+            blocks = re.findall(rf'<div (?:data-work="{key}" class="(nusach|passed)|class="(nusach|passed)[^"]*" data-work="{key}")[^>]*>(.*?)</div>', page, re.S)
+            clean = lambda x: html.unescape(re.sub(r'(?s)<p class="work">.*?</p>|<[^>]+>', " ", x))                        # noqa: E731
+            have = letters(" ".join(clean(x) for _, _, x in blocks))
+            over = [re.sub(r"\s+", " ", clean(x)).strip() for a, b, x in blocks if "passed" in (a, b)]
+            secs = [int(n) + after] if n and int(n) else opening if n else []
+            t = letters(re.sub(r"⟦\w+:", " ", " ".join(x for j in secs for a, x in S.under(WORKS[key], str(j)) if f"{key} {a}" not in (book.get("twice") or {}))))
+            i = next((i for i, (x, y) in enumerate(zip(t, have)) if x != y), min(len(t), len(have)))
+            ok &= have == t
+            print(f"{key} {secs}: {len(t)} letters,", "each once, in order" if have == t else f"DIFFER at letter {i}: {t[i:][:40]} | {have[i:][:40]}",
+                  f"· passed over {sum(len(letters(x)) for x in over)} letters in {len(over)} places")
+            if "--passed" in sys.argv:
+                print("\n".join(f"    {x}" for x in over))
+        long = [f"{len(x.split())}: {' '.join(x.split()[:3])}" for x in pieces + paras("src") if len(x.split()) > 60]
+        print(f"pieces over 60 words: {len(long)}", *long)
+        sys.exit(0 if ok and not long else 1)
     for k in [int(n)] if n else first + [i for i, f in enumerate(files, 1) if (BOOK / f).exists()]:
         for key in (book["main"], *book["also"]):      # the same section in both works; 0 is the opening
             t = letters(re.sub(r"⟦\w+:", " ", " ".join(x for j in ([k + after] if k else opening) for a, x in S.under(WORKS[key], str(j))

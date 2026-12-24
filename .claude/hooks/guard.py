@@ -45,7 +45,9 @@ RULES = ("Guard (Ronnie, 2026-12-23; CLAUDE.md, Guard against yourself): 1. Noth
          "done together at the end; an error of meaning is corrected at once. 6. Easy to read is the whole point: a source text "
          "is broken where its thought turns, no piece over 60 words, a line between pieces only where it connects or explains. "
          "7. 'Checked', 'read', 'looked at' are said only of what was really done; before he gets it, every page is read at "
-         "reading size. All of it, with the mistakes that made it: docs/guardrails.md.")
+         "reading size. 8. Cut to the chase (2026-12-24): the teaching comes first, directly under the words it explains; no preface, "
+         "no summary, no chapter lists, no notes on editions or parallels, nothing academic on the page; a line of ours only where it opens "
+         "the meaning. All of it, with the mistakes that made it: docs/guardrails.md.")
 HIS = re.compile(r"deploy-site\.sh|git\s+push\b[^\n;|&]*\b(?:main|master)\b|git\s+merge\b|/pulls/\d+/merge|dedications\.yaml")
 
 

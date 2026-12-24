@@ -26,7 +26,8 @@ session that stops can be taken up from the next line.
    meaning, not a verse's place, not a word in another language, not a date. What no source in hand says is left out.
 3. **Understand, in one sentence**: what does the stretch say, and what would stop the student? If the stretch counts or
    permutes, compute it, all of it.
-4. **Write** only what the student would not get alone, in few and exact words; each word chosen. Where the stretch uses a
+4. **Write** only what the student would not get alone, in few and exact words; each word chosen. Straight to the teaching, directly under the
+   words it explains (Ronnie, 2026-12-24: "cut to the chase"): no preface, no summary, no apparatus on the page (CLAUDE.md, Guard, 9). Where the stretch uses a
    way of reading for the first time, say how it is read, so the next one can be read without help.
 5. **Read back** as the student: every sentence true at an address or by a reckoning, nothing said twice, no word there
    for its sound, no line about the document itself.
@@ -44,6 +45,15 @@ A paragraph of the source over 60 words is set in pieces, cut where its thought 
 with nothing between them stand as paragraphs along one rule. Between two pieces a line stands only where the reader needs one:
 the step the text leaves out, what a word points back to, what a number has just said, why the next thing follows. It rests on the
 text, does not repeat it, and is not put there to fill. `scripts/check-coverage.py` refuses a longer piece.
+
+## Several works on one text: woven
+
+Where one work explains another (Abulafia on the Guide, discourse 011), the two are woven (`woven: true` in `book.yaml`; model:
+`discourses/011-sodot-hamoreh/volume-2/01-koach-ufoal.md`): a topic opens with the words explained (`> … {{moreh …}}`, only the sentences the
+teaching speaks of), and right under them the teaching, each work in its own order, its name in small type at the end of its stretch (set by the
+build). The topic's heading says its thought in a few words. Words of the author about his book and not about the matter are passed over with
+`@- <last words>` (`@- .` the rest, `@- nefesh 18.1` a whole paragraph): `scripts/check-coverage.py <book> --chapter NN --passed` proves that every
+letter is either printed or passed over, and lists what was passed.
 
 ## The look, at the end
 
