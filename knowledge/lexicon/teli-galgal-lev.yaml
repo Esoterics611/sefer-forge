@@ -3,6 +3,8 @@ term: תלי, גלגל, לב
 forms:
 - תלי וגלגל ולב
 - תלי גלגל לב
+- ראש התלי וזנבו
+- נחש בריח
 category: צירוף והשמות (אבולעפיה)
 senses:
 - meaning: 'שלשה עדים: תלי בעולם, גלגל בשנה, לב בנפש. בחיי העולם הבא הלב לבדו במלחמה: מנצח והוא מלך על כולם, או
@@ -14,6 +16,20 @@ senses:
   - work: chayei-haolam-haba
     ref: '1.184'
     quote: ואם ינצחוהו הוא עבד נמכר לכולם
+- meaning: התלי נקרא נחש בריח נחש עקלתון, ויש לו ראש וזנב.
+  rests_on:
+  - work: mafteach-hashemot-pdf
+    ref: '2.109'
+    quote: צריך לדעת שהוא התלי המכשף גם כן
+  - work: mafteach-hashemot-pdf
+    ref: '2.109'
+    quote: ונקרא נחש בריח נחש עקלתון
+  - work: otzar-eden-haganuz-pdf
+    ref: '21.7'
+    quote: מה הוא ראש התלי וזנבו
 status: draft
 learned_from:
 - discourses/009-chochmat-hatzeruf
+- discourses/011-sodot-hamoreh
+related:
+- kise-abulafia

@@ -184,8 +184,12 @@ COMPLETED: dict[tuple[str, str], str] = {}             # (work, address) → its
 _ORIGINAL = S.text
 
 
+UNPOINTED: list[bool] = [False]                         # book.yaml `points: drop`: the edition's vowel points left out
+
+
 def _text(work: str, addr: str) -> str:
-    return COMPLETED[(work, addr)] if (work, addr) in COMPLETED else _ORIGINAL(work, addr)
+    t = COMPLETED[(work, addr)] if (work, addr) in COMPLETED else _ORIGINAL(work, addr)
+    return re.sub("[\u0591-\u05bd\u05bf-\u05c7]", "", t) if UNPOINTED[0] and work != WORKS["moreh"] else t
 
 
 S.text = _text                                         # this process only: the library's files are not touched
@@ -621,6 +625,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
     that chapter alone, behind the cover, without a contents page."""
     book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
     MAIN[0] = book.get("main")
+    UNPOINTED[0] = book.get("points") == "drop"
     load_completions(BOOK / book["completions"] if book.get("completions") else None)
     load_nusach(BOOK / book["nusach"] if book.get("nusach") else None, WORKS[book["main"]] if book.get("main") else "")
     load_pointing(BOOK / book["pointing"] if book.get("pointing") else None, WORKS[book["main"]] if book.get("main") else "")

@@ -5,6 +5,8 @@
 
 mitnabim     the letters of בנים אתם moved to מתנבאים (חיי הנפש 4.6)
 brothers     קין, הבל ושת (חיי הנפש 4.5) and the three powers of the soul (the Guide II:10)
+camps        the four banners and the four faces (חיי הנפש 5.7-5.8)
+mazalot      the twelve signs by element, and the pairs of day and night (סתרי תורה 5.7)
 grasps       the three grasps and the three joinings of חיי הנפש 3.3
 lamud        the letters of צלם ודמות moved to למוד מצות (סתרי תורה 3.4), each letter's line computed
 """
@@ -83,6 +85,52 @@ def brothers():
     return svg(w, 214, body)
 
 
+def camps():
+    """The four banners round the camp of the Levites, and the faces of the living beings (חיי הנפש 5.7-5.8)."""
+    w, h, c = 470, 330, (235, 165)
+    body = [f'<rect x="{c[0] - 58}" y="{c[1] - 34}" width="116" height="68" fill="{PALE}" stroke="{INK}" stroke-width="0.9"/>',
+            text(c[0], c[1] - 3, "מחנה הלויים", 15, True), text(c[0], c[1] + 18, "תוך המחנות", 12.5, fill="#444")]
+    for x, y, side, tribe, face in ((235, 46, "צפון", "דן", "אדם"), (404, 165, "מזרח", "יהודה", "אריה"),
+                                    (235, 284, "דרום", "ראובן", "נשר"), (66, 165, "מערב", "אפרים", "שור")):
+        body.append(f'<rect x="{x - 58}" y="{y - 38}" width="116" height="76" fill="white" stroke="{INK}" stroke-width="0.9"/>')
+        body.append(text(x, y - 18, side, 12.5, fill="#444"))
+        body.append(text(x, y + 5, "פני " + face, 18, True))
+        body.append(text(x, y + 27, "דגל " + tribe, 14))
+        (x1, y1), (x2, y2) = ((x, y + 38), (x, c[1] - 34)) if y < 100 else ((x, y - 38), (x, c[1] + 34)) if y > 230 else \
+            ((x - 58, y), (c[0] + 58, y)) if x > 235 else ((x + 58, y), (c[0] - 58, y))
+        body.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{SOFT}" stroke-width="1"/>')
+    return svg(w, h, body)
+
+
+SIGNS = ["טלה", "שור", "תאומים", "סרטן", "אריה", "בתולה", "מאזנים", "עקרב", "קשת", "גדי", "דלי", "דגים"]
+ELEMENT = ["אש", "עפר", "רוח", "מים"]
+
+
+def mazalot():
+    """The twelve signs by the four elements, and the pairs whose day is the other's night (סתרי תורה 5.7)."""
+    from math import cos, pi, sin
+    for el, trio in (("אש", "טאק"), ("עפר", "שבג"), ("רוח", "תמד"), ("מים", "סעד")):          # his four words
+        assert [SIGNS[i][0] for i in range(ELEMENT.index(el), 12, 4)] == list(trio), el
+    # day and night change places between two signs as far on either side of the equinox that opens מאזנים, or טלה
+    pairs = [(5, 6), (4, 7), (11, 0), (10, 1), (8, 3), (9, 2)]
+    for a, b in pairs:
+        assert abs(sin(pi / 6 * (a + 0.5)) + sin(pi / 6 * (b + 0.5))) < 1e-9
+    w, r, c = 470, 128, (235, 158)
+    at = lambda i, q: (c[0] + q * cos(-pi / 12 - i * pi / 6), c[1] - q * sin(-pi / 12 - i * pi / 6) * -1)      # noqa: E731
+    fills = {"אש": "#cfcfcf", "עפר": "white", "רוח": "#e8e8e8", "מים": "#f6f6f6"}
+    body = []
+    for a, b in pairs:
+        (x1, y1), (x2, y2) = at(a, r - 27), at(b, r - 27)
+        body.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{SOFT}" stroke-width="1"/>')
+    for i, s in enumerate(SIGNS):
+        x, y = at(i, r)
+        el = ELEMENT[i % 4]
+        body.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="27" fill="{fills[el]}" stroke="{INK}" stroke-width="0.9"/>')
+        body.append(text(x, y + 1, s, 13.5, True))
+        body.append(text(x, y + 16, el, 11, fill="#333"))
+    return svg(w, 316, body)
+
+
 def grasps():
     w, body = 470, []
     rows = [("שכל", "צלם", "שכל", "נפש", "לא ייפרד", True), ("דמיון", "דמות", "צורה", "חומר", "ייפרד", False),
@@ -108,7 +156,7 @@ def grasps():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers)
+    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot)
     for f in FIGURES:
         (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
     print(len(FIGURES), "figures →", OUT)

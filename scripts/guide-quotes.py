@@ -66,9 +66,11 @@ def runs(work: str, section: str, least: int):
 
 
 def main() -> int:
-    args = [x for x in sys.argv[1:] if not x.startswith("--")]
-    least = int(sys.argv[sys.argv.index("--min") + 1]) if "--min" in sys.argv else 6
-    args = [x for x in args if x != str(least) or "--min" not in sys.argv]
+    args, least = sys.argv[1:], 6
+    if "--min" in args:
+        i = args.index("--min")
+        least = int(args[i + 1])
+        args = args[:i] + args[i + 2:]
     if not args:
         sys.exit(__doc__)
     for a, ga, n, s in runs(args[0], args[1] if len(args) > 1 else "", least):

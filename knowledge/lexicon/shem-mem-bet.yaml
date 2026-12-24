@@ -5,6 +5,7 @@ forms:
 - אנא בכח
 - אבגית"ץ
 - שם בן מ"ב
+- מ"ב שעות
 category: שמות
 senses:
 - meaning: שם של היצירה. באמירת "אנא בכח" חוזרת העשיה להיות יצירה; שמו האחרון, שקוצי"ת, הוא מלכות דיצירה.
@@ -26,11 +27,18 @@ senses:
   - work: chayei-haolam-haba
     ref: '1.33'
     quote: מן ב' של בראשית עד ב' של בוהו
+- meaning: רביעית השבוע היא מ"ב שעות, לילה ויום ולילה וחצי יום, ומהן יובן שם בן מ"ב ומועד מועדים וחצי.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '5.6'
+    quote: וכל חלק וחלק מ"ב שעות שהן לילה ויום ולילה וחצי יום
 related:
 - shem-ayin-bet
 - shem-yud-bet
+- kise-abulafia
 status: draft
 learned_from:
 - discourses/005-kavanot-shacharit/biur-arizal
 - discourses/005-kavanot-shacharit/biur-rashash
 - discourses/009-chochmat-hatzeruf
+- discourses/011-sodot-hamoreh

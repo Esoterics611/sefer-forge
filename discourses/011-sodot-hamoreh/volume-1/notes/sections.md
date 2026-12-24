@@ -25,9 +25,22 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 2.4 | n 4.6 | Two intentions, the species and the one; שם and בן; 543; the true son | nature in the Guide's words; whose words the two sayings are | חיי העולם הבא 164 | ☑ |
 | 2.5 | s 4.1-4.7 | Three ways of reading "בן"; what the names of the sons say | the names in a table; the rider is "אדם" by a shared name only |  | ☑ |
 
-## 0, 3-14: to read and plan
+## 3. הכסא
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 3.1 | m 1.9, 1.28, 2.26, 1.70, 2.9, 1.72, 2.10, 3.2, 3.6, 2.20, 1.46 | The Rambam's words the secret rests on | what carries the throne: the number four |  | ☑ |
+| 3.2 | n 5.1-5.5 | Nothing carries Him: the three compositions | the three in a table |  | ☑ |
+| 3.3 | n 5.6-5.7 | Man's rank and Solomon's; the man over the throne and the four faces | rank grows with composing below, with stripping above; the four perfections |  | ☑ |
+| 3.4 | n 5.8-5.9 | The four banners; speaking of Him in bodily words | the camp drawn |  | ☑ |
+| 3.5 | s 5.1-5.5 | The throne that encompasses and is encompassed; the world a ladder; four in man | iyov's verse by the four kinds |  | ☑ |
+| 3.6 | s 5.6 | 42 hours, a quarter of the week, and its verses | each reckoning written out | Metatron | ☑ |
+| 3.7 | s 5.7-5.8 | The twelve signs by element and by pairs; what always is and what perishes | the wheel drawn; the reference to the Guide put right (ב, כ) |  | ☑ |
+| 3.8 | s 5.9-5.10 | The two equal letters, the staff, the tablets | ט"מ; כסא and לחת | n 6.6; חיי העולם הבא 184 | ☑ |
+
+## 0, 4-14: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 3.1 | n 5, s 5 | הכסא (to read) |  |  | ☐ |
+| 4.1 | n 6, s 6 | פקידה וזכירה (to read) |  |  | ☐ |

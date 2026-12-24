@@ -1282,7 +1282,7 @@ works:
         - {at: "סוד ט'-נודע", title: "חלק ג', סוד ט': סיפורי התורה"}
         - {at: "סוד עשירי-נודע", title: "חלק ג', סוד י': עבודת השם מאהבה"}
     numbering:
-      - "The text of the PDF itself (Unicode in its fonts), read by scripts/pdf-text-extract.py: not OCR. The OCR copy of the same print is chayei-hanefesh (addresses L<line>), which earlier works cite. <small>: the editor's references and notes; <b>: what the edition sets bold (quotations)."
+      - "The text of the PDF itself (Unicode in its fonts), read by scripts/pdf-text-extract.py: not OCR. The OCR copy of the same print is chayei-hanefesh (addresses L<line>), which earlier works cite. <small>: the editor's references and notes; <b>: what the edition sets bold (quotations). The vowel points Gross gives a few verses are not reliable in their place here: read a vowel on the page image."
       - "Both works have the 36 secrets in one order, so a secret has one section number in both: part I secret k = section 2+k (3-16), part II = 17+k (18-29), part III = 30+k (31-40); 1 the author's introduction, 2, 17 and 30 the parts' openings."
       - "Abulafia counts 75 chapters in part I of the Guide (the chapter אונקלוס הגר, our 27, is to him part of 26): his I:n above 26 is our I:n+1 (sitrei-torah-pdf 1; checked against the opening words of his own list, 2026-12-24)."
   sitrei-torah-pdf:
@@ -1344,6 +1344,6 @@ works:
         - {at: "סוד ט' סיפורי", title: "חלק ג', סוד ט': סיפורי התורה"}
         - {at: "סוד י' עבודת", title: "חלק ג', סוד י': עבודת השם מאהבה"}
     numbering:
-      - "The text of the PDF itself (Unicode in its fonts), read by scripts/pdf-text-extract.py: not OCR. The OCR copy of the same print is sitrei-torah (addresses L<line>), which earlier works cite. <small>: the editor's references and notes; <b>: what the edition sets bold (quotations)."
+      - "The text of the PDF itself (Unicode in its fonts), read by scripts/pdf-text-extract.py: not OCR. The OCR copy of the same print is sitrei-torah (addresses L<line>), which earlier works cite. <small>: the editor's references and notes; <b>: what the edition sets bold (quotations). The vowel points Gross gives a few verses are not reliable in their place here: read a vowel on the page image."
       - "Both works have the 36 secrets in one order, so a secret has one section number in both: part I secret k = section 2+k (3-16), part II = 17+k (18-29), part III = 30+k (31-40); 1 the author's introduction, 2, 17 and 30 the parts' openings."
       - "Abulafia counts 75 chapters in part I of the Guide (the chapter אונקלוס הגר, our 27, is to him part of 26): his I:n above 26 is our I:n+1 (sitrei-torah-pdf 1; checked against the opening words of his own list, 2026-12-24)."

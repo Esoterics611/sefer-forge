@@ -1,0 +1,19 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שנים עשר המזלות וארבעת היסודות (אבולעפיה)
+forms:
+- טא"ק שב"ג תמ"ד סע"ד
+category: עולם שנה נפש (אבולעפיה)
+senses:
+- meaning: שלושה מזלות לכל יסוד. ובאורך היום והלילה כל מזל הפוך מחברו, א"ב מן מ"ע, ד"ד מן ט"ש, ק"ג מן ת"ס.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '5.7'
+    quote: נחלקים לד' חלקים משלשה שלשה מזלות בכל חלק
+  - work: sitrei-torah-pdf
+    ref: '5.7'
+    quote: כי א"ב הפוך מן מ"ע במהלך היום והלילה
+related:
+- teli-galgal-lev
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

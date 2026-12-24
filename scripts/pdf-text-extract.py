@@ -23,7 +23,7 @@ import pymupdf
 
 LTR = re.compile(r"[0-9A-Za-z][0-9A-Za-z.,:/+\-=]*[0-9A-Za-z]|[0-9A-Za-z]")
 MIRROR = str.maketrans("()[]{}<>", ")(][}{><")
-SPACES = re.compile(r"\s+")
+ORDER = lambda m: "\u05c1\u05c2\u05bc".find(m) if m in "\u05c1\u05c2\u05bc" else 9      # noqa: E731  (shin dot, dagesh, vowel)
 
 
 def chars(page):
@@ -52,6 +52,14 @@ def text_of(row, body, bold_marks=True) -> str:
     runs: list[list] = []
     prev = None
     row = [c for c in row if not c["c"].isspace()]          # a space is a gap on the page, not a character
+    marks = [c for c in row if "\u0591" <= c["c"] <= "\u05c7" and c["c"] != "\u05be"]
+    if marks:                                                # a vowel point belongs to the letter it stands under
+        row = [dict(c, pts=[]) for c in row if c not in marks]
+        for m in marks:                                      # it has no width, and is set at the letter's right edge
+            letters = [c for c in row if "א" <= c["c"] <= "ת"]
+            base = min(letters, key=lambda c: abs(c["x1"] - m["x0"]), default=None)
+            if base is not None and abs(base["x1"] - m["x0"]) <= 2:
+                base["pts"].append(m["c"])                   # (a point beside no letter is a leftover of the typist: left out)
     for c in row:
         kind = "small" if c["size"] < body - 1.5 else "b" if (c["bold"] and bold_marks) else ""
         d = 0 if prev is None else prev["x0"] - c["x1"]
@@ -61,7 +69,7 @@ def text_of(row, body, bold_marks=True) -> str:
                 runs[-1][1] += gap
             runs.append([kind, ""])
             gap = ""
-        runs[-1][1] += gap + c["c"].translate(MIRROR)
+        runs[-1][1] += gap + c["c"].translate(MIRROR) + "".join(sorted(c.get("pts", []), key=ORDER))
         prev = c
     out = ""
     for kind, t in runs:

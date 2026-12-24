@@ -1,0 +1,35 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: כסא (אבולעפיה)
+forms:
+- כסא
+- הכסא
+- כסא הכבוד
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: כסא הנאמר בשם ובאדם שבמראה מורה על מעלה ושלמות, ולא על דבר הנושא אותו.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '5.7'
+    quote: שלא תאמין עניין כסא בכל מקום שבא על השם ית' או על האדם
+  - work: moreh-nevuchim
+    ref: Part 1.9.3
+    quote: ולזה ירצה ב׳כסא׳ הנה ובכל מה שדומה לו גדולתו ועוצמתו
+- meaning: מלשון כיסוי והקפה. בשם ית' הוא המקיף ואינו מוקף; במעלת ממציאו, כמו "השמים כסאי", הוא מוקף בידיעתו. בסולם
+    העולם הגובה הוא הכסא.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '5.3'
+    quote: כי מלת כסא מורה כיסוי דבר
+  - work: sitrei-torah-pdf
+    ref: '5.3'
+    quote: יורה על היותו מקיף לא מוקף
+  - work: sitrei-torah-pdf
+    ref: '5.4'
+    quote: ויקרא הגובה כסא
+related:
+- merkava
+- teli-galgal-lev
+- chashmal-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

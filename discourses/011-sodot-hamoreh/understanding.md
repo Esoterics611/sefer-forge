@@ -74,3 +74,23 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
   "דברי השם" and the other "דברי אדם". **480** = לילית = נפש האדם; **75** = יללה = לילה.
 - Not settled: "בסוד כ' הוויות" (cn 4.6). "האחד מלך" of קין (cn 4.5) stands so in Gross; the Munich copy could not be read there; the
   Guide calls יצר הרע "מלך גדול" and יצר הטוב "ילד" (mn 3.22.8). "וקוץ ודרדר" is said of אדם (mn 1.2.7), he reads it on קין.
+
+## א, סוד ג: הכסא (cn 5, st 5)
+- **cn proves it, st reads the word.** cn: a throne carries; every carrier and carried are composed; He is one; so nothing carries Him, and
+  "כסא" said of Him is rank and perfection (cn 5.4, 5.7; mn 1.9.3). st: כסא from כיסוי: said of Himself it encompasses and is not
+  encompassed; said of what He made (the heavens) it is encompassed by His knowledge (st 5.3). cn ends with st's sense in one line (5.9).
+- **Three compositions** (cn 5.5): matter and form; מזג, the elements mixed; שכנות, composed things dwelling together, the only one sensed.
+- **Rank grows in two opposite ways** (cn 5.6): below, with composing, up to man; above, with stripping, up to Him.
+- Four perfections (cn 5.6; mn 3.54.5-8): riches and the body's beauty, human; the virtues, shared; the intellect, divine. Solomon had riches and
+  wisdom: "וישב שלמה על כסא יהוה".
+- **Four carry it**: living beings, banners, winds, elements, rows of the breastplate, legs (the three fathers and דוד) (cn 5.7-5.8, st 5.4, 5.7).
+  The Rambam's own number: mn 2.9.3 "שורש גדול מאד", 2.10.5, 1.70.7, 1.72.7.
+- The world is a ladder, its top כסא and its bottom הדום רגלים (st 5.4); man is a small world.
+- **42**: a quarter of the week, 12+12+12+6; "מועד מועדים וחצי" the same, 12+24+6; יחידי, יחי דוד, כבודי, כי בי (st 5.6). 18 and 24 are the two
+  halves, ח"י and יד"י, in "כי אשא אל שמים ידי ואמרתי חי אנכי". חנוך = 84 = 42 × 2; מטטרון = שדי = 314.
+- **The signs** (st 5.7): pairs whose day is the other's night, computed: the same distance on either side of an equinox.
+- כסא in את"ב ש = לחת, the tablets (st 5.10).
+- "העניינים המקריים אינם תמידיים ולא מאודיים" (st 5.8) is Aristotle's in mn 2.20.1 (Gross's note says ב, ב).
+- **A reading, ours**: ט"מ (st 5.9) = טלה and מאזנים, the two equinoxes. It rests on his initials for the signs in 5.7, his words "שתי תקופות השמש
+  בשיווי אחד", and cn 6.6. ט"מ with ה is also the letters of מטה, his next word; not written in the chapter.
+- Not settled: "הו"א הו"א" beside חנוך and מטטרון; "סוד הללויה וסוד הללוהו" (86 and 82); "בכ"ף ו"ו" (st 5.6, 5.9).

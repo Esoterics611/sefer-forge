@@ -34,3 +34,19 @@ Every page read at reading size; the pages changed after it (8-13) looked at aga
 | 13 | a table inside a sentence of the source | moved after its stop |
 
 Left open, and written in understanding.md: "כ' הוויות"; "האחד מלך".
+
+## Secret ג (sodot-hamoreh-1-03.pdf, 24 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size, and every page whose words or place changed read again after the corrections.
+
+| Pages | Found | Done |
+|---|---|---|
+| before printing | a table of the six principles that repeated the text; a line on the fathers and דוד that repeated it | cut |
+| 7 | "ג' מינין", and only the first is given there | a line saying where the other two come |
+| 12-13, 20-21 | two pages a third empty, the figure having jumped | the camps' figure moved after the מערב, the signs' figure made smaller |
+| 19 | "וזה מחזה שדי": more than the text says | only what stands there: שד"י comes again |
+| 22 | "ט"מ" unexplained | טלה and מאזנים, from his own initials; marked as our reading in understanding.md |
+| 23 | the serpent's head and tail, with no word that it is the תלי | his own words from מפתח השמות and אוצר עדן גנוז |
+| 23 | תלי, גלגל ולב: the line broke off before the heart | the saying quoted to its end |
+
+Left open, and written in understanding.md: "הו"א הו"א"; הללויה and הללוהו; "בכ"ף ו"ו".
+Not done: a reading by someone who did not write it.
