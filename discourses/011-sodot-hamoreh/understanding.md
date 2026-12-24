@@ -149,3 +149,21 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
   computed). כי לא ישא לפשעכם = כי מלאך שפע לאיש = כי שפע מלאך לאיש. כי שמי בקרבו = כי שמו מטטרון, 690.
 - The first cause has no name but intellect, and that only by a shared word (st 8.5).
 - cn names "חלק ב' פרק עשירי" for words that stand in ch. 6; st "פרק פ"ט" for words of our 70 (his ס"ט).
+
+## א, סוד ז: פנים ואחור (cn 9, st 9)
+- **cn: how the Guide is to be read** (9.2): two aims, shared names (mn 0.4) and parables (mn 0.6). In both the one thing needed is that body be taken
+  away; if the parable is not understood, no harm (mn 1.28.6, 0.26, quoted nearly word for word).
+- **Letter-joining is in the Guide itself** (cn 9.3): mn 2.43.5-6, a name whose letters are another name's in another order, חבל and בחל, and "סודות" of
+  the chariot found this way. "הנקרא אצל המקובלים צירוף האותיות". This is his warrant for reading the Guide by צירוף.
+- Sun, fire and water act on every side alike and have no face or back; all the more what is no body (cn 9.4).
+- Face, the separate intellects; back, matter and form (mn 1.37.4, Onkelos). st: the knot of the tefillin, back; the chariot, face (9.6).
+- **st: face and back are one turning of the letters** (9.4; ספר יצירה 2.4): ענג and נגע. פנים ואחור = רוח אופנים, the same letters.
+- **"לא יהיה לך אלהים אחרים על פני"** (st 9.6-9.7) turned: "אלהים נפעלים אחרי", made after Me. Every "other" is made; the sphere and the Name are not one.
+  So the command teaches the making of the world.
+- Man too: he who follows the body is cast behind Him, he who follows the intellect is before Him (st 9.7; mn 1.37.6, face as watching).
+- **The Ten Words, counted on their text** (`notes/tools/dibrot.py`): 620 letters; ס only in פסל and חסד; closed ם only in the first four; "יהוה אלהיך" in
+  five; אנכי in two; ט in none of the first tablets, two in the second (נטויה, ייטב). All as he says; the mem he counts is the closed one.
+- Reckonings, computed: 401; 976 (שר של עולם; the print has שר"ו, 982); 620; 1231 = כתר תורה = עשרים וששה; 1500 = קשר של תפלין = קשר של נבואות בלבב הנבואה =
+  קשר של צבאות הגלגל; 499 = אחרים על פני = צבאות; 696 = the verse = בארץ ובשמימה.
+- Not settled: "אלהי"ם נפע"ל אח"ר מ"י" (st 9.7), said of the singular: 489, ten less than 499, one י short of the letters.
+- cn's נ"א where st has כ"א: mn 1.21.4 is Moses' asking, face and back, so כ"א fits.

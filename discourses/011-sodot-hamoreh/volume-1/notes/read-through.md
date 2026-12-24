@@ -94,3 +94,18 @@ Every page read at reading size; after the corrections every page that moved (3-
 | 11 | a line on "שרו של עולם" before the words it speaks of | moved after them |
 
 Not done: a reading by someone who did not write it.
+
+## Secret ז (sodot-hamoreh-1-07.pdf, 15 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size, the cover's words too; after the corrections the pages changed (5, 6, 10, 14, 15) and page 11 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 5 | a "…" alone on a line; and the words "חלוקה הכרחית", which he cites, left out | the passage begun at them |
+| 6 | one citation printed twice | once |
+| 10 | שר"ו counted as שר, with no word of it | said in the box |
+| 14 | a line of mine that said again what the text says | cut |
+| 14 | "האמת היא" where the Guide speaks of the right word | the Guide's own two phrases |
+| 16 | the closing alone on a page | on page 15 |
+
+Left open, and written in understanding.md: "נפע"ל אח"ר מ"י".
+Not done: a reading by someone who did not write it.

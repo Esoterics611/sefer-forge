@@ -1,0 +1,21 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שם משותף ומשל (אבולעפיה)
+forms:
+- שמות משותפים
+- משלי הנבואה
+category: פילוסופיה (אבולעפיה)
+senses:
+- meaning: שתי כוונות המורה, ושני העניינים שבהם נסתרים דברי הנבואה. בשניהם העיקר הוא הרחקת הגשמות, ואף כשהמשל לא
+    יובן.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '9.2'
+    quote: ודע שהשם המשותף ועניין המשל הם שני עניינים משלימים חכמת כל חכם
+  - work: moreh-nevuchim
+    ref: Prefatory Remarks.19
+    quote: דע כי מפתח הבנת כל מה שאמרוהו הנביאים ע״ה וידיעת אמתתו הוא – הבנת המשלים ועניניהם ופרוש מלותיהם
+related:
+- panim-achor-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

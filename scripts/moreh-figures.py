@@ -70,6 +70,14 @@ def mitnabim():
     return turn("בנים אתם", "מתנבאים", 543)
 
 
+def ofanim():
+    return turn("פנים ואחור", "רוח אופנים", 401)
+
+
+def nifalim():
+    return turn("אחרים על פני", "נפעלים אחרי", 499)
+
+
 def shefa():
     return turn("כי לא ישא לפשעכם", "כי מלאך שפע לאיש", 912)
 
@@ -226,7 +234,7 @@ def grasps():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni)
+    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim)
     for f in FIGURES:
         (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
     print(len(FIGURES), "figures →", OUT)

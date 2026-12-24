@@ -72,9 +72,19 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 6.4 | s 8.1-8.4 | The intellect from potency to act; the active intellect's names | 314, 999, 541 | lexicon מטטרון | ☑ |
 | 6.5 | s 8.5-8.6 | יהואל; 'אל תמר בו' and its turnings; the first cause has no name but intellect | the turnings drawn; 52, 912, 690 |  | ☑ |
 
-## 0, 7-14: to read and plan
+## 7. פנים ואחור
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 7.1 | m 0.4, 0.6, 0.19, 0.26, 1.21, 1.28, 1.37, 1.38, 1.54, 2.1, 2.29, 2.43, 2.46 | Shared names and parables; the senses of face and of back; letters reversed | face, the separate intellects; back, matter and form |  | ☑ |
+| 7.2 | n 9.1-9.3 | The Rambam's two aims, names and parables; letters turned | each quotation at its place in the Guide |  | ☑ |
+| 7.3 | n 9.4 | Sun, fire and water have no face or back | so all the more what is no body |  | ☑ |
+| 7.4 | s 9.1-9.5 | שר הפנים; the wheel of the letters; the tablets | the counts of the Ten Words, checked on their text | ספר יצירה 2.4; the text of the Ten Words | ☑ |
+| 7.5 | s 9.6-9.7 | The knot of the tefillin; 'no other gods before Me' turned | 1500, 499, 696; face and back in a table |  | ☑ |
+
+## 0, 8-14: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 7.1 | n 9, s 9 | פנים ואחור (to read) |  |  | ☐ |
+| 8.1 | n 10, s 10 | חיי הנפש (to read) |  |  | ☐ |
