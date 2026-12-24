@@ -83,3 +83,14 @@ Every page read at reading size; the pages changed after it (2, 5, 8, 11) read a
 
 Left open, and written in understanding.md: "כ"ו פעמים הפעולה בידו".
 Not done: a reading by someone who did not write it.
+
+## Secret ו (sodot-hamoreh-1-06.pdf, 15 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; after the corrections every page that moved (3-15) looked at again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 4 | "הוא" with no name (Aristotle), and the line that calls the intellects angels missing | begun earlier |
+| 4 | a passage opening with a clause about another question | begun at its matter |
+| 11 | a line on "שרו של עולם" before the words it speaks of | moved after them |
+
+Not done: a reading by someone who did not write it.

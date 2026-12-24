@@ -62,9 +62,19 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 5.4 | s 7.1-7.4 | The hindrances as causes; six degrees; the body and its joining | the premise he builds on; 216 | 2.0.22; סוד ג | ☑ |
 | 5.5 | s 7.5-7.7 | Four powers; what remains after death; the acquisition that is not lost | the four beside the Guide's four; the Guide on what remains | 1.70.4, 2.4.3 | ☑ |
 
-## 0, 6-14: to read and plan
+## 6. מלאך ושכל
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 6.1 | m 1.2, 1.49, 1.64, 1.68, 2.6, 2.7, 2.10, 3.22, 3.45 | The name angel: messenger, power, separate intellect; the intellect in potency and act; 'My name is in him' | every power is an angel; what sets the intellect apart |  | ☑ |
+| 6.2 | n 8.1-8.2 | Every being but Him is an angel; מלאך from מלאכה; the three parts of the world in the end of creation | the three verses beside the Guide's three parts | 2.10.6 | ☑ |
+| 6.3 | n 8.3 | Rest and act; 'לעשות'; the three blessings and the three kings | the three parts in a table | ספר יצירה 6.2 | ☑ |
+| 6.4 | s 8.1-8.4 | The intellect from potency to act; the active intellect's names | 314, 999, 541 | lexicon מטטרון | ☑ |
+| 6.5 | s 8.5-8.6 | יהואל; 'אל תמר בו' and its turnings; the first cause has no name but intellect | the turnings drawn; 52, 912, 690 |  | ☑ |
+
+## 0, 7-14: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 6.1 | n 8, s 8 | מלאך ושכל (to read) |  |  | ☐ |
+| 7.1 | n 9, s 9 | פנים ואחור (to read) |  |  | ☐ |

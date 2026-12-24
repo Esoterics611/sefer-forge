@@ -39,3 +39,9 @@ The other 21 works can be taken the same way (`scripts/edition-import.py`).
 
 - `scripts/pdf-text-extract.py`, `scripts/guide-quotes.py <work> [section]` (where he quotes the Guide, word for word),
   `scripts/build-guide-map.py` (the map, checked both ways against his words).
+
+## How a secret is made (2026-12-24)
+`volume-1/src/NN.src` holds the chapter with the Guide's passages as directives (`@@ 1.2.5 ; cut words | cut words ; from=… ; to=…`);
+`python3 notes/tools/gen.py <src> > volume-1/NN-….md` writes them out in the library's exact words. The `.md` is what builds; a change goes
+into the `.src` and is generated again (secrets א and ב have only their `.md`). `notes/tools/pieces.py <md>` lists pieces over 60 words and pieces that
+break mid-sentence; `notes/tools/spreads.py <pdf> <folder>` draws the pages for reading. Every build keeps its PDF in `volume-1/pdf/`.

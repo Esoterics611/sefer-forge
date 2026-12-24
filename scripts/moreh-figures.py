@@ -4,6 +4,8 @@
     python scripts/moreh-figures.py      → discourses/011-sodot-hamoreh/volume-1/figures/*.svg
 
 mitnabim     the letters of בנים אתם moved to מתנבאים (חיי הנפש 4.6)
+shefa        כי לא ישא לפשעכם turned to כי מלאך שפע לאיש (סתרי תורה 8.5)
+tamireni     אל תמירני בו turned to יאמתני רב לו (סתרי תורה 8.5)
 brothers     קין, הבל ושת (חיי הנפש 4.5) and the three powers of the soul (the Guide II:10)
 camps        the four banners and the four faces (חיי הנפש 5.7-5.8)
 mazalot      the twelve signs by element, and the pairs of day and night (סתרי תורה 5.7)
@@ -66,6 +68,14 @@ def lamud():
 
 def mitnabim():
     return turn("בנים אתם", "מתנבאים", 543)
+
+
+def shefa():
+    return turn("כי לא ישא לפשעכם", "כי מלאך שפע לאיש", 912)
+
+
+def tamireni():
+    return turn("אל תמירני בו", "יאמתני רב לו", 749)
 
 
 def brothers():
@@ -216,7 +226,7 @@ def grasps():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot)
+    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni)
     for f in FIGURES:
         (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
     print(len(FIGURES), "figures →", OUT)

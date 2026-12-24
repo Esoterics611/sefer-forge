@@ -137,3 +137,15 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
   נפח; 354 = חבור צמח = רוח בצמח (this last is ours: he sets the words side by side without marks, "ושניהם חיבור צמח רוח בצמח").
 - Not settled: "כ"ו פעמים הפעולה בידו" (st 7.4).
 - Sefaria's text of mn 2.30.1, 2.30.4 and 2.30.7 repeats a line; the passage printed steps around it.
+
+## א, סוד ו: מלאך ושכל (cn 8, st 8)
+- Angel is messenger: every power, every body, every being but Him, "ואפילו השד" (cn 8.2; mn 2.6.2, 2.6.4; the Satan among "בני האלהים", 3.22.8).
+  Intellect is the highest of the angels' names: every intellect is an angel, not the other way (st 8.5).
+- **The three parts of the world** (mn 2.10.6) in the three "מלאכתו" that close creation (cn 8.2-8.3): ויכל, the intellects, no rest said of them;
+  וישבת, the spheres; כי בו שבת ... לעשות, the lower world, always being made. מלאך from מלאכה; ויכולו from כליון, longing (as the sphere's in mn 2.4.1).
+- **Potency to act** (st 8.4; mn 1.68.3, the tree): he writes so that the reader's intellect go out to act as his did.
+- The active intellect's names: 314, 541, 999, 52 (all computed). "מדע קדמון" also is 314, and so he says "ולא": it is created, "אני נברא".
+- **"אל תמר בו"**: do not put the messenger in his Sender's place. אל תמירני בו = בראתיו למין = יאמתני רב לו, the same ten letters (he does not say so;
+  computed). כי לא ישא לפשעכם = כי מלאך שפע לאיש = כי שפע מלאך לאיש. כי שמי בקרבו = כי שמו מטטרון, 690.
+- The first cause has no name but intellect, and that only by a shared word (st 8.5).
+- cn names "חלק ב' פרק עשירי" for words that stand in ch. 6; st "פרק פ"ט" for words of our 70 (his ס"ט).

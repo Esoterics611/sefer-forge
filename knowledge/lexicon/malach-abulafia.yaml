@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מלאך (אבולעפיה)
+forms:
+- מלאך
+- מלאכים
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: שליח. כל כח הפועל במציאות, וכל נמצא זולת השם, נקרא מלאך; המלאכים בעצם הם השכלים הנפרדים. כל שכל מלאך
+    ולא כל מלאך שכל.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '8.2'
+    quote: שכל כח ימצא במציאות הוא מלאך
+  - work: sitrei-torah-pdf
+    ref: '8.5'
+    quote: כי כל שכל מלאך ולא כל מלאך שכל
+  - work: moreh-nevuchim
+    ref: Part 2.6.4
+    quote: כי הכוחות כולם מלאכים
+related:
+- metatron-sar-hapanim
+- sibah-hatchala-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh
