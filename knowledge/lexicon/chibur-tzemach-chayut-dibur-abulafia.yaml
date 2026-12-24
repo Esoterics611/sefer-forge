@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חיבור, צמח, חיות, דיבור (אבולעפיה)
+forms:
+- חיבור צמח חיות דיבור
+category: פילוסופיה (אבולעפיה)
+senses:
+- meaning: ארבעת הכוחות שמהם כל ההויה, הבאים מן הגלגל; באדם נמצאו ארבעתם יחד. כנגד המחצבים, הנפש הצומחת, החיה והמדברת
+    שבמורה. חבור = גבורה = רי"ו, אותיות ע"ב השמות.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '7.5'
+    quote: אלה הארבעה כוחות שמהם כל ההויה
+  - work: sitrei-torah-pdf
+    ref: '7.4'
+    quote: ועל כן נקרא הכח ההוא חבור וסודו בגימטריא גבור"ה
+  - work: moreh-nevuchim
+    ref: Part 2.10.4
+    quote: כח הוית המחצבים
+related:
+- sibah-hatchala-abulafia
+- shalosh-harkavot-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

@@ -7,6 +7,7 @@ mitnabim     the letters of בנים אתם moved to מתנבאים (חיי הנ
 brothers     קין, הבל ושת (חיי הנפש 4.5) and the three powers of the soul (the Guide II:10)
 camps        the four banners and the four faces (חיי הנפש 5.7-5.8)
 mazalot      the twelve signs by element, and the pairs of day and night (סתרי תורה 5.7)
+sibot        the near cause and the far cause (מורה א, סט)
 tekufot      the year as one day, its four turnings (חיי הנפש 6.15)
 tekiot       the three sounds of the shofar (סתרי תורה 6.13)
 grasps       the three grasps and the three joinings of חיי הנפש 3.3
@@ -133,6 +134,23 @@ def mazalot():
     return svg(w, 316, body)
 
 
+def sibot():
+    """The chain of movers of the Guide 1.69: ה moves ד, ד moves ג, ג moves ב, ב moves א."""
+    w, h, y = 470, 120, 58
+    body, xs = [], [410, 322, 234, 146, 58]
+    for x, letter in zip(xs, "הדגבא"):
+        first = letter == "ה"
+        body.append(f'<circle cx="{x}" cy="{y}" r="22" fill="{PALE if first else "white"}" stroke="{INK}" stroke-width="{1.8 if first else 0.9}"/>')
+        body.append(text(x, y + 7, letter, 20, True))
+    for a, b in zip(xs, xs[1:]):
+        body.append(f'<line x1="{a - 24}" y1="{y}" x2="{b + 32}" y2="{y}" stroke="{INK}" stroke-width="1.3"/>')
+        body.append(f'<path d="M {b + 25} {y} l 9 -5 l 0 10 Z" fill="{INK}"/>')
+        body.append(text((a + b) / 2, y - 9, "מניע", 11.5, fill="#444"))
+    body.append(text(xs[0], y + 44, "הסיבה הרחוקה", 13, True))
+    body.append(text(xs[3], y + 44, "הסיבה הקרובה", 13, True))
+    return svg(w, h, body)
+
+
 def tekufot():
     """The year as one day: the four turnings at its four quarters (חיי הנפש 6.15)."""
     w, h, c, q = 470, 270, (235, 135), 92
@@ -198,7 +216,7 @@ def grasps():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot)
+    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot)
     for f in FIGURES:
         (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
     print(len(FIGURES), "figures →", OUT)

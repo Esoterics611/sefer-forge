@@ -52,9 +52,19 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 4.8 | s 6.13-6.14 | Sons and servants; the shapes of the sounds; the command's body and soul | the sounds drawn |  | ☑ |
 | 4.9 | s 6.15 | The secret of the תקיעות; waking; Amalek; the book | 26 x 26 and its eight phrases |  | ☑ |
 
-## 0, 5-14: to read and plan
+## 5. התחלה וסבה
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 5.1 | m 1.5, 1.13, 1.16, 1.17, 1.28, 1.43, 1.69 | Preparation before gazing; רגל as cause; צור; matter, form, privation; the first cause: maker, form, end | the four causes in the chair and in the world | the chair of 1.69 | ☑ |
+| 5.2 | m 1.70, 1.72, 2.0, 2.4, 2.10, 2.12, 2.20, 2.21, 2.30 | The sphere as beginning; the active intellect; no chance; first and beginning | the chain of causes drawn; the 17 chapters in a table, a phrase of each | סוד ג and ד for 2.26 and 2.48 | ☑ |
+| 5.3 | n 7.1-7.2 | How to read a chapter that names neither word; 'רגלך', your cause | which words of chapter 5 answer him |  | ☑ |
+| 5.4 | s 7.1-7.4 | The hindrances as causes; six degrees; the body and its joining | the premise he builds on; 216 | 2.0.22; סוד ג | ☑ |
+| 5.5 | s 7.5-7.7 | Four powers; what remains after death; the acquisition that is not lost | the four beside the Guide's four; the Guide on what remains | 1.70.4, 2.4.3 | ☑ |
+
+## 0, 6-14: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 5.1 | n 7, s 7 | התחלה וסבה (to read) |  |  | ☐ |
+| 6.1 | n 8, s 8 | מלאך ושכל (to read) |  |  | ☐ |

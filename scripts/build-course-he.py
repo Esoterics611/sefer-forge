@@ -104,7 +104,8 @@ def heb(n: int, marks: bool = True) -> str:
 def addresses(work: str, a: str, b: str | None) -> list[str]:
     """The paragraph addresses from a to b (same chapter), or a alone."""
     if work == WORKS["moreh"]:                         # {{moreh 1.2.5}} = part I, chapter 2, paragraph 5
-        part = lambda x: "Prefatory Remarks" + x[1:] if x.startswith("0.") else "Part " + x      # noqa: E731
+        # {{moreh 0.10}} = the Rambam's opening; {{moreh 2.0.22}} = the premises that open part II
+        part = lambda x: "Prefatory Remarks" + x[1:] if x.startswith("0.") else "Part " + re.sub(r"^(\d)\.0\.", r"\1.Introduction.", x)      # noqa: E731
         a, b = part(a), b and (part(b) if "." in b else b)
     if not b:
         return [a]
@@ -150,6 +151,8 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
         return f"{title}, {where}" + (f", עמ' {p}" if p else "")
     if key == "moreh":
         g, c = a.split(".")[:2]
+        if c == "0" and g != "0":
+            return f"{title}, חלק {heb(int(g))}, ההקדמות"
         return f"{title}, פתיחה" if g == "0" else f"{title}, חלק {heb(int(g))} פרק {heb(int(c))}"
     if key in ("tz", "maf", "otzar", "st", "nefesh", "sitrei"):
         p = page_of(work, a, phrase)
@@ -175,6 +178,7 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
 def short(c: str) -> str:
     """A citation of the Guide inside a line: מורה א, ב."""
     c = c.replace("מורה נבוכים, פתיחה", "מורה, פתיחה")
+    c = re.sub(r"^מורה נבוכים, חלק (\S+?)', ההקדמות$", r"מורה \1, ההקדמות", c)
     return re.sub(r"^מורה נבוכים, חלק (\S+?)' פרק (.+)$", lambda m: f"מורה {m[1]}, " + re.sub(r"['\"]", "", m[2]), c)
 
 

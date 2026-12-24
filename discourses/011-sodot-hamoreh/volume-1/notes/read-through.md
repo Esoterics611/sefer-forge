@@ -69,3 +69,17 @@ Every page read at reading size in the first print; after the corrections the wh
 
 Left open, and written in understanding.md: II 45 in the list; "ד"ד"; "מ"ן הפ"ט".
 Not done: a reading by someone who did not write it.
+
+## Secret ה (sodot-hamoreh-1-05.pdf, 16 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; the pages changed after it (2, 5, 8, 11) read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| before printing | a table of the chair's four causes, which the Rambam lists in one line | cut |
+| 2 | loose lines, the citations breaking them | reworded, shorter |
+| 3, 8 | three lines beginning with a dash (the proof) | the dash kept with the word before it |
+| 5 | a caption that repeated the drawing's labels | it now says what the drawing shows |
+| 8 | a passage whose "הוא" was Aristotle, unnamed; a line doubled in the digital text of ב, ל | begun later; stepped around |
+
+Left open, and written in understanding.md: "כ"ו פעמים הפעולה בידו".
+Not done: a reading by someone who did not write it.

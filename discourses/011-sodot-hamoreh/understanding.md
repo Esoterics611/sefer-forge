@@ -121,3 +121,19 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
   verses have six, and he halves ו' for the three.
 - Not settled: "ז' שנות העיבור ד"ד" (cn 6.14); "סוד מ"ן הפ"ט ... די"ן המשפ"ט" (st 6.12), hidden by him on purpose; "כ"ל המצו"ת רו"ח הקד"ש" (st 6.8): not
   equal in number (591, 623).
+
+## א, סוד ה: התחלה וסבה (cn 7, st 7)
+- Short in both, and he says why: the Rambam opened it himself (st 7.3). So the Guide's chapters carry this secret.
+- **cn teaches how to read the lists** (7.2): when a chapter he names has neither word, look for what in it is a cause. Chapter 5 is his example: one
+  must prepare causes in learning before gazing at "המחנה הקדוש האלהי" (the Rambam's own words, mn 1.5.5). "שמור רגלך": רגל is סיבה (mn 1.28.1).
+  This is a rule for every list in both books.
+- **The seventeen chapters**, a phrase of each, are in a table in the secret.
+- God is maker, form and end of the world (mn 1.69.3); st 7.6 says the three of the active intellect toward man's intellect.
+- st 7.3: six degrees (as the throne's, cn 5.2); privation is a beginning only by accident (mn 1.17.2); separate things are not counted but as causes and
+  effects (premise 16, mn 2.0.22).
+- **Four powers** (st 7.5): חיבור, צמח, חיות, דיבור = mn 2.10.4's four. What is joined returns to them, "חוזרים חלילה כגלגל" (mn 1.72.4).
+- **What remains after death** (st 7.6): neither body nor any of the four, but the intellect in act; mn 1.70.4, which is why ס"ט (our 70) is in his list.
+- Reckonings, computed: 216 = חבור, גבורה, אריה, רי"ו, זוג קדמון, בחור, ברוח, סבוב מציאה, בכח הממציא, פועל בכח, פעלו בכח = 72 × 3; 138 = צמח, חלק,
+  נפח; 354 = חבור צמח = רוח בצמח (this last is ours: he sets the words side by side without marks, "ושניהם חיבור צמח רוח בצמח").
+- Not settled: "כ"ו פעמים הפעולה בידו" (st 7.4).
+- Sefaria's text of mn 2.30.1, 2.30.4 and 2.30.7 repeats a line; the passage printed steps around it.
