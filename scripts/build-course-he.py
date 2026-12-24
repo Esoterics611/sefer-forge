@@ -299,6 +299,10 @@ def mend_chart(piece: str, how: dict) -> str:
     m = BCP.RP.CHART.search(piece)
     if not m:
         return piece
+    if how.get("set"):                                 # the rows as the page has them (`_` an empty cell), letters checked
+        if re.sub("[^א-ת]", "", how["set"]) != re.sub("[^א-ת]", "", m.group(2)):
+            PROBLEMS.append(f"charts: the letters of “{how['set']}” are not the chart's")
+        return piece[:m.start()] + "⟦טבלה: " + how["set"].replace("_", "\u200f") + "⟧" + piece[m.end():]
     cells = lambda body: [[c.strip() for c in r.split("|") if c.strip()] for r in re.split(r"\s+/\s+", body)]
     rows = cells(m.group(2))
     rest = piece[m.end():]
@@ -352,6 +356,8 @@ def nusach_html(piece: str, num: str, mode: str | None) -> str:
                 first = False
             h = (square_html(x.group(2)) if x.group(1) == "טבלה" and "‖" in x.group(2)
                  else BCP.RP.chart_html(x.group(1), x.group(2), PROBLEMS, "text"))
+            if len(re.split(r"\s+/\s+", x.group(2))) <= 14:              # a short chart is not torn between two pages
+                h = h.replace('class="chart', 'class="chart whole', 1)
             if max(len(re.sub(r"[^א-ת]", "", r)) for r in re.split(r"\s+/\s+", x.group(2))) > WIDE_LETTERS:
                 h = h.replace('class="chart', 'class="chart wide', 1).replace(" wide wide", " wide")
             out.append(h)

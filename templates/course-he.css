@@ -154,6 +154,8 @@ table.long, .keep.long, .grid:has(> table.long), .small:has(> table.long) { brea
    A work's own tables (⟦טבלה⟧, ⟦שורות⟧) stand inside its text, in its type. */
 .nusach table.chart { font-family: "Frank Ruhl Libre"; font-size: 12.4pt; line-height: 1.4; margin: 2mm auto 3mm;
                       border-collapse: collapse; direction: rtl; }
+.nusach table.chart.whole { break-inside: avoid !important; }     /* a short chart is not torn between two pages */
+.nusach p.lead { break-after: avoid; }
 .nusach table.chart td { padding: 0.5mm 2.6mm; text-align: center; border: 0.4pt solid var(--mid); }
 .nusach table.chart.wide td { padding: 0.3mm 1mm; font-size: 10.5pt; }
 .nusach .chart.rows { margin: 1.5mm 0 3mm; line-height: 1.5; break-inside: avoid; }

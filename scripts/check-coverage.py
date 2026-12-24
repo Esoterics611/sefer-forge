@@ -27,7 +27,7 @@ if book.get("also"):                                   # a volume of two works, 
     letters = lambda s: re.sub(r"[^א-ת]", "", re.sub(r"[\u0591-\u05c7]", "", s))      # noqa: E731
     paras = lambda cls: [html.unescape(re.sub(r'<span class="pn">.*?</span>|<[^>]+>', " ", x))                      # noqa: E731
                          for d in re.findall(rf'<div class="{cls}[^"]*">(.*?)</div>', page, re.S)
-                         for x in re.findall(r"<p[^>]*>(.*?)</p>", d, re.S)]
+                         for x in re.findall(r"<(?:p|td)\b[^>]*>(.*?)</(?:p|td)>", d, re.S)]      # a chart of the text: its cells
     pieces = paras("nusach")
     got, want, at = letters(" ".join(pieces)), "", 0
     files = [f for part in book["parts"] if part.get("numbered", True) for f in part["files"]]

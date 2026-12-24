@@ -113,9 +113,21 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 10.4 | n 12.7-12.9 | Four redemptions, four oaths; אם and מה | the four in a table; 86, 112, 91 | cn 10.5; mn 2.30.26 | ◐ |
 | 10.5 | s 12 | The Name's explanation; the nine accidents; prophets, wise men, the high priest | 118, 516, 22 | mn 1.63.3 | ◐ |
 
-## 0, 11-14: to read and plan
+## 11. שם העצם
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 11.1 | m 1.61-64 | The one Name not derived; the names of 4, 12 and 42 and what was taught with them; the Name, the word, the glory | the Guide against name-writers beside a reader who joins letters |  | ◐ |
+| 11.2 | n 13.1-13.4 | The Name's twelve turnings, not body and not a power in body; the four hidden letters; half the Name | 156, 312, 26; the hidden letters drawn |  | ◐ |
+| 11.3 | n 13.5-13.7 | The Name in Torah, Prophets, Writings; two, three, six and twelve; past, present and to come | 44, 26; the counts in a table; Gross's drawing | mn 1.62, 1.63 | ◐ |
+| 11.4 | s 13.1-13.6 | Ezekiel and the half of the Name; time and speech; אלהים יראה לו השה; the twelve set out | 156, 216, 513, 676; the twelve in a grid | cn 13.2 | ◐ |
+| 11.5 | s 13.7-13.8 | The signs of the seasons; the turning of night and day | the sixteen seasons computed | otzar 13.41, 13.76; notes/tools/tekufot.py | ◐ |
+| 11.6 | s 13.9-13.13 | The Name's number and the fathers; 951; the name of 42 | each chain in a box; the 42 opened | mn 1.62.3-4 | ◐ |
+| 11.7 | s 13.14-13.18 | The three verses and the name of 72 | the 72 woven from his table; 1000, 710, 931 | chayei 1.34 | ◐ |
+
+## 0, 12-14: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 11.1 | n 13, s 13 | שם העצם (to read) |  |  | ☐ |
+| 12.1 | n 14, s 14 | דיבור (to read) |  |  | ☐ |

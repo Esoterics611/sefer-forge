@@ -221,3 +221,26 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - **His chapter numbers**: "פרק כ"ז ... פרק כ"ח בחלק ראשון" (cn 12.3) are by their matter his ס"ז and ס"ח (our 68, 69): a slip of כ for ס in the print, left.
   cn's list has כ"ט (our 30, אכול) where st has כ' (רם); mn 1.20.5 speaks of the attributes, 1.30 does not: כ' fits.
 - "ובא או מורה מוחלט בלא אם" (12.7), "הכבוד הזיוי והכבוד הזיוי הוא" (12.8): not settled.
+
+## א, סוד יא: שם העצם (cn 13, st 13)
+- **The answer to mn 1.61.4**: the Rambam calls the names of the amulets madness, letters that show no matter. st 13.7 takes his measure ("אינן כלום אצלנו") and shows
+  that even אלד"א בלה"ו גיו"א דיז"ו, which look like madness, show a matter to one who received it. So every name in this secret is opened to what it shows.
+- **Twelve turnings** (13.2): 12 × 26 = 312 = אינו גוף (156) + ולא כח בגוף (156). Ezekiel's name is 156, half (st 13.3): "מי ששמו כולל חצי השם"; he is not named, only
+  his verse is given.
+- **Half the Name is as the whole** (13.4): יו"ד ה"א = 26; its ד and א joined are ה, and so the letters are יהוה. Matter and form, each half of what is.
+  "הוד והד", "הוד ואב" are by the number "הוד ואד" (26): אד the matter, הוד its form.
+- אהי"ה and יהו"ה are the future of היה and of הוה: the Name is of what will be (13.5). Two, three, six, twelve Names together.
+- מדת = מדה דרך תאר, מלה דבור תיבה; what is left is נפש (430) and דרכי יהוה (260) (13.7).
+- st: **אלהים יראה לו השה לעולה בני**: מדת הדין 513 = השה לעולה בני; heads איל הלב; ends backward י"ה ה"ו ה"ם (the print "ה"ה"). 216 = 3 × 72 by יראה.
+- **The seasons, computed** (`notes/tools/tekufot.py`): from ליל ד', first hour, by 91 days and 7½ hours, come his four signs, אזג"י ואט"ד, ב'ג'ד'ה' for the next four
+  years, and the night and day of each season (13.8); so too otzar 13.76. The signs that close 13.7 (ליל"י ליל"י ...) are the first two years, ליל"י for one that
+  opens by night and ילי"ל by day (our reading; it fits all four).
+- "אמ"ש ואש"ם בהרכבת ש"ם בש"ם" = 682 = מעשה מרכבה = חשבון האיש; פרגוד = ר"ד (צדיק) + דיעה.
+- **Chains, every one computed** (`notes/tools/heshbon-11.py`): 951 (17 phrases), 931 (30), 710, 975, 1000, 1026, 1113, 796, 676. One phrase falls out of its chain: משכיל
+  ישראל, 941 (13.9), not put in the box.
+- The 42: heads אקנ"ב חי"ש, ends תקע"ג שנ"ץ, the inner four letters by pairs (4-2, 1-3). ו"ו וו"ו ו"ו = seven vavs = 42.
+- **The 72 from his own table** (13.15-13.16): the first verse straight, the second backward, the third straight; the letters give והו ילי סיט עלם ... מום, and ג is the
+  one letter not in them, as he says. "ובאו תחתיו שלשה פסוקים": ג is three.
+- Not settled: "וי"ה במספרו וכפלו השם במבטאו" (cn 13.5); "אד"ם ס"ר" (st 13.9); the word of seven heads א'ח'ח'ל'ו'ל'ת' (st 13.13), which he says no one could open without
+  receiving it; "ובסוד האזי"ו ל"ך ... רביעיתו" (st 13.6).
+- Slips of the print, left: "יו"ד ה"ה" (cn 13.4, by the matter יו"ד ה"א); the mnemonic of the eleven serving letters is missing (cn 13.2).

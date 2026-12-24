@@ -15,6 +15,8 @@ tekiot       the three sounds of the shofar (סתרי תורה 6.13)
 grasps       the three grasps and the three joinings of חיי הנפש 3.3
 imma         אם מה turned to מם הא (חיי הנפש 12.7)
 mieleh       מי אלה turned to אלהים (חיי הנפש 12.8)
+chatzi       יוד הא turned to הוא די, and the Name made of it (חיי הנפש 13.4)
+shalosh      the first six of the 72, from the three verses (סתרי תורה 13.15-13.16)
 tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
 kanfayim     שש כנפים turned to כשש פנים (סתרי תורה 11.3)
@@ -102,6 +104,45 @@ def imma():
 
 def mieleh():
     return turn("מי אלה", "אלהים", 86)
+
+
+def chatzi():
+    """יו"ד ה"א: ד and א joined are ה, and the four letters are the Name (חיי הנפש 13.4)."""
+    assert VAL["ד"] + VAL["א"] == VAL["ה"] and sum(VAL[c] for c in "יודהא") == 26
+    w, body = 330, []
+    top = [(c, 285 - 60 * i) for i, c in enumerate("יודהא")]
+    low = [(c, 255 - 60 * i) for i, c in enumerate("יהוה")]
+    to = {0: 0, 1: 2, 3: 1, 2: 3, 4: 3}                                 # י to י, ו to ו, ה to ה, and ד with א to the last ה
+    for i, (c, x) in enumerate(top):
+        hot = c in "דא"
+        body.append(f'<line x1="{x}" y1="56" x2="{low[to[i]][1]}" y2="142" stroke="{INK if hot else SOFT}" stroke-width="{1.8 if hot else 1}"/>')
+    for row, y, ly in ((top, 38, 14), (low, 160, 192)):
+        for i, (c, x) in enumerate(row):
+            hot = (row is top and c in "דא") or (row is low and i == 3)
+            body.append(f'<rect x="{x - 18}" y="{y - 18}" width="36" height="36" fill="{PALE if hot else "white"}" stroke="{INK}" stroke-width="0.9"/>')
+            body.append(text(x, y + 8, c, 23, True))
+            body.append(text(x, ly, VAL[c], 12, fill="#444"))
+    return svg(w, 200, body)
+
+
+def shalosh():
+    """The heads of the three verses, the middle one read from its end, and the names they give together."""
+    a, b, c = ("ויסעמל", "הלילהל", "ויטמשה")
+    names = [x + y + z for x, y, z in zip(a, b, c)]
+    assert names == ["והו", "ילי", "סיט", "עלמ", "מהש", "ללה"], names
+    w, body = 470, []
+    for r, (row, says) in enumerate(((a, "ויסע, ישר"), (b, "ויבא, הפוך"), (c, "ויט, ישר"))):
+        y = 34 + 48 * r
+        body.append(text(462, y + 6, says, 14, anchor="start"))
+        for i, ch in enumerate(row):
+            x = 340 - 58 * i
+            body.append(text(x, y + 8, ch, 23, True))
+    for i, n in enumerate(names):
+        x = 340 - 58 * i
+        body.append(f'<rect x="{x - 21}" y="8" width="42" height="148" fill="none" stroke="{INK}" stroke-width="0.9"/>')
+        body.append(text(x, 188, n[:-1] + n[-1].replace("מ", "ם") if n != "מהש" else n, 19, True))
+    body.append(text(462, 187, "השם", 14, anchor="start"))
+    return svg(w, 200, body)
 
 
 def tnuot():
@@ -282,7 +323,7 @@ def grasps():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh)
+    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh)
     for f in FIGURES:
         (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
     print(len(FIGURES), "figures →", OUT)

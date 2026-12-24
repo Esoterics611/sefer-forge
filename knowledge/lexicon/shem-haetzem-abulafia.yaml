@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שם העצם (אבולעפיה)
+forms:
+- שם העצם
+- שם המיוחד
+- שם המפורש
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'השם המיוחד, המורה על העצם; הוא ושמו דבר אחד. המניין של שמות העצם הוא ספר תורה (951): השם, העצם והשכל
+    דבר אחד.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '13.2'
+    quote: דע כי הבורא ית' הוא ושמו דבר אחד
+  - work: sitrei-torah-pdf
+    ref: '13.9'
+    quote: כי ש"ם העצ"ם כל"ו שכ"ל כמו שתבין כי ש"ם השכ"ל כל"ו עצ"ם
+  - work: moreh-nevuchim
+    ref: Part 1.61.6
+    quote: ושהוא לבדו הוא המורה על העצם מבלתי שיתוף ענין אחר
+related:
+- shem-hatoar-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

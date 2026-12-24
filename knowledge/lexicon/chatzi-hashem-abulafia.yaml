@@ -1,0 +1,21 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חצי השם ככל השם
+forms:
+- חצי השם
+- יו"ד ה"א
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'חצי השם במילואו, יו"ד ה"א, הוא 26 כמניין השם כולו. ד"א שבו הן ה, וארבע האותיות הן יהוה. כן החומר והצורה:
+    כל אחד חצי המציאות, ובהימצא החצי נמצא הכל.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '13.4'
+    quote: ועל כן חצי השם ככל השם
+  - work: chayei-hanefesh-pdf
+    ref: '13.4'
+    quote: ואמנם שים ד"א לבד ונשאר יה"ו. עשה משנים אות אחת יבא ה'
+related:
+- shem-haetzem-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

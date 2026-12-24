@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שנים עשר צירופי השם
+forms:
+- י"ב צירופים
+- צירופי השם
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'יהוה מצטרף לשנים עשר סדרים, כי הה"א כפולה. מניינם יחד 312, שני חצאים שווים: אינו גוף (156), ולא כח בגוף
+    (156). שם יחזקאל (156) הוא חציים.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '13.2'
+    quote: ומספר חשבון אותיותיהם בכללם הוא, אינ"ו גו"ף ול"א כ"ח בגו"ף
+  - work: sitrei-torah-pdf
+    ref: '13.3'
+    quote: מי ששמו כולל חצי השם המצורף בי"ב צירופי קודש
+  - work: sitrei-torah-pdf
+    ref: '13.8'
+    quote: ואם השתים דומות היא בונה י"ב בתים
+related:
+- shem-haetzem-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

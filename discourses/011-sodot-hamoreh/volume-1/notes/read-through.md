@@ -148,3 +148,19 @@ Every page read at reading size (as 20 pages); after the corrections pages 2-5 a
 | 20 | the closing alone on a page | on page 19 |
 
 Not done: a reading by someone who did not write it.
+
+## Secret יא (sodot-hamoreh-1-11.pdf, 34 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; after the corrections pages 18-34 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 13 | a drawing the import had flattened | set as Gross prints it (his p. עא, looked at) |
+| 18 | sums with no word of what they are | said beside them |
+| 20, 27, 29, 34 | lines of mine that repeated or were not exact | written again |
+| 23 | the signs that close 13.7 not explained | read by the table of the seasons |
+| 25, 26 | two cuts in the middle of a sentence | moved |
+| 30, 31 | a table of the text torn after its first row | a short table is now kept whole (the build) |
+| 33 | "the letter not in the name is ג" without its point | three, and in its place three verses |
+
+The letter check did not read tables inside the text; it does now (and passes for secrets 3-6 and 11).
+Not done: a reading by someone who did not write it.
