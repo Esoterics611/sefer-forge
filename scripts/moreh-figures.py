@@ -3,6 +3,8 @@
 
     python scripts/moreh-figures.py      → discourses/011-sodot-hamoreh/volume-1/figures/*.svg
 
+mitnabim     the letters of בנים אתם moved to מתנבאים (חיי הנפש 4.6)
+brothers     קין, הבל ושת (חיי הנפש 4.5) and the three powers of the soul (the Guide II:10)
 grasps       the three grasps and the three joinings of חיי הנפש 3.3
 lamud        the letters of צלם ודמות moved to למוד מצות (סתרי תורה 3.4), each letter's line computed
 """
@@ -25,11 +27,11 @@ def svg(w, h, body):
             f'font-family="Frank Ruhl Libre, David Libre, serif">\n' + "\n".join(body) + "\n</svg>\n")
 
 
-def lamud():
-    a, b = "צלם ודמות", "למוד מצות"
-    assert sorted(a.translate(PLAIN)) == sorted(b.translate(PLAIN))
-    assert sum(VAL.get(c, 0) for c in a) == sum(VAL.get(c, 0) for c in b) == 616
-    w, step, size = 470, 48, 36
+def turn(a, b, total, w=None):
+    """The letters of a moved to b, a line for each letter."""
+    assert sorted(a.replace(" ", "").translate(PLAIN)) == sorted(b.replace(" ", "").translate(PLAIN))
+    assert sum(VAL.get(c, 0) for c in a) == sum(VAL.get(c, 0) for c in b) == total
+    w, step, size = w or 38 * 2 + 48 * (len(a.replace(" ", "")) - 1) + 22 * max(a.count(" "), b.count(" ")), 48, 36
     def places(s, y):
         x, out = w - 38, []
         for c in s:
@@ -51,6 +53,34 @@ def lamud():
             body.append(text(x, y + 8, c, 23, True))
             body.append(text(x, y + ly, VAL[c], 12, fill="#444"))
     return svg(w, 236, body)
+
+
+def lamud():
+    return turn("צלם ודמות", "למוד מצות", 616, 470)
+
+
+def mitnabim():
+    return turn("בנים אתם", "מתנבאים", 543)
+
+
+def brothers():
+    """קין, הבל ושת by the words of חיי הנפש 4.5, over the powers of the soul in the Guide II:10."""
+    w, body = 470, []
+    cols = [(385, "קין", ["עובד אדמה", "כוחותיו מתים,", "אך הם בעלי צמיחה"], "הנפש הצומחת"),
+            (235, "הבל", ["רועה צאן", "כוחותיו חיים עמו"], "הנפש החיה"),
+            (85, "שת", ["נולד בצלם", "בו התקיים המציאות"], "הנפש המדברת")]
+    body.append(f'<rect x="175" y="6" width="120" height="30" fill="white" stroke="{INK}" stroke-width="0.9"/>')
+    body.append(text(235, 27, "אדם וחוה", 17, True))
+    for x, name, says, power in cols:
+        strong = name == "שת"
+        body.append(f'<path d="M235 36 V52 H{x} V68" fill="none" stroke="{INK}" stroke-width="0.9"/>')
+        body.append(f'<rect x="{x - 66}" y="68" width="132" height="98" fill="{PALE if strong else "white"}" stroke="{INK}" stroke-width="0.9"/>')
+        body.append(text(x, 92, name, 20, True))
+        for i, t in enumerate(says):
+            body.append(text(x, 114 + i * 18, t, 13))
+        body.append(f'<line x1="{x}" y1="166" x2="{x}" y2="184" stroke="{SOFT}" stroke-width="0.9" stroke-dasharray="3 3"/>')
+        body.append(text(x, 202, power, 14.5, True))
+    return svg(w, 214, body)
 
 
 def grasps():
@@ -78,6 +108,7 @@ def grasps():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    for f in (lamud, grasps):
+    FIGURES = (lamud, grasps, mitnabim, brothers)
+    for f in FIGURES:
         (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
-    print("2 figures →", OUT)
+    print(len(FIGURES), "figures →", OUT)

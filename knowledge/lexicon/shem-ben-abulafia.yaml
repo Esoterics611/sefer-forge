@@ -1,0 +1,31 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שם בן כך וכך אותיות (לשון "בן")
+forms:
+- שיתוף שם בן
+- שם בן ארבע אותיות
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: '"שם" הוא לשון שממה וחורבן, "בן" לשון בינה ובניין; האדם מורכב משניהם. בן הוא כל עלול, שפע או כח חזק,
+    ובת כח שפל. התלמיד שמשיג מה שאותיות השם מורות הוא הבן האמיתי ומתקיים בו.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '4.3'
+    quote: שם מלשון שממה וחורבן, ובן הוא מלשון בינה ובניין
+  - work: sitrei-torah-pdf
+    ref: '4.4'
+    quote: שכל דבר שהוא עלול או שפע או כח וכיוצא בהם יקרא בן
+  - work: chayei-hanefesh-pdf
+    ref: '4.6'
+    quote: ילמד כל תלמיד אשר הוא הבן האמיתי
+  - work: moreh-nevuchim
+    ref: Part 1.62.1
+    quote: חכמים מוסרין אותו לבניהם ולתלמידיהם פעם אחת בשבוע
+  - work: moreh-nevuchim
+    ref: Part 1.7.2
+    quote: כאילו הוליד האיש ההוא
+related:
+- tzelem-udmut-abulafia
+- sechel-hapoel
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

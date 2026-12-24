@@ -389,7 +389,7 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
             end = span[1]
             end += len(re.match(r"[\u05b0-\u05c7]*[\])\"'.,:;?!]*", t[end:]).group(0))     # the marks that close the words
             end += len(re.match(r"(?:\s*\([א-ת]+(?: [א-ת]+)?,? [א-ת]{1,3}['\"״׳]?[א-ת]?['׳]?(?:, ?[א-ת]{1,3})?\)(?![א-ת])[.,:]?)?", t[end:]).group(0))   # its verse
-            if COMPLETED:
+            if COMPLETED or key in ("nefesh", "sitrei"):
                 ref = re.match(r"\s*\((?:שם|[^()]{4,30}['.:]|[^()]{3,14}, [^()]{1,8}|[א-ת\"]+ [א-ת]{1,3}' [א-ת]{1,3})\)[.,:]*", t[end:])   # its verse, in either form
                 end += len(ref.group(0)) if ref else 0
             else:

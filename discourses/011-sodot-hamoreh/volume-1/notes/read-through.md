@@ -19,3 +19,18 @@ easy, does it give insight, is anything padding or made up, does it look good.
 
 Left as it is, not explained because no source in hand says it: why the names are לילית and יומית (n 3.3); "ועליהם בנה חדרי בינה" (s 3.4).
 Not done: a reading by someone who did not write it.
+
+Later the same day: p. 11, his word on the name לילית brought from סוד ב (s 4.6); the page looked at again.
+
+## Secret ב (sodot-hamoreh-1-02.pdf, 21 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; the pages changed after it (8-13) looked at again.
+
+| Pages | Found | Done |
+|---|---|---|
+| before printing | seven lines of explanation that repeated the text or went beyond it (the father says, the son answers; קין "not alive"; eating by both senses) | cut or corrected |
+| 7 | a line that did not say clearly what it meant, and was not his | cut |
+| 8-9 | a long run with no stop | two headings, from the text's own words |
+| 11-12 | the heading הנחש stood before the last words on קין; "וקוץ ודרדר" given to קין with no word | moved; a line with the Guide's use of the verse |
+| 13 | a table inside a sentence of the source | moved after its stop |
+
+Left open, and written in understanding.md: "כ' הוויות"; "האחד מלך".

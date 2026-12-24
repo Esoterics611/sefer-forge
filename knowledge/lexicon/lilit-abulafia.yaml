@@ -1,0 +1,19 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: לילית (אבולעפיה)
+forms:
+- לילית
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: אשת אדם הראשונה לפי הקבלה; אין לה פשט בתורה. שמה מן יללה ומן לילה, ולפי הסוד מספרו נפש האדם (480).
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '4.6'
+    quote: והוא שם נלקח מן יללה ומן לילה, ואם הוא לסוד מספרו נפש האדם
+  - work: chayei-hanefesh-pdf
+    ref: '3.3'
+    quote: כי שם הראשונה לילית ושם השנית יומית
+related:
+- kayin-hevel-shet-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

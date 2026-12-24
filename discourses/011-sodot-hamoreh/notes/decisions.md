@@ -9,6 +9,8 @@
 | 2026-12-24 | How much of Abulafia prints | Every word of חיי הנפש and סתרי תורה, three volumes by the Guide's three parts; given to him one secret at a time, each its own PDF | Ronnie (asked) |
 | 2026-12-24 | How much of the Rambam prints | The passages the secret rests on, his own words in whole sentences, at the head of each secret, with the reference of every other chapter Abulafia names; short chapters whole | Ronnie (asked) |
 | 2026-12-24 | ספר הגאולה | Go on with the two books; if its Hebrew turns up its passages are added to their secrets | Ronnie (asked) |
+| 2026-12-24 | The form of secret א, asked "is this form right for the other 35 secrets, so I can go on to secret ב?" | "Go on to secret ב" | Ronnie (asked; the words of a button, so his approval to go on, not to publish) |
+| 2026-12-24 | How to go on after secret ב | "continue autonomously keeping me updated in detail": secret after secret, each checked and sent, a detailed word at each step | Ronnie |
 
 ## Waiting for him
-- Secret א (17 pages, output/course/sodot-hamoreh-1-01.pdf): his word on the form before the next ones are written the same way.
+- Nothing now.
