@@ -51,6 +51,7 @@ import html
 import importlib.util
 import re
 import subprocess
+import shutil
 import sys
 from pathlib import Path
 
@@ -764,6 +765,12 @@ def main(argv: list[str]) -> int:
 
 def report(pdf: Path) -> int:
     print(f"→ {pdf.relative_to(ROOT)}")
+    # output/ is not in git: a book whose book.yaml says `keep_pdf: true` keeps its printed PDFs in the repo, in pdf/
+    # beside its chapters (Ronnie, 2026-12-24: "i hope you saving these pdf to the repo").
+    if yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8")).get("keep_pdf"):
+        (BOOK / "pdf").mkdir(exist_ok=True)
+        shutil.copyfile(pdf, BOOK / "pdf" / pdf.name)
+        print(f"  kept: {(BOOK / 'pdf' / pdf.name).relative_to(ROOT)}")
     # Every build reports the pages cut short inside a chapter (Ronnie, 2026-12-11); the proof refuses them.
     spec = importlib.util.spec_from_file_location("proof_pdf", ROOT / "scripts" / "proof-pdf.py")
     proof = importlib.util.module_from_spec(spec)

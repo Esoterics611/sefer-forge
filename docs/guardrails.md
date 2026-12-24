@@ -91,6 +91,7 @@ these rules to protect me from you in the future." Read at the start of every se
 | (סודות מורה הנבוכים, 2026-12-24) Told him 14% of חיי הנפש was missing from the library, from a script's count, before looking at what the missing words were: another work bound in the same file | Claude, one step later | 11: a finding is looked at before it is told |
 | (same) Took texts for whole and exact because they were in the library: two of the works were OCR with one word in fifty wrong, while the exact text lay in the PDF of the same edition | Ronnie, who asked to make sure everything is complete | 16: at the start of a work, each text is checked whole (pages, a second copy) and the best copy is looked for |
 | (same) Went on with English translations of the works | Ronnie ("this is all in hebrew") | 17 |
+| (same) Wrote "committed and pushed" after each secret and did not say that its PDF was only in the container: `output/` is not in git | Ronnie ("i hope you saving thse pdf to the repo") | `keep_pdf: true` in the book's `book.yaml` keeps every built PDF in `pdf/`, in git; what is saved is said by name |
 
 ## What holds them
 

@@ -11,6 +11,8 @@
 | 2026-12-24 | ספר הגאולה | Go on with the two books; if its Hebrew turns up its passages are added to their secrets | Ronnie (asked) |
 | 2026-12-24 | The form of secret א, asked "is this form right for the other 35 secrets, so I can go on to secret ב?" | "Go on to secret ב" | Ronnie (asked; the words of a button, so his approval to go on, not to publish) |
 | 2026-12-24 | How to go on after secret ב | "continue autonomously keeping me updated in detail": secret after secret, each checked and sent, a detailed word at each step | Ronnie |
+| 2026-12-24 | The PDFs | "i hope you saving thse pdf to the repo": kept in `volume-1/pdf/`, in git, at every build | Ronnie |
+| 2026-12-24 | Publishing | "when yuo are done publish them to the site": to the site when the work is done; his own words, so his approval to publish then | Ronnie |
 
 ## Waiting for him
-- Nothing now.
+- Nothing now. (Told him that "done" is read as the whole work, or a whole volume if he says so; he can have the finished secrets go up sooner.)
