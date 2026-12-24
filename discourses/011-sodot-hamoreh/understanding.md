@@ -256,3 +256,12 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
   every language: "כל לשון צירוף".
 - **Three grades of the speaking power** (14.5): low man מושכל, בעל צלם משכיל as the sphere, בעל דמות שכל as the man above; brought to act all three are one, and he prophesies.
 - "מתמלל": spoken "מן קדם יי" (mn 2.33.4). "דבור איוב וחבריו" at the head of cn 14.2: a slip by its matter (דיבור וחבריו, "speech and its fellows"), left.
+
+## א, סוד יג: ממשלת הרוכב (cn 15, st 15)
+- mn 1.70: rider = ruler; he moves the ridden, is better than it and apart from it; "שוכן עליו", not "בו".
+- cn: **kingship and rule** as the Name and its remembrance: root and what follows. "כל מלך מושל ואין כל מושל מלך". ערבות is the firmament of the second day, in the second
+  degree; over it no body. "בראשית" = בהתחלה (mn 2.30.2), and the beginning is ערבות, by which He moves every body.
+- st: the rule was given first to the first matter from the Rider's side and flowed on; **"כל מעשה, עניין סודו ממשלה"**: מעשה 415 = ממשלה 415, and so this secret answers to
+  מעשה בראשית and מעשה מרכבה more than to any other. He keeps the rest for them (volumes 2 and 3).
+- Two camps, above and below, under one name (פמליא, בית דין, המקדש, ירושלים) or each under its own.
+- Gross's print of cn 15.3 ends in a comma, "מובנים מדברי הרב ז"ל,": printed so. Whether words are missing in the manuscript he used is not known.

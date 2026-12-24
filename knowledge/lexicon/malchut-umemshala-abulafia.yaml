@@ -1,0 +1,21 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מלכות וממשלה (אבולעפיה)
+forms:
+- מלכות וממשלה
+- השם והזכר
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: המלכות שורש והממשלה נמשכת אחריה, כשם והזכרון הנמשך אחריו. המלכות בשמו והממשלה בזכרו. כל מלך מושל, ואין
+    כל מושל מלך.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '15.2'
+    quote: וא"כ הנה המלכות בשמו והממשלה בזכרו
+  - work: chayei-hanefesh-pdf
+    ref: '15.2'
+    quote: וזה שכל מלך מושל ואין כל מושל מלך
+related:
+- rochev-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

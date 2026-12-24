@@ -177,3 +177,13 @@ Every page read at reading size; after the corrections pages 2-7, 10 and 11 read
 | 10 | a table heading that did not read as Hebrew | written again |
 
 Not done: a reading by someone who did not write it.
+
+## Secret יג (sodot-hamoreh-1-13.pdf, 8 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; after the correction page 8 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 7 | חיי הנפש ends on a comma | so in Gross's print (his p. עו, checked); left |
+| 8 | a table that set names side by side as if they were pairs; the text lists them | set by rows |
+
+Not done: a reading by someone who did not write it.

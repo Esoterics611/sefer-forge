@@ -133,9 +133,17 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 12.2 | n 14 | What Onkelos meant: the finger is the end; one of ten that holds all; the tablets and the tefillin | אצבע without א is צבע, אזרוע without א is זרוע | cn 6.4; sy 1.3 | ◐ |
 | 12.3 | s 14 | Speech in three places; speech is leading; man, sphere and the man above; Israel at Sinai | two tables | sy 1.1; mn 2.33, 3.13 | ◐ |
 
-## 0, 13-14: to read and plan
+## 13. ממשלת הרוכב
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 13.1 | m 1.70, 1.72, 2.5, 2.30, 3.2 | Rider is ruler, apart from what is ridden; the world as one man |  |  | ◐ |
+| 13.2 | n 15 | Kingship is the root and rule follows it, as the Name and its remembrance; ערבות; בראשית, by the beginning | a table of root and follower | bavli Chagigah 12b | ◐ |
+| 13.3 | s 15 | Every act is rule; two camps, above and below, under one name or two | 415; the names in a table |  | ◐ |
+
+## 0, 14: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 13.1 | n 15, s 15 | ממשלת הרוכב (to read) |  |  | ☐ |
+| 14.1 | n 16, s 16 | בלבול הדתות (to read) |  |  | ☐ |

@@ -1,0 +1,29 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: ממשלת הרוכב
+forms:
+- ממשלת הרוכב
+- רוכב שמים
+- רכיבה
+- ערבות
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'הרוכב הוא השליט: הוא מניע את הנרכב ונבדל ממנו. ערבות הוא הגלגל המקיף, ואין למעלה ממנו גוף. כל מעשה בטבע
+    הוא ממשלה הנשפעת מן הרוכב, ומעשה בחשבון ממשלה (415).'
+  rests_on:
+  - work: moreh-nevuchim
+    ref: Part 1.70.1
+    quote: כי הרוכב – מושל שולט על מורכבו
+  - work: moreh-nevuchim
+    ref: Part 1.70.3
+    quote: והוא ית׳ נבדל ממנו ואינו כח בו
+  - work: sitrei-torah-pdf
+    ref: '15.4'
+    quote: כי כל מעשה, עניין סודו ממשלה
+  - work: chayei-hanefesh-pdf
+    ref: '15.2'
+    quote: לא להורות שהוא צריך למי שישאהו, כי הוא ית' אשר הוא רוכב ושולט ומושל
+related:
+- kise-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh
