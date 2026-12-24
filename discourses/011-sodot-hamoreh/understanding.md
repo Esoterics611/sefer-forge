@@ -244,3 +244,15 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - Not settled: "וי"ה במספרו וכפלו השם במבטאו" (cn 13.5); "אד"ם ס"ר" (st 13.9); the word of seven heads א'ח'ח'ל'ו'ל'ת' (st 13.13), which he says no one could open without
   receiving it; "ובסוד האזי"ו ל"ך ... רביעיתו" (st 13.6).
 - Slips of the print, left: "יו"ד ה"ה" (cn 13.4, by the matter יו"ד ה"א); the mnemonic of the eleven serving letters is missing (cn 13.2).
+
+## א, סוד יב: דיבור (cn 14, st 14)
+- mn 1.65-66: speech of Him is His will or what is understood from Him; "באצבע אלהים" is by His will. The Rambam leaves one thing open: why Onkelos kept the finger ("ואינו
+  יודע מה הביאו לזה", 1.66.3). **cn 14 answers it**: the finger is the end (fingers are the body's ends, cn 6.4); Onkelos leaned on what is known of it in the Kabbalah. The
+  tablets were written for one end, that we live by His Torah.
+- Finger as one of ten, the tenth that holds all; so ten words, the first holding all, opening with א and closing with י ("אנכי").
+- אצבע without its א is צבע, אזרוע without its א is זרוע; the print has "שלא זרוע" for "של אזרוע".
+- "הלוחות הארבעה" with four colours: not a slip. ספר החשק 4.40 "ד' לוחות של הגוף ... בד' צבעים"; st 40.5 "ד' ליחותיו". The tablets are also the body's four humours.
+- st: speech is leading (וינהג, "ודבר"), and so speech without an end makes nature's work idle (mn 3.13.3, 3.25). The first matter is ready for every form as the tongue for
+  every language: "כל לשון צירוף".
+- **Three grades of the speaking power** (14.5): low man מושכל, בעל צלם משכיל as the sphere, בעל דמות שכל as the man above; brought to act all three are one, and he prophesies.
+- "מתמלל": spoken "מן קדם יי" (mn 2.33.4). "דבור איוב וחבריו" at the head of cn 14.2: a slip by its matter (דיבור וחבריו, "speech and its fellows"), left.

@@ -1,0 +1,29 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: דיבור (אבולעפיה)
+forms:
+- דיבור
+- כח הדברי
+- הכח המדבר
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: דיבור הוא הנהגה, כלי שבו המדבר מנהיג את השומע. הוא נמצא בלב, בפה ובספר. הכח המדבר הוא המעולה שבאדם; כשהוא
+    יוצא לפועל שלם, השכל, המשכיל והמושכל שבו אחד, ואז הוא מתנבא. במורה דיבור השם הוא רצונו או העניין המובן מאתו.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '14.4'
+    quote: שאין דיבור אלא כלי להנהיג בו המדבר את השומע
+  - work: sitrei-torah-pdf
+    ref: '14.3'
+    quote: הדיבור הנמצא בשלשה מקומות, כנגד ספר וספר וספור שהם בלב בפה ובספר
+  - work: sitrei-torah-pdf
+    ref: '14.5'
+    quote: ומתנבא על פי הדבר אשר הוציאו מן הכח אל הפועל השלם האחרון
+  - work: moreh-nevuchim
+    ref: Part 1.65.3
+    quote: שהם אם כנוי על הרצון והחפץ או כינוי על הענין המובן מאת האלוה
+related:
+- tzelem-udmut-abulafia
+- sechel-hapoel
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

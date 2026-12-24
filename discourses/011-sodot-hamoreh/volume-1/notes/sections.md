@@ -125,9 +125,17 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 11.6 | s 13.9-13.13 | The Name's number and the fathers; 951; the name of 42 | each chain in a box; the 42 opened | mn 1.62.3-4 | ◐ |
 | 11.7 | s 13.14-13.18 | The three verses and the name of 72 | the 72 woven from his table; 1000, 710, 931 | chayei 1.34 | ◐ |
 
-## 0, 12-14: to read and plan
+## 12. דיבור
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 12.1 | m 1.65-67, 2.33, 2.48, 3.7, 3.8, 1.46 | Speech is what is pictured, or will; the finger, and the Rambam's "I do not know" on Onkelos; five words for one thing |  |  | ◐ |
+| 12.2 | n 14 | What Onkelos meant: the finger is the end; one of ten that holds all; the tablets and the tefillin | אצבע without א is צבע, אזרוע without א is זרוע | cn 6.4; sy 1.3 | ◐ |
+| 12.3 | s 14 | Speech in three places; speech is leading; man, sphere and the man above; Israel at Sinai | two tables | sy 1.1; mn 2.33, 3.13 | ◐ |
+
+## 0, 13-14: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 12.1 | n 14, s 14 | דיבור (to read) |  |  | ☐ |
+| 13.1 | n 15, s 15 | ממשלת הרוכב (to read) |  |  | ☐ |

@@ -164,3 +164,16 @@ Every page read at reading size; after the corrections pages 18-34 read again.
 
 The letter check did not read tables inside the text; it does now (and passes for secrets 3-6 and 11).
 Not done: a reading by someone who did not write it.
+
+## Secret יב (sodot-hamoreh-1-12.pdf, 11 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; after the corrections pages 2-7, 10 and 11 read again (page 5 once more by its text, for one mark).
+
+| Pages | Found | Done |
+|---|---|---|
+| 3, 5 | a "…" alone on a line | cut, or tied to the word before it (`gen.py`) |
+| 4 | the Guide's words cut in the middle of a clause | cut where the thought turns |
+| 5 | a passage on חשמל that did not speak of speech | the one that does (mn 3.7.7, "פעמים חשות פעמים ממללות") |
+| 7 | "so opens ספר יצירה" of words that are not its opening | "in the words of" |
+| 10 | a table heading that did not read as Hebrew | written again |
+
+Not done: a reading by someone who did not write it.

@@ -1,0 +1,28 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אצבע אלהים (אבולעפיה)
+forms:
+- אצבע אלהים
+- באצבעא דיי
+- אצבע
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'האצבע היא התכלית, כי האצבעות תכליות הגוף. לכן תרגם אונקלוס את האצבע כלשונה: השם חקק את הלוחות בעבור
+    תכלית אחת, שנחיה נפשותינו בתורתו. והיא אחת מעשר, העשירית הכוללת את כולן. במורה: באצבע אלהים, בחפצו.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '14.2'
+    quote: ויהיה פירושו שהשם חקק בלוחות הכתב בעבור תכלית אחת
+  - work: chayei-hanefesh-pdf
+    ref: '14.2'
+    quote: ויהיה עניין אצבע ספירה אחת והיא בלא ספק כוללת את כולן, כי היא עשירית
+  - work: chayei-hanefesh-pdf
+    ref: '6.4'
+    quote: שהאצבעות תכליות הגוף
+  - work: moreh-nevuchim
+    ref: Part 1.66.2
+    quote: '׳כתובים בחפץ אלהים׳ – כלומר: ברצונו וחפצו'
+related:
+- chayei-hanefesh-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh
