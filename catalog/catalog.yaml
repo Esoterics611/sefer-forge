@@ -131,17 +131,16 @@ works:
     he: לרבי אברהם אבולעפיה, הספר כולו
     en: חיי העולם הבא · לרבי אברהם אבולעפיה, הספר כולו עם ביאור
   kicker:
-    he: ספר · 156 עמודים · A4
-    en: Book · A4 · 156 pages · Hebrew
+    he: ספר · 157 עמודים · A4
+    en: Book · A4 · 157 pages · Hebrew
   about:
     he: 'ספרו של ר'' אברהם אבולעפיה על השם בן ע"ב: איך מצרפים את אותיותיו, איך מזכירים אותו בקול, בנשימה ובתנועות הראש,
       ולמי הוא נמסר. הספר כולו, פסקה אחר פסקה, מחולק לקטעים קצרים, וביניהם ביאור: מה מחבר קטע לקטע, ומה אומרים המספרים
-      והצירופים. הפרק הפותח מלמד איך קוראים באבולעפיה. מה שמהדורת גרוס מוסיפה על הנוסח בא בסוגריים מרובעים.'
+      והצירופים. הפרק הפותח מלמד איך קוראים באבולעפיה. הנוסח הוא של מהדורת אמנון גרוס.'
     en: 'R. Avraham Abulafia''s book on the Name of seventy-two: how its letters are combined, how it is recited with
       the voice, the breath and the movements of the head, and to whom it is given over. The whole book, paragraph
       by paragraph, in short passages with an explanation between them: what joins one to the next, and what the
-      numbers and the combinations say. The opening chapter teaches how to read Abulafia. What Gross''s edition adds
-      to the text stands in square brackets. In Hebrew.'
+      numbers and the combinations say. The opening chapter teaches how to read Abulafia. The text is that of Amnon Gross''s edition. In Hebrew.'
   card: [volume/1, volume/7]
   docs:
   - key: volume
@@ -149,8 +148,8 @@ works:
       he: חיי העולם הבא
       en: Chayei Ha-Olam Ha-Ba
     note:
-      he: 16 מתוך 156 עמודים · A4
-      en: A4 · 16 of 156 pages
+      he: 16 מתוך 157 עמודים · A4
+      en: A4 · 16 of 157 pages
     name:
       he: הספר חיי העולם הבא עם ביאור
       en: Chayei Ha-Olam Ha-Ba, explained
@@ -158,8 +157,8 @@ works:
     prefix: volume
     pdf: samples/chayei-haolam-haba-full/chayei-haolam-haba-full.pdf
     pages:
-    - he: ['השער (עמ׳ 1)', 'על השם בן ארבע אותיות: ״אשר הוא השורש והעיקר, ואלו כולם הם הפירושים עליו, להודיע סוד יחודו״.']
-      en: ['Title (p. 1)', 'On the Name of four letters: “which is the root and the main thing, and all these are the explanations of it, to make known the secret of His oneness.”']
+    - he: ['השער (עמ׳ 1)', 'על השם בן ארבע אותיות: ״אשר הוא השורש והעיקר ואשר כולם הם פירושים עליו להודיע סוד יחודו״.']
+      en: ['Title (p. 1)', 'On the Name of four letters: “which is the root and the main thing, and of which all the others are explanations, to make known the secret of His oneness.”']
     - he: ['תוכן העניינים (עמ׳ 2)', 'פרק פותח, ואחריו עשרה פרקים.']
       en: ['Contents (p. 2)', 'An opening chapter, and ten chapters after it.']
     - he: ['איך קוראים באבולעפיה (עמ׳ 3)', 'הגרשיים מסמנים מלה שנמנית או מצטרפת; והמלים שפותחות את הרמז, כל אחת ודוגמתה.']
@@ -186,10 +185,10 @@ works:
       en: ['The vowels and the head (p. 103)', 'The five vowels, the letters said with each, and how the head moves with it.']
     - he: ['תשע הנקודות שבגוף (עמ׳ 122)', 'ראש, גויה ובטן, שלש נקודות בכל אחד, ואות על כל נקודה, בסדר ההזכרה.']
       en: ['The nine points of the body (p. 122)', 'Head, trunk and belly, three points in each, and a letter on every point, in the order they are recited.']
-    - he: ['אנכי ושמע (עמ׳ 144)', 'שבעים אותיות משני הפסוקים בחמש קבוצות, ומה שנקרא מאותיותיה של כל אחת.']
-      en: ['אנכי and שמע (p. 144)', 'Seventy letters of the two passages in five groups, and what is read from the letters of each.']
-    - he: ['השיר החותם (עמ׳ 155)', 'ראשי השורות הם שם הספר, רזי חיי העולם הבא, ועוד שתי ההי״ן של שתי השורות האחרונות.']
-      en: ['The closing poem (p. 155)', 'The first letters of its lines are the book’s name, רזי חיי העולם הבא, and the ה of each of the last two lines.']
+    - he: ['אנכי ושמע (עמ׳ 145)', 'שבעים אותיות משני הפסוקים בחמש קבוצות, ומה שנקרא מאותיותיה של כל אחת.']
+      en: ['אנכי and שמע (p. 145)', 'Seventy letters of the two passages in five groups, and what is read from the letters of each.']
+    - he: ['השיר החותם (עמ׳ 156)', 'ראשי השורות הם שם הספר, רזי חיי העולם הבא, ועוד שתי ההי״ן של שתי השורות האחרונות.']
+      en: ['The closing poem (p. 156)', 'The first letters of its lines are the book’s name, רזי חיי העולם הבא, and the ה of each of the last two lines.']
 - slug: tzeruf
   title:
     he: חכמת הצירוף
