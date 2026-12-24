@@ -725,10 +725,196 @@ def readings() -> list[str]:
     return found
 
 
+# --- the four Names (kitzur/arbaah-shemot.md) -------------------------------------------------------------
+# Hebrew labels only, until there is an English edition.
+
+HOUSES12 = registry("chayei-haolam-haba-12")["rows"]
+
+
+def ring12(lang: str) -> str:
+    """The twelve as they stand in the ring of the cover. The first letters, read round from the top, are the
+    Name three times (פרדס רימונים 21.9.4: “וראשי אותיות של י"ב צרופים … שהם ג' שמות”)."""
+    words = twelve_words()
+    assert "".join(w[0] for w in words) == "יהוה" * 3
+    f = Fig(lang, 600, 380)
+    cx, cy, R = 300, 190, 152
+    f.circle(cx, cy, R, stroke=MARK)
+    for i, ((x, y), w) in enumerate(zip(NF.ring(cx, cy, R, words), words)):
+        f.rect(x - 41, y - 20, 82, 40, fill=PALE if (i // 4) % 2 == 0 else "white", stroke=INK, sw=0.9, rx=6)
+        f.letters(x + 30, y + 10, w[0], 29, anchor="start")
+        f.letters(x + 10, y + 8, w[1:], 19, weight="normal", anchor="start")
+    f.letters(cx, cy - 22, "יהוה", 27)
+    f.letters(cx, cy + 12, "יהוה", 27)
+    f.letters(cx, cy + 46, "יהוה", 27)
+    return f.svg()
+
+
+def seasons(lang: str) -> str:
+    """The twelve in the four rows חיי העולם הבא prints (Gross p. יא), each row headed by one letter; and the
+    season and months פרדס רימונים gives that letter (21.16.1, 21.16.9)."""
+    months = [("תקופת ניסן", "ניסן · אייר · סיון"), ("תקופת תמוז", "תמוז · אב · אלול"),
+              ("תקופת תשרי", "תשרי · מרחשון · כסלו"), ("תקופת טבת", "טבת · שבט · אדר")]
+    assert [{w[0] for w in r} for r in HOUSES12] == [{c} for c in "יהוה"]
+    f = Fig(lang, 600, 4 * 50 + 8)
+    for i, (row, (t, m)) in enumerate(zip(HOUSES12, months)):
+        y = 4 + i * 50
+        f.rect(4, y, 592, 46, fill=PALE if i % 2 == 0 else "white", stroke=MARK, sw=0.6, rx=4)
+        f.letters(570, y + 34, row[0][0], 33)
+        for j, w in enumerate(row):
+            f.letters(490 - j * 88, y + 31, w, 24, weight="normal")
+        f.label(128, y + 21, t, 17, weight="bold")
+        f.label(128, y + 39, m, 14.5, fill=MID)
+    return f.svg()
+
+
+def cube(lang: str) -> str:
+    """The twelve edges of a house (פרדס רימונים 21.7.1-2): six faces, and an edge wherever two of them meet. The
+    house is seen from the south: east on the right, west on the left."""
+    f = Fig(lang, 600, 318)
+    x0, y0, w, h, dx, dy = 118, 96, 250, 202, 116, -78
+    A, B, C, D = (x0, y0), (x0 + w, y0), (x0 + w, y0 + h), (x0, y0 + h)          # the south face
+    a, b, c, d = [(x + dx, y + dy) for x, y in (A, B, C, D)]                       # the north face
+    edges = [(A, B, "דרומית רומית"), (D, C, "דרומית תחתית"), (A, D, "מערבית דרומית"), (B, C, "מזרחית דרומית"),
+             (a, b, "צפונית רומית"), (d, c, "צפונית תחתית"), (a, d, "מערבית צפונית"), (b, c, "מזרחית צפונית"),
+             (A, a, "מערבית רומית"), (B, b, "מזרחית רומית"), (D, d, "מערבית תחתית"), (C, c, "מזרחית תחתית")]
+    t = S.clean(S.text("pardes-rimonim", "21.6.1"))
+    sides = {frozenset(e[2].split()) for e in edges}
+    assert len(sides) == 12 and all(f"גבול {e[2]}" in t for e in edges)
+    for p, q, _ in edges:
+        hidden = d in (p, q)
+        f.line(*p, *q, sw=0.9 if hidden else 1.7, stroke=MID if hidden else INK, dash="5 4" if hidden else "")
+    for p, q, name in edges:
+        mx, my = (p[0] + q[0]) / 2, (p[1] + q[1]) / 2
+        if p == a and q == d:
+            my -= 34
+        elif p == B and q == C:
+            my += 30
+        f.rect(mx - 42, my - 10, 84, 20, fill="white", stroke="none", sw=0)
+        f.label(mx, my + 5, name, 14)
+    return f.svg()
+
+
+def blessing(lang: str) -> str:
+    """The priestly blessing (1.244): the Name once in each verse; 3, 5, 7 words; 15, 20, 25 letters, which
+    שבע נתיבות התורה (1.158) writes י"ה, הי"ה, יה"י."""
+    verses = ["יברכך יהוה וישמרך", "יאר יהוה פניו אליך ויחנך", "ישא יהוה פניו אליך וישם לך שלום"]
+    n = [len(v.replace(" ", "")) for v in verses]
+    assert n == [15, 20, 25] == [gematria(x) for x in ("יה", "היה", "יהי")] and [len(v.split()) for v in verses] == [3, 5, 7]
+    f = Fig(lang, 600, 196)
+    for i, (v, k, sign) in enumerate(zip(verses, n, ('י"ה', 'הי"ה', 'יה"י'))):
+        y = 6 + i * 62
+        width = 50 + 380 * k / 25
+        f.rect(592 - width, y, width, 50, fill=PALE, stroke=INK, sw=0.8, rx=5)
+        f.letters(592 - width / 2, y + 34, v, 25)
+        f.label(82, y + 24, f"{k} אותיות", 17, weight="bold")
+        f.label(82, y + 43, f"{sign} · {len(v.split())} תיבות", 14.5, fill=MID)
+    return f.svg()
+
+
+def ana(lang: str) -> str:
+    """The Name of 42 as חיי העולם הבא prints it (Gross p. יא): seven rows of six words; the first letters are
+    the Name."""
+    rows = registry("chayei-haolam-haba-42")["rows"]
+    assert ["".join(w[0] for w in r).translate(FIN) for r in rows] == [w.translate(FIN) for w in NAME42]
+    f = Fig(lang, 600, 7 * 34 + 6)
+    for i, r in enumerate(rows):
+        y = 3 + i * 34
+        f.rect(4, y, 592, 31, fill=PALE if i % 2 == 0 else "white", stroke="none", sw=0)
+        f.letters(585, y + 23, NAME42[i], 22, anchor="start")
+        for j, w in enumerate(r):
+            x = 468 - j * 76
+            f.letters(x, y + 23, w[0], 24, anchor="start")
+            f.letters(x - 17, y + 22, w[1:], 15, weight="normal", anchor="start", fill=MID)
+    return f.svg()
+
+
+def hands(lang: str) -> str:
+    """The Torah's first 42 letters and the 42 of its last verse, each three hands of fourteen
+    (פרדס רימונים 21.12.5-6)."""
+    end = "ולכל היד החזקה ולכל המורא הגדול אשר עשה משה לעיני כל".replace(" ", "")
+    assert len(end) == len(VERSE42) == 42 == 3 * gematria("יד")
+    f = Fig(lang, 600, 304)
+    cw = 33
+    for t, (word, title) in enumerate(((VERSE42, "ראש התורה"), (end, "סוף התורה"))):
+        y0 = 6 + t * 154
+        f.label(596, y0 + 14, title, 18, weight="bold", anchor="start")
+        for r, name in enumerate(("יד הגדולה", "יד רמה", "יד החזקה")):
+            y = y0 + 24 + r * 38
+            for k in range(14):
+                x = 596 - (k + 1) * cw
+                f.rect(x, y, cw, 33, fill=PALE if r % 2 == 0 else "white", stroke=MARK, sw=0.6)
+                f.letters(x + cw / 2, y + 24, word[r * 14 + k], 21, weight="normal")
+            f.label(64, y + 22, name if t == 0 else ("יד אחת", "יד שנייה", "יד שלישית")[r], 16)
+    return f.svg()
+
+
+def verses3(lang: str) -> str:
+    """The three verses, 72 letters each, with the way each is read and the measure פרדס רימונים gives it (21.5.4)."""
+    from collections import OrderedDict
+    v = OrderedDict([
+        ("ויסע", "ויסע מלאך האלהים ההלך לפני מחנה ישראל וילך מאחריהם ויסע עמוד הענן מפניהם ויעמד מאחריהם"),
+        ("ויבא", "ויבא בין מחנה מצרים ובין מחנה ישראל ויהי הענן והחשך ויאר את הלילה ולא קרב זה אל זה כל הלילה"),
+        ("ויט", "ויט משה את ידו על הים ויולך יהוה את הים ברוח קדים עזה כל הלילה וישם את הים לחרבה ויבקעו המים")])
+    strings = [t.replace(" ", "") for t in v.values()]
+    assert [len(t) for t in strings] == [72] * 3
+    a, b, c = strings
+    assert ["".join(x).translate(FIN) for x in zip(a, b[::-1], c)] == [x.translate(FIN) for x in the72()]
+    f = Fig(lang, 600, 3 * 82 + 4)
+    for i, ((name, t), meas, way) in enumerate(zip(v.items(), ("חסד", "גבורה", "תפארת"), ("ביושר", "להפך", "ביושר"))):
+        y = 4 + i * 82
+        f.rect(4, y, 592, 74, fill=PALE if i == 1 else "white", stroke=MARK, sw=0.8, rx=5)
+        ws, half = t.split(), 0
+        while sum(map(len, ws[:half])) < 36:
+            half += 1
+        f.letters(586, y + 25, " ".join(ws[:half]), 17.5, weight="normal", anchor="start")
+        f.letters(586, y + 49, " ".join(ws[half:]), 17.5, weight="normal", anchor="start")
+        x0, x1 = (586, 150) if way == "ביושר" else (150, 586)
+        f.line(x0, y + 62, x1, y + 62, sw=1.5, arrow=True)
+        f.letters(74, y + 35, meas, 24)
+        f.label(74, y + 58, way, 15.5, fill=MID)
+    return f.svg()
+
+
+def stones(lang: str) -> str:
+    """The 72 in their order, six to a set, twelve sets: the sets of the recitation (1.169), and the count of
+    the Bahir, six on each of the twelve stones (פרדס רימונים 21.6.1)."""
+    N = the72()
+    assert len(N) == 12 * 6 and sum(map(len, N)) == 216
+    f = Fig(lang, 600, 404)
+    bw, bh = 194, 96
+    for i in range(12):
+        x, y = 600 - 2 - (i % 3 + 1) * bw - (i % 3) * 6, 2 + (i // 3) * (bh + 5)
+        f.rect(x, y, bw, bh, fill=PALE if (i // 3 + i % 3) % 2 == 0 else "white", stroke=INK, sw=0.8, rx=7)
+        for k, n in enumerate(N[6 * i:6 * i + 6]):
+            f.letters(x + bw - 36 - (k % 3) * 61, y + 41 + (k // 3) * 37, n, 25, weight="normal" if i else "bold")
+    return f.svg()
+
+
+def triangle(lang: str) -> str:
+    """The Name written out letter after letter: י, יה, יהו, יהוה = 10 + 15 + 21 + 26 = 72 (1.165)."""
+    steps = ["י", "יה", "יהו", "יהוה"]
+    v = [gematria(x) for x in steps]
+    assert v == [10, 15, 21, 26] and sum(v) == 72 == gematria("חסד")
+    f = Fig(lang, 600, 218)
+    for i, (w, k) in enumerate(zip(steps, v)):
+        y = 4 + i * 42
+        for j, ch in enumerate(w):
+            x = 520 - (j + 1) * 58
+            f.rect(x, y, 54, 38, fill=PALE if j == i else "white", stroke=INK, sw=0.9, rx=4)
+            f.letters(x + 27, y + 29, ch, 27)
+        f.label(170, y + 28, str(k), 24, weight="bold", eq=True)
+    f.line(120, 176, 220, 176, sw=1.4)
+    f.label(170, 207, "72", 31, weight="bold", eq=True)
+    f.letters(404, 206, "ע\"ב", 30)
+    return f.svg()
+
+
 FIGURES = {"rings": rings, "chain": chain, "twelve": twelve, "name42": name42, "weave": weave, "table72": table72,
            "corners": corners, "symmetry": symmetry, "pairs": pairs, "house": house, "anagram": anagram,
            "avot": avot, "fan": fan, "ladder": ladder, "squares": squares, "head": head, "voweled": voweled,
-           "limbs": limbs, "seals": seals, "mimino": mimino}
+           "limbs": limbs, "seals": seals, "mimino": mimino, "ring12": ring12, "seasons": seasons,
+           "cube": cube, "blessing": blessing, "ana": ana, "hands": hands, "verses3": verses3, "stones": stones,
+           "triangle": triangle}
 
 
 def figure(name: str, lang: str, **args) -> str:

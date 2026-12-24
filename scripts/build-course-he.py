@@ -590,6 +590,35 @@ def motto_cite(book: dict) -> str:
     return cite(key, addr, None, book["motto"])
 
 
+def cover_figure(name: str) -> str:
+    """A figure of scripts/kitzur-figures.py on the cover (`cover_figure:` in book.yaml)."""
+    spec = importlib.util.spec_from_file_location("kf", ROOT / "scripts" / "kitzur-figures.py")
+    kf = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(kf)
+    svg = kf.figure(name, "he")
+    for a, b in (("#111", "#000"), ("#5a5a5a", "#4a4a4a"), ("#e9e9e9", "#efefef")):   # the volume's own palette
+        svg = svg.replace(a, b)
+    return f'<figure class="cfig">{svg}</figure>'
+
+
+def back_page(b: dict) -> str:
+    """The outside of the last page (`back:` in book.yaml; CLAUDE.md, "back page"): the text's own lines, each
+    checked at its address ("chayei 1.246"), a phrase to a line with `breaks:`, and the brand under a rule."""
+    def q(d: dict, cls: str) -> str:
+        key, addr = d["at"].split()
+        for t in d.get("items", []) + [d["text"]]:
+            check(key, addr, None, t, "book.yaml [back]")
+        t = html.escape(d["text"], quote=False)
+        for w in d.get("breaks", []):
+            t = t.replace(w, "<br>" + w, 1)
+        ul = "<ul>" + "".join(f"<li>{html.escape(x, quote=False)}</li>" for x in d["items"]) + "</ul>" if d.get("items") else ""
+        return f'<div class="{cls}"><p>{t}</p>{ul}<p class="qs">{html.escape(cite(key, addr, None, d["text"]), quote=False)}</p></div>'
+    parts = [q(d, d.get("as", "bq")) for d in b["lines"]]
+    qr = (ROOT / "templates" / b["qr"]).read_text(encoding="utf-8")
+    return ('<section class="back">' + "".join(parts) + f'<div class="foot"><div class="qr">{qr}</div><div>'
+            f'<p class="bn">{html.escape(b["brand"])}</p><p class="tg">{html.escape(b["tagline"])}</p></div></div></section>')
+
+
 def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple[Path, list[tuple[str, str]]]:
     """The whole book, or with `only` = K one titled part (its chapters keep their numbers in the book; the
     opening goes with the first part, the closing tables with the last) as a draft of its own."""
@@ -653,9 +682,10 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
         label = f'<span class="n">{k}</span>' if kind == "ch" else ""
         rows.append(f'<li class="{kind}">{label}<span class="t">{html.escape(t)}</span>'
                     f'<span class="dots"></span><span class="pg">{pg}</span></li>')
-    cover = (f'<section class="cover"><p class="bs">בס"ד</p><p class="t">{html.escape(book["title"])}</p>'
+    fig = cover_figure(book["cover_figure"]) if book.get("cover_figure") else ""
+    cover = (f'<section class="cover{" pic" if fig else ""}"><p class="bs">בס"ד</p><p class="t">{html.escape(book["title"])}</p>'
              f'<p class="s">{html.escape(book["subtitle"])}</p>'
-             + "".join(f'<p class="w">{html.escape(w)}</p>' for w in book.get("works", []))
+             + fig + "".join(f'<p class="w">{html.escape(w)}</p>' for w in book.get("works", []))
              + (f'<p class="m">{html.escape(book["motto"])}</p>' if book.get("motto") else "")
              + (f'<p class="mc">{html.escape(motto_cite(book))}</p>' if book.get("motto_ref") else "")
              + f'<p class="d">{html.escape(book.get("draft", ""))}</p></section>')
@@ -663,7 +693,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
            f'<title>{html.escape(book["title"])}</title>'
            f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body{' class="volume"' if COMPLETED else ""}>'
            + cover + f'<section class="toc"><h1 class="tt">תוכן העניינים</h1><ol>{"".join(rows)}</ol></section>'
-           + "".join(secs) + "</body></html>")
+           + "".join(secs) + (back_page(book["back"]) if book.get("back") and only is None else "") + "</body></html>")
     (OUT / "html").mkdir(parents=True, exist_ok=True)
     base = book.get("name", NAME)
     name = base if only is None else f"{base}-part{only}"

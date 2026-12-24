@@ -215,3 +215,30 @@ h2.newpage { break-before: page; }
 .volume .nusach .chart.rows .cr span:only-child { margin: 0; }
 .volume .nusach:not(.cols) p.lead { border-right: 0; padding-right: 0; margin: 2.5mm 0 0; break-after: avoid; }
 .volume .nusach .chart.rows { font-size: 16.5pt; margin: 0 0 4mm; }
+
+/* a volume with a picture on its cover (`cover_figure:`) and a back page (`back:` in book.yaml) */
+.cover.pic { justify-content: space-between; }
+.cover.pic .t { font-size: 52pt; margin: 8mm 0 0; }
+.cover.pic .s { margin: 0 auto; }
+.cover.pic .cfig { width: 163mm; margin: 0 auto; }
+.cover.pic .cfig svg { display: block; width: 100%; height: auto; }
+.cover.pic .m { font-weight: bold; margin: 0 auto -8mm; }
+.cover.pic .mc { margin-bottom: 4mm; }
+.cover.pic .d:empty { display: none; }
+@page outside { @bottom-center { content: none; } }
+.back { page: outside; break-before: page; height: 250mm; display: flex; flex-direction: column; justify-content: space-between;
+        text-align: center; overflow: hidden; }
+.back p { margin: 0; font-family: "Frank Ruhl Libre", serif; }
+.back .lead p { font-size: 19pt; line-height: 1.5; }
+.back .bhead p { font-size: 31pt; line-height: 1.25; font-weight: bold; }
+.back .bq p { font-size: 18pt; line-height: 1.5; font-weight: bold; }
+.back .gains { border-top: 0.7pt solid var(--soft); border-bottom: 0.7pt solid var(--soft); padding: 5mm 0 4mm; }
+.back .gains p { font-size: 16pt; font-weight: bold; }
+.back ul { list-style: none; padding: 0; margin: 2mm 0 1mm; }
+.back li { font-family: "Frank Ruhl Libre", serif; font-size: 19pt; line-height: 1.5; margin: 0; }
+.back div p.qs { font-family: "David Libre", serif; font-size: 10.5pt; font-weight: normal; color: var(--soft); margin-top: 1mm; }
+.back .foot { display: flex; align-items: center; gap: 6mm; text-align: right; border-top: 0.7pt solid var(--soft); padding-top: 4mm; }
+.back .qr { width: 28mm; flex: none; }
+.back .qr svg { display: block; width: 100%; height: auto; }
+.back .bn { font-weight: bold; font-size: 17pt; }
+.back .tg { font-size: 12.5pt; color: var(--soft); }
