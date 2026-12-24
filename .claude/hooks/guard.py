@@ -39,7 +39,7 @@ KEEP = ("discourses/009-chochmat-hatzeruf/course/edition/", "discourses/009-choc
 QUIET = 12                                              # tool calls without a word to him
 RULES = ("Guard (Ronnie, 2026-12-23; CLAUDE.md, Guard against yourself): 1. Nothing from memory: every claim at an "
          "address, in the lexicon, or computed; what is not found is left out or said to be missing. 2. A choice that is "
-         "his (scope, text, wording he set, what is cut, publishing) is asked, not made. 3. Tell him where the work stands "
+         "his (scope, text, wording he set, what is cut, publishing) is asked, not made; a button Claude worded is not his approval to publish. 3. Tell him where the work stands "
          "as it goes, in a line or two, also what went wrong; done means checked. 4. Small sections, one at a time, "
          "the tracker kept current. 5. While writing, only the writing: small fixes and the look go to notes/fixes.md and are "
          "done together at the end; an error of meaning is corrected at once. 6. Easy to read is the whole point: a source text "

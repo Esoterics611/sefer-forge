@@ -167,7 +167,7 @@ _ORIGINAL = S.text
 
 
 def _text(work: str, addr: str) -> str:
-    return COMPLETED.get((work, addr)) or _ORIGINAL(work, addr)
+    return COMPLETED[(work, addr)] if (work, addr) in COMPLETED else _ORIGINAL(work, addr)
 
 
 S.text = _text                                         # this process only: the library's files are not touched
@@ -219,6 +219,35 @@ def load_completions(path: Path | None) -> None:
             last = end
         done = re.sub(r"  +", " ", "".join(out) + t[last:])
         COMPLETED[(work, at)] = re.sub(r"\((\[[^\]]*\])\)", r"\1", done)   # a gloss in brackets replaced whole
+
+
+def load_pointing(path: Path | None, work: str) -> None:
+    """The text's stops and quotation marks from a pointing file (`[address] text` a line), after the completions:
+    only marks and spaces may differ from the text; a paragraph with another letter or bracket stops the build."""
+    if not path:
+        return
+    letters = lambda s: re.sub(r"[^א-ת\[\]()]", "", s)   # noqa: E731
+    for line in path.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"\[([\d.]+)\] (.+)$", line)
+        if not m:
+            continue
+        if letters(m[2]) != letters(S.text(work, m[1])):
+            PROBLEMS.append(f"pointing {m[1]}: its letters are not the text's")
+        else:
+            COMPLETED[(work, m[1])] = m[2]
+
+
+def load_nusach(path: Path | None, work: str) -> None:
+    """The text a volume prints, when it is another edition's than the library's copy (`[address] text` a line, under the
+    library's paragraph numbers; `-` for a paragraph that has no text of its own in it). Every paragraph has its line."""
+    if not path:
+        return
+    lines = dict(re.findall(r"^\[([\d.]+)\] (.+)$", path.read_text(encoding="utf-8"), re.M))
+    for k in S.paragraphs(work):
+        if k not in lines:
+            PROBLEMS.append(f"nusach: no line for {k}")
+            continue
+        COMPLETED[(work, k)] = "" if lines[k] == "-" else lines[k]
 
 
 TEXTLINE = re.compile(r"^@(\w+) ([\d.]+)(?:-([\d.]+))?(?: (שיר|טורים))?(?: עד: (.+?))?\s*$")
@@ -326,6 +355,10 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
     for k in addrs:
         t = S.text(work, k)
         start = PRINTED.get((key, k), 0)
+        if not t and (key, k) not in PRINTED:            # no text of its own (`nusach:`, a line of "-")
+            BEGUN.append((key, k))
+            PRINTED[(key, k)] = 0
+            continue
         if start >= len(t):
             PROBLEMS.append(f"{where}: @{key} {k} is set twice")
             continue
@@ -336,8 +369,13 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
                 PROBLEMS.append(f"{where}: @{key} {k}: “{upto}” not found after what is already set")
                 continue
             end = span[1]
-            end += len(re.match(r"[\])\"'.,:;?!]*", t[end:]).group(0))     # the marks that close the words
-            end += len(re.match(r"(?:\s*\([א-ת]+(?: [א-ת]+)?,? [א-ת]{1,3}['\"״׳]?[א-ת]?['׳]?(?:, ?[א-ת]{1,3})?\)[.,:]?)?", t[end:]).group(0))   # its verse
+            end += len(re.match(r"[\u05b0-\u05c7]*[\])\"'.,:;?!]*", t[end:]).group(0))     # the marks that close the words
+            end += len(re.match(r"(?:\s*\([א-ת]+(?: [א-ת]+)?,? [א-ת]{1,3}['\"״׳]?[א-ת]?['׳]?(?:, ?[א-ת]{1,3})?\)(?![א-ת])[.,:]?)?", t[end:]).group(0))   # its verse
+            if COMPLETED:
+                ref = re.match(r"\s*\((?:שם|[^()]{4,30}['.:]|[^()]{3,14}, [^()]{1,8}|[א-ת\"]+ [א-ת]{1,3}' [א-ת]{1,3})\)[.,:]*", t[end:])   # its verse, in either form
+                end += len(ref.group(0)) if ref else 0
+            else:
+                end += len(re.match(r"(?:\s*\([א-ת]+(?: [א-ת]+)?,? [א-ת]{1,3}['\"״׳]?[א-ת]?['׳]?(?:, ?[א-ת]{1,3})?\)(?![א-ת])[.,:]?)?", t[end:]).group(0))   # its verse
             if t.rfind("⟦", 0, end) > t.rfind("⟧", 0, end):   # a cut inside a chart takes the chart whole
                 end = t.index("⟧", end) + 1
         if start == 0:
@@ -558,6 +596,8 @@ def build(pages: dict[str, int] | None = None, only: int | None = None) -> tuple
     book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
     MAIN[0] = book.get("main")
     load_completions(BOOK / book["completions"] if book.get("completions") else None)
+    load_nusach(BOOK / book["nusach"] if book.get("nusach") else None, WORKS[book["main"]] if book.get("main") else "")
+    load_pointing(BOOK / book["pointing"] if book.get("pointing") else None, WORKS[book["main"]] if book.get("main") else "")
     PROSE.clear()
     PROSE.update(tuple(x.split()) for x in book.get("prose") or [])
     CHARTS.clear()

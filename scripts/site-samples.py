@@ -45,11 +45,11 @@ The samples (2026-11-17):
   (and the page numbers in site/index.html, site/tzeruf.html and their Hebrew pages). The pages link
   the PDF as chochmat-hatzeruf.pdf?v=442: a browser that kept the textbook under that name showed
   its 243 pages (2026-12-13), so when the PDF changes, change the mark in every link with it.
-- chayei-volume: חיי העולם הבא as its own volume (009), 156 A4 pages: sixteen chosen pages and the PDF
+- chayei-volume: חיי העולם הבא as its own volume (009), 157 A4 pages: sixteen chosen pages and the PDF
   (Ronnie, 2026-12-23):
   python scripts/build-course-he.py --book discourses/009-chochmat-hatzeruf/chayei-haolam-haba
   python scripts/proof-pdf.py output/course/chayei-haolam-haba.pdf --profile course-he
-  Its pages are fixed while it stays 156 pages; if it moves, check them against the captions.
+  Its pages are fixed while it stays 157 pages; if it moves, check them against the captions.
 - kitzur-he, kitzur-en: the condensed חיי העולם הבא (009), 16 pages in Hebrew and in English, every
   page and the PDFs, in the library beside the edition its pages point to (Ronnie, 2026-12-14):
   python scripts/build-kitzur.py discourses/009-chochmat-hatzeruf/kitzur/chayei-haolam-haba.md
@@ -130,10 +130,10 @@ SAMPLES = {
     "tzeruf": (ROOT / "output/course/009-chochmat-hatzeruf-edition.pdf", "chochmat-hatzeruf", "edition",
                [1, 2, 3, 9, 21, 65, 122, 164, 198, 274, 308, 324, 347, 369, 407, 416, 422], 1240,
                "chochmat-hatzeruf.pdf"),
-    # Published at Ronnie's word, 2026-12-23 ("Approve and publish"): חיי העולם הבא as a volume of its own (009),
+    # Published at Ronnie's word, 2026-12-24 ("yes update the website, replace the old one"): חיי העולם הבא as a volume of its own (009),
     # sixteen chosen pages and the whole PDF.
     "chayei-volume": (ROOT / "output/course/chayei-haolam-haba.pdf", "chayei-haolam-haba-full", "volume",
-                      [1, 2, 3, 4, 8, 25, 30, 37, 54, 73, 88, 99, 103, 122, 144, 155], 1240,
+                      [1, 2, 3, 4, 8, 25, 30, 37, 54, 73, 88, 99, 103, 122, 145, 156], 1240,
                       "chayei-haolam-haba-full.pdf"),
     # Published at Ronnie's word, 2026-12-14: the condensed חיי העולם הבא, 16 pages in Hebrew and in
     # English, every page and both PDFs, each page pointing to its pages in the edition above.

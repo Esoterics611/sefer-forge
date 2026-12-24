@@ -20,8 +20,11 @@ import sourcelib as S  # noqa: E402
 BOOK = Path(sys.argv[1])
 book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
 work = {"chayei": "chayei-haolam-haba"}.get(book["main"], book["main"])
-W = lambda s: re.findall(r"[א-ת]+", re.sub(r"[\"״'׳\u0591-\u05c7]", "", s))
+# (a word the typed copy splits before its last letter, "בגלגוליה ם", is one word)
+W = lambda s: re.findall(r"[א-ת]+", re.sub(r"(?<=[א-ת]{3}) ([םןץףך])(?![א-ת\"'])", r"\1", re.sub(r"[\"״'׳\u0591-\u05c7]", "", s)))
 page = (Path("output/course/html") / f"{book['name']}.html").read_text(encoding="utf-8")
+page = re.sub(r'<div class="chart[^>"]*rows[^>]*>(.*?)</div>\s*</div>',  # a chart in lines: its cells are words of the text
+              lambda m: "<p>" + re.sub(r"</div>|<div[^>]*>", " ", m[1]).replace("</span>", "</span> ") + "</p>", page, flags=re.S)
 got: dict[str, list[str]] = {}
 order, now = [], None
 for d in re.findall(r'<div class="nusach[^"]*">(.*?)</div>', page, re.S):
@@ -37,13 +40,18 @@ for d in re.findall(r'<div class="nusach[^"]*">(.*?)</div>', page, re.S):
         if words:
             got.setdefault(now, []).extend(words)
 comp = {}
-for e in yaml.safe_load((BOOK / book["completions"]).read_text(encoding="utf-8"))["completions"]:
-    comp.setdefault(str(e["at"]), []).append((Counter(W(e.get("instead", ""))), Counter(W(e.get("add", "")))))
+if book.get("completions"):
+    for e in yaml.safe_load((BOOK / book["completions"]).read_text(encoding="utf-8"))["completions"]:
+        comp.setdefault(str(e["at"]), []).append((Counter(W(e.get("instead", ""))), Counter(W(e.get("add", "")))))
+if book.get("nusach"):                                 # the text the volume prints, in place of the library's copy
+    NUSACH = dict(re.findall(r"^\[([\d.]+)\] (.+)$", (BOOK / book["nusach"]).read_text(encoding="utf-8"), re.M))
+    S.text = lambda w, k: re.sub(r"⟦\w+:|⟧", " ", NUSACH[k])
 keys = list(S.paragraphs(work))
 bad = 0
-if order != keys:
+want = [k for k in keys if W(S.text(work, k))]
+if order != want:
     bad += 1
-    print("  the paragraphs are not each once, in order:", [k for k in keys if order.count(k) != 1][:10])
+    print("  the paragraphs are not each once, in order:", [k for k in want if order.count(k) != 1][:10])
 for k in keys:
     src, page_words = W(S.text(work, k)), got.get(k, [])
     net, want = Counter(), Counter()

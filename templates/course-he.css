@@ -205,3 +205,13 @@ h1 + h2.sec { border-top: 0; padding-top: 0; margin-top: 2mm; }
 .volume .names10 td, .volume .names10 th { padding: 0.7mm 3.6mm; }
 .volume .nusach.shir { break-inside: avoid; }
 h2.newpage { break-before: page; }
+/* the rule beside the volume's text is each piece's own, so it stops with the words where a page ends */
+.volume .nusach:not(.cols) { border-right: 0; padding: 0; }
+.volume .nusach:not(.cols):not(.shir) p { border-right: 1.4pt solid var(--ink); padding: 0.5mm 6mm 2.2mm 0; margin: 0; break-inside: avoid; }
+.volume .nusach:not(.cols):not(.shir) p:last-child { padding-bottom: 0.5mm; }
+/* letters set in lines (פסקאות 4, 224-236): in the middle of the page, letter under letter */
+.volume .nusach .chart.rows .cr { justify-content: center; gap: 0 2.5mm; }
+.volume .nusach .chart.rows .cr span { min-width: 6mm; text-align: center; }
+.volume .nusach .chart.rows .cr span:only-child { margin: 0; }
+.volume .nusach:not(.cols) p.lead { border-right: 0; padding-right: 0; margin: 2.5mm 0 0; break-after: avoid; }
+.volume .nusach .chart.rows { font-size: 16.5pt; margin: 0 0 4mm; }

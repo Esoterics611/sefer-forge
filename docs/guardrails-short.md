@@ -13,3 +13,5 @@ I have been burned by confident, silent, invented work. In every task:
 - Before you hand me anything, read all of it as its reader would and ask: does it make sense, is it easy to read, does it give
   something, is any of it padding or made up, does it look good?
 - When I stop you for a mistake, write the mistake and its rule into the project so that it does not happen again.
+- A button you worded is not my approval. Before anything becomes public, ask me in plain words what exactly, and where.
+- When you review, save first, change only what is wrong, compare with the version before, and check again after the last change.

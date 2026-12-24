@@ -25,3 +25,24 @@ Left as they are, and hard to read because the text is: 203, 214, 221, 237. The 
 what could not be found is not explained (34 יהי אור, 125 יאר"ר, 186 פרוזדור, 237 בי"ו תקצ"ה, 260 זטכס ספקש, 268 הוי"ה and חיי).
 
 After the last build (156 pages): the pages whose breaks moved, 27-31 and 135-139, were looked at again. Proof: 0 errors, 0 warnings.
+
+# The critical review (2026-12-24, at Ronnie's word: "review the entire document from start to finish, critically")
+
+Text and explanations read together, all eleven chapters, by the writer; no independent reader has read the book. The version published
+on 2026-12-23 had these, and they are corrected here:
+
+- **The text ran without punctuation** for long stretches. Gross's stops and quotation marks brought in (`pointing.txt`), 118 paragraphs;
+  about ninety corrected, since his scan is OCR; every one of the 529 stops looked at again in its place. In 246-248, where neither copy has
+  any, the stops are the editor's. No letter changed (checked by the build and by check-coverage).
+- **About twenty-five cuts fell inside a sentence** (136, 143, 160, 184, 187, 189, 203, 213, 214, 237, 238, 243 and others): moved to where it ends.
+- **One explanation was wrong**: 18, "ים" explained as the sea of the verses; the book says in 268 that it is בינה.
+- **About a dozen lines only repeated him, answered a question nobody asked, or went a step beyond him** (104, 106, 139, 140, 148, 188, 189, 222, 243): cut or put right.
+- Two words split in two (בגלגוליהם, ובמושכלים); a gloss cut apart (182); a wrong verse reference in both copies (29: תהלים ח ה, by sources/).
+- **Look**: the rule beside the text ran on below the words at a page's end; a passage is no longer split between pages.
+
+Every page seen at reading size, then once more, smaller, in the final layout. Coverage 0, reckonings 0 wrong, proof 0 errors and 0 warnings.
+
+## 2026-12-23: after the text was replaced
+Every chapter read again whole, text and explanation together, from the built page; about forty corrections (cuts that broke a sentence,
+explanations that quoted the old wording: 203 מהלב and מהמח are 130, 214 the lists of 484 and 650, 156, 217). Then all 157 pages
+viewed, eight to an image at a size where the text reads; changed: the near-empty p. 131, the letter groups of 224-236.
