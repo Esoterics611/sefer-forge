@@ -109,3 +109,15 @@ Every page read at reading size, the cover's words too; after the corrections th
 
 Left open, and written in understanding.md: "נפע"ל אח"ר מ"י".
 Not done: a reading by someone who did not write it.
+
+## Secret ח (sodot-hamoreh-1-08.pdf, 24 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size, the cover too; after the corrections pages 16-24 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 16 | a verse the import cut in two between paragraphs 9 and 10 | printed as one (`lines:` in book.yaml) |
+| 17 | two words without a space after a reference | set apart (`apart:`) |
+| 23 | "פחותה ממנו" in a table of mine, the genders not agreeing | "למטה מחיי העולם הבא" |
+| 24 | the closing said "the intellect" where the text cited says "הדבר המגיע בפועל" | the text's own words |
+
+Not done: a reading by someone who did not write it.

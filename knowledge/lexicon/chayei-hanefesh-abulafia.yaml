@@ -1,0 +1,28 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חיי הנפש ומיתתה (אבולעפיה)
+forms:
+- חיי הנפש
+- מיתת הנפש
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'חיי הנפש הם השכל, המדע, החסד והצדק, ומיתתה היא הסכלות, האכזריות והרשע; והם עצמם הגמול והעונש. כן במורה:
+    הדעות האמתיות נקראות חיים, והמופסדות מות. החיים בחשבון חכמה (73).'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '10.11'
+    quote: חיי הנפש באמת הם השכל והמדע והחסד והצדק
+  - work: chayei-hanefesh-pdf
+    ref: '10.11'
+    quote: והם הם באמת הגמול והעונש
+  - work: moreh-nevuchim
+    ref: Part 1.42.4
+    quote: נקראו הדעות האמתיות ׳חיים׳ והדעות המופסדות ׳מות׳
+  - work: sitrei-torah-pdf
+    ref: '10.4'
+    quote: שהחכמה נקראת חיים וגם החיי"ם בגימט' חכמה
+related:
+- sechel-hapoel
+- tzelem-udmut-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

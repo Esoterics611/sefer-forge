@@ -167,3 +167,20 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
   קשר של צבאות הגלגל; 499 = אחרים על פני = צבאות; 696 = the verse = בארץ ובשמימה.
 - Not settled: "אלהי"ם נפע"ל אח"ר מ"י" (st 9.7), said of the singular: 489, ten less than 499, one י short of the letters.
 - cn's נ"א where st has כ"א: mn 1.21.4 is Moses' asking, face and back, so כ"א fits.
+
+## א, סוד ח: חיי הנפש (cn 10, st 10)
+- The secret that gives חיי הנפש its name (cn 10.2). It opens with the questions (is life the soul, accident or essence, body or not, does it remain,
+  does it return and why) and answers none of them one by one: first one must know **how** anything of the soul is known.
+- **Three proofs, three witnesses** (cn 10.3, 10.9): the felt and the understood, known from what exists; the received (תוריי), known "ממניין האותיות".
+  No proof from miracles, nor from the plain verses. His examples of the third: האדם with ה' is always the kind; היום (cn 6.5); אלהים may take ה', the
+  Name never does. Fancy is a false witness, believed only where one of the two stands with it (cn 10.6).
+- **Four questions**: יש, מה, איך, למה (cn 10.5); למה is the end, and all point to it. What does not touch you is not asked (cn 10.7; mn 1.32.5).
+- "אמת ויציב": truth pictured in the soul, not said by the mouth (cn 10.4) = mn 1.50.1.
+- **The answer** (cn 10.11): the life of the soul is intellect, knowledge, kindness and justice; its death folly and wickedness, and these are the reward
+  and the punishment themselves. mn 1.42.4, true opinions "life", false ones "death".
+- **st gathers the Rambam's own places** (10.3-10.4): mn 1.70.4 (his ס"ט), 3.51.21-22, 1.41.1, 1.42.4 and the ספר המדע (not in the library: not quoted
+  beyond his words). החיים = חכמה = 73.
+- **The rising of the dead and the life of the world to come** (st 10.5-10.8): the first is received and possible, neither necessary nor impossible; the
+  second received and understood, necessary, and the end. His proof: the denier's punishment is named as the greater thing lost. Every matter, of dust or of
+  heaven, keeps from attaining (10.9 = mn 1.18.5 word for word). The rest he keeps for the last secret of part III, עבודת השם מאהבה.
+- "והגוף החי הוא (אמת) [המת]": Gross's correction, left as he prints it.

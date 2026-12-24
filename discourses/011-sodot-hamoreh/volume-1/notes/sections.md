@@ -82,9 +82,20 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 7.4 | s 9.1-9.5 | שר הפנים; the wheel of the letters; the tablets | the counts of the Ten Words, checked on their text | ספר יצירה 2.4; the text of the Ten Words | ☑ |
 | 7.5 | s 9.6-9.7 | The knot of the tefillin; 'no other gods before Me' turned | 1500, 499, 696; face and back in a table |  | ☑ |
 
-## 0, 8-14: to read and plan
+## 8. חיי הנפש
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 8.1 | m 1.31, 1.32, 1.41, 1.42, 1.53, 1.67, 2.5, 3.8, 3.22, 3.51 | Soul and life as shared names; what remains; the limit of the intellect; matter and form | life is true opinion, death false | 1.31, 1.32 for the limit of asking (cn 10.7) | ☑ |
+| 8.2 | n 10.1-10.4 | The questions of the soul; three kinds of proof; true and firm | the three proofs named | cn 6.5; mn 1.50 | ☑ |
+| 8.3 | n 10.5-10.7 | Four questions; two witnesses and the false one; what is fit to ask | the four questions in a table |  | ☑ |
+| 8.4 | n 10.8-10.11 | The power by which the body lives; the tools of intellect and of tradition; the life of the soul | the three witnesses in a table | mn 2.4.3 | ☑ |
+| 8.5 | s 10.1-10.4 | The Rambam's words on what remains, gathered | where each stands; 73 | mn 1.70.4 | ☑ |
+| 8.6 | s 10.5-10.9 | The rising of the dead and the life of the world to come | the two set side by side as he sets them | mn 3.51.22 | ☑ |
+
+## 0, 9-14: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 8.1 | n 10, s 10 | חיי הנפש (to read) |  |  | ☐ |
+| 9.1 | n 11, s 11 | כנפיים (to read) |  |  | ☐ |
