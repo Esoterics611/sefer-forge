@@ -202,3 +202,22 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - Slips of the print, left as printed: "בתרשיש" (the verse: כתרשיש); "ט"פ ת"פ" (by the number ט"פ ט"ת, 498); "בגדפי שתים" where the Gemara has "בכתפי": his own
   reading, since גדפי אפריקי is 498 as he says (in otzar 12.20 he writes בכתפי).
 - Not settled: "והבית פתוח" (thrice in 11.4); "והם ו' ו' והכל ראש"; "נפש האדם קודמת".
+
+## א, סוד י: שם התואר (cn 12, st 12)
+- The Rambam (mn 1.52): five kinds of attribute; only the fifth, by acts, is fit for Him. The rest are negations (1.58.7). cn draws from it his rule: **every
+  Name is a name of attribute but the one Name** (12.3; so mn 1.61.1), and where an attribute is necessary it is the described itself, as "אהיה אשר אהיה"
+  (mn 1.63.3) and "השכל והמשכיל והמושכל" (mn 1.68.1).
+- "שם המפורש" is "פירוש שם", to those who know the joining of letters (cn 12.3, st 12.3).
+- **The soul is whole and part** (cn 12.4): whole by its being and its intellect, part by the body; joined to the intellect they are one thing, and its name is
+  no longer soul.
+- The names opened: צבאות, taken from what is below Him; שדי, from Him, spreading in all (mn 1.63.5 "אשר די"); אל, the one before three tens; אלוה; אלהים.
+- **Redemption by the knowledge of the Name** (12.6): the Name in full 44 = דם; גולה 44, גאולה 45 = אדם; אויב 19 = האוהב = האהוב (ours: he sets the two side
+  by side). Five times אלהים in Exodus 2, then the angel of the Name: judgment turned to mercy.
+- Four redemptions, four oaths; "לקיחה" the highest, by the Rambam's own reading of ויקח (mn 2.30.26).
+- **אם and מה** (12.7-12.8): the first two of the four questions of cn 10.5; their letters are מ"ם ה"א = 86 = אלהים; יו"ד ה"א, half the Name, is 26 as the
+  Name; the two Names together 112 = כופו. מי אלה, אליהם: the letters of אלהים. The question holds its answer.
+- st: אדמה / האדם; 118 = הנביאים = חכמים = כסא הכבוד = כהן גדול = האדם הנביא; 516 = אלפים שנה = מלפני האש; the letters are made, so they show that He must be,
+  not what He is.
+- **His chapter numbers**: "פרק כ"ז ... פרק כ"ח בחלק ראשון" (cn 12.3) are by their matter his ס"ז and ס"ח (our 68, 69): a slip of כ for ס in the print, left.
+  cn's list has כ"ט (our 30, אכול) where st has כ' (רם); mn 1.20.5 speaks of the attributes, 1.30 does not: כ' fits.
+- "ובא או מורה מוחלט בלא אם" (12.7), "הכבוד הזיוי והכבוד הזיוי הוא" (12.8): not settled.

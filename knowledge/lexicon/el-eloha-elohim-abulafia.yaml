@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אל, אלוה, אלהים (אבולעפיה)
+forms:
+- אלוה
+- שם אל
+- אלהים בגימטריה הטבע
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'א"ל: האל"ף היא האחד הקודם, והלמ"ד היא שלוש יודי"ן, שלושת חלקי המציאות שכל אחד נשלם בעשר; המכחיש אומר
+    לא. אלוה הוא אל עם וה, אלהים הוא אל, הי ומ"ם. אלהים הוא הטבע והכסא (86), והאלהים הוא מלאך והכינוי (91).'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '12.5'
+    quote: הנה שם א"ל מורה כח השלם וממשלתו על ג' חלקי המציאות אשר כל אחד נשלם בעשרה ספירות
+  - work: chayei-hanefesh-pdf
+    ref: '12.5'
+    quote: והנה א' מורה על הייחוד ועל היות האחד המיוחד קודם לכל המציאות
+  - work: chayei-hanefesh-pdf
+    ref: '12.8'
+    quote: על כן הטבע אלהי"ם. אמנם האלהי"ם הוא מלאך האלהי"ם הכולל אדנ"י י"ה ו"ה
+related:
+- shem-hatoar-abulafia
+- malach-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

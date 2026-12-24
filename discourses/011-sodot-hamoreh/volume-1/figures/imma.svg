@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 242 236" width="242" height="236" font-family="Frank Ruhl Libre, David Libre, serif">
+<line x1="204" y1="62.0" x2="38" y2="172.0" stroke="#777" stroke-width="1.1"/>
+<line x1="156" y1="62.0" x2="204" y2="172.0" stroke="#777" stroke-width="1.1"/>
+<line x1="86" y1="62.0" x2="156" y2="172.0" stroke="#777" stroke-width="1.1"/>
+<line x1="38" y1="62.0" x2="86" y2="172.0" stroke="#777" stroke-width="1.1"/>
+<rect x="186.0" y="26.0" width="36" height="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="204.0" y="52.0" font-size="23" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">א</text>
+<text x="204.0" y="18.0" font-size="12" text-anchor="middle" direction="rtl" fill="#444">1</text>
+<rect x="138.0" y="26.0" width="36" height="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="156.0" y="52.0" font-size="23" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ם</text>
+<text x="156.0" y="18.0" font-size="12" text-anchor="middle" direction="rtl" fill="#444">40</text>
+<rect x="68.0" y="26.0" width="36" height="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="86.0" y="52.0" font-size="23" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">מ</text>
+<text x="86.0" y="18.0" font-size="12" text-anchor="middle" direction="rtl" fill="#444">40</text>
+<rect x="20.0" y="26.0" width="36" height="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="38.0" y="52.0" font-size="23" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ה</text>
+<text x="38.0" y="18.0" font-size="12" text-anchor="middle" direction="rtl" fill="#444">5</text>
+<rect x="186.0" y="172.0" width="36" height="36" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="204.0" y="198.0" font-size="23" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">מ</text>
+<text x="204.0" y="224.0" font-size="12" text-anchor="middle" direction="rtl" fill="#444">40</text>
+<rect x="138.0" y="172.0" width="36" height="36" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="156.0" y="198.0" font-size="23" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ם</text>
+<text x="156.0" y="224.0" font-size="12" text-anchor="middle" direction="rtl" fill="#444">40</text>
+<rect x="68.0" y="172.0" width="36" height="36" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="86.0" y="198.0" font-size="23" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ה</text>
+<text x="86.0" y="224.0" font-size="12" text-anchor="middle" direction="rtl" fill="#444">5</text>
+<rect x="20.0" y="172.0" width="36" height="36" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="38.0" y="198.0" font-size="23" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">א</text>
+<text x="38.0" y="224.0" font-size="12" text-anchor="middle" direction="rtl" fill="#444">1</text>
+</svg>

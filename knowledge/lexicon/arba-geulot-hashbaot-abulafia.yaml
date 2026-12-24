@@ -1,0 +1,28 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: ארבע גאולות וארבע השבעות (אבולעפיה)
+forms:
+- ארבע גאולות
+- ארבע השבעות
+- לקיחה
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'הוצאה, הצלה, גאולה ולקיחה, והלקיחה מעולה מכולן: בה עולה מדרגת מציאותו של האדם. כנגדן ארבע ההשבעות שבשיר
+    השירים, לקיום האהבה. הגאולה באה בידיעת השם.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '12.6'
+    quote: והורנו השם כי בידיעת שמו הגאולה באה
+  - work: chayei-hanefesh-pdf
+    ref: '12.6'
+    quote: ומפני שהגאולות ד', היו ההשבעות ד'
+  - work: chayei-hanefesh-pdf
+    ref: '12.7'
+    quote: הוצאה והצלה וגאולה ולקיחה והלקיחה מעולה מכולם
+  - work: moreh-nevuchim
+    ref: Part 2.30.26
+    quote: אלא להעלות מדרגת מציאותו
+related:
+- im-mah-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

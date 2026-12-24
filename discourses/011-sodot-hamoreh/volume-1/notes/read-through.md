@@ -135,3 +135,16 @@ Every page read at reading size; after the corrections pages 2, 3, 6, 7 and 10-1
 
 Left open, and written in understanding.md: "והבית פתוח", "ו' ו' והכל ראש".
 Not done: a reading by someone who did not write it.
+
+## Secret י (sodot-hamoreh-1-10.pdf, 19 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size (as 20 pages); after the corrections pages 2-5 and 12-19 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 3 | the table of the five attributes with no address on the page | a line over it with the address |
+| 12, 15, 17 | four cuts in the middle of a sentence | moved to where the thought turns |
+| 12 | a reckoning far from its words | set at them |
+| 14 | a table of mine that paired redemption and oath one to one; the text only says four and four | the oaths alone |
+| 20 | the closing alone on a page | on page 19 |
+
+Not done: a reading by someone who did not write it.

@@ -18,4 +18,4 @@
 | 2026-12-24 | "Should each new secret go onto the site and into main as soon as it is finished?" | **"Only when I say"**: a finished secret is committed and pushed on its working branch, its PDF kept and sent to him; nothing goes to the site or into main without his word for it, each time | Ronnie (asked) |
 
 ## Waiting for him
-- Nothing to decide now ("keep working autonomously ... dont ask me", 2026-12-24). Finished and not on the site or in main, waiting for his word: secrets ז, ח and ט. (Before that, told him that "done" is read as the whole work, or a whole volume if he says so; he can have the finished secrets go up sooner.)
+- Nothing to decide now ("keep working autonomously ... dont ask me", 2026-12-24). Finished and not on the site or in main, waiting for his word: secrets ז, ח, ט and י. (Before that, told him that "done" is read as the whole work, or a whole volume if he says so; he can have the finished secrets go up sooner.)

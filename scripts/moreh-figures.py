@@ -13,6 +13,8 @@ sibot        the near cause and the far cause (מורה א, סט)
 tekufot      the year as one day, its four turnings (חיי הנפש 6.15)
 tekiot       the three sounds of the shofar (סתרי תורה 6.13)
 grasps       the three grasps and the three joinings of חיי הנפש 3.3
+imma         אם מה turned to מם הא (חיי הנפש 12.7)
+mieleh       מי אלה turned to אלהים (חיי הנפש 12.8)
 tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
 kanfayim     שש כנפים turned to כשש פנים (סתרי תורה 11.3)
@@ -92,6 +94,14 @@ def kanfayim():
 
 def shabtahu():
     return turn("שבתהו", "השבות", 713)
+
+
+def imma():
+    return turn("אם מה", "מם הא", 86)
+
+
+def mieleh():
+    return turn("מי אלה", "אלהים", 86)
 
 
 def tnuot():
@@ -272,7 +282,7 @@ def grasps():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu)
+    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh)
     for f in FIGURES:
         (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
     print(len(FIGURES), "figures →", OUT)

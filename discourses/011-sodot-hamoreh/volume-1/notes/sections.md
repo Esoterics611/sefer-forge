@@ -103,9 +103,19 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 9.4 | s 11.4-11.5 | The wings of the merkava, tefillin and tzitzit; head, hand, milah | each reckoning in a box; one table | bavli Chagigah 11b, Sanhedrin 4b; st 32.11 | ◐ |
 | 9.5 | s 11.6-11.7 | The threads; אלישע בעל כנפים | the story from the Gemara; 498, 713, 231 | bavli Shabbat 49a; otzar 20.13 | ◐ |
 
-## 0, 10-14: to read and plan
+## 10. שם התואר
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 10.1 | m 1.20, 50-54, 57-60, 63, 68, 69; 2.18, 26, 30, 47; 3.53, 54 | The five kinds of attribute, acts and negations; I am that I am; form and end of the world | the five in a table |  | ◐ |
+| 10.2 | n 12.1-12.4 | Attribute and described are one; the names that gather all, צבאות and שדי | which chapters he means by כ"ז and כ"ח | mn 1.63.3, 1.68, 1.69 | ◐ |
+| 10.3 | n 12.5-12.6 | א"ל opened; the redemption by the Name; the turning of judgment to mercy | 44, 45; the five verbs |  | ◐ |
+| 10.4 | n 12.7-12.9 | Four redemptions, four oaths; אם and מה | the four in a table; 86, 112, 91 | cn 10.5; mn 2.30.26 | ◐ |
+| 10.5 | s 12 | The Name's explanation; the nine accidents; prophets, wise men, the high priest | 118, 516, 22 | mn 1.63.3 | ◐ |
+
+## 0, 11-14: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 10.1 | n 12, s 12 | שם התואר (to read) |  |  | ☐ |
+| 11.1 | n 13, s 13 | שם העצם (to read) |  |  | ☐ |
