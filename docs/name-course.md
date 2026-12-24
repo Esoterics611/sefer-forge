@@ -309,7 +309,7 @@ They may be published on the site (`site/`) when Ronnie wants. First list, one p
    2026-12-11). **No questions and answers** in the edition or any later version: they add nothing
    and throw the pages off (Ronnie, 2026-12-11). **No half-empty page inside a chapter**: every build
    reports them, the proof refuses them (`docs/print-standard.md`, Pages). Part 1 (סולם העליה) done.
-14. ◐ **חיי העולם הבא as a volume of its own** (Ronnie, 2026-12-23; on the site, `read/chayei-haolam-haba-full.html`: the 157-page version with Gross's text since 2026-12-24, at his word): `discourses/009-chochmat-hatzeruf/chayei-haolam-haba/`,
+14. ◐ **חיי העולם הבא as a volume of its own** (Ronnie, 2026-12-23; on the site, `read/chayei-haolam-haba-full.html`: the 158-page version with Gross's text, front and back pages since 2026-12-24, at his word): `discourses/009-chochmat-hatzeruf/chayei-haolam-haba/`,
    → `output/course/chayei-haolam-haba.pdf`. Chayei is the main work, the other two only serve it: a teaching of theirs is
    set just before the passage that needs it. Its text is the typed copy completed from Gross's edition (Ronnie's choice, 2026-12-23):
    the typed copy is a shortened text, and where Gross has more of Abulafia's words, or reads clearly where the copy slips, his

@@ -97,7 +97,8 @@ python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba-en.pdf
 
 Ronnie: "redo the 16 page booklet to use the information in your texts and knowledge to explain the names of 4, 12, 42,
 72 as they are on the front page - the entire booklet should be on the" [Names]. Source `arbaah-shemot.md`, Hebrew,
-16 pages; the earlier booklet (`chayei-haolam-haba.md`, `-en.md`) stays as it was, and builds the same. Not published.
+16 pages; the earlier booklet (`chayei-haolam-haba.md`, `-en.md`) stays as it was, and builds the same.
+Published 2026-12-24 at his word, in place of the older Hebrew booklet on the site. English: stopped at his word.
 
 The order is the picture's, from the centre outward and back to it. חיי העולם הבא is quoted in Gross's text
 (`nusach:`), as in the volume, and `@ed` points to the volume's pages.

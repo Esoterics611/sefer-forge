@@ -27,5 +27,7 @@ Decided by Ronnie, in his words: "if gross is text, you choose gross as text, bu
 ## 2026-12-24: front page and back page
 Asked by Ronnie: "use the nice image we have on the 16 page short pamphlet and use it for the front page, do the back page like
 we always do". The front page carries the four Names (`cover_figure: rings`); the back page is `back:` in `book.yaml`, the book's own lines
-(246, 19, 248), each checked at its paragraph. 158 pages; the page numbers inside did not move. Which lines, chosen by Claude. Not published:
-the site still has the 157-page print. The same day's booklet on the four Names: `../kitzur/arbaah-shemot.md`, `../kitzur/notes.md`.
+(246, 19, 248), each checked at its paragraph. 158 pages; the page numbers inside did not move. Which lines, chosen by Claude. The same day's booklet on the four Names: `../kitzur/arbaah-shemot.md`, `../kitzur/notes.md`.
+
+Published the same day at his word ("publish to the site and that's it"): this print, and the booklet on the four Names in place of the older Hebrew
+booklet; the older English booklet stays, and the English of the new one was stopped.

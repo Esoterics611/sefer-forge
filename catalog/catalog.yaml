@@ -131,8 +131,8 @@ works:
     he: לרבי אברהם אבולעפיה, הספר כולו
     en: חיי העולם הבא · לרבי אברהם אבולעפיה, הספר כולו עם ביאור
   kicker:
-    he: ספר · 157 עמודים · A4
-    en: Book · A4 · 157 pages · Hebrew
+    he: ספר · 158 עמודים · A4
+    en: Book · A4 · 158 pages · Hebrew
   about:
     he: 'ספרו של ר'' אברהם אבולעפיה על השם בן ע"ב: איך מצרפים את אותיותיו, איך מזכירים אותו בקול, בנשימה ובתנועות הראש,
       ולמי הוא נמסר. הספר כולו, פסקה אחר פסקה, מחולק לקטעים קצרים, וביניהם ביאור: מה מחבר קטע לקטע, ומה אומרים המספרים
@@ -148,17 +148,17 @@ works:
       he: חיי העולם הבא
       en: Chayei Ha-Olam Ha-Ba
     note:
-      he: 16 מתוך 157 עמודים · A4
-      en: A4 · 16 of 157 pages
+      he: 17 מתוך 158 עמודים · A4
+      en: A4 · 17 of 158 pages
     name:
       he: הספר חיי העולם הבא עם ביאור
       en: Chayei Ha-Olam Ha-Ba, explained
     dir: samples/chayei-haolam-haba-full/
     prefix: volume
-    pdf: samples/chayei-haolam-haba-full/chayei-haolam-haba-full.pdf
+    pdf: samples/chayei-haolam-haba-full/chayei-haolam-haba-full.pdf?v=158
     pages:
-    - he: ['השער (עמ׳ 1)', 'על השם בן ארבע אותיות: ״אשר הוא השורש והעיקר ואשר כולם הם פירושים עליו להודיע סוד יחודו״.']
-      en: ['Title (p. 1)', 'On the Name of four letters: “which is the root and the main thing, and of which all the others are explanations, to make known the secret of His oneness.”']
+    - he: ['השער (עמ׳ 1)', 'השם בן ארבע אותיות, וסביבו י״ב צירופיו, השם בן מ״ב והשם בן ע״ב: ״אשר הוא השורש והעיקר ואשר כולם הם פירושים עליו להודיע סוד יחודו״.']
+      en: ['Title (p. 1)', 'The Name of four letters, and around it its twelve combinations, the Name of forty-two and the Name of seventy-two: “which is the root and the main thing, and of which all the others are explanations, to make known the secret of His oneness.”']
     - he: ['תוכן העניינים (עמ׳ 2)', 'פרק פותח, ואחריו עשרה פרקים.']
       en: ['Contents (p. 2)', 'An opening chapter, and ten chapters after it.']
     - he: ['איך קוראים באבולעפיה (עמ׳ 3)', 'הגרשיים מסמנים מלה שנמנית או מצטרפת; והמלים שפותחות את הרמז, כל אחת ודוגמתה.']
@@ -189,6 +189,72 @@ works:
       en: ['אנכי and שמע (p. 145)', 'Seventy letters of the two passages in five groups, and what is read from the letters of each.']
     - he: ['השיר החותם (עמ׳ 156)', 'ראשי השורות הם שם הספר, רזי חיי העולם הבא, ועוד שתי ההי״ן של שתי השורות האחרונות.']
       en: ['The closing poem (p. 156)', 'The first letters of its lines are the book’s name, רזי חיי העולם הבא, and the ה of each of the last two lines.']
+    - he: ['הכריכה האחורית (עמ׳ 158)', 'דברי הספר אל הקורא, ומה זוכה מי שיודע את השם ומשמרו בטהרה: ״והצדיקים יאירו באור החיים״.']
+      en: ['Back cover (p. 158)', 'The book to its reader, and what is gained by one who knows the Name and keeps it in purity: “and the righteous will shine with the light of life.”']
+- slug: arbaah-shemot
+  title:
+    he: השם המפורש ופירושיו
+    en: The Explicit Name and its explanations
+  subtitle:
+    he: השם בן ד', י"ב, מ"ב, ע"ב
+    en: השם המפורש · השם בן ד', ופירושיו, י"ב, מ"ב, ע"ב
+  kicker:
+    he: חוברת · 16 עמודים · A5
+    en: Booklet · A5 · 16 pages · Hebrew
+  about:
+    he: 'השם בן ארבע אותיות, ושלשת השמות שמפרשים אותו: שנים עשר צירופיו, השם בן מ"ב והשם בן ע"ב. איך כל שם יוצא מן
+      השם שבתוכו, מה הוא מגלה, ולמי הוא נמסר, מספרי ר'' אברהם אבולעפיה, מספר הבהיר ומפרדס רימונים.'
+    en: 'The Name of four letters and the three Names that explain it: its twelve combinations, the Name of forty-two
+      and the Name of seventy-two. How each comes out of the one inside it, what it shows, and to whom it is given
+      over, from the books of R. Avraham Abulafia, Sefer Ha-Bahir and Pardes Rimonim. In Hebrew.'
+  card: [names/1, names/5]
+  docs:
+  - key: names
+    tab:
+      he: השם המפורש
+      en: השם המפורש
+    note:
+      he: 16 עמודים · A5
+      en: A5 · 16 pages
+    name:
+      he: החוברת השם המפורש ופירושיו
+      en: The Explicit Name and its explanations, in Hebrew
+    dir: samples/arbaah-shemot/
+    prefix: names
+    pdf: samples/arbaah-shemot/arbaah-shemot.pdf
+    pages:
+    - he: ['עמוד השער (עמ׳ 1)', 'השם בן ד׳, וסביבו שלשת פירושיו: י״ב, מ״ב וע״ב.']
+      en: ['Cover (p. 1)', 'The Name of four letters, and around it its three explanations: 12, 42 and 72.']
+    - he: ['השורש ופירושיו (עמ׳ 2)', 'כל שם מפרש את השם שבתוכו, והשם בן ד׳ ״המקור והמעיין״ לכולם.']
+      en: ['The root and its explanations (p. 2)', 'Each Name explains the one inside it, and the Name of four letters is “the source and the spring” of them all.']
+    - he: ['ד׳: מה אומרות ארבע אותיות (עמ׳ 3)', 'מציאות העצם; שלשה זמנים, שם אחד; הנכתב והנקרא.']
+      en: ['4: what the four letters say (p. 3)', 'Existence itself; three times, one Name; how it is written and how it is read.']
+    - he: ['ד׳: השם ומקומו (עמ׳ 4)', '״השם הוא עצמו ועצמו הוא שמו״; מקום ושכינה בחשבון המרובע.']
+      en: ['4: the Name and its place (p. 4)', '“The Name is He Himself, and He Himself is His Name”; מקום and שכינה in the squared reckoning.']
+    - he: ['י״ב: כל סדר של ארבע האותיות (עמ׳ 5)', 'שנים עשר הצירופים במעגל, וראשי התיבות שלהם הם השם שלש פעמים.']
+      en: ['12: every order of the four letters (p. 5)', 'The twelve combinations in a ring; their first letters are the Name three times.']
+    - he: ['י״ב: הזמן והמקום (עמ׳ 6)', 'ארבע תקופות השנה, ושנים עשר גבולי הבית.']
+      en: ['12: time and place (p. 6)', 'The four seasons of the year, and the twelve edges of a house.']
+    - he: ['י״ב: הברכה (עמ׳ 7)', 'השם שלש פעמים בברכת כהנים; חמש עשרה, עשרים ועשרים וחמש אותיות.']
+      en: ['12: the blessing (p. 7)', 'The Name three times in the priestly blessing; fifteen, twenty and twenty-five letters.']
+    - he: ['מ״ב: האותיות הראשונות של התורה (עמ׳ 8)', 'מן ב׳ של בראשית עד ב׳ של ובהו; ואנא בכח, שראשי תיבותיו הם השם.']
+      en: ['42: the first letters of the Torah (p. 8)', 'From the ב of בראשית to the ב of ובהו; and אנא בכח, whose first letters are the Name.']
+    - he: ['מ״ב: שלש ידות (עמ׳ 9)', 'ארבעים ושתים אותיות בראש התורה ובסופה, שלש פעמים ארבע עשרה.']
+      en: ['42: three hands (p. 9)', 'Forty-two letters at the head of the Torah and at its end, three times fourteen.']
+    - he: ['מ״ב: מה יש בו, ולמי הוא נמסר (עמ׳ 10)', 'עשרה מאמרות ושלשים ושתים נתיבות; תנאי המקבל, ומה שהוא זוכה לו.']
+      en: ['42: what it holds, and to whom it is given (p. 10)', 'Ten sayings and thirty-two paths; the conditions of the one who receives it, and what he gains.']
+    - he: ['ע״ב: שלשה פסוקים בשם אחד (עמ׳ 11)', 'ויסע, ויבא, ויט, אות מכל פסוק; מאתים ושש עשרה אותיות.']
+      en: ['72: three verses in one Name (p. 11)', 'ויסע, ויבא, ויט, a letter from each verse; 216 letters.']
+    - he: ['ע״ב: למה הפסוק האמצעי הפוך (עמ׳ 12)', 'חסד ביושר, גבורה להפך, תפארת ביושר; ושבעים ושנים גשרים בים.']
+      en: ['72: why the middle verse is reversed (p. 12)', 'חסד forward, גבורה reversed, תפארת forward; and the seventy-two bridges in the sea.']
+    - he: ['ע״ב: שנים עשר פעמים ששה (עמ׳ 13)', 'כל שבעים ושנים השמות, ששה ששה.']
+      en: ['72: twelve times six (p. 13)', 'All seventy-two names, six by six.']
+    - he: ['ע״ב: איך השם נאמר (עמ׳ 14)', 'ששת השמות הראשונים בנקודותיהם, ותנועת הראש עם כל נקודה.']
+      en: ['72: how the Name is said (p. 14)', 'The first six names with their vowels, and the movement of the head with each vowel.']
+    - he: ['ד׳: הכל הולך אל מקום אחד (עמ׳ 15)', 'שבעים ושתים בתוך ארבע האותיות: י, יה, יהו, יהוה.']
+      en: ['4: all goes to one place (p. 15)', 'The seventy-two inside the four letters: י, יה, יהו, יהוה.']
+    - he: ['הכריכה האחורית (עמ׳ 16)', '״כל אלו השמות הנפלאים הם סמי החיים ליודעיהם ומכירהם״.']
+      en: ['Back cover (p. 16)', '“All these wondrous names are the medicines of life to those who know them and recognize them.”']
 - slug: tzeruf
   title:
     he: חכמת הצירוף
@@ -309,85 +375,18 @@ works:
     he: עיקרי הספר בלשונו, וכל עמוד מפנה אל מקומו במהדורה המלאה
     en: חיי העולם הבא · עיקרי הספר בלשונו, וכל עמוד מפנה אל מקומו במהדורה המלאה
   kicker:
-    he: חוברת · 16 עמודים · A5
-    en: Booklet · A5 · 16 pages
-  badge:
-    he: עברית · English
-    en: English · עברית
+    he: חוברת · 16 עמודים · A5 · אנגלית
+    en: Booklet · A5 · 16 pages · English
   about:
     he: 'עיקרי חיי העולם הבא לר'' אברהם אבולעפיה, בלשונו: האזהרות שבפתיחתו, השמות מן השם בן ארבע אותיות ועד שם בן
       ע"ב, החשבונות והצירופים, וההזכרה, נשימה אחר נשימה. כל מובאה נבדקה במקומה, כל חשבון חושב, והציורים נעשו מתוך
-      הטקסט; בכל עמוד מצוינים עמודיו במהדורה המלאה שלמעלה. בעברית, ובתרגום לאנגלית; A5, ששה עשר עמודים.'
+      הטקסט; בכל עמוד מצוינים עמודיו במהדורה המלאה שלמעלה. בתרגום לאנגלית; A5, ששה עשר עמודים.'
     en: 'The main points of R. Avraham Abulafia''s Chayei Ha-Olam Ha-Ba in his own words: the warnings it opens
       with, the Names from the four letters up to the seventy-two, the reckonings and the combinations, and the
       recitation, breath by breath. Every quotation is checked at its paragraph, every reckoning is computed, and
-      the figures are drawn from the text; each page gives its pages in the full edition above. In Hebrew, and in
-      English translation; A5, sixteen pages.'
-  card: {he: [he/1, en/1], en: [en/1, he/1]}
-  en_order: [en, he]
+      the figures are drawn from the text; each page gives its pages in the full edition above. In English translation; A5, sixteen pages.'
+  card: [en/1, en/5]
   docs:
-  - key: he
-    tab:
-      he: חיי העולם הבא
-      en: חיי העולם הבא
-    note:
-      he: עברית · 16 עמודים · A5
-      en: Hebrew · A5 · 16 pages
-    name:
-      he: חיי העולם הבא בששה עשר עמודים
-      en: Chayei Ha-Olam Ha-Ba in sixteen pages, in Hebrew
-    dir: samples/chayei-haolam-haba/
-    prefix: kitzur-he
-    pdf: samples/chayei-haolam-haba/chayei-haolam-haba.pdf
-    pages:
-    - he: [עמוד השער (עמ' 1), 'השם בן ד׳ באמצע, וסביבו שנים עשר צירופיו, השם בן מ״ב והשם בן ע״ב; הספר על שמו, בלשונו:
-          "אלה השמות כולם ... מהם יושג למתנבאים חיי עולם הבא"; ובתחתית: נא לשמור על קדושת הגליון.']
-      en: [עמוד השער, The Hebrew original of page 1.]
-    - he: [באתי להזהיר (עמ' 2), 'שתי האזהרות שבפתיחת הספר: לטהר את המחשבה קודם הכניסה, ושלא לטעות לא באות ולא בנקודה.
-          ראשי החרוזים של השיר שבפתיחה הם השם, ושל השיר שבסוף "סודות חיי העולם הבא".']
-      en: [באתי להזהיר, The Hebrew original of page 2.]
-    - he: [השורש ופירושיו (עמ' 3), 'שם בן ע״ב פירוש שם בן מ״ב, מ״ב פירוש שם בן י״ב, וי״ב פירוש השם בן ארבע אותיות,
-          "השורש והעיקר", מצוירים כשרשרת. למי נמסר, ושאין להשתמש בו.']
-      en: [השורש ופירושיו, The Hebrew original of page 3.]
-    - he: [הנבואה באותיות (עמ' 4), 'הנבואה באה "כפי צירופי האותיות המחושבים בלב". גן עדן הוא עד נגן; ו־541, ישראל,
-          ומה שהטקסט מוצא ששוה לו.']
-      en: [הנבואה באותיות, The Hebrew original of page 4.]
-    - he: [שנים עשר וארבעים ושנים (עמ' 5), 'שנים עשר סדרי ארבע האותיות, מספרם שי״ב ואותיותיהם מ״ח; ושם בן מ״ב, מב׳
-          של בראשית עד ב׳ של בוהו.']
-      en: [שנים עשר וארבעים ושנים, The Hebrew original of page 5.]
-    - he: ['שם בן ע״ב: שלשה פסוקים (עמ'' 6)', 'ויסע ישר, ויבא הפוך, ויט ישר: אות מכל פסוק, והשם הראשון, והו. שלשת
-          הפסוקים שזורים, אות אחר אות.']
-      en: ['שם בן ע״ב: שלשה פסוקים', The Hebrew original of page 6.]
-    - he: ['שבעים ושנים שמות, מאתים ושש עשרה אותיות (עמ'' 7)', 'לוח שבעים ושנים השמות. רי״ו אותיות; חמש פעמים 216
-          הם 1080, אנכי; עשר פעמים ירו, בצלם. כל חשבון פרוש.']
-      en: ['שבעים ושנים שמות, מאתים ושש עשרה אותיות', The Hebrew original of page 7.]
-    - he: [נ״ד שמות מארבע הזוויות (עמ' 8), 'מארבע זוויות הלוח שם של ארבע אותיות בכל פעם: מדתו, מהוה ... נ״ד שמות,
-          ואין אות שנלקחת פעמיים; והסימטריה שעושה אותם נ״ד.']
-      en: [נ״ד שמות מארבע הזוויות, The Hebrew original of page 8.]
-    - he: [איך מצרפים (עמ' 9), 'ראש עם סוף, סוף עם ראש, ראש עם אמצע: כל זוג מקומות, מצויר. מתחילה לאט ואחר כך מהר;
-          ומה שעולה בידי המצרף, מן הפחד והרעדה ועד הרוח.']
-      en: [איך מצרפים, The Hebrew original of page 9.]
-    - he: [שם מתוך שם (עמ' 10), 'שלשה שמות מצורפים עושים את השם שאחריהם. ושם שיצא מהם, סמר אלי הוה, נקרא שוב: אליהו
-          מסרה.']
-      en: [שם מתוך שם, The Hebrew original of page 10.]
-    - he: [האבות; הלב והמוח (עמ' 11), 'סופי שמות האבות, למפרע, בקם, ובא״ת ב״ש שדי; ויחד, דבקי שם. ו־86: אלהים, דם
-          לבי, נבדל, לב ומוח.']
-      en: [האבות; הלב והמוח, The Hebrew original of page 11.]
-    - he: ['שלש ההתחלות, והשם והמקום (עמ'' 12)', 'אותיות, צירופים ונקודות, ורוח האדם שמגלגלת אותם. מקום הוא השם
-          בחשבון מרובע; שכינה, ריבועי המספרים עד עשר.']
-      en: ['שלש ההתחלות, והשם והמקום', The Hebrew original of page 12.]
-    - he: ['ההזכרה: ההכנה והנשימה (עמ'' 13)', 'מקום מיוחד, נרות, דיו, קולמוס ולוח; הלב מתחמם; הגוף נחלש; והחזרה.
-          ואז ההזכרה: ששה שמות בכל פעם, בשמונה עשרה נשימות.']
-      en: ['ההזכרה: ההכנה והנשימה', The Hebrew original of page 13.]
-    - he: ['ההזכרה: הניגון והראש (עמ'' 14)', 'כל אות בנקודתה, והראש נע כצורת הנקודה, מצויר פונה למזרח; ששת השמות
-          הראשונים מנוקדים; וביד יהוה, 42, עם כל מה שהטקסט אומר ששוה לו.']
-      en: ['ההזכרה: הניגון והראש', The Hebrew original of page 14.]
-    - he: [מימינו אש דת למו (עמ' 15), 'פסקה 203: הפסוק מימינו אש דת למו וכל קריאותיו שבפסקה, כולן מאותן שלש עשרה
-          אותיות, בלוח אחד.']
-      en: [מימינו אש דת למו, The Hebrew original of page 15.]
-    - he: [הכריכה האחורית (עמ' 16), 'דברי הספר עצמו: המחבר אל הקורא, מה זוכה מי ששומר את השם בטהרה, "והצדיקים יאירו
-          באור החיים"; והקוד אל המהדורה המלאה.']
-      en: [הכריכה האחורית, The Hebrew original of page 16.]
   - key: en
     tab:
       he: Chayei Ha-Olam Ha-Ba
