@@ -223,3 +223,13 @@ above. The cover, the contents and the back page were read here.
 | 2 | the contents sent חיי הנפש to page 7, where the same words are a heading, not to 171 | the build takes the titles alone, in their order; each number compared with its title's page; the published חיי העולם הבא never had it |
 | 2 | the secrets numbered 1, 2, 3 | א, ב, ג, as they are called |
 | 293 | | the text's own lines, each checked at its place |
+
+## New form (Ronnie, 2026-12-24): Abulafia under the words of the Rambam
+Each woven from the chapter as it was read before, its texts read whole again, and every page of the new print read, by the one who wrote it. Not done: a reading by someone who did not write it.
+
+| Secret | Pages | Found, and done |
+|---|---|---|
+| 1 | 10 (sodot-hamoreh-1-01.pdf) | nothing to change after the first print |
+| 2 | 17 (sodot-hamoreh-1-02.pdf) | nothing to change after the first print |
+| 3 | 20 (sodot-hamoreh-1-03.pdf) | a pointer to an explanation that no longer follows at once: passed over |
+| 4 | 37 (sodot-hamoreh-1-04.pdf) | nothing to change after the first print |

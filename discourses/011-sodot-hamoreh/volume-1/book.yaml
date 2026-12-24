@@ -11,6 +11,9 @@ main: nefesh
 also: [sitrei]
 prints: {nefesh: "1-16", sitrei: "1-16"}
 label: "סוד"
+woven: true           # the works under the Guide's words, topic by topic (Ronnie, 2026-12-24)
+opening_sections: [1, 2]
+sections_after: 2
 keep_pdf: true        # every built PDF is also kept in pdf/, in git
 lines: ["nefesh 2.1-2.2", "nefesh 10.9-10.10"]     # the import cut a verse in two between these paragraphs: printed as one
 charts:                          # a drawing the import flattened, set as Gross prints it (his p. עא)
