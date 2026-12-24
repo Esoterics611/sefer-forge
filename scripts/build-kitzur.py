@@ -137,7 +137,7 @@ def cite(addr: str, lang: str) -> str:
         w = WORKS[key]
         if w.get("chapters"):
             a, b = ref.split(".")[:2]
-            return f"{w['cite']}, שער {hebnum(int(a))} פרק {hebnum(int(b))}"
+            return f"{w['cite']} {hebnum(int(a))}, {hebnum(int(b))}"
         return w["cite"]
     n = "-".join(a.split(".")[1] for a in addr.split("-"))
     return f"פסקה {n}" if lang == "he" else f"§{n}"

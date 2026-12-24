@@ -55,6 +55,12 @@ class Fig:
                       f'font-weight="{weight}" fill="{fill}" text-anchor="{anchor}" direction="rtl"{r}{c}>'
                       f'{html.escape(s)}</text>')
 
+    def headed(self, x, y, word, big, small, anchor="middle"):
+        """A word whose first letter stands out: larger and bold, the rest after it in the same line."""
+        self.b.append(f'<text x="{x:.1f}" y="{y:.1f}" font-family="{LETTER_FONT}" font-size="{small}" fill="{INK}" '
+                      f'text-anchor="{anchor}" direction="rtl"><tspan font-size="{big}" font-weight="bold">{word[0]}</tspan>'
+                      f'<tspan>{word[1:]}</tspan></text>')
+
     def label(self, x, y, s, size=14, weight="normal", fill=INK, anchor="middle", italic=False, eq=False):
         """A label; eq=True: a reckoning, set left to right in both languages (its Hebrew words keep their own
         direction inside it)."""
@@ -736,16 +742,16 @@ def ring12(lang: str) -> str:
     Name three times (פרדס רימונים 21.9.4: “וראשי אותיות של י"ב צרופים … שהם ג' שמות”)."""
     words = twelve_words()
     assert "".join(w[0] for w in words) == "יהוה" * 3
-    f = Fig(lang, 600, 380)
-    cx, cy, R = 300, 190, 152
-    f.circle(cx, cy, R, stroke=MARK)
-    for i, ((x, y), w) in enumerate(zip(NF.ring(cx, cy, R, words), words)):
-        f.rect(x - 41, y - 20, 82, 40, fill=PALE if (i // 4) % 2 == 0 else "white", stroke=INK, sw=0.9, rx=6)
-        f.letters(x + 30, y + 10, w[0], 29, anchor="start")
-        f.letters(x + 10, y + 8, w[1:], 19, weight="normal", anchor="start")
-    f.letters(cx, cy - 22, "יהוה", 27)
-    f.letters(cx, cy + 12, "יהוה", 27)
-    f.letters(cx, cy + 46, "יהוה", 27)
+    f = Fig(lang, 600, 372)
+    cx, cy, RX, RY = 300, 186, 236, 162
+    f.b.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{RX}" ry="{RY}" fill="none" stroke="{MARK}"/>')
+    for i, w in enumerate(words):
+        t = 2 * math.pi * i / 12
+        x, y = cx - RX * math.sin(t), cy - RY * math.cos(t)
+        f.rect(x - 45, y - 21, 90, 42, fill=(PALE, "white", MARK)[i // 4], stroke=INK, sw=0.9, rx=6)
+        f.headed(x, y + 10, w, 32, 21)
+    for k in range(3):
+        f.letters(cx, cy - 24 + 36 * k, "יהוה", 30)
     return f.svg()
 
 
@@ -770,8 +776,8 @@ def seasons(lang: str) -> str:
 def cube(lang: str) -> str:
     """The twelve edges of a house (פרדס רימונים 21.7.1-2): six faces, and an edge wherever two of them meet. The
     house is seen from the south: east on the right, west on the left."""
-    f = Fig(lang, 600, 318)
-    x0, y0, w, h, dx, dy = 118, 96, 250, 202, 116, -78
+    f = Fig(lang, 600, 268)
+    x0, y0, w, h, dx, dy = 100, 80, 250, 172, 150, -66
     A, B, C, D = (x0, y0), (x0 + w, y0), (x0 + w, y0 + h), (x0, y0 + h)          # the south face
     a, b, c, d = [(x + dx, y + dy) for x, y in (A, B, C, D)]                       # the north face
     edges = [(A, B, "דרומית רומית"), (D, C, "דרומית תחתית"), (A, D, "מערבית דרומית"), (B, C, "מזרחית דרומית"),
@@ -785,12 +791,16 @@ def cube(lang: str) -> str:
         f.line(*p, *q, sw=0.9 if hidden else 1.7, stroke=MID if hidden else INK, dash="5 4" if hidden else "")
     for p, q, name in edges:
         mx, my = (p[0] + q[0]) / 2, (p[1] + q[1]) / 2
-        if p == a and q == d:
+        if (p, q) == (a, d):                    # four labels stand off the middle, clear of a line that crosses
+            my += 34
+        elif (p, q) == (B, C):
             my -= 34
-        elif p == B and q == C:
-            my += 30
-        f.rect(mx - 42, my - 10, 84, 20, fill="white", stroke="none", sw=0)
-        f.label(mx, my + 5, name, 14)
+        elif (p, q) == (A, B):
+            mx -= 62
+        elif (p, q) == (d, c):
+            mx += 58
+        f.rect(mx - 47, my - 11, 94, 22, fill="white", stroke="none", sw=0)
+        f.label(mx, my + 5, name, 15.5)
     return f.svg()
 
 
@@ -822,9 +832,7 @@ def ana(lang: str) -> str:
         f.rect(4, y, 592, 31, fill=PALE if i % 2 == 0 else "white", stroke="none", sw=0)
         f.letters(585, y + 23, NAME42[i], 22, anchor="start")
         for j, w in enumerate(r):
-            x = 468 - j * 76
-            f.letters(x, y + 23, w[0], 24, anchor="start")
-            f.letters(x - 17, y + 22, w[1:], 15, weight="normal", anchor="start", fill=MID)
+            f.headed(470 - j * 77, y + 23, w, 25, 17, anchor="start")
     return f.svg()
 
 
@@ -886,7 +894,7 @@ def stones(lang: str) -> str:
         x, y = 600 - 2 - (i % 3 + 1) * bw - (i % 3) * 6, 2 + (i // 3) * (bh + 5)
         f.rect(x, y, bw, bh, fill=PALE if (i // 3 + i % 3) % 2 == 0 else "white", stroke=INK, sw=0.8, rx=7)
         for k, n in enumerate(N[6 * i:6 * i + 6]):
-            f.letters(x + bw - 36 - (k % 3) * 61, y + 41 + (k // 3) * 37, n, 25, weight="normal" if i else "bold")
+            f.letters(x + bw - 36 - (k % 3) * 61, y + 41 + (k // 3) * 37, n, 25, weight="normal")
     return f.svg()
 
 

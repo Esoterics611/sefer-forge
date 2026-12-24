@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שם בן ד'
+forms:
+- שם בן ד'
+- שם בן ארבע אותיות
+- השם המיוחד
+category: שמות
+senses:
+- meaning: 'השורש והעיקר: מורה על מציאות העצם. שאר השמות, י"ב, מ"ב וע"ב, פירושים עליו וענפיו.'
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.19'
+    quote: 'אשר הוא השורש והעיקר'
+  - work: shaarei-orah
+    ref: 'First Gate, Tenth Sefirah.13'
+    quote: 'כולם כלולים בשם בן ד'' אותיות'
+  - work: otzar-eden-haganuz
+    ref: '29.13'
+    quote: 'שכולם יוצאים מזה הנזכר'
+related:
+- shem-yud-bet
+- shem-mem-bet
+- shem-ayin-bet
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf
