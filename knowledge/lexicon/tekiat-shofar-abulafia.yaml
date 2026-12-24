@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: תקיעת שופר (אבולעפיה)
+forms:
+- תקיעות שופר
+- תקיעת שופר
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: הערת הישן מסתרי תורה אל ידיעת השם. תקיעות שופר = פירוש השם המפורש (1572); תתקעו = השם המפורש (976); תריעו
+    (686) פחות י' = כ"ו בחשבון מרובע (676).
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '6.15'
+    quote: הוא מפני היות כל אדם כמו ישן מן סתרי תורה
+  - work: moreh-nevuchim
+    ref: Part 3.43.7
+    quote: יום תשובה והערת בני אדם משכחתם
+related:
+- pekida-zechira-abulafia
+- cheshbon-meruba
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

@@ -7,6 +7,8 @@ mitnabim     the letters of בנים אתם moved to מתנבאים (חיי הנ
 brothers     קין, הבל ושת (חיי הנפש 4.5) and the three powers of the soul (the Guide II:10)
 camps        the four banners and the four faces (חיי הנפש 5.7-5.8)
 mazalot      the twelve signs by element, and the pairs of day and night (סתרי תורה 5.7)
+tekufot      the year as one day, its four turnings (חיי הנפש 6.15)
+tekiot       the three sounds of the shofar (סתרי תורה 6.13)
 grasps       the three grasps and the three joinings of חיי הנפש 3.3
 lamud        the letters of צלם ודמות moved to למוד מצות (סתרי תורה 3.4), each letter's line computed
 """
@@ -131,6 +133,46 @@ def mazalot():
     return svg(w, 316, body)
 
 
+def tekufot():
+    """The year as one day: the four turnings at its four quarters (חיי הנפש 6.15)."""
+    w, h, c, q = 470, 270, (235, 135), 92
+    body = [f'<path d="M {c[0] - q} {c[1]} A {q} {q} 0 0 1 {c[0] + q} {c[1]} Z" fill="white" stroke="{INK}" stroke-width="1"/>',
+            f'<path d="M {c[0] - q} {c[1]} A {q} {q} 0 0 0 {c[0] + q} {c[1]} Z" fill="#cfcfcf" stroke="{INK}" stroke-width="1"/>',
+            text(c[0], c[1] - 34, "יום", 20, True), text(c[0], c[1] + 48, "לילה", 20, True)]
+    for x, y, month, hour in ((c[0] + q + 52, c[1], "ניסן", "ראש היום"), (c[0], 20, "תמוז", "חצי היום"),
+                              (c[0] - q - 52, c[1], "תשרי", "ראש הלילה"), (c[0], h - 20, "טבת", "חצי הלילה")):
+        body.append(text(x, y - 1, month, 16, True))
+        body.append(text(x, y + 15, hour, 12, fill="#333"))
+    for x, y in ((c[0] + q, c[1]), (c[0], c[1] - q), (c[0] - q, c[1]), (c[0], c[1] + q)):
+        body.append(f'<circle cx="{x}" cy="{y}" r="4" fill="{INK}"/>')
+    return svg(w, h, body)
+
+
+def tekiot():
+    """The sounds of the shofar as he draws them: a long line, three short ones, a wave (סתרי תורה 6.13)."""
+    w, rows = 470, (("תש" + '"' + "ת", "תשת"), ("תשר" + '"' + "ת", "תשרת"), ("תר" + '"' + "ת", "תרת"))
+    body, y = [], 34
+    for name, order in rows:
+        body.append(text(430, y + 5, name, 17, True))
+        x = 385
+        for s in order:
+            if s == "ת":
+                body.append(f'<line x1="{x}" y1="{y}" x2="{x - 72}" y2="{y}" stroke="{INK}" stroke-width="2.6"/>')
+                body.append(text(x - 36, y + 22, "תקיעה", 11.5, fill="#333"))
+            elif s == "ש":
+                for k in range(3):
+                    body.append(f'<line x1="{x - 26 * k}" y1="{y}" x2="{x - 26 * k - 20}" y2="{y}" stroke="{INK}" stroke-width="2.6"/>')
+                body.append(text(x - 36, y + 22, "שברים", 11.5, fill="#333"))
+            else:
+                d = f"M {x} {y}" + "".join(f" q -4 {-9 if k % 2 == 0 else 9} -8 0" for k in range(9))
+                body.append(f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="2.2"/>')
+                body.append(text(x - 36, y + 22, "תרועה", 11.5, fill="#333"))
+            x -= 94
+        y += 62
+    assert sum(len(o) for _, o in rows) == 10                       # his count: 6, 2 and 2
+    return svg(w, 190, body)
+
+
 def grasps():
     w, body = 470, []
     rows = [("שכל", "צלם", "שכל", "נפש", "לא ייפרד", True), ("דמיון", "דמות", "צורה", "חומר", "ייפרד", False),
@@ -156,7 +198,7 @@ def grasps():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot)
+    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot)
     for f in FIGURES:
         (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
     print(len(FIGURES), "figures →", OUT)

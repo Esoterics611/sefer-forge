@@ -1,0 +1,19 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: גוף המצוה ונפשה (אבולעפיה)
+forms:
+- המצוה היא כגוף וההבנה עליה כנפש
+category: פילוסופיה (אבולעפיה)
+senses:
+- meaning: מעשה המצוה הוא גופה והבנת סודה היא נפשה. המעשה מציאה ראשונה וחייבים בו; ההבנה מציאה שניה, נצחית.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '6.14'
+    quote: כי המצוה היא כגוף וההבנה עליה כנפש
+  - work: moreh-nevuchim
+    ref: Part 3.26.1
+    quote: והיות לכולם עילה אלא שאנחנו נסכול עילת קצתם
+related:
+- tekiat-shofar-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

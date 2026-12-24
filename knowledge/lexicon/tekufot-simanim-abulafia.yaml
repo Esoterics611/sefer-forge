@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: סימני התקופות (אבולעפיה)
+forms:
+- אזג"י ואט"ד
+- אלד"א בלה"ו
+category: עולם שנה נפש (אבולעפיה)
+senses:
+- meaning: אותיות השעות שבהן נופלות התקופות. בשנות הנפרדות אזג"י ובשנות הזוגות ואט"ד, לניסן, תמוז, תשרי וטבת; בין
+    תקופה לתקופה צ"א ימים וז' שעות ומחצה. אלד"א, שנה א', ליל ד', שעה א'.
+  rests_on:
+  - work: otzar-eden-haganuz-pdf
+    ref: '13.41'
+    quote: ד' מהם מורים בשעותיהן סימני אזג"י והם הנפרדות
+  - work: otzar-eden-haganuz-pdf
+    ref: '13.41'
+    quote: אלא צ"א ימים וז' שעות ומחצה
+  - work: chayei-hanefesh-pdf
+    ref: '6.14'
+    quote: בסוד אזג"י ואט"ד
+related:
+- mazalot-yesodot-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

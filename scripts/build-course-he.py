@@ -511,6 +511,12 @@ def included(md: Path, kind: str, rel: str) -> str:
     return t
 
 
+# Gross prints the drawn shape of the תרועה with Arabic letters that look like a wave (סתרי תורה 6.13): drawn here
+WAVE = ('<svg width="34" height="9" viewBox="0 0 34 9" style="vertical-align:middle"><path d="M 1 4.5'
+        + "".join(f" q 2 {-5 if k % 2 == 0 else 5} 4 0" for k in range(8))
+        + '" fill="none" stroke="#111" stroke-width="1.4"/></svg>')
+
+
 def prepare(md: Path) -> str:
     """The chapter's markdown with its quotations checked and its citations rendered."""
     text = md.read_text(encoding="utf-8")
@@ -569,7 +575,7 @@ def prepare(md: Path) -> str:
     for q in re.findall(r"“([^”]+)”(?!\s*\[\()", text):
         if len(q.split()) >= 4 and re.search("[א-ת]", q):
             print(f"  note: {md.name}: a quotation with no address: {q[:60]}", file=sys.stderr)
-    return text
+    return text.replace("سسس", WAVE)
 
 
 LONG_TABLE = 9      # rows: a table longer than this may break across pages

@@ -38,9 +38,23 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 3.7 | s 5.7-5.8 | The twelve signs by element and by pairs; what always is and what perishes | the wheel drawn; the reference to the Guide put right (ב, כ) |  | ☑ |
 | 3.8 | s 5.9-5.10 | The two equal letters, the staff, the tablets | ט"מ; כסא and לחת | n 6.6; חיי העולם הבא 184 | ☑ |
 
-## 0, 4-14: to read and plan
+## 4. פקידה וזכירה
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 4.1 | m 1.10, 1.23, 1.36, 1.54, 1.71, 2.31, 2.47, 2.48, 3.17, 3.18, 3.26, 3.41, 3.43 | The Rambam's words the secret rests on | the shofar as waking from forgetting; the two reasons of שבת |  | ☑ |
+| 4.2 | n 6.1-6.4 | The two names; the six days and the seventh; the two ה | the two remembrances are the Guide's two reasons |  | ☑ |
+| 4.3 | n 6.5-6.7 | 'Today' is always today; the two lights; the world made new in its times | what follows from 'today'; א ד נ י in a table | otzar 13.41 (the quarter of the year) | ☑ |
+| 4.4 | n 6.8-6.13 | Judged in תשרי, freed in ניסן; dust; three deaths; פקידה to death, evil, good | the dispute settled; the three causes of the Guide |  | ☑ |
+| 4.5 | n 6.14-6.18 | The shofar; the letters of the תקופות; day and year; the scales | the letters opened and the hours in a table; the year drawn | otzar 13.41 | ☑ |
+| 4.6 | s 6.1-6.7 | The wisdom forgotten; the Torah's and the Greeks'; open and hidden |  | the Guide's words on what was lost | ☑ |
+| 4.7 | s 6.8-6.12 | Letter-joining; 620; 'היום הרת עולם' and its orders | each reckoning written out |  | ☑ |
+| 4.8 | s 6.13-6.14 | Sons and servants; the shapes of the sounds; the command's body and soul | the sounds drawn |  | ☑ |
+| 4.9 | s 6.15 | The secret of the תקיעות; waking; Amalek; the book | 26 x 26 and its eight phrases |  | ☑ |
+
+## 0, 5-14: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 4.1 | n 6, s 6 | פקידה וזכירה (to read) |  |  | ☐ |
+| 5.1 | n 7, s 7 | התחלה וסבה (to read) |  |  | ☐ |

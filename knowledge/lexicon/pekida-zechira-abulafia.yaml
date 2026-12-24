@@ -1,0 +1,33 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: פקידה וזכירה (אבולעפיה)
+forms:
+- פקידה
+- זכירה
+- פקידה וזכירה
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: שני שמות להשגחת השם באדם. פקידה באה לטובה ולרעה, ואף למוות; היא גם מניין ומינוי. זכירה נאמרת על הנשכח
+    שנזכר ועל הנשמר שלא יישכח.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '6.2'
+    quote: כי פקידה וזכירה הם מורים עניין אחד בצד אחד ונחלקים בעניין בצד אחר
+  - work: chayei-hanefesh-pdf
+    ref: '6.2'
+    quote: גם פקידה לטוב ולרע
+  - work: moreh-nevuchim
+    ref: Part 1.10.6
+    quote: לספר שהאלוה פקד מעשיהם
+- meaning: התעוררות אל מה ששכח האדם. הנפקד והנזכר בעליונים הוא מי שהשכל נמצא בנפשו.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '6.15'
+    quote: ועל זה תבוא הפקידה והזכירה בעניין התעוררות
+  - work: sitrei-torah-pdf
+    ref: '6.8'
+    quote: ובהמצא השכל בנפש נשלמה הצלחת המשכיל ונפקד ונזכר בעליונים
+related:
+- tekiat-shofar-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

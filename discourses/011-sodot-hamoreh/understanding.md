@@ -94,3 +94,30 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - **A reading, ours**: ט"מ (st 5.9) = טלה and מאזנים, the two equinoxes. It rests on his initials for the signs in 5.7, his words "שתי תקופות השמש
   בשיווי אחד", and cn 6.6. ט"מ with ה is also the letters of מטה, his next word; not written in the chapter.
 - Not settled: "הו"א הו"א" beside חנוך and מטטרון; "סוד הללויה וסוד הללוהו" (86 and 82); "בכ"ף ו"ו" (st 5.6, 5.9).
+
+## א, סוד ד: פקידה וזכירה (cn 6, st 6)
+- The two names meet in one thing, His watching over man, and part in others: פקידה also counts and appoints; זכירה is of the forgotten and the
+  kept (cn 6.2; mn 1.10.6 on the same verse, "מה אנוש כי תזכרנו"). In the curses פקידה, in the return זכירה (cn 6.15-6.16).
+- The two remembrances, יציאת מצרים and מעשה בראשית, are the two reasons of שבת in mn 2.31.2 (cn 6.2 names the chapter).
+- **The dispute settled** (cn 6.3, 6.8): the world made in תשרי or in ניסן, both true: judged in תשרי, freed in ניסן; the one who did not merit waits to
+  the next תשרי. ר' אליעזר and ר' יהושע are "החכמים שבישראל" of mn 2.33.4.
+- **"היום הרת עולם"** (cn 6.5): "today" is only ever the day one stands in; so the world is made new each year. Times of renewal: א daily, ד turnings, נ
+  jubilee, י for the soul: אדנ"י (cn 6.7).
+- Three deaths, by nature, will and chance (cn 6.12), on the three causes of mn 2.48.3; his "עניין המשותף בין הטבע והרצון" is the Guide's own
+  phrase on chance.
+- "אימרא" (cn 6.5, 6.14): the Greek word for day, and the Targum's for the ram: day and shofar joined. (The joining is ours, from his two uses.)
+- **The letters of the תקופות** (cn 6.14) are hours; opened by himself in otzar 13.41, and computed: each turning 91 days and 7½ hours after the last.
+  Gross prints "וו' שעות" in cn 6.6; otzar 13.41 and st 32.6 have "וז'", and only 7½ gives his signs.
+- **st: remembering is waking** (6.15). The shofar wakes the sleeper from סתרי תורה; mn 3.43.7 "הערת בני אדם משכחתם". The one remembered above is the one
+  whose soul holds the intellect (6.8); His watching follows the intellect (6.13; mn 3.17.13, 3.18.2).
+- The wisdom was forgotten, and wisdom is now called Greek (6.4; mn 1.71.1). The open is מצוה, the hidden תורה (6.6); the act is the body, its
+  understanding the soul (6.14; mn 3.26.1).
+- The book one is blotted from: a figure in mn 2.47.5; here opened: "משמי החקוק על לבו" (6.15).
+- **Reckonings, all computed**: 207, 620, 812 (three orders of היום הרת עולם), 751, 640, 1131 (four orders), 411, 512, 462 = 2 × 231, 1180; 1572, 586,
+  976; תריעו 686 less 10 = 26 × 26 = 676, and eight phrases of 676; חרות על הלוחת and עלול תחת הרוח, the same letters; 1080 = תשרי ניסן, 540 twice.
+- Differences in the lists: cn has I 23 and II 45 where st has I 53 (our 54) and II 47. The passages fit st's II 47 ("ימחו מספר חיים"); what of II 45 he
+  meant is not found.
+- Slips of the print, left as printed: "וכן אמר יתרו למשה" (cn 6.13), the verse has the Name (an opened ית'?); "עשרה פעמים לרעה" (cn 6.18), his own
+  verses have six, and he halves ו' for the three.
+- Not settled: "ז' שנות העיבור ד"ד" (cn 6.14); "סוד מ"ן הפ"ט ... די"ן המשפ"ט" (st 6.12), hidden by him on purpose; "כ"ל המצו"ת רו"ח הקד"ש" (st 6.8): not
+  equal in number (591, 623).

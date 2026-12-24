@@ -50,3 +50,22 @@ Every page read at reading size, and every page whose words or place changed rea
 
 Left open, and written in understanding.md: "הו"א הו"א"; הללויה and הללוהו; "בכ"ף ו"ו".
 Not done: a reading by someone who did not write it.
+
+## Secret ד (sodot-hamoreh-1-04.pdf, 39 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size in the first print; after the corrections the whole book looked at page by page, and the ten pages changed last read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 4 | on מקרה only the list of causes; the Guide's own phrase that he quotes was missing | brought, to the end of its sentence |
+| 7 | a sentence cut in its middle | joined |
+| 10 | "לעד" left alone after a line of mine | back in its sentence |
+| 11 | "וו' שעות ומחצה" against the reckoning | the right measure from אוצר עדן גנוז and the sum; the print left as it is |
+| 14 | "כיצד, הנה" alone on a line | joined |
+| 24 | the count of אף explained only at the end of the paragraph | moved to the count |
+| 24 | the heading סתרי תורה at the foot of a page (the proof) | moved with the text |
+| 25 | the Guide's words on the lost wisdom brought at the head and not tied | a line |
+| 34 | the drawing of the sounds on the next page | made smaller, under its words |
+| 39-40 | the closing alone on a page; a box that said nothing | the box cut, the closing on 39 |
+
+Left open, and written in understanding.md: II 45 in the list; "ד"ד"; "מ"ן הפ"ט".
+Not done: a reading by someone who did not write it.
