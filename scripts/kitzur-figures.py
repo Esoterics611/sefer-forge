@@ -602,7 +602,29 @@ def head(lang: str) -> str:
     return f.svg()
 
 
-def voweled(lang: str) -> str:
+def headbig(lang: str) -> str:
+    """head() with lettering that reads on a folded A5 page; what the drawing's foot said goes in the caption."""
+    f = Fig(lang, 600, 312)
+    cx, cy = 300, 156
+    f.circle(cx, cy, 42, fill=PALE, stroke=INK, sw=1.3)
+    f.label(cx, cy + 6, "הראש", 19, fill=MID)
+    f.line(cx, cy - 47, cx, cy - 92, sw=2.2, arrow=True)
+    f.line(cx, cy + 47, cx, cy + 92, sw=2.2, arrow=True)
+    f.line(cx - 112, cy + 21, cx + 112, cy + 21, sw=2.2, arrow=True)      # kamatz: from left to right
+    f.line(cx + 112, cy - 21, cx - 112, cy - 21, sw=2.2, arrow=True)      # tzere: from right to left
+    f.circle(cx - 90, cy - 88, 14, stroke=INK, sw=1.7)                    # shuruk: forward, into the page
+    f.circle(cx - 90, cy - 88, 3.5, fill=INK)
+    f.label(cx + 150, cy + 6, "ימין", 18, fill=MID)
+    f.label(cx - 150, cy + 6, "שמאל", 18, fill=MID)
+    spots = {"חולם": (cx, 22), "חיריק": (cx, 274), "קמץ": (cx - 190, cy + 72), "צירי": (cx + 190, cy - 88),
+             "שורק": (cx - 200, cy - 92)}
+    for v, (x, y) in spots.items():
+        f.label(x, y, f"{v}: {HEAD[v][1]}", 21, weight="bold")
+        f.letters(x, y + 25, " ".join(VOWEL_CLASS[v]), 20, weight="normal", fill=MID)
+    return f.svg()
+
+
+def voweled(lang: str, big: int = 0) -> str:
     """The first six names, each letter on its vowel, with the head's movement (1.169-1.171)."""
     N = the72()[:6]
     f = Fig(lang, 600, 150)
@@ -626,7 +648,7 @@ def voweled(lang: str) -> str:
             else:
                 f.circle(xx, y0, 8, stroke=INK, sw=1.3)
                 f.circle(xx, y0, 2, fill=INK, stroke=INK)
-        f.label(x, 130, f.L(f"נשימות {3 * i + 1}-{3 * i + 3}", f"breaths {3 * i + 1}–{3 * i + 3}"), 11, fill=MID)
+        f.label(x, 130, f.L(f"נשימות {3 * i + 1}-{3 * i + 3}", f"breaths {3 * i + 1}–{3 * i + 3}"), 15 if big else 11, fill=MID)
     return f.svg()
 
 
@@ -922,7 +944,7 @@ FIGURES = {"rings": rings, "chain": chain, "twelve": twelve, "name42": name42, "
            "avot": avot, "fan": fan, "ladder": ladder, "squares": squares, "head": head, "voweled": voweled,
            "limbs": limbs, "seals": seals, "mimino": mimino, "ring12": ring12, "seasons": seasons,
            "cube": cube, "blessing": blessing, "ana": ana, "hands": hands, "verses3": verses3, "stones": stones,
-           "triangle": triangle}
+           "triangle": triangle, "headbig": headbig}
 
 
 def figure(name: str, lang: str, **args) -> str:

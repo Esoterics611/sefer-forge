@@ -104,23 +104,23 @@ The order is the picture's, from the centre outward and back to it. חיי הע�
 
 | page | heading | rests on |
 |---|---|---|
-| 2 | השורש ופירושיו | 1.19 |
+| 2 | השורש ופירושיו | 1.19; סולם העליה 10.21; אמרי שפר 10.509 |
 | 3 | ד': מה אומרות ארבע אותיות | 1.32, 1.164, 1.118, 1.120; שערי אורה, First Gate, Tenth Sefirah.13 |
-| 4 | ד': השם ומקומו | 1.160, 1.148 |
+| 4 | ד': השם ומקומו | 1.160, 1.148; חיי הנפש L10346 |
 | 5 | י"ב: כל סדר | 1.32; סתרי תורה L92856; פרדס 21.9.4. Computed: round the ring the first letters are the Name three times |
 | 6 | י"ב: הזמן והמקום | פרדס 21.16.1, 21.16.9, 21.7.1-2, 21.6.1; 1.213 |
 | 7 | י"ב: הברכה | הבהיר in פרדס 21.9.2; שבע נתיבות התורה 1.158; אור השכל 7.27; אוצר עדן הגנוז 31.4. Computed: 15, 20, 25 letters; 3, 5, 7 words |
 | 8 | מ"ב: האותיות הראשונות | 1.33; פרדס 21.12.5; Gross p. יא |
 | 9 | מ"ב: שלש ידות | פרדס 21.12.5-6; 1.180 |
-| 10 | מ"ב: מה יש בו, ולמי | פרדס 21.12.4; 1.19; 1.148 |
+| 10 | מ"ב: מה יש בו, ולמי | פרדס 21.12.4; 1.19; 1.148; גן נעול 1.222 |
 | 11 | ע"ב: שלשה פסוקים | 1.34, 1.107, 1.101 |
 | 12 | ע"ב: למה האמצעי הפוך | פרדס 21.5.4 (the זהר there), 21.9.4; שערי אורה, Fifth Gate, Sixth Sefirah.170 |
 | 13 | ע"ב: שנים עשר פעמים ששה | הבהיר in פרדס 21.6.1; 1.169, 1.172 |
 | 14 | ע"ב: איך השם נאמר | 1.162, 1.169, 1.170 |
 | 15 | ד': הכל הולך אל מקום אחד | 1.165; אוצר עדן הגנוז 29.13; אור השכל 7.27; 1.243 |
 
-Readings that are the editor's, not a source's: that the explaining Name "opens" and adds nothing (2); that a man's name
-comes to him from outside (4). The split of the six orders beginning with ה between תמוז and טבת follows the rows of
+Two lines of the editor's own (2, 4) were taken out the same day at Ronnie's word ("do it") and sources put in their place; the lettering
+of page 14 enlarged (`headbig`). The split of the six orders beginning with ה between תמוז and טבת follows the rows of
 Gross p. יא; פרדס gives only the letter of each season. How the 42 letters of the verse become the letters of the Name no
 source in the library says letter by letter; page 8 says so.
 
