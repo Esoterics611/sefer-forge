@@ -93,6 +93,7 @@ these rules to protect me from you in the future." Read at the start of every se
 | (same) Went on with English translations of the works | Ronnie ("this is all in hebrew") | 17 |
 | (same) Wrote "committed and pushed" after each secret and did not say that its PDF was only in the container: `output/` is not in git | Ronnie ("i hope you saving thse pdf to the repo") | `keep_pdf: true` in the book's `book.yaml` keeps every built PDF in `pdf/`, in git; what is saved is said by name |
 | (same) The live site held a booklet published the same day from another branch, in neither main nor this copy: publishing from here would have taken it off | Claude, comparing with the live site before publishing | `scripts/deploy-site.sh` refuses to publish from a branch that does not contain the last commit published |
+| (same) Finished six secrets while the tracker went on saying "in progress" for all of them: the command that marks the rows changed nothing and said nothing | Claude, from the notice at the start of the session | 15: `notes/tools/mark.py` runs the checks again, marks the rows, and stops if none was marked |
 
 ## What holds them
 
