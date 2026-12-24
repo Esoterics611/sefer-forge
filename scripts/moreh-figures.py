@@ -17,6 +17,7 @@ imma         אם מה turned to מם הא (חיי הנפש 12.7)
 mieleh       מי אלה turned to אלהים (חיי הנפש 12.8)
 chatzi       יוד הא turned to הוא די, and the Name made of it (חיי הנפש 13.4)
 shalosh      the first six of the 72, from the three verses (סתרי תורה 13.15-13.16)
+zachar       זכר ונקבה turned to ברכה ונזק (סתרי תורה 16.6)
 tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
 kanfayim     שש כנפים turned to כשש פנים (סתרי תורה 11.3)
@@ -143,6 +144,10 @@ def shalosh():
         body.append(text(x, 188, n[:-1] + n[-1].replace("מ", "ם") if n != "מהש" else n, 19, True))
     body.append(text(462, 187, "השם", 14, anchor="start"))
     return svg(w, 200, body)
+
+
+def zachar():
+    return turn("זכר ונקבה", "ברכה ונזק", 390)
 
 
 def tnuot():
@@ -323,7 +328,7 @@ def grasps():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh)
+    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar)
     for f in FIGURES:
         (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
     print(len(FIGURES), "figures →", OUT)

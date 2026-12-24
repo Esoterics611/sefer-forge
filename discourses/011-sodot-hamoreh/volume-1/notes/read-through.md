@@ -187,3 +187,14 @@ Every page read at reading size; after the correction page 8 read again.
 | 8 | a table that set names side by side as if they were pairs; the text lists them | set by rows |
 
 Not done: a reading by someone who did not write it.
+
+## Secret יד (sodot-hamoreh-1-14.pdf, 18 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; page 8 once more by its text after a line on it was written again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 8 | a line of mine that did not read well | written again |
+| 10 | a stray dot on a letter (a letter and its point in one sign in the PDF) | taken off by the build; secrets ח and י had one each and are printed again, nothing else in them changed |
+| 18 | his song in two charts | one, its four lines |
+
+Not done: a reading by someone who did not write it.

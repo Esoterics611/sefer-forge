@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: בלבול הדתות (אבולעפיה)
+forms:
+- בלבול הדתות
+- בלבול הדעות
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'התערבות הדתות והדעות זו בזו. היא נמשכת אחר החומרים, הצורות, הזמנים והמקומות, כשם שהיסודות מתערבים. מנהג
+    שהורגל נעשה כטבע, ועל ידו אומה אחת נחלקת. במורה: משנכתבה התורה שבעל פה התחדש הבלבול במעשים.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '16.2'
+    quote: עניין בלבול הדתות והדעות והאמונות הוא נמשך אחר החומרים והצורות והזמנים והמקומות
+  - work: chayei-hanefesh-pdf
+    ref: '16.3'
+    quote: עד שיקבע ויורגל, עד שובו אצלם כעניין הטבעי
+  - work: moreh-nevuchim
+    ref: Part 1.71.1
+    quote: והתחדש הבלבול במעשים
+  - work: sitrei-torah-pdf
+    ref: '16.10'
+    quote: תבין דרך חידוש כל אומה לפי בלבול הדעות, שממנו יתחייב תמיד כחללה בלבול הדתות
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

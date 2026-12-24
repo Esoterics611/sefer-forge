@@ -10,6 +10,7 @@ import difflib
 import html
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -24,7 +25,7 @@ if book.get("also"):                                   # a volume of two works, 
     WORKS = {"nefesh": "chayei-hanefesh-pdf", "sitrei": "sitrei-torah-pdf"}
     n = sys.argv[sys.argv.index("--chapter") + 1] if "--chapter" in sys.argv else None
     page = (Path("output/course/html") / f"{book['name']}{'-' + n if n else ''}.html").read_text(encoding="utf-8")
-    letters = lambda s: re.sub(r"[^א-ת]", "", re.sub(r"[\u0591-\u05c7]", "", s))      # noqa: E731
+    letters = lambda s: re.sub(r"[^א-ת]", "", unicodedata.normalize("NFKD", s))      # noqa: E731
     paras = lambda cls: [html.unescape(re.sub(r'<span class="pn">.*?</span>|<[^>]+>', " ", x))                      # noqa: E731
                          for d in re.findall(rf'<div class="{cls}[^"]*">(.*?)</div>', page, re.S)
                          for x in re.findall(r"<(?:p|td)\b[^>]*>(.*?)</(?:p|td)>", d, re.S)]      # a chart of the text: its cells

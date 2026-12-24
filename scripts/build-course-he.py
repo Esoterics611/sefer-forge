@@ -53,6 +53,7 @@ import re
 import subprocess
 import shutil
 import sys
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -199,7 +200,10 @@ UNPOINTED: list[bool] = [False]                         # book.yaml `points: dro
 
 def _text(work: str, addr: str) -> str:
     t = COMPLETED[(work, addr)] if (work, addr) in COMPLETED else _ORIGINAL(work, addr)
-    return re.sub("[\u0591-\u05bd\u05bf-\u05c7]", "", t) if UNPOINTED[0] and work != WORKS["moreh"] else t
+    if not UNPOINTED[0] or work == WORKS["moreh"]:
+        return t
+    t = re.sub("[\ufb1d-\ufb4f]", lambda m: unicodedata.normalize("NFKD", m[0]), t)      # a letter and its point in one sign
+    return re.sub("[\u0591-\u05bd\u05bf-\u05c7]", "", t)
 
 
 S.text = _text                                         # this process only: the library's files are not touched

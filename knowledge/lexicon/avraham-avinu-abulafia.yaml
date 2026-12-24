@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אברהם אבינו (אבולעפיה)
+forms:
+- אברהם אבינו
+- אברם
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: ראש היחס של אומתנו וחומר הנבואה. אברם הוא גרם, סיבה ראשונה (243); אברהם אבינו הוא במראה הנבואה (317).
+    שלושת האבות בשמותיהם הראשונים הם זכר ונקבה בראם (633). אבינו במניין הנבואה (69).
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '16.6'
+    quote: ושמו הראשון אברם וסודו גר"ם שהוא גרמא וסבה ועלה ראשונה לאומתנו
+  - work: sitrei-torah-pdf
+    ref: '16.9'
+    quote: אברהם אבינו שהוא ראשית היחס הוא חמר הנבואה ובו נצטיירו בניו
+  - work: sitrei-torah-pdf
+    ref: '16.7'
+    quote: והוא גילה לנו מה שגילה לו השם במרא"ה הנבוא"ה
+related:
+- uma-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

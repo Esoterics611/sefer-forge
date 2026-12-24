@@ -15,6 +15,7 @@ keep_pdf: true        # every built PDF is also kept in pdf/, in git
 lines: ["nefesh 10.9-10.10"]     # the import cut a verse in two between these paragraphs: printed as one
 charts:                          # a drawing the import flattened, set as Gross prints it (his p. עא)
   nefesh 13.6: {set: "_ | י | י / הויה | י י | י י / יהוה | יהוה | יהוה"}
+  sitrei 16.11: {next: 1}        # his song, its four lines in one
 apart:                           # words the PDF sets without a space
   nefesh 10.11: ["לג').|ורבים"]
 points: drop          # Gross points a few verses; their marks do not come out of the PDF in order, and they are not the author's

@@ -141,9 +141,18 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 13.2 | n 15 | Kingship is the root and rule follows it, as the Name and its remembrance; ערבות; בראשית, by the beginning | a table of root and follower | bavli Chagigah 12b | ◐ |
 | 13.3 | s 15 | Every act is rule; two camps, above and below, under one name or two | 415; the names in a table |  | ◐ |
 
-## 0, 14: to read and plan
+## 14. בלבול הדתות
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 14.1 | m 1.71, 2.40, 2.29, 3.50, 2.13, 3.17, 3.29, 0.27 | How confusion came when the Oral Torah was written; law of a city and law of God; one man, one tongue; the Rambam's will |  |  | ◐ |
+| 14.2 | n 16.1-16.2 | Why laws are needed and why they are mixed; the Mishnah, the two Talmuds |  | mn 1.71, 2.40 | ◐ |
+| 14.3 | n 16.3-16.5 | Custom becomes nature; one nation divided in tongues; the Rambam's two books and those who misread him | the will of the Guide's opening | mn 0.27, 2.29, 3.50 | ◐ |
+| 14.4 | s 16.1-16.5 | The philosophers' errors; what makes a nation; those who change |  |  | ◐ |
+| 14.5 | s 16.6-16.13 | Abraham the first of a nation; the fathers' names; confusion made new; the song | 243, 759, 317, 633, 475, 69; a figure |  | ◐ |
+
+## 0: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 14.1 | n 16, s 16 | בלבול הדתות (to read) |  |  | ☐ |

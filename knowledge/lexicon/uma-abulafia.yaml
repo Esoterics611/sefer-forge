@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אומה (אבולעפיה)
+forms:
+- אומה
+- יחס האומה
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: קיבוץ בני אדם ושמירת הסכמה אחת המועילה לכלל. מתחילה כל המין אומה אחת, דת אחת ושפה אחת, בני איש אחד. אומה
+    מתייחסת אל ראש אחד או אל אחדים, ויחס אומתנו אל אברהם תחילה.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '16.4'
+    quote: עניין קבוץ בני אדם ושמירת הסכמה אחת מועילה לכלל
+  - work: chayei-hanefesh-pdf
+    ref: '16.3'
+    quote: היתה אומה אחת ובעלת דת אחת ובעלת שפה אחת
+  - work: moreh-nevuchim
+    ref: Part 3.50.3
+    quote: ושמתחלה היו במקום אחד ושפה אחת לכולם, כי כן ראוי להיותם בני איש אחד
+related:
+- bilbul-hadatot-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

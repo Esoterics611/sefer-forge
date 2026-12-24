@@ -265,3 +265,18 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
   מעשה בראשית and מעשה מרכבה more than to any other. He keeps the rest for them (volumes 2 and 3).
 - Two camps, above and below, under one name (פמליא, בית דין, המקדש, ירושלים) or each under its own.
 - Gross's print of cn 15.3 ends in a comma, "מובנים מדברי הרב ז"ל,": printed so. Whether words are missing in the manuscript he used is not known.
+
+## א, סוד יד: בלבול הדתות (cn 16, st 16)
+- **mn 1.71.1 names it**: the Oral Torah was not written, to flee "רוב הדעות"; when it was, "והתחדש הבלבול במעשים". cn 16.2 opens this: the Mishnah, the two Talmuds, the deciders.
+- cn: a law is needed because the kind holds wise and foolish, rich and poor, and each must have his portion (mn 2.40); laws mix as the elements mix, by matters, times and places.
+  Custom practised becomes nature, and one nation becomes two. All are sons of one man, one law, one tongue (mn 3.50.3); the tongues were parted so that men seem to each other not to
+  speak (mn 2.29.1).
+- **His defence of the Rambam** (16.4): the fourteen books, then the Guide; two translators (Ibn Tibbon, al-Harizi); "שועלים קטנים". Those who suspect him did not read as his will asks,
+  "להשיב פרקיו זה על זה": the words of mn 0.27. "אני התלמיד הקטן המקובל מספרו על פי רבותי", and his aim and the Rambam's are one. This is the ground of the whole book.
+- st: what makes a nation is one first belief useful to all; its line goes to one head. Ours to Abraham: אברם = גרם = בריאל = בחר באל (243); אברם ושרי = אברהם ושרה (759); אברהם אבינו =
+  במראה הנבואה = בורא האבנים = ופי הגבורה = עולם העליון = יצר טוב (317); the three fathers by their first names 633 = זכר ונקבה בראם = האיש והאשה = י"ה בריות; אבינו = וסבא = אביון = ונביא =
+  הנבואה (69). All computed (`notes/tools/heshbon-14.py`).
+- "בח"ר ביחו"ד" (st 16.6) is 240, three less than its fellows: not put in the box. "זכ"ר ונקב"ה י"ה שמות" not settled.
+- st 16.10 speaks of the founder of Christianity, by name; "אלהי נכר" is 316, as the name he gives. The text is printed whole; the reckoning is not printed (for Ronnie, before anything is
+  published).
+- The song that closes the part: "איש נבוך אל תהיה נחרד ... מורה בלבול כל הדתות".
