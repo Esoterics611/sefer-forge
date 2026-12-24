@@ -93,9 +93,19 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 8.5 | s 10.1-10.4 | The Rambam's words on what remains, gathered | where each stands; 73 | mn 1.70.4 | ☑ |
 | 8.6 | s 10.5-10.9 | The rising of the dead and the life of the world to come | the two set side by side as he sets them | mn 3.51.22 | ☑ |
 
-## 0, 9-14: to read and plan
+## 9. כנפיים
+
+| # | Paragraphs | What the text says | What the student needs | Brought in | State |
+|---|---|---|---|---|---|
+| 9.1 | m 1.25, 1.28, 1.43, 1.49, 2.10, 2.24, 3.2, 3.7 | Wing is hiding; wings as the causes of motion; swift appearing and vanishing | the names n joins: wing, presence, shade | figure tnuot | ◐ |
+| 9.2 | n 11 | How a second shared name is read from the first; כנפי השכינה | סתרי ההשגה |  | ◐ |
+| 9.3 | s 11.1-11.3 | Six wings, six causes; the three companies that say holy | two tables; 1230, 800, 752 | sy 1.6, 1.8; bavli Chullin 91b; mn 2.10 | ◐ |
+| 9.4 | s 11.4-11.5 | The wings of the merkava, tefillin and tzitzit; head, hand, milah | each reckoning in a box; one table | bavli Chagigah 11b, Sanhedrin 4b; st 32.11 | ◐ |
+| 9.5 | s 11.6-11.7 | The threads; אלישע בעל כנפים | the story from the Gemara; 498, 713, 231 | bavli Shabbat 49a; otzar 20.13 | ◐ |
+
+## 0, 10-14: to read and plan
 
 | # | Paragraphs | What the text says | What the student needs | Brought in | State |
 |---|---|---|---|---|---|
 | 0.1 | n 1-2, s 1-2 | The two introductions |  |  | ☐ |
-| 9.1 | n 11, s 11 | כנפיים (to read) |  |  | ☐ |
+| 10.1 | n 12, s 12 | שם התואר (to read) |  |  | ☐ |

@@ -1,0 +1,29 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: כנף (אבולעפיה)
+forms:
+- כנפיים
+- שש כנפים
+- כנפי השכינה
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'הכנף הוא הסתר, ומספר הכנפיים מורה על מספר סיבות התנועה. סתרי תורה מונה שש: ארבע לתנועה הסיבובית ושתיים
+    לתנועה הישרה, כנגד שש כנפיים. כנפי השכינה הם סתרי ההשגה.'
+  rests_on:
+  - work: moreh-nevuchim
+    ref: Part 1.43.5
+    quote: וכן כל ׳כנף׳ שבא במלאכים ענינו – הסתר
+  - work: moreh-nevuchim
+    ref: Part 1.49.8
+    quote: ולזה יהיו הכנפים אשר יראו על מספר סבות תנועת המתנועע
+  - work: sitrei-torah-pdf
+    ref: '11.2'
+    quote: ועל אלה השש סבות המניעות לכל מתנועע נאמר
+  - work: chayei-hanefesh-pdf
+    ref: '11.2'
+    quote: הנה יהיה פירושו סתרי ההשגה
+related:
+- malach-abulafia
+- merkava
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

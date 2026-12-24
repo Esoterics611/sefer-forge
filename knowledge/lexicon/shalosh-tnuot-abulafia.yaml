@@ -1,0 +1,27 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שלוש התנועות
+forms:
+- תנועה סביב האמצע
+- תנועה מן האמצע
+- תנועה סיבובית
+- תנועה ישרה
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'מן האמצע, אל האמצע וסביב האמצע. סיבות הסיבובית ארבע: הצורה הכדורית, הנפש החושקת, השכל המשכיל והשכל הנבדל
+    שהוא חשוקו. סיבות הישרה שתיים: התנועה הגלגלית והכח הנותן צורה.'
+  rests_on:
+  - work: moreh-nevuchim
+    ref: Part 2.24.2
+    quote: שהתנועות שלוש, תנועה מן האמצע, ותנועה אל האמצע, ותנועה סביב האמצע
+  - work: moreh-nevuchim
+    ref: Part 2.10.3
+    quote: וכן סיבות כל תנועה גלגלית – ארבע סיבות
+  - work: sitrei-torah-pdf
+    ref: '11.2'
+    quote: וסבות התנועה הישרה הן שתים, והן התנועה הגלגלית, והכח המהוה לכל מתהוה
+related:
+- kanaf-abulafia
+- sibah-hatchala-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 176" width="470" height="176" font-family="Frank Ruhl Libre, David Libre, serif">
+<circle cx="400" cy="74" r="3.6" fill="#111"/>
+<line x1="411" y1="74" x2="438" y2="74" stroke="#111" stroke-width="1.6"/>
+<path d="M 446 74 L 438 79 L 438 69 Z" fill="#111"/>
+<line x1="400" y1="85" x2="400" y2="112" stroke="#111" stroke-width="1.6"/>
+<path d="M 400 120 L 395 112 L 405 112 Z" fill="#111"/>
+<line x1="389" y1="74" x2="362" y2="74" stroke="#111" stroke-width="1.6"/>
+<path d="M 354 74 L 362 69 L 362 79 Z" fill="#111"/>
+<line x1="400" y1="63" x2="400" y2="36" stroke="#111" stroke-width="1.6"/>
+<path d="M 400 28 L 405 36 L 395 36 Z" fill="#111"/>
+<text x="400.0" y="150.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">מן האמצע</text>
+<text x="400.0" y="168.0" font-size="12.5" text-anchor="middle" direction="rtl" fill="#333">ישרה</text>
+<circle cx="236" cy="74" r="3.6" fill="#111"/>
+<line x1="282" y1="74" x2="255" y2="74" stroke="#111" stroke-width="1.6"/>
+<path d="M 246 74 L 255 79 L 255 69 Z" fill="#111"/>
+<line x1="236" y1="120" x2="236" y2="93" stroke="#111" stroke-width="1.6"/>
+<path d="M 236 84 L 231 93 L 241 93 Z" fill="#111"/>
+<line x1="190" y1="74" x2="217" y2="74" stroke="#111" stroke-width="1.6"/>
+<path d="M 226 74 L 217 69 L 217 79 Z" fill="#111"/>
+<line x1="236" y1="28" x2="236" y2="55" stroke="#111" stroke-width="1.6"/>
+<path d="M 236 64 L 241 55 L 231 55 Z" fill="#111"/>
+<text x="236.0" y="150.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">אל האמצע</text>
+<text x="236.0" y="168.0" font-size="12.5" text-anchor="middle" direction="rtl" fill="#333">ישרה</text>
+<circle cx="72" cy="74" r="3.6" fill="#111"/>
+<path d="M 118 74 A 46 46 0 1 0 113.4 94.0" fill="none" stroke="#111" stroke-width="1.6"/>
+<path d="M 118 72 l -6 10 l 11 1 Z" fill="#111" transform="rotate(180 118 76)"/>
+<text x="72.0" y="150.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">סביב האמצע</text>
+<text x="72.0" y="168.0" font-size="12.5" text-anchor="middle" direction="rtl" fill="#333">סיבובית</text>
+</svg>

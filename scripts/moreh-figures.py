@@ -13,6 +13,10 @@ sibot        the near cause and the far cause (מורה א, סט)
 tekufot      the year as one day, its four turnings (חיי הנפש 6.15)
 tekiot       the three sounds of the shofar (סתרי תורה 6.13)
 grasps       the three grasps and the three joinings of חיי הנפש 3.3
+tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
+tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
+kanfayim     שש כנפים turned to כשש פנים (סתרי תורה 11.3)
+shabtahu     שבתהו turned to השבות (סתרי תורה 11.7)
 lamud        the letters of צלם ודמות moved to למוד מצות (סתרי תורה 3.4), each letter's line computed
 """
 from pathlib import Path
@@ -76,6 +80,40 @@ def ofanim():
 
 def nifalim():
     return turn("אחרים על פני", "נפעלים אחרי", 499)
+
+
+def tarshish():
+    return turn("כתרשיש", "כתרי שש", 1230)
+
+
+def kanfayim():
+    return turn("שש כנפים", "כשש פנים", 800)
+
+
+def shabtahu():
+    return turn("שבתהו", "השבות", 713)
+
+
+def tnuot():
+    """From the middle, to the middle, round the middle, and the causes of each (סתרי תורה 11.2)."""
+    from math import cos, pi, sin
+    w, h, y, r = 470, 176, 74, 46
+    body = []
+    for x, name, kind in ((400, "מן האמצע", "out"), (236, "אל האמצע", "in"), (72, "סביב האמצע", "round")):
+        body.append(f'<circle cx="{x}" cy="{y}" r="3.6" fill="{INK}"/>')
+        if kind == "round":
+            body.append(f'<path d="M {x + r} {y} A {r} {r} 0 1 0 {x + r * cos(pi / 7):.1f} {y + r * sin(pi / 7):.1f}" fill="none" stroke="{INK}" stroke-width="1.6"/>')
+            body.append(f'<path d="M {x + r} {y - 2} l -6 10 l 11 1 Z" fill="{INK}" transform="rotate(180 {x + r} {y + 2})"/>')
+        else:
+            for k in range(4):
+                c, s = round(cos(k * pi / 2)), round(sin(k * pi / 2))
+                a, b = (11, r - 8) if kind == "out" else (r, 19)
+                body.append(f'<line x1="{x + a * c}" y1="{y + a * s}" x2="{x + b * c}" y2="{y + b * s}" stroke="{INK}" stroke-width="1.6"/>')
+                tip = r if kind == "out" else 10
+                body.append(f'<path d="M {x + tip * c} {y + tip * s} L {x + b * c - 5 * s} {y + b * s + 5 * c} L {x + b * c + 5 * s} {y + b * s - 5 * c} Z" fill="{INK}"/>')
+        body.append(text(x, y + r + 30, name, 16, True))
+        body.append(text(x, y + r + 48, "סיבובית" if kind == "round" else "ישרה", 12.5, fill="#333"))
+    return svg(w, h, body)
 
 
 def shefa():
@@ -234,7 +272,7 @@ def grasps():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim)
+    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu)
     for f in FIGURES:
         (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
     print(len(FIGURES), "figures →", OUT)

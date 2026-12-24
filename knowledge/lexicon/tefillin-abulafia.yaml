@@ -1,0 +1,29 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: תפילין (אבולעפיה)
+forms:
+- קשר של תפילין
+- טט פת
+- אלישע בעל כנפים
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'קשר של תפילין הוא קשר כל המרכבה: תפילין שבראש מורות על מעשה מרכבה, ושביד על מעשה בראשית. ארבע הפרשיות
+    כנגד ארבע החיות. הן נתונות לבעל גוף נקי כאלישע בעל כנפים: טט פת בחשבון גוף הקדש ופעמיים גוף נקי (498).'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '11.4'
+    quote: פירוש הראהו קשר כל המרכבה, שתפילין שבראש יורו על מעשה מרכבה, ותפילין שביד יורו על מעשה בראשית
+  - work: sitrei-torah-pdf
+    ref: '32.11'
+    quote: וארבע פרשיות כארבע חיות של ראש
+  - work: otzar-eden-haganuz-pdf
+    ref: '20.13'
+    quote: אלא לבעל גוף קדוש כאלישע בעל הכנפים
+  - work: bavli
+    ref: Shabbat.49.1.6
+    quote: תפילין צריכין גוף נקי כאלישע בעל כנפים
+related:
+- kanaf-abulafia
+- tefillin
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

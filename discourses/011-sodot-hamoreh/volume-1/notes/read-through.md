@@ -121,3 +121,17 @@ Every page read at reading size, the cover too; after the corrections pages 16-2
 | 24 | the closing said "the intellect" where the text cited says "הדבר המגיע בפועל" | the text's own words |
 
 Not done: a reading by someone who did not write it.
+
+## Secret ט (sodot-hamoreh-1-09.pdf, 15 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; after the corrections pages 2, 3, 6, 7 and 10-15 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 3 | the Guide's words cut in the middle of a clause | cut where the thought turns |
+| 7 | a line of mine that repeated the text | the match of the wings and the causes, only |
+| 10 | "קשר של תפילין" with no word of where it is said | the Gemara's words, Berakhot 7a |
+| 13, 14 | two lines of mine not clear at first reading | written again |
+| 15 | a verse quoted with no address | Shabbat 49a |
+
+Left open, and written in understanding.md: "והבית פתוח", "ו' ו' והכל ראש".
+Not done: a reading by someone who did not write it.

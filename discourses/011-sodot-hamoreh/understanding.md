@@ -184,3 +184,21 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
   second received and understood, necessary, and the end. His proof: the denier's punishment is named as the greater thing lost. Every matter, of dust or of
   heaven, keeps from attaining (10.9 = mn 1.18.5 word for word). The rest he keeps for the last secret of part III, עבודת השם מאהבה.
 - "והגוף החי הוא (אמת) [המת]": Gross's correction, left as he prints it.
+
+## א, סוד ט: כנפיים (cn 11, st 11)
+- cn: another **rule for reading the Guide**: from a shared name he explains, read the second name that stands with it in the verse or the Talmud. כנף is
+  hiding (mn 1.43.5), שכינה light made or watching (mn 1.25.3, 1.28.3), so כנפי השכינה = סתרי ההשגה. Then ישיבה, סתר, צל in the same verse.
+- st takes up what the Guide leaves unsaid: "הכנפים ... על מספר סבות תנועת המתנועע. ואין זה כונת זה הפרק" (mn 1.49.8). Six causes: four of the round motion
+  (mn 2.10.3) and two of the straight (mn 2.24.2), as the six wings; the four that cover for the round, the two that fly for the straight (the last is our
+  reading of his order).
+- **Three companies that say holy** (11.3): once, twice, three times, by שכל, משכיל, מושכל; the man above the throne, the man of the living beings, the
+  lower man. In 11.4 the same three are the signs of head, hand and milah, and the three things not taught (Chagigah 11b): the number not to be taught is
+  the number of powers the sign holds.
+- **Every reckoning computed and holds**: 150, 600, 671 (ציצית מלא = אדני spelled out), 1510 and 1500 (קשר של תפילין / תפלין), 750, 1600, 200, 800, 752, 1230,
+  231, 713, 498, 575, 768, 115, 23, 1335, 439, 39.
+  - He marks some only by letting the words stand: "טוב לחיים", "טוב לכל חי" are 115 as הדמיון; "השבות" is the letters of שבתהו; the verse's כתרשיש is כתרי שש.
+- אלישע בעל כנפים = "בחשבון השם" = 713; his tefillin turned to כנפי יונה, 231, "רא"ל", which with the alef a thousand is thrice holy, 1230.
+- The Talmud is now in the library by the page: `sources/chazal/bavli.he.json` (`scripts/bavli-passages.py`), quoted `{{shabbat 49.1.7}}`.
+- Slips of the print, left as printed: "בתרשיש" (the verse: כתרשיש); "ט"פ ת"פ" (by the number ט"פ ט"ת, 498); "בגדפי שתים" where the Gemara has "בכתפי": his own
+  reading, since גדפי אפריקי is 498 as he says (in otzar 12.20 he writes בכתפי).
+- Not settled: "והבית פתוח" (thrice in 11.4); "והם ו' ו' והכל ראש"; "נפש האדם קודמת".

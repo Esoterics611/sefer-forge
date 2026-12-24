@@ -1209,6 +1209,18 @@ works:
     fetched: 2026-12-07
     numbering:
       - "Part N.gate.paragraph ('Part 3.6.2' = חלק ג' שער ו'). Part 4 here is only its opening: the whole fourth part is shaarei-kedusha-4."
+  bavli:
+    title: "תלמוד בבלי"
+    en_title: "Talmud Bavli, the pages cited"
+    file: sources/chazal/bavli.he.json
+    md: one-file
+    cite_as: ["תלמוד בבלי"]
+    gates: named
+    from: "https://www.sefaria.org/api/v3/texts/<page>?version=hebrew|Wikisource Talmud Bavli"
+    version: "Wikisource Talmud Bavli (CC-BY-SA), by Sefaria. Only the pages a work in hand cites, each whole: scripts/bavli-passages.py."
+    fetched: 2026-12-24
+    numbering:
+      - "Address = tractate.daf.side.segment: 'Shabbat.49.1.7' = שבת מט ע\"א. In a volume: {{shabbat 49.1.7}}."
   moreh-nevuchim:
     title: "מורה נבוכים"
     en_title: "Guide of the Perplexed"

@@ -73,6 +73,8 @@ WORKS = {"sulam": "sulam-haaliyah", "tz": "sefer-hatzeruf-pdf", "chayei": "chaye
          "or": "or-hasechel", "otzar": "otzar-eden-haganuz-pdf", "st": "shaarei-tzedek",
          "chg": "chayei-haolam-haba-gross", "nefesh": "chayei-hanefesh-pdf", "sitrei": "sitrei-torah-pdf",
          "moreh": "moreh-nevuchim"}
+BAVLI = {"berakhot": "ברכות", "shabbat": "שבת", "chagigah": "חגיגה", "sanhedrin": "סנהדרין", "chullin": "חולין"}
+WORKS.update({k: "bavli" for k in BAVLI})              # {{shabbat 49.1.7}}: daf, side, segment (scripts/bavli-passages.py)
 TITLES = {"sulam": "סולם העליה", "tz": "ספר הצירוף", "chayei": "חיי העולם הבא", "maf": "מפתח השמות",
           "sy": "ספר יצירה", "pardes": "פרדס רמונים", "or": "אור השכל", "otzar": "אוצר עדן גנוז",
           "st": "שערי צדק", "chg": "חיי העולם הבא, מהדורת גרוס",
@@ -142,6 +144,9 @@ def page_of(work: str, addr: str, phrase: str = "") -> str | None:
 
 
 def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
+    if key in BAVLI:
+        daf, side = a.split(".")[:2]
+        return f"{BAVLI[key]} {heb(int(daf), False)} ע\"{'אב'[int(side) - 1]}"
     work, title = WORKS[key], TITLES[key]
     span = a + ("-" + b if b else "")
     if key == "sulam":
@@ -479,6 +484,7 @@ def coverage(key: str, complete: bool, prints: str | None = None) -> None:
 
 def check(key: str, a: str, b: str | None, quote: str, where: str) -> None:
     work = WORKS[key]
+    a = f"{key.capitalize()}.{a}" if key in BAVLI else a
     try:
         text = " ".join(S.text(work, k) for k in addresses(work, a, b))
         text = re.sub(r"⟦(?:טבלה|שורות|ציור):|⟧", " ", text)   # a chart's marker is not the work's words

@@ -24,5 +24,11 @@ def block(spec):
         out+=pcs
     span=addrs[0] if len(addrs)==1 else f'{addrs[0]}-{addrs[-1]}'
     return '\n>\n'.join('> '+x.replace(' –','\u00a0–') for x in out)+' {{moreh '+span+'}}'
+BAD=[]
+def safe(spec):
+    try: return block(spec)
+    except AssertionError as e: BAD.append(e); return ''
 src=open(sys.argv[1],encoding='utf-8').read()
-print(re.sub(r'^@@ (.+)$',lambda m:block(m[1]),src,flags=re.M),end='')
+print(re.sub(r'^@@ (.+)$',lambda m:safe(m[1]),src,flags=re.M),end='')
+for e in BAD: print('NOT FOUND',e,file=sys.stderr)
+sys.exit(bool(BAD))
