@@ -18,7 +18,26 @@ senses:
   - work: chayei-haolam-haba
     ref: '1.19'
     quote: והוא פירוש שם בן מ"ב אותיות
+- meaning: 'שם של חסד, מתחלק לע"ב גשרים: ויסע ביושר, חסד; ויבא להפך, גבורה; ויט ביושר, תפארת. בכל שם אות מכל מדה.'
+  rests_on:
+  - work: pardes-rimonim
+    ref: '21.5.4'
+    quote: 'ויס"ע הוא סוד החס"ד ביושר, ויב"א להפך בסוד הגבורה, וי"ט ביושר אל הת"ת'
+  - work: pardes-rimonim
+    ref: '21.9.4'
+    quote: 'כל א'' מג'' אותיות רמז אל חסד וגבורה ת"ת'
+- meaning: 'בספר הבהיר: קבועים בשבטים ובאבנים, שנים עשר מנהיגים וששה כחות בכל אחד.'
+  rests_on:
+  - work: pardes-rimonim
+    ref: '21.6.1'
+    quote: 'שי"ב מנהיגים יש לו להקב"ה ובכל א'' וא'' ששה כוחות'
+- meaning: 'יוצא מן השם בן ד'': י, יה, יהו, יהוה הם ע"ב; וכן במילוי יו"ד ה"י וי"ו ה"י.'
+  rests_on:
+  - work: otzar-eden-haganuz
+    ref: '29.13'
+    quote: 'ושם בן ע"ב במספר יו"ד ה"י וי"ו ה"י'
 related:
+- shem-dalet
 - shem-mem-bet
 status: draft
 learned_from:

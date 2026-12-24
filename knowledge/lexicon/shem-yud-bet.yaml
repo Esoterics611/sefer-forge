@@ -14,7 +14,24 @@ senses:
   - work: chayei-haolam-haba
     ref: '1.210'
     quote: צירופם י"ב ומספרים שי"ב ואותיותיהם מ"ח
+- meaning: 'י"ב אותיות: השם שלש פעמים, כבברכת כהנים; וראשי האותיות של שנים עשר הצירופים הם שלשה שמות.'
+  rests_on:
+  - work: pardes-rimonim
+    ref: '21.9.2'
+    quote: 'והוא שם של י"ב אותיות דכתיב יהו"ה יהו"ה יהו"ה'
+  - work: pardes-rimonim
+    ref: '21.9.4'
+    quote: 'וראשי אותיות של י"ב צרופים'
+- meaning: 'גבולי הזמן והמקום: שלשה צירופים לכל תקופה, ושנים עשר גבולי אלכסון של כל דבר שיש לו שש קצוות.'
+  rests_on:
+  - work: pardes-rimonim
+    ref: '21.16.1'
+    quote: 'הראשי תיבות מג'' צרופים הראשונים הם י'' והם תקופת ניסן'
+  - work: pardes-rimonim
+    ref: '21.7.2'
+    quote: 'יחוייב י"ב גבולים באלכסון שהם י"ב הוויות'
 related:
+- shem-dalet
 - shem-ayin-bet
 status: draft
 learned_from:

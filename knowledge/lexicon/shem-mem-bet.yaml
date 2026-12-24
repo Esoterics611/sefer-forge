@@ -32,7 +32,22 @@ senses:
   - work: sitrei-torah-pdf
     ref: '5.6'
     quote: וכל חלק וחלק מ"ב שעות שהן לילה ויום ולילה וחצי יום
+- meaning: 'שלש ידות של ארבע עשרה אותיות, בראש התורה ובפסוק האחרון שלה; עשרה מאמרות ושלשים ושתים נתיבות; במספר יה"ו פעמים.'
+  rests_on:
+  - work: pardes-rimonim
+    ref: '21.12.5'
+    quote: 'ג'' ידות יד ימין יד רמה ויד החזקה'
+  - work: pardes-rimonim
+    ref: '21.12.6'
+    quote: 'כי מ"ב אותיות אלה בסוף התורה'
+  - work: pardes-rimonim
+    ref: '21.12.4'
+    quote: 'שהם י'' מאמרים ול"ב נתיבות'
+  - work: otzar-eden-haganuz
+    ref: '29.13'
+    quote: 'ושם בן מ"ב הוא במספר שני שמות הקדש'
 related:
+- shem-dalet
 - shem-ayin-bet
 - shem-yud-bet
 - kise-abulafia
