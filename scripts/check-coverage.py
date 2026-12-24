@@ -49,11 +49,12 @@ if book.get("also"):                                   # a volume of two works, 
             clean = lambda x: html.unescape(re.sub(r'(?s)<p class="work">.*?</p>|<[^>]+>', " ", x))                        # noqa: E731
             have = letters(" ".join(clean(x) for _, _, x in blocks))
             over = [re.sub(r"\s+", " ", clean(x)).strip() for a, b, x in blocks if "passed" in (a, b)]
-            secs = [int(n) + after] if n and int(n) else opening if n else []
+            secs = ([int(n) + after] if n and int(n) else opening if n else         # the whole volume: its opening and its secrets
+                    (opening if first else []) + [i + after for i, f in enumerate(files, 1) if (BOOK / f).exists()])
             t = letters(re.sub(r"⟦\w+:", " ", " ".join(x for j in secs for a, x in S.under(WORKS[key], str(j)) if f"{key} {a}" not in (book.get("twice") or {}))))
             i = next((i for i, (x, y) in enumerate(zip(t, have)) if x != y), min(len(t), len(have)))
             ok &= have == t
-            print(f"{key} {secs}: {len(t)} letters,", "each once, in order" if have == t else f"DIFFER at letter {i}: {t[i:][:40]} | {have[i:][:40]}",
+            print(f"{key} {secs if len(secs) < 4 else f'{secs[0]}-{secs[-1]}'}: {len(t)} letters,", "each once, in order" if have == t else f"DIFFER at letter {i}: {t[i:][:40]} | {have[i:][:40]}",
                   f"· passed over {sum(len(letters(x)) for x in over)} letters in {len(over)} places")
             if "--passed" in sys.argv:
                 print("\n".join(f"    {x}" for x in over))

@@ -21,10 +21,13 @@
 | 2026-12-24 | How Claude read it (told to him with the model, כח ופועל; his to correct) | Woven, topic by topic; our prefaces, summaries, glosses of apparatus and closing notes gone; figures, tables and reckonings that open the teaching stay; Abulafia's own lists of chapters, remarks about his book and his two introductions passed over, each listed (`check-coverage.py --passed`), every other word of his printed | Claude |
 
 ## Waiting for him
-- Nothing to decide now ("keep working autonomously ... dont ask me", 2026-12-24). Finished and not on the site or in main, waiting for his word: secrets ז to יד, the opening (פתח הספר), and volume 1 whole. (Before that, told him that "done" is read as the whole work, or a whole volume if he says so; he can have the finished secrets go up sooner.)
+- Nothing to decide now ("keep working autonomously ... dont ask me", 2026-12-24).
+- **The site and main still carry secrets א-ו in the old form** (put up at his word before the new form). The new form is finished for all of volume 1 (the opening, א-יד, the volume whole)
+  and for secret א of volume 2; none of it is on the site or in main, by "Only when I say". His word is needed to replace them.
+- **What is passed over** of Abulafia's words is listed chapter by chapter in `volume-1/notes/passed-over.md`; any of it goes back if he wants it. The opening keeps the teachings of the two
+  introductions only (11 pages): his two songs, the lists, how he came to write and his students are passed over. If he wants no opening at all it comes out.
 - **Secret יד before it is published**: סתרי תורה 16.10 speaks at length, by name, against the founder of Christianity. It is printed whole, as he decided ("every word"), with no word of
   mine on it, and one reckoning of it left out of the box. Whether it goes to the public site as it stands is his to say.
-- **Volume 1 as a book** (2026-12-24, chosen by Claude, he was away): a back page of the text's own lines, by his standing rule for every printed work; which lines, Claude's choice (`back:` in
-  `volume-1/book.yaml`). The front page is plain: a figure on it, as he asked for חיי העולם הבא, is his to ask for.
-- **Volume 2, the opening**: Gross's edition prints three pages of חיי הנפש twice (פא-פג, פד-פו), letter for letter. They are printed once (Claude, 2026-12-24; to be told to him). Nothing of the text is left
-  out.
+- **Volume 1's back page** (chosen by Claude, he was away; `back:` in `volume-1/book.yaml`): two of its lines stood in the introductions that are now passed over, and were replaced by lines
+  printed inside. The front page is plain: a figure on it, as he asked for חיי העולם הבא, is his to ask for.
+- **Volume 2, the opening**: Gross's edition prints three pages of חיי הנפש twice (פא-פג, פד-פו), letter for letter. They are printed once. Nothing of the text is left out.

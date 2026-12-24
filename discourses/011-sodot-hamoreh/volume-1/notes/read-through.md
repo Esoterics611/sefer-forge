@@ -233,8 +233,8 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | 2 | 17 (sodot-hamoreh-1-02.pdf) | nothing to change after the first print |
 | 3 | 20 (sodot-hamoreh-1-03.pdf) | a pointer to an explanation that no longer follows at once: passed over |
 | 4 | 37 (sodot-hamoreh-1-04.pdf) | nothing to change after the first print |
-| 5 | 9 (sodot-hamoreh-1-05.pdf) | two of the Rambam's boxes cut to the words the teaching stands on |
-| 6 | 10 (sodot-hamoreh-1-06.pdf) | the repeated quotation of the Guide in the teaching passed over |
+| 5 | 8 (sodot-hamoreh-1-05.pdf) | two of the Rambam's boxes cut to the words the teaching stands on |
+| 6 | 9 (sodot-hamoreh-1-06.pdf) | the repeated quotation of the Guide in the teaching passed over |
 | 7 | 10 (sodot-hamoreh-1-07.pdf) | nothing to change after the first print |
 | 8 | 21 (sodot-hamoreh-1-08.pdf) | a box of the Rambam broken in the middle of a sentence: moved |
 | 9 | 13 (sodot-hamoreh-1-09.pdf) | our note on the ר"ע phrase cut to the words themselves |
@@ -244,3 +244,4 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | 12 | 8 (sodot-hamoreh-1-12.pdf) | our note on the colours cut to the letters |
 | 13 | 5 (sodot-hamoreh-1-13.pdf) | the Rambam's words on the camp above set over Abulafia's |
 | 14 | 15 (sodot-hamoreh-1-14.pdf) | nothing to change after the first print |
+| whole | 221 (sodot-hamoreh-1.pdf) | every page the same as the chapters' own prints (compared by script); contents page right at every title; two secrets ended on a page of three lines: their quotations of the Rambam shortened; two lines of the back page stood in what is now passed over: replaced |
