@@ -233,3 +233,9 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | 2 | 17 (sodot-hamoreh-1-02.pdf) | nothing to change after the first print |
 | 3 | 20 (sodot-hamoreh-1-03.pdf) | a pointer to an explanation that no longer follows at once: passed over |
 | 4 | 37 (sodot-hamoreh-1-04.pdf) | nothing to change after the first print |
+| 5 | 9 (sodot-hamoreh-1-05.pdf) | two of the Rambam's boxes cut to the words the teaching stands on |
+| 6 | 10 (sodot-hamoreh-1-06.pdf) | the repeated quotation of the Guide in the teaching passed over |
+| 7 | 10 (sodot-hamoreh-1-07.pdf) | nothing to change after the first print |
+| 8 | 21 (sodot-hamoreh-1-08.pdf) | a box of the Rambam broken in the middle of a sentence: moved |
+| 9 | 13 (sodot-hamoreh-1-09.pdf) | our note on the ר"ע phrase cut to the words themselves |
+| 10 | 16 (sodot-hamoreh-1-10.pdf) | a small table and a line of ours that only repeated the text taken out; the four redemptions put under their own heading |
