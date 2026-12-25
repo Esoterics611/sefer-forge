@@ -48,7 +48,7 @@ Beasts, demons and apes are here human beings, who have the shape of a man’s b
 @| אבל הוא קרוב להיותו הפך
 For if it were so, every living thing would have understanding by nature (a line is missing). And it is not so, but is near to being the opposite.
 
-If the secrets had been revealed to all, every living thing would have understanding by its nature. And a man is not born with understanding:
+A man is not born with understanding:
 
 > … for man is not given his last wholeness at the beginning; the wholeness is in him in potential … {{moreh 1.34.3}}
 
@@ -172,7 +172,7 @@ You already know what the Rav said on the matter of idolatry in the first part, 
 Burning anger comes only upon idolatry, and one who thinks of God what is not so is worse than one who bows to an image. That is why the burning anger in the song can come upon folly:
 
 @| הוא בעבור סכלותינו ושאין אנו חכמים
-And when you look into the main points of the song, I mean the song “Give ear” (Deuteronomy 32:1), which is a faithful witness between us and God, you will find that most of what He accuses us of is on account of our folly, and because we are not wise.
+And when you look into the main points of the song, I mean the song “Give ear,” which is a faithful witness between us and God, you will find that most of what He accuses us of is on account of our folly, and because we are not wise.
 
 @| עם נבל ולא חכם הלא הוא אביך" וגו' (שם לב').
 As He says there where He begins to accuse us: “They have acted corruptly toward Him; not His children, theirs is the blemish; a crooked and twisted generation. Is this how you repay the LORD, O foolish people and not wise? Is He not your father?” and so on (Deuteronomy 32:5-6).
@@ -180,7 +180,7 @@ As He says there where He begins to accuse us: “They have acted corruptly towa
 @| דיעה חסרת מה קנית
 And after this, “Remember the days of the world, understand the years of generation and generation” and so on (Deuteronomy 32:7). And what He speaks of there is that He commanded us to know the secret of the world and the year, and to ask about them of fathers and of elders. An elder (זקן) is one who has acquired (קנה) wisdom. “If you have acquired knowledge, what do you lack? If you lack knowledge, what have you acquired?”
 
-World and year are the two words in the verse, “the days of the world” and “the years of generation and generation” (Deuteronomy 32:7). In Sefer Yetzirah the world, the year and the soul are faithful witnesses {{sy 6.1}}: place, time and man bear witness to Him who made them. The verse goes on, “Ask your father, and he will tell you, your elders, and they will say it to you” (Deuteronomy 32:7). The word “elder” (זקן) is read here out of the words *zeh kanah* (זה קנה), “this one has acquired,” and not of years. The song that accuses is also the one that commands us to learn, and it says from whom.
+World and year are the two words in the verse, “the days of the world” and “the years of generation and generation” (Deuteronomy 32:7). In Sefer Yetzirah the world, the year and the soul are faithful witnesses {{sy 6.1}}: place, time and man. The verse goes on, “Ask your father, and he will tell you, your elders, and they will say it to you” (Deuteronomy 32:7). The word “elder” (זקן) is read here out of the words *zeh kanah* (זה קנה), “this one has acquired,” and not of years. The song that accuses is also the one that commands us to learn, and it says from whom.
 
 @| "כי חלק יהוה עמו" (שם).
 And He commanded us to know the reason why we are His portion and His people. And He said, “When the Most High gave the nations their inheritance, when He divided the children of man” and so on (Deuteronomy 32:8), “for the LORD’s portion is His people” (Deuteronomy 32:9).
@@ -225,7 +225,7 @@ The evil inclination comes with a man at his birth, and the intellect becomes wh
 @| משתער, וסופו למות
 “Heel” (עקב) is from the word “crooked” (מעוקב), and it is the end of the upper ones. “A hairy man” (שעיר) storms (משתער), and his end is to die.
 
-The hand is the strength of the intellect, and the heel is the lowest edge of imagination. The intellect holds imagination from the moment of birth, and holds it in the place where it touches the earth, in the deed. And Esau is “the one of the deed” {{nefesh 31.5}}, for his name (עשו) is from *asah* (עשה), to do.
+The hand is the strength of the intellect, and the heel is the lowest edge of imagination. The intellect holds it from the moment of birth and does not let go. And Esau is “the one of the deed” {{nefesh 31.5}}, for his name (עשו) is from *asah* (עשה), to do.
 
 @| ואין בכרה ולא ברכה
 “And what use is a birthright to me?” (Genesis 25:32). And it is for this reason, that his end is to die. And although he is the firstborn, “I am on my way to die” (Genesis 25:32), and there is neither birthright nor blessing.
@@ -240,7 +240,7 @@ The birthright he sold to his brother by an oath; and as for the blessing, his b
 @| יעקב חבל נחלתו".
 Because he is a smooth man (איש חלק), and took birthright and blessing, he has a portion (חלק) as well: “For the LORD’s portion is His people, Jacob the share of His inheritance” (Deuteronomy 32:9).
 
-Jacob said to his mother, “and I am a smooth man” (Genesis 27:11), a man without hair. The word *chalak* (חלק), smooth, is written like *chelek* (חלק), a portion. The smooth man is the one who has a portion, and that portion is God.
+Jacob said to his mother, “and I am a smooth man” (Genesis 27:11), a man without hair. The word *chalak* (חלק), smooth, is written like *chelek* (חלק), a portion. The smooth man is the one who has a portion, and he is himself the portion of God.
 
 @| "ויעקב איש תם יושב אהלים" פנימי.
 And although “his hand holds Esau’s heel” (Genesis 25:26) and “the hands are the hands of Esau,” yet “the voice is the voice of Jacob” (Genesis 27:22). And the two of them grow up together, this one outward and that one inward: “And the boys grew up, and Esau was a man who knows hunting, a man of the field,” outward; “and Jacob was an upright man, dwelling in tents” (Genesis 25:27), inward.
@@ -260,7 +260,7 @@ The camel is the serpent, which was the size of a camel, and its rider is Samael
 And when the other came after this, he had received the blessing for himself, and this is that he is honored above him: “I have made him lord over you” (Genesis 27:37). And all his brothers would be his servants, “and all his brothers I have given him as servants” (Genesis 27:37). And that all his needs would be filled, and he would lack nothing, “and with grain and wine I have sustained him” (Genesis 27:37).
 
 @| "הנה משמני הארץ יהיה מושבך ומטל השמים מעל".
-After this, what is left for his brother? “For you then, what can I do, my son?” (Genesis 27:37). Of Jacob it is written, “and he blessed him” (Genesis 27:27), and of Esau it is written, “and he answered” (Genesis 27:39), that is, he gave him an answer to his words, without a blessing. And there is no name there at all, for God is not with him, but only: “See, of the fatness of the earth will your dwelling be, and of the dew of heaven from above” (Genesis 27:39).
+After this, what is left for his brother? “For you then, what can I do, my son?” (Genesis 27:37). Of Jacob it is written, “and he blessed him,” and of Esau it is written, “and he answered” (Genesis 27:39), that is, he gave him an answer to his words, without a blessing. And there is no name there at all, for God is not with him, but only: “See, of the fatness of the earth will your dwelling be, and of the dew of heaven from above” (Genesis 27:39).
 
 In Jacob’s blessing it is said, “And may God give you” (Genesis 27:28). In the answer to Esau none of His Names is spoken.
 
@@ -285,7 +285,7 @@ And the plain sense is also true of Jacob and Esau, and the hatred stands betwee
 @| בשיתוף שם פנים בחלק א' פרק ל"ז
 And Jacob fled from him, and afterward came back with cunning, once he had fathered sons and his strength had grown. And he brings him a gift and gives him a bribe to appease him: “Take, please, my blessing that has been brought to you” (Genesis 33:11), “for he said, I will cover his face with the gift that goes before me, and after that I will see his face; perhaps he will lift up my face” (Genesis 32:21). This is by the shared name “face,” in the first part, chapter 37.
 
-“Face” is also a name for anger, and a name for watching over {{moreh 1.37.2}} {{moreh 1.37.6}}. “I will cover his face” (Genesis 32:21) is: I will appease his anger; and “he will lift up my face” (Genesis 32:21) is: he will pay heed to me. This is how the intellect deals with the inclination. First it flees from it; afterward it grows strong and fathers thoughts; and only then does it come back to it, with cunning and with a great bribe, until the inclination is appeased {{nefesh 30.2}}.
+“Face” is also a name for anger, and a name for watching over {{moreh 1.37.6}}. “I will cover his face” (Genesis 32:21) is: I will appease his anger; and “he will lift up my face” (Genesis 32:21) is: he will pay heed to me. This is how the intellect deals with the inclination. First it flees from it; afterward it grows strong and fathers thoughts; and only then does it come back to it, with cunning and with a great bribe, until the inclination is appeased {{nefesh 30.2}}.
 
 @| ושתי כוחות פחותות מהם תחתונות
 And he took his wives and his two maids and his eleven children, before Benjamin was born and after the birth of Dinah. These are two high and excellent powers, and two powers that are less than they, lower.
@@ -323,3 +323,175 @@ So the verse has cried out over our lack of counsel, and of understanding, and o
 And because no shepherds of knowledge and understanding and intellect were to be found, the Rav revealed what he revealed to one who would receive it from his words; for God’s intention, the thing that is sought from him, is knowledge. “And the Merciful One wants the heart,” and that is the intellect.
 
 “Heart” is also a name for the intellect {{moreh 1.39.6}}, and so it is read here, and so too in “shepherds after My own heart” (Jeremiah 3:15). What God seeks from a man is that he should know Him.
+
+## “I Am,” and “You Shall Have No Other”
+
+@nefesh 31.7 עד: אשר הוצאתיך" וגו'.
+And it is to the intellect that God turned when He began the Ten Words with a matter that is understood by the intellect, and said, “I am the LORD your God, who brought you out” and so on (Exodus 20:2).
+
+> … that these two roots, I mean that there is a God and that He is one, are reached by human study … the other Words are of the kind of accepted opinions and of what is received, not of the kind of what the intellect knows. {{moreh 2.33.2}}
+
+What the intellect knows is a thing that a man can know by his own intellect. With such a thing the Ten Words begin, for the heart that is wanted is the intellect.
+
+@| ותרגומו "בר מני"
+And in the second Word He warned us of the opposite, which is the service of another than Him, and that is the service of idols, as He said, “You shall have no other gods before Me” (Exodus 20:3), and its Aramaic is *bar mini* (בר מני).
+
+*Bar mini* is “besides Me.”
+
+@| אל קנא פוקד עון",
+And He taught us that God is jealous only over idolatry, which stands against Him according to the belief of those who serve it, and their thought is the opposite of the true thought, as He said of it, “For I the LORD your God am a jealous God, visiting guilt” (Exodus 20:5).
+
+@| כאילו מודה בכל התורה כולה
+And of this the Rav said that God’s whole intention in giving the Torah is that He should be known by the grasps of the intellect, and that idolatry should be put far away and the memory of it wiped from hearts; for whoever denies idolatry is as if he acknowledged the whole of the Torah.
+
+Idolatry is the opposite of the true thought, and the true thought is what the whole Torah comes to teach. So one who rejects the one acknowledges the other.
+
+@| וזו היא ידיעת השם
+And therefore there came in the first two Words “I am the LORD your God” (Exodus 20:2). And the word “I” (אנכי) tells that His being, blessed be He, is necessary. And the words “the LORD your God” (יהוה אלהיך) tell of what can be grasped of what He is, by means of His Names. And this is the knowledge of the Name.
+
+@| מורה על השגחתו ית' בנו
+And the matter of “who brought you out” tells of His watching over us, blessed be He.
+
+Everything else that is depends on a cause, and if its cause were not, it would not be {{moreh 2.0.25}}. The being of God is necessary: it has no cause, and it is not possible that He should not be {{moreh 2.0.26}}. *Mahut* (מהות) is what a thing is, and of what God is, only what His Names say can be grasped. So in one verse there are three things that a man knows of his God: that He is, and His being depends on nothing; what His Names say; and that He watches over us.
+
+@| להגיע אל ידיעתו
+But the matter of putting idolatry far away is this: it is anyone who does any service to another than Him, or who does a service in which the intention is not to come to the knowledge of Him.
+
+One who serves God Himself, and whose intention is not to come by his service to the knowledge of Him, is counted here too with what the second Word puts far away. A commandment becomes the service of God by the intention to know Him.
+
+@.
+And therefore He spoke of jealousy where the service is not His, as He said in another place, “For the LORD your God is a consuming fire, a jealous God” (Deuteronomy 4:24). That is, one who serves another than Him has no portion with Him, blessed be He. And the greatness of His love is to be jealous for the honor of His name against those who “trust in their wealth, and boast of the greatness of their riches” (Psalms 49:7).
+
+The jealousy that is said of God is a name for what He does, and not something stirred in Him {{moreh 1.54.6}}: one who serves another is left with no portion in Him. And one who trusts in his riches serves them, like the one in paragraph 4 who has eaten and grown fat.
+
+## One Against Ten Thousand
+
+@nefesh 31.8 עד: כאברהם אבינו אשר אהב רב
+And I have revealed what the necessity of it obliged me not to hide. And my true zeal paid no heed to the blame of a great people, over against one man who is singled out, who serves God out of love, like Abraham our father, who loved greatly.
+
+> … and who finds no way to teach a truth for which there is proof except one that suits a single excellent man and does not suit ten thousand fools: I choose to say it for his sake, and I will not feel the blame of that great people … {{moreh 0.28}}
+
+@| לכפר על כל חטאת השנה
+For see, Moses weighs as much as all Israel, and the Day of Atonement weighs as much as all the days of the year. It is singled out, and it alone is enough to atone for all the sins of the year.
+
+@| אוהב האמת באמת
+So it is with this one who is singled out, whom my words will bring from potential to act. For the sake of the good I have done to him alone, the harm I have done to others will be forgiven me, even if the number of those harmed comes to ten thousand fools, against the good of one excellent man, who loves the truth in truth.
+
+On these words of the Rav he leans when he reveals in writing what ought to be handed over by word of mouth. The harm is the one in paragraph 3, a secret that has come to someone unworthy of it. And the good is one man whose intellect has gone out from potential to act.
+
+## Hidden Things and Things That Contradict
+
+@| כגון בנין והיכל וכיוצא בהם
+And on this I will tell the matter of the words “secrets of the Torah” (סתרי תורה). I say that the matter of *sitrei Torah* comes in two senses, which are equal in sound and part in their meaning. And the root of both is, in truth, “he will hide” (יסתר), and it is “hidden” (נסתר), which is a past of the simple form, of the whole verbs. It tells of the tearing down (סתירה) of a thing that is built, such as a building and a palace and the like.
+
+@| אלא שדבריך סותרין זה את זה".
+And it tells also of the contradicting (סתירה) of words, as they said, of blessed memory: “Solomon, is it not enough for you that your words contradict the words of David your father, but your words contradict one another as well?”
+
+@| עניין הסתרת דבר והעלמתו
+And of this kind is what the Rav, of blessed memory, spoke of in the first part, in the introduction, before he began the chapters: the causes of contradiction or of opposition. And this kind, which tells of the undoing of a matter, always comes in the simple form. And even so one must look closely whether it comes in some place to tell of a second matter, which is the hiding of a thing and its concealment.
+
+> … the need of speech on very deep matters, where some of their matters must be concealed and some of them revealed; and at times the need brings it about … that the words run by a premise that contradicts the first … {{moreh 1.0.8}}
+
+This is the seventh of the causes that the Rav counts for the contradictions in books. In it the two senses meet: the contradiction comes because of the hiding.
+
+@| כאילו זה פרץ וזה העלים
+But what comes of the kind of hiding comes in the pattern of the *hif’il* (הפעיל), and is of the heavy form, to which the letter ה is added at the head of the word, such as “he hid” (הסתיר). So that the one is *satar* (סתר) and the other is *histir* (הסתיר), as if the one were “he broke through” (פרץ) and the other “he concealed” (העלים).
+
+The simple form is the verb in its plain shape: *satar*, he tore down. The heavy form, to which the letter ה is added, is *histir*, he concealed. The letters of the root are the same, סת"ר, and the word *sitrei* can come from the one and from the other.
+
+@| ואינו כן מצד אחד
+And upon this comes the word *sitrei* (סתרי), shared by the two senses, to teach the true intention in them, that is, “hidden things” (סתרים) and “things that contradict” (סותרים). For to the many the hidden seems to contradict the revealed; and from one side it is not so.
+
+So it seems with the secret of Jacob and Esau. One who hears that the two brothers are the intellect and imagination thinks that the secret tears down the story. And of this it has already been said that the revealed and the hidden “are both good, as one” {{nefesh 31.6}}.
+
+@| ועל כן נכתבה בה' ספרים
+And this is that the whole Torah is divided into five parts, and therefore it was written in five books.
+
+@| והה' ספור מהות הגמול והעונש
+The first part tells of the forming of the world. The second tells of the forming, as it is watched over. The third tells the counsel for the one who is shared in his forming, how he may be saved from the part that is opposed to him, by doing the commandments and by putting transgressions far away. The fourth tells of recompense and punishment, to bring fear. And the fifth tells what recompense and punishment are.
+
+@.
+And all these kinds are found in each and every one of the five books, in matters that are scattered, when they are looked into closely and some of them are tied to others.
+
+“The one who is shared in his forming” {{nefesh 31.8}} is man, in whom two parts are joined, and the one is opposed to the other, like the two brothers in one womb. The commandments are counsel given to him, how to be saved from this part. And bringing fear is one thing, and what recompense is is another: there are verses that frighten with recompense, and there are verses that say what it is in truth.
+
+![Five parts and five books: every part is found in every book](figures/n31_chamisha.svg)
+
+Two places that seem to contradict each other may be speaking each of a different matter, which was not made plain in its place {{moreh 1.0.5}}. One who ties the scattered things together sees of which part each of them speaks, and the contradiction is gone.
+
+## Golden Apples
+
+@nefesh 31.9 עד: מה שדעתם סובלת בתחילת מחשבה
+And if so, then according to this excellent matter just mentioned, the divine wisdom, from which the Torah flows so that by it this wisdom should be revealed, made it necessary that there be in the Torah words that contradict one another and are hidden one within another, so that what is understood by those who look into it, I mean the sages of its plain sense, is what their mind can bear at first thought.
+
+@| כל עוד היות העולם קיים
+And all this is of the utmost excellence, so that the Torah that is revealed and known to all may be left in the hands of the many, wise and simple, men of understanding and fools, righteous and wicked together, for ever and ever, as long as the world stands.
+
+@| ולאוהבי תעלומותיה באמת
+And there were also set within it golden apples, stored away inside silver settings, and pearls and precious stones, hidden in the chambers of its belly and concealed in the palaces of its letters, so that its treasures will be found only by those who seek it and study it, who search into its secrets and ask after its hidden things and love its mysteries in truth.
+
+> … that a thing which has two faces, that is, which has a revealed side and a hidden one, must have its revealed side good as silver, and must have its inside better than its revealed side … {{moreh 0.21}}
+
+The verse is “Golden apples in settings of silver” (Proverbs 25:11). The settings are a covering of silver with fine holes in it. From far off one sees an apple of silver, and one who looks closely sees the gold through the holes. The plain sense is silver, and it is good for all, and in it are the openings to what is within.
+
+@| ואחר מותו בלתי מונעים לעד
+And the intention in this is to leave the true Torah in the hands of the few, who are the treasure of the many and the choicest of the human kind, until the man who is singled out grasps, out of its flow, the secret of the Name that is His alone (השם המיוחד) and its hidden things, and receives from God pleasure and sweetness and joy and gladness and delight, an enjoyment beyond which there is none. And he acquires, little by little, what he has grasped of the truth of the Torah, of the radiance of the Shechinah, in his lifetime, even though there are things that hold him back; and after his death, with nothing to hold him back, for ever.
+
+Of the World to Come the Sages said that the righteous [“enjoy the radiance of the Shechinah”]{he="ונהנים מזיו השכינה" at="berakhot 17.1.12"}. One who has grasped the truth of the Torah acquires of this enjoyment already in his lifetime, little by little. What holds him back comes from the matter in man {{moreh 0.25}}, and at his death it is gone.
+
+## To Spy Out and to Search
+
+@| הדרך אשר ילך בה כל ימי חייו
+And see, the name “Torah” (תורה) is a shared name too. First it is a name for written letters and for the Five Books, that is, “a scroll of the Torah.” And it is also of the matter of teaching (הוראה), that is, it teaches every man the way in which he is to walk all the days of his life.
+
+@| ושרש זה תר"ה
+But in truth its true name is from the language of searching and looking into, for it is the name of one who acts, in the present, of the simple form, as you say, “he searches, they search, she searches, they search” (תורה תורים, תורה תורות), in the pattern of “he hangs, they hang, she hangs, they hang” (תולה תולים, תולה תולות). For the root of the one is תל"ה, and the root of the other is תר"ה.
+
+@| "ונתתי את לבי לדרוש ולתור בחכמה" (קהלת).
+And it is from the language of the looking of a spy, who searches all the hidden places of the land, as it comes of the spies, “who spied out the land” (Numbers 14:6), of the matter of “to seek out a resting place for them” (Numbers 10:33); “I searched in my heart how to draw on my flesh with wine, my heart guiding with wisdom” (Ecclesiastes 2:3); “and I gave my heart to seek and to search out by wisdom” (Ecclesiastes 1:13).
+
+Three senses of one name: the book, the teaching, and the spying out. In the third sense Torah is the name of one who acts, a feminine word like *tolah* (תולה), “she who hangs”: it is she who spies out and searches, as the spies did in the land and as Ecclesiastes did after wisdom.
+
+@| ודורשת על עדות הלבבות ומלשנת ומרגלת
+And from this you will understand that it is called “Torah” because by means of it there is a watching over us from God, to bring our intellect out by it from potential to act. And according to this we say that it spies out and searches and inquires after the testimony of hearts, and informs (מלשנת) and spies.
+
+@| וצורפת הדעות והאמונות והמעשים
+And therefore it is called the holy tongue (לשון הקדש), and it sees and uncovers nakedness, and refines (צורפת) opinions and beliefs and deeds.
+
+The land that it spies out is man. It enters his heart, finds what he thinks and what he believes, uncovers what he covers, and parts the true from the false like the crucible in paragraph 2. So his intellect goes out from potential to act, and this is the watching over him that comes from God by means of it.
+
+## Lamp and Light
+
+@| והיכל יי' וכיוצא בזה ומהם הכל
+And it has also been called lamp and light and soul, that is, breath of life and intellect and radiance and glory and majesty and splendor and beauty and wisdom and understanding and knowledge and mind and insight, and the like of these; and the house of the LORD, and the sanctuary of the LORD, and the palace of the LORD, and such as these; and from them is all.
+
+@| "באור פני מלך חיים" (שם טז' טו'), הם חיי הנפש
+“The soul of man is the lamp of God, searching all the chambers of the belly” (Proverbs 20:27). And our Sages expounded it: “searching all the chambers of the belly of the Torah.” “In the light of the king’s face is life” (Proverbs 16:15): this is the life of the soul.
+
+@| ודרך חיים תוכחות מוסר" (שם ו' כג').
+And so it is said, “For the commandment is a lamp, and the Torah is light, and the reproofs of discipline are the way of life” (Proverbs 6:23).
+
+The soul of man is called a lamp, and the Torah is called light. The soul gives light in the chambers of the Torah, and the Torah gives light in the chambers of the heart. And “the light of the king’s face” (Proverbs 16:15) is the opposite of “and hide My face” (Deuteronomy 31:17) in paragraph 4. To one who knows God the face gives light, and this light is the life of his soul.
+
+@| מן "כתבם על לוח לבך" (משלי ג' ג').
+And the secret of its saying “commandment and Torah” is like the secret of its saying in the Torah, “and the Torah and the commandment that I have written, to teach them” (Exodus 24:12). And the secret of the writing you will understand from “write them on the tablet of your heart” (Proverbs 3:3).
+
+@| בסוד המרות השחורה והלבנה
+So too the secret of the tablets, and of their being the work of God. And see, they were of sapphire, “like a work of sapphire stone” (Exodus 24:10), which is said of the first matter, in which the Torah is written in black fire upon white fire, by the secret of the two humors, the black and the white.
+
+> … and this is like the first matter, which, looked at in its truth, is without any of the forms, and therefore it receives all the forms, one after another … {{moreh 1.28.7}}
+
+Matter is what a thing is made of, and form is what makes it what it is. The sapphire tablet is clear, with no form of its own, and so writing can be engraved in it. The tablet is the matter, and the Torah engraved in it is its form. And the humors are among the fluids of man’s body. His heart too is a tablet on which the Torah is written.
+
+@| "כי יהוה אלהיך אש אוכלה הוא" (דברים ד' כד').
+The tablets: in them the Torah was engraved, in a nature that was made ready and in potential, before it was given. And when it was given it became fire consuming fire, “for the LORD your God is a consuming fire” (Deuteronomy 4:24).
+
+Before it was given the Torah was in the tablets in potential, and when it was given it went out into act, and this act is the fire.
+
+@| והיא אש מאירה ואור בהיר
+Therefore “Mount Sinai was all in smoke, because the LORD had come down upon it in fire” (Exodus 19:18), “and His words you heard from the midst of the fire” (Deuteronomy 4:36). And it is a fire that gives light, and a clear light.
+
+@.
+And of this matter is “And God said, Let there be light” (Genesis 1:3). These are, in truth, the hidden things of the Torah (סתרי תורה) for the wise, and things that contradict the Torah (סותרי תורה) for the simple, without doubt. And for this they were called by this name, as I have explained.
+
+The light that was created first is the hidden things of the Torah. To the wise it gives light, and to the simple it seems to contradict, as the sun at midday does to the eyes of the bat.

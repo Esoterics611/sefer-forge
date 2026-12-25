@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 476 142" width="476" height="142" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<rect x="372.0" y="14.0" width="44" height="44" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="394.0" y="45.7" font-size="27.28" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<rect x="268.0" y="14.0" width="44" height="44" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="290.0" y="45.7" font-size="27.28" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ה</text>
+<rect x="164.0" y="14.0" width="44" height="44" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="186.0" y="45.7" font-size="27.28" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ו</text>
+<rect x="60.0" y="14.0" width="44" height="44" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="82.0" y="45.7" font-size="27.28" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ה</text>
+<line x1="394.0" y1="58" x2="394.0" y2="84" stroke="#111" stroke-width="1"/>
+<text x="394.0" y="106.0" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ירא</text>
+<text x="394.0" y="129.0" font-size="15" text-anchor="middle" fill="#444">fear</text>
+<line x1="290.0" y1="58" x2="290.0" y2="84" stroke="#111" stroke-width="1"/>
+<text x="290.0" y="106.0" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">האש</text>
+<text x="290.0" y="129.0" font-size="15" text-anchor="middle" fill="#444">the fire</text>
+<line x1="186.0" y1="58" x2="186.0" y2="84" stroke="#111" stroke-width="1"/>
+<text x="186.0" y="106.0" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ודע</text>
+<text x="186.0" y="129.0" font-size="15" text-anchor="middle" fill="#444">and know</text>
+<line x1="82.0" y1="58" x2="82.0" y2="84" stroke="#111" stroke-width="1"/>
+<text x="82.0" y="106.0" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">האל</text>
+<text x="82.0" y="129.0" font-size="15" text-anchor="middle" fill="#444">God</text>
+</svg>

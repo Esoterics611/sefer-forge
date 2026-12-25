@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" font-family="Frank Ruhl Libre, David Libre, serif">
+<rect x="148.0" y="10" width="230" height="42" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="263.0" y="37.2" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">אדם וחוה</text>
+<text x="621.4" y="110.0" font-size="15" text-anchor="middle" direction="rtl" fill="#444">השם</text>
+<text x="610.1" y="200.0" font-size="15" text-anchor="middle" direction="rtl" fill="#444">מה יש בו</text>
+<text x="622.3" y="287.0" font-size="15" text-anchor="middle" direction="rtl" fill="#444">סופו</text>
+<line x1="263.0" y1="52" x2="437.0" y2="78" stroke="#777" stroke-width="1.2"/>
+<rect x="356.0" y="78" width="162" height="60" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="437.0" y="105.8" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">קין</text>
+<text x="437.0" y="125.5" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">קניין</text>
+<line x1="437.0" y1="138" x2="437.0" y2="168" stroke="#777" stroke-width="1.2"/>
+<rect x="356.0" y="168" width="162" height="52" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="437.0" y="199.5" font-size="16" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">כוחות צומחים</text>
+<line x1="437.0" y1="220" x2="437.0" y2="250" stroke="#777" stroke-width="1.2"/>
+<rect x="356.0" y="250" width="162" height="62" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="437.0" y="286.2" font-size="15" text-anchor="middle" direction="rtl" fill="#111">הרג את אחיו, ונמחל לו</text>
+<line x1="263.0" y1="52" x2="263.0" y2="78" stroke="#777" stroke-width="1.2"/>
+<rect x="182.0" y="78" width="162" height="60" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="263.0" y="105.8" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">הבל</text>
+<text x="263.0" y="125.5" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">הבל פה</text>
+<line x1="263.0" y1="138" x2="263.0" y2="168" stroke="#777" stroke-width="1.2"/>
+<rect x="182.0" y="168" width="162" height="52" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="263.0" y="199.5" font-size="16" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">כוחות חיים</text>
+<line x1="263.0" y1="220" x2="263.0" y2="250" stroke="#777" stroke-width="1.2"/>
+<rect x="182.0" y="250" width="162" height="62" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="263.0" y="286.2" font-size="15" text-anchor="middle" direction="rtl" fill="#111">נהרג בשדה</text>
+<line x1="263.0" y1="52" x2="89.0" y2="78" stroke="#777" stroke-width="1.2"/>
+<rect x="8.0" y="78" width="162" height="60" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="1.8"/>
+<text x="89.0" y="105.8" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">שת</text>
+<text x="89.0" y="125.5" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">יסוד</text>
+<line x1="89.0" y1="138" x2="89.0" y2="168" stroke="#777" stroke-width="1.2"/>
+<rect x="8.0" y="168" width="162" height="52" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="1.8"/>
+<text x="89.0" y="199.5" font-size="16" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">צלם אביו</text>
+<line x1="89.0" y1="220" x2="89.0" y2="250" stroke="#777" stroke-width="1.2"/>
+<rect x="8.0" y="250" width="162" height="62" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="1.8"/>
+<text x="89.0" y="286.2" font-size="15" text-anchor="middle" direction="rtl" fill="#111">בו התקיים המציאות</text>
+</svg>

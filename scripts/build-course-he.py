@@ -78,7 +78,7 @@ WORKS = {"sulam": "sulam-haaliyah", "tz": "sefer-hatzeruf-pdf", "chayei": "chaye
 BAVLI = {"berakhot": "ברכות", "shabbat": "שבת", "chagigah": "חגיגה", "sanhedrin": "סנהדרין", "chullin": "חולין",
          "pesachim": "פסחים", "rosh": "ראש השנה", "yevamot": "יבמות", "kiddushin": "קידושין", "yoma": "יומא", "sukkah": "סוכה",
          "menachot": "מנחות", "megillah": "מגילה", "taanit": "תענית", "nedarim": "נדרים", "bava_batra": "בבא בתרא", "makkot": "מכות",
-         "avodah": "עבודה זרה", "ketubot": "כתובות", "gittin": "גיטין", "sotah": "סוטה", "eruvin": "עירובין", "niddah": "נידה"}
+         "avodah": "עבודה זרה", "ketubot": "כתובות", "gittin": "גיטין", "sotah": "סוטה", "shevuot": "שבועות", "eruvin": "עירובין", "niddah": "נידה"}
 BAVLI_NAMES = {"rosh": "Rosh_Hashanah", "bava_batra": "Bava_Batra", "avodah": "Avodah_Zarah"}      # the name in the library, where not the key's own
 WORKS.update({k: "bavli" for k in BAVLI})              # {{shabbat 49.1.7}}: daf, side, segment (scripts/bavli-passages.py)
 TITLES = {"sulam": "סולם העליה", "tz": "ספר הצירוף", "chayei": "חיי העולם הבא", "maf": "מפתח השמות",

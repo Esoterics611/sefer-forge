@@ -4,23 +4,23 @@ from nefesh_fig import Fig
 
 def n31_habayit(L):
     """Jacob's house inside one man: who is which power (31.5-31.6)."""
-    f = Fig(640, 384, L)
-    f.box(3, 3, 634, 378, round=10)
-    f.text(320, 28, ("באדם אחד", "Within one man"), 17, True)
-    f.box(18, 44, 424, 60, ("יעקב, האח הקטן: השכל", "Jacob, the younger: the intellect"), 19,
+    f = Fig(640, 332, L)
+    f.box(3, 3, 634, 326, round=10)
+    f.text(320, 26, ("באדם אחד", "Within one man"), 17, True)
+    f.box(18, 38, 424, 54, ("יעקב, האח הקטן: השכל", "Jacob, the younger: the intellect"), 19,
           sub=("פנימי, יושב אהלים", "inward, dwelling in tents"), subsize=14.5, heavy=True)
-    f.box(456, 44, 166, 60, ("עשו: הדמיון", "Esau: imagination"), 18, sub=("הבכור, איש שדה", "the firstborn, outward"), subsize=14.5, pale=True)
-    f.text(18, 134, ("הנשים", "The wives"), 15, anchor="start", soft=True)
-    f.text(18, 206, ("השפחות", "The maids"), 15, anchor="start", soft=True)
-    for y, a, b in ((112, ("רוח יהוה", "the spirit\nof the LORD"), ("רוח דעת ויראת יהוה", "knowledge and the\nfear of the LORD")),
-                    (184, ("רוח חכמה ובינה", "wisdom and\nunderstanding"), ("רוח עצה וגבורה", "counsel\nand might"))):
-        f.box(96, y, 168, 60, a, 16)
-        f.box(274, y, 168, 60, b, 16)
-    f.line(269, 244, 269, 268)
-    f.box(18, 268, 270, 98, ("שנים עשר הבנים", "The twelve sons"), 18, sub=("שנים עשר החלקים המעולים של מחשבותיו", "the twelve excellent parts of his thoughts"), subsize=15)
-    f.box(302, 268, 140, 98, ("דינה", "Dinah"), 18, sub=("מחשבת יום הדין, המבלבלת", "the thought of the Day of Judgment, which confuses"), subsize=14)
-    f.line(539, 104, 539, 150, dash=True)
-    f.text(539, 172, ("סופו למות", "his end is to die"), 15, soft=True)
+    f.box(456, 38, 166, 54, ("עשו: הדמיון", "Esau: imagination"), 18, sub=("הבכור, איש שדה", "the firstborn, outward"), subsize=14.5, pale=True)
+    f.text(18, 131, ("הנשים", "The wives"), 15, anchor="start", soft=True)
+    f.text(18, 193, ("השפחות", "The maids"), 15, anchor="start", soft=True)
+    for y, a, b in ((100, ("רוח יהוה", "the spirit\nof the LORD"), ("רוח דעת ויראת יהוה", "knowledge and the\nfear of the LORD")),
+                    (162, ("רוח חכמה ובינה", "wisdom and\nunderstanding"), ("רוח עצה וגבורה", "counsel\nand might"))):
+        f.box(96, y, 168, 52, a, 16)
+        f.box(274, y, 168, 52, b, 16)
+    f.line(269, 214, 269, 232)
+    f.box(18, 232, 270, 86, ("שנים עשר הבנים", "The twelve sons"), 18, sub=("שנים עשר החלקים המעולים של מחשבותיו", "the twelve excellent parts of his thoughts"), subsize=15)
+    f.box(302, 232, 140, 86, ("דינה", "Dinah"), 18, sub=("מחשבת יום הדין, המבלבלת", "the thought of the Day of Judgment, which confuses"), subsize=14)
+    f.line(539, 92, 539, 138, dash=True)
+    f.text(539, 160, ("סופו למות", "his end is to die"), 15, soft=True)
     return f
 
 

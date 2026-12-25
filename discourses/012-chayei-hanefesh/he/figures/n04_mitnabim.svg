@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250" width="420" height="250" font-family="Frank Ruhl Libre, David Libre, serif">
+<rect x="341.5" y="34.0" width="36" height="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="359.5" y="59.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ב</text>
+<text x="359.5" y="27.5" font-size="12.24" text-anchor="middle" fill="#444">2</text>
+<rect x="295.5" y="34.0" width="36" height="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="313.5" y="59.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">נ</text>
+<text x="313.5" y="27.5" font-size="12.24" text-anchor="middle" fill="#444">50</text>
+<rect x="249.5" y="34.0" width="36" height="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="267.5" y="59.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<text x="267.5" y="27.5" font-size="12.24" text-anchor="middle" fill="#444">10</text>
+<rect x="203.5" y="34.0" width="36" height="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="221.5" y="59.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ם</text>
+<text x="221.5" y="27.5" font-size="12.24" text-anchor="middle" fill="#444">40</text>
+<rect x="134.5" y="34.0" width="36" height="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="152.5" y="59.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">א</text>
+<text x="152.5" y="27.5" font-size="12.24" text-anchor="middle" fill="#444">1</text>
+<rect x="88.5" y="34.0" width="36" height="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="106.5" y="59.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ת</text>
+<text x="106.5" y="27.5" font-size="12.24" text-anchor="middle" fill="#444">400</text>
+<rect x="42.5" y="34.0" width="36" height="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="60.5" y="59.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ם</text>
+<text x="60.5" y="27.5" font-size="12.24" text-anchor="middle" fill="#444">40</text>
+<line x1="359.5" y1="70" x2="210.0" y2="172" stroke="#777" stroke-width="1.1"/>
+<line x1="313.5" y1="70" x2="256.0" y2="172" stroke="#777" stroke-width="1.1"/>
+<line x1="267.5" y1="70" x2="118.0" y2="172" stroke="#777" stroke-width="1.1"/>
+<line x1="221.5" y1="70" x2="348.0" y2="172" stroke="#777" stroke-width="1.1"/>
+<line x1="152.5" y1="70" x2="164.0" y2="172" stroke="#777" stroke-width="1.1"/>
+<line x1="106.5" y1="70" x2="302.0" y2="172" stroke="#777" stroke-width="1.1"/>
+<line x1="60.5" y1="70" x2="72.0" y2="172" stroke="#777" stroke-width="1.1"/>
+<rect x="330.0" y="172.0" width="36" height="36" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="348.0" y="197.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">מ</text>
+<rect x="284.0" y="172.0" width="36" height="36" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="302.0" y="197.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ת</text>
+<rect x="238.0" y="172.0" width="36" height="36" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="256.0" y="197.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">נ</text>
+<rect x="192.0" y="172.0" width="36" height="36" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="210.0" y="197.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ב</text>
+<rect x="146.0" y="172.0" width="36" height="36" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="164.0" y="197.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">א</text>
+<rect x="100.0" y="172.0" width="36" height="36" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="118.0" y="197.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<rect x="54.0" y="172.0" width="36" height="36" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="72.0" y="197.9" font-size="22.32" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ם</text>
+<text x="210.0" y="232.0" font-size="15" text-anchor="middle" fill="#111" font-weight="bold">543</text>
+</svg>

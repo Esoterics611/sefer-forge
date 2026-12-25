@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="640" height="262" font-family="Frank Ruhl Libre, David Libre, serif">
+<rect x="326.0" y="36" width="310" height="188" rx="4" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="481.0" y="22.0" font-size="17" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ארבעה ראשים</text>
+<path d="M 565.0 100 L 581.0 96 L 582.0 111 L 576.0 113 L 551.46 178 L 544.46 178 L 570.0 113 L 565.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 503.0 100 L 519.0 96 L 520.0 111 L 514.0 113 L 506.82 178 L 499.82 178 L 508.0 113 L 503.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 441.0 100 L 457.0 96 L 458.0 111 L 452.0 113 L 462.18 178 L 455.18 178 L 446.0 113 L 441.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 379.0 100 L 395.0 96 L 396.0 111 L 390.0 113 L 417.54 178 L 410.54 178 L 384.0 113 L 379.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 408.04 169 Q 481 181 553.96 169 L 553.96 179 Q 481 192 408.04 179 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<text x="574.0" y="78.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">א</text>
+<text x="512.0" y="78.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ה</text>
+<text x="450.0" y="78.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ו</text>
+<text x="388.0" y="78.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<text x="481.0" y="246.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111">הנהר היוצא מעדן, לארבעה ראשים</text>
+<rect x="4.0" y="36" width="310" height="188" rx="4" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="159.0" y="22.0" font-size="17" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">שלושה ראשים</text>
+<path d="M 224.0 100 L 240.0 96 L 241.0 111 L 235.0 113 L 215.78 178 L 208.78 178 L 229.0 113 L 224.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 150.0 100 L 166.0 96 L 167.0 111 L 161.0 113 L 162.5 178 L 155.5 178 L 155.0 113 L 150.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 76.0 100 L 92.0 96 L 93.0 111 L 87.0 113 L 109.22 178 L 102.22 178 L 81.0 113 L 76.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 99.72 169 Q 159 181 218.28 169 L 218.28 179 Q 159 192 99.72 179 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<text x="233.0" y="78.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">כהן</text>
+<text x="159.0" y="78.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">לוי</text>
+<text x="85.0" y="78.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ישראל</text>
+<text x="159.0" y="246.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111">שלוש נפשות: טבע, חיות ודיבור</text>
+</svg>

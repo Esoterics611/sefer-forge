@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="640" height="262" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<rect x="4.0" y="36" width="310" height="188" rx="4" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="159.0" y="22.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">Four heads</text>
+<path d="M 243.0 100 L 259.0 96 L 260.0 111 L 254.0 113 L 229.45999999999998 178 L 222.45999999999998 178 L 248.0 113 L 243.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 181.0 100 L 197.0 96 L 198.0 111 L 192.0 113 L 184.82 178 L 177.82 178 L 186.0 113 L 181.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 119.0 100 L 135.0 96 L 136.0 111 L 130.0 113 L 140.18 178 L 133.18 178 L 124.0 113 L 119.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 57.0 100 L 73.0 96 L 74.0 111 L 68.0 113 L 95.54 178 L 88.54 178 L 62.0 113 L 57.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 86.04 169 Q 159 181 231.95999999999998 169 L 231.95999999999998 179 Q 159 192 86.04 179 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<text x="252.0" y="78.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">א</text>
+<text x="190.0" y="78.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ה</text>
+<text x="128.0" y="78.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ו</text>
+<text x="66.0" y="78.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<text x="159.0" y="246.0" font-size="16" text-anchor="middle" fill="#111">the river out of Eden, in four heads</text>
+<rect x="326.0" y="36" width="310" height="188" rx="4" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="481.0" y="22.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">Three heads</text>
+<path d="M 546.0 100 L 562.0 96 L 563.0 111 L 557.0 113 L 537.78 178 L 530.78 178 L 551.0 113 L 546.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 472.0 100 L 488.0 96 L 489.0 111 L 483.0 113 L 484.5 178 L 477.5 178 L 477.0 113 L 472.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 398.0 100 L 414.0 96 L 415.0 111 L 409.0 113 L 431.22 178 L 424.22 178 L 403.0 113 L 398.0 111 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<path d="M 421.72 169 Q 481 181 540.28 169 L 540.28 179 Q 481 192 421.72 179 Z" fill="#111" stroke="#111" stroke-width="0.6"/>
+<text x="555.0" y="78.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Priest</text>
+<text x="481.0" y="78.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Levite</text>
+<text x="407.0" y="78.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Israel</text>
+<text x="481.0" y="246.0" font-size="16" text-anchor="middle" fill="#111">three souls: nature, life and speech</text>
+</svg>

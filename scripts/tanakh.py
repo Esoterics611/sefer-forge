@@ -91,7 +91,8 @@ def at(book: str, c: int, v: int) -> str | None:
     """The verse at a place (the book by its English or its Hebrew name), or None if there is none."""
     if not _TEXT:
         _TEXT.update(json.loads(FILE.read_text(encoding="utf-8"))["text"])
-    b = book if book in _TEXT else next((k for k, h in BOOKS.items() if plain(h) == plain(book) or plain(h).replace("י", "") == plain(book).replace("י", "")), None)
+    same = lambda f: next((k for k, h in BOOKS.items() if f(plain(h)) == f(plain(book))), None)      # noqa: E731
+    b = book if book in _TEXT else same(str) or same(lambda x: x[:1] + re.sub("(?<=ה)ו$", "", x[1:]).replace("י", ""))      # as written; then with a י more or less (never the first letter: הושע, יהושע)
     try:
         return _TEXT[b][c - 1][v - 1] if b and c > 0 and v > 0 else None
     except IndexError:
