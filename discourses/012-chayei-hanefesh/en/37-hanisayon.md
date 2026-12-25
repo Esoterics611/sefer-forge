@@ -238,7 +238,7 @@ And if the man who is tried has a whole intellect, like Abraham, he will not con
 The verse was said to the Satan who stood to accuse {{moreh 3.22.7}}, and here the intellect says it to the imagination.
 
 @| חייבים בכבודו
-And is there, with me, any measure between the love of God and the love of my only son, to make the one equal to the other, and to weigh the one with the other, so that I should not do the will of my Maker, whom I and my son are bound to honor?
+And is there, for me, any measure between the love of God and the love of my only son, to make the one equal to the other, and to weigh the one with the other, so that I should not do the will of my Maker, whom I and my son are bound to honor?
 
 A “measure” is something shared by two things, by which the one can be weighed against the other. Between the love of God and the love of the son there is no such measure. And the son himself is bound to honor his Maker.
 
@@ -331,7 +331,7 @@ And he carried the matter on to the end of the premises, to show the great diffe
 @| והאפשר והנמנע
 And the Rav said further in this matter, in the third part, in chapter 15, great things about the dispute that is always found between the intellect and the imagination, in picturing what must be, and what can be, and what cannot be.
 
-What must be is what cannot fail to be, and what cannot be is what is not able to be. The imagination says “cannot be” of what it is not able to picture. It says, for example, that those who stand on the other side of the globe of the earth will fall, and the intellect knows that there too the head is toward the heavens and the feet toward the earth {{moreh 1.73.47}}.
+What must be is what cannot fail to be, and what cannot be is what is not able to be. The imagination says “cannot be” of what it is not able to picture, such as that people should stand on the other side of the globe of the earth and not fall, and the intellect knows that it is so {{moreh 1.73.47}}.
 
 ## The Angel and the Cherub
 
@@ -360,7 +360,7 @@ Only I will let you know a support from the tradition for the matter mentioned, 
 - **466** = שכל ודמיון (intellect and imagination) · המלאך והשטן (the angel and the Satan) · וזכות וחובה (and merit and guilt)
 :::
 
-The angel and the Satan of the trial are the man’s own intellect and imagination, and from his decision between them comes merit or guilt.
+The angel and the Satan of the trial are the man’s own intellect and imagination, and as he decides, so comes merit or guilt.
 
 @.
 And the trial (נסיון) is also named from *nes* (נס), and *nissim* (נסים), and *manos* (מנוס), as a shared name.

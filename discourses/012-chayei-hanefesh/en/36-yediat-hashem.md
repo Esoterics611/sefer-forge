@@ -41,7 +41,7 @@ A body acts only on what it touches or on what is close to it. For one who is no
 But we are obliged to know, by much inquiry, what is general and what is particular, what is of the essence and what is an accident. And we will tell you that whatever is defined and included under one of the kinds found in existence, sensed or understood, that is the general.
 
 @| הוא עצמי בלא ספק
-And if it is a low class, we do not trouble about this here, for our matter, since we have sensed it and understood it; for that kind endures, constant and everlasting, in the name of the LORD. And all the more so if it is a high class. If so, that general kind is, without doubt, of the essence.
+And if it is a low class, we need not trouble about it here, for our purpose, since we have sensed it and understood it; for that kind endures, constant and everlasting, in the name of the LORD. And all the more so if it is a high class. If so, that general kind is, without doubt, of the essence.
 
 One horse dies, and the kind “horse” endures. The kind is not something that happened to the horse. It is what the horse is, and so it is of the essence.
 
@@ -149,7 +149,7 @@ The doubt is about the portion of one whose God is not with him. Of what happens
 ## The Fear of Heaven Is in Man’s Hands
 
 @nefesh 36.4 עד: בידי האדם בכח וביד השם בפעל
-But as for what comes in the words of the Rav about being saved from evils, and about true success, and the saying of the Sages themselves, “All is in the hands of Heaven except the fear of Heaven” (Berakhot 33b): this is the end of every saving and of every success in truth. That is, the fear of Heaven is success, and is the cause of reward and of punishment, and it alone is given into the hand of man in potential, and into the hand of God in act.
+But as for what comes in the words of the Rav about being saved from evils, and about true success, and the saying of the Sages themselves, “All is in the hands of Heaven except the fear of Heaven” (Berakhot 33b): that fear is the end of every saving and of every success in truth. That is, the fear of Heaven is success, and is the cause of reward and of punishment, and it alone is given into the hand of man in potential, and into the hand of God in act.
 
 “In potential” is what can be and is not yet, and “in act” is what already is. Man is able to fear God, and no one settles for him whether he will do so. That it should come to be in act is in the hand of God. The next verse says both sides:
 

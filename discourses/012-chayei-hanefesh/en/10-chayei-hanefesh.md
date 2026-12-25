@@ -357,7 +357,7 @@ A man’s body is joined of many parts, and one power binds them to one another 
 And if you say: if so, they ought to have come apart at once, just as the rest of the powers parted at once, such as the senses and the motions and thought and desire and speech and understanding and anger and will and love and hatred and envy and what is like them;
 
 @| יסתלק אורו מיד עמו
-for since all of these parted at once at the time the power parted, and all of them departed together with it, we knew that it was their cause and that it gave birth to them, like a lamp, which gives birth to the light and is the cause of its existence, and when it departs its light departs with it at once:
+for since all of these parted at once at the time the power parted, and all of them departed together with it, we knew that it was their cause and that it gave birth to them, like a lamp, which gives birth to the light and is the cause of its existence, and when it departs its light departs with it at once.
 
 The question is this. Sense, motion and speech stop at the moment of death, like light that stops when the lamp is gone. If the holding together of the parts of the body also comes from the soul, the body should have come apart at that very moment, and it stays whole for some time.
 
@@ -381,7 +381,7 @@ In a living body there are two kinds of powers:
 
 By this one of the questions of the opening becomes clear, whether the soul is “a living element that comes from the elements when they are put together” {{nefesh 10.2}}. The powers of the elements are found in a dead body too, and they are not alive. The soul is the lamp, and sense and thought are its light.
 
-## The Instrument of the Intellect and the Instrument of the Tradition
+## The Instruments of Intellect and of Tradition
 
 @| חזקים מאד יותר מאלו
 And this has already been explained in many books, in the books of wisdom, with proofs stronger than these, and all of them are sensed; and there is no need to speak at length of things that are sensed, for they are easy for most people to grasp. But things that are understood by the intellect are very hidden, more than these, and therefore they need proofs very much stronger than these.
@@ -403,7 +403,7 @@ And they are called received, and of the Torah, because they hang on the letters
 @| תוריים מקובלים ברצון
 And because they are matters that are very hidden, in potential, from most of the sages, and when one receives them they are understood and accepted easily, and go out to act at once, and become understood and sensed, they were called by this name, that is, proofs of the Torah, received, and received willingly.
 
-The reader sees the letter with his eye, hears its secret from his teacher, and understands it with his intellect. So it was with the example of “the man” (האדם) in paragraph 3. Everyone sees the ה, and only one who has learned sees a proof in it; and once he has learned, it is plain to him.
+The first things of the intellect are what is plain to it of itself, without a proof {{moreh 1.51.1}}. The reader sees the letter with his eye, hears its secret from his teacher, and understands it with his intellect. So it was with the example of “the man” (האדם) in paragraph 3. Everyone sees the ה, and only one who has learned sees a proof in it; and once he has learned, it is plain to him.
 
 ## Even a Faithful Witness Must Be Examined
 
@@ -474,7 +474,7 @@ The verses came in three orders: that He is to be sought, that the lack of His k
 ## The Life of the Soul and Its Death
 
 @| ובלעדיו אין כלי לחכמתנו
-And by this it has become clear to you that much inquiry into wisdom is the root of wisdom; and that the excellent instrument of the intellect is the intellect itself, and by it what senses senses, and by it what understands understands, and by it what receives receives, and without it there is no instrument for our wisdom.
+And by this it has become clear to you that much inquiry into wisdom is the root of wisdom; and that the excellent instrument of the intellect is the intellect itself, and by it the one who senses senses, and by it the one who understands understands, and by it the one who receives receives, and without it there is no instrument for our wisdom.
 
 The eye sees shape and color, and the intellect says that this is a man riding on a horse. The ear hears a tradition, and the intellect tests it. The three witnesses testify before the intellect, and it is the judge.
 
@@ -515,7 +515,7 @@ Righteousness is the life, and the life is the reward; wickedness is the death, 
 And the living body is [the dead one], the wicked one, for from it wickedness comes, that is, from matter.
 
 @.
-And the living soul, which understands, is the righteous one, and it stands and is everlasting in its being alive, and from it righteousness comes, that is, from the form, which is of the soul and of the intellect, as the Rav, of blessed memory, hinted in the third part, in chapter 8. And from the places about which I have awakened you to these things you will understand the whole intention.
+And the living soul, which understands, is the righteous one, and it stands and is everlasting in its being alive, and from it righteousness comes, that is, from the form, which is of the soul and of the intellect, as the Rav, the Rambam, of blessed memory, hinted in the third part, in chapter 8. And from the places about which I have awakened you to these things you will understand the whole intention.
 
 The living body is called dead, because the life in it is not its own, and departs from it. In the chapter to which he points it is written:
 
