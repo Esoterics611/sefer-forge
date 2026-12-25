@@ -59,12 +59,13 @@ The samples (2026-11-17):
   python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba.pdf
   python scripts/proof-pdf.py output/kitzur/009-chayei-haolam-haba-en.pdf
   Its pages point to the edition's pages: if the edition moves, the @ed lines move with it.
-- sodot-1 ... sodot-6: סודות מורה הנבוכים (011), volume 1, the first six secrets, each its own A4 PDF:
-  chosen pages and the PDFs (Ronnie, 2026-12-24: "publish them to the site", "Publish the six now").
-  The printed PDFs are kept in git, in the volume's pdf/; built by
-  python scripts/build-course-he.py --book discourses/011-sodot-hamoreh/volume-1 --chapter N
-  python scripts/proof-pdf.py output/course/sodot-hamoreh-1-0N.pdf --profile course-he
-  A secret built again: check its pages against the captions.
+- sodot-1, sodot-2, sodot-3: סודות מורה הנבוכים (011), the three volumes: chosen pages and the PDFs (Ronnie, 2026-12-25:
+  "publish the three volumes to the site"), in the place of the first six secrets as booklets of their own (2026-12-24).
+  Those six PDFs' addresses stay: each opens the same secret as it now stands (ALSO, below), not linked from the page.
+  The printed PDFs are kept in git, in each volume's pdf/; built by
+  python scripts/build-course-he.py --book discourses/011-sodot-hamoreh/volume-N
+  python scripts/proof-pdf.py output/course/sodot-hamoreh-N.pdf --profile course-volume
+  Their pages are fixed while the volumes stay 221, 117 and 107 pages; if one moves, check them against the captions.
 - vayigash: the VaYigash full source (010), Torah Or and the Rebbe's maamarim on "ועבדי דוד", 23 A4 pages:
   ten chosen pages and the PDF, in the library; /vayigash forwards to its page (Ronnie, 2026-12-14):
   python scripts/build-handout.py discourses/010-vayigash/handouts/vayigash-full-source.md
@@ -150,12 +151,13 @@ SAMPLES = {
                       None, 1240, "arbaah-shemot.pdf"),
     "kitzur-en": (ROOT / "output/kitzur/009-chayei-haolam-haba-en.pdf", "chayei-haolam-haba", "kitzur-en",
                   None, 1240, "chayei-haolam-haba-en.pdf"),
-    # Published at Ronnie's word, 2026-12-24 ("Publish the six now"): סודות מורה הנבוכים (011), the first
-    # six secrets, each its own PDF; the opening page, and the pages of its figures and findings.
-    **{f"sodot-{n}": (ROOT / f"discourses/011-sodot-hamoreh/volume-1/pdf/sodot-hamoreh-1-{n:02d}.pdf", "sodot-hamoreh",
-                      f"sod-{n}", pages, 1240, f"sodot-hamoreh-1-{n:02d}.pdf")
-       for n, pages in ((1, [1, 2, 4, 11, 13, 16]), (2, [2, 11, 15, 19, 21]), (3, [2, 9, 13, 18, 20, 24]),
-                        (4, [2, 5, 12, 20, 21, 34, 37]), (5, [2, 5, 9, 15]), (6, [2, 4, 9, 11, 13]))},
+    # Published at Ronnie's word, 2026-12-25 ("publish the three volumes to the site"): סודות מורה הנבוכים (011), whole:
+    # chosen pages of each volume (the opening pages, the figures and findings, the back page) and the three PDFs.
+    **{f"sodot-{v}": (ROOT / f"discourses/011-sodot-hamoreh/volume-{v}/pdf/sodot-hamoreh-{v}.pdf", "sodot-hamoreh",
+                      f"vol-{v}", pages, 1240, f"sodot-hamoreh-{v}.pdf")
+       for v, pages in ((1, [1, 2, 13, 17, 20, 47, 53, 56, 87, 106, 111, 138, 164, 180, 193, 221]),
+                        (2, [1, 2, 13, 29, 34, 43, 66, 94, 97, 103, 108, 109, 112, 117]),
+                        (3, [1, 2, 5, 15, 20, 27, 33, 35, 54, 64, 65, 81, 83, 96, 105, 107]))},
     # Published at Ronnie's word, 2026-12-14 ("publish just the full doc to the site ... for now publish the
     # big one"): the VaYigash full source (010), ten chosen pages and the whole PDF.
     "vayigash": (ROOT / "output/handouts/vayigash-full-source.pdf", "vayigash", "full",
@@ -166,6 +168,12 @@ SAMPLES = {
                     None, 1240, "vayigash-booklet.pdf"),
     "vayigash-en": (ROOT / "output/handouts/vayigash-en.pdf", "vayigash", "booklet-en",
                     None, 1240, "vayigash-booklet-en.pdf"),
+}
+
+# PDFs published beside a sample's own, at addresses once given out: key -> [(PDF, published name)]
+ALSO = {
+    "sodot-1": [(ROOT / f"discourses/011-sodot-hamoreh/volume-1/pdf/sodot-hamoreh-1-{n:02d}.pdf", f"sodot-hamoreh-1-{n:02d}.pdf")
+                for n in range(1, 7)],
 }
 
 
@@ -194,6 +202,8 @@ def build(key: str) -> bool:
         thumb.save(out / f"{prefix}-{n:02d}-t.webp", "WEBP", quality=72, method=6)
     if published:
         shutil.copyfile(pdf, out / published)
+    for other, name in ALSO.get(key, []):
+        shutil.copyfile(other, out / name)
     print(f"{key}: {len(chosen)} of {doc.page_count} pages"
           + (f", PDF as {folder}/{published}" if published else ""))
     return True
