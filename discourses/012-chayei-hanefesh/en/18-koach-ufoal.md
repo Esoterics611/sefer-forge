@@ -83,7 +83,7 @@ With the higher soul they are called the measure of judgment and the measure of 
 @| ובכח מצדינו
 And the higher soul is called the Assembly of Israel, whose providence is over us always, over all of us together and over each of us apart, in act on her side and in potential on our side.
 
-“The higher soul” is the soul that rules over both traits, and she is one soul for all of Israel; that is why her name is the Assembly of Israel. She watches always, over all and over each one: this is “in act on her side”. To receive her watching depends on one who is ready for it, and this is “in potential on our side”.
+“The higher soul” is the soul that rules over both traits, and she is one soul for all of Israel; that is why her name is the Assembly of Israel. She watches always, over all and over each one: this is “in act on her side.” To receive her watching depends on one who is ready for it, and this is “in potential on our side.”
 
 @| נושא עון ופשע וחטאה
 For it cannot be that a man is righteous and wicked together at one time. That is why God is one who bears “iniquity and transgression and sin” (Exodus 34:7).
@@ -288,9 +288,9 @@ If from what is understood it has become one who understands, and then intellect
 
 > … the intellect, the one who understands, and what is understood are always one thing in itself, in whatever is understood in act. {{moreh 1.68.4}}
 
-The tree is what is understood: it can be understood, and it does not understand. One who understands the form of the tree, what the tree is, is the one who understands. And at the time when he understands, what is found in his intellect is that very form, and the three are one. In the Creator this is so always {{moreh 1.68.8}}, and that is why one whose intellect has gone out to act “has become like its Creator”.
+The tree is what is understood: it can be understood, and it does not understand. One who understands the form of the tree, what the tree is, is the one who understands. And at the time when he understands, what is found in his intellect is that very form, and the three are one. In the Creator this is so always {{moreh 1.68.8}}, and that is why one whose intellect has gone out to act “has become like its Creator.”
 
-“Turning” here is the passing from rank to rank. Whatever is understood has a share in the World to Come “in potential,” for it can become one who understands; and the share belongs to each single one, “and not in the general whole”, that of the kind.
+“Turning” here is the passing from rank to rank. Whatever is understood has a share in the World to Come “in potential,” for it can become one who understands; and the share belongs to each single one, “and not in the general whole,” that of the kind.
 
 @| כלומר בגדי ישע והצלה והצלחה
 And he never again returns to matter. For how should he take off the garments of kingship and put on filthy garments, which in his life he hated with the utmost hatred, and labored with all his labor to take off himself and to put on robes of state, that is, garments of salvation and rescue and success?
@@ -362,11 +362,7 @@ until, as the recompense for his making his matter low and despising it, a son w
 @| והוא הדשן בגימטריא
 For it is “the dust of the burning of the sin offering” (Numbers 19:17), and it is הדשן (the ashes of the altar) in number.
 
-Dust and ashes are matter. Job sat among the ashes as long as he thought health, wealth and children to be the end, and he despised them when he grasped {{moreh 3.23.2}}. Abraham said of himself “dust and ashes” (Genesis 18:27), and made his matter low; his reward was the son who was bound. The ashes of the binding are matter that has been burned, and so they are a remembrance and an atonement, like the ashes of the heifer, which the Torah calls “the dust of the burning of the sin offering” (Numbers 19:17). הדשן are the ashes that are upon the altar (Leviticus 6:3), and their number is the number of the word Satan, all of whose authority is on the earth, over the elements (paragraph 5):
-
-::: {.heshbon}
-- **359** = הדשן (the ashes) · שטן (Satan)
-:::
+Dust and ashes are matter. Job sat among the ashes as long as he thought health, wealth and children to be the end, and he despised them when he grasped {{moreh 3.23.2}}. Abraham said of himself “dust and ashes” (Genesis 18:27), and made his matter low; his reward was the son who was bound. The ashes of the binding are matter that has been burned, and so they are a remembrance and an atonement, like the ashes of the heifer, which the Torah calls “the dust of the burning of the sin offering” (Numbers 19:17). הדשן are the ashes that are upon the altar (Leviticus 6:3).
 
 @| לאיוב למשנה (שם מב' י')
 And it is like ash that is rich and fat and thick and very cloudy; and for this Abraham was given “splendor instead of ashes” (Isaiah 61:3), and the recompense of Job was “And Job again” (Job 29:1), “And the LORD gave Job twice as much as all that he had had” (Job 42:10),
@@ -413,7 +409,7 @@ And therefore Job’s matter was given back to him, to say, “twice as much” 
 @| וחיה חיים נצחיים לעד בפעל
 And it says that he gave the end of all his powers to the soul, in order to make her complete, until he merited “twice as much,” and she was completed; and God helped him to go out from potential to whole act, and he lived an eternal life, forever, in act.
 
-Job had been “what is understood, and one who understands”, and became one who understands and intellect. This is the “twice” that was given him, a second rank upon the first. The same letters tell the way as well: “twice as much” (למשנה), “to the soul” (לנשמה), “she was completed” (נשלמה). He gave all his powers to the soul, and she was completed.
+Job had been “what is understood, and one who understands,” and became one who understands and intellect. This is the “twice” that was given him, a second rank upon the first. The same letters tell the way as well: “twice as much” (למשנה), “to the soul” (לנשמה), “she was completed” (נשלמה). He gave all his powers to the soul, and she was completed.
 
 ::: {.heshbon}
 - **425** = למשנה (twice as much) · לנשמה (to the soul) · נשלמה (she was completed)

@@ -154,10 +154,15 @@ def page_of(work: str, addr: str, phrase: str = "") -> str | None:
     return m.group(1) if m and raw.strip().startswith("<i data-overlay") else last
 
 
+HERE: list[int | None] = [None]                       # the chapter being set (by its file's number), in a volume of חיי הנפש alone
+
+
 def own_place(a: str) -> str:
     """A place in חיי הנפש inside a volume of it alone: חלק ב, סוד ה, פסקה 2 (sections 1; 2-16; 17-29; 30-40)."""
     s, _, p = a.partition(".")
     s = int(s)
+    if s == HERE[0] and p:                             # inside its own chapter the paragraph is enough
+        return f"פסקה {p}"
     part, first = ("א", 2) if s < 17 else ("ב", 17) if s < 30 else ("ג", 30)
     where = "הקדמת המחבר" if s == 1 else f"פתיחת חלק {part}" if s == first else f"חלק {part}, סוד {heb(s - first, False)}"
     return where + (f", פסקה {p}" if p else "")
@@ -646,6 +651,7 @@ def _runs(m) -> str:
 def prepare(md: Path) -> str:
     """The chapter's markdown with its quotations checked and its citations rendered."""
     text = md.read_text(encoding="utf-8")
+    HERE[0] = int(md.name[:2]) if md.name[:2].isdigit() and MAIN[0] == "nefesh" and not WOVEN[0] else None
     text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
     text = INCLUDE.sub(lambda m: included(md, m.group(1), m.group(2)), text)
     lines, last = [], None

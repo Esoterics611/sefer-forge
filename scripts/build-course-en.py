@@ -54,6 +54,8 @@ def place(a: str) -> str:
     """A place in חיי הנפש, as the reader finds it: Part Two, Secret 5, §2."""
     s, _, p = a.partition(".")
     s = int(s)
+    if s == B.HERE[0] and p:                           # inside its own chapter the paragraph is enough
+        return f"§{p}"
     part = 1 if s < 17 else 2 if s < 30 else 3
     first = {1: 2, 2: 17, 3: 30}[part]
     where = "the Author's Introduction" if s == 1 else f"the opening of Part {WORD[part]}" if s == first else f"Part {WORD[part]}, Secret {s - first}"
@@ -274,6 +276,7 @@ body {{ margin: 0; background: #fff }} svg {{ display: block }}</style></head><b
 def chapter_html(md: Path, over: str | None, pictures: bool = True) -> tuple[str, str]:
     """One chapter's page: the pieces along their rule, the rest through pandoc."""
     out, begun = [], set()
+    B.HERE[0] = int(md.name[:2])
     for b in blocks(md.read_text(encoding="utf-8")):
         if b["k"] == "piece":
             num = "" if b["at"] in begun else f"[{b['at'].split('.')[-1]}]{{.pn}} "
@@ -336,6 +339,7 @@ def lined(text: str, at: list[str]) -> str:
 def build(folder: Path, chapter: int | None, pages: list | None, html_only: bool) -> tuple[Path, list]:
     book, base = setup(folder)
     theirs = english(folder)
+    B.HERE[0] = None
     secs, toc, n, one = [], [], 0, ""
     for i, part in enumerate(book["parts"]):
         files = part.get("files", [])

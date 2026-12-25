@@ -8,7 +8,7 @@ The second secret is known from the second part, from chapter 5; and from four c
 @nefesh 19.2 עד: מפני סבה מן הסבות
 The root of the secret of the true praise. There is no need for you to blame me if you find one of these matters in the places to which I awaken you, and find that same matter spoken of in some other place as well, and I have not mentioned that place. For perhaps I forgot it, or did not know it at all, or knew it and left it out on purpose, for one reason or another.
 
-At the head of every secret he counts the chapters of the *Guide for the Perplexed* in which the secret is hinted. The reader may find the same matter in a chapter that was not counted as well.
+At the head of every secret he lists the chapters of the *Guide for the Perplexed* in which the secret is hinted. The reader may find the same matter in a chapter that was not listed as well.
 
 @| בכל סוד וסוד
 But you should wonder at my diligence, at what you see of the wondrous matters mentioned, which I tell you in each and every matter, in each and every secret.
@@ -21,7 +21,7 @@ And if it should seem that there is some wrong, and some hindrance, in revealing
 
 > … and I make everyone who reads this treatise of mine swear by God, blessed be He, not to explain even one thing of it, and not to make any of it clear to another, except what is clear and set out in the words of those who came before me … {{moreh 0.27}}
 
-The answer will come at the opening of the third part. The secrets of the Torah are revealed of themselves, like the light of the sun at midday, and they are hidden only from one whose eyes are dim. And what God intends in the Torah is to reveal His secret to those who love Him {{nefesh 31.2}}.
+The answer to this oath will come at the opening of the third part. The secrets of the Torah are revealed of themselves, like the light of the sun at midday, and they are hidden only from one whose eyes are dim. And what God intends in the Torah is to reveal His secret to those who love Him {{nefesh 31.2}}.
 
 ## The Letters Reveal and Hide
 
@@ -58,9 +58,9 @@ And what God, blessed be He, asked of us is to keep His commandments and to hear
 @| ועוד נזכרהו בע"ה בסוף הספר
 And this is the cleaving that we mentioned above, and we shall mention it again, with God’s help, at the end of the book.
 
-Cleaving is of “the knowledge of the one who knows to the One who is known” {{nefesh 18.3}}. The commandments and the hearing of His voice lead to it, and it is itself understanding. So one who praises in truth also cleaves. “The end of the book” is the last secret, serving God from love.
+Cleaving is the joining of “the knowledge of the one who knows to the One who is known” {{nefesh 18.3}}. The commandments and the hearing of His voice lead to it, and it is itself understanding. So one who praises in truth also cleaves. “The end of the book” is the last secret, serving God from love.
 
-## The Praise That Cannot Be Avoided
+## The Praise That Is Forced upon Us
 
 @| הוא השבח האמיתי
 And this hint at the true praise is to let you know that the picturing itself, in what is pictured in truth and grasped as it is, is the true praise.

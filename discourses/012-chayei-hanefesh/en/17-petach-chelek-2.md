@@ -8,12 +8,14 @@ The second part. The life of the soul is eternal. On the day when a body goes do
 @nefesh 17.2 עד: שאי אפשר שהיא העקר
 The World to Come is that for which every man of understanding should put his body and his soul to labor in this world, until its secret is revealed to him, in its truth and as what it is. What he first received about it is not enough, for that cannot be the root of the matter.
 
-“What he first received” is what a person heard about the World to Come when he was a child. Its secret, “in its truth and as what it is”, is what the World to Come really is, and this is not revealed to him by hearing, but after labor of body and soul.
+“What he first received” is what a person heard about the World to Come when he was a child. Its secret, “in its truth and as what it is,” is what the World to Come really is, and this is not revealed to him by hearing, but after labor of body and soul.
 
 @| משאות שוא ומדוחים
 For nature and habit, which come before the intellect in time, force what he then received to be imagination, all of it or most of it. This is because of the days of youth, and because of the love of the life of this world and the strength of its imagined cravings, which bring about most evil happenings, and give birth to thoughts of falsehood, and see visions that are “false and misleading” (Lamentations 2:14).
 
-Nature and habit come before the intellect in time: a child grows and forms habits before he understands. What he cannot understand he pictures with the imagination, the power of the soul that pictures bodies. He hears of a garden, of apples and of books, and he pictures a garden and apples and books. Habit holds the picture in place when he is already grown:
+Nature and habit come before the intellect in time: a child grows and forms habits before he understands. What he cannot understand he pictures with the imagination, the power of the soul that pictures bodies. He hears of a garden, of apples and of books, and he pictures a garden and apples and books.
+
+Habit holds the picture in place when he is already grown:
 
 > … a man is kept from grasping the truth and leans toward what he is used to. So it happened to the many in giving God a body … because of habit, and of study in writings which it became settled to honor and to believe, whose plain sense tells of a body and of imaginings that have no truth in them, but which were said by way of parable and riddle. {{moreh 1.31.7}}
 
@@ -38,7 +40,7 @@ And they say in their hearts, “Whom would God wish to honor more than me? And 
 @| בשררה וכבוד ועושר רב
 Is this not the excellent recompense to which God, blessed be He, bears witness in His perfect Torah, for serving Him and keeping His commandments: length of days in a good old age, and the birth of children and grandchildren, and to have office and honor and great wealth?”
 
-“Whom would God wish to honor more than me?” is the language of Haman: “Whom would the king wish to honor more than me?” (Esther 6:6). The rich sage says of God what Haman said of the king. He has a proof from the Torah as well, which promised days, children and wealth to those who keep the commandments, and he sees that he has them all. His mistake is that he takes them for “true success”. Possession is the lowest of the four perfections of man:
+“Whom would God wish to honor more than me?” is the language of Haman: “Whom would the king wish to honor more than me?” (Esther 6:6). The rich sage says of God what Haman said of the king. He has a proof from the Torah as well, which promised days, children and wealth to those who keep the commandments, and he sees that he has them all. His mistake is that he takes them for “true success.” Possession is the lowest of the four perfections of man:
 
 > … whoever gives his effort and labor to this kind of perfection has labored for nothing but an imagined thing … and even if that possession stays in his hand all the days of his life, there will be no perfection in the man himself. {{moreh 3.54.5}}
 
@@ -105,7 +107,7 @@ And with all of these, which awaken a man, and many like them in the two true To
 @| וכל שכן המת
 Now our eyes see that bodies are buried under the dust, and we know from what we have received that things which served a commandment are thrown away, and things which served what is holy are hidden away. How then shall we think that this body, which has been hidden away, receives recompense or punishment? For a living donkey does not receive recompense or punishment, like all the beasts, and all the more a dead one.
 
-Things which served a commandment and things which served what is holy are given no reward. The first are thrown away when their use is over, and the second are hidden away. The body is hidden away in the grave like a vessel that served something holy. The living donkey walks and feels, and it has no reward and punishment, because it has no mind {{nefesh 40.2}}. The body by itself has no mind either, and the dead body does not even feel.
+When their use is over, things which served a commandment are thrown away and things which served what is holy are hidden away, and they have no reward. The body is hidden away in the grave like a vessel that served something holy. The living donkey walks and feels, and it has no reward and punishment, because it has no mind {{nefesh 40.2}}. The body by itself has no mind either, and the dead body does not even feel.
 
 @| סם המות ובעדם מת
 And how can anyone think that he will eat of the apples of the Garden of Eden after his death? For it is said in what we have received that because the first man ate of them while he was alive they were a drug of death to him, and on their account he died.
@@ -118,7 +120,7 @@ And if someone says, “The soul will eat them,” it is easy to picture that it
 @| בפרק חלק
 And if so, we already know that the reward of the soul is another matter and not this. For in the World to Come there is no eating and no drinking, but the righteous sit with their crowns on their heads and take delight in the splendor of the Shechinah. And so the Rav explained all of this, in a broader explanation than this one, on the chapter *Chelek*.
 
-“The splendor of the Shechinah” is the light of the intellect that flows from the Creator {{nefesh 18.3}}, and to delight in it is to grasp. The crowns and the sitting are the language of parable, and the hint that they are stands beside them: “there is no eating and no drinking”. Of this delight the Rav wrote in the *Guide for the Perplexed*:
+“The splendor of the Shechinah” is the light of the intellect that flows from the Creator {{nefesh 18.3}}, and to delight in it is to grasp. The crowns and the sitting are the language of parable, and the hint that they are stands beside them: “there is no eating and no drinking.” Of this delight the Rav wrote in the *Guide for the Perplexed*:
 
 > … and after that the intellect remains forever in one state, for the barrier that at times parted it from what it understands has been removed; and it abides in that great delight, which is not of the kind of the delights of the body … {{moreh 3.51.22}}
 
@@ -141,4 +143,4 @@ on the day of Shabbat, two brothers together.
 @nefesh 17.8-17.9
 The second part: its name is the Day of Shabbat. “Two are better than one, for they have a good reward for their labor” (Ecclesiastes 4:9).
 
-He called the parts of the book by the names of days: the festival, Shabbat and the Day of Atonement {{nefesh 1.17}}. On a festival food is prepared on the day itself, and on Shabbat one eats only what was made ready before it {{nefesh 28.2}}. In the song a verse is heard, “How good and how pleasant it is for brothers to sit together” (Psalms 133:1), in which the Hebrew word for “to sit” (שבת) has the letters of Shabbat, and the sitting of the brothers is read as the name of the day.
+He called the parts of the book by the names of days: the festival, Shabbat and the Day of Atonement {{nefesh 1.17}}. On a festival food is prepared on the day itself, and on Shabbat one eats only what was made ready before it {{nefesh 28.2}}. In the song a verse is heard, “How good and how pleasant it is for brothers to sit together” (Psalms 133:1). “To sit” (שבת) has in Hebrew the letters of Shabbat, and in the song it is read as the name of the day.

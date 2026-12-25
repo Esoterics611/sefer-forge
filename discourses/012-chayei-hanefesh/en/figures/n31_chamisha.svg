@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<rect x="4.0" y="48" width="218" height="40" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="113.0" y="73.5" font-size="16" text-anchor="middle" fill="#111">the forming of the world</text>
+<line x1="222.0" y1="68" x2="628.0" y2="68" stroke="#777" stroke-width="1.2"/>
+<rect x="4.0" y="98" width="218" height="40" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="113.0" y="123.5" font-size="16" text-anchor="middle" fill="#111">the forming, watched over</text>
+<line x1="222.0" y1="118" x2="628.0" y2="118" stroke="#777" stroke-width="1.2"/>
+<rect x="4.0" y="148" width="218" height="40" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="113.0" y="173.5" font-size="16" text-anchor="middle" fill="#111">counsel: the commandments</text>
+<line x1="222.0" y1="168" x2="628.0" y2="168" stroke="#777" stroke-width="1.2"/>
+<rect x="4.0" y="198" width="218" height="40" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="113.0" y="223.5" font-size="16" text-anchor="middle" fill="#111">the fear of recompense</text>
+<line x1="222.0" y1="218" x2="628.0" y2="218" stroke="#777" stroke-width="1.2"/>
+<rect x="4.0" y="248" width="218" height="40" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="113.0" y="273.5" font-size="16" text-anchor="middle" fill="#111">what recompense is</text>
+<line x1="222.0" y1="268" x2="628.0" y2="268" stroke="#777" stroke-width="1.2"/>
+<text x="264.0" y="26.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">Genesis</text>
+<line x1="264.0" y1="36" x2="264.0" y2="290" stroke="#777" stroke-width="1.2"/>
+<circle cx="264.0" cy="68" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="264.0" cy="118" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="264.0" cy="168" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="264.0" cy="218" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="264.0" cy="268" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<text x="346.0" y="26.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">Exodus</text>
+<line x1="346.0" y1="36" x2="346.0" y2="290" stroke="#777" stroke-width="1.2"/>
+<circle cx="346.0" cy="68" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="346.0" cy="118" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="346.0" cy="168" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="346.0" cy="218" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="346.0" cy="268" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<text x="428.0" y="26.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">Leviticus</text>
+<line x1="428.0" y1="36" x2="428.0" y2="290" stroke="#777" stroke-width="1.2"/>
+<circle cx="428.0" cy="68" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="428.0" cy="118" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="428.0" cy="168" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="428.0" cy="218" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="428.0" cy="268" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<text x="510.0" y="26.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">Numbers</text>
+<line x1="510.0" y1="36" x2="510.0" y2="290" stroke="#777" stroke-width="1.2"/>
+<circle cx="510.0" cy="68" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="510.0" cy="118" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="510.0" cy="168" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="510.0" cy="218" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="510.0" cy="268" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<text x="592.0" y="26.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">Deut.</text>
+<line x1="592.0" y1="36" x2="592.0" y2="290" stroke="#777" stroke-width="1.2"/>
+<circle cx="592.0" cy="68" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="592.0" cy="118" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="592.0" cy="168" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="592.0" cy="218" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+<circle cx="592.0" cy="268" r="6" fill="#111" stroke="#111" stroke-width="0.9"/>
+</svg>

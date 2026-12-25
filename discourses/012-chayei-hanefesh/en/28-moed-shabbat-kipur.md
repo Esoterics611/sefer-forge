@@ -18,7 +18,7 @@ So the secret of the first times of the festivals is י״ה, ו, י״ה, and the
 - **36** = אלה (these)
 :::
 
-Scripture counts the festivals and says, “these are My festivals” (Leviticus 23:2), and the number of “these” (אלה) is the days of the month on which they fall, all together: fifteen, six and fifteen. The same letters, divided another way, are יה״ו and י״ה. One who knows how to read the Name knows what the power of each festival is, and now he reads them day by day:
+Scripture counts the festivals and says, “these are My festivals” (Leviticus 23:2), and the number of “these” (אלה) is the days of the month on which they fall, all together: fifteen, six and fifteen. The same letters, divided another way, are יה״ו and י״ה. These are letters of the Name. Now he reads the festivals day by day:
 
 @| זמן חרותינו זכר ליציאת מצרים
 And one who knows the secret of the Name will know their powers. On the fifteenth (י״ה) of Nisan is the Festival of Matzot, and its time is “the time of our freedom, a remembrance of the going out of Egypt.”
@@ -37,10 +37,10 @@ On the fifteenth (י״ה) of Tishrei is the festival of Sukkot, and its time is 
 @| אשר דרכו י"ה יה"ו י"ה אהו"י
 Put on it seven (א״ו) days more, and this makes fifteen (י״ה) and seven (א״ו) in Tishrei, on the day of Simchat Torah. And with it is made whole the secret of the festival, whose way is י״ה, יה״ו, י״ה, אהו״י.
 
-| The day | The day of the month | The time |
+| The festival | The day of the month | The time |
 |---|---|---|
 | the first of Passover | י״ה (15) of Nisan | our freedom |
-| the seventh of Passover | יה״ו (21) of Nisan | |
+| the seventh of Passover | יה״ו (21) of Nisan | a holy convocation |
 | Shavuot | ו (6) of Sivan | the giving of our Torah |
 | Sukkot | י״ה (15) of Tishrei | our joy |
 | Simchat Torah | אהו״י (22) of Tishrei | the joy of the Torah |

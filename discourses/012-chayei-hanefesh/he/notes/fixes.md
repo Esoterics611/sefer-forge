@@ -6,3 +6,4 @@
 - 10 (Hebrew): the last page holds three lines.
 - 36: "repentance" → "return", "by accident" → "by chance", as in 6 (notes/terms.md).
 - 9 (English): the first column of the table of "face" and "back" is too narrow.
+- 17-20 (English): words of the same chapter quoted in the explanation have lost their address, so the build does not check them: put `{{nefesh 18.2}}` back; inside its own chapter it now prints only (§2) / (פסקה 2).

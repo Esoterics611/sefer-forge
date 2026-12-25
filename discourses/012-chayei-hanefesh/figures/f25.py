@@ -6,7 +6,7 @@ from nefesh_fig import Fig, INK
 
 def n25_oneg(L):
     """One wheel of three letters: begun at ע it is ענג, begun at נ it is נגע (25.2, ספר יצירה 2.4)."""
-    f = Fig(560, 192, L)
+    f = Fig(560, 200, L)
     cx, cy, r = 280, 113, 74
     f.circle(cx, cy, r, fill="none")
     at = {"ע": (0, -1), "נ": (-0.87, 0.5), "ג": (0.87, 0.5)}

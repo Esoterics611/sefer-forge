@@ -31,16 +31,16 @@ And the secret of “stones of pure marble” (אבני שיש טהור) will be
 @| והם בעניינם פנים ואחור
 That is, all the letters of the Torah from א to ת, whose matter is את; and in their matter they are face and back.
 
+::: {.heshbon}
+- **401** = את · פנים ואחור (face and back)
+:::
+
 @| ואין ברעה למטה מנגע"
 And so in Sefer Yetzirah he uncovers the secret, when he says, “The wheel turns back, face and back, and there is nothing in good higher than delight (ענג), and nothing in evil lower than plague (נגע).”
 
 ![One wheel of three letters, and two words](figures/n25_oneg.svg)
 
 All the letters stand on one wheel, and the wheel turns face and back. What comes out of it depends on where one begins: the same three letters, in the same order on the wheel, are “delight” (ענג) when one begins at ע, and they are “plague” (נגע) when one begins at נ. Good and evil come out of one wheel.
-
-::: {.heshbon}
-- **401** = את · פנים ואחור (face and back)
-:::
 
 ## The First Verse, Face and Back
 
@@ -105,7 +105,7 @@ And there is a great difference between the two: for from this one the upper bei
 
 > … “From what place were the heavens created? He took of the light of His garment and stretched it like a robe, and they went on stretching … From what place was the earth created? He took of the snow under the throne of His glory and threw it” … {{moreh 2.26.1}}
 
-This is the saying of Rabbi Eliezer, and from it come “the light of His garment” and “snow.” In Hebrew “brick” (לבנה) and “moon” (לבנה) are written with the same letters, and he compares them: the moon has no light of its own, and receives it from the sun, as the brick receives overflow from the stone {{sitrei 25.4}}. And so the brick too is “a good stone”: it is the good that receives.
+This is the saying of Rabbi Eliezer, and from it come “the light of His garment” and “snow.” In Hebrew “brick” (לבנה) and “moon” (לבנה) are written with the same letters, and he compares them: the moon receives its light from the sun, and the sapphire brick receives overflow from the stone {{sitrei 25.4}}. What receives is also called “a good stone.”
 
 ## The Light, the Garment, and the Snow
 
@@ -116,11 +116,12 @@ This is the saying of Rabbi Eliezer, and from it come “the light of His garmen
 Now water is the secret of a light that is known, and the secret of snow is darkness, and its truth is the whole of matter. But light is an ancient essence, and it is called speech, that is, one who leads.
 
 ::: {.heshbon}
+- **90** = מים (water) · ידוע (known)
 - **333** = שלג (snow) · החשך (the darkness) · כלל החמר (the whole of matter)
 - **212** = האור (the light) · דבור (speech)
 :::
 
-Snow is water that is not yet water, and matter is a thing that does not yet have a form. That is why snow, which is white to the eye, is darkness. Light is called ancient because it came before all the rest, and it too was created {{nefesh 24.2}}. And the Hebrew word for speech (דבור) is read here as a word for leading: by it the world is led.
+Water is wisdom {{nefesh 26.2}}, a light that has already become known to man. Snow is water that is not yet water, like matter that does not yet have a form. That is why snow, which is white to the eye, is darkness. Light is called ancient because it came before all the rest, and it too was created {{nefesh 24.2}}. And the Hebrew word for speech (דבור) is read here as a word for leading: by it the world is led.
 
 @| כי הוא משותף מזה ומזה
 And the secret of “the light of His garment” (אור לבושו) is “the light and the darkness” (האור והחשך). So when he says that the heavens were created from the light of His garment, it is as if he said, from the light and the darkness; and as if he said, they were created “from the world of the intellects” (מעולם השכלים), for it shares in both the one and the other.
@@ -147,7 +148,7 @@ And I cannot uncover more, for I have gone past the limit.
 @nefesh 25.4 עד: כי הוא עמוק במחשבת
 Know that ignorance is in wisdom, and wisdom is in ignorance; and in the true meaning of the holy tongue all of it is called light and darkness. And if God wills, you will understand this secret, for it is deep in thought.
 
-In each of the intellects there are wisdom and ignorance, the one within the other. In the holy tongue these are “light” and “darkness.” So one who reads in the Torah of the darkness reads of what is not yet known.
+In the wisdom of every created being there remains something that it does not know, and in its ignorance there is the power to know.
 
 @| כי היוצר חכם ועל כן יצר החיים
 But when he said that the earth was created from the snow, all of it, it is as if he said that the earth was created from darkness alone; that is, from the power of the Maker (מכח היוצר). For the Maker is wise (היוצר חכם), and therefore He made what lives.
@@ -161,7 +162,7 @@ But when he said that the earth was created from the snow, all of it, it is as i
 @| שהם מים בכח לא בפועל
 Now it is from the life of the Maker that the creatures come, and therefore they are like snow: they melt and turn back into water, that is, to their first nature, which is water in potential and not in act.
 
-As long as it is snow, it is water only in potential: it can become water, and it is not water yet. So it is with the creatures. Their form passes, and they go back to the matter from which they came, which can receive any form.
+Snow is water only in potential: it can become water, and it is not water yet. So it is with the creatures. Their form passes, and they go back to the matter from which they came, which can receive any form.
 
 @| אל תאמרו מים מים"
 And this is “When you come to stones of pure marble, do not say ‘Water, water.’”
@@ -169,4 +170,4 @@ And this is “When you come to stones of pure marble, do not say ‘Water, wate
 @| לפי עניין אחד והבן דרכו
 That is, do not say of the stones we have mentioned, which are called stones of emptiness, “the line of formlessness and the stones of emptiness” (Isaiah 34:11), which are the moist stones sunk in the deep, from which the water comes out, that their waters are equal, “Water, water,” the lower in the upper and the upper in the lower. For these are water in potential and these are water in act, in one respect. And understand its way.
 
-“Emptiness” (בהו) is named at the beginning of creation, “and the earth was formless and void” (Genesis 1:2), and these stones are in the depths of the deep. One who says “Water, water” says that the water above and the water below are of one kind, and that the whole difference is in the place. But they are two: the one is water in act and the other water in potential, and the name “water” is shared by them. The further in a man goes, the more alike things become, and it is there that he is warned to divide. Of one who does not divide it is said, “He who speaks falsehood shall not stand before My eyes” (Psalms 101:7).
+“Emptiness” (בהו) is from the beginning of creation, “formless and void” (Genesis 1:2). One who says “Water, water” says that the water above and the water below are of one kind, and that the whole difference is in the place. But they are two: the one is water in act and the other water in potential, and the name “water” is shared by them. The warning was given to one who has already come to the stones, for it is there that the two can be mistaken for one another. And of one who does not divide it is said, “He who speaks falsehood shall not stand before My eyes” (Psalms 101:7).

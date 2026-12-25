@@ -15,7 +15,7 @@ He teaches here how his book is to be read: a part of this secret is written in 
 
 > … and the action of what is separate is always called “overflow,” by likeness to a spring of water, which flows out on every side, and has no particular side from which it draws or to which it draws toward another; but it wells up from all of itself, and waters all sides always, those near to it and those far from it. {{moreh 2.12.4}}
 
-## From the Light of the Sun and the Light of the Moon
+## The Light of the Sun and the Light of the Moon
 
 @| הממציאנו והממציאם ית' שמו
 And this is like the matter of creation. For when a man finds one thing that flows from God, blessed be He, by one way, as with the light from the sun, which God made to flow by means of the sun; and finds further a second thing, which also flows from God, by another way, like the light from the moon, which He made to flow by means of the sun and the moon; then we are able to grasp what is meant in both of them, according to their being, and according to the being of God, who gives being to us and to them, blessed be His name.
