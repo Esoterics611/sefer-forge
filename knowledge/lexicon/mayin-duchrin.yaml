@@ -7,8 +7,8 @@ abbrev:
   מ"ד: מיין דכורין
 category: מ"ן ומ"ד והזיווג
 senses:
-- meaning: 'מה שיורד מן הזכר כנגד המ"ן בזיווג: החסדים. משניהם נתקנות הנשמות. כוח הבירור הוא בזכר דווקא (ז"א), ולכן הבירור
-    הוא בימי החול.'
+- meaning: 'מה שיורד מן הזכר כנגד המ"ן בזיווג: החסדים. משניהם נתקנות הנשמות. כוח הבירור הוא בזכר דווקא (ז"א), ולכן
+    הבירור הוא בימי החול.'
   rests_on:
   - work: etz-chaim
     ref: 39.1.2
@@ -27,6 +27,11 @@ status: draft
 learned_from:
 - discourses/004-levushei-haneshama
 teacher:
-- said: וכנגד ההתעוררות הזאת נמשכים מלמעלה מים דכורין, השפעה אלוקית
-  where: discourses/004-levushei-haneshama/sessions/004/section.teaching.md
+- explained: 'ההשפעה האלוקית הנמשכת מלמעלה כנגד ההתעוררות מלמטה, לפי ערכה: קבלת התפילה, או גילוי אלוקי הנמשך במצווה.
+    בזמן הגלות אין רואים את ההשפעה הזאת, כי היא מבטלת את הבחירה, "אבל בתפילה דווקא כן רואים את זה".'
+  where:
+  - discourses/004-levushei-haneshama/sessions/004/commentary.md
+  from: knowledge/teacher/lexicon.yaml
+- said: של השפעה אלוקית, לפי ערך ההתעוררות מלמטה
+  where: discourses/004-levushei-haneshama/sessions/004/commentary.md
   from: knowledge/teacher/terms.yaml

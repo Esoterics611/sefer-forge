@@ -34,3 +34,9 @@ related:
 status: draft
 learned_from:
 - discourses/010-vayigash
+teacher:
+- explained: 'שתי דרגות בהודאה. האחת מצד ההשגה, כשר המודה בגדולת המלך כי הוא מכיר אותו. והשנייה כשאין השגה, כעני:
+    הוא אינו מבין את החכמה, ומכיר שיש כאן חכמה גדולה. ודווקא בה, הרחוקה יותר, מתגלה האור הגבוה.'
+  where:
+  - discourses/001-lag-baomer/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml

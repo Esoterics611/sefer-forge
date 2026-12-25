@@ -26,3 +26,9 @@ related:
 status: draft
 learned_from:
 - discourses/004-levushei-haneshama/biur
+teacher:
+- explained: 'הלבושים האלה היו פעם מאירים, ועתה העור "עיוור": העולם הגשמי, הנתפס בחושים, מסתיר את האור, את הממד
+    הרוחני.'
+  where:
+  - discourses/004-levushei-haneshama/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml

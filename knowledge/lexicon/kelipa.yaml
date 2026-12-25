@@ -30,3 +30,9 @@ learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
 - discourses/006-padah-beshalom
+teacher:
+- explained: '"הקליפה מסתירה את הפרי עד שהפרי מוכן, ואז מסירים את הקליפה". אלא שהמשל אינו דומה לגמרי לנמשל: לקליפות
+    יש חיות מצד עצמן, וצריך לברר אותן.'
+  where:
+  - discourses/004-levushei-haneshama/sessions/003/commentary.md
+  from: knowledge/teacher/lexicon.yaml

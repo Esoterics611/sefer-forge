@@ -1,0 +1,429 @@
+# What Ronnie explains, in the shiurim, of the terms the lexicon has: one written explanation per entry, as the printed lexicon sets it
+# under the sources (Ronnie, 2026-12-25: "add my explanations from the shiurim to the lexicon"). Written from his recordings, read whole
+# (002, 001, 003, 004), as commentary and not as a transcript; every sentence is his teaching, words in quotation marks are his exactly.
+# `rests_on:` his words it stands on, each in a session's transcript as he spoke it, never an edited text (letters checked by
+# `python scripts/teacher-terms.py --check`, the words in quotation marks too). A plain run writes them into the entries' `teacher:`. Claude's own applications (terms.yaml `applied:`) are not here.
+tzimtzum:
+  text: 'הצמצום לא היה בעצמות אלא באור אין סוף, בגילוי, והוא לא כפשוטו: מה שהיה בגילוי נמצא עכשיו בהעלם, מן הפועל אל הכוח. זמן
+    ומקום אינם יכולים להיות בתוך האין סוף, ולכן הוא מסתיר, כדי שבריאה בעלת גבול תוכל להתקיים. ובהתבוננות מגלים את האין סוף בתוך
+    העולם המסתיר אותו.'
+  rests_on:
+  - quote: והצמצום לא היה באינסוף עצמו, אלא באור אינסוף, בגילוי של האינסוף, והצמצום לא כפשוטו
+    where: discourses/002-shaar-hayichud/sessions/003/transcript.md
+  - quote: מה שהיה בגילוי הוא עכשיו בהעלם, מהפועל אל הכוח
+    where: discourses/002-shaar-hayichud/sessions/003/transcript.md
+  - quote: על ידי ההתבוננות הזאת, ייחוד תתאה, אנחנו מגלים את האינסוף בתוך העולם המסתר שלו
+    where: discourses/002-shaar-hayichud/sessions/003/transcript.md
+  - quote: זמן ומקום לא יכולים להיות בתוך האינסוף, לכן בקבלה מובא הצמצום של האינסוף
+    where: discourses/001-lag-baomer/sessions/001/commentary.md
+kav:
+  text: כל עבודת האדם היא להמשיך את הקו מאור אין סוף, מן הכוח אל הפועל.
+  rests_on:
+  - quote: ועל ידי עבודת הבריאה ממשיכים את הקו מהאור אין סוף, וממשיכים מהכוח אל הפועל, שזה כל עבודת האדם
+    where: discourses/002-shaar-hayichud/sessions/003/transcript.md
+memale-sovev:
+  text: 'כמו שהנפש ממלאת את הגוף, כך הקדוש ברוך הוא ממלא את העולם. ובעניין הזה לומדים איך מתבוננים: מרחיבים אותו בכל פרטיו, התהוות
+    יש מאין וכוח הפועל בנפעל; מקרבים אותו במשלים, עד שאפשר להסביר אותו גם לילד; ואז מגיעים לעצם הנקודה, וקונים אותה גם בלי מילים.'
+  rests_on:
+  - quote: כמו שהנפש ממלא את הגוף, ככה הקדוש ברוך הוא ממלא את העולם
+    where: discourses/002-shaar-hayichud/sessions/000/transcript.md
+  - quote: שאפשר להסביר את העניין של ממלא כל העלמין גם לילד, על ידי משלים ודוגמאות
+    where: discourses/002-shaar-hayichud/sessions/012/transcript.md
+  - quote: ועל ידי האורך והרוחב, אתה מגיע לעצם הנקודה
+    where: discourses/002-shaar-hayichud/sessions/012/transcript.md
+  - quote: שאתה לא יכול להלביש את זה במילים, אבל קנית את זה
+    where: discourses/002-shaar-hayichud/sessions/012/transcript.md
+itu-vechayohi:
+  text: האחדות שבאצילות, של האין סוף עם האורות והכלים, תתגלה לעתיד גם למטה, בעולם הזה הגשמי.
+  rests_on:
+  - quote: הגילוי הזה והאחדות הזה, גם פה למטה בעולם הזה יהיה הגשמי
+    where: discourses/003-breishis/sessions/002/commentary.md
+almin-stimin-ditgalyan:
+  text: באדם, שלושת העולמות בריאה, יצירה ועשייה הם המחשבה, הדיבור והמעשה, ועולם האצילות הוא כביכול הנפש עצמה. המחשבה שבאותיות,
+    הדיבור והמעשה כבר בגילוי, עלמין דאתגליין; והרבדים העמוקים שבנפש הם עלמין סתימין, מעיינות פנימיים שמתגלים רק כשמעוררים אותם
+    בהתבוננות בעומק.
+  rests_on:
+  - quote: ששלושת העולמות, בריאה, יצירה ועשייה, בהקבלה שלנו, זה שלוש העולמות של מחשבה, דיבור ומעשה
+    where: discourses/002-shaar-hayichud/sessions/002/transcript.md
+  - quote: וכל הרבדים התת־נפשיים, שהם בעלמין סתימין
+    where: discourses/002-shaar-hayichud/sessions/002/transcript.md
+  - quote: רק שאתה מעורר אותם על ידי התבוננות בעומק
+    where: discourses/002-shaar-hayichud/sessions/002/transcript.md
+sof-maaseh-bemachshava:
+  text: כשרואים בניין גמור רואים בו את התוכנית שהייתה במחשבה לפני שנבנה. כך העולם הזה הגשמי הוא סוף המעשה, ומה שמוטבע בו הוא התכנון
+    שלמעלה. לכן דווקא בסוף התהליך מתגלה המחשבה שבתחילתו.
+  rests_on:
+  - quote: ומה שאתה רואה מוטבע בעולם הזה הוא בעצמו התכנון שיש למעלה
+    where: discourses/002-shaar-hayichud/sessions/010/transcript.md
+  - quote: רק בסוף התהליך אתה מגלה את המחשבה התחילה
+    where: discourses/001-lag-baomer/sessions/002/commentary.md
+nekuda-sefira-partzuf:
+  text: כשמדברים על הנקודה עצמה אומרים חכמה; כשמדברים על המבנה שבתוכה, על הפרטים שבה, אומרים פרצוף אבא. פרצוף הוא "מבנה שלם", ולכן
+    יש בו פנימיות, המוחין, ויש בו מידות ומלכות.
+  rests_on:
+  - quote: וכל פרצוף הוא מבנה שלם, כדי שנוכל לדבר בפרטים של אותו פרצוף
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+  - quote: מתי שאנחנו מדברים על מבנים כביכול בתוך ספירת החוכמה, אז עושים ממנה פרצוף אבא
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+  - quote: שהמוחין זה הפנימיות של כל פרצוף
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+chochma:
+  text: '"ברק המבריק", ניצוץ של מחשבה שעדיין אינו מלובש באותיות. היא נקראת אין, כי שורש המחשבה, לפני שהושגה, הוא מבחינת האדם אין.
+    כך אלף סוגיות שאדם יודע ואינו חושב עליהן עכשיו: הן בו בהעלם השייך לגילוי.'
+  rests_on:
+  - quote: חוכמה זה ברק המבריק
+    where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+  - quote: השורש של המחשבה, לפני שהייתה מושגת, מבחינתך זה אין
+    where: discourses/002-shaar-hayichud/sessions/010/transcript.md
+  - quote: הרבה דברים בתוך הנפש שהם בבחינת חוכמה, שהם בהעלם השייך לגילוי
+    where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+ima-bina:
+  text: 'החכמה אין והבינה כבר יש, מחשבה שאדם מרגיש ומודע אליה. הנקודה של החכמה מתלבשת בבינה כמו ברחם, ומקבלת אורך, רוחב ועומק,
+    עד שהיא יכולה להתלבש באותיות. בשלוש הראשונות שבה יש רק העניין כמו שהוא; בשבע התחתונות כבר יש יחס: מה אני חושב על זה, ואיך אני
+    מרגיש עם זה.'
+  rests_on:
+  - quote: כשיש לך מחשבה שאתה מרגיש ומודע אליה, היא מבחינת יש
+    where: discourses/002-shaar-hayichud/sessions/010/transcript.md
+  - quote: הנקודה הזאת של החוכמה מקבלת אורך ורוחב ועומק
+    where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+  - quote: יש את המידות דבינה, הז' תחתונות דבינה, שבהם איך אני מתייחס לשכל הזה
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+tevuna:
+  text: 'התובנה, מה שיוצא מן ההבנה: הכוח לדלות מעומק המושג, להביא אותו לגילוי ולהוציא ממנו מסקנה, פסק דין, או התפעלות בלב. בלעדיה
+    ההבנה נשארת בכוח ואינה באה לפועל. ממנה נולדות המידות, אהבה ויראה; ומלכות דתבונה היא אותיות המחשבה.'
+  rests_on:
+  - quote: יש כוח שנקרא כוח התבונה, שהוא נותן את הכוח לדלות מעומק המושג לשטח
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+  - quote: כשיש איזושהי הבנה בלי התבונה, זה עדיין בכוח, בפוטנציאל
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+  - quote: והמלכות דתבונה זה כבר האותיות
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+daat:
+  text: השכל לבדו קר, ואינו קשור לאדם. חכמה ובינה יחד מולידות את הדעת, ההתקשרות, "ואז הדבר שייך אליך"; והיא שמעוררת את הלב, "וידעת
+    היום והשבות אל לבבך".
+  rests_on:
+  - quote: דעת זה גם בחינת התקשרות
+    where: discourses/002-shaar-hayichud/sessions/012/transcript.md
+  - quote: ואז הדבר שייך אליך
+    where: discourses/002-shaar-hayichud/sessions/012/transcript.md
+  - quote: הדעת הזאת היא מעוררת את התפעלות הלב
+    where: discourses/002-shaar-hayichud/sessions/012/transcript.md
+zeir-anpin-middot:
+  text: 'שלושה שלבים באדם. המוחין הם הפנימיות והעצם שלו, שאינו מגלה לזולת ואף לא לעצמו. המידות, זעיר אנפין, מחסד עד יסוד, הן האדם
+    כמו שהוא מבין ומכיר את עצמו: ממה הוא מפחד, מה הוא רוצה ומה הוא אוהב. והמלכות היא איך שהוא מגלה את עצמו לזולת.'
+  rests_on:
+  - quote: זה איך שהוא מבין את עצמו ומכיר את עצמו, אבל לא מגלה עדיין לזולת
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+  - quote: זו האישיות הפנימית שלו, שהיא העצם שלו, והוא לא מגלה את זה לזולת, גם לעצמו לא
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+  - quote: ממה האדם פוחד, ממה האדם רוצה, אוהב
+    where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+ibur-yenika-mochin:
+  text: האדם מתפתח עד שהוא קונה מוחין דגדלות, להבין טוב ורע גם "בדקות שבדקות". בן שנתיים לומד שלא לדחוף; ואחר כך באה עבודה פנימית
+    יותר, שלא ליהנות ממחמאה ושלא לחפש את הכרת הסובבים.
+  rests_on:
+  - quote: שהאדם הולך ומתפתח עד שהוא קונה מוחין דגדלות, מבין מה טוב ורע, גם בדקות שבדקות
+    where: discourses/003-breishis/sessions/002/commentary.md
+  - quote: לא ליהנות ממחמאה ולא לחפש את הכרת הסובבים
+    where: discourses/003-breishis/sessions/002/commentary.md
+nukva:
+  text: 'המלכות היא איך שהאדם מגלה את עצמו לזולת, הפתח שממנו מתגלות המידות. והדיבור בורא: "דיבור של האדם בורא את המציאות שלו",
+    כמו שבעשרה מאמרות נברא העולם. ובזיווג, הנקבה היא העולם הזה המתעורר ומקבל, והמשפיע הוא הקדוש ברוך הוא.'
+  rests_on:
+  - quote: והמלכות זה איך שהוא מגלה את עצמו לזולת
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+  - quote: דיבור של האדם בורא את המציאות שלו
+    where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+  - quote: פה הנקבה זה ההתעוררות של העולם הזה
+    where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+  - quote: הקדוש ברוך הוא משפיע על זה, הוא הזכר
+    where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+leah-rachel:
+  text: שני דיבורים באדם. הדיבור הפנימי, אותיות המחשבה כשהוא חושב במודע, הוא פרצוף לאה; והדיבור החיצוני, לזולת, הוא פרצוף רחל.
+    שניהם ביטוי לפנימיות, למי שהוא באמת.
+  rests_on:
+  - quote: הדיבור הפנימי זה בחינת פרצוף לאה, והדיבור החיצוני זה פרצוף רחל
+    where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+  - quote: ששניהם באמת ביטוי לפנימיות, למי שאנחנו באמת
+    where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+yisrael-yaakov:
+  text: 'ישראל הוא הפנימיות של זעיר אנפין, ויעקב הכינוי החיצון. ייחוד ישראל ולאה: המידות שבפנים מתייחדות עם אותיות המחשבה. ייחוד
+    יעקב ורחל: הן יוצאות בדיבור אל הזולת.'
+  rests_on:
+  - quote: והפנימיות של זעיר אנפין זה בחינת ישראל
+    where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+  - quote: הפנימיות של זעיר אנפין מתאחדת עם האותיות המחשבה, שזה ייחוד של ישראל ולאה
+    where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+  - quote: לזולת, שהוא ייחוד של יעקב ורחל
+    where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+tohu-tikun:
+  text: האורות דתוהו נפלו בשבירה, ושורשם למעלה מעולם התיקון. כל עבודת הבירור היא להכניס את האורות דתוהו בכלים דתיקון; וכשהיא נשלמת
+    מתגלה מה שלמעלה משניהם.
+  rests_on:
+  - quote: וכל הבירור של התיקון הוא של התיקון של האורות דה תוהו בכלים דה תיקון
+    where: discourses/003-breishis/sessions/002/commentary.md
+  - quote: מתגלה על ידי זה הדרגה שלמעלה משניהם
+    where: discourses/003-breishis/sessions/002/commentary.md
+shivat-hamelachim:
+  text: המלכים הם האורות דתוהו, "השורש של כל הכיסופים של העולם הזה", וכל העבודה בעולם היא לברר את ניצוצותיהם.
+  rests_on:
+  - quote: שהאורות דתוהו, שהם השורש של כל הכיסופים של העולם הזה, וכל מה שהעבודה בעולם הזה היא לברר את הניצוצות האלה
+    where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+hevel-degarmei:
+  text: 'הנפש מתחברת לגוף דרך ההבל שבעצמות: המצבים הביולוגיים משפיעים על התודעה, והתודעה על הגוף.'
+  rests_on:
+  - quote: החיבור שבין הנפש והגוף
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - quote: דרך ההבל שבעצמות
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - quote: והתודעה של האדם משפיעה על הגוף
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+kelipa:
+  text: '"הקליפה מסתירה את הפרי עד שהפרי מוכן, ואז מסירים את הקליפה". אלא שהמשל אינו דומה לגמרי לנמשל: לקליפות יש חיות מצד עצמן,
+    וצריך לברר אותן.'
+  rests_on:
+  - quote: הקליפה מסתירה את הפרי עד שהפרי מוכן, ואז מסירים את הקליפה
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - quote: הקליפות יש חיות מצד עצמם, וצריכים לברר אותן
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+kelipat-noga:
+  text: 'היא הממוצעת: כלולה מטוב ורע, ומתחברת גם לצד הקדושה, שכולו טוב, וגם לצד הטומאה, שכולו רע. ממנה הנפש הפסיכולוגית, הלבוש
+    שבו מתלבשים הנפש, הרוח והנשמה.'
+  rests_on:
+  - quote: והיא מתחברת גם לצד הקדושה, שהוא כולו טוב, וגם לצד הטומאה, ששם הוא כולו רע
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - quote: והסייקי הזה, במילים שלנו, הוא מקליפת נוגה, והוא לבוש של הנפש רוח הנשמה
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+birur:
+  text: 'בירור הניצוצות הוא "הבירור של כל האנושות", המדעי, החברתי, הרוחני והמוסרי, דרך כל העליות והירידות. "וכשכל הניצוצות האלה
+    יתבררו, זו הגאולה האמיתית והשלמה": השכינה תתגלה; וכך באדם, כשהוא מגיע למידות הטובות, הנשמה מתגלה בלבושים.'
+  rests_on:
+  - quote: זה הבירור של כל האנושות
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - quote: וכשכל הניצוצות האלה יתבררו, זו הגאולה האמיתית והשלמה
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - quote: והנשמה מתגלה בתוך הלבושים
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+birur-ban-mah:
+  text: 'הבירור הראשון הוא ההתעוררות מלמטה: אדם מתפלל מעומק הלב, והברכה נמשכת. הבירור השני הוא כשהברכה עצמה מבררת אותו: הוא רואה
+    שנענה, ומגיע לדרגה חדשה. התחתון, אחרי שהעליון התגלה בו, כבר השתנה.'
+  rests_on:
+  - quote: כמו שיהודי מקבל את מה שהוא התפלל עליו, ואחרי זה רואה את הברכה, וזה מביא כבר לדרגה חדשה למעלה
+    where: discourses/003-breishis/sessions/002/commentary.md
+  - quote: התחתון, אחרי שהעליון מתגלה בו, הוא כבר משתנה למעלה
+    where: discourses/003-breishis/sessions/002/commentary.md
+yeridat-haatzilut-bechol:
+  text: השכינה ירדה לגלות כדי שהעולמות התחתונים יתבררו. היא כוח אלוקי אין־סופי, ו"ברגע שהשכינה מתגלה, חופש הבחירה נעלם"; לכן בגלות
+    היא נסתרת, והאנושות מבררת בין טוב לרע בכוח עצמה.
+  rests_on:
+  - quote: כדי שהעולמות התחתונים, ששם היא נפלה, יתבררו, כי השכינה היא כוח אלוקי אין סופי
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - quote: כי ברגע שהשכינה מתגלה, חופש הבחירה נעלם
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+mayin-nukvin:
+  text: ההתעוררות מלמטה, בתפילה כבמצוות, ביחיד ובעולם כולו. כמו האד העולה מן הארץ, ואחר כך יורד גשם; וכמו מי שאינו רוצה לתת צדקה,
+    ונותן, כי התורה מחייבת.
+  rests_on:
+  - quote: שזה ההתעוררות מלמטה, או על ידי התפילה או על ידי מעשי המצוות, הן באדם הפרטי ובין בעולם הכללי
+    where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+  - quote: האד העולה מן הארץ ונהיה לגשם ויורד
+    where: discourses/003-breishis/sessions/001/commentary.md
+  - quote: אני לא רוצה לתת צדקה, אבל אני אתן צדקה בגלל שהתורה מחייבת אותי
+    where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+mayin-duchrin:
+  text: 'ההשפעה האלוקית הנמשכת מלמעלה כנגד ההתעוררות מלמטה, לפי ערכה: קבלת התפילה, או גילוי אלוקי הנמשך במצווה. בזמן הגלות אין
+    רואים את ההשפעה הזאת, כי היא מבטלת את הבחירה, "אבל בתפילה דווקא כן רואים את זה".'
+  rests_on:
+  - quote: של השפעה אלוקית, לפי ערך ההתעוררות מלמטה
+    where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+  - quote: שזה או של קבלת התפילה, או שעל ידי המצווה נמשך גילוי אלוקי פה למטה
+    where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+  - quote: למרות שבזמן הגלות לא רואים את זה, כי זה מבטל את הבחירה החופשית, אבל בתפילה דווקא כן רואים את זה
+    where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+zivuga-shelim:
+  text: 'אבא ואימא עילאין הם חכמה ובינה ממש, "שכל אבסולוטי", שאין בו שום יחס אישי. ישראל סבא ותבונה הם המוחין השייכים למידות, השכל
+    כשכבר יש לאדם יחס אליו: בישראל סבא בתת־המודע, ובתבונה במודע, איך הוא מרגיש עם זה.'
+  rests_on:
+  - quote: אין שום שייכות למידות. שכל אבסולוטי
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+  - quote: שהם המוחין ששייכים למידות
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+  - quote: שבתוך השכל עדיין יש איכשהו איך שאני מתייחס אל זה, אבל זה בתת־מודע
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md
+naran:
+  text: הנשמה עצמה, האלוקית, אינה צריכה תיקון. המצוות "לא באו לתקן את הצורה", שהיא הנשמה, אלא להמשיך אור בלבושים. ועל ידי התפילה
+    מתבררים הנר"ן עצמם, בעלייתם מן הקליפות.
+  rests_on:
+  - quote: כל המצוות — הם לא באו לתקן את הצורה, כלומר, הצורה שהיא הנשמה
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - quote: שעל ידי הלבושים האלה אנחנו ממשיכים אור
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - quote: ושהנפש רוח ונשמה מתבררים על ידי התפילות בעלייתן מהקליפות
+    where: discourses/004-levushei-haneshama/sessions/005/commentary.md
+nefesh-elokit-behamit:
+  text: מדעי הפסיכולוגיה עוסקים בנפש הבהמית, והחידוש היהודי הוא שיש בנוסף לה נפש אלוקית. שתיהן לבושי הנשמה, שני הצלמים, ואינן הנשמה
+    עצמה, הנר"ן שעליהם מדבר האריז"ל. כשאדם מתבונן באלוקות, הנפש האלוקית מתעוררת ומתגלה במחשבה, בדיבור ובמעשה כל היום.
+  rests_on:
+  - quote: מדעי הפסיכולוגיה, הם מתעסקים בנפש הבהמית
+    where: discourses/004-levushei-haneshama/sessions/001/commentary.md
+  - quote: והחידוש היהודי זה שבנוסף יש גם נפש אלוקית
+    where: discourses/004-levushei-haneshama/sessions/001/commentary.md
+  - quote: זה לא הנפש שהאריז"ל מדבר
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+  - quote: היא מתעוררת על ידי זה ומתגלה, עד שכל המחשבה, דיבור ומעשה של האדם במשך כל היום הם בטוב
+    where: discourses/002-shaar-hayichud/sessions/003/transcript.md
+ahava-mesuteret:
+  text: כשמתבוננים בפרטי הפרטים מעוררים את האהבה המסותרת, "שהיא יסוד כל ספר התניא".
+  rests_on:
+  - quote: כשאנחנו מתבוננים בפרטי הפרטים, אנחנו מעוררים את האהבה המסותרת, שהיא יסוד כל ספר התניא
+    where: discourses/002-shaar-hayichud/sessions/000/transcript.md
+adam-kalul:
+  text: '"העולם הוא אדם גדול, והאדם הוא עולם קטן". גם לעולם יש לבושים, כמו תודעה קולקטיבית, האנושות כולה כגוף אחד: בירור העולם
+    משפיע על כל אדם, ובירורו של כל אדם משפיע על העולם.'
+  rests_on:
+  - quote: העולם הוא אדם גדול, והאדם הוא עולם קטן
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+  - quote: אז גם בעולם כולו יש את הלבושים, שאני ממשיל את זה לתודעה הקולקטיבית
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+  - quote: וזה הבירור שבעולם משפיע גם על בני האדם שבעולם, וגם הבירור של כל בן אדם פרטי משפיע על העולם הכללי
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+tzelem:
+  text: 'הממוצע המחבר את הנשמה עם הגוף, כל המדרגות "מהגוף ועד הנפש": האישיות והתודעה, וה"אוויר" שבו נכתב כל מה שהאדם שומע וחושב.
+    שניים הם, יצר טוב ויצר רע. ואין הצלם האדם עצמו: מחשבותיו באות לו מדיבור המלאכים, מדרגה אחר מדרגה.'
+  rests_on:
+  - quote: שהוא סוג של ממוצע שמחבר את הנפש, רוח ונשמה עם הגוף
+    where: discourses/004-levushei-haneshama/sessions/001/commentary.md
+  - quote: שהערימה מהגוף ועד הנפש
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - quote: אני מציע שהאוויר הזה זה מה שנקרא הצלם
+    where: discourses/004-levushei-haneshama/sessions/001/commentary.md
+  - quote: המחשבות עצמו באות מהדיבור של המלאכים
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - quote: יצר טוב ויצר רע, שזה שהם שני צלמים
+    where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+kelim:
+  text: '"הגוף האמיתי" שבעץ חיים אינו הגוף החומרי אלא גוף רוחני, אף שהוא מאוחד לגמרי עם הגוף הגשמי. שניהם משפיעים זה על זה: הנפש
+    על הגוף, והגוף על הנפש.'
+  rests_on:
+  - quote: לא על הגוף החומרי, אלא זה גוף רוחני
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+  - quote: מאוחד לגמרי גם עם הגוף הגשמי שלנו
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+  - quote: הסייקי משפיע על הגוף, הגוף משפיע על הסייקי
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+levushim:
+  text: הלבושים הם התודעה והאישיות על כל מדרגותיהן. הם כבר קיימים, והתורה והמצוות מנקות אותם, ובזה האדם מברר את עצמו. ועל ידי הלבושים
+    המבוררים נהנית הנשמה מזיו השכינה.
+  rests_on:
+  - quote: שאנחנו קוראים לזה גם התודעה והאישיות שלנו בכל המדרגות האלה
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+  - quote: שהתורה והמצוות שאנחנו עושים מבררים באמת
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+  - quote: שבאמת הלבושים האלה הם מה שמחברים את הנשמה עם הגוף, אבל הניקיון של הלבושים האלה פועל בירור גם באדם, ולכן על ידי הלבושים
+      האלה הוא יכול ליהנות מזיו השכינה
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+ketonot-or:
+  text: 'הלבושים האלה היו פעם מאירים, ועתה העור "עיוור": העולם הגשמי, הנתפס בחושים, מסתיר את האור, את הממד הרוחני.'
+  rests_on:
+  - quote: שהלבושים האלה פעם היו מאירים, ועכשיו העור הוא עיוור, שהעור מסתיר
+    where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+neshamot-chadashot:
+  text: 'הנשמות החדשות לא היו בחטא אדם הראשון, ולכן אין בהן בחינת בירור: הן לא באו לברר אלא לגלות.'
+  rests_on:
+  - quote: שלא באו לברר, דרך אגב, אלא באו לגלות
+    where: discourses/003-breishis/sessions/002/commentary.md
+  - quote: נשמות שלא היו בחטא אדם הראשון
+    where: discourses/003-breishis/sessions/002/commentary.md
+hitbonenut:
+  text: 'כוח העיון הוא הפך המהירות: לעכב את המחשבה, לעמוד על עצם הנקודה ולחפור בה עד עומק המושג. הוא שער הנו"ן, "שמשם נובעות רעיונות
+    חדשים". וזו עבודת התפילה של החסידות: להתבונן במבנים של העולמות העליונים כדי לעורר אהבה ויראה בלב.'
+  rests_on:
+  - quote: יש כוח בשכל שהוא נקרא כוח העיון, והוא נקרא פנימיות בינה
+    where: discourses/002-shaar-hayichud/sessions/010/transcript.md
+  - quote: השער הנו"ן זה עניין של כוח העיון, שמשם נובעות רעיונות חדשים
+    where: discourses/002-shaar-hayichud/sessions/010/transcript.md
+  - quote: הכוונה של התפילה בחסידות זה להתבונן במבנים של העולמות העליונים
+    where: discourses/002-shaar-hayichud/sessions/000/transcript.md
+omek-orech-rochav:
+  text: '"עומק השכל זה עצם הנקודה של השכל": מי שקלט אותה יכול להלביש אותה במילים שונות, לאנשים שונים, ותמיד יהיה נכון לאמת. ואין
+    מגיעים אל העומק עד שמבינים את המושג לאורכו, במשלים, ולרוחבו, בכל פרטיו.'
+  rests_on:
+  - quote: עומק השכל זה עצם הנקודה של השכל
+    where: discourses/002-shaar-hayichud/sessions/010/transcript.md
+  - quote: להסביר את זה בצורה שונה לאנשים שונים, ותמיד תהיה נכון לאמת
+    where: discourses/002-shaar-hayichud/sessions/010/transcript.md
+  - quote: אתה לא יכול להגיע לעומק המושג עד שלא הבנת אותו לאורך ורוחב
+    where: discourses/002-shaar-hayichud/sessions/012/transcript.md
+hitpaalut:
+  text: גילוי של הנפש, הרוח, הנשמה, החיה והיחידה במוח ובלב. ההתפעלות נולדת מן ההתבוננות, ואינה באה מאיתנו אלא מלמעלה.
+  rests_on:
+  - quote: ההתפעלות זה לא בא מאיתנו, זה בא מלמעלה. זה התפעלות במוח ובלב, זה גילוי של הנפש, רוח, נשמה, חיה, יחידה
+    where: discourses/002-shaar-hayichud/sessions/000/transcript.md
+bitul-hayesh:
+  text: 'ההתבוננות של ביטול היש לאין: כל מה שאדם רואה מולו וסביבו מתהווה יש מאין "כל רגע מחדש", מן הדיבור האלוקי. וזה "שאו מרום
+    עיניכם וראו מי ברא אלה": להסתכל בשורש של כל הדברים.'
+  rests_on:
+  - quote: 'זה הכל בהתבוננות של ביטול היש לאין: כל מה שאני רואה מולי ומסביבי'
+    where: discourses/002-shaar-hayichud/sessions/003/transcript.md
+  - quote: זה התהוות הבריאה יש מאין כל רגע מחדש
+    where: discourses/002-shaar-hayichud/sessions/003/transcript.md
+  - quote: תסתכל למעלה, תסתכל בשורש של כל הדברים
+    where: discourses/002-shaar-hayichud/sessions/003/transcript.md
+itkafya-ithapcha:
+  text: '"והניף את העומר לרצונכם": להפוך את הרצון מן הנפש הבהמית לנפש האלוקית, "לצאת מתודעת הגוף לתודעת הנשמה". ובזה הגוף עצמו
+    מזדכך.'
+  rests_on:
+  - quote: להפוך את הרצון מהנפש הבהמית לנפש אלוקית, לצאת מתודעת הגוף לתודעת הנשמה
+    where: discourses/001-lag-baomer/sessions/002/commentary.md
+  - quote: וזה מזכך את הגוף עצמו בעבודה פה למטה
+    where: discourses/001-lag-baomer/sessions/002/commentary.md
+nisayon:
+  text: רק בניסיונות, בהעלם ובהסתר שבעולם, יש בחירה; ובכל בחירה בטוב נשאר רושם בצלם.
+  rests_on:
+  - quote: שרק על ידי זה יש בחירה חופשית
+    where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+  - quote: שעל ידי שהוא בוחר ב"סור מרע ועשה טוב" בפועל ממש, בכל רגע, נשאר רושם בזה, בצלם
+    where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+hodaa-hosafa:
+  text: 'שתי דרגות בהודאה. האחת מצד ההשגה, כשר המודה בגדולת המלך כי הוא מכיר אותו. והשנייה כשאין השגה, כעני: הוא אינו מבין את החכמה,
+    ומכיר שיש כאן חכמה גדולה. ודווקא בה, הרחוקה יותר, מתגלה האור הגבוה.'
+  rests_on:
+  - quote: הודאה ראשונה יש השגה, בהודאה השנייה אין השגה
+    where: discourses/001-lag-baomer/sessions/002/commentary.md
+  - quote: אני לא הבנתי מה הוא אומר, אבל אני רואה שהוא חכם גדול
+    where: discourses/001-lag-baomer/sessions/002/commentary.md
+  - quote: כמה שהאור יותר גדול, יכול להגיע גם בהודאה דהודאה
+    where: discourses/001-lag-baomer/sessions/002/commentary.md
+kavana:
+  text: לימוד הנגלה מברר מהו המעשה הנכון, ופנימיות התורה מהי הכוונה הנכונה בכל המעשים. כוונות הקבלה מייחדות ייחודים בעולמות העליונים,
+    בשמות ובפרטים; כוונת החסידות מתבוננת באותם עולמות כדי לעורר אהבה ויראה ולהשפיע על המידות, והיא לכל אחד ואחד, "לפי מדרגתו".
+  rests_on:
+  - quote: הכתבים של פנימיות התורה זה מה הכוונה הנכונה בכל המעשים
+    where: discourses/002-shaar-hayichud/sessions/000/transcript.md
+  - quote: ובחסידות מתבוננים בעולמות העליונים כדי לעורר מזה אהבה ויראה בלב ולהשפיע על המידות שבלב
+    where: discourses/002-shaar-hayichud/sessions/000/transcript.md
+  - quote: הכוונות החסידיות זה נופל לכל אחד ואחד לפי מדרגתו
+    where: discourses/002-shaar-hayichud/sessions/000/transcript.md
+tefila-leani:
+  text: מתפללים על העניינים הארציים, הגוף והפרנסה, והתפילה פועלת בעולמות שלמעלה מזמן ומקום, בשורש שממנו באות כל הברכות. לכן אי
+    אפשר להרגיש אותה בחושים.
+  rests_on:
+  - quote: זה העניינים הארציים, והתפילה שלנו פועלת בעולמות של למעלה מזמן ומקום
+    where: discourses/003-breishis/sessions/002/commentary.md
+  - quote: ולכן אי אפשר להרגיש את זה, לשמוע את זה, כי כל החושים שלנו פועלים בתוך מימד של זמן ומקום
+    where: discourses/003-breishis/sessions/002/commentary.md
+shema-shem-ayin:
+  text: '"שמע" הוא לשון הבנה: לעיין בעניין עד שנובעים ממנו מחשבות וכוחות חדשים. וזו המצווה, העיון באחדות השם. ההתבוננות שבפסוקי
+    דזמרה ובקריאת שמע מפנה מקום בתודעה לאלוקות להתגלות.'
+  rests_on:
+  - quote: זה עניין של העיון, לשון הבנה
+    where: discourses/002-shaar-hayichud/sessions/002/transcript.md
+  - quote: העיון באחדות השם
+    where: discourses/002-shaar-hayichud/sessions/002/transcript.md
+  - quote: ההתבוננות שבהם מפנה מקום בתודעה לאלוקות להתגלות
+    where: discourses/003-breishis/sessions/001/commentary.md
+daled-rabati-deechad:
+  text: בהתבוננות שבקריאת שמע ד' רבתי של "אחד" רומזת למלכות דתבונה, אותיות המחשבה.
+  rests_on:
+  - quote: דלת רבתי דאחד רומז למלכות דתבונה. אז יש לך איזושהי התבוננות, שזה בחינת אותיות המחשבה
+    where: discourses/002-shaar-hayichud/sessions/011/transcript.md

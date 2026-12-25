@@ -16,19 +16,19 @@ principle:
     המבנה שבנפש האדם, המחשבה, הדיבור והמעשה ומבני הנפש עצמה, מקביל לבניין העולמות כולם; לכן כל מושג
     בקבלה מתפרש בשני ממדים, כמו שהוא למעלה וכמו שהוא בנפש, ו"מבשרי אחזה אלוה".
   said:
-    - quote: 'בשני מימדים: אחד כמו שהם בעולמות העליונים, השני כמו שהם בנפש האדם'
-      where: discourses/002-shaar-hayichud/introduction.md
-      at: חב"ד וישראל סבא ותבונה במבנה הנפש
-    - quote: 'הם מקבילים לגמרי לבניין העולמות כולם. כמו שהנפש ממלא את הגוף, ככה הקדוש ברוך הוא ממלא את העולם'
-      where: discourses/002-shaar-hayichud/introduction.md
-      at: ההתבוננות — יסוד עבודת חב"ד
+    - quote: 'בשני מימדים: אחד, כמו שהם בעולמות העליונים, והשני, כמו שהם בנפש האדם'
+      where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+      at: פתיחה
+    - quote: 'הם מקבילים לגמרי למבנה העולמות כולם. כמו שהנפש ממלא את הגוף, ככה הקדוש ברוך הוא ממלא את העולם'
+      where: discourses/002-shaar-hayichud/sessions/000/transcript.md
+      at: פתיחה
   kavanah: >-
     כוונות הקבלה פועלות בעולמות העליונים בשמות ובפרטים; כוונות החסידות מתבוננות באותם מבנים כדי לעורר אהבה
     ויראה בלב ולתקן את המידות. ההתבוננות היא הכוונה של החסידות.
   kavanah_said:
-    - quote: 'הכוונות של המקובלים — הם מכוונים בשמות עליונים שרומזים לעניינים נשגבים בעולמות עליונים, ומכוונים לשם. והכוונה הזאת היא בחינת ההתבוננות'
-      where: discourses/002-shaar-hayichud/introduction.md
-      at: כוונות הקבלה וכוונות החסידות
+    - quote: 'הכוונה של המקובלים, המכוונים מכוונים בשמות עליונים, שהם רומזים לעניינים נשגבים בעולמות עליונים, ומכוונים לשם. והכוונה הזאת זה בחינת ההתבוננות'
+      where: discourses/002-shaar-hayichud/sessions/000/transcript.md
+      at: פתיחה
 
 terms:
   - slug: chochma
@@ -39,9 +39,9 @@ terms:
       נקודת השכל שבהעלם, "ברק המבריק", קודם שהיא מלובשת באותיות; המעיין שממנו נובע השכל, ונקראת אין, כי
       עדיין אינה מושגת.
     said:
-      - quote: 'בחינת החכמה זה ברק המבריק'
-        where: discourses/002-shaar-hayichud/introduction.md
-        at: חב"ד וישראל סבא ותבונה במבנה הנפש
+      - quote: 'חוכמה זה ברק המבריק'
+        where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+        at: פתיחה
       - quote: 'והחוכמה נקראת אין, והבינה הנקראת כבר יש'
         where: discourses/002-shaar-hayichud/sessions/010/transcript.md
         at: נהר יוצא מעדן — החכמה נקראת אין
@@ -56,9 +56,9 @@ terms:
     soul: >-
       הנהר: נקודת החכמה מקבלת בה אורך, רוחב ועומק, עד שיכולה להתלבש באותיות המחשבה; "מבין דבר מתוך דבר".
     said:
-      - quote: 'ובינה זה כבר רוחב שבו מלובש ברק המבריק הזה'
-        where: discourses/002-shaar-hayichud/introduction.md
-        at: חב"ד וישראל סבא ותבונה במבנה הנפש
+      - quote: 'ובינה זה כבר רחם, שבו מלובש הברק המבריק הזה'
+        where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+        at: פתיחה
       - quote: 'שזה נהר המחשבה שמתגלה בו נקודת הפנימיות, שהיא החוכמה'
         where: discourses/002-shaar-hayichud/sessions/011/transcript.md
         at: אבא ואמא תתאין — ישראל סבא ותבונה
@@ -175,12 +175,25 @@ terms:
       אותיות המחשבה כשאנחנו חושבים בצורה מוכרת, שורש אותיות המחשבה; הד' הגדולה של "אחד".
     said:
       - quote: 'אותיות המחשבה כשאנחנו חושבים בצורה מוכרת זה כבר בחינת לאה, שזה נוקבא דזעיר אנפין'
-        where: discourses/002-shaar-hayichud/introduction.md
-        at: חב"ד וישראל סבא ותבונה במבנה הנפש
+        where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+        at: פתיחה
       - quote: 'אז רומז לנו, שתדע, בספרי הקבלה, דלת רבתי דאחד רומז למלכות דתבונה'
         where: discourses/002-shaar-hayichud/sessions/011/transcript.md
         at: מלכות התבונה — אותיות המחשבה ולאה
     related: [malchut-detevuna, nukva]
+  - slug: rachel
+    term: רחל
+    forms: [רחל, נקודת המלכות]
+    lexicon: leah-rachel
+    soul: >-
+      הדיבור החיצוני, אל הזולת, כנגד לאה, הדיבור הפנימי שבמחשבה; שניהם ביטוי למידות שבפנים.
+    said:
+      - quote: 'הדיבור הפנימי זה בחינת פרצוף לאה, והדיבור החיצוני זה פרצוף רחל'
+        where: discourses/002-shaar-hayichud/sessions/001/transcript.md
+        at: פתיחה
+    applied: >-
+      "עולימתא שפירתא דלית לה עיינין": הביטוי שאין בו עדיין ראייה מן הפנימיות.
+    related: [leah, nukva]
   - slug: daat
     term: דעת
     forms: [דעת]
@@ -240,9 +253,9 @@ terms:
       - quote: 'והמלכות זה איך שהוא מגלה את עצמו לזולת'
         where: discourses/002-shaar-hayichud/sessions/011/transcript.md
         at: ז' תחתונות דבינה — מידות שבשכל
-      - quote: 'כאן הנקבה היא העולם הזה המתעורר ומקבל, והזכר, המשפיע, הוא הקדוש ברוך הוא'
-        where: discourses/004-levushei-haneshama/sessions/004/section.teaching.md
-        at: הַנֹּסַח וְהַבֵּיאוּר
+      - quote: 'פה הנקבה זה ההתעוררות של העולם הזה'
+        where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+        at: 'הערה 3 — עץ חיים, שער ל"ט, דרוש א'''
     related: [zeir-anpin, zivug, leah]
   - slug: almin-stimin
     term: עלמין סתימין (אצילות)
@@ -251,9 +264,9 @@ terms:
     soul: >-
       הרבדים העמוקים שבנפש, המעיינות הפנימיים, שמתגלים רק כשמעוררים אותם בהתבוננות בעומק.
     said:
-      - quote: 'וכל הרבדים היותר עמוקים בנפש הם בעלמין סתימין'
-        where: discourses/002-shaar-hayichud/introduction.md
-        at: עלמין סתימין ועלמין דאתגליין — שמע ישראל
+      - quote: 'וכל הרבדים התת־נפשיים, שהם בעלמין סתימין'
+        where: discourses/002-shaar-hayichud/sessions/002/transcript.md
+        at: פתיחה
     related: [almin-ditgalyan]
   - slug: almin-ditgalyan
     term: עלמין דאתגליין (בריאה, יצירה, עשיה)
@@ -262,12 +275,12 @@ terms:
     soul: >-
       הנפש כשהיא כבר בגילוי: המחשבה באותיות, הדיבור והמעשה.
     said:
-      - quote: 'גם באדם יש את הבחינה של עלמין דאתגליין — זה כבר הבחינה של מחשבה, דיבור ומעשה'
-        where: discourses/002-shaar-hayichud/introduction.md
-        at: עלמין סתימין ועלמין דאתגליין — שמע ישראל
-    applied: >-
-      בהקבלה אחד לאחד, כנהוג בספרי החסידות: הבריאה המחשבה, היצירה הדיבור, העשיה המעשה. ההקבלה המפורטת היא
-      יישום של העיקרון, ולא נאמרה במפורש בשיעורים.
+      - quote: 'שהמחשבה, שהיא הבחינה של המחשבה באותיות, זה כבר עניין עלמין דאתגליין, זה כבר גלוי'
+        where: discourses/002-shaar-hayichud/sessions/002/transcript.md
+        at: פתיחה
+      - quote: 'ששלושת העולמות, בריאה, יצירה ועשייה, בהקבלה שלנו, זה שלוש העולמות של מחשבה, דיבור ומעשה'
+        where: discourses/002-shaar-hayichud/sessions/002/transcript.md
+        at: פתיחה
     related: [almin-stimin]
   - slug: hitpaalut
     term: התפעלות
@@ -276,9 +289,9 @@ terms:
     soul: >-
       גילוי הנפש, הרוח, הנשמה, החיה והיחידה במוח ובלב; אינה באה מאיתנו אלא מלמעלה, והיא נולדת מן ההתבוננות.
     said:
-      - quote: 'ההתפעלות במוח ולב זה גילוי של נפש רוח נשמה חיה יחידה'
-        where: discourses/002-shaar-hayichud/introduction.md
-        at: ההתבוננות — יסוד עבודת חב"ד
+      - quote: 'זה התפעלות במוח ובלב, זה גילוי של הנפש, רוח, נשמה, חיה, יחידה'
+        where: discourses/002-shaar-hayichud/sessions/000/transcript.md
+        at: פתיחה
     related: [iyun, daat]
   - slug: shema
     term: שמע
@@ -288,8 +301,8 @@ terms:
       באחדות השם.
     said:
       - quote: 'מה העניין של ''שמע''? זה עניין של העיון, לשון הבנה'
-        where: discourses/002-shaar-hayichud/introduction.md
-        at: עלמין סתימין ועלמין דאתגליין — שמע ישראל
+        where: discourses/002-shaar-hayichud/sessions/002/transcript.md
+        at: פתיחה
     related: [iyun]
   - slug: tzelem
     term: צלם
@@ -299,12 +312,12 @@ terms:
       המבנה הנפשי, האישיות והתודעה, הממוצע בין הנשמה לגוף, ה"אוויר" שבו נרשם כל מה שאדם שומע וחושב; ושניים
       הם, יצר טוב ויצר רע.
     said:
-      - quote: 'ואני מציע שהאוויר הזה הוא שנקרא צלם'
-        where: discourses/004-levushei-haneshama/introduction.md
-        at: (introduction)
-      - quote: 'ושני צלמים הם, הנקראים יצר טוב ויצר רע'
-        where: discourses/004-levushei-haneshama/introduction.md
-        at: (introduction)
+      - quote: 'אני מציע שהאוויר הזה זה מה שנקרא הצלם'
+        where: discourses/004-levushei-haneshama/sessions/001/commentary.md
+        at: 'הקדמה — חלק ג'''
+      - quote: 'שיש שני צלמים, שנקרא יצר טוב ויצר רע'
+        where: discourses/004-levushei-haneshama/sessions/001/commentary.md
+        at: 'הקדמה — חלק ג'''
     related: [levushim, naran]
   - slug: levushim
     term: לבושים, גוף אמיתי, כתנות עור
@@ -313,12 +326,12 @@ terms:
     soul: >-
       הנפש הפסיכולוגית, התודעה והאישיות על כל מדרגותיהן, מקליפת נוגה, כלולות מטוב ורע; מתבררות בתורה ובמצוות.
     said:
-      - quote: 'מה שאנו קוראים הנפש הפסיכולוגית הוא מקליפת נוגה'
-        where: discourses/004-levushei-haneshama/sessions/002/refined.md
-        at: הערה 1 — עץ חיים, שער מ"ט, פרק ה'
-      - quote: 'בתורה ובמצוות שאנו עושים אנו מבררים את עצמנו'
-        where: discourses/004-levushei-haneshama/sessions/002/refined.md
-        at: הערה 1 — עץ חיים, שער מ"ט, פרק ה'
+      - quote: 'והסייקי הזה, במילים שלנו, הוא מקליפת נוגה, והוא לבוש של הנפש רוח הנשמה'
+        where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+        at: 'הערה 1 — עץ חיים, שער מ"ט, פרק ה'''
+      - quote: 'שהתורה והמצוות שאנחנו עושים מבררים באמת'
+        where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+        at: 'הערה 1 — עץ חיים, שער מ"ט, פרק ה'''
     related: [tzelem, birur, kelipat-noga]
   - slug: kelipat-noga
     term: קליפת נוגה, קליפות
@@ -328,9 +341,9 @@ terms:
       מה שמסתיר את הפרי; קליפת נוגה ממוצעת, טוב ורע, ובה הלבושים, הנפש הפסיכולוגית; הקליפות הן ההעלם וההסתר
       שבהם בלבד יש בחירה.
     said:
-      - quote: 'הקליפה מסתירה את הפרי עד שהוא מוכן'
-        where: discourses/004-levushei-haneshama/sessions/003/refined.md
-        at: הערה 2 — עץ חיים, שער כ"ו, פרק א'
+      - quote: 'הקליפה מסתירה את הפרי עד שהפרי מוכן, ואז מסירים את הקליפה'
+        where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+        at: 'הערה 2 — עץ חיים, שער כ"ו, פרק א'''
     related: [levushim, birur]
   - slug: naran
     term: נר"ן (הצורה)
@@ -340,12 +353,12 @@ terms:
       הנשמה עצמה, האלוקית, שאינה צריכה תיקון; יורדת לגוף כדי להאיר בלבושים ולברר אותם; בתפילה היא עצמה עולה
       מן הקליפות.
     said:
-      - quote: 'המצוות לא באו לתקן את הצורה, שהיא הנר"ן'
-        where: discourses/004-levushei-haneshama/sessions/003/refined.md
-        at: הערה 2 — עץ חיים, שער כ"ו, פרק א'
-      - quote: 'בתפילה אין המדובר בלבושים, אלא בנר"ן עצמם, העולים מן הקליפות'
-        where: discourses/004-levushei-haneshama/sessions/005/section.teaching.md
-        at: הַנֹּסַח וְהַבֵּיאוּר
+      - quote: 'כל המצוות — הם לא באו לתקן את הצורה, כלומר, הצורה שהיא הנשמה'
+        where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+        at: 'הערה 2 — עץ חיים, שער כ"ו, פרק א'''
+      - quote: 'ושהנפש רוח ונשמה מתבררים על ידי התפילות בעלייתן מהקליפות'
+        where: discourses/004-levushei-haneshama/sessions/005/commentary.md
+        at: 'לשון אדמו"ר נ"ע — "אבל ירידתן משם"'
     related: [levushim, tzelem, tefila]
   - slug: birur
     term: בירור הניצוצות
@@ -355,12 +368,12 @@ terms:
       הבחירה בטוב בכל ניסיון, שמשאירה רושם בצלם ומנקה את הלבושים; ובכלל העולם, התקדמות האנושות כולה, המדעית,
       החברתית והמוסרית, עד הגאולה.
     said:
-      - quote: 'בירור הניצוצות הוא בירורה של האנושות כולה'
-        where: discourses/004-levushei-haneshama/sessions/003/refined.md
-        at: הערה 2 — עץ חיים, שער כ"ו, פרק א'
-      - quote: 'כל מעשה שלנו בעולם הזה משאיר רושם בשני הצלמים'
-        where: discourses/004-levushei-haneshama/sessions/002/refined.md
-        at: הערה 1 — עץ חיים, שער מ"ט, פרק ה'
+      - quote: 'זה הבירור של כל האנושות'
+        where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+        at: 'הערה 2 — עץ חיים, שער כ"ו, פרק א'''
+      - quote: 'כל המעשים שלנו בעולם הזה משאירים רושם על ידי שני הצלמים האלה'
+        where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+        at: 'הערה 1 — עץ חיים, שער מ"ט, פרק ה'''
     related: [levushim, melachim, geula]
   - slug: melachim
     term: המלכים (שבירת הכלים, תוהו)
@@ -369,9 +382,9 @@ terms:
     soul: >-
       האורות דתוהו, שורש כל הכיסופים שבעולם הזה; כל העבודה בעולם היא לברר את ניצוצותיהם.
     said:
-      - quote: 'הם האורות דתוהו, שורש כל הכיסופים שבעולם הזה'
-        where: discourses/004-levushei-haneshama/sessions/004/section.teaching.md
-        at: הַנֹּסַח וְהַבֵּיאוּר
+      - quote: 'שהאורות דתוהו, שהם השורש של כל הכיסופים של העולם הזה'
+        where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+        at: 'הערה 3 — עץ חיים, שער ל"ט, דרוש א'''
     related: [birur]
   - slug: galut-hashechina
     term: גלות השכינה
@@ -379,9 +392,9 @@ terms:
     soul: >-
       השכינה, כוח אלוקי אין־סופי, נסתרת, כדי שתהיה בחירה; כשאין התעוררות מלמטה אין השפעה מלמעלה ואין גילוי.
     said:
-      - quote: 'השכינה היא כוח אלוקי אין סופי, וכשהיא מתגלה, חופש הבחירה נעלם; לכן בגלות היא נסתרת'
-        where: discourses/004-levushei-haneshama/sessions/003/refined.md
-        at: הערה 2 — עץ חיים, שער כ"ו, פרק א'
+      - quote: 'כי ברגע שהשכינה מתגלה, חופש הבחירה נעלם'
+        where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+        at: 'הערה 2 — עץ חיים, שער כ"ו, פרק א'''
     related: [mayin-nukvin, nukva]
   - slug: mayin-nukvin
     term: מיין נוקבין (מ"ן)
@@ -391,9 +404,9 @@ terms:
       ההתעוררות מלמטה: הבחירה בטוב בעת ניסיון, בתפילה כבמצוות, ביחיד ובעולם כולו; כגון מי שאינו רוצה לתת
       צדקה ונותן.
     said:
-      - quote: 'העלאת מ"ן, המים נוקבים, היא ההתעוררות מלמטה, בתפילה כבמצוות, ביחיד ובעולם כולו'
-        where: discourses/004-levushei-haneshama/sessions/004/section.teaching.md
-        at: הַנֹּסַח וְהַבֵּיאוּר
+      - quote: 'שזה ההתעוררות מלמטה, או על ידי התפילה או על ידי מעשי המצוות, הן באדם הפרטי ובין בעולם הכללי'
+        where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+        at: 'הערה 3 — עץ חיים, שער ל"ט, דרוש א'''
     related: [mayin-duchrin, zivug]
   - slug: mayin-duchrin
     term: מיין דכורין (מ"ד)
@@ -402,9 +415,9 @@ terms:
     soul: >-
       ההשפעה האלוקית הנמשכת מלמעלה כנגד ההתעוררות מלמטה, לפי ערכה: קבלת התפילה, או גילוי הנמשך במצוה.
     said:
-      - quote: 'וכנגד ההתעוררות הזאת נמשכים מלמעלה מים דכורין, השפעה אלוקית'
-        where: discourses/004-levushei-haneshama/sessions/004/section.teaching.md
-        at: הַנֹּסַח וְהַבֵּיאוּר
+      - quote: 'של השפעה אלוקית, לפי ערך ההתעוררות מלמטה'
+        where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+        at: 'הערה 3 — עץ חיים, שער ל"ט, דרוש א'''
     related: [mayin-nukvin, zivug]
   - slug: zivug
     term: זיווג (זכר ונקבה)
@@ -413,9 +426,9 @@ terms:
       הייחוד האלוקי שבין המשפיע, הקדוש ברוך הוא, למקבל, העולם המתעורר; תכליתו גילוי בעולם; ובנפש, התחברות
       השכל והמידות לגילוי.
     said:
-      - quote: 'זיווגם הוא הייחוד האלוקי, ותכליתו גילוי בעולם'
-        where: discourses/004-levushei-haneshama/sessions/004/section.teaching.md
-        at: הַנֹּסַח וְהַבֵּיאוּר
+      - quote: 'והזיווג של הזכר והנקבה בעולם הזה זה הייחוד האלוקי'
+        where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+        at: 'הערה 3 — עץ חיים, שער ל"ט, דרוש א'''
     related: [mayin-nukvin, mayin-duchrin, nukva]
   - slug: olam-adam-gadol
     term: העולם אדם גדול (התודעה הקולקטיבית)
@@ -423,9 +436,9 @@ terms:
     soul: >-
       העולם הוא אדם גדול והאדם עולם קטן; לבושי העולם הם התודעה הקולקטיבית של האנושות, וכל אדם משפיע עליה.
     said:
-      - quote: 'גם לעולם יש לבושים, ואני ממשיל אותם לתודעה הקולקטיבית'
-        where: discourses/004-levushei-haneshama/sessions/002/refined.md
-        at: הערה 1 — עץ חיים, שער מ"ט, פרק ה'
+      - quote: 'אז גם בעולם כולו יש את הלבושים, שאני ממשיל את זה לתודעה הקולקטיבית'
+        where: discourses/004-levushei-haneshama/sessions/002/commentary.md
+        at: 'הערה 1 — עץ חיים, שער מ"ט, פרק ה'''
     related: [birur]
   - slug: malachim
     term: מלאכים
@@ -433,9 +446,9 @@ terms:
     soul: >-
       הכוחות שמהם באות מחשבות האדם: מחשבות האדם הן דיבור המלאכים, ומדרגה אחר מדרגה עד עולם המחשבה של האדם.
     said:
-      - quote: 'האדם פונה אל העולם הגשמי, אבל מחשבותיו באות מדיבור המלאכים'
-        where: discourses/004-levushei-haneshama/sessions/003/refined.md
-        at: הערה 2 — עץ חיים, שער כ"ו, פרק א'
+      - quote: 'המחשבות עצמו באות מהדיבור של המלאכים'
+        where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+        at: 'הערה 2 — עץ חיים, שער כ"ו, פרק א'''
     related: [tzelem]
   - slug: geula
     term: גאולה
@@ -444,9 +457,9 @@ terms:
       כשמתבררים כל הניצוצות, והאנושות מגיעה לשיא שנועדה לו, השכינה מתגלה; ובאדם, כשמגיע למידות הטובות, הנשמה
       מתגלה בלבושים.
     said:
-      - quote: 'וכשיתבררו כל הניצוצות, זו הגאולה האמיתית והשלמה'
-        where: discourses/004-levushei-haneshama/sessions/003/refined.md
-        at: הערה 2 — עץ חיים, שער כ"ו, פרק א'
+      - quote: 'וכשכל הניצוצות האלה יתבררו, זו הגאולה האמיתית והשלמה'
+        where: discourses/004-levushei-haneshama/sessions/003/commentary.md
+        at: 'הערה 2 — עץ חיים, שער כ"ו, פרק א'''
     related: [birur, galut-hashechina]
   - slug: tefila
     term: תפילה
@@ -454,12 +467,12 @@ terms:
     soul: >-
       בתפילה הנשמה עצמה עולה מן הקליפות, וההשפעה שנסתרת בגלות נראית; והיסוד שלה הוא הכוונה, ההתבוננות.
     said:
-      - quote: 'בגלות ההשפעה הזאת נסתרת, ובתפילה היא נראית'
-        where: discourses/004-levushei-haneshama/sessions/004/section.teaching.md
-        at: הַנֹּסַח וְהַבֵּיאוּר
-      - quote: 'והיסוד של כל החיים היהודים — שהיא עבודת התפילה — שפה העיקר הוא הכוונה'
-        where: discourses/002-shaar-hayichud/introduction.md
-        at: מהות הקונטרס — שער היחוד
+      - quote: 'למרות שבזמן הגלות לא רואים את זה, כי זה מבטל את הבחירה החופשית, אבל בתפילה דווקא כן רואים את זה'
+        where: discourses/004-levushei-haneshama/sessions/004/commentary.md
+        at: 'הערה 3 — עץ חיים, שער ל"ט, דרוש א'''
+      - quote: 'והיסוד של כל החיים היהודיים, שהיא עבודת התפילה, שפה העיקר הוא הכוונה'
+        where: discourses/002-shaar-hayichud/sessions/000/transcript.md
+        at: פתיחה
     related: [naran, iyun]
 
 # Claude's applications of the frame to terms not yet defined in the shiurim (to confirm or correct).
@@ -503,13 +516,6 @@ applied_terms:
       אחור באחור: השכל והמידות, או המידות והביטוי, פועלים כל אחד לעצמו; פנים בפנים: מכוונים זה אל זה והביטוי
       מקבל מן הפנימיות; הנסירה היא ההפרדה שמאפשרת פנים בפנים.
     related: [zivug, zeir-anpin, nukva]
-  - slug: rachel
-    term: רחל
-    forms: [רחל, נקודת המלכות]
-    applied: >-
-      אם לאה היא אותיות המחשבה, רחל היא הגילוי למטה, הדיבור והמעשה; "עולימתא שפירתא דלית לה עיינין": הביטוי
-      שאין בו עדיין ראייה מן הפנימיות.
-    related: [leah, nukva]
   - slug: kaddish
     term: קדיש, עמוד שבין העולמות
     forms: [קדיש]

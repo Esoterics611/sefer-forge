@@ -7,8 +7,8 @@ forms:
 - אהבה מוסתרת
 category: הנשמה ולבושיה
 senses:
-- meaning: אהבה רבה שבכל נפש מישראל, ששרשה גבוה מן האהבה הנולדת מהתבוננות; היא מבחינת יוסף, ונמצאת בהעלם, "סוד", עד שיוצאת
-    לגלוי.
+- meaning: אהבה רבה שבכל נפש מישראל, ששרשה גבוה מן האהבה הנולדת מהתבוננות; היא מבחינת יוסף, ונמצאת בהעלם, "סוד",
+    עד שיוצאת לגלוי.
   rests_on:
   - work: torah-or
     ref: Vayigash.2.4
@@ -24,3 +24,8 @@ related:
 status: draft
 learned_from:
 - discourses/010-vayigash
+teacher:
+- explained: כשמתבוננים בפרטי הפרטים מעוררים את האהבה המסותרת, "שהיא יסוד כל ספר התניא".
+  where:
+  - discourses/002-shaar-hayichud/sessions/000/transcript.md
+  from: knowledge/teacher/lexicon.yaml

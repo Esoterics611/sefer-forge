@@ -27,9 +27,15 @@ status: draft
 learned_from:
 - discourses/004-levushei-haneshama
 teacher:
-- said: בירור הניצוצות הוא בירורה של האנושות כולה
-  where: discourses/004-levushei-haneshama/sessions/003/refined.md
+- explained: 'בירור הניצוצות הוא "הבירור של כל האנושות", המדעי, החברתי, הרוחני והמוסרי, דרך כל העליות והירידות.
+    "וכשכל הניצוצות האלה יתבררו, זו הגאולה האמיתית והשלמה": השכינה תתגלה; וכך באדם, כשהוא מגיע למידות הטובות, הנשמה
+    מתגלה בלבושים.'
+  where:
+  - discourses/004-levushei-haneshama/sessions/003/commentary.md
+  from: knowledge/teacher/lexicon.yaml
+- said: זה הבירור של כל האנושות
+  where: discourses/004-levushei-haneshama/sessions/003/commentary.md
   from: knowledge/teacher/terms.yaml
-- said: כל מעשה שלנו בעולם הזה משאיר רושם בשני הצלמים
-  where: discourses/004-levushei-haneshama/sessions/002/refined.md
+- said: כל המעשים שלנו בעולם הזה משאירים רושם על ידי שני הצלמים האלה
+  where: discourses/004-levushei-haneshama/sessions/002/commentary.md
   from: knowledge/teacher/terms.yaml

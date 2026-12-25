@@ -3,11 +3,13 @@
 
     python scripts/teacher-terms.py --check     # every `said:` quote found in its file (letters only); slugs resolve
     python scripts/teacher-terms.py             # --check, then write knowledge/teacher/TERMS.md and sync the
-                                                # lexicon entries' `teacher:` from it
+                                                # lexicon entries' `teacher:` from it and from lexicon.yaml
     python scripts/teacher-terms.py --in <file> # which terms a text uses (by their forms)
 
 terms.yaml keeps apart what Ronnie said (`said:`, his words, checked) and Claude's application of his frame to a
-term he has not defined (`applied:`, to confirm or correct). The meaning layer of an explanation (build-biur,
+term he has not defined (`applied:`, to confirm or correct). knowledge/teacher/lexicon.yaml holds his explanation of each term the
+lexicon has, written from the shiurim (`text:`), with his words it stands on (`rests_on:`): both checked here, the words the text
+puts in quotation marks too. The meaning layer of an explanation (build-biur,
 `::: {.meaning}`) draws on it, and prints the terms it uses with this list.
 """
 from __future__ import annotations
@@ -20,6 +22,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 TERMS = ROOT / "knowledge" / "teacher" / "terms.yaml"
+EXPLAINED = ROOT / "knowledge" / "teacher" / "lexicon.yaml"     # his explanation of each lexicon term, as the printed lexicon sets it
 OUT = ROOT / "knowledge" / "teacher" / "TERMS.md"
 LEX = ROOT / "knowledge" / "lexicon"
 
@@ -34,6 +37,38 @@ def load() -> dict:
     return yaml.safe_load(TERMS.read_text(encoding="utf-8"))
 
 
+def explained() -> dict:
+    return yaml.safe_load(EXPLAINED.read_text(encoding="utf-8"))
+
+
+QUOTED = re.compile(r'(?<![א-ת])"([^"]*(?:[א-ת]"[א-ת][^"]*)*)"(?![א-ת])')
+
+
+def spoken(where: str) -> str:
+    """The letters of a session's transcript as he spoke it; an edited text (introduction, refined, teaching) proves nothing he said."""
+    f = ROOT / where
+    if f.name not in ("transcript.md", "commentary.md") or not f.exists():
+        return ""
+    t = f.read_text(encoding="utf-8")
+    return letters(re.sub(r"<!--.*?-->", "", t.split("---", 2)[2] if t.startswith("---") else t, flags=re.S))
+
+
+def check_explained(x: dict) -> list[str]:
+    errs, cache = [], {}
+    for slug, e in x.items():
+        if not (LEX / f"{slug}.yaml").exists():
+            errs.append(f"lexicon.yaml: {slug}: no such entry")
+        for r in e["rests_on"]:
+            if r["where"] not in cache:
+                cache[r["where"]] = spoken(r["where"])
+            if letters(r["quote"]) not in cache[r["where"]]:
+                errs.append(f"lexicon.yaml: {slug}: not in the transcript {r['where']}: {r['quote'][:60]!r}")
+        for q in QUOTED.findall(e["text"]):
+            if not any(letters(q) in cache.get(r["where"], "") for r in e["rests_on"]):
+                errs.append(f"lexicon.yaml: {slug}: in quotation marks, and not his words: {q!r}")
+    return errs
+
+
 def all_terms(d: dict) -> list[dict]:
     return (d.get("terms") or []) + (d.get("applied_terms") or [])
 
@@ -46,14 +81,10 @@ def check(d: dict) -> list[str]:
 
     def said_ok(items, owner):
         for s in items or []:
-            f = ROOT / s["where"]
-            if not f.exists():
-                errs.append(f"{owner}: file not found: {s['where']}")
-                continue
             if s["where"] not in cache:
-                cache[s["where"]] = letters(f.read_text(encoding="utf-8"))
+                cache[s["where"]] = spoken(s["where"])
             if letters(s["quote"]) not in cache[s["where"]]:
-                errs.append(f"{owner}: quote not found in {s['where']}: {s['quote'][:60]!r}")
+                errs.append(f"{owner}: not in the transcript {s['where']}: {s['quote'][:60]!r}")
 
     p = d.get("principle") or {}
     said_ok(p.get("said"), "principle")
@@ -74,16 +105,16 @@ def check(d: dict) -> list[str]:
 
 def label(where: str) -> str:
     """A reader's label for a file: the shiur it is."""
+    if "002-shaar-hayichud/introduction" in where or "002-shaar-hayichud/sessions/000" in where:
+        return "שער היחוד, הקדמה"
+    if "004-levushei-haneshama/introduction" in where or "004-levushei-haneshama/sessions/001" in where:
+        return "לבושי הנשמה, הקדמה"
     m = re.search(r"002-shaar-hayichud/sessions/(\d+)", where)
     if m:
         return f"שער היחוד, שיעור {int(m.group(1))}"
-    if "002-shaar-hayichud/introduction" in where:
-        return "שער היחוד, הקדמה"
     m = re.search(r"004-levushei-haneshama/sessions/(\d+)", where)
     if m:
         return f"לבושי הנשמה, שיעור {int(m.group(1))}"
-    if "004-levushei-haneshama/introduction" in where:
-        return "לבושי הנשמה, הקדמה"
     return where
 
 
@@ -135,20 +166,25 @@ def render(d: dict) -> str:
 
 
 def sync_lexicon(d: dict) -> int:
-    """Write each term's `said:` into its lexicon entry's `teacher:` (replacing what came from here)."""
+    """Write his explanation of each entry, and each term's `said:`, into the entry's `teacher:` (replacing what came from here)."""
+    said: dict[str, list] = {}
+    for t in d.get("terms") or []:                      # two of his terms can belong to one entry
+        if t.get("lexicon") and t.get("said"):
+            said.setdefault(t["lexicon"], []).extend(
+                {"said": s["quote"], "where": s["where"], "from": "knowledge/teacher/terms.yaml"} for s in t["said"])
+    ex = explained()
     n = 0
-    for t in d.get("terms") or []:
-        if not t.get("lexicon") or not t.get("said"):
-            continue
-        p = LEX / f"{t['lexicon']}.yaml"
+    for slug in dict.fromkeys([*said, *ex]):
+        p = LEX / f"{slug}.yaml"
         text = p.read_text(encoding="utf-8")
         head = text.split("\n", 1)[0] + "\n" if text.startswith("#") else ""
         e = yaml.safe_load(text)
         keep = [x for x in e.get("teacher") or [] if not str(x.get("from", "")).startswith("knowledge/teacher")]
-        new = [{"said": s["quote"], "where": s["where"], "from": "knowledge/teacher/terms.yaml"} for s in t["said"]]
-        if keep + new != (e.get("teacher") or []):
-            e["teacher"] = keep + new
-            p.write_text(head + yaml.safe_dump(e, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
+        new = [{"explained": ex[slug]["text"], "where": list(dict.fromkeys(r["where"] for r in ex[slug]["rests_on"])),
+                "from": "knowledge/teacher/lexicon.yaml"}] if slug in ex else []
+        if keep + new + said.get(slug, []) != (e.get("teacher") or []):
+            e["teacher"] = keep + new + said.get(slug, [])
+            p.write_text(head + yaml.safe_dump(e, allow_unicode=True, sort_keys=False, width=110), encoding="utf-8")
             n += 1
     return n
 
@@ -170,12 +206,13 @@ def main(argv: list[str]) -> int:
         for t in uses(d, Path(argv[1]).read_text(encoding="utf-8")):
             print(f"{t['slug']}: {t['term']}")
         return 0
-    errs = check(d)
+    x = explained()
+    errs = check(d) + check_explained(x)
     for e in errs:
         print("ERROR:", e)
     n = len(all_terms(d))
     print(f"{n} terms ({len(d.get('terms') or [])} in his words, {len(d.get('applied_terms') or [])} applied): "
-          f"{len(errs)} error(s)")
+          f"{len(x)} lexicon entries explained, {len(errs)} error(s)")
     if errs or (argv and argv[0] == "--check"):
         return 1 if errs else 0
     OUT.write_text(render(d), encoding="utf-8")

@@ -14,7 +14,7 @@ folder is the understanding built on it.
 | **Lexicon** | `lexicon/<slug>.yaml`, index `lexicon/INDEX.md` | one entry per term: its meanings in these texts, each resting on exact words at an address in `sources/` | **started** (2026-11-12, from discourse 004; 100 terms on 2026-11-24, with 006 פדה בשלום and 007 שער היחוד) |
 | Concepts | `concepts/<slug>.md` | a page or two per recurring teaching (מ"ן ומ"ד, בירור הלבושים, פנימיות וחיצוניות…): the argument, its key passages by address, the lexicon terms it uses | planned |
 | Citations | `citations.yaml` | every citation met in any text → the address it resolves to, how sure, and the edition's numbering where it differs | planned (today: `sources/sources.yaml` `numbering:` and each discourse's `biur/notes/citations.md`) |
-| The teacher | `teacher/terms.yaml`, generated `teacher/TERMS.md` | Ronnie's meaning of each term in the soul and in service (the second dimension of every term, 002 introduction): `said:` his words, quoted from the shiur and checked; `applied:` Claude's application of his frame, to confirm. Read by `scripts/teacher-terms.py` (`--check`, `--in <file>`; a plain run writes TERMS.md and syncs each lexicon entry's `teacher:`); printed as the "בנפש האדם" layer of an explanation (`prompts/biur-rules.md`) | **started** (2026-11-16, from 002 and 004) |
+| The teacher | `teacher/terms.yaml`, generated `teacher/TERMS.md` | Ronnie's meaning of each term in the soul and in service (the second dimension of every term, 002 introduction): `said:` his words, quoted from the shiur and checked; `applied:` Claude's application of his frame, to confirm. Read by `scripts/teacher-terms.py` (`--check`, `--in <file>`; a plain run writes TERMS.md and syncs each lexicon entry's `teacher:`); printed as the "בנפש האדם" layer of an explanation (`prompts/biur-rules.md`). `teacher/lexicon.yaml`: his explanation of each term the lexicon has (47), written from the shiurim, with the words of the transcript it rests on; it prints in the lexicon under the sources, as מן השיעורים | **started** (2026-11-16, from 002 and 004) |
 
 Three rules hold across all four:
 
@@ -81,7 +81,9 @@ learned_from: [discourses/004-levushei-haneshama]
 אבולעפיה ומורה הנבוכים), their subjects, and each subject's terms from the root down. A new entry gets its place there and takes the
 subject's name as its `category:`; the check refuses one without a place. The same file opens the abbreviations and names the index entries
 of the print. An entry is written to be read in print: the meaning alone, no note on where it was learned or on one text's gloss, and each
-quotation whole words of the author, not cut in the middle of a phrase. `caution:`, `open:` and `teacher:` do not print.
+quotation whole words of the author, not cut in the middle of a phrase. `caution:` and `open:` do not print; of `teacher:`,
+the explanation from `teacher/lexicon.yaml` prints, apart from the sources (Ronnie, 2026-12-25: "add my explanations from the shiurim to the
+lexicon"), and his bare quotations do not.
 
 Skill `chassidus-context` says when: before explaining a text, planning a
 teaching pass, drafting with the teacher, or checking what he recorded, read the
@@ -102,7 +104,8 @@ What a discourse learns is carried to the next in four steps, at the close of th
    check holds them: what פדה בשלום says of היחידה is `padah-beshalom 52a.1`, not a paraphrase.
 3. **The teacher's meaning joins the entry.** A term Ronnie defined in a shiur (`teacher/terms.yaml`,
    `lexicon:` naming the entry) is copied into the entry's `teacher:` by `teacher-terms.py`: both dimensions,
-   the sources and the soul, in one place.
+   the sources and the soul, in one place. **His words are quoted from a session's transcript** (`transcript.md`,
+   `commentary.md`), never from a text edited after it (introduction, refined, teaching): the check refuses those.
 4. **The next discourse starts from it.** `lexicon.py --in <its text>` and `teacher-terms.py --in` list the
    terms it shares with everything before it; a gloss, a footnote or a glossary entry starts from the entry
    (a booklet's מילון המונחים, skill `biur-booklet`), and a sense the new text adds is a new sense with its

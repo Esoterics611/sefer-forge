@@ -35,6 +35,12 @@ status: draft
 learned_from:
 - discourses/004-levushei-haneshama
 teacher:
-- said: הקליפה מסתירה את הפרי עד שהוא מוכן
-  where: discourses/004-levushei-haneshama/sessions/003/refined.md
+- explained: 'היא הממוצעת: כלולה מטוב ורע, ומתחברת גם לצד הקדושה, שכולו טוב, וגם לצד הטומאה, שכולו רע. ממנה הנפש
+    הפסיכולוגית, הלבוש שבו מתלבשים הנפש, הרוח והנשמה.'
+  where:
+  - discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - discourses/004-levushei-haneshama/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml
+- said: הקליפה מסתירה את הפרי עד שהפרי מוכן, ואז מסירים את הקליפה
+  where: discourses/004-levushei-haneshama/sessions/003/commentary.md
   from: knowledge/teacher/terms.yaml

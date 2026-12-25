@@ -50,9 +50,16 @@ learned_from:
 - discourses/004-levushei-haneshama
 - discourses/006-padah-beshalom
 teacher:
-- said: ואני מציע שהאוויר הזה הוא שנקרא צלם
-  where: discourses/004-levushei-haneshama/introduction.md
+- explained: 'הממוצע המחבר את הנשמה עם הגוף, כל המדרגות "מהגוף ועד הנפש": האישיות והתודעה, וה"אוויר" שבו נכתב כל
+    מה שהאדם שומע וחושב. שניים הם, יצר טוב ויצר רע. ואין הצלם האדם עצמו: מחשבותיו באות לו מדיבור המלאכים, מדרגה
+    אחר מדרגה.'
+  where:
+  - discourses/004-levushei-haneshama/sessions/001/commentary.md
+  - discourses/004-levushei-haneshama/sessions/003/commentary.md
+  from: knowledge/teacher/lexicon.yaml
+- said: אני מציע שהאוויר הזה זה מה שנקרא הצלם
+  where: discourses/004-levushei-haneshama/sessions/001/commentary.md
   from: knowledge/teacher/terms.yaml
-- said: ושני צלמים הם, הנקראים יצר טוב ויצר רע
-  where: discourses/004-levushei-haneshama/introduction.md
+- said: שיש שני צלמים, שנקרא יצר טוב ויצר רע
+  where: discourses/004-levushei-haneshama/sessions/001/commentary.md
   from: knowledge/teacher/terms.yaml

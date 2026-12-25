@@ -33,3 +33,8 @@ status: draft
 learned_from:
 - discourses/005-kavanot-shacharit/biur-arizal
 - discourses/007-shaar-hayichud-perushim/biur-perek-02
+teacher:
+- explained: בהתבוננות שבקריאת שמע ד' רבתי של "אחד" רומזת למלכות דתבונה, אותיות המחשבה.
+  where:
+  - discourses/002-shaar-hayichud/sessions/011/transcript.md
+  from: knowledge/teacher/lexicon.yaml

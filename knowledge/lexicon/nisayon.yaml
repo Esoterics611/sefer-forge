@@ -31,3 +31,8 @@ status: draft
 learned_from:
 - discourses/006-padah-beshalom
 - discourses/009-chochmat-hatzeruf
+teacher:
+- explained: רק בניסיונות, בהעלם ובהסתר שבעולם, יש בחירה; ובכל בחירה בטוב נשאר רושם בצלם.
+  where:
+  - discourses/004-levushei-haneshama/sessions/004/commentary.md
+  from: knowledge/teacher/lexicon.yaml

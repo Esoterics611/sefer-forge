@@ -40,9 +40,17 @@ learned_from:
 - discourses/004-levushei-haneshama
 - discourses/010-vayigash
 teacher:
+- explained: 'המלכות היא איך שהאדם מגלה את עצמו לזולת, הפתח שממנו מתגלות המידות. והדיבור בורא: "דיבור של האדם בורא
+    את המציאות שלו", כמו שבעשרה מאמרות נברא העולם. ובזיווג, הנקבה היא העולם הזה המתעורר ומקבל, והמשפיע הוא הקדוש
+    ברוך הוא.'
+  where:
+  - discourses/002-shaar-hayichud/sessions/011/transcript.md
+  - discourses/002-shaar-hayichud/sessions/001/transcript.md
+  - discourses/004-levushei-haneshama/sessions/004/commentary.md
+  from: knowledge/teacher/lexicon.yaml
 - said: והמלכות זה איך שהוא מגלה את עצמו לזולת
   where: discourses/002-shaar-hayichud/sessions/011/transcript.md
   from: knowledge/teacher/terms.yaml
-- said: כאן הנקבה היא העולם הזה המתעורר ומקבל, והזכר, המשפיע, הוא הקדוש ברוך הוא
-  where: discourses/004-levushei-haneshama/sessions/004/section.teaching.md
+- said: פה הנקבה זה ההתעוררות של העולם הזה
+  where: discourses/004-levushei-haneshama/sessions/004/commentary.md
   from: knowledge/teacher/terms.yaml

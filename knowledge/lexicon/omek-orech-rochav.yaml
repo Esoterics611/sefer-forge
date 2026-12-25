@@ -30,6 +30,12 @@ learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
 teacher:
+- explained: '"עומק השכל זה עצם הנקודה של השכל": מי שקלט אותה יכול להלביש אותה במילים שונות, לאנשים שונים, ותמיד
+    יהיה נכון לאמת. ואין מגיעים אל העומק עד שמבינים את המושג לאורכו, במשלים, ולרוחבו, בכל פרטיו.'
+  where:
+  - discourses/002-shaar-hayichud/sessions/010/transcript.md
+  - discourses/002-shaar-hayichud/sessions/012/transcript.md
+  from: knowledge/teacher/lexicon.yaml
 - said: עומק השכל זה עצם הנקודה של השכל
   where: discourses/002-shaar-hayichud/sessions/010/transcript.md
   from: knowledge/teacher/terms.yaml

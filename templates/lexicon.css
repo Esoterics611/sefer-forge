@@ -23,7 +23,7 @@ h1, h2, h3 { font-family: "Frank Ruhl Libre", serif; text-align: start; }
 .lpart li { font-family: "Frank Ruhl Libre", serif; font-size: 13pt; line-height: 1.4; margin: 0 0 1.6mm; }
 
 /* a term */
-article { margin: 0 0 5mm; }
+article { margin: 0 0 4.6mm; }
 h3 { font-size: 16pt; line-height: 1.25; margin: 0 0 1.2mm; break-after: avoid; }
 .sense { margin: 0 0 2mm; }
 .m { margin: 0 0 1.4mm; orphans: 3; widows: 2; break-after: avoid; }
@@ -33,6 +33,11 @@ h3 { font-size: 16pt; line-height: 1.25; margin: 0 0 1.2mm; break-after: avoid; 
 .w { text-align: start; font-family: "Frank Ruhl Libre", serif; font-size: 10.3pt; line-height: 1.42; margin: 0 1mm 0 0; padding: 0 3mm 0.9mm 0;
            border-right: 1.3pt solid var(--rule); break-inside: avoid; }
 .w .c { font-family: "David Libre", serif; font-size: 9pt; color: var(--soft); white-space: nowrap; }
+/* what is taught of the term in the shiurim: apart from the sources, on a pale ground */
+.shiur { background: var(--pale); padding: 1.3mm 3mm 1.3mm; margin: 1.2mm 0 1.2mm; break-inside: avoid; }
+.shiur p { margin: 0; text-align: start; font-size: 11pt; line-height: 1.42; }
+.shiur b { font-family: "Frank Ruhl Libre", serif; margin-inline-end: 1.2mm; }
+.shiur .c { font-size: 9pt; color: var(--soft); white-space: nowrap; }
 .see { font-size: 9.8pt; line-height: 1.4; color: var(--soft); margin: 1mm 0 0; text-align: start; break-before: avoid; }
 .see a { color: inherit; text-decoration: none; }
 

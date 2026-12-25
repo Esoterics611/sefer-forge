@@ -24,6 +24,18 @@ learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
 teacher:
-- said: גם באדם יש את הבחינה של עלמין דאתגליין — זה כבר הבחינה של מחשבה, דיבור ומעשה
-  where: discourses/002-shaar-hayichud/introduction.md
+- explained: באדם, שלושת העולמות בריאה, יצירה ועשייה הם המחשבה, הדיבור והמעשה, ועולם האצילות הוא כביכול הנפש עצמה.
+    המחשבה שבאותיות, הדיבור והמעשה כבר בגילוי, עלמין דאתגליין; והרבדים העמוקים שבנפש הם עלמין סתימין, מעיינות פנימיים
+    שמתגלים רק כשמעוררים אותם בהתבוננות בעומק.
+  where:
+  - discourses/002-shaar-hayichud/sessions/002/transcript.md
+  from: knowledge/teacher/lexicon.yaml
+- said: וכל הרבדים התת־נפשיים, שהם בעלמין סתימין
+  where: discourses/002-shaar-hayichud/sessions/002/transcript.md
+  from: knowledge/teacher/terms.yaml
+- said: שהמחשבה, שהיא הבחינה של המחשבה באותיות, זה כבר עניין עלמין דאתגליין, זה כבר גלוי
+  where: discourses/002-shaar-hayichud/sessions/002/transcript.md
+  from: knowledge/teacher/terms.yaml
+- said: ששלושת העולמות, בריאה, יצירה ועשייה, בהקבלה שלנו, זה שלוש העולמות של מחשבה, דיבור ומעשה
+  where: discourses/002-shaar-hayichud/sessions/002/transcript.md
   from: knowledge/teacher/terms.yaml

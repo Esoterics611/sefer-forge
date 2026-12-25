@@ -25,6 +25,12 @@ learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
 teacher:
+- explained: 'התובנה, מה שיוצא מן ההבנה: הכוח לדלות מעומק המושג, להביא אותו לגילוי ולהוציא ממנו מסקנה, פסק דין,
+    או התפעלות בלב. בלעדיה ההבנה נשארת בכוח ואינה באה לפועל. ממנה נולדות המידות, אהבה ויראה; ומלכות דתבונה היא אותיות
+    המחשבה.'
+  where:
+  - discourses/002-shaar-hayichud/sessions/011/transcript.md
+  from: knowledge/teacher/lexicon.yaml
 - said: כוח התבונה, שהוא נותן את הכוח לדלות מעומק המושג לשטח
   where: discourses/002-shaar-hayichud/sessions/011/transcript.md
   from: knowledge/teacher/terms.yaml

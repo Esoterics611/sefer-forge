@@ -45,6 +45,12 @@ learned_from:
 - discourses/004-levushei-haneshama/biur
 - discourses/010-vayigash
 teacher:
-- said: העלאת מ"ן, המים נוקבים, היא ההתעוררות מלמטה, בתפילה כבמצוות, ביחיד ובעולם כולו
-  where: discourses/004-levushei-haneshama/sessions/004/section.teaching.md
+- explained: ההתעוררות מלמטה, בתפילה כבמצוות, ביחיד ובעולם כולו. כמו האד העולה מן הארץ, ואחר כך יורד גשם; וכמו מי
+    שאינו רוצה לתת צדקה, ונותן, כי התורה מחייבת.
+  where:
+  - discourses/004-levushei-haneshama/sessions/004/commentary.md
+  - discourses/003-breishis/sessions/001/commentary.md
+  from: knowledge/teacher/lexicon.yaml
+- said: שזה ההתעוררות מלמטה, או על ידי התפילה או על ידי מעשי המצוות, הן באדם הפרטי ובין בעולם הכללי
+  where: discourses/004-levushei-haneshama/sessions/004/commentary.md
   from: knowledge/teacher/terms.yaml

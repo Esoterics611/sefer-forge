@@ -19,3 +19,9 @@ related:
 status: draft
 learned_from:
 - discourses/004-levushei-haneshama/biur
+teacher:
+- explained: '"העולם הוא אדם גדול, והאדם הוא עולם קטן". גם לעולם יש לבושים, כמו תודעה קולקטיבית, האנושות כולה כגוף
+    אחד: בירור העולם משפיע על כל אדם, ובירורו של כל אדם משפיע על העולם.'
+  where:
+  - discourses/004-levushei-haneshama/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml

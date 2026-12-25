@@ -27,6 +27,11 @@ learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
 teacher:
+- explained: כשמדברים על הנקודה עצמה אומרים חכמה; כשמדברים על המבנה שבתוכה, על הפרטים שבה, אומרים פרצוף אבא. פרצוף
+    הוא "מבנה שלם", ולכן יש בו פנימיות, המוחין, ויש בו מידות ומלכות.
+  where:
+  - discourses/002-shaar-hayichud/sessions/011/transcript.md
+  from: knowledge/teacher/lexicon.yaml
 - said: וכל פרצוף הוא מבנה שלם, כדי שנוכל לדבר בפרטים של אותו פרצוף
   where: discourses/002-shaar-hayichud/sessions/011/transcript.md
   from: knowledge/teacher/terms.yaml
