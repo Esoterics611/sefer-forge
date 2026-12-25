@@ -330,3 +330,26 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - s 21.4-21.6: four possibilities, for the world, for the Torah, for the seen and the hidden. Time is the number of motions; "now" has no motion and is no time.
 - s 21.7: the sphere, גימל למד גימל למד = אני נברא = 314. זמן = אמון (97); זמן in full = נברא = החמר (253). The molad (1 day 12 h 793) and the cycle (2 days 16 h 595) computed: they agree.
 - s 21.9-21.11: new only, or old in one way and new in another: no need to decide; the side of newness is enough for the Torah, and the prophet alone knows. "בשנת השמיטה ... מת השטן" (n 21.2): the reckoning not found, nothing printed on it.
+
+## ב, סוד ה: מעשה בראשית (cn 22, st 22)
+- n 22.2: both are called "works", for both are of bodies; angels are "made" only as all is from the overflow. The creatures stand below ערבות, and are of the Chariot for the sake of their beginnings (face = cause of being, wings = cause of motion).
+- s 22.3: on "time before the world" the Rambam wrote "this is unseemly" twice and never "this is false" (m 2.30.3): Abulafia bids him note it.
+- s 22.4: מעשה בראשית = בעשרה השמות (1328), מעשה מרכבה = בעשרה הימים (682). שם + ים = שמים. פרי מאדים = הרקיע (385). כתובת קעקע and the two "ענן מפה": the reckoning not found, nothing printed on it.
+- s 22.5: to split the sea by the Name one looks this way and that, strikes the Egyptian and hides him in the sand. The verse is not only a parable: seen and hidden both true, as body and soul are together.
+
+## ב, סוד ו: שמים וארץ (cn 23, st 23)
+- n 23.2: "heaven" of all that is high, "earth" of all that is low (m 2.30.5, 2.30.11). The upper live and the lower are dead (m 2.5.2).
+- s 23.4: שמים = משמי (390), ארץ = מיד זכרי (291), וארץ = ממאורי (297); "שמים משכלי" comes to 400, only משכל to 390: not in the box. ארץ from running and from will. The sphere moves all; its point, the earth, rests.
+
+## ב, סוד ז: קריאת שם (cn 24, st 24)
+- "ויקרא" divides one thing from another of the same name (m 2.30.6); the name tells the thing's being. The first light is wisdom, Torah, the soul; what is dark at first thought, once grasped, is day.
+
+## ב, סוד ח: אבני שיש טהור (cn 25, st 25)
+- Letters are stones (ספר יצירה). 893: שני ראשי טובה, יצר טוב ויצר רע, סמאל וכת שלו, ארבע רוחות, תכלית היד די, and in cn 26 יש אבן ויש רוח. את = פנים ואחור (401); השמים והארץ = ארבע חיות = רוח שבאפנים (697); תחת = את ואת (808); 365 = אחור וקדם = חוקר אומד.
+- Two stones: אבן השתייה and אבן הספיר (m 2.26.6, two matters). שלג = החשך = כלל החמר (333); האור = דבור (212); אור לבושו = האור והחשך (551); מאור לבושו = מעולם השכלים (591). Babel's builders took the brick for the stone.
+
+## ב, סוד ט: מים העליונים (cn 26, st 26)
+- Water is wisdom (m 1.30.4). מים העליונים = פי הגבורה (311). מים spelled out is twice מים (180): so "do not say water, water", as one does not say two powers. מה אם = אלהים (86): first whether it is, then what it is. חדשה = יצר טוב (317), האבן = החמה (58).
+
+## ב, סוד י: גן עדן ועציו (cn 27, st 27)
+- גן נעול = לב גן עדן (209); אחתי כלה = כח אלהית (474). שני עצים = תפלין and six more (570). ג"ן = גוף נפש = חכמה אלהית (519). ועץ החיים = יוסיף חכמה = גורל = יוסיף גלם (239); ועץ הדעת = יוסיף החכמות = גורלות (645).

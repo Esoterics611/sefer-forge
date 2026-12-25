@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: גן עדן ושני העצים (אבולעפיה)
+forms:
+- גן עדן ועציו
+- גן נעול
+- עץ החיים ועץ הדעת
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'הגן הוא הפרדס שבעלי השכל מטיילים בו, מקום נעול שאינו פתוח לכל אדם. ג"ן הוא גוף ונפש, והמוח הוא המקום המקבל כל מיני ציור.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '27.2'
+    quote: והיא פרדס שבתוכו מטיילין ומתעדנין בעלי השכל
+  - work: sitrei-torah-pdf
+    ref: '27.4'
+    quote: וסוד ג"ן, ג'וף נ'פש
+- meaning: 'שני העצים הם תפילין במניין (570). האחד מוסיף חכמה והאחד תאווה.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '27.4'
+    quote: ואמנם העץ האחד מוסיף חכמה והאחד מוסיף תאוה
+related:
+- avnei-shayish-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

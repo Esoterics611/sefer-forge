@@ -31,3 +31,21 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 4.2 | m 2.13; s 21.4-21.6 | Four possibilities for the world, the Torah, the hidden and the seen; what time is; "now" is not time | the molad computed | ☑ |
 | 4.3 | m 2.28, 1.73; s 21.7-21.8 | The sphere says "I am created"; motion is new every day | boxes 676, 97, 253, 42, 314 | ☑ |
 | 4.4 | m 2.25, 2.29, 0.21; s 21.9-21.11 | New, or old in one way and new in another; the prophet's word is enough; the Torah before the world; its seen and its hidden both true | boxes 911, 522, 520, 796, 112 | ☑ |
+## 5. מעשה בראשית
+| 5.1 | m 0.8, 1.49, 2.30; n 22.2 | Two "works", nature and the divine; the beginning, and why the living creatures stand below it | | ☑ |
+| 5.2 | m 2.30, 2.29, 2.43; s 22.3 | The Rambam said "unseemly" and not "false"; revealing in order to hide; names of two meanings | the Rambam's words in place of the repeated quotation | ☑ |
+| 5.3 | m 2.30, 2.29; s 22.4-22.5 | שם and ים make שמים; the splitting; the firmament; the Egyptian in the sand; seen and hidden both true | boxes 1328, 682, 50, 385 | ☑ |
+## 6. שמים וארץ
+| 6.1 | m 2.30, 2.5; n 23.2 | "Heaven" is all that is high, "earth" all that is low; the living and the dead | | ☑ |
+| 6.2 | m 2.26, 1.72; s 23.4-23.5 | From where were they made: שמים משמי, ארץ מיד זכרי; earth from running and from will; the first mover and the resting centre | boxes 390, 291, 297 | ☑ |
+## 7. קריאת שם
+| 7.1 | m 2.30, 2.12, 1.2; n 24.2, s 24.4 | A calling divides one creature from another and tells what it is; the hidden light; day and night in the Torah | | ☑ |
+## 8. אבני שיש טהור
+| 8.1 | m 2.30; n 25.2 | Letters are stones, words are houses; את from first to last, face and back; every element in every other | boxes 893, 22, 11, 401, 808, 697, 365, 703 | ☑ |
+| 8.2 | m 2.26, 2.30; n 25.3-25.4 | The foundation stone and the sapphire; light and snow; water in potential and in act | boxes 333, 212, 551, 591 | ☑ |
+| 8.3 | s 25.4 | Two existences and four; the stone and the brick, the sun and the moon | boxes 893, 58 | ☑ |
+## 9. מים העליונים
+| 9.1 | m 1.30, 1.72, 2.30; n 26.2 | Water is wisdom; it falls by nature and rises by force; "if" and "what"; do not say "water, water" | boxes 311, 180, 86, 893, 317, 58 | ☑ |
+| 9.2 | m 2.30; s 26.4 | The waters under the Tree of Life; those that give drink and those that flood; a heart of flesh | | ☑ |
+## 10. גן עדן ועציו
+| 10.1 | m 2.30, 3.22, 1.2; n 27.2, s 27.4 | A locked garden; counsel of life and of knowledge; two trees, tefillin; body and soul; the lots; the fools and the wise | boxes 209, 474, 570, 576, 519, 529, 160, 450, 124, 239, 645 | ☑ |

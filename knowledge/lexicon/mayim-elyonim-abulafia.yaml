@@ -1,0 +1,29 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מים העליונים (אבולעפיה והמורה)
+forms:
+- מים העליונים
+- מים בכח
+- אל תאמרו מים מים
+category: בריאה וחידוש (אבולעפיה)
+senses:
+- meaning: 'המים הם חכמה. המים שלמעלה מן הרקיע נקראים מים בשם לבד.'
+  rests_on:
+  - work: moreh-nevuchim
+    ref: 'Part 2.30.13'
+    quote: נקרא ׳מים׳ בשם לבד, לא שהוא אלו המים המיניים
+  - work: chayei-hanefesh-pdf
+    ref: '26.2'
+    quote: אלה הם חכמה
+- meaning: 'בעלותם אדים הם מים בכח, וברדתם הם מים בפועל. העליונים בכח אצל המקבלים ובפועל אצל הפועלים.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '26.2'
+    quote: ובעלותם הם אדים לחים והם מים בכח
+  - work: sitrei-torah-pdf
+    ref: '26.4'
+    quote: הם מים בכח אצל המקבלים ובפעל אצל הפועלים
+related:
+- avnei-shayish-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh
