@@ -290,6 +290,7 @@ def chapter_html(md: Path, over: str | None, pictures: bool = True) -> tuple[str
         else:
             out.append(b["raw"])
     text = "\n\n".join(out)
+    text = re.sub(r"(?<=[א-ת])\"(?=[א-ת])", "״", re.sub(r"(?<=[א-ת])'(?![a-z])", "׳", text))      # gershayim and geresh inside Hebrew words, never curled
     text = B.REF.sub(lambda r: f"[({cite(r[1], r[2], r[3])})]{{.cite}}", text)
     text = re.sub(r'\[(“[^”]*”)\]\{he="[^"]*" at="(\w+) ([\d.]+)(?:-[\d.]+)?"\}', lambda m: f"{m[1]} [({cite(m[2], m[3])})]{{.cite}}", text)
     body = subprocess.run(["pandoc", "-f", "markdown", "-t", "html5", "--wrap=none"], input=text, capture_output=True, text=True, check=True).stdout

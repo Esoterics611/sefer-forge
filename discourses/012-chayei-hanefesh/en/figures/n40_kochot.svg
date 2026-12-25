@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 452" width="660" height="452" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<rect x="10.0" y="10" width="200" height="44" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="1.8"/>
+<text x="110.0" y="38.2" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Intellect</text>
+<text x="358.0" y="37.0" font-size="15" text-anchor="middle" fill="#111">providence, reward and punishment go by it</text>
+<line x1="110.0" y1="54.0" x2="110.0" y2="65.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 110.0 74.0 L 105.5 65.0 L 114.5 65.0 Z" fill="#111"/>
+<rect x="10.0" y="76" width="200" height="44" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="110.0" y="104.2" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Speech</text>
+<text x="300.9" y="103.0" font-size="15" text-anchor="middle" fill="#111">the vessel of the intellect</text>
+<line x1="110.0" y1="120.0" x2="110.0" y2="131.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 110.0 140.0 L 105.5 131.0 L 114.5 131.0 Z" fill="#111"/>
+<rect x="10.0" y="142" width="200" height="44" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="110.0" y="170.2" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">The stirring power</text>
+<text x="435.0" y="169.0" font-size="15" text-anchor="middle" fill="#111">of itself acts by nature; the choice is given to it, when the intellect stirs it</text>
+<line x1="110.0" y1="186.0" x2="110.0" y2="197.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 110.0 206.0 L 105.5 197.0 L 114.5 197.0 Z" fill="#111"/>
+<rect x="10.0" y="208" width="200" height="44" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="110.0" y="236.2" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">The imagining power</text>
+<text x="271.5" y="235.0" font-size="15" text-anchor="middle" fill="#111">acts by nature</text>
+<line x1="110.0" y1="252.0" x2="110.0" y2="263.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 110.0 272.0 L 105.5 263.0 L 114.5 263.0 Z" fill="#111"/>
+<rect x="10.0" y="274" width="200" height="44" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="110.0" y="302.2" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">The sensing power</text>
+<text x="271.5" y="301.0" font-size="15" text-anchor="middle" fill="#111">acts by nature</text>
+<line x1="110.0" y1="318.0" x2="110.0" y2="329.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 110.0 338.0 L 105.5 329.0 L 114.5 329.0 Z" fill="#111"/>
+<rect x="10.0" y="340" width="200" height="40" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="110.0" y="366.2" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">The deed</text>
+<text x="351.1" y="365.0" font-size="15" text-anchor="middle" fill="#111">the commandment of the intellect is done</text>
+<line x1="10.0" y1="394" x2="650.0" y2="394" stroke="#777" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="10.0" y="406" width="200" height="40" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="110.0" y="432.2" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">The growing power</text>
+<text x="378.4" y="431.0" font-size="15" text-anchor="middle" fill="#111">acts by nature, not under the mind’s authority at all</text>
+</svg>

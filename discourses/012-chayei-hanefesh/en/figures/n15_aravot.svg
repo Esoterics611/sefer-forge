@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 380" width="620" height="380" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<circle cx="190.0" cy="226" r="146" fill="white" stroke="#111" stroke-width="1.8"/>
+<circle cx="190.0" cy="226" r="100" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<circle cx="190.0" cy="226" r="42" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="190.0" y="232.2" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Earth</text>
+<text x="190.0" y="106.0" font-size="19" text-anchor="middle" fill="#111" font-weight="bold">Aravot</text>
+<text x="190.0" y="158.0" font-size="16" text-anchor="middle" fill="#111">the spheres</text>
+<line x1="190.0" y1="36.0" x2="190.0" y2="69.0" stroke="#111" stroke-width="2"/>
+<path d="M 190.0 78.0 L 185.5 69.0 L 194.5 69.0 Z" fill="#111"/>
+<text x="190.0" y="26.0" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">The Rider</text>
+<line x1="240.0" y1="21" x2="372.0" y2="21" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="469.9" y="26.0" font-size="16" text-anchor="middle" fill="#444">apart from it, and not a body</text>
+<line x1="254.0" y1="101" x2="372.0" y2="101" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="466.3" y="106.0" font-size="16" text-anchor="middle" fill="#444">the highest body, around all</text>
+<line x1="254.0" y1="153" x2="372.0" y2="153" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="435.1" y="158.0" font-size="16" text-anchor="middle" fill="#444">they move with it</text>
+<line x1="236.0" y1="231" x2="372.0" y2="231" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="451.5" y="236.0" font-size="16" text-anchor="middle" fill="#444">the lowest of the world</text>
+</svg>

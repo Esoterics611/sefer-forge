@@ -101,7 +101,8 @@ def at(book: str, c: int, v: int) -> str | None:
 def shares(verse: str, words: str) -> bool:
     """Whether two words in a row of the verse stand in these words (spelled fuller or shorter), or all of a shorter quotation."""
     v, w = short(verse).split(), f" {short(words)} "
-    return any(f" {a} {b} " in w for a, b in zip(v, v[1:]))
+    return (any(f" {a} {b} " in w for a, b in zip(v, v[1:]))
+            or any(re.search(rf" {a} \S+ {b} ", w) for a, b in zip(v, v[2:])))          # one word between them said otherwise than the verse
 
 
 def number(s: str) -> int:
@@ -109,7 +110,7 @@ def number(s: str) -> int:
 
 
 HE_REF = re.compile(r"([א-ת]+(?: [א-ת]+)?(?: [אב]['׳]?)?) ([א-ת]{1,3}(?:[\"״'׳][א-ת]?)?), ([א-ת]{1,3}(?:[\"״'׳][א-ת]?)?)")
-EN_REF = re.compile(r"((?:I{1,2} )?(?:Song of Songs|[A-Z][a-z]+)) (\d+):(\d+)(?:[-–](\d+))?")
+EN_REF = re.compile(r"((?:(?:I{1,2}|[12]) )?(?:Song of Songs|[A-Z][a-z]+)) (\d+):(\d+)(?:[-–](\d+))?")
 
 
 def wrong_places(line: str, hebrew: str | None = None) -> list[str]:
@@ -117,9 +118,12 @@ def wrong_places(line: str, hebrew: str | None = None) -> list[str]:
     (`hebrew`; without it, the quotation before the reference in a Hebrew line)."""
     out = []
     for m in EN_REF.finditer(line):
-        if m[1] not in BOOKS:
+        book = re.sub("^1 ", "I ", re.sub("^2 ", "II ", {"Psalm": "Psalms"}.get(m[1], m[1])))
+        if book not in BOOKS:
+            if m[1] not in ("Guide", "Yetzirah") and re.match(r"(?:\\d |I+ )?[A-Z]", m[1]):
+                out.append(f"no such book in the Tanakh: {m[0]}")
             continue
-        vs = [at(m[1], int(m[2]), n) for n in range(int(m[3]), int(m[4] or m[3]) + 1)]
+        vs = [at(book, int(m[2]), n) for n in range(int(m[3]), int(m[4] or m[3]) + 1)]
         if None in vs:
             out.append(f"no such verse: {m[0]}")
         elif hebrew is not None and not shares(" ".join(vs), hebrew):

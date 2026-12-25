@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 366" width="640" height="366" font-family="Frank Ruhl Libre, David Libre, serif">
+<rect x="440.0" y="10" width="192" height="56" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="536.0" y="43.7" font-size="16.5" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ציור השכל</text>
+<rect x="440.0" y="304" width="192" height="50" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="1.8"/>
+<text x="536.0" y="335.2" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">אלהיים</text>
+<line x1="536.0" y1="254.0" x2="536.0" y2="295.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 536.0 304.0 L 531.5 295.0 L 540.5 295.0 Z" fill="#111"/>
+<line x1="536.0" y1="66.0" x2="536.0" y2="95.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 536.0 104.0 L 531.5 95.0 L 540.5 95.0 Z" fill="#111"/>
+<rect x="224.0" y="10" width="192" height="56" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="320.0" y="43.7" font-size="16.5" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ציור הדמיון</text>
+<rect x="224.0" y="304" width="192" height="50" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="320.0" y="335.2" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">שדיים</text>
+<line x1="320.0" y1="254.0" x2="320.0" y2="295.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 320.0 304.0 L 315.5 295.0 L 324.5 295.0 Z" fill="#111"/>
+<line x1="320.0" y1="66.0" x2="320.0" y2="95.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 320.0 104.0 L 315.5 95.0 L 324.5 95.0 Z" fill="#111"/>
+<rect x="8.0" y="10" width="192" height="56" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="104.0" y="35.3" font-size="16.5" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">הרגל</text>
+<text x="104.0" y="53.0" font-size="13.5" text-anchor="middle" direction="rtl" fill="#444">בלי ציור</text>
+<rect x="8.0" y="304" width="192" height="50" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="104.0" y="335.2" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">אנושיים לבד</text>
+<line x1="104.0" y1="254.0" x2="104.0" y2="295.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 104.0 304.0 L 99.5 295.0 L 108.5 295.0 Z" fill="#111"/>
+<line x1="104.0" y1="66.0" x2="104.0" y2="197.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 104.0 206.0 L 99.5 197.0 L 108.5 197.0 Z" fill="#111"/>
+<rect x="224.0" y="104" width="408" height="50" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="428.0" y="135.0" font-size="17.5" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">תשוקה, רצון ובחירה</text>
+<line x1="536.0" y1="154.0" x2="536.0" y2="197.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 536.0 206.0 L 531.5 197.0 L 540.5 197.0 Z" fill="#111"/>
+<line x1="320.0" y1="154.0" x2="320.0" y2="197.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 320.0 206.0 L 315.5 197.0 L 324.5 197.0 Z" fill="#111"/>
+<rect x="8.0" y="206" width="624" height="48" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="320.0" y="236.6" font-size="19" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">הדיבור והמעשה</text>
+</svg>

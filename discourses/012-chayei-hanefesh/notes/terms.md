@@ -48,6 +48,11 @@
 | מצוה, עבירה | commandment, transgression |
 | יצר הרע, יצר הטוב, יצר | the evil inclination, the good inclination, inclination |
 | השטן | the Satan |
+| חשק; תשוקה; תאוה; אהבה | desire; longing; craving; love (חושק, חשוק: the one who desires, the one desired) |
+| הכח הצומח / החיוני / המרגיש / המדמה / המתעורר / השכלי | the growing / vital / sensing / imagining / stirring / understanding power |
+| רשות | authority |
+| חיי עד | life eternal |
+| מציאת חן | finding favor |
 | מעשה בראשית / מעשה מרכבה | the Work of Creation / the Work of the Chariot |
 | חיות, אופנים, חשמל | the living beings, the wheels, *chashmal* (חשמל) |
 | כסא הכבוד | the Throne of Glory |

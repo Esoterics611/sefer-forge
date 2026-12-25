@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232" width="640" height="232" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<rect x="540.0" y="28.0" width="72" height="72" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="576.0" y="79.8" font-size="44.64" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">א</text>
+<text x="576.0" y="128.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">one</text>
+<text x="576.0" y="152.0" font-size="15" text-anchor="middle" fill="#444">before all</text>
+<line x1="522.0" y1="64.0" x2="473.0" y2="64.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 464.0 64.0 L 473.0 59.5 L 473.0 68.5 Z" fill="#111"/>
+<rect x="348.0" y="28.0" width="72" height="72" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="384.0" y="79.8" font-size="44.64" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<text x="384.0" y="124.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">10</text>
+<text x="384.0" y="150.0" font-size="15" text-anchor="middle" fill="#444">the separate</text>
+<text x="384.0" y="168.8" font-size="15" text-anchor="middle" fill="#444">intellects</text>
+<rect x="212.0" y="28.0" width="72" height="72" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="248.0" y="79.8" font-size="44.64" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<text x="248.0" y="124.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">10</text>
+<text x="248.0" y="150.0" font-size="15" text-anchor="middle" fill="#444">the bodies of</text>
+<text x="248.0" y="168.8" font-size="15" text-anchor="middle" fill="#444">the spheres</text>
+<rect x="76.0" y="28.0" width="72" height="72" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="112.0" y="79.8" font-size="44.64" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<text x="112.0" y="124.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">10</text>
+<text x="112.0" y="150.0" font-size="15" text-anchor="middle" fill="#444">the changing</text>
+<text x="112.0" y="168.8" font-size="15" text-anchor="middle" fill="#444">bodies</text>
+<line x1="440.0" y1="188" x2="56.0" y2="188" stroke="#777" stroke-width="1.2"/>
+<text x="248.0" y="216.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">three yods are one lamed, thirty</text>
+</svg>
