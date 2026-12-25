@@ -41,7 +41,7 @@ Wrong that has gone out into act is punished. Wrong that is still “in potentia
 @| בעניין הנבואה
 And these are the customs of states, and the statutes of faiths, and the judgments of the laws, of which some are divine and some are human, as the Rav, of blessed memory, explained in the matter of prophecy.
 
-The Rav is the Rambam, and “the matter of prophecy” is his chapters on prophecy in the *Guide for the Perplexed*. There he tells two kinds of law apart by what they intend {{moreh 2.40.5-6}}:
+The Rav is the Rambam, and in his chapters on prophecy, in the *Guide for the Perplexed*, he tells two kinds of law apart by what they intend {{moreh 2.40.5-6}}:
 
 | A human law | A divine law |
 |---|---|
