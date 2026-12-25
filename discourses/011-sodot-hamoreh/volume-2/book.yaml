@@ -31,3 +31,25 @@ parts:
     files: [00-petach.md]
   - files: [01-koach-ufoal.md, 02-hashevach.md, 03-shefa.md, 04-chidush-haolam.md, 05-maase-bereshit.md, 06-shamayim-vaaretz.md,
             07-kriat-shem.md, 08-avnei-shayish.md, 09-mayim-elyonim.md, 10-gan-eden.md, 11-moed-shabbat-kipur.md, 12-hanevua.md]
+back:                      # the outside of the last page: the text's own lines, each printed inside (CLAUDE.md, "back page"); lines chosen by Claude
+  lines:
+    - as: lead
+      at: nefesh 29.4
+      text: "ואתה בן אדם שים לבך אל השרש אשר ממנו לוקחת וחוצבת. ודע כי מכסא הכבוד נלקחת ומאור השכל נחצבת"
+      breaks: ["אל השרש", "ודע כי", "ומאור השכל"]
+    - as: bhead
+      at: nefesh 29.2
+      text: "הנבואה היא עניין שכולו אהבה"
+      breaks: ["שכולו אהבה"]
+    - as: gains
+      at: sitrei 29.18
+      text: "האותיות הנקראים אורים ותומים"
+      items: ["שהם מאירים עיני הלבבות", "ומשלימים רעיוני המחשבות", "ומזכים הדעות העליונות", "ומראים דרכי התבונות"]
+    - at: nefesh 19.2
+      text: "השבח אשר תשבח לשם במה שתמצא מסודותיו, הוא שתשכיל כל סוד וסוד"
+      breaks: ["הוא שתשכיל"]
+    - at: nefesh 29.7
+      text: "רוץ ושוב כמו תייר שמתייר הדרך"
+  qr: qr-sefer-forge-he.svg
+  brand: "ספר פורג׳"
+  tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"

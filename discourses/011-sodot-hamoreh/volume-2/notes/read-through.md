@@ -36,8 +36,9 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | 5 | 7 (sodot-hamoreh-2-05.pdf) | two boxes of the Rambam on one matter made one, so the teaching stands under them |
 | 6 | 5 (sodot-hamoreh-2-06.pdf) | a page of two lines closed up |
 | 7 | 4 (sodot-hamoreh-2-07.pdf) | nothing to change after the first print |
-| 8 | 7 (sodot-hamoreh-2-08.pdf) | two breaks in the middle of a sentence joined; the Rambam's words on the elements changed for ones that speak of their mingling |
+| 8 | 6 (sodot-hamoreh-2-08.pdf) | two breaks in the middle of a sentence joined; the Rambam's words on the elements changed for ones that speak of their mingling |
 | 9 | 5 (sodot-hamoreh-2-09.pdf) | nothing to change after the first print |
 | 10 | 5 (sodot-hamoreh-2-10.pdf) | a word that is not in his reckoning taken out of a box |
 | 11 | 12 (sodot-hamoreh-2-11.pdf) | nothing to change after the first print |
 | 12 | 28 (sodot-hamoreh-2-12.pdf) | two verses whose words the pointed type had broken: joined; a table that ran to the next page brought onto one; the closing rhyme's first letters set to their words |
+| whole | 117 (sodot-hamoreh-2.pdf) | every page the same as the chapters' own prints (compared by script); contents page right at every title; the back page read; secret ח ended on a page of three lines: its last two topics made one |

@@ -23,11 +23,12 @@
 ## Waiting for him
 - Nothing to decide now ("keep working autonomously ... dont ask me", 2026-12-24).
 - **The site and main still carry secrets א-ו in the old form** (put up at his word before the new form). The new form is finished for all of volume 1 (the opening, א-יד, the volume whole)
-  and for secret א of volume 2; none of it is on the site or in main, by "Only when I say". His word is needed to replace them.
+  and for all of volume 2 (the opening, א-יב, the volume whole); none of it is on the site or in main, by "Only when I say". His word is needed to replace them.
 - **What is passed over** of Abulafia's words is listed chapter by chapter in `volume-1/notes/passed-over.md`; any of it goes back if he wants it. The opening keeps the teachings of the two
   introductions only (11 pages): his two songs, the lists, how he came to write and his students are passed over. If he wants no opening at all it comes out.
 - **Secret יד before it is published**: סתרי תורה 16.10 speaks at length, by name, against the founder of Christianity. It is printed whole, as he decided ("every word"), with no word of
   mine on it, and one reckoning of it left out of the box. Whether it goes to the public site as it stands is his to say. So too volume 2, secret יא: סתרי תורה 28.3 on the nations ("גופם ערל ואינם כי אם גולם ועפר"), printed whole, no word of mine on it.
 - **Volume 1's back page** (chosen by Claude, he was away; `back:` in `volume-1/book.yaml`): two of its lines stood in the introductions that are now passed over, and were replaced by lines
   printed inside. The front page is plain: a figure on it, as he asked for חיי העולם הבא, is his to ask for.
+- **Volume 2's back page** (chosen by Claude; `back:` in `volume-2/book.yaml`): lines of the volume itself, the headline "הנבואה היא עניין שכולו אהבה".
 - **Volume 2, the opening**: Gross's edition prints three pages of חיי הנפש twice (פא-פג, פד-פו), letter for letter. They are printed once. Nothing of the text is left out.
