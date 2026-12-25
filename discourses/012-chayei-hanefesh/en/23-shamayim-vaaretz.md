@@ -38,7 +38,7 @@ Birds fly in the air, and they do not fly in the spheres. So the air is called �
 ## Earth, All That Is Low
 
 @| "מלרע לרום שמיא" (תרגום יונתן יחזקאל א' טו')
-And so everything that is low is called earth; for its translation in Aramaic is *ar’a* (ארעא), that is, low: “and after you will arise another kingdom, lower than you” (Daniel 2:39); “below the height of the heavens” (Targum Yonatan on Ezekiel 1:15).
+And so everything that is low is called earth; for its translation in Aramaic is *ar’a* (ארעא), that is, low: “and after you will arise another kingdom, lower than you” (Daniel 2:39); “below the height of the heavens” (Targum Yonatan to Ezekiel, 1:15).
 
 In Aramaic *ar’a* is “earth” and also “below”: the second kingdom in Nebuchadnezzar’s dream is “lower than you.” And Ezekiel saw “one wheel upon the earth” (Ezekiel 1:15), and the Targum explained “earth” as below the height of the heavens, even though the wheel is in the heavens.
 

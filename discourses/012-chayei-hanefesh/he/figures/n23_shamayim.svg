@@ -12,7 +12,7 @@
 <text x="450.0" y="198.5" font-size="14" text-anchor="middle" direction="rtl" fill="#444">“את השמים”</text>
 <rect x="320.0" y="244" width="260" height="50" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
 <text x="450.0" y="266.1" font-size="17" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">האויר</text>
-<text x="450.0" y="284.5" font-size="14" text-anchor="middle" direction="rtl" fill="#444">“ועוף יעופף … על פני רקיע השמים”</text>
+<text x="450.0" y="284.5" font-size="14" text-anchor="middle" direction="rtl" fill="#444">“על פני רקיע השמים”</text>
 <line x1="630.0" y1="226" x2="10.0" y2="226" stroke="#777" stroke-width="1.5" stroke-dasharray="4 4"/>
 <text x="47.1" y="214.0" font-size="15.5" text-anchor="middle" direction="rtl" fill="#444">העליונים חיים</text>
 <text x="52.7" y="366.0" font-size="15.5" text-anchor="middle" direction="rtl" fill="#444">התחתונים מתים</text>

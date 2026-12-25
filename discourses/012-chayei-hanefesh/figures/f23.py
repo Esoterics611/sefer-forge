@@ -10,7 +10,7 @@ def n23_shamayim(L):
     rows = [(("השם", "God"), ("“יראת שמים”", "“the fear of Heaven”")),
             (("ערבות", "Aravot"), ("“שמי השמים”", "“the heaven of heavens”")),
             (("כל הגלגלים יחד", "all the spheres together"), ("“את השמים”", "“the heavens”")),
-            (("האויר", "the air"), ("“ועוף יעופף … על פני רקיע השמים”", "“and let birds fly … across the firmament of heaven”"))]
+            (("האויר", "the air"), ("“על פני רקיע השמים”", "“across the firmament of heaven”"))]
     ys = [38, 98, 158, 244]
     for (a, b), y in zip(rows, ys):
         f.box(60, y, 260, 50, a, 17, sub=b, subsize=14, pale=y == 244)
