@@ -30,3 +30,6 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | Secret | Pages | Found, and done |
 |---|---|---|
 | 0 | 11 (sodot-hamoreh-2-00.pdf) | passed over: his songs, the names of the part, the pointer to the Rambam's commentary on פרק חלק; the Rambam's words on wealth cut to two |
+| 2 | 6 (sodot-hamoreh-2-02.pdf) | nothing to change after the first print |
+| 3 | 6 (sodot-hamoreh-2-03.pdf) | one likeness of the fire kept, not two; the last page held one line: a word of the Rambam on those who use the Names set over the crown |
+| 4 | 12 (sodot-hamoreh-2-04.pdf) | two pieces that stopped mid-sentence joined; a box of the Rambam that only said the same taken out; it ended on a page of three lines: closed up |

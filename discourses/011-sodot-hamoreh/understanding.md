@@ -309,3 +309,24 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - "שבת ודינין במרה": the חוק is Shabbat (mn 3.32.8), witness to creation; its number is the proof: 815 = חק השבת = החמר הראשון = נברא העולם יש מאין = מנהיג הצורות = חכמה מצורתו = צורתו מחכמה =
   נשפע מראה הנבואה. 805 = חמר ראשון = חמר מצוי יש מאין. 315 = יצירה = מראה הנבואה. 454 = חול וקדש = דם ודת = חותם. 796 = צורות הגוף = בשני כחות = תורה על פה = לשון קדוש = שעשועים.
 - Not settled: "הצורות" (707) is not 702 with שבת; "אמת השכל בכח לשון קדוש".
+
+## ב, סוד א: כח ופועל (cn 18, st 18)
+- The Guide, II, premises (24th): what is in potential can also not be; in potential a thing has matter. Both books build on it.
+- n 18.2: matter takes every form because it has none (the transparent body, m 1.28.7). One bearer, two inclinations. 18.4: eleven lights, one face. 18.5-18.11: three worlds, three kinds of men, three kinds of potential; a man can cross over.
+- s 18.4-18.7: "in potential" near and far; the eye, the sun and the book, one act in three.
+
+## ב, סוד ב: השבח האמיתי (cn 19, st 19)
+- The name of the secret is the Rambam's: "ועצם הציור ההוא הוא השבח האמיתי" (m 2.5.1).
+- n 19.2: to understand a secret is the praise; the praise in words is a necessary one, before it in time and far below it in rank; the two share only the name, as רוח הקדש and the wind do.
+- s 19.3: שב"ח = שוקעת, בולטת, חלקית, the three forms in all that has matter; the seal and the wax. פתוחי חותם = פתוח חי ומת (958), נשמת חיים = שנים חי מת (858): what seals lives, what is sealed is dead. Judgment above is hard and below soft, mercy the other way, for the upper seals the lower. A hundred blessings: מם יוד = עד יהוה (100).
+
+## ב, סוד ג: שפע (cn 20, st 20)
+- n 20.2: the light of the sun and of the moon, one source by two ways; the world to its last creature is from the overflow and kept by it.
+- s 20.3: one overflow, changed by what receives it (the fire of m 1.53.2; the water of m 2.12.4). שפ"ע = שכל פועל עולם; twelve phrases of his come to 682 = מעשה מרכבה. "מפריד האדמה מן החמר" comes to 682 only as "מהחמר", and "הנפרד מכל האיברים" as "אברים": left out of the box, not printed as a correction.
+- s 20.4: who has not known it is an ape in a man's form (m 1.7.3); it is to be added to day by day; כ"ו in words, עשרים וששה = כתר תורה = עשרת הדברים (1231).
+
+## ב, סוד ד: חידוש העולם (cn 21, st 21)
+- n 21.2: בראשית = באמצע שני יצרים (913). From ראש השנה to שמחת תורה, 10 + 5 + 6 + 1 days, the letters יהו"א. The moon's cycle of 19 and the sun's of 28 make 47 = יהוה אהיה: the two witnesses, sealed with the two Names.
+- s 21.4-21.6: four possibilities, for the world, for the Torah, for the seen and the hidden. Time is the number of motions; "now" has no motion and is no time.
+- s 21.7: the sphere, גימל למד גימל למד = אני נברא = 314. זמן = אמון (97); זמן in full = נברא = החמר (253). The molad (1 day 12 h 793) and the cycle (2 days 16 h 595) computed: they agree.
+- s 21.9-21.11: new only, or old in one way and new in another: no need to decide; the side of newness is enough for the Torah, and the prophet alone knows. "בשנת השמיטה ... מת השטן" (n 21.2): the reckoning not found, nothing printed on it.

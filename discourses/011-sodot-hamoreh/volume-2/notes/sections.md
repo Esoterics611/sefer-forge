@@ -18,3 +18,16 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 1.4 | n 18.5-18.8 | Three worlds, where each kind stays; Job; three souls | | ☑ |
 | 1.5 | n 18.9-18.11 | Man can cross over; three kinds of potential | | ☑ |
 | 1.6 | s 18.1-18.7 | Two kinds of "in potential"; the eye, the sun and the book | figure | ☑ |
+## 2. השבח האמיתי
+| 2.1 | m 2.5, 1.64, 1.59; n 19.2 | The picture in the mind is the praise itself; praise in words is needed, and comes first only in time | woven | ☑ |
+| 2.2 | m 1.64; s 19.3 | שב"ח: the form sunk, raised and flat; the seal lives and what it seals is dead; judgment and mercy, above and below | figure; boxes 958, 858 | ☑ |
+| 2.3 | m 1.64, 3.51; s 19.3 | What prayers are for; a hundred blessings; the heart in the first blessing | box 100 | ☑ |
+## 3. שפע
+| 3.1 | m 2.12, 1.53; n 20.2; s 20.3 | The world is from the Name's overflow; one overflow, and what receives it differs | figure (one heat, six works) | ☑ |
+| 3.2 | m 2.12; s 20.3 | שפ"ע, שכל פועל עולם; twelve phrases of one number, מעשה מרכבה | box 682 | ☑ |
+| 3.3 | m 2.36, 1.7, 2.12; s 20.4 | The overflow and prophecy; the ape in a man's form; overflow added day by day; the crown | box 1231 | ☑ |
+## 4. חידוש העולם
+| 4.1 | m 2.27, 2.30, 2.5; n 21.2 | The foundation of the whole Torah; בראשית; fifteen steps; the 22 days of Tishrei, יהו"א; moon and sun two witnesses | figure; boxes 913, 47 | ☑ |
+| 4.2 | m 2.13; s 21.4-21.6 | Four possibilities for the world, the Torah, the hidden and the seen; what time is; "now" is not time | the molad computed | ☑ |
+| 4.3 | m 2.28, 1.73; s 21.7-21.8 | The sphere says "I am created"; motion is new every day | boxes 676, 97, 253, 42, 314 | ☑ |
+| 4.4 | m 2.25, 2.29, 0.21; s 21.9-21.11 | New, or old in one way and new in another; the prophet's word is enough; the Torah before the world; its seen and its hidden both true | boxes 911, 522, 520, 796, 112 | ☑ |

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 602 130" width="602" height="130" font-family="Frank Ruhl Libre, David Libre, serif">
+<rect x="572" y="52" width="24" height="26" fill="#e8e8e8" stroke="#111" stroke-width="1"/>
+<text x="584.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">א</text>
+<rect x="548" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="560.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">ב</text>
+<rect x="524" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="536.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">ג</text>
+<rect x="500" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="512.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">ד</text>
+<rect x="476" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="488.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">ה</text>
+<rect x="452" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="464.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">ו</text>
+<rect x="428" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="440.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">ז</text>
+<rect x="404" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="416.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">ח</text>
+<rect x="380" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="392.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">ט</text>
+<rect x="356" y="52" width="24" height="26" fill="#e8e8e8" stroke="#111" stroke-width="1"/>
+<text x="368.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<rect x="332" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="344.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">יא</text>
+<rect x="308" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="320.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">יב</text>
+<rect x="284" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="296.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">יג</text>
+<rect x="260" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="272.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">יד</text>
+<rect x="236" y="52" width="24" height="26" fill="#e8e8e8" stroke="#111" stroke-width="1"/>
+<text x="248.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">טו</text>
+<rect x="212" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="224.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">טז</text>
+<rect x="188" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="200.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">יז</text>
+<rect x="164" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="176.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">יח</text>
+<rect x="140" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="152.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">יט</text>
+<rect x="116" y="52" width="24" height="26" fill="white" stroke="#111" stroke-width="1"/>
+<text x="128.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111">כ</text>
+<rect x="92" y="52" width="24" height="26" fill="#e8e8e8" stroke="#111" stroke-width="1"/>
+<text x="104.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">כא</text>
+<rect x="68" y="52" width="24" height="26" fill="#e8e8e8" stroke="#111" stroke-width="1"/>
+<text x="80.0" y="70.0" font-size="12" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">כב</text>
+<text x="566.0" y="40.0" font-size="12" text-anchor="middle" direction="rtl" fill="#777">ראש השנה</text>
+<text x="368.0" y="40.0" font-size="12" text-anchor="middle" direction="rtl" fill="#777">כיפור</text>
+<text x="248.0" y="40.0" font-size="12" text-anchor="middle" direction="rtl" fill="#777">סוכות</text>
+<text x="111.2" y="24.0" font-size="12" text-anchor="middle" direction="rtl" fill="#777">ערבה</text>
+<text x="56.0" y="40.0" font-size="12" text-anchor="middle" direction="rtl" fill="#777">שמחת תורה</text>
+<line x1="104.0" y1="28" x2="104.0" y2="50" stroke="#777" stroke-width="0.8"/>
+<path d="M594 84 V92 H358 V84" fill="none" stroke="#111" stroke-width="1.1"/>
+<text x="476.0" y="116.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<path d="M354 84 V92 H238 V84" fill="none" stroke="#111" stroke-width="1.1"/>
+<text x="296.0" y="116.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ה</text>
+<path d="M234 84 V92 H94 V84" fill="none" stroke="#111" stroke-width="1.1"/>
+<text x="164.0" y="116.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ו</text>
+<path d="M90 84 V92 H70 V84" fill="none" stroke="#111" stroke-width="1.1"/>
+<text x="80.0" y="116.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">א</text>
+</svg>

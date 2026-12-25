@@ -20,6 +20,9 @@ shalosh      the first six of the 72, from the three verses (סתרי תורה 1
 zachar       זכר ונקבה turned to ברכה ונזק (סתרי תורה 16.6)
 bereshit     בראשית turned to שבראתי (סתרי תורה 2.7)
 moznayim     the scales of עת קץ (סתרי תורה 2.9) with the tongue between (ספר יצירה ג:א)
+shevach      the three forms of שב"ח: sunk, raised and flat, the ring, the wax and the ink (סתרי תורה 19.3)
+esh          one heat of the fire, six works (the Guide I:53), the likeness סתרי תורה 20.3 points to
+tishrei      the first twenty-two days of the year, the letters of יהו"א (חיי הנפש 21.2)
 rayon        the eye, the sun and the book, in potential and in act (סתרי תורה 18.5)
 tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
@@ -34,6 +37,7 @@ VAL = dict(zip("אבגדהוזחטיכלמנסעפצקרשתךםןףץ", [1, 2, 
                                                400, 20, 40, 50, 80, 90]))
 PLAIN = str.maketrans("ךםןףץ", "כמנפצ")
 INK, SOFT, PALE = "#111", "#777", "#e8e8e8"
+HEB = [""] + "א ב ג ד ה ו ז ח ט י יא יב יג יד טו טז יז יח יט כ כא כב".split()
 
 
 def text(x, y, s, size=15, bold=False, fill=INK, anchor="middle"):
@@ -383,9 +387,69 @@ def rayon():
     return svg(w, 218, body)
 
 
+def shevach():
+    """Cross-sections: the ring's raised form sinks in the wax, its sunk form rises in it, and ink lies flat on parchment."""
+    w, body = 560, []
+    def block(cx, top, h, bump, fill, down):
+        """a block whose lower (`down`) or upper edge carries a form: bump > 0 stands out of it, < 0 goes into it"""
+        l, r, b, y = cx - 70, cx + 70, 24, top + h if down else top
+        e = y + bump if down else y - bump
+        edge = f'L{r if down else l} {y} L{cx + (b if down else -b)} {y} L{cx + (b if down else -b)} {e} L{cx - (b if down else -b)} {e} L{cx - (b if down else -b)} {y} L{l if down else r} {y}'
+        far = top if down else top + h
+        return f'<path d="M{r if down else l} {far} {edge} L{l if down else r} {far} Z" fill="{fill}" stroke="{INK}" stroke-width="1.2"/>'
+    for cx, head, up, bump in ((472, "שוקעת", "הטבעת בולטת", 14), (280, "בולטת", "הטבעת שוקעת", -14)):
+        body += [text(cx, 18, up, 13, fill=SOFT), block(cx, 28, 30, bump, "#cfcfcf", True), block(cx, 92, 34, -bump, PALE, False),
+                 text(cx, 150, head, 17, True), text(cx, 168, "בשעווה", 13, fill=SOFT)]
+    cx = 88
+    body += [text(cx, 74, "דיו", 13, fill=SOFT), f'<rect x="{cx - 24}" y="88" width="48" height="4" fill="{INK}"/>',
+             f'<rect x="{cx - 70}" y="92" width="140" height="8" fill="white" stroke="{INK}" stroke-width="1.2"/>',
+             text(cx, 150, "חלקה", 17, True), text(cx, 168, "על הקלף", 13, fill=SOFT)]
+    return svg(w, 176, body)
+
+
+def esh():
+    """One quality, the heat, and the six different works the things that receive it show."""
+    w, h, cx, cy = 480, 196, 240, 98
+    body = []
+    for x, y, s, anchor in ((400, 34, "מתיך", "start"), (430, 98, "מקפיא", "start"), (400, 162, "מבשל", "start"),
+                            (80, 34, "שורף", "end"), (50, 98, "מלבין", "end"), (80, 162, "משחיר", "end")):
+        d = 1 if x > cx else -1
+        ex, ey = x - d * 34, y
+        dx, dy = ex - cx, ey - cy
+        n = (dx * dx + dy * dy) ** .5
+        sx, sy = cx + dx / n * 34, cy + dy / n * 34
+        body.append(f'<line x1="{sx:.1f}" y1="{sy:.1f}" x2="{ex - d * 6:.1f}" y2="{ey:.1f}" stroke="{INK}" stroke-width="1.2"/>')
+        ux, uy = dx / n, dy / n
+        tx, ty = ex - d * 6, ey
+        body.append(f'<path d="M{tx:.1f} {ty:.1f} L{tx - 10 * ux - 5 * uy:.1f} {ty - 10 * uy + 5 * ux:.1f} L{tx - 10 * ux + 5 * uy:.1f} {ty - 10 * uy - 5 * ux:.1f} Z" fill="{INK}"/>')
+        body.append(text(x, y + 6, s, 17))
+    body += [f'<circle cx="{cx}" cy="{cy}" r="32" fill="{PALE}" stroke="{INK}" stroke-width="1.4"/>', text(cx, cy + 7, "החום", 19, True)]
+    return svg(w, h, body)
+
+
+def tishrei():
+    """From the first of Tishrei to the twenty-second: ten days, five, six and one, the letters יהו and א."""
+    step, x0, y = 24, 596, 52
+    body = []
+    marks = {1: "ראש השנה", 10: "כיפור", 15: "סוכות", 21: "ערבה", 22: "שמחת תורה"}
+    for d in range(1, 23):
+        x = x0 - step * d
+        body.append(f'<rect x="{x}" y="{y}" width="{step}" height="26" fill="{PALE if d in marks else "white"}" stroke="{INK}" stroke-width="1"/>')
+        body.append(text(x + step / 2, y + 18, HEB[d], 12, d in marks))
+    at = {1: (x0 - 30, 40), 10: (x0 - step * 9.5, 40), 15: (x0 - step * 14.5, 40), 21: (x0 - step * 20.2, 24), 22: (x0 - step * 21.5 - 24, 40)}
+    for d, s in marks.items():
+        body.append(text(*at[d], s, 12, fill=SOFT))
+    body.append(f'<line x1="{x0 - step * 20.5}" y1="28" x2="{x0 - step * 20.5}" y2="50" stroke="{SOFT}" stroke-width="0.8"/>')
+    for a, b, letter in ((1, 10, "י"), (11, 15, "ה"), (16, 21, "ו"), (22, 22, "א")):
+        r, l = x0 - step * (a - 1) - 2, x0 - step * b + 2
+        body.append(f'<path d="M{r} 84 V92 H{l} V84" fill="none" stroke="{INK}" stroke-width="1.1"/>')
+        body.append(text((r + l) / 2, 116, letter, 22, True))
+    return svg(602, 130, body)
+
+
 if __name__ == "__main__":
     VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
-               2: (rayon,)}
+               2: (rayon, shevach, esh, tishrei)}
     for n, figures in VOLUMES.items():
         out = OUT / f"volume-{n}" / "figures"
         out.mkdir(parents=True, exist_ok=True)

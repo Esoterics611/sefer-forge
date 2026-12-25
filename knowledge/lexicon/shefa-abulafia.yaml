@@ -1,0 +1,32 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שפע (אבולעפיה והמורה)
+forms:
+- שפע
+- השופע מהשם
+- שפ"ע
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: פעולת מי שאינו גוף, שאינה בנגיעה ולא ממרחק מיוחד. היא נמשלת לעין מים הנובעת לכל הצדדים. העולם כולו משפע השם, והוא
+    שומר תמיד את מה שהשפיע.
+  rests_on:
+  - work: moreh-nevuchim
+    ref: Part 2.12.4
+    quote: אבל מכולו הוא נובע ולכל הצדדים ירוה הקרובים אליו והרחוקים ממנו תמיד
+  - work: chayei-hanefesh-pdf
+    ref: '20.2'
+    quote: שהעולם כולו משפע השם יתע' ואפילו האחרון שנברא בו בחלקיו כולם
+- meaning: השפע אחד, והשינוי הוא במקבלים, כמים אחדים המרווים בעלי חיים שונים.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '20.3'
+    quote: שמשתנה לפי המקבלים לא לפי שפעו
+- meaning: שפ"ע הוא ראשי תיבות של שכל פועל עולם, השליח הנפרד מן החומר, ובמניין זה (682) מעשה מרכבה.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '20.3'
+    quote: וקבלנו בשם שפ"ע, ש'כל פ'ועל ע'ולם
+related:
+- shevach-amiti-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh
