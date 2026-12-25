@@ -159,3 +159,167 @@ And after this He commanded that a song be written of this testimony, and He com
 And the reason He gave for the forsaking just mentioned is His saying, “and he will eat and be satisfied and grow fat” (Deuteronomy 31:20). For all this leads to idolatry, and you have no idolatry greater than forsaking the truth, and forgetting the root, and putting the main thing far away.
 
 “Teach it” is the explanation, and “put it in their mouths” is the order, so that it is always ready on the tongue. And the road to idolatry begins with fullness, which brings forgetting (Deuteronomy 8:12-14). Idolatry here is the forgetting itself, even without an image.
+
+## The Song of Moses
+
+@nefesh 31.5 עד: כל הכוונה הנזכרת פה
+You already know what the Rav said on the matter of idolatry in the first part, in chapter 35 and in chapter 53, and what he said there about burning anger and the like; and from there you will understand the whole intention spoken of here.
+
+> … you will not find the language of burning anger, nor the language of wrath, nor the language of jealousy, except of idolatry alone … {{moreh 1.36.2}}
+
+> … and what of one whose denial falls upon Himself, blessed be He, who believes Him to be other than He is … for this is without doubt worse than one who worships idols … {{moreh 1.36.6}}
+
+Burning anger comes only upon idolatry, and one who thinks of God what is not so is worse than one who bows to an image. That is why the burning anger in the song can come upon folly:
+
+@| הוא בעבור סכלותינו ושאין אנו חכמים
+And when you look into the main points of the song, I mean the song “Give ear” (Deuteronomy 32:1), which is a faithful witness between us and God, you will find that most of what He accuses us of is on account of our folly, and because we are not wise.
+
+@| עם נבל ולא חכם הלא הוא אביך" וגו' (שם לב').
+As He says there where He begins to accuse us: “They have acted corruptly toward Him; not His children, theirs is the blemish; a crooked and twisted generation. Is this how you repay the LORD, O foolish people and not wise? Is He not your father?” and so on (Deuteronomy 32:5-6).
+
+@| דיעה חסרת מה קנית
+And after this, “Remember the days of the world, understand the years of generation and generation” and so on (Deuteronomy 32:7). And what He speaks of there is that He commanded us to know the secret of the world and the year, and to ask about them of fathers and of elders. An elder (זקן) is one who has acquired (קנה) wisdom. “If you have acquired knowledge, what do you lack? If you lack knowledge, what have you acquired?”
+
+World and year are the two words in the verse, “the days of the world” and “the years of generation and generation” (Deuteronomy 32:7). In Sefer Yetzirah the world, the year and the soul are faithful witnesses {{sy 6.1}}: place, time and man bear witness to Him who made them. The verse goes on, “Ask your father, and he will tell you, your elders, and they will say it to you” (Deuteronomy 32:7). The word “elder” (זקן) is read here out of the words *zeh kanah* (זה קנה), “this one has acquired,” and not of years. The song that accuses is also the one that commands us to learn, and it says from whom.
+
+@| "כי חלק יהוה עמו" (שם).
+And He commanded us to know the reason why we are His portion and His people. And He said, “When the Most High gave the nations their inheritance, when He divided the children of man” and so on (Deuteronomy 32:8), “for the LORD’s portion is His people” (Deuteronomy 32:9).
+
+@| שהיא כנגד כל העולם כולו
+So He told us the reason, blessed be He, though it is deeply hidden, and He taught us wonders about this reason, as He said, “When the Most High gave the nations their inheritance, when He divided” (Deuteronomy 32:8). They spoke of twelve diagonal borders for the twelve tribes. If so, He has already told us the secret of His providence over us, that it answers to the whole of the world.
+
+The verse ends, “He set the borders of peoples by the number of the children of Israel” (Deuteronomy 32:8). The diagonal borders are the twelve edges of the world, east-north, east-south and so on {{sy 5.1}}, and the tribes are twelve. The world is divided by the number of Israel, and so His providence over them “answers to the whole of the world” {{nefesh 31.5}}.
+
+@| ואני אפרש לך זה הסוד
+And they said that the form of Jacob our father is engraved upon the Throne of Glory. And this is the form of one father, and he has twelve sons and two wives and two maids, and one daughter, whose name is Dinah. And I will explain this secret to you.
+
+The throne is a name for rank and wholeness {{nefesh 5.7}}. So a form engraved upon the throne is the form of a man who has come to his wholeness, and Jacob’s family counts out what there is in him.
+
+## Two Brothers in One Womb
+
+@| מפני היותו יושב אהלים
+The form of one father, upright and whole, whose offspring are whole, and he dwells in tents: he serves in the house of study, that is, he learns and teaches Torah. And he has one brother, who was born with him in his mother’s womb. And see, “In the womb he took his brother by the heel, and in his strength he strove with God” (Hosea 12:4), because he dwells in tents.
+
+@| ורב יעבד צעיר"
+And from the womb there is strife and war between them. “And the children struggled within her” (Genesis 25:22), in the womb of Rebecca their mother. “And she went to inquire of the LORD” (Genesis 25:22): she went to ask for teaching from before the LORD. “And the LORD said to her: Two nations are in your womb, and two peoples from within you will be parted, and one people will be stronger than the other, and the elder will serve the younger” (Genesis 25:23).
+
+@| הצדיק שמו יעקב, והרשע שמו עשו
+These are Metatron and Sandalphon, who are the two ministering angels, one good and one evil. The righteous one is named Jacob, and the wicked one is named Esau.
+
+> … that every man is accompanied by two angels, one on his right and one on his left, and they are the good inclination and the evil inclination … {{moreh 3.22.8}}
+
+The twins are the two powers that accompany every man from the womb, and Metatron and Sandalphon are here their names. They are called angels because every power that God sends is called an angel {{moreh 2.6.4}}.
+
+## The Firstborn
+
+@| ומזיק בכל בעל רוח סערה, הוא איש שעיר
+And Esau came out first, by means of the blood, and therefore he is “red, all of him like a mantle of hair” (Genesis 25:25): mighty and fierce and strong, like the form of a goat and the form of a demon and a satan, one who does harm in everything, one with a spirit of storm. He is “a hairy man” (Genesis 27:11).
+
+> … and the good inclination is found in him only when his intellect has become whole. Therefore they said that the evil inclination is called “a great king,” and the good inclination is called “a child, poor and wise” … {{moreh 3.22.8}}
+
+The evil inclination comes with a man at his birth, and the intellect becomes whole in him afterward. That is why Esau is the firstborn. Every word said of him is read of this power: *admoni* (אדמוני), red, from *dam*, blood; *aderet* (אדרת), a mantle, as *adir*, mighty; *se’ar* (שער), hair, as *sa’ir* (שעיר), a goat, and the goats are also the demons to whom people sacrificed (Leviticus 17:7); and, with the same sound, *se’arah* (סערה), a storm.
+
+@| הוא בעל המעשה
+“And after that his brother came out, and his hand was holding Esau’s heel” (Genesis 25:26). His hand is his might and his strength, and it cleaves and is tied and held to the wheel of his brother Esau, who is the one of the deed.
+
+@| משתער, וסופו למות
+“Heel” (עקב) is from the word “crooked” (מעוקב), and it is the end of the upper ones. “A hairy man” (שעיר) storms (משתער), and his end is to die.
+
+The hand is the strength of the intellect, and the heel is the lowest edge of imagination. The intellect holds imagination from the moment of birth, and holds it in the place where it touches the earth, in the deed. And Esau is “the one of the deed” {{nefesh 31.5}}, for his name (עשו) is from *asah* (עשה), to do.
+
+@| ואין בכרה ולא ברכה
+“And what use is a birthright to me?” (Genesis 25:32). And it is for this reason, that his end is to die. And although he is the firstborn, “I am on my way to die” (Genesis 25:32), and there is neither birthright nor blessing.
+
+> … and this imagining power is, without doubt, a power of the body … {{moreh 2.36.5}}
+
+Imagination is a power of the body, and it lives as long as the body lives. “I am on my way to die” (Genesis 25:32) is what this power says of itself.
+
+@| והנה עתה לקח את ברכתי".
+The birthright he sold to his brother by an oath; and as for the blessing, his brother tricked him and took it. “Is he rightly named Jacob, that he has tricked me these two times? He took my birthright, and see, now he has taken my blessing” (Genesis 27:36).
+
+@| יעקב חבל נחלתו".
+Because he is a smooth man (איש חלק), and took birthright and blessing, he has a portion (חלק) as well: “For the LORD’s portion is His people, Jacob the share of His inheritance” (Deuteronomy 32:9).
+
+Jacob said to his mother, “and I am a smooth man” (Genesis 27:11), a man without hair. The word *chalak* (חלק), smooth, is written like *chelek* (חלק), a portion. The smooth man is the one who has a portion, and that portion is God.
+
+@| "ויעקב איש תם יושב אהלים" פנימי.
+And although “his hand holds Esau’s heel” (Genesis 25:26) and “the hands are the hands of Esau,” yet “the voice is the voice of Jacob” (Genesis 27:22). And the two of them grow up together, this one outward and that one inward: “And the boys grew up, and Esau was a man who knows hunting, a man of the field,” outward; “and Jacob was an upright man, dwelling in tents” (Genesis 25:27), inward.
+
+The hands are the deed, and the voice is speech. Imagination faces outward, to what the senses hunt, and the intellect sits within. And the two of them grow together, in one man.
+
+## The Blessing
+
+@| אורריך ארור ומברכיך ברוך".
+And even so, Jacob is quick to find game and to bring it to his father Isaac. And the Holy One, blessed be He, cries out against the camel and its rider, and blesses him, that he may receive dew, grain and wine: “Peoples will serve you, nations will bow to you; be lord over your brothers, and the sons of your mother will bow to you. Cursed be those who curse you, and blessed be those who bless you” (Genesis 27:29).
+
+> … “Samael was riding upon it, and the Holy One, blessed be He, laughs at the camel and its rider.” {{moreh 2.30.21}}
+
+The camel is the serpent, which was the size of a camel, and its rider is Samael, the Satan, when they came to lead Eve astray. They are Esau’s side. God cries out against them and blesses Jacob, who came before them and brought his gift to his father.
+
+@| "ודגן ותירוש סמכתיו".
+And when the other came after this, he had received the blessing for himself, and this is that he is honored above him: “I have made him lord over you” (Genesis 27:37). And all his brothers would be his servants, “and all his brothers I have given him as servants” (Genesis 27:37). And that all his needs would be filled, and he would lack nothing, “and with grain and wine I have sustained him” (Genesis 27:37).
+
+@| "הנה משמני הארץ יהיה מושבך ומטל השמים מעל".
+After this, what is left for his brother? “For you then, what can I do, my son?” (Genesis 27:37). Of Jacob it is written, “and he blessed him” (Genesis 27:27), and of Esau it is written, “and he answered” (Genesis 27:39), that is, he gave him an answer to his words, without a blessing. And there is no name there at all, for God is not with him, but only: “See, of the fatness of the earth will your dwelling be, and of the dew of heaven from above” (Genesis 27:39).
+
+In Jacob’s blessing it is said, “And may God give you” (Genesis 27:28). In the answer to Esau none of His Names is spoken.
+
+@| אך לא עליו "וטל השמים מעל".
+He told him the place where he is found, and his matter. And in truth his dwelling is in the fatness of the earth, and the dew of heaven is above him, but not upon him: “and of the dew of heaven from above” (Genesis 27:39).
+
+@| זה בעל כרחו
+And he went on and began to explain his power: “and by your sword you will live” (Genesis 27:40). This is the flame of the sword. “And your brother you will serve” (Genesis 27:40), this one against his will.
+
+To Jacob the dew of heaven was said first, and after it the fatness of the earth. To Esau the earth was said first, and the dew stays above him. And the flame of the sword is “the flame of the sword that turns” before the tree of life (Genesis 3:24). What turns is the sights that change by the working of imagination, now a man and now a woman, now a wind and now an angel {{moreh 1.49.1}}. Imagination lives by this turning, from form to form.
+
+## Who They Are Within a Man
+
+@nefesh 31.6 עד: אשר ידע הסוד בלא ספק
+And now he spoke also of what is handed over between the two of them according to judgment, and this is his saying, “and it will be, when you break loose, you will throw off his yoke from your neck” (Genesis 27:40). This is the yoke of Torah. And so it was rendered by Onkelos, who knew the secret without doubt.
+
+The yoke on Esau’s neck is the yoke of Torah that Jacob bears. As Onkelos renders it, when the children of Jacob transgress the words of the Torah, the yoke comes off Esau. So it is within one man as well: as long as the intellect stands under the yoke of Torah, imagination serves it; when the intellect throws the yoke off, imagination throws it off too.
+
+@| והוא על הברכה אשר ברכו אביו
+And the plain sense is also true of Jacob and Esau, and the hatred stands between them: “And Esau hated Jacob” (Genesis 27:41), and it was over the blessing with which his father blessed him.
+
+@| בשיתוף שם פנים בחלק א' פרק ל"ז
+And Jacob fled from him, and afterward came back with cunning, once he had fathered sons and his strength had grown. And he brings him a gift and gives him a bribe to appease him: “Take, please, my blessing that has been brought to you” (Genesis 33:11), “for he said, I will cover his face with the gift that goes before me, and after that I will see his face; perhaps he will lift up my face” (Genesis 32:21). This is by the shared name “face,” in the first part, chapter 37.
+
+“Face” is also a name for anger, and a name for watching over {{moreh 1.37.2}} {{moreh 1.37.6}}. “I will cover his face” (Genesis 32:21) is: I will appease his anger; and “he will lift up my face” (Genesis 32:21) is: he will pay heed to me. This is how the intellect deals with the inclination. First it flees from it; afterward it grows strong and fathers thoughts; and only then does it come back to it, with cunning and with a great bribe, until the inclination is appeased {{nefesh 30.2}}.
+
+@| ושתי כוחות פחותות מהם תחתונות
+And he took his wives and his two maids and his eleven children, before Benjamin was born and after the birth of Dinah. These are two high and excellent powers, and two powers that are less than they, lower.
+
+@| הנחלקות לי"ב חלקים מעולים
+The two brothers: the human intellect, which is a younger brother to imagination, and with it are the birthright and the blessing, and the sons and the offspring, and the wives and the maids and the daughter. Its offspring are its thoughts, which are divided into twelve excellent parts.
+
+@| היא מחשבת יום הדין
+And it has one daughter only, one thought, which confuses, and which strays with Shechem the son of Hamor. This is the thought of the Day of Judgment.
+
+@| והשפחות שתי רוחות חכמה ובינה רוח עצה וגבורה
+And the wives are two spirits, the spirit of the LORD, and the spirit of knowledge and the fear of the LORD. And the maids are two spirits, the spirit of wisdom and understanding, and the spirit of counsel and might.
+
+The spirits are from the verse “And there will rest upon him the spirit of the LORD, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and the fear of the LORD” (Isaiah 11:2). They are four, two for the wives and two for the maids. From them the intellect fathers its thoughts, as Jacob fathered his sons from his four wives. And Dinah’s name is from *din* (דין), judgment.
+
+![Jacob is the intellect, and his family is the spirits in it and the thoughts it fathers from them](figures/n31_habayit.svg)
+
+@| טובים שניהם כאחת
+And with all this, know that no verse leaves its plain sense, for the revealed and the hidden are both good, as one.
+
+Jacob and Esau were two brothers, and there was hatred between them. The secret does not come in place of the story, and the same words tell of both.
+
+@| ותשכח אל מחללך" (דברים לב' יח').
+And from this the reason has been made plain to you why we, the children of Israel, are “the LORD’s portion” (Deuteronomy 32:9) more than the other nations. It is because we desired wisdom, which is the Torah. And therefore, when we go far from it, God cries out and says, “You have neglected the Rock who bore you, and forgotten the God who gave you birth” (Deuteronomy 32:18).
+
+This is the answer to the question in paragraph 5, why we are His portion. Within one man the portion is given to the intellect, and among the nations it is given to the one that desired wisdom. From here comes the rebuke as well: when Israel go far from the Torah, they go far from that for whose sake they are God’s portion.
+
+@| יבינו לאחריתם" (שם לב' כט').
+And He says, “For they are a nation lost to counsel, and there is no understanding in them” (Deuteronomy 32:28), in place of His saying of us, “a wise and understanding people is this great nation” (Deuteronomy 4:6). And He says, “If they were wise, they would grasp this, they would understand their end” (Deuteronomy 32:29).
+
+@| ורעו אתכם דעה והשכיל" (ירמיה ג' טו').
+So the verse has cried out over our lack of counsel, and of understanding, and of wisdom, and of intellect, and of insight. And for this the song was written, as a witness. But when we return to the LORD in wisdom, the prophet said of us, “And I will give you shepherds after My own heart, and they will shepherd you with knowledge and understanding” (Jeremiah 3:15).
+
+@| "ורחמנא לבא בעי" והוא השכל
+And because no shepherds of knowledge and understanding and intellect were to be found, the Rav revealed what he revealed to one who would receive it from his words; for God’s intention, the thing that is sought from him, is knowledge. “And the Merciful One wants the heart,” and that is the intellect.
+
+“Heart” is also a name for the intellect {{moreh 1.39.6}}, and so it is read here, and so too in “shepherds after My own heart” (Jeremiah 3:15). What God seeks from a man is that he should know Him.
