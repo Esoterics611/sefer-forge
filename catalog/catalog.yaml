@@ -1189,14 +1189,14 @@ works:
     he: המילון
     en: The lexicon
   kicker:
-    he: 117 מונחים
-    en: 117 terms
+    he: 226 מונחים
+    en: 226 terms
   about:
-    he: 117 מונחים של קבלה וחסידות, שכל פירוש בהם נשען על מילים מדויקות במקום מסוים במקורות.
-    en: 117 terms of Kabbalah and Chassidus, each meaning resting on exact words at an address in the sources.
+    he: 226 מונחים של קבלה וחסידות, שכל פירוש בהם נשען על מילים מדויקות במקום מסוים במקורות.
+    en: 226 terms of Kabbalah and Chassidus, each meaning resting on exact words at an address in the sources.
   type_cover:
-    he: [המילון, 117 מונחים]
-    en: [המילון, 117 terms]
+    he: [המילון, 226 מונחים]
+    en: [המילון, 226 terms]
   go:
     he: [המונחים, 'https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md']
     en: [The terms, 'https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md']
