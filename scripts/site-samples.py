@@ -70,7 +70,7 @@ The samples (2026-11-17):
   bottom (Ronnie, 2026-12-25). Kept in git, in whole/pdf/; built by
   python scripts/build-course-he.py --book discourses/011-sodot-hamoreh/whole
   python scripts/proof-pdf.py output/course/sodot-hamoreh.pdf --profile course-volume
-- lexicon: the lexicon in print, 116 A5 pages, thirteen chosen pages and the PDF (Ronnie, 2026-12-25). Kept in git, in knowledge/lexicon-print/:
+- lexicon: the lexicon in print, 124 A5 pages, thirteen chosen pages and the PDF (Ronnie, 2026-12-25). Kept in git, in knowledge/lexicon-print/:
   python scripts/build-lexicon.py
   python scripts/proof-pdf.py output/lexicon/lexicon.pdf
   When the lexicon grows, the count stands in catalog.yaml, both home pages and both Give pages, and the captions' page numbers move.
@@ -160,12 +160,13 @@ SAMPLES = {
     "kitzur-en": (ROOT / "output/kitzur/009-chayei-haolam-haba-en.pdf", "chayei-haolam-haba", "kitzur-en",
                   None, 1240, "chayei-haolam-haba-en.pdf"),
     # Published at Ronnie's word, 2026-12-25 ("one single work ... 1 book that includes all of them"; "publish a new lexicon"): the 36 secrets
-    # as one book, twenty chosen pages and the whole PDF, first on The texts; the lexicon in print, thirteen pages and the PDF.
+    # as one book, twenty chosen pages and the whole PDF, first on The texts; the lexicon in print, thirteen pages and the PDF;
+    # with his explanations from the shiurim the same day ("Publish and merge").
     "sodot-book": (ROOT / "discourses/011-sodot-hamoreh/whole/pdf/sodot-hamoreh.pdf", "sodot-hamoreh", "book",
                    [1, 2, 4, 15, 22, 49, 58, 89, 113, 182, 195, 250, 255, 330, 356, 371, 400, 432, 441, 443], 1240,
                    "sodot-hamoreh.pdf"),
     "lexicon": (ROOT / "knowledge/lexicon-print/lexicon.pdf", "lexicon", "lexicon",
-                [1, 2, 4, 8, 21, 30, 37, 60, 65, 75, 85, 111, 116], 1240, "lexicon.pdf"),
+                [1, 2, 4, 9, 24, 35, 44, 69, 74, 83, 93, 119, 124], 1240, "lexicon.pdf"),
     # Published at Ronnie's word, 2026-12-25 ("publish the three volumes to the site"): סודות מורה הנבוכים (011), whole:
     # chosen pages of each volume (the opening pages, the figures and findings, the back page) and the three PDFs.
     **{f"sodot-{v}": (ROOT / f"discourses/011-sodot-hamoreh/volume-{v}/pdf/sodot-hamoreh-{v}.pdf", "sodot-hamoreh",
