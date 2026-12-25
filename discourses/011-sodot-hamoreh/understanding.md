@@ -422,3 +422,13 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 ## ג, סוד ט: סיפורי התורה (cn 39, st 39)
 - cn 39.2 cites the Ramban: the whole Torah His Names. The first six Names of the 72 turn to "שס"ה יום ולילה מעלה ט"ל": all their letters but one י (computed). עמוד הענן = גלגול הירח = נענוע הדם (295); עמוד האש = הוד עם אש (426). Learners of wisdom turn night to day.
 - st 39.4: בג בג הא הא = טובה (22); בן בן = לעד (104); together נכון (126); מדה כנגד מדה = הענן = המעין = המניע (175); מדה = הדם = גויל = אד דם = אדדם (49).
+
+## ג, סוד י: עבודת השם מאהבה (cn 40, st 40)
+- Equal to all the secrets together; in his hand in potential and in His in act (cn 40.2, st 40.4). He began with it (צלם ודמות) and ends with it.
+- st 40.4: the commandment for its own name; שור וחמור: עלה שור = על ראשי = תורה = אמצעית (611); בשור ובחמור = בוו מחשבות (770); גועה נוער = רגע ועונה (letters, 410).
+- st 40.5: man from a drop: טפה סרוחה = סופה חרטה (letters, 373); seven phrases of 766; שכבת זרע = אלף למד שין דלת יוד (999), טצ"ץ with last צ 900; eight of 345; קרי = יש (310), יש מאין = תהו = שם הגלגל (411). "ממל"ל ... מ"ה א"ם": not opened, printed as it stands.
+- The powers (cn 40.2-40.7): growing, sensing, imagining act by nature and are not judged; the stirring power by nature too, its choice through the mind; reward and providence by the mind alone. Eye, light and sight, all three in act (40.3-40.4).
+- st 40.8: ten above, one who leads and nine: אחד ותשעה = אחדות שעה (letters) = כאחדות השכל = אחדות שלמה = שכינה אחת (794). 40.9-40.10: the war of the two יצרים. 40.11-40.13: the near way is to know the Name; the plain way is good too: barley and wheat, water and wine; the pious of the nations have a share; the World to Come is all degrees.
+- st 40.14-40.16: three ways of the soul, natural, willed, chance; desire, love, craving. Desire stays with the soul for ever.
+- cn 40.6-40.9: mind the one road between him and God; mind to speech to the stirring power to imagination to sense to deed; and up again from desire to life eternal; the soul turns to mind.
+- Passed over: the defence against critics (st 40.8, 40.11, 40.13), the closing song (st 40.18), what he says of his book (st 40.17: ג"ן עד"ן 177 its chapters, זי"ו אח"ד 36 = אל"ה its secrets, both computed), cn 40.10's first words.

@@ -455,7 +455,7 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
         if start == 0:
             BEGUN.append((key, k))
         PRINTED[(key, k)] = end if re.search("[א-ת]", t[end:]) else len(t)
-        piece = STRAY.sub("", t[start:end]).strip()
+        piece = re.sub(r"(?<=[א-ת]) \.(?=\s|$)", ".", STRAY.sub("", t[start:end]).strip())      # a space the decode left before a full stop
         for glued in APART.get((key, k), []):
             piece = piece.replace(glued.replace("|", ""), glued.replace("|", " "))
         for whole in TOGETHER.get((key, k), []):         # words the pointed type broke: written as they are, met with or without spaces

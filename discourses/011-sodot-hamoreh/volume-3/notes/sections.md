@@ -46,3 +46,11 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 ## 9. סיפורי התורה
 | 9.1 | m 3.50; n 39.2 | Every story a Name; the first six Names; cloud and fire, moon and sun, heart and brain; night as day | tables; boxes 295, 426 | ☑ |
 | 9.2 | s 39.4 | Turn it and turn it: בג בג, הא הא; measure for measure; the smallest matter is a Name | boxes 22, 104, 126, 175, 72, 49 | ☑ |
+## 10. עבודת השם מאהבה
+| 10.1 | m 3.54, 3.49; n 40.2; s 40.4 | The end of all ends, in his hand and in His; each commandment for its own name; the ox and the ass | boxes 770, 611, 410 | ☑ |
+| 10.2 | m 3.9; s 40.5-40.6 | What a man is: the drop, and the Name in it; יש מאין; no better than the ass by matter | table; boxes 373, 766, 999, 345, 310, 411 | ☑ |
+| 10.3 | m 1.2, 3.51; n 40.2-40.5; s 40.7 | The body is no friend; growing, sensing, imagining, by nature, neither rewarded nor punished; the eye and the light; the wheat and the womb | table of the powers | ☑ |
+| 10.4 | m 3.22; s 40.8-40.10 | Ten above and ten below; one stands and nine; the war of the two; he who wins and he who loses | table; box 794 | ☑ |
+| 10.5 | m 3.51; s 40.11-40.13 | The near way, to know the Name; barley and wheat, water and wine; a world of degrees | table | ☑ |
+| 10.6 | m 3.17; s 40.14-40.16 | Three ways of the soul: by nature, by will, by chance; desire, love, craving | tables | ☑ |
+| 10.7 | m 3.31, 3.51, 1.68; n 40.6-40.10 | Wake; the mind, the one road; the order of the powers; from desire to life eternal; the soul turned mind; the end | figure chesek | ☑ |

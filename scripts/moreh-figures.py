@@ -29,6 +29,7 @@ shinin       the two shins of the head tefillin, of three heads and of four (ח�
 zricha       where the sun rises along the east through the year, in four walks (סתרי תורה 32.6)
 merkava      what Ezekiel saw, from above down, and the order of his three visions (סתרי תורה 32.9-32.10)
 shirot       the two ways the songs are laid: half-brick over half-brick, or half-brick over brick (סתרי תורה 36.4)
+chesek       seven steps, from desire to life eternal (חיי הנפש 40.8)
 rayon        the eye, the sun and the book, in potential and in act (סתרי תורה 18.5)
 tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
@@ -554,10 +555,24 @@ def shirot():
     return svg(430, 108, body)
 
 
+def chesek():
+    """Seven steps, each brought by the one before it."""
+    names = ["חשק", "לימוד", "דיבור", "שכל", "נבואה", "מציאת חן", "חיי עד"]
+    w, dx, dy, right, base = 480, 66, 26, 474, 208
+    pts, body = [(right, base)], []
+    for k in range(len(names)):
+        x, y = right - dx * k, base - 24 - dy * k
+        pts += [(x, y), (x - dx, y)]
+        body.append(text(x - dx / 2, y - 7, names[k], 15, k in (0, len(names) - 1)))
+    pts.append((right - dx * len(names), base))
+    path = "M" + " L".join(f"{x} {y}" for x, y in pts) + " Z"
+    return svg(w, base + 6, [f'<path d="{path}" fill="{PALE}" stroke="{INK}" stroke-width="1.3"/>'] + body)
+
+
 if __name__ == "__main__":
     VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
                2: (rayon, shevach, esh, tishrei, sulam, lashon),
-               3: (shinin, zricha, merkava, shirot)}
+               3: (shinin, zricha, merkava, shirot, chesek)}
     for n, figures in VOLUMES.items():
         out = OUT / f"volume-{n}" / "figures"
         out.mkdir(parents=True, exist_ok=True)

@@ -15,3 +15,4 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | 7 | 10 (sodot-hamoreh-3-07.pdf) | nothing to change after the first print |
 | 8 | 6 (sodot-hamoreh-3-08.pdf) | nothing to change after the first print |
 | 9 | 5 (sodot-hamoreh-3-09.pdf) | nothing to change after the first print |
+| 10 | 24 (sodot-hamoreh-3-10.pdf) | a stray space before a full stop closed; nothing else to change after the first print |
