@@ -25,6 +25,9 @@ esh          one heat of the fire, six works (the Guide I:53), the likeness סת
 tishrei      the first twenty-two days of the year, the letters of יהו"א (חיי הנפש 21.2)
 sulam        the overflow from the Active Intellect down to the written form, and back (סתרי תורה 29.4)
 lashon       לשון הקדש: the ל two letters, כ and י; the outer letters שכינה, the inner קדוש (סתרי תורה 29.14)
+shinin       the two shins of the head tefillin, of three heads and of four (חיי הנפש 32.5)
+zricha       where the sun rises along the east through the year, in four walks (סתרי תורה 32.6)
+merkava      what Ezekiel saw, from above down, and the order of his three visions (סתרי תורה 32.9-32.10)
 rayon        the eye, the sun and the book, in potential and in act (סתרי תורה 18.5)
 tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
@@ -492,9 +495,55 @@ def lashon():
     return svg(w, 198, body)
 
 
+def shinin():
+    """The letter ש with three heads and with four."""
+    def shin(x0, n):
+        step, top, base = 34, 16, 92
+        w = step * (n - 1)
+        out = [f'<path d="M{x0} {top} V{base - 14} Q{x0} {base} {x0 + 14} {base} H{x0 + w - 14} Q{x0 + w} {base} {x0 + w} {base - 14} V{top}" fill="none" stroke="{INK}" stroke-width="6"/>']
+        out += [f'<line x1="{x0 + step * k}" y1="{top}" x2="{x0 + step * k}" y2="{base}" stroke="{INK}" stroke-width="6"/>' for k in range(1, n - 1)]
+        out += [f'<rect x="{x0 + step * k - 9}" y="{top - 8}" width="18" height="14" fill="{INK}"/>' for k in range(n)]
+        return "".join(out) + text(x0 + w / 2, base + 26, {3: "שלושה ראשים", 4: "ארבעה ראשים"}[n], 15)
+    return svg(330, 124, [shin(200, 4), shin(40, 3)])
+
+
+def zricha():
+    """The horizon of the east, the north on the left of one who faces it: the sun's rising goes to its end and returns, twice in the year."""
+    w, y, left, mid, right = 560, 92, 60, 280, 500
+    body = [f'<line x1="{left - 40}" y1="{y}" x2="{right + 40}" y2="{y}" stroke="{INK}" stroke-width="1.4"/>',
+            text(left - 40, y - 8, "צפון", 14, anchor="end"), text(right + 40, y - 8, "דרום", 14, anchor="start")]
+    for x, name, day in ((left, "תמוז", "היום ארוך"), (mid, "ניסן, תשרי", "היום והלילה שווים"), (right, "טבת", "הלילה ארוך")):
+        body.append(f'<path d="M{x - 15} {y} A15 15 0 0 1 {x + 15} {y} Z" fill="{PALE}" stroke="{INK}" stroke-width="1.2"/>')
+        body.append(text(x, y + 22, name, 15, True) + text(x, y + 42, day, 13))
+    def walk(a, b, up, label):
+        d = 1 if b > a else -1
+        h = 34 if up else 62
+        x1, x2 = a + 22 * d, b - 22 * d
+        return (f'<line x1="{x1}" y1="{h}" x2="{x2 - 8 * d}" y2="{h}" stroke="{INK}" stroke-width="1.2"/>'
+                f'<path d="M{x2} {h} L{x2 - 11 * d} {h - 5} L{x2 - 11 * d} {h + 5} Z" fill="{INK}"/>' + text((a + b) / 2, h - 7, label, 13))
+    body += [walk(mid, left, True, "מניסן עד תמוז"), walk(left, mid, False, "מתמוז עד תשרי"), walk(mid, right, True, "מתשרי עד טבת"), walk(right, mid, False, "מטבת עד ניסן")]
+    return svg(w, 142, body)
+
+
+def merkava():
+    """From above: the man on the throne, parted at the loins; the throne; the firmament; the living beings; the wheels."""
+    rows = [("ממתניו ולמעלה", "כעין החשמל", True), ("ממתניו ולמטה", "כמראה אש ונוגה", True), ("דמות כסא", "כמראה אבן ספיר", False),
+            ("רקיע", "כעין הקרח הנורא", False), ("ארבע חיות", "כעין נחושת קלל", True), ("ארבעה אופנים", "כעין תרשיש", True)]
+    step, x, bw, body = 38, 150, 270, []
+    for k, (name, like, shade) in enumerate(rows):
+        y = 6 + step * k + (10 if k >= 4 else 0) + (10 if k >= 5 else 0)
+        body.append(f'<rect x="{x}" y="{y}" width="{bw}" height="30" fill="{PALE if shade else "white"}" stroke="{INK}" stroke-width="1.1"/>')
+        body.append(text(x + bw - 10, y + 21, name, 16, True, anchor="start") + text(x + 10, y + 21, like, 14, anchor="end"))
+    for a, b, name in ((6, 6 + step * 3 + 30, "השלישית"), (6 + step * 4 + 10, 6 + step * 4 + 40, "הראשונה"), (6 + step * 5 + 20, 6 + step * 5 + 50, "השנייה")):
+        body.append(f'<path d="M{x - 10} {a} H{x - 18} V{b} H{x - 10}" fill="none" stroke="{INK}" stroke-width="1.1"/>')
+        body.append(text(x - 26, (a + b) / 2 + 5, "ההשגה " + name, 14, anchor="start"))
+    return svg(440, 6 + step * 6 + 20, body)
+
+
 if __name__ == "__main__":
     VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
-               2: (rayon, shevach, esh, tishrei, sulam, lashon)}
+               2: (rayon, shevach, esh, tishrei, sulam, lashon),
+               3: (shinin, zricha, merkava)}
     for n, figures in VOLUMES.items():
         out = OUT / f"volume-{n}" / "figures"
         out.mkdir(parents=True, exist_ok=True)

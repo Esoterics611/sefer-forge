@@ -1,0 +1,27 @@
+# סודות מורה הנבוכים, volume 3: the sections, one by one
+
+The tracker (`prompts/section-by-section.md`). A section is done when it was read whole in both books and in the Guide, computed,
+written, read back, checked by script, and its terms given back to the lexicon. State: ☐ to write · ◐ written · ☑ checked.
+Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
+
+| # | Paragraphs | What the text says | Brought in | State |
+|---|---|---|---|---|
+## 0. פתח
+| 0.1 | m 3.51, 3.33; n 30.1-30.3 | Serving from love, and the yoke that wears the יצר down in youth; love the root of every act | | ☑ |
+| 0.2 | n 30.4-30.5 | His poem: from the wise soul down to earth, and the soul's way back | the poem set whole | ☑ |
+| 0.3 | m 3.17, 3.22, 0.10; s 30.4-30.5 | The choice is his; the power that stirs; two at war in the heart; as the blink of an eye | | ☑ |
+## 1. סתרי תורה
+| 1.1 | m 3.0, 1.33; n 31.2-31.3; s 31.6 | The secrets are open, to those whose eyes are; the world as a refiner's crucible; to whom they are given | box 1214 | ☑ |
+| 1.2 | m 3.29, 2.33; n 31.4, 31.7 | The covenant is to know Him; forgetting it, and the hiding of the face; the first two of the ten words | | ☑ |
+| 1.3 | m 3.22; n 31.5-31.6 | Jacob and Esau in one man: mind and imagination; the birthright, the blessing, the two wives and the twelve | table | ☑ |
+| 1.4 | m 0.20, 1.0; n 31.8-31.9; s 31.6 | Hidden and contradicting, one root; the five parts of the Torah; apples of gold; the Torah searches; the Name written plain | | ☑ |
+## 2. מעשה מרכבה
+| 2.1 | m 2.0, 3.1; n 32.2-32.3 | What is joined has one who joins; the four living beings in heaven, on earth, in the kind and in one man; the lion, the ox, the eagle, the man | table | ☑ |
+| 2.2 | m 3.2; n 32.3 | The letter lies still and its point moves it, as soul in body; מזוזה, זה מזה; the half shekel and the six wings | boxes 65, 86 | ☑ |
+| 2.3 | m 3.44; n 32.4 | The tefillin: ציץ a thousand, נזר הקדש, square; head and hand | boxes 1000, 666, 515, 575, 570, 521 | ☑ |
+| 2.4 | n 32.5-32.6 | Blood, and the letters sealed in man; the shin of four heads and of three; four elements and three souls; dust is the mind; שדי on head and hand | figure shinin; table; boxes 44, 45, 829, 700 | ☑ |
+| 2.5 | m 2.26; s 32.3-32.5 | Everything under the First Cause is made; three companies; heaven and earth made as one; the thirty-two paths | boxes 697, 687, 682, 600, 441, 590, 790, 772, 34 | ☑ |
+| 2.6 | m 3.5, 3.7; s 32.6-32.8 | Three times וארא; the year, the month and the day; the sun's walk along the east; gematria, the measure of the earth; letters teach what proofs do not reach | figure zricha; box 39 | ☑ |
+| 2.7 | m 3.2, 3.3; s 32.9-32.12 | All in a vision; the storm from the north; faces and wings; סנדלפון and מטטרון, the knot; the spirit in the wheels | figure merkava; boxes 114, 231, 549, 557, 1000, 314, 500, 600, 1500, 433, 401, 431, 1145, 947, 1044 | ☑ |
+| 2.8 | m 3.7, 2.26; s 32.13-32.14 | The firmament; seven voices; the sapphire; חשמל; the matter of prophecy; light and snow | table; boxes 385, 575, 246, 116, 669, 531, 378, 805, 551, 333 | ☑ |
+| 2.9 | m 3.7; s 32.15-32.16 | The bow; body and soul, each like fire; the image; our matter, the tree of knowledge | table; boxes 378, 521, 174, 506, 301, 634, 639, 293 | ☑ |

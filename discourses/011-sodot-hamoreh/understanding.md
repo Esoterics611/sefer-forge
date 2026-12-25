@@ -369,3 +369,23 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - st 29.11: אותיות הקדש 1232 = התורה האמצעית; a thousand counted one: 233 = עץ החיים. 29.14: ל opened to כי gives שכינה and קדוש, the letters of לשון הקדש. 29.14-29.15: how each letter divides (all computed; the table in the chapter). 29.16: the six orders of קמ"ו, each with its reverse.
 - st 29.17-29.21: beware the slanderer (תלי = מכשף, 440); who calls you by name is not answered; no more than the mind can bear; storm, wind, quake, fire, a still voice; what is received must overflow (m 2.37.5-2.37.6).
 - Gross points Amos 3:8 and Isaiah 50:9 (st 29.3), and the PDF broke the words: joined in print by `together:` in book.yaml.
+
+# חלק שלישי
+
+## The opening of part III (cn 30, st 30)
+- cn 30.2: serving from love is the end of man, and none reaches it without much wisdom and long habit; the yoke of Torah wears the יצר down in youth. 30.4-30.5: the poem, the soul's descent (wise soul, light, living, growing, spheres, sun and moon, four elements) and its way back to the light it was hewn from.
+- st 30.4-30.5: the choice is man's; the power that stirs; two images at war in the heart, each for a time as short as the blink of an eye (ישֻעת written without ו: יש עת).
+
+## ג, סוד א: סתרי תורה (cn 31, st 31)
+- Hidden only from eyes like the bat's; kept back for the weakness of those who receive (m 1.33.2). The world is a refiner's crucible by means of the Torah: צירוף האותיות = שבעים לשונות (1214, with the י written).
+- cn 31.4: "and forsook Me, and broke My covenant": the covenant is to know Him; measure for measure in the verses.
+- cn 31.5-31.6: Jacob and Esau in one man: imagination is the firstborn, mind the younger; the wives and maids the pairs of Isaiah 11:2; the sons his thoughts; Dinah one thought that confuses.
+- cn 31.8: סתר and הסתיר, one root and two builds; five parts of the Torah, all found in each book. 31.9: תורה from לתור, to search out.
+
+## ג, סוד ב: מעשה מרכבה (cn 32, st 32)
+- cn 32.2: what is joined has one who joined it; the faces are grasps of the mind and not looks. 32.3: letter and point as matter and form; the Torah scroll, מגילה, תפילין and מזוזה carry no points; מזוזה = אדני (65), split זה מזה.
+- cn 32.4-32.6: תפילין. ציץ = ד' פרשיות = 1000 (last צ 900); 666 נזר הקדש = הגלגל העשירי = וכף זכות וכף חובה = מלאכי החמר והצורה; ראש יד = תפלה (515); התפלין = ארבעה רמזים = יצר הרע (575); ראש ויד = אש ורוח = אור שדי (521); the shins of four heads and three, 829 and 700.
+  "תפלין" is 570 = יח עולמות; "וי"ח מעלות" (564) not counted. "מ"ם פ"א ר"ש שי"ן" (1021): not found what it is set against.
+- st 32.3-32.16: every reckoning marked in it was computed and holds (the boxes of the chapter), except "התורה לשמה" as Gross prints it (1049; "תורה לשמה" gives 1044) and "ואדע כי כרובים המה" (439; without ו 433). "ביד מלאך פותח" is 601 and is not said to be more.
+- st 32.6: the sun's rising goes along the east to the north by Tammuz, back, to the south by Tevet, back: 91 days and seven and a half hours each (computed: a quarter of 365 days and 6 hours).
+- st 32.14-32.15: חשמל = מלובש = מלחש = רוח הנקדה (378); matter puts off a form and puts one on, and so prophecy.
