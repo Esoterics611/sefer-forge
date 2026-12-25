@@ -8,14 +8,37 @@ title: "The Life of the Soul"
 hebrew_title: "חיי הנפש"
 subtitle: "Rabbi Abraham Abulafia, with an explanation"
 keep_pdf: true
+cover_figure: figures/shaar.svg
+motto: {at: nefesh 10.11, text: "The life of the soul, in truth, is intellect and knowledge and kindness and righteousness", breaks: ["is intellect"]}
+draft_label: "Draft · 17 of the 36 secrets"
+back:
+  lines:
+    - as: lead
+      at: nefesh 40.10
+      text: "The final purpose of the whole Torah is to reach the service of God from love"
+      breaks: ["is to reach"]
+    - as: bhead
+      at: nefesh 10.4
+      text: "Truth and faith are the roots of all that lasts"
+      breaks: ["are the roots"]
+    - as: gains
+      at: nefesh 10.5
+      text: "You will reach what it is possible for a man to reach"
+      items: ["of divine success", "and of the degree of the intellect", "and of the wholeness of man", "and of the final joy"]
+    - at: nefesh 36.5
+      text: "The reward of knowledge is knowledge, just as the reward of a commandment is a commandment"
+      breaks: ["just as"]
+  qr: qr-sefer-forge-he.svg
+  brand: "Sefer Forge"
+  tagline: "The inner Torah, explained with precision and studied with life"
 parts:
   - {numbered: false, files: [01-hakdamah.md]}
-  - {label: "Part One", title: "The Day of the Festival", numbered: false, files: [02-petach-chelek-1.md]}
+  - {label: "Part One", title: "The Day of the Festival", line: {at: nefesh 10.4, text: "There is no divinity in false imaginings, but only in true things that are known by clear proofs", breaks: ["but only"]}, numbered: false, files: [02-petach-chelek-1.md]}
   - restart: true
     files: [03-tzelem-udmut.md, 04-shituf-shem-ben.md, 05-hakise.md, 06-pekida-uzechira.md, 07-hatchala-vesiba.md, 08-malach-vesechel.md, 09-panim-veachor.md, 10-chayei-hanefesh.md, 11-kenafayim.md, 12-shem-hatoar.md, 13-shem-haetzem.md, 14-dibur.md, 15-memshelet-harochev.md, 16-bilbul-hadatot.md]
   - {label: "Part Two", title: "The Day of Shabbat", numbered: false, files: [17-petach-chelek-2.md]}
   - restart: true
     files: [18-koach-ufoal.md, 19-hashevach-haamiti.md, 20-shefa.md, 21-chidush-haolam.md, 22-maase-bereshit.md, 23-shamayim-vaaretz.md, 24-kriat-shem.md, 25-avnei-shayish.md, 26-mayim-elyonim.md, 27-gan-eden.md, 28-moed-shabbat-kipur.md, 29-hanevua.md]
-  - {label: "Part Three", title: "The Day of Atonement", numbered: false, files: [30-petach-chelek-3.md]}
+  - {label: "Part Three", title: "The Day of Atonement", line: {at: nefesh 40.6, text: "Know, and search it out, that no road is left to you between you and God but one, single and alone", breaks: ["that no road", "but one"]}, numbered: false, files: [30-petach-chelek-3.md]}
   - restart: true
     files: [31-sitrei-torah.md, 32-maase-merkava.md, 33-chomer-vetzura.md, 34-haraot-vehatovot.md, 35-tachlit-hayetzira.md, 36-yediat-hashem.md, 37-hanisayon.md, 38-taamei-hamitzvot.md, 39-sipurei-hatorah.md, 40-avodat-hashem-meahava.md]

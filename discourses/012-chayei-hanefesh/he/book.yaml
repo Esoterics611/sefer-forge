@@ -35,14 +35,38 @@ rows:                  # lists and songs the import ran together, a line to a ro
 apart:                 # words the PDF sets without a space
   nefesh 10.11: ["לג').|ורבים"]
 points: drop           # Gross points a few verses; their marks do not come out of the PDF in order, and they are not the author's
+cover_figure: figures/shaar.svg      # the 36 secrets in the author's three days, and in the middle what the life of the soul is (figures/f00.py)
+motto: "חיי הנפש באמת הם השכל והמדע והחסד והצדק"
+motto_ref: "nefesh 10.11"
+draft_label: "טיוטה · 17 מתוך 36 הסודות"      # printed with --draft <chapters> (Ronnie, 2026-12-25: "call it draft ... publish to the site what we have so far")
+back:                      # the outside of the last page: the text's own lines (CLAUDE.md, "back page"); lines chosen by Claude
+  lines:
+    - as: lead
+      at: nefesh 40.10
+      text: "תכלית כוונת כל התורה היא, להגיע אל עבודת השם מאהבה"
+      breaks: ["להגיע אל"]
+    - as: bhead
+      at: nefesh 10.4
+      text: "האמת והאמונה הם שרשי הקיום"
+      breaks: ["הם שרשי"]
+    - as: gains
+      at: nefesh 10.5
+      text: "תגיע אל מה שאפשר לאדם להגיע"
+      items: ["מן ההצלחה האלהית", "ומן המעלה השכלית", "ומן השלמות האנושית", "ומן השמחה התכליתית"]
+    - at: nefesh 36.5
+      text: "שכר מדע, מדע, כמו ששכר מצוה, מצוה"
+      breaks: ["כמו ששכר"]
+  qr: qr-sefer-forge-he.svg
+  brand: "ספר פורג׳"
+  tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"
 parts:
   - {numbered: false, files: [01-hakdamah.md]}
-  - {label: "חלק ראשון", title: "יום מועד", numbered: false, files: [02-petach-chelek-1.md]}
+  - {label: "חלק ראשון", title: "יום מועד", line: {at: nefesh 10.4, text: "ואין אלהות בדמיונות השקריות כי אם באמיתיות הנודעים במופתים ברורים", breaks: ["כי אם"]}, numbered: false, files: [02-petach-chelek-1.md]}
   - restart: true
     files: [03-tzelem-udmut.md, 04-shituf-shem-ben.md, 05-hakise.md, 06-pekida-uzechira.md, 07-hatchala-vesiba.md, 08-malach-vesechel.md, 09-panim-veachor.md, 10-chayei-hanefesh.md, 11-kenafayim.md, 12-shem-hatoar.md, 13-shem-haetzem.md, 14-dibur.md, 15-memshelet-harochev.md, 16-bilbul-hadatot.md]
   - {label: "חלק שני", title: "יום שבת", numbered: false, files: [17-petach-chelek-2.md]}
   - restart: true
     files: [18-koach-ufoal.md, 19-hashevach-haamiti.md, 20-shefa.md, 21-chidush-haolam.md, 22-maase-bereshit.md, 23-shamayim-vaaretz.md, 24-kriat-shem.md, 25-avnei-shayish.md, 26-mayim-elyonim.md, 27-gan-eden.md, 28-moed-shabbat-kipur.md, 29-hanevua.md]
-  - {label: "חלק שלישי", title: "יום כפור", numbered: false, files: [30-petach-chelek-3.md]}
+  - {label: "חלק שלישי", title: "יום כפור", line: {at: nefesh 40.6, text: "ודע וחקור שלא נשאר לך דרך בינך ובין אלהים כי אם אחת מיוחדת לבדה", breaks: ["כי אם אחת"]}, numbered: false, files: [30-petach-chelek-3.md]}
   - restart: true
     files: [31-sitrei-torah.md, 32-maase-merkava.md, 33-chomer-vetzura.md, 34-haraot-vehatovot.md, 35-tachlit-hayetzira.md, 36-yediat-hashem.md, 37-hanisayon.md, 38-taamei-hamitzvot.md, 39-sipurei-hatorah.md, 40-avodat-hashem-meahava.md]

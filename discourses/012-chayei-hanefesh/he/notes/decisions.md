@@ -10,6 +10,9 @@
 | 2026-12-25 | How much of the text | Every word, his introductions, lists of chapters and remarks on his book too: "full text" (in סודות מורה הנבוכים those were passed over) | Claude, by his words |
 | 2026-12-25 | סתרי תורה | Not printed here: this is חיי הנפש alone; the Rambam's words stand only where a passage cannot be understood without them | Claude |
 | 2026-12-25 | The page | A4, the house style of the volumes, black and grey | Claude, as before |
+| 2026-12-25 | Publishing in parts | "let's do it in parts ... take the stuff you have already - call it draft, make pdf in english and hebrew and publish to site so we have so far"; "start them again once you merged and published to site": the finished secrets as a draft, on the site and in `main`; the rest go on being written | Ronnie, in his own words |
+| 2026-12-25 | What the draft holds | The 17 secrets finished by their writers in both languages (1, 6-10, 12-14 of part one; 3-10 of part three); chapters still being written are left out | Claude |
 
 ## Waiting for him
-- Nothing of this is on the site or in `main`; both wait for his word.
+- The draft's 17 secrets have not had their critic yet (a reading by one who did not write them); it comes with the rest.
+- When more secrets are done: does each batch go to the site as it is finished, or only at his word?

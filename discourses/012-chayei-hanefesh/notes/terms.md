@@ -58,7 +58,7 @@
 | דומם, צומח, חי, מדבר | mineral, plant, animal, the one who speaks |
 | המדברים (the school the Rambam disputes with) | the *Medabrim* |
 | זכות / חובה | merit / guilt |
-| צדק; חסד; משפט | justice; kindness; judgment (in Jeremiah 9:23: “kindness, judgment and justice”) |
+| צדק, צדקה; חסד; משפט | righteousness; kindness; judgment (Jeremiah 9:23: “kindness, judgment and righteousness”) |
 | חשק; תשוקה; תאוה; אהבה | desire; longing; craving; love (חושק, חשוק: the one who desires, the one desired) |
 | הכח הצומח / החיוני / המרגיש / המדמה / המתעורר / השכלי | the growing / vital / sensing / imagining / stirring / understanding power |
 | רשות | authority |

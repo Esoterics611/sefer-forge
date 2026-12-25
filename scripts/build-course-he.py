@@ -835,6 +835,14 @@ def back_page(b: dict) -> str:
             f'<p class="bn">{html.escape(b["brand"])}</p><p class="tg">{html.escape(b["tagline"])}</p></div></div></section>')
 
 
+NUMS: list[int] = []                                   # the number of each numbered chapter printed, in order
+DRAFT: set[int] = set()                                # --draft 3,8,10: a draft of these chapters alone (by their file numbers), the rest left out
+
+
+def drafted(f: str) -> bool:
+    return not DRAFT or int(Path(f).name[:2]) in DRAFT
+
+
 def build(pages: list[int | None] | None = None, only: int | None = None, chapter: int | None = None) -> tuple[Path, list[tuple[str, str]]]:
     """The whole book, or with `only` = K one titled part (its chapters keep their numbers in the book; the
     opening goes with the first part, the closing tables with the last) as a draft of its own; with `chapter` = N
@@ -879,6 +887,7 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
             how["_next"] = [(key, keys[keys.index(k) + j]) for j in range(1, how["next"] + 1)]
     PRINTED.clear()
     BEGUN.clear()
+    NUMS.clear()
     unwritten = False
     one = ""
     secs, toc, n = [], [], 0
@@ -892,7 +901,8 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
                 continue
         if part.get("restart"):                        # a book of several (`joins:`): each part counts its chapters from the first
             n = 0
-        if part.get("title") and not (chapter is not None and book.get("by_file")):
+        near = files + (book["parts"][i + 1]["files"] if i + 1 < len(book["parts"]) and book["parts"][i + 1].get("restart") else [])
+        if part.get("title") and not (chapter is not None and book.get("by_file")) and any(drafted(f) for f in near):
             toc.append(("part", part["title"]))
             intro = "".join(f"<p>{html.escape(p)}</p>" for p in part.get("intro", []))
             if part.get("names"):                      # the part's names in the works, each with the work it is from
@@ -906,13 +916,17 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
                 n += 1 if part.get("numbered", True) else 0
                 unwritten = True
                 continue
-            if not (BOOK / f).exists():
-                print(f"  not written yet: {f}", file=sys.stderr)
+            if not (BOOK / f).exists() or not drafted(f):
+                if not DRAFT:
+                    print(f"  not written yet: {f}", file=sys.stderr)
+                n += 1 if part.get("numbered", True) and book.get("by_file") else 0       # a secret keeps its number
                 unwritten = True
                 continue
             numbered = part.get("numbered", True)
             if numbered:
                 n += 1
+            if numbered:
+                NUMS.append(n)
             t, b = chapter_html(BOOK / f, n if numbered else None, book.get("label"))
             if chapter is not None:
                 one = t
@@ -923,12 +937,13 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
             coverage(key, complete=not unwritten, prints=(book.get("prints") or {}).get(key))
     rows = []
     k = 0
+    nums = iter(NUMS)
     counted = book.get("joins") or any(p.get("restart") for p in book["parts"])      # the parts count their chapters each from the first
-    labels = iter([(p["label"], p.get("names")) for p in book["parts"] if p.get("title")] if counted else [])
+    labels = iter([(p["label"], p.get("names")) for i, p in enumerate(book["parts"]) if p.get("title") and any(drafted(f) for q in book["parts"][i:i + 2] for f in q.get("files", []))] if counted else [])
     for j, (kind, t) in enumerate(toc):
         pg = (pages[j] or "") if pages else ""
         if kind == "ch":
-            k += 1
+            k = next(nums)
         if kind == "part" and counted:
             k = 0
             t = f"{next(labels)[0]}: {t}"
@@ -937,7 +952,7 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
                     f'<span class="dots"></span><span class="pg">{pg}</span></li>')
     fig = cover_figure(book["cover_figure"]) if book.get("cover_figure") else ""
     cover = (f'<section class="cover{" pic" if fig else ""}{" joined" if book.get("joins") else ""}"><p class="bs">בס"ד</p><p class="t">{html.escape(book["title"])}</p>'
-             f'<p class="s">{html.escape(book["subtitle"])}</p>'
+             f'<p class="s">{html.escape(book["subtitle"])}</p>' + (f'<p class="dr">{html.escape(book["draft_label"])}</p>' if DRAFT else "")
              + fig + "".join(f'<p class="w">{html.escape(w)}</p>' for w in book.get("works", []))
              + (f'<p class="w">{html.escape((book.get("label", "פרק") + " " + heb(chapter) + ": " if chapter and not book.get("by_file") else "") + one)}</p>' if chapter is not None else "")
              + (f'<p class="m">{broken(book["motto"], book.get("motto_breaks", []))}</p>' if book.get("motto") else "")
@@ -951,7 +966,7 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
            + "".join(secs)
            + (back_page(book["back"]) if book.get("back") and only is None and chapter is None else "") + "</body></html>")
     (OUT / "html").mkdir(parents=True, exist_ok=True)
-    base = book.get("name", NAME)
+    base = book.get("name", NAME) + ("-draft" if DRAFT else "")
     name = f"{base}-{chapter:02}" if chapter is not None else base if only is None else f"{base}-part{only}"
     h = OUT / "html" / f"{name}.html"
     h.write_text(doc, encoding="utf-8")
@@ -972,6 +987,7 @@ def main(argv: list[str]) -> int:
     global BOOK, HTML_ONLY
     HTML_ONLY = "--html" in argv or "--check" in argv
     only = int(argv[argv.index("--part") + 1]) if "--part" in argv else None
+    DRAFT.update(int(x) for x in (argv[argv.index("--draft") + 1].split(",") if "--draft" in argv else []))
     if "--book" in argv:
         BOOK = (Path.cwd() / argv[argv.index("--book") + 1]).resolve()
     chapter = int(argv[argv.index("--chapter") + 1]) if "--chapter" in argv else None

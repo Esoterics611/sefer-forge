@@ -90,6 +90,106 @@ works:
       en: ['From desire to life eternal (p. 441)', 'Desire brings to learning, learning to speech, speech to mind, mind to prophecy, prophecy to finding favour, and favour to life eternal.']
     - he: ['הכריכה האחורית (עמ׳ 443)', 'בלשון הספרים עצמם: ״הנבואה היא עניין שכולו אהבה״.']
       en: ['Back cover (p. 443)', 'In the books’ own words: “prophecy is a thing that is all love.”']
+- slug: chayei-hanefesh
+  title:
+    he: 'חיי הנפש · טיוטה'
+    en: 'The Life of the Soul · Draft'
+  subtitle:
+    he: לרבי אברהם אבולעפיה, עם ביאור, בעברית ובאנגלית
+    en: 'חיי הנפש · לרבי אברהם אבולעפיה'
+  kicker:
+    he: ספר · טיוטה · A4 · 148 עמודים בעברית, 185 באנגלית
+    en: Book · Draft · A4 · 185 pages in English, 148 in Hebrew
+  badge:
+    he: עברית · English
+    en: English · עברית
+  about:
+    he: 'מה אדם יכול לדעת על נפשו ועל השם, ואיך: אילו מופתים נאמנים, מה מותר לומר על השם, למה יש רע, מהי ההשגחה, מהו ניסיון, ומהי עבודה מאהבה. ר'' אברהם אבולעפיה כתב את חיי הנפש על שלושים ושישה סודות שמצא במורה הנבוכים לרמב"ם. בטיוטה שבעה עשר סודות; לשונו של אבולעפיה בהם באה כולה, בקטעים קצרים, ותחת כל קטע ביאור, עם לוחות וציורים. שאר הסודות בכתיבה. הנוסח הוא של מהדורת אמנון גרוס.'
+    en: 'What a person can know of his soul and of God, and how: which proofs can be trusted, what may be said of God, why there is evil, what providence is, what a trial is, and what it is to serve from love. R. Avraham Abulafia wrote Chayei HaNefesh on thirty-six secrets he found in the Rambam''s Guide for the Perplexed. The draft has seventeen of them. In each, Abulafia''s text is there in full, in short passages, with an explanation under each passage, and tables and drawings. The other secrets are being written. The text is that of Amnon Gross''s edition, translated here into English.'
+  card: {he: [he/1, he/6], en: [en/1, en/8]}
+  en_order: [en, he]
+  docs:
+  - key: he
+    tab:
+      he: עברית
+      en: Hebrew
+    note:
+      he: 13 מתוך 148 עמודים · A4
+      en: Hebrew · A4 · 13 of 148 pages
+    name:
+      he: חיי הנפש, טיוטה
+      en: 'The Life of the Soul, draft, in Hebrew'
+    dir: samples/chayei-hanefesh/
+    prefix: he
+    pdf: samples/chayei-hanefesh/chayei-hanefesh-draft.pdf?v=148
+    pages:
+    - he: ['השער (עמ׳ 1)', 'שלושים ושישה הסודות סביב, בשלושת ה"ימים" של המחבר, ובאמצע דבריו: "חיי הנפש באמת הם השכל והמדע והחסד והצדק".']
+      en: ['Front page (p. 1)', 'The thirty-six secrets round about, in the author’s three “days”, and in the middle his words: “the life of the soul, in truth, is intellect and knowledge and kindness and righteousness.”']
+    - he: ['תוכן העניינים (עמ׳ 2)', 'שבעה עשר הסודות שבטיוטה, כל אחד במספרו.']
+      en: ['Contents (p. 2)', 'The seventeen secrets of the draft, each under its own number.']
+    - he: ['צלם ודמות (עמ׳ 4)', 'הסוד הראשון. דברי אבולעפיה לאורך הקו, ומתחתם הביאור.']
+      en: ['Image and likeness (p. 4)', 'The first secret. Abulafia’s words along the rule, and the explanation under them.']
+    - he: ['שלוש השגות ושלושה חיבורים (עמ׳ 6)', 'הרגש, דמיון ושכל: "דמות" היא השגת הדמיון, ו"צלם" הוא השכל.']
+      en: ['Three ways of grasping (p. 6)', 'Sense, imagination and intellect: “likeness” is the grasp of the imagination, and “image” is the intellect.']
+    - he: ['חיי הנפש (עמ׳ 24)', 'הסוד שנתן לספר את שמו: השאלות על הנפש, ולמה התורה תלויה בהן.']
+      en: ['The life of the soul (p. 24)', 'The secret that gave the book its name: the questions about the soul, and why the Torah hangs on them.']
+    - he: ['ארבע השאלות (עמ׳ 32)', 'יש, מה, איך ולמה, וכולן מכוונות אל האחרונה: למה נבראתי.']
+      en: ['The four questions (p. 32)', 'Is it, what, how and why; and all of them lead to the last: why I was created.']
+    - he: ['שלושה עדים (עמ׳ 39)', 'המורגש, המושכל והמקובל, ובמה כל אחד מהם טועה; והדמיון, עד שאין מאמינים לו לבדו.']
+      en: ['Three witnesses (p. 39)', 'What is sensed, what is understood and what is received, and how each one errs; and imagination, a witness not believed alone.']
+    - he: ['מה נאמר על השם (עמ׳ 51)', 'חמישה מיני תואר, ורק האחרון, תואר המעשה, ראוי לו.']
+      en: ['What may be said of God (p. 51)', 'The five kinds of attribute, and only the last, the attribute of an act, is fit for Him.']
+    - he: ['שלושה דברים קיימים לעד (עמ׳ 97)', 'מתוך סוד ידיעת השם והשגחתו: המין, כל איש בזמנו, והמצליח, שנפשו נשארת.']
+      en: ['Three things that endure (p. 97)', 'From the secret of God’s knowledge and providence: the kind, each man for his time, and the one who succeeds, whose soul remains.']
+    - he: ['ראשון ואחרון (עמ׳ 110)', 'מתוך סוד הניסיון: סולם הסיבות. היורד בו מתחיל בשם, והעולה בו מגיע אליו.']
+      en: ['First and last (p. 110)', 'From the secret of the trial: the ladder of causes. One who goes down it begins from God, and one who goes up it comes to Him.']
+    - he: ['עבודת השם מאהבה (עמ׳ 131)', 'הסוד האחרון, השקול כנגד כל הסודות.']
+      en: ['Serving God from love (p. 131)', 'The last secret, which weighs as much as all the others.']
+    - he: ['שבע מדרגות (עמ׳ 144)', 'מן החשק ועד חיי עד: כל מדרגה מביאה את זו שאחריה.']
+      en: ['Seven steps (p. 144)', 'From desire to life eternal: each step brings the one after it.']
+    - he: ['גב הכריכה (עמ׳ 148)', 'משורות הספר: "האמת והאמונה הם שרשי הקיום".']
+      en: ['Back page (p. 148)', 'Lines of the book: “Truth and faith are the roots of all that lasts.”']
+  - key: en
+    tab:
+      he: English
+      en: English
+    note:
+      he: אנגלית · 13 מתוך 185 עמודים
+      en: English · A4 · 13 of 185 pages
+    name:
+      he: חיי הנפש, טיוטה, באנגלית
+      en: The Life of the Soul, draft
+    dir: samples/chayei-hanefesh/
+    prefix: en
+    pdf: samples/chayei-hanefesh/chayei-hanefesh-draft-en.pdf?v=185
+    ltr: true
+    pages:
+    - he: ['השער (עמ׳ 1)', 'שלושים ושישה הסודות סביב, בשלושת ה"ימים" של המחבר, ובאמצע דבריו: "חיי הנפש באמת הם השכל והמדע והחסד והצדק".']
+      en: ['Front page (p. 1)', 'The thirty-six secrets round about, in the author’s three “days”, and in the middle his words: “the life of the soul, in truth, is intellect and knowledge and kindness and righteousness.”']
+    - he: ['תוכן העניינים (עמ׳ 2)', 'שבעה עשר הסודות שבטיוטה, כל אחד במספרו.']
+      en: ['Contents (p. 2)', 'The seventeen secrets of the draft, each under its own number.']
+    - he: ['צלם ודמות (עמ׳ 4)', 'הסוד הראשון. דברי אבולעפיה לאורך הקו, ומתחתם הביאור.']
+      en: ['Image and likeness (p. 4)', 'The first secret. Abulafia’s words along the rule, and the explanation under them.']
+    - he: ['שלוש השגות ושלושה חיבורים (עמ׳ 7)', 'הרגש, דמיון ושכל: "דמות" היא השגת הדמיון, ו"צלם" הוא השכל.']
+      en: ['Three ways of grasping (p. 7)', 'Sense, imagination and intellect: “likeness” is the grasp of the imagination, and “image” is the intellect.']
+    - he: ['חיי הנפש (עמ׳ 30)', 'הסוד שנתן לספר את שמו: השאלות על הנפש, ולמה התורה תלויה בהן.']
+      en: ['The life of the soul (p. 30)', 'The secret that gave the book its name: the questions about the soul, and why the Torah hangs on them.']
+    - he: ['ארבע השאלות (עמ׳ 41)', 'יש, מה, איך ולמה, וכולן מכוונות אל האחרונה: למה נבראתי.']
+      en: ['The four questions (p. 41)', 'Is it, what, how and why; and all of them lead to the last: why I was created.']
+    - he: ['שלושה עדים (עמ׳ 50)', 'המורגש, המושכל והמקובל, ובמה כל אחד מהם טועה; והדמיון, עד שאין מאמינים לו לבדו.']
+      en: ['Three witnesses (p. 50)', 'What is sensed, what is understood and what is received, and how each one errs; and imagination, a witness not believed alone.']
+    - he: ['מה נאמר על השם (עמ׳ 66)', 'חמישה מיני תואר, ורק האחרון, תואר המעשה, ראוי לו.']
+      en: ['What may be said of God (p. 66)', 'The five kinds of attribute, and only the last, the attribute of an act, is fit for Him.']
+    - he: ['שלושה דברים קיימים לעד (עמ׳ 123)', 'מתוך סוד ידיעת השם והשגחתו: המין, כל איש בזמנו, והמצליח, שנפשו נשארת.']
+      en: ['Three things that endure (p. 123)', 'From the secret of God’s knowledge and providence: the kind, each man for his time, and the one who succeeds, whose soul remains.']
+    - he: ['ראשון ואחרון (עמ׳ 138)', 'מתוך סוד הניסיון: סולם הסיבות. היורד בו מתחיל בשם, והעולה בו מגיע אליו.']
+      en: ['First and last (p. 138)', 'From the secret of the trial: the ladder of causes. One who goes down it begins from God, and one who goes up it comes to Him.']
+    - he: ['עבודת השם מאהבה (עמ׳ 164)', 'הסוד האחרון, השקול כנגד כל הסודות.']
+      en: ['Serving God from love (p. 164)', 'The last secret, which weighs as much as all the others.']
+    - he: ['שבע מדרגות (עמ׳ 180)', 'מן החשק ועד חיי עד: כל מדרגה מביאה את זו שאחריה.']
+      en: ['Seven steps (p. 180)', 'From desire to life eternal: each step brings the one after it.']
+    - he: ['גב הכריכה (עמ׳ 185)', 'משורות הספר: "האמת והאמונה הם שרשי הקיום".']
+      en: ['Back page (p. 185)', 'Lines of the book: “Truth and faith are the roots of all that lasts.”']
 - slug: lexicon
   title:
     he: המילון

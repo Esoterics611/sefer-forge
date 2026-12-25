@@ -55,7 +55,7 @@ body { margin: 0; font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-si
 .parttitle { break-before: page; break-after: page; padding-top: 58mm; text-align: center; hyphens: none; }
 .parttitle .pn { font-size: 16pt; color: var(--soft); margin: 0 0 3mm; text-align: center; }
 .parttitle h1 { font-size: 36pt; border: 0; margin: 0 0 10mm; text-align: center; }
-.pline { margin: 20mm auto 0; padding-top: 10mm; border-top: 0.8pt solid var(--rule); max-width: 125mm; text-align: center; }
+.pline { margin: 20mm auto 0; padding-top: 10mm; border-top: 0.8pt solid var(--rule); max-width: 145mm; text-align: center; }
 .pline p { text-align: center; }
 .pline p:first-child { font-size: 18pt; line-height: 1.5; margin: 0 0 1.5mm; }
 .pline .qs { font-size: 11pt; color: var(--soft); margin: 0; }
@@ -127,3 +127,5 @@ figcaption { font-size: 11.5pt; color: var(--soft); margin-top: 2mm; text-align:
 .back .qr svg { display: block; width: 100%; height: auto; }
 .back .bn { font-weight: bold; font-size: 18pt; }
 .back .tg { font-size: 13pt; color: var(--soft); }
+.cover .dr { font-size: 15pt; text-align: center; margin: 5mm auto 0; }
+.cover.pic .dr { margin: -3mm auto 0; }

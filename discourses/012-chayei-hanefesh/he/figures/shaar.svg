@@ -95,13 +95,13 @@
 <text transform="translate(510.3 251.3) rotate(54.1)" font-size="18" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111" font-weight="bold">ם</text>
 <text transform="translate(514.7 257.7) rotate(56.5)" font-size="18" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111" font-weight="bold">ו</text>
 <text transform="translate(517.8 262.5) rotate(58.3)" font-size="18" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111" font-weight="bold">י</text>
-<text transform="translate(273.7 273.7) rotate(0.0)" font-size="22" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111" font-weight="bold">השכל</text>
+<text transform="translate(272.3 272.3) rotate(0.0)" font-size="22" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111" font-weight="bold">השכל</text>
 <line x1="360.0" y1="282.0" x2="360.0" y2="194.0" stroke="#111" stroke-width="1"/>
-<text transform="translate(273.7 446.3) rotate(0.0)" font-size="22" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111" font-weight="bold">המדע</text>
+<text transform="translate(272.3 447.7) rotate(0.0)" font-size="22" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111" font-weight="bold">המדע</text>
 <line x1="438.0" y1="360.0" x2="526.0" y2="360.0" stroke="#111" stroke-width="1"/>
-<text transform="translate(446.3 446.3) rotate(0.0)" font-size="22" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111" font-weight="bold">החסד</text>
+<text transform="translate(447.7 447.7) rotate(0.0)" font-size="22" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111" font-weight="bold">החסד</text>
 <line x1="360.0" y1="438.0" x2="360.0" y2="526.0" stroke="#111" stroke-width="1"/>
-<text transform="translate(446.3 273.7) rotate(0.0)" font-size="22" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111" font-weight="bold">הצדק</text>
+<text transform="translate(447.7 272.3) rotate(0.0)" font-size="22" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111" font-weight="bold">הצדק</text>
 <line x1="282.0" y1="360.0" x2="194.0" y2="360.0" stroke="#111" stroke-width="1"/>
 <text transform="translate(360.0 360.0) rotate(0.0)" font-size="1" text-anchor="middle" dy="0.33em" direction="rtl" fill="#111"></text>
 <text x="360" y="356" font-size="36" text-anchor="middle" direction="rtl" font-weight="bold" fill="#111">חיי</text>

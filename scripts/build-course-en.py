@@ -337,11 +337,12 @@ def build(folder: Path, chapter: int | None, pages: list | None, html_only: bool
     book, base = setup(folder)
     theirs = english(folder)
     secs, toc, n, one = [], [], 0, ""
-    for part in book["parts"]:
+    for i, part in enumerate(book["parts"]):
         files = part.get("files", [])
+        near = files + (book["parts"][i + 1]["files"] if i + 1 < len(book["parts"]) and book["parts"][i + 1].get("restart") else [])
         if part.get("restart"):
             n = 0
-        if part.get("title") and chapter is None:
+        if part.get("title") and chapter is None and any(B.drafted(f) for f in near):
             toc.append(("part", f"{part['label']}: {part['title']}"))
             line = part.get("line")
             pl = f'<div class="pline"><p>{lined(line["text"], line.get("breaks"))}</p><p class="qs">{words_of(line, theirs, "part")}</p></div>' if line else ""
@@ -350,6 +351,8 @@ def build(folder: Path, chapter: int | None, pages: list | None, html_only: bool
             numbered = part.get("numbered", True)
             n += numbered
             if chapter is not None and int(f[:2]) != chapter:
+                continue
+            if not B.drafted(f):
                 continue
             if not (folder / f).exists():
                 print(f"  not written yet: {f}", file=sys.stderr)
@@ -364,10 +367,12 @@ def build(folder: Path, chapter: int | None, pages: list | None, html_only: bool
                    for j, (k, t) in enumerate(toc))
     fig = f'<figure class="cfig">{(folder / book["cover_figure"]).read_text(encoding="utf-8")}</figure>' if book.get("cover_figure") and (
         folder / book["cover_figure"]).exists() else ""
+    for x, y in (("#111", "#000"), ("#444", "#4a4a4a"), ("#e8e8e8", "#efefef")):       # the volume's own palette
+        fig = fig.replace(x, y)
     m = book.get("motto")
     cover = (f'<section class="cover{" pic" if fig else ""}"><p class="bs"><span class="he" dir="rtl">בס"ד</span></p><p class="t">{lined(book["title"], book.get("title_breaks"))}</p>'
              + (f'<p class="ht"><span class="he" dir="rtl">{html.escape(book["hebrew_title"])}</span></p>' if book.get("hebrew_title") else "")
-             + f'<p class="s">{html.escape(book["subtitle"])}</p>{fig}'
+             + f'<p class="s">{html.escape(book["subtitle"])}</p>' + (f'<p class="dr">{html.escape(book["draft_label"])}</p>' if B.DRAFT else "") + fig
              + (f'<p class="w">{html.escape(one)}</p>' if chapter is not None else
                 f'<p class="m">{lined(m["text"], m.get("breaks"))}</p><p class="mc">{words_of(m, theirs, "cover")}</p>' if m else "") + "</section>")
     toc_html = "" if chapter is not None else f'<section class="toc"><h1 class="tt">Contents</h1><ol>{rows}</ol></section>'
@@ -384,7 +389,7 @@ def build(folder: Path, chapter: int | None, pages: list | None, html_only: bool
     doc = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(book["title"])}</title>'
            f'<link rel="stylesheet" href="../../../templates/course-en.css"></head><body>{cover}{toc_html}{"".join(secs)}{back}</body></html>')
     (OUT / "html").mkdir(parents=True, exist_ok=True)
-    name = book["name"] + (f"-{chapter:02}" if chapter is not None else "")
+    name = book["name"] + ("-draft" if B.DRAFT else "") + (f"-{chapter:02}" if chapter is not None else "")
     h, pdf = OUT / "html" / f"{name}.html", OUT / f"{name}.pdf"
     h.write_text(doc, encoding="utf-8")
     if not html_only:
@@ -398,6 +403,7 @@ def main(argv: list[str]) -> int:
     folder = (Path.cwd() / argv[argv.index("--book") + 1]).resolve()
     chapter = int(argv[argv.index("--chapter") + 1]) if "--chapter" in argv else None
     html_only = "--check" in argv or "--html" in argv
+    B.DRAFT.update(int(x) for x in (argv[argv.index("--draft") + 1].split(",") if "--draft" in argv else []))      # these chapters alone, a draft
     pdf, toc = build(folder, chapter, None, html_only)
     if B.PROBLEMS:
         print("\n".join(dict.fromkeys(B.PROBLEMS)))
@@ -416,7 +422,7 @@ def main(argv: list[str]) -> int:
             print("no page found for: " + "; ".join(t for (_, t), p in zip(toc, want) if not p))
         pdf, _ = build(folder, None, want, False)
     print(f"→ {pdf.relative_to(ROOT)}")
-    if yaml.safe_load((folder / "book.yaml").read_text(encoding="utf-8")).get("keep_pdf") and chapter is None:
+    if yaml.safe_load((folder / "book.yaml").read_text(encoding="utf-8")).get("keep_pdf") and chapter is None and not B.DRAFT:
         (folder / "pdf").mkdir(exist_ok=True)
         shutil.copyfile(pdf, folder / "pdf" / pdf.name)
         print(f"  kept: {(folder / 'pdf' / pdf.name).relative_to(ROOT)}")

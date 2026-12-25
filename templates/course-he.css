@@ -277,3 +277,5 @@ h2.newpage { break-before: page; }
 .volume .nusach.rowed.shir p { display: flex; justify-content: center; gap: 9mm; text-align: center; margin: 0 0 0.6mm; }
 .volume .nusach.rowed.shir p span:not(.pn) { flex: 0 0 62mm; }
 .volume .nusach.rowed.shir p .pn { position: absolute; right: 0; margin: 0; }
+.cover .dr { font-family: "Frank Ruhl Libre", serif; font-size: 14pt; color: var(--ink); max-width: none; margin: 5mm auto 0; }
+.cover.pic .dr { margin: -3mm auto 0; }

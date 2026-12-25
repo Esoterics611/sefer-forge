@@ -127,7 +127,7 @@ And for this reason your ideas were thrown into confusion; for it is not possibl
 This doubt is a sign. A man who fears that tomorrow someone will prove the opposite to him has not yet had a proof in his hand. He had a belief that the imagination pictured for him. It is for him to go back and seek the thing in one of the three kinds.
 
 @| אין להם עמידה כלל
-Therefore you need to establish the truth in everything you seek, and not to be left in doubt about any belief that is a cornerstone of the Torah and one of the foundations of the divine tradition. For truth and faith are the roots of lasting, and their opposites have no standing at all.
+Therefore you need to establish the truth in everything you seek, and not to be left in doubt about any belief that is a cornerstone of the Torah and one of the foundations of the divine tradition. For truth and faith are the roots of all that lasts, and their opposites have no standing at all.
 
 ## True and Firm
 
@@ -499,7 +499,7 @@ But the life of the soul, in truth, is intellect and knowledge and kindness and 
 | kindness | cruelty |
 | righteousness | wickedness |
 
-Two of them are in knowing and two in doing, and all of them stand in one verse: “to understand and to know Me, that I am the LORD who does kindness, justice and righteousness in the land” (Jeremiah 9:23).
+Two of them are in knowing and two in doing, and all of them stand in one verse: “to understand and to know Me, that I am the LORD who does kindness, judgment and righteousness in the land” (Jeremiah 9:23).
 
 @| הוא מות הוא עונש לנפש
 And these themselves are in truth the reward and the punishment. For righteousness, which is life, is a reward to the soul, and wickedness, which is death, is a punishment to the soul.

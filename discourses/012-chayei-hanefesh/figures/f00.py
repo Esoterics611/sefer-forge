@@ -61,9 +61,9 @@ def shaar(L):
             if ch != " ":
                 put(r, deg, ch, size, True, turn=deg + 180 if low else deg)
             pos += n
-    four = [("השכל", "Intellect"), ("המדע", "Knowledge"), ("החסד", "Kindness"), ("הצדק", "Justice")]
+    four = [("השכל", "Intellect"), ("המדע", "Knowledge"), ("החסד", "Kindness"), ("הצדק", "Righteousness")]
     for i, t in enumerate(four):
-        put(122, s * (i * 90 + 45), f.s(t), 22 if L == "he" else 19.5, True)
+        put(124, s * (i * 90 + 45), f.s(t), 22 if L == "he" else (16.5 if len(t[1]) > 10 else 19.5), True)
         a = math.radians(i * 90)
         f.out.append(f'<line x1="{c + 78 * math.sin(a):.1f}" y1="{c - 78 * math.cos(a):.1f}" x2="{c + 166 * math.sin(a):.1f}" y2="{c - 166 * math.cos(a):.1f}" stroke="{INK}" stroke-width="1"/>')
     for i, row in enumerate(["חיי", "הנפש"] if L == "he" else ["The Life", "of the Soul"]):
