@@ -22,6 +22,9 @@ twice:                 # Gross prints his pages פא-פג again as פד-פו, le
 lines: ["nefesh 17.8-17.9"]     # the import cut a verse in two between these paragraphs: printed as one
 charts:                          # a drawing the import flattened, set as Gross prints it
   sitrei 17.2: {set: "חלק שלם | נפש משלים / שני נקרא | אצל ראשון / לב כל עלם | בשמו מעלים / שפע נברא | בדמות לחשון / קניין גלם | כל חי מכלים / כי בגבורה | הומת שמשון / בדמות צלם | תחתיו כוללים / סתרי תורה | שבעים לשון"}
+  sitrei 29.22: {set: "השכל ילוד אשה והנבא | ווים והאים ילבשו עורות / הן הם יפתוך ואם תאבה | יודים והאים יבראו צורות"}
+together:                        # a verse Gross points: its type broke the words apart
+  sitrei 29.3: ["אריה שאג מי לא יירא אדני יהוה דבר מי לא ינבא", "הן אדני יהוה יעזר לי מי הוא ירשיעני"]
 points: drop          # Gross points a few verses; their marks do not come out of the PDF in order, and they are not the author's
 parts:
   - numbered: false

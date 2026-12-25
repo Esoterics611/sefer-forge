@@ -303,6 +303,7 @@ LINES: dict[tuple[str, str], int] = {}                 # book.yaml `lines:`, e.g
 FIGURE_LETTER = re.compile(r"[א-ת]")                    # a cell of one bare letter: the figure beside the lines
 CHARTS: dict[tuple[str, str], dict] = {}               # book.yaml `charts:`, a chart the import set short
 APART: dict[tuple[str, str], list[str]] = {}           # book.yaml `apart:`, words the decode ran together
+TOGETHER: dict[tuple[str, str], list[str]] = {}        # book.yaml `together:`, words the decode of pointed type broke apart
 TWICE: set[tuple[str, str]] = set()                     # paragraphs the edition prints a second time, letter for letter (`twice:`)
 WITHIN: set[tuple[str, str]] = set()                    # paragraphs set whole in the list of the one before (`all:`, `with:`)
 ABSORBED: set[tuple[str, str]] = set()                 # paragraphs whose chart is set as rows of the one before
@@ -457,6 +458,8 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
         piece = STRAY.sub("", t[start:end]).strip()
         for glued in APART.get((key, k), []):
             piece = piece.replace(glued.replace("|", ""), glued.replace("|", " "))
+        for whole in TOGETHER.get((key, k), []):         # words the pointed type broke: written as they are, met with or without spaces
+            piece = re.sub(r"\s*".join(map(re.escape, whole.replace(" ", ""))), whole, piece)
         if (key, k) in WITHIN and start == 0:
             piece = ""
         if (key, k) in ABSORBED and start == 0:
@@ -798,6 +801,8 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
     PROSE.update(tuple(x.split()) for x in book.get("prose") or [])
     CHARTS.clear()
     CHARTS.update({tuple(x.split()): how for x, how in (book.get("charts") or {}).items()})
+    TOGETHER.clear()
+    TOGETHER.update({tuple(x.split()): ws for x, ws in (book.get("together") or {}).items()})
     APART.clear()
     APART.update({tuple(x.split()): ws for x, ws in (book.get("apart") or {}).items()})
     LINES.clear()

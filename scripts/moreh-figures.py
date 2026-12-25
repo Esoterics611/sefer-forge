@@ -23,6 +23,8 @@ moznayim     the scales of עת קץ (סתרי תורה 2.9) with the tongue bet
 shevach      the three forms of שב"ח: sunk, raised and flat, the ring, the wax and the ink (סתרי תורה 19.3)
 esh          one heat of the fire, six works (the Guide I:53), the likeness סתרי תורה 20.3 points to
 tishrei      the first twenty-two days of the year, the letters of יהו"א (חיי הנפש 21.2)
+sulam        the overflow from the Active Intellect down to the written form, and back (סתרי תורה 29.4)
+lashon       לשון הקדש: the ל two letters, כ and י; the outer letters שכינה, the inner קדוש (סתרי תורה 29.14)
 rayon        the eye, the sun and the book, in potential and in act (סתרי תורה 18.5)
 tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
@@ -447,9 +449,52 @@ def tishrei():
     return svg(602, 130, body)
 
 
+def sulam():
+    """The stations of the inner speech, down from the Active Intellect to the letters written in a book, and up again."""
+    names = ["השכל הפועל", "הנבואי", "הדיבור הפנימי", "המדמה", "המתעורר", "ההרגשי", "הציורי, הכתוב בספר"]
+    w, step, body = 400, 40, []
+    for k, n in enumerate(names):
+        y = 12 + step * k
+        body.append(f'<rect x="100" y="{y}" width="200" height="28" fill="{PALE if k in (0, len(names) - 1) else "white"}" stroke="{INK}" stroke-width="1.1"/>')
+        body.append(text(200, y + 20, n, 16, k in (0, len(names) - 1)))
+    top, end = 20, 12 + step * (len(names) - 1) + 20
+    for x, a, b, s in ((340, top, end, "יורד"), (60, end, top, "ועולה")):
+        d = 1 if b > a else -1
+        body.append(f'<line x1="{x}" y1="{a}" x2="{x}" y2="{b - 8 * d}" stroke="{INK}" stroke-width="1.4"/>')
+        body.append(f'<path d="M{x} {b} L{x - 6} {b - 12 * d} L{x + 6} {b - 12 * d} Z" fill="{INK}"/>')
+        body.append(text(x + (26 if x > 200 else -28), (a + b) / 2 + 5, s, 15))
+    return svg(w, 12 + step * len(names), body)
+
+
+def lashon():
+    """The nine letters after the ל is opened to כ and י: the outer five make שכינה, the inner four קדוש."""
+    row, w, size, step = "כישוןהקדש", 524, 38, 50
+    outer = {0: 1, 1: 2, 4: 3, 5: 4, 8: 0}          # place in the row → place in שכינה
+    inner = {2: 3, 3: 2, 6: 0, 7: 1}                 # → place in קדוש
+    x = lambda k: w - 30 - step * k - size                                                       # noqa: E731
+    def cell(px, y, c, dark):
+        return (f'<rect x="{px}" y="{y}" width="{size}" height="{size}" fill="{PALE if dark else "white"}" stroke="{INK}" stroke-width="1.1"/>'
+                + text(px + size / 2, y + 27, c, 22, True))
+    body = [text((x(0) + x(1) + size) / 2, 26, "ל", 22, True)]
+    body.append(f'<path d="M{x(0) + size} 42 V34 H{x(1)} V42" fill="none" stroke="{INK}" stroke-width="1"/>')
+    for k, c in enumerate(row):
+        body.append(cell(x(k), 46, c, k in outer))
+    a = lambda j: w - 30 - step * j - size                                                       # noqa: E731
+    b = lambda j: 30 + step * (3 - j)                                                            # noqa: E731
+    lines = [(k, a(j)) for k, j in outer.items()] + [(k, b(j)) for k, j in inner.items()]
+    for k, px in lines:
+        body.append(f'<line x1="{x(k) + size / 2}" y1="{46 + size}" x2="{px + size / 2}" y2="154" stroke="{SOFT if k in inner else INK}" stroke-width="1"/>')
+    for j, c in enumerate("שכינה"):
+        body.append(cell(a(j), 154, c, True))
+    for j, c in enumerate("קדוש"):
+        body.append(cell(b(j), 154, c, False))
+    assert sorted("שכינהקדוש") == sorted(row.replace("ן", "נ"))
+    return svg(w, 198, body)
+
+
 if __name__ == "__main__":
     VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
-               2: (rayon, shevach, esh, tishrei)}
+               2: (rayon, shevach, esh, tishrei, sulam, lashon)}
     for n, figures in VOLUMES.items():
         out = OUT / f"volume-{n}" / "figures"
         out.mkdir(parents=True, exist_ok=True)

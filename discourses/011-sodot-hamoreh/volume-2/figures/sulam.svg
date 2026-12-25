@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 292" width="400" height="292" font-family="Frank Ruhl Libre, David Libre, serif">
+<rect x="100" y="12" width="200" height="28" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/>
+<text x="200.0" y="32.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">השכל הפועל</text>
+<rect x="100" y="52" width="200" height="28" fill="white" stroke="#111" stroke-width="1.1"/>
+<text x="200.0" y="72.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111">הנבואי</text>
+<rect x="100" y="92" width="200" height="28" fill="white" stroke="#111" stroke-width="1.1"/>
+<text x="200.0" y="112.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111">הדיבור הפנימי</text>
+<rect x="100" y="132" width="200" height="28" fill="white" stroke="#111" stroke-width="1.1"/>
+<text x="200.0" y="152.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111">המדמה</text>
+<rect x="100" y="172" width="200" height="28" fill="white" stroke="#111" stroke-width="1.1"/>
+<text x="200.0" y="192.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111">המתעורר</text>
+<rect x="100" y="212" width="200" height="28" fill="white" stroke="#111" stroke-width="1.1"/>
+<text x="200.0" y="232.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111">ההרגשי</text>
+<rect x="100" y="252" width="200" height="28" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/>
+<text x="200.0" y="272.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">הציורי, הכתוב בספר</text>
+<line x1="340" y1="20" x2="340" y2="264" stroke="#111" stroke-width="1.4"/>
+<path d="M340 272 L334 260 L346 260 Z" fill="#111"/>
+<text x="366.0" y="151.0" font-size="15" text-anchor="middle" direction="rtl" fill="#111">יורד</text>
+<line x1="60" y1="272" x2="60" y2="28" stroke="#111" stroke-width="1.4"/>
+<path d="M60 20 L54 32 L66 32 Z" fill="#111"/>
+<text x="32.0" y="151.0" font-size="15" text-anchor="middle" direction="rtl" fill="#111">ועולה</text>
+</svg>

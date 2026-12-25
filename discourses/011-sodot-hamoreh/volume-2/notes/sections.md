@@ -54,3 +54,11 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 11.2 | m 3.43; s 28.3-28.4 | Foot and pace; earth and man; the lot and the end; Nisan and Tishrei two opposites; the forty-nine; the lot turned over; the one day | boxes 401, 44, 404, 233, 190, 240, 661, 660, 1080, 49, 737 | ☑ |
 | 11.3 | m 3.43; s 28.5 | This is My Name for ever; leaving one dwelling for another; the leaven in the dough; the four kinds; the eighth day | boxes 68, 69, 277, 50, 1148 | ☑ |
 | 11.4 | m 2.31, 3.43; n 28.2, s 28.6 | Shabbat, all forms; Kippur, all soul; three ranks of being; the moon made small | boxes 1178, 362, 442, 74, 1128 | ☑ |
+## 12. הנבואה
+| 12.1 | m 2.36, 1.30, 1.42; n 29.2-29.4 | Prophecy is love; what holds back, and why nothing should; wisdom is the soul's food; hewn from the Throne; the Names are messengers | box 64 | ☑ |
+| 12.2 | m 1.62, 2.43, 1.32; n 29.5-29.6 | Name after Name combined and asked; one word made many; running and returning | box 610 | ☑ |
+| 12.3 | m 2.32; n 29.7-29.8 | The letters by their crowns and by ones, tens and hundreds | tables; boxes 823, 837, 129, 529, 525, 118 | ☑ |
+| 12.4 | n 29.9-29.10 | He may prophesy and he may not; the writing on the wall; awake and not in a dream | boxes 440, 1118, 570, 50, 406 | ☑ |
+| 12.5 | m 2.37, 2.38, 2.36, 3.22; s 29.3-29.7 | The prophet forced to speak; the inner speech and its seven stations; making ready; the angel of death in the heart; standing today in the World to Come | figure sulam | ☑ |
+| 12.6 | s 29.8-29.16 | אותיות הקדש; לשון הקדש opens to שכינה קדוש; one and a thousand; how each letter divides; קמ"ו | figure lashon; two tables; boxes | ☑ |
+| 12.7 | m 2.38, 1.32, 2.41, 2.37; s 29.17-29.22 | The slanderer; twenty-two letters and מלכות; one who calls you by name; the trial; storm, wind, quake, fire, a still voice; to overflow on others | boxes 440, 430, 445, 1495, 496 | ☑ |

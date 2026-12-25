@@ -360,3 +360,12 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - s 28.5: יזל מהש עלם, three of the 72 Names, are the letters of "זה שמי לעלם". The four kinds: לולב = לו לב, הדס = הידים, ערבה/עברה. ליציאת מצרים = למציאת יצרים.
 - s 28.6: שין בית תו = אותיות השכל and six more (1178). צום כפור = מצר כופו (442); זכאי וחייב = דיין = עד (74). מועד שבת כפור = מושך דעת בפור = כו מפורש בדעת = כתרו שופע בדם (1128).
 - s 28.3 speaks of the nations' bodies as "גולם ועפר": printed whole, as he decided ("every word"); with secret יד of volume 1, for Ronnie to weigh before the public site.
+
+## ב, סוד יב: הנבואה (cn 29, st 29)
+- cn 29 is a way of practice: why nothing should hold one back (29.2-29.3), the Names as messengers (29.4), then Name after Name combined and asked: יהוה, אדני, the two together, אל שדי, אלהים, the four, צבאות (29.5); one word made many (29.6); running and returning, writing in large letters (29.7); the letters by crowns (none, one, three) and by אי"ק בכ"ר (29.7-29.8); the writing on the wall read backwards and in א"ת ב"ש (29.9).
+- Reckonings that hold: אוהבים = נבואה (64); מלאכת סופר = ידיעת גשם (837), בדה חקי = ידיעה בכח (129), שעטנז גץ = זו ידיעה במעשה (529); יהוה צבאות = כחות בגוף = נפש וגוף = אלפא ביתא = אות הנביאים (525); מנא מנא תקל ופרסין = בדין האלהים ימות השר (1118).
+  Not found: "ירא האש ודע האל" (29.6), "פרס ומדי = מספר ומדה" (400 and 435). Nothing printed on them.
+- st 29.4: seven stations, down from the Active Intellect to the written letter, and up again. 29.5-29.6: ready to give the angel of death his half; stand today in the World to Come.
+- st 29.11: אותיות הקדש 1232 = התורה האמצעית; a thousand counted one: 233 = עץ החיים. 29.14: ל opened to כי gives שכינה and קדוש, the letters of לשון הקדש. 29.14-29.15: how each letter divides (all computed; the table in the chapter). 29.16: the six orders of קמ"ו, each with its reverse.
+- st 29.17-29.21: beware the slanderer (תלי = מכשף, 440); who calls you by name is not answered; no more than the mind can bear; storm, wind, quake, fire, a still voice; what is received must overflow (m 2.37.5-2.37.6).
+- Gross points Amos 3:8 and Isaiah 50:9 (st 29.3), and the PDF broke the words: joined in print by `together:` in book.yaml.
