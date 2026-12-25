@@ -135,7 +135,7 @@ The parchment is set inside a tube, and the tube inside a hole in the doorway. S
 @| "ולא יתן המשחית לבא אל בתיכם" וגו' (שמות יב' כג')
 And the blood of Passover and the blood of circumcision are of one, as the word “and He will pass over” teaches: “and the LORD will pass over the door” (Exodus 12:23), a lamb in place of a man, a ram in place of Isaac, by giving him his portion; these are the blood of Passover and the blood of circumcision. “And He will not let the destroyer come into your houses” and so on (Exodus 12:23).
 
-In Egypt the blood was put on the lintel and on the two doorposts (Exodus 12:22). The destroyer does not enter a place where a soul’s exchange has already been given: a lamb in place of a man, and a ram in place of Isaac (Genesis 22:13). “Of one” {{nefesh 32.3}} is one thing in them both, blood that was given so that a man should stay alive.
+In Egypt the blood was put on the lintel and on the two doorposts (Exodus 12:22). The destroyer does not enter a place where something has already been given in place of the soul: a lamb in place of a man, and a ram in place of Isaac (Genesis 22:13). “Of one” {{nefesh 32.3}} is one thing in them both, blood that was given so that a man should stay alive.
 
 @| ו' כנפים ב'ב'ב'
 “And each man shall give a ransom for his soul to the LORD, and there will be no plague among them when they are counted” (Exodus 30:12). “The shekel is twenty gerahs” (Exodus 30:13): it is the soul. Ten is half the shekel: ten *sefirot*; six edges and four living beings. The six edges are six wings, two and two and two.
@@ -180,7 +180,7 @@ The Name of two letters, when it is full, comes to the same as the Name of four.
 ## A Tzitz upon the Forehead
 
 @nefesh 32.4 עד: "העשירי יהיה קדש ליהוה" (ויקרא כז' לב').
-But in tefillin there are four passages (ד' פרשיות), and their number is *tzitz* (ציץ), the plate of gold, which is called by the name “the holy crown” (נזר הקדש), on which the hints of holiness (רמזי קדושה) are hung. And it came to teach us the matter of the truth of being, and in it there was revealed to us the secret of the tenth sphere (הגלגל העשירי), which is called holy: “the tenth shall be holy to the LORD” (Leviticus 27:32).
+But in tefillin there are four passages (ד' פרשיות), and their number is *tzitz* (ציץ), which is called by the name “the holy crown” (נזר הקדש), on which the hints of holiness (רמזי קדושה) are hung. And it came to teach us the matter of the truth of being, and in it there was revealed to us the secret of the tenth sphere (הגלגל העשירי), which is called holy: “the tenth shall be holy to the LORD” (Leviticus 27:32).
 
 ::: {.heshbon}
 - **1000** = ד פרשיות (four passages)
@@ -359,7 +359,7 @@ For see, the Explicit Name is divided into four Chariots, by the secret of the f
 
 ::: {.heshbon}
 - **829** = ארבעה ראשים (four heads) · ושלשה חלקים (and three parts) · מרכבה ראשונה (a first Chariot)
-- **700** = ארבע הויות (four beings) · שת
+- **700** = ארבע הויות (four beings) · שת (the letters *shin*, *tav*)
 :::
 
 Four heads in the one *shin* and three in the other are seven, answering to the seven hundred in the letters ש"ת, and to the seven days of creation.

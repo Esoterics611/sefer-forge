@@ -4,7 +4,7 @@ from nefesh_fig import Fig
 
 def n05_sulam(L):
     """Rank grows in two opposite ways (5.6): below with composing, up to man; above with stripping, up to God."""
-    f = Fig(640, 474, L)
+    f = Fig(640, 440, L)
     up = [(("השם", "God"), ("אחד לגמרי", "wholly one")), (("מה שלמעלה מן הגלגל", "What is above the sphere"), ("מופשט מחומר הגלגל", "stripped of the sphere’s matter")),
           (("הגלגל", "The sphere"), ("חומר וצורה", "matter and form"))]
     low = [(("האדם", "Man"), ("כל היסודות וכל ההרכבות", "all the elements, all the compositions")), (("החי", "The animal"), None), (("הצומח", "The plant"), None),

@@ -119,7 +119,7 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
   meant is not found.
 - Slips of the print, left as printed: "וכן אמר יתרו למשה" (cn 6.13), the verse has the Name (an opened ית'?); "עשרה פעמים לרעה" (cn 6.18), his own
   verses have six, and he halves ו' for the three.
-- Not settled: "ז' שנות העיבור ד"ד" (cn 6.14); "סוד מ"ן הפ"ט ... די"ן המשפ"ט" (st 6.12), hidden by him on purpose; "כ"ל המצו"ת רו"ח הקד"ש" (st 6.8): not
+- Not settled: ("ז' שנות העיבור ד"ד", cn 6.14, settled 2026-12-25: the seven leap years of the sun's 28, one in every four, cn 21.2); "סוד מ"ן הפ"ט ... די"ן המשפ"ט" (st 6.12), hidden by him on purpose; "כ"ל המצו"ת רו"ח הקד"ש" (st 6.8): not
   equal in number (591, 623).
 
 ## א, סוד ה: התחלה וסבה (cn 7, st 7)
@@ -170,7 +170,7 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 
 ## א, סוד ח: חיי הנפש (cn 10, st 10)
 - The secret that gives חיי הנפש its name (cn 10.2). It opens with the questions (is life the soul, accident or essence, body or not, does it remain,
-  does it return and why) and answers none of them one by one: first one must know **how** anything of the soul is known.
+  does it return and why) and answers two of them at the end (what the life of the soul is, 10.11; that it remains): first one must know **how** anything of the soul is known.
 - **Three proofs, three witnesses** (cn 10.3, 10.9): the felt and the understood, known from what exists; the received (תוריי), known "ממניין האותיות".
   No proof from miracles, nor from the plain verses. His examples of the third: האדם with ה' is always the kind; היום (cn 6.5); אלהים may take ה', the
   Name never does. Fancy is a false witness, believed only where one of the two stands with it (cn 10.6).
@@ -329,7 +329,7 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - n 21.2: בראשית = באמצע שני יצרים (913). From ראש השנה to שמחת תורה, 10 + 5 + 6 + 1 days, the letters יהו"א. The moon's cycle of 19 and the sun's of 28 make 47 = יהוה אהיה: the two witnesses, sealed with the two Names.
 - s 21.4-21.6: four possibilities, for the world, for the Torah, for the seen and the hidden. Time is the number of motions; "now" has no motion and is no time.
 - s 21.7: the sphere, גימל למד גימל למד = אני נברא = 314. זמן = אמון (97); זמן in full = נברא = החמר (253). The molad (1 day 12 h 793) and the cycle (2 days 16 h 595) computed: they agree.
-- s 21.9-21.11: new only, or old in one way and new in another: no need to decide; the side of newness is enough for the Torah, and the prophet alone knows. "בשנת השמיטה ... מת השטן" (n 21.2): the reckoning not found, nothing printed on it.
+- s 21.9-21.11: new only, or old in one way and new in another: no need to decide; the side of newness is enough for the Torah, and the prophet alone knows. "ותוכל למצוא במספר ... הסוד בשנת השמיטה ... שבה מת השטן" (n 21.2): שמיטה = השטן = 364 (found 2026-12-25, 012; he counts 364 for השטן in otzar 13.41).
 
 ## ב, סוד ה: מעשה בראשית (cn 22, st 22)
 - n 22.2: both are called "works", for both are of bodies; angels are "made" only as all is from the overflow. The creatures stand below ערבות, and are of the Chariot for the sake of their beginnings (face = cause of being, wings = cause of motion).
@@ -364,7 +364,7 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 ## ב, סוד יב: הנבואה (cn 29, st 29)
 - cn 29 is a way of practice: why nothing should hold one back (29.2-29.3), the Names as messengers (29.4), then Name after Name combined and asked: יהוה, אדני, the two together, אל שדי, אלהים, the four, צבאות (29.5); one word made many (29.6); running and returning, writing in large letters (29.7); the letters by crowns (none, one, three) and by אי"ק בכ"ר (29.7-29.8); the writing on the wall read backwards and in א"ת ב"ש (29.9).
 - Reckonings that hold: אוהבים = נבואה (64); מלאכת סופר = ידיעת גשם (837), בדה חקי = ידיעה בכח (129), שעטנז גץ = זו ידיעה במעשה (529); יהוה צבאות = כחות בגוף = נפש וגוף = אלפא ביתא = אות הנביאים (525); מנא מנא תקל ופרסין = בדין האלהים ימות השר (1118).
-  Not found: "ירא האש ודע האל" (29.6), "פרס ומדי = מספר ומדה" (400 and 435). Nothing printed on them.
+  "ירא האש ודע האל" (29.6): its first letters spell the Name (found 2026-12-25, 012). Not found: "פרס ומדי = מספר ומדה" (400 and 435). Nothing printed on them.
 - st 29.4: seven stations, down from the Active Intellect to the written letter, and up again. 29.5-29.6: ready to give the angel of death his half; stand today in the World to Come.
 - st 29.11: אותיות הקדש 1232 = התורה האמצעית; a thousand counted one: 233 = עץ החיים. 29.14: ל opened to כי gives שכינה and קדוש, the letters of לשון הקדש. 29.14-29.15: how each letter divides (all computed; the table in the chapter). 29.16: the six orders of קמ"ו, each with its reverse.
 - st 29.17-29.21: beware the slanderer (תלי = מכשף, 440); who calls you by name is not answered; no more than the mind can bear; storm, wind, quake, fire, a still voice; what is received must overflow (m 2.37.5-2.37.6).
@@ -385,7 +385,7 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 ## ג, סוד ב: מעשה מרכבה (cn 32, st 32)
 - cn 32.2: what is joined has one who joined it; the faces are grasps of the mind and not looks. 32.3: letter and point as matter and form; the Torah scroll, מגילה, תפילין and מזוזה carry no points; מזוזה = אדני (65), split זה מזה.
 - cn 32.4-32.6: תפילין. ציץ = ד' פרשיות = 1000 (last צ 900); 666 נזר הקדש = הגלגל העשירי = וכף זכות וכף חובה = מלאכי החמר והצורה; ראש יד = תפלה (515); התפלין = ארבעה רמזים = יצר הרע (575); ראש ויד = אש ורוח = אור שדי (521); the shins of four heads and three, 829 and 700.
-  "תפלין" is 570 = יח עולמות; "וי"ח מעלות" (564) not counted. "מ"ם פ"א ר"ש שי"ן" (1021): not found what it is set against.
+  "תפלין" is 570 = יח עולמות = "וי"ח מעלות" (with its ו; corrected 2026-12-25, 012). "מ"ם פ"א ר"ש שי"ן" (1021): not found what it is set against.
 - st 32.3-32.16: every reckoning marked in it was computed and holds (the boxes of the chapter), except "התורה לשמה" as Gross prints it (1049; "תורה לשמה" gives 1044) and "ואדע כי כרובים המה" (439; without ו 433). "ביד מלאך פותח" is 601 and is not said to be more.
 - st 32.6: the sun's rising goes along the east to the north by Tammuz, back, to the south by Tevet, back: 91 days and seven and a half hours each (computed: a quarter of 365 days and 6 hours).
 - st 32.14-32.15: חשמל = מלובש = מלחש = רוח הנקדה (378); matter puts off a form and puts one on, and so prophecy.
@@ -432,3 +432,6 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - st 40.14-40.16: three ways of the soul, natural, willed, chance; desire, love, craving. Desire stays with the soul for ever.
 - cn 40.6-40.9: mind the one road between him and God; mind to speech to the stirring power to imagination to sense to deed; and up again from desire to life eternal; the soul turns to mind.
 - Passed over: the defence against critics (st 40.8, 40.11, 40.13), the closing song (st 40.18), what he says of his book (st 40.17: ג"ן עד"ן 177 its chapters, זי"ו אח"ד 36 = אל"ה its secrets, both computed), cn 40.10's first words.
+
+# From the volume of חיי הנפש alone (discourse 012, 2026-12-25)
+What each chapter found beyond this file, and what is still open, at its addresses: `discourses/012-chayei-hanefesh/notes/found/NN.md` (NN = the section).
