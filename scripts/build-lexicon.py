@@ -55,6 +55,7 @@ BACK = [("lead", "moreh-nevuchim", "Part 1.7.2", "מי שלימד איש עני�
         ("gains", "shaar-hayichud", "1.1", "ג' דברים הוא שיש בכל דבר מושכל", ["עומק", "ואורך", "ורוחב"]),
         ("bq", "chayei-hanefesh-pdf", "31.2", "שמה שנקרא סתרי תורה אינו עניין נסתר אבל הוא נגלה", ["אבל הוא"]),
         ("bq", "chayei-hanefesh-pdf", "36.5", "שכר מדע, מדע, כמו ששכר מצוה, מצוה", ["כמו ששכר"])]
+ARTICLE = ("האדם ", "הנבואה", "השכל ", "השבח ", "הציור", "החומר ", "העולם ", "הניסיון", "הנקודה", "השירה", "ההשגחה")      # headings with the article
 PROBLEMS: list[str] = []
 TITLES: dict[tuple[str, str], str] = {}
 
@@ -85,11 +86,12 @@ def cite(src: dict) -> str:
         part = heb(int(p[0].split()[1]))
         return f"{title}, חלק {part}, הקדמה" if p[1] == "Introduction" else f"{title}, חלק {part} פרק {heb(int(p[1]))}"
     if w in COURSE:
-        return CH.cite(COURSE[w], ref, None, src["quote"])
+        c = CH.cite(COURSE[w], ref, None, src["quote"])
+        return re.sub(r"(עמ'|פסקה) (\d+)$", lambda m: f"{m[1]} {heb(int(m[2]), False)}", c)
     if m := re.fullmatch(r"(\d+)([abcd])", p[0]):       # a folio and its side, or its column
         return f"{title}, דף {heb(int(m[1]))} ע\"{'אבגד'['abcd'.index(m[2])]}"
     if S.catalog()[w].get("address") == "page":
-        return f"{title}, עמ' {p[0]}"
+        return f"{title}, עמ' {heb(int(p[0]), False)}"
     if w in ("etz-chaim", "pardes-rimonim"):
         return f"{title}, " + (f"שער {heb(int(p[0]))}" if p[0].isdigit() else part_title(w, p[0])) + f" פרק {heb(int(p[1]))}"
     if w == "shaar-hagilgulim":
@@ -125,25 +127,32 @@ def name(e: dict) -> str:
     return re.sub(r"\s*\((?:המורה ו)?אבולעפיה(?: והמורה)?\)", "", e["term"]).strip()
 
 
+def short(e: dict) -> str:
+    """A term as another points to it: its first name, without what stands in brackets."""
+    t = re.split(r"\s+/\s+|\s+—\s+|:\s", re.sub(r"\s*\([^)]*\)", "", name(e)))[0]
+    return t.strip().strip('"') if t.count('"') == 2 and t.startswith('"') else t.strip()
+
+
 def quoted(t: str) -> str:
     return "“" + E(t.strip(" ,;:")) + "”"
 
 
 def entry(slug: str, es: dict, where: dict[str, str]) -> str:
     e = es[slug]
-    out = [f'<article id="{slug}"><h3>{E(name(e))}</h3>']
+    out = [f'<article id="{slug}">']
     many = len(e["senses"]) > 1
     for i, s in enumerate(e["senses"], 1):
         num = f'<span class="n">{heb(i, False)}</span>' if many else ""
-        out.append(f'<div class="sense"><p class="m">{num}{E(opened(s["meaning"]))}</p><div class="rests">')
+        head = f"<h3>{E(name(e))}</h3>" if i == 1 else ""
+        out.append(f'<div class="sense"><div class="keep">{head}<p class="m">{num}{E(opened(s["meaning"]))}</p>')      # a meaning never parted from its first words
         proofs = [r for r in s["rests_on"] if r.get("work") and r.get("quote")]
         places = [cite(r) for r in proofs] + [""]
-        for r, place, after in zip(proofs, places, places[1:]):
+        for k, (r, place, after) in enumerate(zip(proofs, places, places[1:])):
             if not LX.locate(r):
                 PROBLEMS.append(f"{slug} {i}: {r['quote']}")
-            out.append(f'<p>{quoted(r["quote"])}' + (f' <span class="c">{E(place)}</span>' if place != after else "") + "</p>")   # a place once, after its last words
-        out.append("</div></div>")
-    rel = [f'<a href="#{r}">{E(name(es[r]))}</a>' for r in e.get("related") or [] if r in where]
+            out.append(f'<p class="w">{quoted(r["quote"])}' + (f' <span class="c">{E(place)}</span>' if place != after else "") + "</p>" + ("" if k else "</div>"))   # a place once, after its last words
+        out.append("</div>")
+    rel = [f'<a href="#{r}">{E(short(es[r]))}</a>' for r in e.get("related") or [] if r in where]
     if rel:
         out.append(f'<p class="see">ראו: {" · ".join(rel)}</p>')
     return "".join(out) + "</article>"
@@ -175,8 +184,8 @@ def outside(d: tuple) -> str:
 
 
 def abbreviations(es: dict) -> list[tuple[str, str]]:
-    """Those the printed words use, opened: the ones above and glossary/abbreviations.yaml, a prefix letter set aside."""
-    known = {k: v[0] for k, v in yaml.safe_load((ROOT / "glossary" / "abbreviations.yaml").read_text(encoding="utf-8")).items()} | OPEN
+    """Those the printed words use, as `abbreviations:` of the order opens them; a prefix letter set aside."""
+    known = LX.order()["abbreviations"]
     text = " ".join(LX.norm(r["quote"]) for e in es.values() for s in e["senses"] for r in s["rests_on"] if r.get("quote"))
     text += " " + " ".join(LX.norm(e["term"]) for e in es.values())
     used = set()
@@ -188,12 +197,19 @@ def abbreviations(es: dict) -> list[tuple[str, str]]:
     return sorted(((a, known[a]) for a in used), key=lambda x: re.sub("[^א-ת]", "", x[0]))
 
 
-def index_rows(es: dict, where: dict[str, str]) -> list[tuple[str, str]]:
-    rows = []
+def index_rows(es: dict, where: dict[str, str], at: dict) -> tuple[list[tuple[str, str]], dict[str, str]]:
+    """Every term by the letters, the article set aside where the term is known without it, with its page or pages."""
+    names = LX.order().get("index") or {}
+    rows: dict[str, set] = {}
+    keys = {}
     for slug in where:
-        for t in re.split(r"\s+/\s+|\s+—\s+", name(es[slug])):
-            rows.append((t.strip(' "'), slug))
-    return sorted(set(rows), key=lambda x: re.sub(r"[^א-ת ]", "", x[0]))
+        bare = {LX.norm(f) for f in LX.forms_of(es[slug])}
+        for t in names.get(slug) or re.split(r"\s+/\s+|\s+—\s+", name(es[slug])):
+            t = t.strip(' "') if t.count('"') == 2 and t.startswith('"') else t.strip()
+            rows.setdefault(t, set()).add(at[slug])
+            first = t.split(" (")[0].split(",")[0]
+            keys[t] = t[1:] if t.startswith("ה") and (first[1:] in bare or first.split()[0][1:] in bare or es[slug]["term"].startswith(ARTICLE)) else t
+    return [(t, ", ".join(map(str, sorted(rows[t])))) for t in sorted(rows, key=lambda t: re.sub(r"[^א-ת ]", "", keys[t]))], keys
 
 
 def page(pages: list[int] | None = None) -> tuple[str, int]:
@@ -205,7 +221,7 @@ def page(pages: list[int] | None = None) -> tuple[str, int]:
     for p in order["parts"]:
         at[p["title"]] = next(n, "")
         toc.append(f'<li class="part">{E(p["title"])}</li>')
-        body.append(f'<section class="lpart"><h1>{E(p["title"])}</h1><ul>' + "".join(f"<li>{E(s['name'])}</li>" for s in p["subjects"]) + "</ul></section>")
+        body.append(f'<section class="lpart"><h1>{E(p["title"]).replace(" ומורה הנבוכים", "<br>ומורה הנבוכים")}</h1><ul>' + "".join(f"<li>{E(s['name'])}</li>" for s in p["subjects"]) + "</ul></section>")
         for s in p["subjects"]:
             k += 1
             at[s["name"]] = next(n, "")
@@ -219,10 +235,11 @@ def page(pages: list[int] | None = None) -> tuple[str, int]:
             body.append("</section>")
     ab = "".join(f"<p><b>{E(a)}</b> {E(x)}</p>" for a, x in abbreviations(es))
     rows, last = [], ""
-    for t, slug in index_rows(es, where):
-        first = re.sub("[^א-ת]", "", t)[0]
+    names, keys = index_rows(es, where, at)
+    for t, pg in names:
+        first = re.sub("[^א-ת]", "", keys[t])[0]
         rows.append((f'<p class="let">{first}</p>' if first != last else "")
-                    + f'<p class="ix"><span class="t">{E(t)}</span><span class="dots"></span><span class="pg">{at[slug]}</span></p>')
+                    + f'<p class="ix"><span class="t">{E(t)}</span><span class="dots"></span><span class="pg">{pg}</span></p>')
         last = first
     tail = [("ראשי תיבות", f'<div class="abbr">{ab}</div>'), ("המונחים לפי האל״ף־בי״ת", f'<div class="index">{"".join(rows)}</div>')]
     for t, h in tail:
@@ -261,14 +278,17 @@ def main() -> int:
         subprocess.run([CH.BCP.RP.R.chrome(), "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--no-sandbox",
                         "--allow-file-access-from-files", "--generate-pdf-document-outline", "--disable-background-networking",
                         "--disable-component-update", f"--print-to-pdf={pdf}", str(h)], check=True, capture_output=True)
+        with pymupdf.open(pdf) as d:                    # Chrome doubles the title of a heading that opens a page
+            half = lambda t: t[:len(t) // 2] if len(t) % 2 == 0 and t[:len(t) // 2] == t[len(t) // 2:] else t         # noqa: E731
+            toc = [[lv, half(t), p] for lv, t, p in d.get_toc()]
+            if last:
+                d.set_toc(toc)
+                d.saveIncr()
         if not last:                                    # the headings, in their order, give the pages of the contents and the index
-            with pymupdf.open(pdf) as d:
-                pages = [p for _, t, p in d.get_toc() if p > 1 and re.sub(r"\s", "", t) != "תוכן"]
+            pages = [p for _, t, p in toc if p > 1 and t != "תוכן"]
             want = n + sum(1 + len(p["subjects"]) for p in LX.order()["parts"]) + 2
             if len(pages) != want:
-                with pymupdf.open(pdf) as d:
-                    print("\n".join(f"{p} {t}" for _, t, p in d.get_toc()), file=sys.stderr)
-                raise SystemExit(f"{len(pages)} headings in the outline, {want} in the book")
+                raise SystemExit(f"{len(pages)} headings in the outline, {want} in the book:\n" + "\n".join(f"{p} {t}" for _, t, p in toc))
             doc, _ = page(pages)
     KEEP.mkdir(exist_ok=True)
     shutil.copyfile(pdf, KEEP / pdf.name)
