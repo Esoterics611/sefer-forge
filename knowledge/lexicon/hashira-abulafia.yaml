@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: השירה (אבולעפיה)
+forms:
+- שירת האזינו
+- התנועה הישרה
+- חכמת אליהו
+category: סתרי תורה ומרכבה (אבולעפיה)
+senses:
+- meaning: '"וענתה השירה" הוא "תנועה הישרה", עלייה וירידה והחזרת פנים ואחור. השירה במניין שפע סובב, מות וחיים, חכמת אליהו (520), והאלהות חכמה, והאמת חיים, והחיים אמת.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '36.4'
+    quote: 'וסוד וענתה השירה תנועה הישרה הזאת לעד'
+  - work: sitrei-torah-pdf
+    ref: '36.4'
+    quote: 'שפע סובב שממנו מות וחיים'
+  - work: sitrei-torah-pdf
+    ref: '36.4'
+    quote: 'והאמת חיים, והחיים אמת'
+related:
+- yediat-hashem-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

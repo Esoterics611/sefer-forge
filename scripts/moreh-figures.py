@@ -28,6 +28,7 @@ lashon       לשון הקדש: the ל two letters, כ and י; the outer letters
 shinin       the two shins of the head tefillin, of three heads and of four (חיי הנפש 32.5)
 zricha       where the sun rises along the east through the year, in four walks (סתרי תורה 32.6)
 merkava      what Ezekiel saw, from above down, and the order of his three visions (סתרי תורה 32.9-32.10)
+shirot       the two ways the songs are laid: half-brick over half-brick, or half-brick over brick (סתרי תורה 36.4)
 rayon        the eye, the sun and the book, in potential and in act (סתרי תורה 18.5)
 tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
@@ -540,10 +541,23 @@ def merkava():
     return svg(440, 6 + step * 6 + 20, body)
 
 
+def shirot():
+    """The two ways of laying a song: like over like, and each over the other."""
+    body, cw, ch = [], 62, 24
+    for x0, turned in ((236, False), (8, True)):
+        for r in range(4):
+            for c in range(3):
+                half = (c + (r if turned else 0)) % 2 == 0
+                x, y = x0 + cw * (2 - c), 6 + ch * r
+                body.append(f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" fill="{PALE if half else "white"}" stroke="{INK}" stroke-width="1"/>')
+                body.append(text(x + cw / 2, y + 17, "אריח" if half else "לבנה", 13))
+    return svg(430, 108, body)
+
+
 if __name__ == "__main__":
     VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
                2: (rayon, shevach, esh, tishrei, sulam, lashon),
-               3: (shinin, zricha, merkava)}
+               3: (shinin, zricha, merkava, shirot)}
     for n, figures in VOLUMES.items():
         out = OUT / f"volume-{n}" / "figures"
         out.mkdir(parents=True, exist_ok=True)

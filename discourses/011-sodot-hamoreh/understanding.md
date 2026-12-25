@@ -402,3 +402,10 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 
 ## ג, סוד ה: תכלית היצירה (cn 35, st 35)
 - cn 35.2: nothing to add to the Rambam (m 3.13). st 35.4: the 22 letters are the ends of creation; Genesis 1:1 has heads of 22 and 28 letters, בכוכב (50); Mercury rules Sunday's night and Wednesday's day; eight days in a sign, 96 in twelve, יומם.
+
+## ג, סוד ו: ידיעת השם והשגחתו (cn 36, st 36)
+- cn 36.2: the overflow reaches every thing that is; kinds, and even the accidents of kinds, endure. 36.3: knowing decides providence, from Him to us and from us to Him (m 3.17.13); what is meant is the providence of the life of the World to Come. Three things endure: the kind, its one man for a time, and the one who succeeds, for ever.
+- cn 36.4: fear of Heaven alone is in man's hand in potential and in His in act; אהיה אשר אהיה: with whom I shall be. This world is to the next as the womb to it. 36.5: the reward of knowing is knowing.
+- cn 36.6 quotes m 3.51 at length and names Samuel ibn Tibbon's doubt on it (passed over in print).
+- st 36.3: to be like his Maker; he is part and whole. The general providence the philosophers grant too; what sets the nation and the man apart is the Torah and the commandment, done and understood.
+- st 36.4: his words themselves make one number, 520: השירה, הישרה, שפע סובב, מות וחיים, חכמת אליהו, האלהות חכמה, והאמת חיים, והחיים אמת. He does not say so; the box prints the reckoning.

@@ -31,3 +31,7 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 4.1 | m 3.12, 3.10, 3.51; n 34.2; s 34.4-34.5 | The just who prosper and suffer, not by the plain sense; Adam, son of dust; not from the mouth of the Most High; the hiding of the face | table; box 903 | ☑ |
 ## 5. תכלית היצירה
 | 5.1 | m 3.13; s 35.4 | His will alone; the first verse, its heads 22 and its letters 28: בכוכב; the letters are the end of creation; Mercury's days | tables; boxes 871, 913, 22, 26, 50, 486, 96 | ☑ |
+## 6. ידיעת השם והשגחתו
+| 6.1 | m 1.58, 3.17; n 36.2-36.3 | Knowing by taking away; the overflow on all that is; the kinds endure; the mind is the measure of providence; Job | | ☑ |
+| 6.2 | m 3.36, 3.51; n 36.4-36.6 | Life in his own hand; as a child leaves the womb; the reward of knowing is knowing; he knows the Name and the Name knows him | | ☑ |
+| 6.3 | m 3.54, 3.27; s 36.3-36.4 | To be like his Maker; part and whole; what sets Israel apart; world wholly good and long; heaven and earth as witnesses; the song | figure shirot; box 520 | ☑ |
