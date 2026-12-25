@@ -37,3 +37,9 @@ caution: אתהפכא שבמלחמה אינה עדיין ביטול בעצם. ב
 status: draft
 learned_from:
 - discourses/006-padah-beshalom
+teacher:
+- explained: '"והניף את העומר לרצונכם": להפוך את הרצון מן הנפש הבהמית לנפש האלוקית, "לצאת מתודעת הגוף לתודעת הנשמה".
+    ובזה הגוף עצמו מזדכך.'
+  where:
+  - discourses/001-lag-baomer/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml

@@ -24,3 +24,10 @@ related:
 status: draft
 learned_from:
 - discourses/010-vayigash
+teacher:
+- explained: כשרואים בניין גמור רואים בו את התוכנית שהייתה במחשבה לפני שנבנה. כך העולם הזה הגשמי הוא סוף המעשה,
+    ומה שמוטבע בו הוא התכנון שלמעלה. לכן דווקא בסוף התהליך מתגלה המחשבה שבתחילתו.
+  where:
+  - discourses/002-shaar-hayichud/sessions/010/transcript.md
+  - discourses/001-lag-baomer/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml

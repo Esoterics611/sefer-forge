@@ -28,3 +28,9 @@ status: draft
 learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
+teacher:
+- explained: האורות דתוהו נפלו בשבירה, ושורשם למעלה מעולם התיקון. כל עבודת הבירור היא להכניס את האורות דתוהו בכלים
+    דתיקון; וכשהיא נשלמת מתגלה מה שלמעלה משניהם.
+  where:
+  - discourses/003-breishis/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml

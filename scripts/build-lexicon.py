@@ -127,6 +127,25 @@ def name(e: dict) -> str:
     return re.sub(r"\s*\((?:המורה ו)?אבולעפיה(?: והמורה)?\)", "", e["term"]).strip()
 
 
+PARTS = {"002-shaar-hayichud/sessions/000": "הקדמה", "002-shaar-hayichud/sessions/001": "אות ג'", "002-shaar-hayichud/sessions/002": "אות ג'",
+         "002-shaar-hayichud/sessions/003": "אות ג'", "002-shaar-hayichud/sessions/010": "פרק א'", "002-shaar-hayichud/sessions/011": "פרק ב'",
+         "002-shaar-hayichud/sessions/012": "פרק ג'", "004-levushei-haneshama/sessions/001": "הקדמה", "004-levushei-haneshama/sessions/002": "הערה א'",
+         "004-levushei-haneshama/sessions/003": "הערה ב'", "004-levushei-haneshama/sessions/004": "הערה ג'",
+         "004-levushei-haneshama/sessions/005": "אחר הערה ג'", "003-breishis": "", "001-lag-baomer": ""}
+SERIES = {"002": "שיעורי שער היחוד", "004": "שיעורי לבושי הנשמה", "003": "שיעורי פרשת בראשית", "001": 'שיעורי ל"ג בעומר'}
+
+
+def shiurim(where: list[str]) -> str:
+    """The shiurim an explanation comes from, as a reader names them."""
+    by: dict[str, list[str]] = {}
+    keys = [next(k for k in PARTS if f"discourses/{k}" in w) for w in where]
+    for k in sorted(keys, key=lambda k: (keys.index(next(x for x in keys if x[:3] == k[:3])), list(PARTS).index(k))):
+        parts = by.setdefault(SERIES[k[:3]], [])
+        if PARTS[k] and PARTS[k] not in parts:
+            parts.append(PARTS[k])
+    return "; ".join(s + ("" if not p else ", " + ", ".join(p)) for s, p in by.items())
+
+
 def short(e: dict) -> str:
     """A term as another points to it: its first name, without what stands in brackets."""
     t = re.split(r"\s+/\s+|\s+—\s+|:\s", re.sub(r"\s*\([^)]*\)", "", name(e)))[0]
@@ -141,6 +160,8 @@ def entry(slug: str, es: dict, where: dict[str, str]) -> str:
     e = es[slug]
     out = [f'<article id="{slug}">']
     many = len(e["senses"]) > 1
+    taught = "".join(f'<div class="shiur"><p><b>מן השיעורים</b> {E(opened(t["explained"]))} <span class="c">{E(shiurim(t["where"]))}</span></p></div>'
+                     for t in e.get("teacher") or [] if t.get("explained"))
     for i, s in enumerate(e["senses"], 1):
         num = f'<span class="n">{heb(i, False)}</span>' if many else ""
         head = f"<h3>{E(name(e))}</h3>" if i == 1 else ""
@@ -151,6 +172,12 @@ def entry(slug: str, es: dict, where: dict[str, str]) -> str:
             if not LX.locate(r):
                 PROBLEMS.append(f"{slug} {i}: {r['quote']}")
             out.append(f'<p class="w">{quoted(r["quote"])}' + (f' <span class="c">{E(place)}</span>' if place != after else "") + "</p>" + ("" if k else "</div>"))   # a place once, after its last words
+        if taught and i == len(e["senses"]):            # under the last words of the sources, on one page with them
+            last = out.pop()
+            if len(proofs) > 1:
+                out.append(f'<div class="keep">{last}{taught}</div>')
+            else:                                       # one source only: the meaning, its source and the explanation together
+                out.append(last.removesuffix("</div>") + taught + "</div>")
         out.append("</div>")
     rel = [f'<a href="#{r}">{E(short(es[r]))}</a>' for r in e.get("related") or [] if r in where]
     if rel:

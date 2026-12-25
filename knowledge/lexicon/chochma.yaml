@@ -24,8 +24,14 @@ learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
 teacher:
-- said: בחינת החכמה זה ברק המבריק
-  where: discourses/002-shaar-hayichud/introduction.md
+- explained: '"ברק המבריק", ניצוץ של מחשבה שעדיין אינו מלובש באותיות. היא נקראת אין, כי שורש המחשבה, לפני שהושגה,
+    הוא מבחינת האדם אין. כך אלף סוגיות שאדם יודע ואינו חושב עליהן עכשיו: הן בו בהעלם השייך לגילוי.'
+  where:
+  - discourses/002-shaar-hayichud/sessions/001/transcript.md
+  - discourses/002-shaar-hayichud/sessions/010/transcript.md
+  from: knowledge/teacher/lexicon.yaml
+- said: חוכמה זה ברק המבריק
+  where: discourses/002-shaar-hayichud/sessions/001/transcript.md
   from: knowledge/teacher/terms.yaml
 - said: והחוכמה נקראת אין, והבינה הנקראת כבר יש
   where: discourses/002-shaar-hayichud/sessions/010/transcript.md

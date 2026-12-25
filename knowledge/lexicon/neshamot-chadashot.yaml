@@ -31,3 +31,8 @@ related:
 status: draft
 learned_from:
 - discourses/004-levushei-haneshama
+teacher:
+- explained: 'הנשמות החדשות לא היו בחטא אדם הראשון, ולכן אין בהן בחינת בירור: הן לא באו לברר אלא לגלות.'
+  where:
+  - discourses/003-breishis/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml

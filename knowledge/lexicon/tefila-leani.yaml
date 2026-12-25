@@ -15,3 +15,9 @@ related:
 status: draft
 learned_from:
 - discourses/005-kavanot-shacharit/biur-arizal
+teacher:
+- explained: מתפללים על העניינים הארציים, הגוף והפרנסה, והתפילה פועלת בעולמות שלמעלה מזמן ומקום, בשורש שממנו באות
+    כל הברכות. לכן אי אפשר להרגיש אותה בחושים.
+  where:
+  - discourses/003-breishis/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml

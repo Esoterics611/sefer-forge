@@ -252,7 +252,7 @@ def show(slug: str) -> None:
         if e.get(k):
             print(f"\n{label}: {' '.join(str(e[k]).split())}")
     for t in e.get("teacher") or []:
-        print(f"\nteacher: {' '.join(str(t.get('said', '')).split())}  ({t.get('where', '')})")
+        print(f"\nteacher: {' '.join(str(t.get('explained') or t.get('said', '')).split())}  ({t.get('where', '')})")
     if e.get("related"):
         print("\nrelated: " + ", ".join(e["related"]))
     if e.get("learned_from"):

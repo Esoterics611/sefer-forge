@@ -32,3 +32,8 @@ learned_from:
 - discourses/004-levushei-haneshama/biur
 caution: 'בעץ חיים 26.1 הבל דגרמי הוא הצלם הפנימי, וב-42.4 הוא החשמל שבעור. ההגהה מיישבת: "שניהם אור א'' הם, זה
   פנימי וזה מקיף".'
+teacher:
+- explained: 'הנפש מתחברת לגוף דרך ההבל שבעצמות: המצבים הביולוגיים משפיעים על התודעה, והתודעה על הגוף.'
+  where:
+  - discourses/004-levushei-haneshama/sessions/003/commentary.md
+  from: knowledge/teacher/lexicon.yaml

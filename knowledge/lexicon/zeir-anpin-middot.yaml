@@ -30,6 +30,13 @@ learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
 teacher:
+- explained: 'שלושה שלבים באדם. המוחין הם הפנימיות והעצם שלו, שאינו מגלה לזולת ואף לא לעצמו. המידות, זעיר אנפין,
+    מחסד עד יסוד, הן האדם כמו שהוא מבין ומכיר את עצמו: ממה הוא מפחד, מה הוא רוצה ומה הוא אוהב. והמלכות היא איך שהוא
+    מגלה את עצמו לזולת.'
+  where:
+  - discourses/002-shaar-hayichud/sessions/011/transcript.md
+  - discourses/002-shaar-hayichud/sessions/001/transcript.md
+  from: knowledge/teacher/lexicon.yaml
 - said: יש את המידות, שכנגד פרצוף זעיר אנפין, של השש ספירות, מחסד ועד יסוד, שזה המידות, זה הבן אדם עצמו
   where: discourses/002-shaar-hayichud/sessions/011/transcript.md
   from: knowledge/teacher/terms.yaml

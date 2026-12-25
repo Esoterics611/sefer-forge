@@ -19,6 +19,11 @@ learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
 teacher:
-- said: ההתפעלות במוח ולב זה גילוי של נפש רוח נשמה חיה יחידה
-  where: discourses/002-shaar-hayichud/introduction.md
+- explained: גילוי של הנפש, הרוח, הנשמה, החיה והיחידה במוח ובלב. ההתפעלות נולדת מן ההתבוננות, ואינה באה מאיתנו אלא
+    מלמעלה.
+  where:
+  - discourses/002-shaar-hayichud/sessions/000/transcript.md
+  from: knowledge/teacher/lexicon.yaml
+- said: זה התפעלות במוח ובלב, זה גילוי של הנפש, רוח, נשמה, חיה, יחידה
+  where: discourses/002-shaar-hayichud/sessions/000/transcript.md
   from: knowledge/teacher/terms.yaml

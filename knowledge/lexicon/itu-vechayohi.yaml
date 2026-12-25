@@ -25,3 +25,8 @@ status: draft
 learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
+teacher:
+- explained: האחדות שבאצילות, של האין סוף עם האורות והכלים, תתגלה לעתיד גם למטה, בעולם הזה הגשמי.
+  where:
+  - discourses/003-breishis/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml

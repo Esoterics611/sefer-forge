@@ -19,3 +19,10 @@ related:
 status: draft
 learned_from:
 - discourses/005-kavanot-shacharit/biur-arizal
+teacher:
+- explained: '"שמע" הוא לשון הבנה: לעיין בעניין עד שנובעים ממנו מחשבות וכוחות חדשים. וזו המצווה, העיון באחדות השם.
+    ההתבוננות שבפסוקי דזמרה ובקריאת שמע מפנה מקום בתודעה לאלוקות להתגלות.'
+  where:
+  - discourses/002-shaar-hayichud/sessions/002/transcript.md
+  - discourses/003-breishis/sessions/001/commentary.md
+  from: knowledge/teacher/lexicon.yaml

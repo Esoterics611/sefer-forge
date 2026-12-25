@@ -19,3 +19,9 @@ related:
 status: draft
 learned_from:
 - discourses/005-kavanot-shacharit/biur-arizal
+teacher:
+- explained: 'ישראל הוא הפנימיות של זעיר אנפין, ויעקב הכינוי החיצון. ייחוד ישראל ולאה: המידות שבפנים מתייחדות עם
+    אותיות המחשבה. ייחוד יעקב ורחל: הן יוצאות בדיבור אל הזולת.'
+  where:
+  - discourses/002-shaar-hayichud/sessions/001/transcript.md
+  from: knowledge/teacher/lexicon.yaml

@@ -29,3 +29,11 @@ status: draft
 learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
+teacher:
+- explained: 'כמו שהנפש ממלאת את הגוף, כך הקדוש ברוך הוא ממלא את העולם. ובעניין הזה לומדים איך מתבוננים: מרחיבים
+    אותו בכל פרטיו, התהוות יש מאין וכוח הפועל בנפעל; מקרבים אותו במשלים, עד שאפשר להסביר אותו גם לילד; ואז מגיעים
+    לעצם הנקודה, וקונים אותה גם בלי מילים.'
+  where:
+  - discourses/002-shaar-hayichud/sessions/000/transcript.md
+  - discourses/002-shaar-hayichud/sessions/012/transcript.md
+  from: knowledge/teacher/lexicon.yaml

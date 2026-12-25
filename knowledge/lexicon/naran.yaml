@@ -11,8 +11,8 @@ abbrev:
   נרנח"י: נפש רוח נשמה חיה יחידה
 category: הנשמה ולבושיה
 senses:
-- meaning: 'האדם עצמו: הנשמה, בחלקיה נפש רוח ונשמה (ועמהם חיה ויחידה). בלשון עץ חיים היא "הצורה" ו"העצמות", לעומת הכלים, שהם
-    הגוף והלבושים שלה.'
+- meaning: 'האדם עצמו: הנשמה, בחלקיה נפש רוח ונשמה (ועמהם חיה ויחידה). בלשון עץ חיים היא "הצורה" ו"העצמות", לעומת
+    הכלים, שהם הגוף והלבושים שלה.'
   rests_on:
   - work: etz-chaim
     ref: 26.1.2
@@ -28,9 +28,15 @@ status: draft
 learned_from:
 - discourses/004-levushei-haneshama
 teacher:
-- said: המצוות לא באו לתקן את הצורה, שהיא הנר"ן
-  where: discourses/004-levushei-haneshama/sessions/003/refined.md
+- explained: הנשמה עצמה, האלוקית, אינה צריכה תיקון. המצוות "לא באו לתקן את הצורה", שהיא הנשמה, אלא להמשיך אור בלבושים.
+    ועל ידי התפילה מתבררים הנר"ן עצמם, בעלייתם מן הקליפות.
+  where:
+  - discourses/004-levushei-haneshama/sessions/003/commentary.md
+  - discourses/004-levushei-haneshama/sessions/005/commentary.md
+  from: knowledge/teacher/lexicon.yaml
+- said: כל המצוות — הם לא באו לתקן את הצורה, כלומר, הצורה שהיא הנשמה
+  where: discourses/004-levushei-haneshama/sessions/003/commentary.md
   from: knowledge/teacher/terms.yaml
-- said: בתפילה אין המדובר בלבושים, אלא בנר"ן עצמם, העולים מן הקליפות
-  where: discourses/004-levushei-haneshama/sessions/005/section.teaching.md
+- said: ושהנפש רוח ונשמה מתבררים על ידי התפילות בעלייתן מהקליפות
+  where: discourses/004-levushei-haneshama/sessions/005/commentary.md
   from: knowledge/teacher/terms.yaml

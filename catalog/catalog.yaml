@@ -98,8 +98,8 @@ works:
     he: קבלה, חסידות וחכמת הצירוף
     en: המילון · Kabbalah, Chassidus and the wisdom of the letters
   kicker:
-    he: מילון · 226 מונחים · 116 עמודים · A5
-    en: Lexicon · 226 terms · A5 · 116 pages · Hebrew
+    he: מילון · 226 מונחים · 124 עמודים · A5
+    en: Lexicon · 226 terms · A5 · 124 pages · Hebrew
   about:
     he: '226 מונחים של קבלה, חסידות וחכמת הצירוף, מן הצמצום והספירות ועד השמות והנבואה אצל ר'' אברהם אבולעפיה ובמורה הנבוכים. לכל מונח פירושו, ותחתיו הלשון שהוא נשען עליה: 773 מובאות, כל אחת עם מקומה, מעץ חיים, פרי עץ חיים, תניא, תורה אור, שער היחוד, חיי הנפש, סתרי תורה ועוד. בסופו ראשי התיבות והמונחים לפי האל״ף־בי״ת.'
     en: '226 terms of Kabbalah, Chassidus and the wisdom of the letters, from the tzimtzum and the sefirot to the Names and prophecy in R. Avraham Abulafia and the Guide. Each term has its meaning, and under it the words it rests on: 773 quotations, each with its place, from Etz Chaim, Pri Etz Chaim, Tanya, Torah Or, Shaar HaYichud, Chayei Ha-Nefesh, Sitrei Torah and more. At the end, the abbreviations and every term by the alphabet. In Hebrew.'
@@ -114,8 +114,8 @@ works:
       he: המילון
       en: The lexicon
     note:
-      he: 13 מתוך 116 עמודים · A5
-      en: A5 · 13 of 116 pages
+      he: 13 מתוך 124 עמודים · A5
+      en: A5 · 13 of 124 pages
     name:
       he: המילון
       en: The lexicon
@@ -127,28 +127,28 @@ works:
       en: ['Front page (p. 1)', 'The wheel: the twenty-two letters, and the 231 lines between them, the 231 gates.']
     - he: ['תוכן (עמ׳ 2)', 'עשרים נושאים בשני חלקים, ראשי התיבות, והמונחים לפי האל״ף־בי״ת.']
       en: ['Contents (p. 2)', 'Twenty subjects in two parts, the abbreviations, and every term by the alphabet.']
-    - he: ['צמצום, רשימו, קו (עמ׳ 4)', 'כל מונח, פירושו, ותחתיו הלשון שהוא נשען עליה, עם מקומה.']
-      en: ['Tzimtzum, reshimu, kav (p. 4)', 'Each term, its meaning, and under it the words it rests on, with their place.']
-    - he: ['העולמות (עמ׳ 8)', 'פנימיות וחיצוניות, בשלוש משמעויות: בעולמות, באדם, ואצל הרש״ש.']
-      en: ['The worlds (p. 8)', 'Inner and outer, in three meanings: in the worlds, in man, and in the Rashash.']
-    - he: ['השבירה, הקליפות והבירור (עמ׳ 21)', 'תהו ותיקון, שבעת המלכים ורפ״ח הניצוצות, פגם, ביטול ומיתה.']
-      en: ['The breaking, the husks and the sifting (p. 21)', 'Tohu and tikkun, the seven kings and the 288 sparks, blemish, nullification and death.']
-    - he: ['הנשמה ולבושיה (עמ׳ 30)', 'נפש, רוח ונשמה, ומעליהן חיה ויחידה, שבה כל ישראל שווים.']
-      en: ['The soul and its garments (p. 30)', 'Nefesh, ruach and neshamah, and above them chayah and yechidah, in which all Israel are equal.']
-    - he: ['עבודת השם (עמ׳ 37)', 'התבוננות, ועומק, אורך ורוחב של כל דבר מושכל.']
-      en: ['Service of God (p. 37)', 'Contemplation, and the depth, length and breadth of anything understood.']
-    - he: ['האותיות ודרכי הצירוף (עמ׳ 60)', 'שלש ההתחלות, חקיקת האותיות בנפש, אבן ובית.']
-      en: ['The letters and the ways of combining them (p. 60)', 'The three beginnings, the engraving of the letters in the soul, stone and house.']
-    - he: ['השמות הקדושים (עמ׳ 65)', 'שם העצם, שם התואר, ו״שם בן״, לשון בינה ובניין.']
-      en: ['The holy Names (p. 65)', 'The proper Name, the names of attribute, and what “a name of so many letters” means.']
-    - he: ['השכל והדמיון (עמ׳ 75)', 'השכל הפועל, ומטטרון שר הפנים שהוא שמו.']
-      en: ['Mind and imagination (p. 75)', 'The active intellect, and Metatron, the prince of the presence, which is its name.']
-    - he: ['הנבואה והשפע (עמ׳ 85)', '״הנבואה היא עניין שכולו אהבה״, והשפע הנובע לכל הצדדים כעין מים.']
-      en: ['Prophecy and the overflow (p. 85)', '“Prophecy is a thing that is all love,” and the overflow that runs to every side like a spring.']
-    - he: ['המונחים לפי האל״ף־בי״ת (עמ׳ 111)', 'כל מונח והעמוד שלו.']
-      en: ['The terms by the alphabet (p. 111)', 'Every term and its page.']
-    - he: ['הכריכה האחורית (עמ׳ 116)', '״והאמת חיים, והחיים אמת״.']
-      en: ['Back cover (p. 116)', '“And truth is life, and life is truth.”']
+    - he: ['צמצום ורשימו (עמ׳ 4)', 'כל מונח, פירושו, ותחתיו הלשון שהוא נשען עליה, עם מקומה; ועל רקע אפור, הביאור מן השיעורים.']
+      en: ['Tzimtzum and reshimu (p. 4)', 'Each term, its meaning, and under it the words it rests on, with their place; on grey, the explanation from the shiurim.']
+    - he: ['העולמות (עמ׳ 9)', 'פנימיות וחיצוניות, בשלוש משמעויות: בעולמות, באדם, ואצל הרש״ש.']
+      en: ['The worlds (p. 9)', 'Inner and outer, in three meanings: in the worlds, in man, and in the Rashash.']
+    - he: ['השבירה, הקליפות והבירור (עמ׳ 24)', 'תהו ותיקון, ושבעת המלכים ורפ״ח הניצוצות.']
+      en: ['The breaking, the husks and the sifting (p. 24)', 'Tohu and tikkun, and the seven kings and the 288 sparks.']
+    - he: ['הנשמה ולבושיה (עמ׳ 35)', 'נפש, רוח ונשמה, ומעליהן חיה ויחידה, שבה כל ישראל שווים.']
+      en: ['The soul and its garments (p. 35)', 'Nefesh, ruach and neshamah, and above them chayah and yechidah, in which all Israel are equal.']
+    - he: ['עבודת השם (עמ׳ 44)', 'התבוננות, ועומק, אורך ורוחב של כל דבר מושכל.']
+      en: ['Service of God (p. 44)', 'Contemplation, and the depth, length and breadth of anything understood.']
+    - he: ['האותיות ודרכי הצירוף (עמ׳ 69)', 'שלש ההתחלות, חקיקת האותיות בנפש, אבן ובית.']
+      en: ['The letters and the ways of combining them (p. 69)', 'The three beginnings, the engraving of the letters in the soul, stone and house.']
+    - he: ['השמות הקדושים (עמ׳ 74)', 'שם העצם, שם התואר, ו״שם בן״, לשון בינה ובניין.']
+      en: ['The holy Names (p. 74)', 'The proper Name, the names of attribute, and what “a name of so many letters” means.']
+    - he: ['השכל והדמיון (עמ׳ 83)', 'השכל הפועל, ומטטרון שר הפנים שהוא שמו.']
+      en: ['Mind and imagination (p. 83)', 'The active intellect, and Metatron, the prince of the presence, which is its name.']
+    - he: ['הנבואה והשפע (עמ׳ 93)', '״הנבואה היא עניין שכולו אהבה״, והשפע הנובע לכל הצדדים כעין מים.']
+      en: ['Prophecy and the overflow (p. 93)', '“Prophecy is a thing that is all love,” and the overflow that runs to every side like a spring.']
+    - he: ['המונחים לפי האל״ף־בי״ת (עמ׳ 119)', 'כל מונח והעמוד שלו.']
+      en: ['The terms by the alphabet (p. 119)', 'Every term and its page.']
+    - he: ['הכריכה האחורית (עמ׳ 124)', '״והאמת חיים, והחיים אמת״.']
+      en: ['Back cover (p. 124)', '“And truth is life, and life is truth.”']
 - slug: ko-tevarchu
   title:
     he: כה תברכו

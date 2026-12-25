@@ -25,6 +25,10 @@ status: draft
 learned_from:
 - discourses/004-levushei-haneshama
 teacher:
-- said: הם האורות דתוהו, שורש כל הכיסופים שבעולם הזה
-  where: discourses/004-levushei-haneshama/sessions/004/section.teaching.md
+- explained: המלכים הם האורות דתוהו, "השורש של כל הכיסופים של העולם הזה", וכל העבודה בעולם היא לברר את ניצוצותיהם.
+  where:
+  - discourses/004-levushei-haneshama/sessions/004/commentary.md
+  from: knowledge/teacher/lexicon.yaml
+- said: שהאורות דתוהו, שהם השורש של כל הכיסופים של העולם הזה
+  where: discourses/004-levushei-haneshama/sessions/004/commentary.md
   from: knowledge/teacher/terms.yaml

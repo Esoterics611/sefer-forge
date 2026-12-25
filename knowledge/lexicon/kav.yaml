@@ -24,3 +24,8 @@ status: draft
 learned_from:
 - discourses/007-shaar-hayichud-perushim
 - discourses/002-shaar-hayichud
+teacher:
+- explained: כל עבודת האדם היא להמשיך את הקו מאור אין סוף, מן הכוח אל הפועל.
+  where:
+  - discourses/002-shaar-hayichud/sessions/003/transcript.md
+  from: knowledge/teacher/lexicon.yaml

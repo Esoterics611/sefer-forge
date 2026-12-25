@@ -27,3 +27,9 @@ related:
 status: draft
 learned_from:
 - discourses/004-levushei-haneshama
+teacher:
+- explained: '"הגוף האמיתי" שבעץ חיים אינו הגוף החומרי אלא גוף רוחני, אף שהוא מאוחד לגמרי עם הגוף הגשמי. שניהם משפיעים
+    זה על זה: הנפש על הגוף, והגוף על הנפש.'
+  where:
+  - discourses/004-levushei-haneshama/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml

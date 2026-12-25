@@ -27,3 +27,9 @@ related:
 status: draft
 learned_from:
 - discourses/010-vayigash
+teacher:
+- explained: 'הבירור הראשון הוא ההתעוררות מלמטה: אדם מתפלל מעומק הלב, והברכה נמשכת. הבירור השני הוא כשהברכה עצמה
+    מבררת אותו: הוא רואה שנענה, ומגיע לדרגה חדשה. התחתון, אחרי שהעליון התגלה בו, כבר השתנה.'
+  where:
+  - discourses/003-breishis/sessions/002/commentary.md
+  from: knowledge/teacher/lexicon.yaml
