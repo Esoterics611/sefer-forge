@@ -100,6 +100,7 @@ these rules to protect me from you in the future." Read at the start of every se
 | (same) The contents page of volume 1 sent one secret to the wrong page, and the proof said 0 errors | Claude, looking at the page | 11: the contents page is read line by line against the pages; the build now takes the titles in their order |
 | (same) Wrote the opening of volume 2 after reading three of the nine paragraphs of חיי הנפש 17: the command that printed the text was given a range | Claude, by the letter check, before printing | 2: a section is printed whole for reading, and the number of its paragraphs is compared before writing |
 | (same) Fifteen secrets set as all of the Rambam, then all of one book, then all of the other, each with a preface, a summary, notes on chapter numbers and "so too in the Guide": the reader never had a teaching beside the words it speaks of | Ronnie: "I want the Abulafia explanation to follow the Rambam's words ... I don't need all this academic extra information ... it's destroying the flow" | 28 |
+| (same, 2026-12-25) Passed over five teachings of Abulafia's together with the references and asides beside them ("מעשה מרכבה עניינו עולם התנועה"; "ותקרא אז בשם אלהים חיים"), one of them the very words a heading of ours stood on | Claude, on reading the page, and then on reading the whole list of what was passed over, after the volume had been sent | 11: before a volume is sent, `notes/passed-over.md` is read whole, line by line, asking of each: does it teach? What teaches goes back |
 
 ## What holds them
 

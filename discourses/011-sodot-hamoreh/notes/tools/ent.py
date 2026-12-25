@@ -1,7 +1,8 @@
 from pathlib import Path
 n="chayei-hanefesh-pdf"; t="sitrei-torah-pdf"; g="moreh-nevuchim"
 def ent(slug,term,forms,cat,senses,rel):
-    p=Path(f"/home/user/sefer-forge/knowledge/lexicon/{slug}.yaml"); assert not p.exists(),slug
+    p=Path(f"/home/user/sefer-forge/knowledge/lexicon/{slug}.yaml"); 
+    if p.exists(): print("exists:",slug); return
     o=["# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check",f"term: {term}","forms:"]+[f"- {f}" for f in forms]+[f"category: {cat}","senses:"]
     for m,rs in senses:
         o+=["- meaning: '"+m.replace("'","''")+"'","  rests_on:"]

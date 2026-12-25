@@ -3,10 +3,10 @@
 Read first, add last. Every statement at an address: `cn` = chayei-hanefesh-pdf, `st` = sitrei-torah-pdf, `mn` = moreh-nevuchim.
 How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/understanding.md` §7.
 
-## Read so far (2026-12-24)
-- Whole: cn 1 (his introduction), cn 3, cn 4; st 1, 2, 3, 4. The openings (lists of chapters) of all 36 secrets in both. mn 1.1, 1.2, 1.6, 1.7, 1.14, 1.17, 1.41.
-- In the parts that speak of צלם, דמות, צורת האדם: mn 1.46, 1.56, 1.69, 1.72, 2.12, 2.30, 3.1, 3.7, 3.8, 3.22, 3.54.
-- **Not read yet: secrets א, ג to the end in either book (sections 5-16, 18-29, 31-40), and the openings of parts II and III.**
+## Read (2026-12-25)
+- Whole, in both books: the three openings and all 36 secrets (cn 1-40, st 1-40), each read before its chapter was written and its reckonings computed.
+- Of the Guide: the passages that stand in the chapters (each at its address there) and the chapters round them; not the Guide from end to end.
+- ספר הגאולה, his first commentary: not read; its Hebrew was not found (`notes.md`).
 
 ## The two books
 - What the Guide is for him: the Rambam revealed what must be revealed, hid what must be hidden, and hinted enough for one who looks

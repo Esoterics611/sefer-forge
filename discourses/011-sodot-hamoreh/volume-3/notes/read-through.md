@@ -17,3 +17,4 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | 9 | 5 (sodot-hamoreh-3-09.pdf) | nothing to change after the first print |
 | 10 | 24 (sodot-hamoreh-3-10.pdf) | a stray space before a full stop closed; nothing else to change after the first print |
 | whole | 107 (sodot-hamoreh-3.pdf) | every page the same as the chapters' own prints (compared by script); contents page right at every title; the back page read |
+| 10, again | 24 (sodot-hamoreh-3-10.pdf) | the list of what is passed over read whole, in all three volumes (volume 1: א-יד): four teachings here had been passed over with the asides beside them and are put back (חיי הנפש 40.2, 40.9; סתרי תורה 40.7, 40.13); every changed page read again |
