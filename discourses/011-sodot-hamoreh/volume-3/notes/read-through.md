@@ -8,3 +8,6 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | 0 | 7 (sodot-hamoreh-3-00.pdf) | the closing formula after the poem passed over; the poem set in couplets |
 | 1 | 12 (sodot-hamoreh-3-01.pdf) | two fragments that lost their context passed over or joined; the last page of three lines closed |
 | 2 | 27 (sodot-hamoreh-3-02.pdf) | on the second reading: a teaching I had passed over (מעשה מרכבה, עולם התנועה) put back; a phrase cut in its middle joined; the vision figure set beside its verses; the seven voices in one row |
+| 3 | 5 (sodot-hamoreh-3-03.pdf) | a heading that turned his words around set right (אשה מאיש) |
+| 4 | 4 (sodot-hamoreh-3-04.pdf) | the last page of three lines closed |
+| 5 | 4 (sodot-hamoreh-3-05.pdf) | nothing to change after the first print |

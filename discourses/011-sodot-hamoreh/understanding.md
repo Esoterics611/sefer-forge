@@ -389,3 +389,16 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - st 32.3-32.16: every reckoning marked in it was computed and holds (the boxes of the chapter), except "התורה לשמה" as Gross prints it (1049; "תורה לשמה" gives 1044) and "ואדע כי כרובים המה" (439; without ו 433). "ביד מלאך פותח" is 601 and is not said to be more.
 - st 32.6: the sun's rising goes along the east to the north by Tammuz, back, to the south by Tevet, back: 91 days and seven and a half hours each (computed: a quarter of 365 days and 6 hours).
 - st 32.14-32.15: חשמל = מלובש = מלחש = רוח הנקדה (378); matter puts off a form and puts one on, and so prophecy.
+
+## ג, סוד ג: החומר והצורה (cn 33, st 33)
+- cn 33.2: wood is the throne in potential; the virgin a wife in potential; ם closed and מ open. st 33.3-33.4: אדם וחוה = אבי ואמי = דם ודיו (70), דם = יוד הא וו הא (44), ודיו = the Name (26).
+- Turned letters (computed as the same letters): ת"ו של דם = שמולדת; ת"ו של דיו = ושיולדת; תו דם = דמות; נפשך = כשפן; שתלמוד = למוד שת; ושתוליד = ילוד ושת; שד למות = שת למוד.
+  "ואל תוליד תלוי ושד" does not turn letter for letter; "שתי"ם לשתי"ם" not found. Nothing printed on them.
+- ביום הבראם = אשה (306) and eight more; אשה מאיש = הצורה מהיוצר = הציור מהצורה (657); רוח הקדש = הבריות = והברית = איש ואשה (623).
+
+## ג, סוד ד: הרעות והטובות (cn 34, st 34)
+- cn 34.2: the saying of ברכות 7 is true on one side only and not by its plain sense: Abraham prospers and is a wicked man's son, Jacob suffers and is a just man's son. Adam: son of dust and earth, that is of matter.
+- st 34.4: תוצאות = יצר הטוב ויצר הרע (903), whose four heads are the Name. "מפי אל עליון תוצאות הרע והטוב" has one ו more than the verse's letters. No watching over us when none among us looks to the Most High (m 3.51.19).
+
+## ג, סוד ה: תכלית היצירה (cn 35, st 35)
+- cn 35.2: nothing to add to the Rambam (m 3.13). st 35.4: the 22 letters are the ends of creation; Genesis 1:1 has heads of 22 and 28 letters, בכוכב (50); Mercury rules Sunday's night and Wednesday's day; eight days in a sign, 96 in twelve, יומם.

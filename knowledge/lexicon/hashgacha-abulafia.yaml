@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: ההשגחה והסתר הפנים (אבולעפיה והמורה)
+forms:
+- ההשגחה המשתתפת אלינו
+- הסתרת הפנים
+category: סתרי תורה ומרכבה (אבולעפיה)
+senses:
+- meaning: 'אמיתת ההשגחה בנו היא להודיענו ידיעת השם ולהסיר כל מונע ממנה.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '34.5'
+    quote: 'היא להודיענו ידיעת השם ולהסיר מעלינו כל מונע אותנו מידיעתנו'
+- meaning: 'הסתרת הפנים אנחנו סיבתה: בעת שאין בנו מי שישגיח בעליון אין השגחה בנו מאתו.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '34.4'
+    quote: 'בעת שאין בנו מי שישגיח בעליון'
+  - work: moreh-nevuchim
+    ref: 'Part 3.51.19'
+    quote: 'אנחנו סיבתה'
+related:
+- sitrei-torah-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

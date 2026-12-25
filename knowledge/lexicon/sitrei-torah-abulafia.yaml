@@ -13,6 +13,19 @@ senses:
   - work: moreh-nevuchim
     ref: Part 3.Introduction.2
     quote: ששכר מעלים
+- meaning: 'מה שנקרא סתרי תורה אינו נסתר אלא גלוי, ונעלם רק ממי שעיניו כהות. לא הסתירו אותם מפני דבר רע שבהם אלא מפני חולשת המקבלים.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '31.2'
+    quote: 'שמה שנקרא סתרי תורה אינו עניין נסתר אבל הוא נגלה'
+  - work: sitrei-torah-pdf
+    ref: '31.6'
+    quote: 'אלא מפני חולשת המקבלים'
+- meaning: 'שורש אחד לשתי משמעויות: סתרים וסותרים, שהנסתר נראה להמון כסותר את הנגלה.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '31.8'
+    quote: 'שהנסתר דומה להמון כסותר הנגלה'
 status: draft
 learned_from:
 - discourses/011-sodot-hamoreh

@@ -25,3 +25,9 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 2.7 | m 3.2, 3.3; s 32.9-32.12 | All in a vision; the storm from the north; faces and wings; סנדלפון and מטטרון, the knot; the spirit in the wheels | figure merkava; boxes 114, 231, 549, 557, 1000, 314, 500, 600, 1500, 433, 401, 431, 1145, 947, 1044 | ☑ |
 | 2.8 | m 3.7, 2.26; s 32.13-32.14 | The firmament; seven voices; the sapphire; חשמל; the matter of prophecy; light and snow | table; boxes 385, 575, 246, 116, 669, 531, 378, 805, 551, 333 | ☑ |
 | 2.9 | m 3.7; s 32.15-32.16 | The bow; body and soul, each like fire; the image; our matter, the tree of knowledge | table; boxes 378, 521, 174, 506, 301, 634, 639, 293 | ☑ |
+## 3. החומר והצורה
+| 3.1 | m 3.8, 1.17; n 33.2; s 33.3-33.4 | Wood and throne, virgin and wife; the closed ם and the open מ; אדם וחוה, דם ודיו; letters turned, form and matter | table; boxes 70, 44, 26, 780, 756, 450, 306, 351, 657, 409, 623 | ☑ |
+## 4. הרעות והטובות
+| 4.1 | m 3.12, 3.10, 3.51; n 34.2; s 34.4-34.5 | The just who prosper and suffer, not by the plain sense; Adam, son of dust; not from the mouth of the Most High; the hiding of the face | table; box 903 | ☑ |
+## 5. תכלית היצירה
+| 5.1 | m 3.13; s 35.4 | His will alone; the first verse, its heads 22 and its letters 28: בכוכב; the letters are the end of creation; Mercury's days | tables; boxes 871, 913, 22, 26, 50, 486, 96 | ☑ |
