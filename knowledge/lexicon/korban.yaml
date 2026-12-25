@@ -3,13 +3,17 @@ term: קרבן
 forms:
 - קרבן
 - קרבנות
-category: תפילה וכוונות
+category: התפילה
 senses:
 - meaning: '"לקרב התחתון בעליון": הפנימיות של העולם התחתון נעשית חיצוניות לעליון. אמירת הקרבנות היא בעשיה.'
   rests_on:
   - work: shaar-hakavanot
+    ref: Sermons on Morning Prayers.3.5
+    quote: אנו מעלים פנימיות ג"ר דעשיה למעלה ונעשין בחי' חיצוני' בלבד אל ג"ת דיצירה וז"ס קרבן התמיד שהוא לקרב התחתון
+      בעליון ולהעלותו עד שם
+  - work: shaar-hakavanot
     ref: Sermons on Morning Prayers.3.10
-    quote: כל אלו הקרבנות הם למטה בעולם העשיה וכבר ידעת כי עולם העשיה ה"ס
+    quote: כל אלו הקרבנות הם למטה בעולם העשיה
 related:
 - maaseh-vedibur
 status: draft

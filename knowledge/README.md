@@ -74,7 +74,14 @@ learned_from: [discourses/004-levushei-haneshama]
 
     python scripts/lexicon.py --in <file>      # which known terms a text uses (start of any new text)
     python scripts/lexicon.py צלם             # the entry, every source quoted in context from sources/
-    python scripts/lexicon.py --check         # after any change: addresses, quotes, related terms; rewrites INDEX.md
+    python scripts/lexicon.py --check         # after any change: addresses, quotes, related terms, order; rewrites INDEX.md
+    python scripts/build-lexicon.py           # the lexicon in print: A5, output/lexicon/lexicon.pdf, kept in lexicon-print/
+
+**Its order** is `lexicon-order.yaml` (Ronnie, 2026-12-25: "arrange, review and organize it nicely"): two parts (קבלה וחסידות; רבי אברהם
+אבולעפיה ומורה הנבוכים), their subjects, and each subject's terms from the root down. A new entry gets its place there and takes the
+subject's name as its `category:`; the check refuses one without a place. The same file opens the abbreviations and names the index entries
+of the print. An entry is written to be read in print: the meaning alone, no note on where it was learned or on one text's gloss, and each
+quotation whole words of the author, not cut in the middle of a phrase. `caution:`, `open:` and `teacher:` do not print.
 
 Skill `chassidus-context` says when: before explaining a text, planning a
 teaching pass, drafting with the teacher, or checking what he recorded, read the

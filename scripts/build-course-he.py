@@ -60,6 +60,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import coursebook  # noqa: E402
 import sourcelib as S  # noqa: E402
 
 BOOK = ROOT / "discourses" / "009-chochmat-hatzeruf" / "course" / "he"
@@ -759,7 +760,9 @@ def motto_cite(book: dict) -> str:
 
 
 def cover_figure(name: str) -> str:
-    """A figure of scripts/kitzur-figures.py on the cover (`cover_figure:` in book.yaml)."""
+    """A figure of scripts/kitzur-figures.py on the cover (`cover_figure:` in book.yaml), or a drawing of the book's own (a path)."""
+    if name.endswith(".svg"):
+        return f'<figure class="cfig">{(BOOK / name).read_text(encoding="utf-8")}</figure>'
     spec = importlib.util.spec_from_file_location("kf", ROOT / "scripts" / "kitzur-figures.py")
     kf = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(kf)
@@ -767,6 +770,22 @@ def cover_figure(name: str) -> str:
     for a, b in (("#111", "#000"), ("#5a5a5a", "#4a4a4a"), ("#e9e9e9", "#efefef")):   # the volume's own palette
         svg = svg.replace(a, b)
     return f'<figure class="cfig">{svg}</figure>'
+
+
+def broken(text: str, at: list[str]) -> str:
+    """A line of the text, a phrase to a line."""
+    t = html.escape(text, quote=False)
+    for w in at:
+        t = t.replace(html.escape(w, quote=False), "<br>" + html.escape(w, quote=False), 1)
+    return t
+
+
+def line_of(d: dict, cls: str) -> str:
+    """A line of the text set apart (`line:` of a part, `toc_line:`), checked at its address, a phrase to a line with `breaks:`."""
+    key, addr = d["at"].split()
+    check(key, addr, None, d["text"], "book.yaml")
+    t = broken(d["text"], d.get("breaks", []))
+    return f'<div class="{cls}"><p>{t}</p><p class="qs">{html.escape(cite(key, addr, None, d["text"]), quote=False)}</p></div>'
 
 
 def back_page(b: dict) -> str:
@@ -787,11 +806,11 @@ def back_page(b: dict) -> str:
             f'<p class="bn">{html.escape(b["brand"])}</p><p class="tg">{html.escape(b["tagline"])}</p></div></div></section>')
 
 
-def build(pages: dict[str, int] | None = None, only: int | None = None, chapter: int | None = None) -> tuple[Path, list[tuple[str, str]]]:
+def build(pages: list[int | None] | None = None, only: int | None = None, chapter: int | None = None) -> tuple[Path, list[tuple[str, str]]]:
     """The whole book, or with `only` = K one titled part (its chapters keep their numbers in the book; the
     opening goes with the first part, the closing tables with the last) as a draft of its own; with `chapter` = N
     that chapter alone, behind the cover, without a contents page."""
-    book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
+    book = coursebook.load(BOOK)
     MAIN[0] = book.get("main")
     UNPOINTED[0] = book.get("points") == "drop"
     load_completions(BOOK / book["completions"] if book.get("completions") else None)
@@ -841,11 +860,16 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
             if k != only:
                 n += sum(1 for f in files if part.get("numbered", True))
                 continue
+        if part.get("restart"):                        # a book of several (`joins:`): each part counts its chapters from the first
+            n = 0
         if part.get("title"):
             toc.append(("part", part["title"]))
             intro = "".join(f"<p>{html.escape(p)}</p>" for p in part.get("intro", []))
+            if part.get("names"):                      # the part's names in the works, each with the work it is from
+                intro = "".join(f'<p class="nm{" more" if j else ""}">{html.escape(t) if j else ""}<span>{html.escape(w)}</span></p>'
+                                for j, (t, w) in enumerate(part["names"])) + intro
             secs.append(f'<section class="parttitle"><p class="pn">{html.escape(part.get("label", ""))}</p>'
-                        f'<h1>{html.escape(part["title"])}</h1>{intro}</section>')
+                        f'<h1>{html.escape(part["title"])}</h1>{intro}{line_of(part["line"], "pline") if part.get("line") else ""}</section>')
         for f in files:
             if chapter is not None and (chapter != 0 if not part.get("numbered", True) else n + 1 != chapter):
                 n += 1 if part.get("numbered", True) else 0
@@ -868,26 +892,30 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
             coverage(key, complete=not unwritten, prints=(book.get("prints") or {}).get(key))
     rows = []
     k = 0
-    for kind, t in toc:
-        pg = (pages or {}).get(t, "")
+    labels = iter([(p["label"], p.get("names")) for p in book["parts"] if p.get("title")] if book.get("joins") else [])
+    for j, (kind, t) in enumerate(toc):
+        pg = (pages[j] or "") if pages else ""
         if kind == "ch":
             k += 1
+        if kind == "part" and book.get("joins"):
+            k = 0
+            t = f"{next(labels)[0]}: {t}"
         label = f'<span class="n">{heb(k, False) if book.get("label") == "סוד" else k}</span>' if kind == "ch" else ""
         rows.append(f'<li class="{kind}">{label}<span class="t">{html.escape(t)}</span>'
                     f'<span class="dots"></span><span class="pg">{pg}</span></li>')
     fig = cover_figure(book["cover_figure"]) if book.get("cover_figure") else ""
-    cover = (f'<section class="cover{" pic" if fig else ""}"><p class="bs">בס"ד</p><p class="t">{html.escape(book["title"])}</p>'
+    cover = (f'<section class="cover{" pic" if fig else ""}{" joined" if book.get("joins") else ""}"><p class="bs">בס"ד</p><p class="t">{html.escape(book["title"])}</p>'
              f'<p class="s">{html.escape(book["subtitle"])}</p>'
              + fig + "".join(f'<p class="w">{html.escape(w)}</p>' for w in book.get("works", []))
              + (f'<p class="w">{html.escape((book.get("label", "פרק") + " " + heb(chapter) + ": " if chapter else "") + one)}</p>' if chapter is not None else "")
-             + (f'<p class="m">{html.escape(book["motto"])}</p>' if book.get("motto") else "")
+             + (f'<p class="m">{broken(book["motto"], book.get("motto_breaks", []))}</p>' if book.get("motto") else "")
              + (f'<p class="mc">{html.escape(motto_cite(book))}</p>' if book.get("motto_ref") else "")
              + f'<p class="d">{html.escape(book.get("draft", ""))}</p></section>')
     doc = (f'<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">'
            f'<title>{html.escape(book["title"])}</title>'
            f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body{' class="volume woven"' if WOVEN[0] else ' class="volume"' if COMPLETED or MAIN[0] else ""}>'
            + cover + ("" if chapter is not None else
-                      f'<section class="toc"><h1 class="tt">תוכן העניינים</h1><ol>{"".join(rows)}</ol></section>')
+                      f'<section class="toc"><h1 class="tt">תוכן העניינים</h1>{line_of(book["toc_line"], "tline") if book.get("toc_line") else ""}<ol>{"".join(rows)}</ol></section>')
            + "".join(secs)
            + (back_page(book["back"]) if book.get("back") and only is None and chapter is None else "") + "</body></html>")
     (OUT / "html").mkdir(parents=True, exist_ok=True)
@@ -932,12 +960,10 @@ def main(argv: list[str]) -> int:
     # A chapter's title can stand again as a heading inside another (חיי הנפש, 2026-12-24): only the titles, in their order.
     bare = lambda t: re.sub(r"\s+", "", t)               # Chrome's outline can drop a space at a line break
     titles = iter([(bare(t), p) for lv, t, p in outline if lv == 1])
-    want = {}
-    for _, t in toc:
-        want[t] = next((p for x, p in titles if x == bare(t)), None)
-    missing = [t for t, p in want.items() if not p]
+    want = [next((p for x, p in titles if x == bare(t)), None) for _, t in toc]
+    missing = [t for (_, t), p in zip(toc, want) if not p]
     PROBLEMS.clear()
-    pdf, _ = build({t: p for t, p in want.items() if p}, only)
+    pdf, _ = build(want, only)
     if missing:
         print("not found in the outline (no page in the contents): " + "; ".join(missing))
     return report(pdf)
@@ -947,7 +973,7 @@ def report(pdf: Path) -> int:
     print(f"→ {pdf.relative_to(ROOT)}")
     # output/ is not in git: a book whose book.yaml says `keep_pdf: true` keeps its printed PDFs in the repo, in pdf/
     # beside its chapters (Ronnie, 2026-12-24: "i hope you saving these pdf to the repo").
-    if yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8")).get("keep_pdf"):
+    if coursebook.load(BOOK).get("keep_pdf"):
         (BOOK / "pdf").mkdir(exist_ok=True)
         shutil.copyfile(pdf, BOOK / "pdf" / pdf.name)
         print(f"  kept: {(BOOK / 'pdf' / pdf.name).relative_to(ROOT)}")

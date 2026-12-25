@@ -31,6 +31,7 @@ import sourcelib as S
 ROOT = S.ROOT
 LEXICON = ROOT / "knowledge" / "lexicon"
 INDEX = LEXICON / "INDEX.md"
+ORDER = ROOT / "knowledge" / "lexicon-order.yaml"      # parts, subjects, and the terms of each in order
 STATUSES = ("draft", "checked")
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 KEYS = {"term", "forms", "category", "abbrev", "senses", "related", "caution", "open", "status",
@@ -51,6 +52,10 @@ def entries() -> dict[str, dict]:
     for f in sorted(LEXICON.glob("*.yaml")):
         out[f.stem] = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
     return out
+
+
+def order() -> dict:
+    return yaml.safe_load(ORDER.read_text(encoding="utf-8"))
 
 
 def forms_of(e: dict) -> list[str]:
@@ -159,6 +164,19 @@ def check() -> int:
                     hits = S.find(src["work"], src["quote"])
                     hint = f"; the words are at {', '.join(a for a, _, _ in hits[:3])}" if hits else "; not found anywhere in the work"
                     errors.append(f"{stag}: {src['quote']!r} is not at {where(src)}{hint}")
+    placed: dict[str, str] = {}
+    for p in order()["parts"]:
+        for s in p["subjects"]:
+            for t in s["terms"]:
+                if t not in es:
+                    errors.append(f"{ORDER.name}: {t!r} has no entry")
+                elif t in placed:
+                    errors.append(f"{ORDER.name}: {t!r} stands twice")
+                elif es[t].get("category") != s["name"]:
+                    errors.append(f"{t}.yaml: category {es[t].get('category')!r}, but {ORDER.name} has it under {s['name']!r}")
+                placed[t] = s["name"]
+    for t in es.keys() - placed.keys():
+        errors.append(f"{t}.yaml: has no place in {ORDER.name} (add it to its subject)")
     for w in warnings:
         print(f"warning: {w}")
     for err in errors:
@@ -178,19 +196,19 @@ def gloss(e: dict) -> str:
 
 
 def write_index(es: dict[str, dict]) -> None:
-    by_cat: dict[str, list[tuple[str, dict]]] = {}
-    for slug, e in es.items():
-        by_cat.setdefault(e.get("category", "—"), []).append((slug, e))
     lines = ["---", "generated_by: scripts/lexicon.py --index", "---", "",
              "# הלקסיקון — index", "",
              "Generated; do not edit. One line per entry: the term, the file, the first meaning.",
              "Read the entry itself (`python scripts/lexicon.py <term>`) before relying on it.", ""]
-    for cat in sorted(by_cat):
-        lines += [f"## {cat}", ""]
-        for slug, e in sorted(by_cat[cat], key=lambda x: norm(x[1]["term"])):
-            mark = "" if e.get("status") == "checked" else " *(draft)*"
-            lines.append(f"- [{e['term']}]{{dir=\"rtl\"}} — `{slug}`{mark}: [{gloss(e)}]{{dir=\"rtl\"}}")
-        lines.append("")
+    for p in order()["parts"]:
+        lines += [f"## {p['title']}", ""]
+        for s in p["subjects"]:
+            lines += [f"### {s['name']}", ""]
+            for slug in s["terms"]:
+                e = es[slug]
+                mark = "" if e.get("status") == "checked" else " *(draft)*"
+                lines.append(f"- [{e['term']}]{{dir=\"rtl\"}} — `{slug}`{mark}: [{gloss(e)}]{{dir=\"rtl\"}}")
+            lines.append("")
     INDEX.write_text("\n".join(lines), encoding="utf-8")
     print(f"wrote {INDEX.relative_to(ROOT)}")
 

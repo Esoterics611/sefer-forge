@@ -21,6 +21,134 @@
 #             [title, description] per image, he and en.
 # A link to a page of a work: read/<slug>.html#<n> (the first document), #<doc>, or #<doc>/<n>.
 works:
+- slug: sodot-hamoreh
+  title:
+    he: סודות מורה הנבוכים
+    en: The Secrets of the Guide of the Perplexed
+  subtitle:
+    he: 'חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה, על מורה הנבוכים לרמב"ם'
+    en: 'סודות מורה הנבוכים · חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה'
+  kicker:
+    he: ספר · 443 עמודים · A4
+    en: Book · A4 · 443 pages · Hebrew
+  about:
+    he: 'שלושים ושישה הסודות שר'' אברהם אבולעפיה מצא במורה הנבוכים לרמב"ם, בספר אחד. כל סוד מסודר לפי ענייניו: דברי הרמב"ם, ומיד תחתיהם מה שאבולעפיה מלמד עליהם בשני ספריו, חיי הנפש וסתרי תורה, בקטעים קצרים, עם החשבונות, הלוחות והציורים. שלושה חלקים, כחלקי המורה, מצלם ודמות עד עבודת השם מאהבה. נוסח אבולעפיה הוא של מהדורת אמנון גרוס, והמורה בתרגום אבן תיבון.'
+    en: 'The thirty-six secrets R. Avraham Abulafia found in the Rambam''s Guide of the Perplexed, in one book. Each secret goes topic by topic: the Rambam''s words, and right under them what Abulafia teaches on them in his two books, Chayei Ha-Nefesh and Sitrei Torah, in short passages, with the reckonings, tables and drawings. Three parts, as the parts of the Guide, from image and likeness to serving God from love. Abulafia''s text is that of Amnon Gross''s edition; the Guide is in Ibn Tibbon''s translation. In Hebrew.'
+  card: [book/1, book/19]
+  docs:
+  - key: book
+    tab:
+      he: הספר
+      en: The book
+    note:
+      he: 20 מתוך 443 עמודים · A4
+      en: A4 · 20 of 443 pages
+    name:
+      he: סודות מורה הנבוכים
+      en: The Secrets of the Guide of the Perplexed
+    dir: samples/sodot-hamoreh/
+    prefix: book
+    pdf: samples/sodot-hamoreh/sodot-hamoreh.pdf
+    pages:
+    - he: ['השער (עמ׳ 1)', 'המורה כגן עדן: 177 פרקיו סביב, 36 הסודות בתוכו, ועץ החיים באמצע. מסתרי תורה: ״וכאילו הוא עץ החיים אשר בתוכו״.']
+      en: ['Front page (p. 1)', 'The Guide as the garden of Eden: its 177 chapters round about, the 36 secrets in it, and the tree of life in the middle. From Sitrei Torah: “as if it were the tree of life within it.”']
+    - he: ['תוכן העניינים (עמ׳ 2)', '״וכלל הסודות הם ל״ו, ואשר ישים דעתו עליהם להבינם בעיון ולהשיג הכוונה מהם, גאולה תהיה לו״.']
+      en: ['Contents (p. 2)', '“The secrets are thirty-six in all, and whoever sets his mind on them, to understand them well and grasp what they intend, will have redemption.”']
+    - he: ['חלק ראשון: יום מועד (עמ׳ 4)', 'שלושת החלקים בשמות שנתן להם אבולעפיה: יום מועד, יום שבת ויום כפור בחיי הנפש; אורח חיים, מקור מים חיים ותוכחת חיים בסתרי תורה.']
+      en: ['Part one (p. 4)', 'The three parts under the names Abulafia gave them: in Chayei Ha-Nefesh the festival, Shabbat and Yom Kippur; in Sitrei Torah the path of life, the spring of living water and the reproof of life.']
+    - he: ['א. צלם ודמות (עמ׳ 15)', 'דברי הרמב״ם במסגרת, ומיד תחתיהם אבולעפיה: ״צלם״ הוא הצורה שבה האדם אדם.']
+      en: ['1. Image and likeness (p. 15)', 'The Rambam’s words in the frame, and Abulafia right under them: “image” is the form by which man is man.']
+    - he: ['עץ הדעת ועץ החיים (עמ׳ 22)', 'טוב ורע כנגד אמת ושקר, המפורסם כנגד המושכל, דמות כנגד צלם.']
+      en: ['The tree of knowledge and the tree of life (p. 22)', 'Good and evil beside true and false, the commonly held beside the understood, likeness beside image.']
+    - he: ['ארבעת הדגלים וארבע הפנים (עמ׳ 49)', 'אריה ליהודה במזרח, נשר לראובן בדרום, שור לאפרים במערב, אדם לדן בצפון, ומחנה הלויים בתוך.']
+      en: ['The four banners and the four faces (p. 49)', 'The lion for Yehudah in the east, the eagle for Reuven in the south, the ox for Ephraim in the west, man for Dan in the north, and the camp of the Levites within.']
+    - he: ['הכסא והלוחות (עמ׳ 58)', '״כסא״ באותיות א״ת ב״ש הוא ״לחת״.']
+      en: ['The throne and the tablets (p. 58)', 'כסא, “throne”, turns by the exchange of א״ת ב״ש into לחת, “tablets”.']
+    - he: ['השנה כיום אחד (עמ׳ 89)', 'ניסן ראש היום, תמוז חצי היום, תשרי ראש הלילה, טבת חצי הלילה.']
+      en: ['The year as one day (p. 89)', 'Nisan the start of the day, Tammuz midday, Tishrei the start of the night, Tevet midnight.']
+    - he: ['פנים ואחור, רוח אופנים (עמ׳ 113)', 'אותיות ״פנים ואחור״ הן אותיות ״רוח אופנים״; וגלגל רל״א השערים מספר יצירה.']
+      en: ['Front and back, the spirit of the wheels (p. 113)', 'פנים ואחור, “front and back”, has the letters of רוח אופנים, “the spirit of the wheels”; and the wheel of the 231 gates, from Sefer Yetzirah.']
+    - he: ['צורת הצירופים (עמ׳ 182)', 'שנים עשר סדרי האותיות של השם, ומניינו: 26 פעמים 26, 676.']
+      en: ['The combinations written out (p. 182)', 'The twelve orders of the letters of the Name, and its number: 26 times 26, 676.']
+    - he: ['השם בן ע״ב (עמ׳ 195)', 'איך עולים השמות משלושת הפסוקים ״ויסע״, ״ויבא״, ״ויט״, ולוח שבעים ושניים השמות.']
+      en: ['The Name of seventy-two (p. 195)', 'How the names rise from the three verses ויסע, ויבא, ויט, and the table of the seventy-two.']
+    - he: ['העין, השמש והספר (עמ׳ 250)', 'כשהמונע עומד ביניהם העין רואה בכוח והספר נראה בכוח; הוסר המונע, ושלושתם בפועל אחד.']
+      en: ['The eye, the sun and the book (p. 250)', 'While something stands between them, the eye sees and the book is seen only in potential; the barrier taken away, the three are one act.']
+    - he: ['החותם חי, והנחתם מת (עמ׳ 255)', 'צורה בולטת, שוקעת וחלקה: בטבעת, בשעווה ובדיו שעל הקלף.']
+      en: ['The seal lives, what is sealed is dead (p. 255)', 'A form raised, sunk and flat: in the ring, in the wax, and in ink on parchment.']
+    - he: ['כל אות נחלקת לשתיים (עמ׳ 330)', 'לוח החלוקות: כל אות, והאותיות שמניינן יחד כמניינה.']
+      en: ['Every letter is divided in two (p. 330)', 'The table of the divisions: each letter, and the letters that together count as much.']
+    - he: ['ב. מעשה מרכבה (עמ׳ 356)', 'מרכבה מלמדת על מרכיב: ״שהמורכב לא הרכיב עצמו״.']
+      en: ['2. The work of the Chariot (p. 356)', 'A chariot, מרכבה, tells of one who joined it: “for what is joined did not join itself.”']
+    - he: ['מה שראה יחזקאל (עמ׳ 371)', 'שלוש ההשגות, החיות, האופנים והאדם שעל הכסא, לפי סדרן ולפי מקומן.']
+      en: ['What Yechezkel saw (p. 371)', 'The three visions, the living beings, the wheels and the man upon the throne, in their order and in their places.']
+    - he: ['השירה, התנועה הישרה (עמ׳ 400)', '״וענתה השירה״ באותיות ״תנועה הישרה״; ושתי הדרכים שבהן כותבים שירה, אריח ולבנה.']
+      en: ['The song, the straight motion (p. 400)', 'וענתה השירה, “and the song shall answer”, in its letters תנועה הישרה, “the straight motion”; and the two ways a song is laid out in the scroll, half brick and brick.']
+    - he: ['כתר תורה (עמ׳ 432)', 'מלחמת שני היצרים: מה עולה בידו של מי שניצח בו יצר הרע, ושל מי שניצח בו יצר הטוב.']
+      en: ['The crown of Torah (p. 432)', 'The war of the two inclinations: what becomes of the one in whom the evil has won, and of the one in whom the good has.']
+    - he: ['מן החשק אל חיי עד (עמ׳ 441)', 'החשק מביא ללימוד, הלימוד לדיבור, הדיבור לשכל, השכל לנבואה, הנבואה למציאת חן, ומציאת חן לחיי עד.']
+      en: ['From desire to life eternal (p. 441)', 'Desire brings to learning, learning to speech, speech to mind, mind to prophecy, prophecy to finding favour, and favour to life eternal.']
+    - he: ['הכריכה האחורית (עמ׳ 443)', 'בלשון הספרים עצמם: ״הנבואה היא עניין שכולו אהבה״.']
+      en: ['Back cover (p. 443)', 'In the books’ own words: “prophecy is a thing that is all love.”']
+- slug: lexicon
+  title:
+    he: המילון
+    en: The lexicon
+  subtitle:
+    he: קבלה, חסידות וחכמת הצירוף
+    en: המילון · Kabbalah, Chassidus and the wisdom of the letters
+  kicker:
+    he: מילון · 226 מונחים · 116 עמודים · A5
+    en: Lexicon · 226 terms · A5 · 116 pages · Hebrew
+  about:
+    he: '226 מונחים של קבלה, חסידות וחכמת הצירוף, מן הצמצום והספירות ועד השמות והנבואה אצל ר'' אברהם אבולעפיה ובמורה הנבוכים. לכל מונח פירושו, ותחתיו הלשון שהוא נשען עליה: 773 מובאות, כל אחת עם מקומה, מעץ חיים, פרי עץ חיים, תניא, תורה אור, שער היחוד, חיי הנפש, סתרי תורה ועוד. בסופו ראשי התיבות והמונחים לפי האל״ף־בי״ת.'
+    en: '226 terms of Kabbalah, Chassidus and the wisdom of the letters, from the tzimtzum and the sefirot to the Names and prophecy in R. Avraham Abulafia and the Guide. Each term has its meaning, and under it the words it rests on: 773 quotations, each with its place, from Etz Chaim, Pri Etz Chaim, Tanya, Torah Or, Shaar HaYichud, Chayei Ha-Nefesh, Sitrei Torah and more. At the end, the abbreviations and every term by the alphabet. In Hebrew.'
+  card: [lexicon/1, lexicon/3]
+  links:
+  - he: הערכים ב־GitHub
+    en: The entries on GitHub
+    href: https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md
+  docs:
+  - key: lexicon
+    tab:
+      he: המילון
+      en: The lexicon
+    note:
+      he: 13 מתוך 116 עמודים · A5
+      en: A5 · 13 of 116 pages
+    name:
+      he: המילון
+      en: The lexicon
+    dir: samples/lexicon/
+    prefix: lexicon
+    pdf: samples/lexicon/lexicon.pdf
+    pages:
+    - he: ['השער (עמ׳ 1)', 'הגלגל שלו: עשרים ושתים האותיות, ומאתיים שלושים ואחד הקווים שביניהן, הם רל״א השערים.']
+      en: ['Front page (p. 1)', 'The wheel: the twenty-two letters, and the 231 lines between them, the 231 gates.']
+    - he: ['תוכן (עמ׳ 2)', 'עשרים נושאים בשני חלקים, ראשי התיבות, והמונחים לפי האל״ף־בי״ת.']
+      en: ['Contents (p. 2)', 'Twenty subjects in two parts, the abbreviations, and every term by the alphabet.']
+    - he: ['צמצום, רשימו, קו (עמ׳ 4)', 'כל מונח, פירושו, ותחתיו הלשון שהוא נשען עליה, עם מקומה.']
+      en: ['Tzimtzum, reshimu, kav (p. 4)', 'Each term, its meaning, and under it the words it rests on, with their place.']
+    - he: ['העולמות (עמ׳ 8)', 'פנימיות וחיצוניות, בשלוש משמעויות: בעולמות, באדם, ואצל הרש״ש.']
+      en: ['The worlds (p. 8)', 'Inner and outer, in three meanings: in the worlds, in man, and in the Rashash.']
+    - he: ['השבירה, הקליפות והבירור (עמ׳ 21)', 'תהו ותיקון, שבעת המלכים ורפ״ח הניצוצות, פגם, ביטול ומיתה.']
+      en: ['The breaking, the husks and the sifting (p. 21)', 'Tohu and tikkun, the seven kings and the 288 sparks, blemish, nullification and death.']
+    - he: ['הנשמה ולבושיה (עמ׳ 30)', 'נפש, רוח ונשמה, ומעליהן חיה ויחידה, שבה כל ישראל שווים.']
+      en: ['The soul and its garments (p. 30)', 'Nefesh, ruach and neshamah, and above them chayah and yechidah, in which all Israel are equal.']
+    - he: ['עבודת השם (עמ׳ 37)', 'התבוננות, ועומק, אורך ורוחב של כל דבר מושכל.']
+      en: ['Service of God (p. 37)', 'Contemplation, and the depth, length and breadth of anything understood.']
+    - he: ['האותיות ודרכי הצירוף (עמ׳ 60)', 'שלש ההתחלות, חקיקת האותיות בנפש, אבן ובית.']
+      en: ['The letters and the ways of combining them (p. 60)', 'The three beginnings, the engraving of the letters in the soul, stone and house.']
+    - he: ['השמות הקדושים (עמ׳ 65)', 'שם העצם, שם התואר, ו״שם בן״, לשון בינה ובניין.']
+      en: ['The holy Names (p. 65)', 'The proper Name, the names of attribute, and what “a name of so many letters” means.']
+    - he: ['השכל והדמיון (עמ׳ 75)', 'השכל הפועל, ומטטרון שר הפנים שהוא שמו.']
+      en: ['Mind and imagination (p. 75)', 'The active intellect, and Metatron, the prince of the presence, which is its name.']
+    - he: ['הנבואה והשפע (עמ׳ 85)', '״הנבואה היא עניין שכולו אהבה״, והשפע הנובע לכל הצדדים כעין מים.']
+      en: ['Prophecy and the overflow (p. 85)', '“Prophecy is a thing that is all love,” and the overflow that runs to every side like a spring.']
+    - he: ['המונחים לפי האל״ף־בי״ת (עמ׳ 111)', 'כל מונח והעמוד שלו.']
+      en: ['The terms by the alphabet (p. 111)', 'Every term and its page.']
+    - he: ['הכריכה האחורית (עמ׳ 116)', '״והאמת חיים, והחיים אמת״.']
+      en: ['Back cover (p. 116)', '“And truth is life, and life is truth.”']
 - slug: ko-tevarchu
   title:
     he: כה תברכו
@@ -123,155 +251,6 @@ works:
           ידיך״.']
       en: [Back cover (p. 52), 'The text’s own words: why it was written, the reward of those who know the Name
           in its own count, and “the ten sefirot in your two hands”.']
-- slug: sodot-hamoreh
-  title:
-    he: סודות מורה הנבוכים
-    en: The Secrets of the Guide of the Perplexed
-  subtitle:
-    he: 'חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה, על מורה הנבוכים לרמב"ם'
-    en: 'סודות מורה הנבוכים · חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה'
-  kicker:
-    he: ספר בשלושה כרכים · 445 עמודים · A4
-    en: Book in three volumes · A4 · 445 pages · Hebrew
-  about:
-    he: 'שלושים ושישה הסודות שר'' אברהם אבולעפיה מצא במורה הנבוכים לרמב"ם. כל סוד מסודר לפי ענייניו: דברי הרמב"ם, ומיד תחתיהם מה שאבולעפיה מלמד עליהם בשני ספריו, חיי הנפש וסתרי תורה, בקטעים קצרים, עם החשבונות, הלוחות והציורים. שלושה כרכים, כחלקי המורה: ארבעה עשר סודות, שנים עשר ועשרה, מצלם ודמות עד עבודת השם מאהבה. נוסח אבולעפיה הוא של מהדורת אמנון גרוס, והמורה בתרגום אבן תיבון.'
-    en: 'The thirty-six secrets R. Avraham Abulafia found in the Rambam''s Guide of the Perplexed. Each secret goes topic by topic: the Rambam''s words, and right under them what Abulafia teaches on them in his two books, Chayei Ha-Nefesh and Sitrei Torah, in short passages, with the reckonings, tables and drawings. Three volumes, as the parts of the Guide: fourteen secrets, twelve and ten, from image and likeness to serving God from love. Abulafia''s text is that of Amnon Gross''s edition; the Guide is in Ibn Tibbon''s translation. In Hebrew.'
-  card: [vol-1/1, vol-3/15]
-  docs:
-  - key: vol-1
-    tab:
-      he: 'כרך א׳'
-      en: 'Volume 1'
-    note:
-      he: 16 מתוך 221 עמודים · A4
-      en: A4 · 16 of 221 pages
-    name:
-      he: 'סודות מורה הנבוכים, כרך א׳'
-      en: 'The Secrets of the Guide, volume 1'
-    dir: samples/sodot-hamoreh/
-    prefix: vol-1
-    pdf: samples/sodot-hamoreh/sodot-hamoreh-1.pdf
-    pages:
-    - he: ['השער (עמ׳ 1)', 'כרך ראשון: ארבעה עשר הסודות הנודעים מן החלק הראשון של המורה.']
-      en: ['Title (p. 1)', 'Volume 1: the fourteen secrets known from the first part of the Guide.']
-    - he: ['תוכן העניינים (עמ׳ 2)', 'פתח וארבעה עשר סודות, מצלם ודמות עד בלבול הדתות.']
-      en: ['Contents (p. 2)', 'An opening and fourteen secrets, from image and likeness to the mixing of the religions.']
-    - he: ['א. צלם ודמות (עמ׳ 13)', 'דברי הרמב״ם במסגרת, ומיד תחתיהם אבולעפיה: ״צלם״ הוא הצורה שבה האדם אדם.']
-      en: ['1. Image and likeness (p. 13)', 'The Rambam’s words in the frame, and Abulafia right under them: “image” is the form by which man is man.']
-    - he: ['שלוש השגות ושלושה חיבורים (עמ׳ 17)', 'שכל, דמיון והרגש, ומה מתחבר בכל אחד: שכל ונפש, שלא ייפרדו; צורה וחומר, איש ואשתו.']
-      en: ['Three ways to grasp, three joinings (p. 17)', 'Intellect, imagination and sense, and what is joined in each: intellect and soul, which never part; form and matter, man and wife.']
-    - he: ['עץ הדעת ועץ החיים (עמ׳ 20)', 'טוב ורע כנגד אמת ושקר, המפורסם כנגד המושכל, דמות כנגד צלם.']
-      en: ['The tree of knowledge and the tree of life (p. 20)', 'Good and evil beside true and false, the commonly held beside the understood, likeness beside image.']
-    - he: ['ארבעת הדגלים וארבע הפנים (עמ׳ 47)', 'אריה ליהודה במזרח, נשר לראובן בדרום, שור לאפרים במערב, אדם לדן בצפון, ומחנה הלויים בתוך.']
-      en: ['The four banners and the four faces (p. 47)', 'The lion for Yehudah in the east, the eagle for Reuven in the south, the ox for Ephraim in the west, man for Dan in the north, and the camp of the Levites within.']
-    - he: ['שנים עשר המזלות (עמ׳ 53)', 'המזלות לפי ארבעת היסודות, וכל קו מחבר שני מזלות שיומו של זה כלילו של זה.']
-      en: ['The twelve signs (p. 53)', 'The signs by the four elements; each line joins two signs where the day of one is the night of the other.']
-    - he: ['הכסא והלוחות (עמ׳ 56)', '״כסא״ באותיות א״ת ב״ש הוא ״לחת״.']
-      en: ['The throne and the tablets (p. 56)', 'כסא, “throne”, turns by the exchange of א״ת ב״ש into לחת, “tablets”.']
-    - he: ['השנה כיום אחד (עמ׳ 87)', 'ניסן ראש היום, תמוז חצי היום, תשרי ראש הלילה, טבת חצי הלילה.']
-      en: ['The year as one day (p. 87)', 'Nisan the start of the day, Tammuz midday, Tishrei the start of the night, Tevet midnight.']
-    - he: ['אל תמר בו (עמ׳ 106)', '״כי לא ישא לפשעכם״ נעשה ״כי מלאך שפע לאיש״, אות אחר אות.']
-      en: ['“Do not exchange him” (p. 106)', 'The letters of כי לא ישא לפשעכם become כי מלאך שפע לאיש, one by one.']
-    - he: ['פנים ואחור, רוח אופנים (עמ׳ 111)', 'אותיות ״פנים ואחור״ הן אותיות ״רוח אופנים״; וגלגל רל״א השערים מספר יצירה.']
-      en: ['Front and back, the spirit of the wheels (p. 111)', 'פנים ואחור, “front and back”, has the letters of רוח אופנים, “the spirit of the wheels”; and the wheel of the 231 gates, from Sefer Yetzirah.']
-    - he: ['שש כנפיים, שש סיבות התנועה (עמ׳ 138)', 'שלוש התנועות שבעולם, מן האמצע, אל האמצע וסביב האמצע; ולהן שש סיבות, כמניין כנפי השרפים.']
-      en: ['Six wings, six causes of motion (p. 138)', 'The three motions of the world, from the centre, to the centre and around it, and their six causes, as many as the wings of the seraphim.']
-    - he: ['יא. שם העצם (עמ׳ 164)', '״הוא ושמו דבר אחד״: השם המיוחד לו, ושנים עשר צירופיו.']
-      en: ['11. The proper Name (p. 164)', '“He and His Name are one thing”: the Name that is His alone, and its twelve combinations.']
-    - he: ['צורת הצירופים (עמ׳ 180)', 'שנים עשר סדרי האותיות של השם, ומניינו: 26 פעמים 26, 676.']
-      en: ['The combinations written out (p. 180)', 'The twelve orders of the letters of the Name, and its number: 26 times 26, 676.']
-    - he: ['השם בן ע״ב (עמ׳ 193)', 'איך עולים השמות משלושת הפסוקים ״ויסע״, ״ויבא״, ״ויט״, ולוח שבעים ושניים השמות.']
-      en: ['The Name of seventy-two (p. 193)', 'How the names rise from the three verses ויסע, ויבא, ויט, and the table of the seventy-two.']
-    - he: ['הכריכה האחורית (עמ׳ 221)', 'בלשון הספרים עצמם: ״חיי הנפש באמת הם השכל והמדע והחסד והצדק״.']
-      en: ['Back cover (p. 221)', 'In the books’ own words: “the life of the soul, in truth, is intellect and knowledge, kindness and justice.”']
-  - key: vol-2
-    tab:
-      he: 'כרך ב׳'
-      en: 'Volume 2'
-    note:
-      he: 14 מתוך 117 עמודים · A4
-      en: A4 · 14 of 117 pages
-    name:
-      he: 'סודות מורה הנבוכים, כרך ב׳'
-      en: 'The Secrets of the Guide, volume 2'
-    dir: samples/sodot-hamoreh/
-    prefix: vol-2
-    pdf: samples/sodot-hamoreh/sodot-hamoreh-2.pdf
-    pages:
-    - he: ['השער (עמ׳ 1)', 'כרך שני: שנים עשר הסודות הנודעים מן החלק השני של המורה.']
-      en: ['Title (p. 1)', 'Volume 2: the twelve secrets known from the second part of the Guide.']
-    - he: ['תוכן העניינים (עמ׳ 2)', 'פתח ושנים עשר סודות, מכוח ופועל עד הנבואה.']
-      en: ['Contents (p. 2)', 'An opening and twelve secrets, from potential and act to prophecy.']
-    - he: ['א. כח ופועל (עמ׳ 13)', 'מה הוא כוח: דבר שאפשר שיימצא ואפשר שלא; ומה ממנו רחוק ומה קרוב.']
-      en: ['1. Potential and act (p. 13)', 'What potential is: a thing that may come to be and may not; and what of it is far, and what near.']
-    - he: ['העין, השמש והספר (עמ׳ 29)', 'כשהמונע עומד ביניהם העין רואה בכוח והספר נראה בכוח; הוסר המונע, ושלושתם בפועל אחד.']
-      en: ['The eye, the sun and the book (p. 29)', 'While something stands between them, the eye sees and the book is seen only in potential; the barrier taken away, the three are one act.']
-    - he: ['החותם חי, והנחתם מת (עמ׳ 34)', 'צורה בולטת, שוקעת וחלקה: בטבעת, בשעווה ובדיו שעל הקלף.']
-      en: ['The seal lives, what is sealed is dead (p. 34)', 'A form raised, sunk and flat: in the ring, in the wax, and in ink on parchment.']
-    - he: ['מראש השנה עד שמחת תורה (עמ׳ 43)', 'עשרה ימים, חמישה, שישה ואחד: אותיות יהו״א.']
-      en: ['From Rosh Hashanah to Simchat Torah (p. 43)', 'Ten days, five, six and one: the letters יהו״א.']
-    - he: ['ח. אבני שיש טהור (עמ׳ 66)', 'האותיות הן אבנים, ו״אבני שיש טהור״ במניין ״שני ראשי טובה״, 893.']
-      en: ['8. Stones of pure marble (p. 66)', 'The letters are stones; and אבני שיש טהור, “stones of pure marble”, counts 893, as שני ראשי טובה.']
-    - he: ['לצרף שם אחר שם (עמ׳ 94)', 'מתוך סוד הנבואה: הסדר שבו מצרפים את השמות, שם לבדו, ואחריו חברו, ואחר כך שניהם יחד.']
-      en: ['To combine Name after Name (p. 94)', 'From the secret of prophecy: the order in which the Names are combined, one alone, then the next, then the two together.']
-    - he: ['שלושת חלקי האותיות (עמ׳ 97)', 'האותיות לפי התגין שעליהן בספר תורה, בלא תג, בתג אחד ובשלושה, ומה עולה מניינן.']
-      en: ['The three kinds of letters (p. 97)', 'The letters by the crowns on them in a Torah scroll, none, one or three, and what they count.']
-    - he: ['הדיבור הפנימי (עמ׳ 103)', 'השפע יורד מן השכל הפועל, תחנה אחר תחנה, עד הכתוב בספר; והאדם עולה באותה הדרך.']
-      en: ['The inner speech (p. 103)', 'The overflow comes down from the active intellect, station by station, to what is written in a book; and man goes up by the same way.']
-    - he: ['לשון הקדש (עמ׳ 108)', 'ל׳ נחלקת לכ׳ ולי׳, ואותיות ״לשון הקדש״ נעשות ״שכינה״ ו״קדוש״.']
-      en: ['The holy tongue (p. 108)', 'The ל is divided into כ and י, and the letters of לשון הקדש, “the holy tongue”, become שכינה and קדוש.']
-    - he: ['כל אות נחלקת לשתיים (עמ׳ 109)', 'לוח החלוקות: כל אות, והאותיות שמניינן יחד כמניינה.']
-      en: ['Every letter is divided in two (p. 109)', 'The table of the divisions: each letter, and the letters that together count as much.']
-    - he: ['כ״ב אותיות, מלכות (עמ׳ 112)', 'מניין כל האותיות, 1495, כשהאלף נמנה אחד הוא 496, מלכות.']
-      en: ['The twenty-two letters, and מלכות (p. 112)', 'The sum of all the letters is 1495; with the thousand counted as one it is 496, מלכות.']
-    - he: ['הכריכה האחורית (עמ׳ 117)', 'בלשון הספרים עצמם: ״הנבואה היא עניין שכולו אהבה״.']
-      en: ['Back cover (p. 117)', 'In the books’ own words: “prophecy is a thing that is all love.”']
-  - key: vol-3
-    tab:
-      he: 'כרך ג׳'
-      en: 'Volume 3'
-    note:
-      he: 16 מתוך 107 עמודים · A4
-      en: A4 · 16 of 107 pages
-    name:
-      he: 'סודות מורה הנבוכים, כרך ג׳'
-      en: 'The Secrets of the Guide, volume 3'
-    dir: samples/sodot-hamoreh/
-    prefix: vol-3
-    pdf: samples/sodot-hamoreh/sodot-hamoreh-3.pdf
-    pages:
-    - he: ['השער (עמ׳ 1)', 'כרך שלישי: עשרת הסודות הנודעים מן החלק השלישי של המורה.']
-      en: ['Title (p. 1)', 'Volume 3: the ten secrets known from the third part of the Guide.']
-    - he: ['תוכן העניינים (עמ׳ 2)', 'פתח ועשרה סודות, מסתרי תורה עד עבודת השם מאהבה.']
-      en: ['Contents (p. 2)', 'An opening and ten secrets, from the hidden things of the Torah to serving God from love.']
-    - he: ['שיר הנפש (עמ׳ 5)', 'שירו של אבולעפיה: ירידת האור אל הנפשות, אל הגלגלים ואל היסודות, ושיבת הנפש אל אור מחצבתה.']
-      en: ['The song of the soul (p. 5)', 'Abulafia’s poem: the light coming down to the souls, the spheres and the elements, and the soul’s way back to the light it was hewn from.']
-    - he: ['השכל והדמיון (עמ׳ 15)', 'יעקב ועשו באדם אחד: הדמיון הוא הבכור, והשכל האח הקטן.']
-      en: ['Mind and imagination (p. 15)', 'Yaakov and Esav within one man: imagination is the firstborn, and the mind the younger brother.']
-    - he: ['ב. מעשה מרכבה (עמ׳ 20)', 'מרכבה מלמדת על מרכיב: ״שהמורכב לא הרכיב עצמו״.']
-      en: ['2. The work of the Chariot (p. 20)', 'A chariot, מרכבה, tells of one who joined it: “for what is joined did not join itself.”']
-    - he: ['שי״ן של ארבעה ראשים, ושל שלושה (עמ׳ 27)', 'שתי השיני״ן שבתפילין של ראש; וארבעת היסודות כנגד שלוש הנפשות.']
-      en: ['The shin of four heads, and of three (p. 27)', 'The two letters shin on the head tefillin; and the four elements beside the three souls.']
-    - he: ['מהלך השמש במזרח (עמ׳ 33)', 'מקום הזריחה הולך בשנה מן האמצע אל הצפון, חוזר, אל הדרום וחוזר; ופירוש המילה גימטריא.']
-      en: ['The sun’s path along the east (p. 33)', 'Through the year the place of sunrise goes from the middle to the north and back, to the south and back; and what the word gematria means.']
-    - he: ['מה שראה יחזקאל (עמ׳ 35)', 'שלוש ההשגות, החיות, האופנים והאדם שעל הכסא, לפי סדרן ולפי מקומן.']
-      en: ['What Yechezkel saw (p. 35)', 'The three visions, the living beings, the wheels and the man upon the throne, in their order and in their places.']
-    - he: ['הפסוק הראשון (עמ׳ 54)', 'ראשי התיבות של ״בראשית ברא אלהים״ עולים 22, ואותיותיו 28: יחד ״בכוכב״.']
-      en: ['The first verse (p. 54)', 'The first letters of the words of the Torah’s first verse count 22, and its letters are 28: together בכוכב.']
-    - he: ['השירה, התנועה הישרה (עמ׳ 64)', '״וענתה השירה״ באותיות ״תנועה הישרה״; ושתי הדרכים שבהן כותבים שירה, אריח ולבנה.']
-      en: ['The song, the straight motion (p. 64)', 'וענתה השירה, “and the song shall answer”, in its letters תנועה הישרה, “the straight motion”; and the two ways a song is laid out in the scroll, half brick and brick.']
-    - he: ['אל, ויה (עמ׳ 65)', 'השירה, שפע סובב, מות וחיים, חכמת אליהו: כולם 520.']
-      en: ['אל and ויה (p. 65)', 'השירה, “the song”; שפע סובב, “an overflow that turns”; מות וחיים, “death and life”; חכמת אליהו, “the wisdom of Eliyahu”: each counts 520.']
-    - he: ['ענן בלב, אש במוח (עמ׳ 81)', 'עמוד הענן ועמוד האש כנגד הירח והחמה, הלילה והיום, הלב והמוח.']
-      en: ['Cloud in the heart, fire in the brain (p. 81)', 'The pillar of cloud and the pillar of fire beside the moon and the sun, night and day, the heart and the brain.']
-    - he: ['כל אות ואות (עמ׳ 83)', 'מידה כנגד מידה במניין, 175; ו״שאפילו העניין הקל, שם המפורש הוא״.']
-      en: ['Every single letter (p. 83)', '“Measure for measure” in its number, 175; and “even the slightest matter is the explicit Name.”']
-    - he: ['כתר תורה (עמ׳ 96)', 'מלחמת שני היצרים: מה עולה בידו של מי שניצח בו יצר הרע, ושל מי שניצח בו יצר הטוב.']
-      en: ['The crown of Torah (p. 96)', 'The war of the two inclinations: what becomes of the one in whom the evil has won, and of the one in whom the good has.']
-    - he: ['מן החשק אל חיי עד (עמ׳ 105)', 'החשק מביא ללימוד, הלימוד לדיבור, הדיבור לשכל, השכל לנבואה, הנבואה למציאת חן, ומציאת חן לחיי עד.']
-      en: ['From desire to life eternal (p. 105)', 'Desire brings to learning, learning to speech, speech to mind, mind to prophecy, prophecy to finding favour, and favour to life eternal.']
-    - he: ['הכריכה האחורית (עמ׳ 107)', 'בלשון הספרים עצמם: ״האוהב והאהוב קיימים לעד״.']
-      en: ['Back cover (p. 107)', 'In the books’ own words: “the lover and the beloved endure for ever.”']
 - slug: chayei-haolam-haba-full
   title:
     he: חיי העולם הבא, עם ביאור
@@ -1184,19 +1163,152 @@ works:
       en: [Summary (p. 10), 'Contemplation is iyun, the opposite of girsa; and the three dimensions of a concept.']
     - he: [הגב (עמ' 11), 'ספר פורג'', ועוד מעבודותינו.']
       en: [Back cover (p. 11), 'Sefer Forge, and our other works.']
-- slug: lexicon
+- slug: sodot-hamoreh-volumes
   title:
-    he: המילון
-    en: The lexicon
+    he: סודות מורה הנבוכים, בשלושה כרכים
+    en: The Secrets of the Guide, in three volumes
+  subtitle:
+    he: 'חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה, על מורה הנבוכים לרמב"ם'
+    en: 'סודות מורה הנבוכים · חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה'
   kicker:
-    he: 117 מונחים
-    en: 117 terms
+    he: שלושה כרכים נפרדים · 445 עמודים · A4
+    en: Three separate volumes · A4 · 445 pages · Hebrew
   about:
-    he: 117 מונחים של קבלה וחסידות, שכל פירוש בהם נשען על מילים מדויקות במקום מסוים במקורות.
-    en: 117 terms of Kabbalah and Chassidus, each meaning resting on exact words at an address in the sources.
-  type_cover:
-    he: [המילון, 117 מונחים]
-    en: [המילון, 117 terms]
-  go:
-    he: [המונחים, 'https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md']
-    en: [The terms, 'https://github.com/Esoterics611/sefer-forge/blob/main/knowledge/lexicon/INDEX.md']
+    he: 'הספר כולו בשלושה כרכים נפרדים, כחלקי המורה: ארבעה עשר סודות, שנים עשר ועשרה, מצלם ודמות עד עבודת השם מאהבה. לכל כרך שער, תוכן וכריכה אחורית משלו.'
+    en: 'The whole book in three separate volumes, as the parts of the Guide: fourteen secrets, twelve and ten, from image and likeness to serving God from love. Each volume has its own title page, contents and back cover. In Hebrew.'
+  card: [vol-1/1, vol-3/15]
+  docs:
+  - key: vol-1
+    tab:
+      he: 'כרך א׳'
+      en: 'Volume 1'
+    note:
+      he: 16 מתוך 221 עמודים · A4
+      en: A4 · 16 of 221 pages
+    name:
+      he: 'סודות מורה הנבוכים, כרך א׳'
+      en: 'The Secrets of the Guide, volume 1'
+    dir: samples/sodot-hamoreh/
+    prefix: vol-1
+    pdf: samples/sodot-hamoreh/sodot-hamoreh-1.pdf
+    pages:
+    - he: ['השער (עמ׳ 1)', 'כרך ראשון: ארבעה עשר הסודות הנודעים מן החלק הראשון של המורה.']
+      en: ['Title (p. 1)', 'Volume 1: the fourteen secrets known from the first part of the Guide.']
+    - he: ['תוכן העניינים (עמ׳ 2)', 'פתח וארבעה עשר סודות, מצלם ודמות עד בלבול הדתות.']
+      en: ['Contents (p. 2)', 'An opening and fourteen secrets, from image and likeness to the mixing of the religions.']
+    - he: ['א. צלם ודמות (עמ׳ 13)', 'דברי הרמב״ם במסגרת, ומיד תחתיהם אבולעפיה: ״צלם״ הוא הצורה שבה האדם אדם.']
+      en: ['1. Image and likeness (p. 13)', 'The Rambam’s words in the frame, and Abulafia right under them: “image” is the form by which man is man.']
+    - he: ['שלוש השגות ושלושה חיבורים (עמ׳ 17)', 'שכל, דמיון והרגש, ומה מתחבר בכל אחד: שכל ונפש, שלא ייפרדו; צורה וחומר, איש ואשתו.']
+      en: ['Three ways to grasp, three joinings (p. 17)', 'Intellect, imagination and sense, and what is joined in each: intellect and soul, which never part; form and matter, man and wife.']
+    - he: ['עץ הדעת ועץ החיים (עמ׳ 20)', 'טוב ורע כנגד אמת ושקר, המפורסם כנגד המושכל, דמות כנגד צלם.']
+      en: ['The tree of knowledge and the tree of life (p. 20)', 'Good and evil beside true and false, the commonly held beside the understood, likeness beside image.']
+    - he: ['ארבעת הדגלים וארבע הפנים (עמ׳ 47)', 'אריה ליהודה במזרח, נשר לראובן בדרום, שור לאפרים במערב, אדם לדן בצפון, ומחנה הלויים בתוך.']
+      en: ['The four banners and the four faces (p. 47)', 'The lion for Yehudah in the east, the eagle for Reuven in the south, the ox for Ephraim in the west, man for Dan in the north, and the camp of the Levites within.']
+    - he: ['שנים עשר המזלות (עמ׳ 53)', 'המזלות לפי ארבעת היסודות, וכל קו מחבר שני מזלות שיומו של זה כלילו של זה.']
+      en: ['The twelve signs (p. 53)', 'The signs by the four elements; each line joins two signs where the day of one is the night of the other.']
+    - he: ['הכסא והלוחות (עמ׳ 56)', '״כסא״ באותיות א״ת ב״ש הוא ״לחת״.']
+      en: ['The throne and the tablets (p. 56)', 'כסא, “throne”, turns by the exchange of א״ת ב״ש into לחת, “tablets”.']
+    - he: ['השנה כיום אחד (עמ׳ 87)', 'ניסן ראש היום, תמוז חצי היום, תשרי ראש הלילה, טבת חצי הלילה.']
+      en: ['The year as one day (p. 87)', 'Nisan the start of the day, Tammuz midday, Tishrei the start of the night, Tevet midnight.']
+    - he: ['אל תמר בו (עמ׳ 106)', '״כי לא ישא לפשעכם״ נעשה ״כי מלאך שפע לאיש״, אות אחר אות.']
+      en: ['“Do not exchange him” (p. 106)', 'The letters of כי לא ישא לפשעכם become כי מלאך שפע לאיש, one by one.']
+    - he: ['פנים ואחור, רוח אופנים (עמ׳ 111)', 'אותיות ״פנים ואחור״ הן אותיות ״רוח אופנים״; וגלגל רל״א השערים מספר יצירה.']
+      en: ['Front and back, the spirit of the wheels (p. 111)', 'פנים ואחור, “front and back”, has the letters of רוח אופנים, “the spirit of the wheels”; and the wheel of the 231 gates, from Sefer Yetzirah.']
+    - he: ['שש כנפיים, שש סיבות התנועה (עמ׳ 138)', 'שלוש התנועות שבעולם, מן האמצע, אל האמצע וסביב האמצע; ולהן שש סיבות, כמניין כנפי השרפים.']
+      en: ['Six wings, six causes of motion (p. 138)', 'The three motions of the world, from the centre, to the centre and around it, and their six causes, as many as the wings of the seraphim.']
+    - he: ['יא. שם העצם (עמ׳ 164)', '״הוא ושמו דבר אחד״: השם המיוחד לו, ושנים עשר צירופיו.']
+      en: ['11. The proper Name (p. 164)', '“He and His Name are one thing”: the Name that is His alone, and its twelve combinations.']
+    - he: ['צורת הצירופים (עמ׳ 180)', 'שנים עשר סדרי האותיות של השם, ומניינו: 26 פעמים 26, 676.']
+      en: ['The combinations written out (p. 180)', 'The twelve orders of the letters of the Name, and its number: 26 times 26, 676.']
+    - he: ['השם בן ע״ב (עמ׳ 193)', 'איך עולים השמות משלושת הפסוקים ״ויסע״, ״ויבא״, ״ויט״, ולוח שבעים ושניים השמות.']
+      en: ['The Name of seventy-two (p. 193)', 'How the names rise from the three verses ויסע, ויבא, ויט, and the table of the seventy-two.']
+    - he: ['הכריכה האחורית (עמ׳ 221)', 'בלשון הספרים עצמם: ״חיי הנפש באמת הם השכל והמדע והחסד והצדק״.']
+      en: ['Back cover (p. 221)', 'In the books’ own words: “the life of the soul, in truth, is intellect and knowledge, kindness and justice.”']
+  - key: vol-2
+    tab:
+      he: 'כרך ב׳'
+      en: 'Volume 2'
+    note:
+      he: 14 מתוך 117 עמודים · A4
+      en: A4 · 14 of 117 pages
+    name:
+      he: 'סודות מורה הנבוכים, כרך ב׳'
+      en: 'The Secrets of the Guide, volume 2'
+    dir: samples/sodot-hamoreh/
+    prefix: vol-2
+    pdf: samples/sodot-hamoreh/sodot-hamoreh-2.pdf
+    pages:
+    - he: ['השער (עמ׳ 1)', 'כרך שני: שנים עשר הסודות הנודעים מן החלק השני של המורה.']
+      en: ['Title (p. 1)', 'Volume 2: the twelve secrets known from the second part of the Guide.']
+    - he: ['תוכן העניינים (עמ׳ 2)', 'פתח ושנים עשר סודות, מכוח ופועל עד הנבואה.']
+      en: ['Contents (p. 2)', 'An opening and twelve secrets, from potential and act to prophecy.']
+    - he: ['א. כח ופועל (עמ׳ 13)', 'מה הוא כוח: דבר שאפשר שיימצא ואפשר שלא; ומה ממנו רחוק ומה קרוב.']
+      en: ['1. Potential and act (p. 13)', 'What potential is: a thing that may come to be and may not; and what of it is far, and what near.']
+    - he: ['העין, השמש והספר (עמ׳ 29)', 'כשהמונע עומד ביניהם העין רואה בכוח והספר נראה בכוח; הוסר המונע, ושלושתם בפועל אחד.']
+      en: ['The eye, the sun and the book (p. 29)', 'While something stands between them, the eye sees and the book is seen only in potential; the barrier taken away, the three are one act.']
+    - he: ['החותם חי, והנחתם מת (עמ׳ 34)', 'צורה בולטת, שוקעת וחלקה: בטבעת, בשעווה ובדיו שעל הקלף.']
+      en: ['The seal lives, what is sealed is dead (p. 34)', 'A form raised, sunk and flat: in the ring, in the wax, and in ink on parchment.']
+    - he: ['מראש השנה עד שמחת תורה (עמ׳ 43)', 'עשרה ימים, חמישה, שישה ואחד: אותיות יהו״א.']
+      en: ['From Rosh Hashanah to Simchat Torah (p. 43)', 'Ten days, five, six and one: the letters יהו״א.']
+    - he: ['ח. אבני שיש טהור (עמ׳ 66)', 'האותיות הן אבנים, ו״אבני שיש טהור״ במניין ״שני ראשי טובה״, 893.']
+      en: ['8. Stones of pure marble (p. 66)', 'The letters are stones; and אבני שיש טהור, “stones of pure marble”, counts 893, as שני ראשי טובה.']
+    - he: ['לצרף שם אחר שם (עמ׳ 94)', 'מתוך סוד הנבואה: הסדר שבו מצרפים את השמות, שם לבדו, ואחריו חברו, ואחר כך שניהם יחד.']
+      en: ['To combine Name after Name (p. 94)', 'From the secret of prophecy: the order in which the Names are combined, one alone, then the next, then the two together.']
+    - he: ['שלושת חלקי האותיות (עמ׳ 97)', 'האותיות לפי התגין שעליהן בספר תורה, בלא תג, בתג אחד ובשלושה, ומה עולה מניינן.']
+      en: ['The three kinds of letters (p. 97)', 'The letters by the crowns on them in a Torah scroll, none, one or three, and what they count.']
+    - he: ['הדיבור הפנימי (עמ׳ 103)', 'השפע יורד מן השכל הפועל, תחנה אחר תחנה, עד הכתוב בספר; והאדם עולה באותה הדרך.']
+      en: ['The inner speech (p. 103)', 'The overflow comes down from the active intellect, station by station, to what is written in a book; and man goes up by the same way.']
+    - he: ['לשון הקדש (עמ׳ 108)', 'ל׳ נחלקת לכ׳ ולי׳, ואותיות ״לשון הקדש״ נעשות ״שכינה״ ו״קדוש״.']
+      en: ['The holy tongue (p. 108)', 'The ל is divided into כ and י, and the letters of לשון הקדש, “the holy tongue”, become שכינה and קדוש.']
+    - he: ['כל אות נחלקת לשתיים (עמ׳ 109)', 'לוח החלוקות: כל אות, והאותיות שמניינן יחד כמניינה.']
+      en: ['Every letter is divided in two (p. 109)', 'The table of the divisions: each letter, and the letters that together count as much.']
+    - he: ['כ״ב אותיות, מלכות (עמ׳ 112)', 'מניין כל האותיות, 1495, כשהאלף נמנה אחד הוא 496, מלכות.']
+      en: ['The twenty-two letters, and מלכות (p. 112)', 'The sum of all the letters is 1495; with the thousand counted as one it is 496, מלכות.']
+    - he: ['הכריכה האחורית (עמ׳ 117)', 'בלשון הספרים עצמם: ״הנבואה היא עניין שכולו אהבה״.']
+      en: ['Back cover (p. 117)', 'In the books’ own words: “prophecy is a thing that is all love.”']
+  - key: vol-3
+    tab:
+      he: 'כרך ג׳'
+      en: 'Volume 3'
+    note:
+      he: 16 מתוך 107 עמודים · A4
+      en: A4 · 16 of 107 pages
+    name:
+      he: 'סודות מורה הנבוכים, כרך ג׳'
+      en: 'The Secrets of the Guide, volume 3'
+    dir: samples/sodot-hamoreh/
+    prefix: vol-3
+    pdf: samples/sodot-hamoreh/sodot-hamoreh-3.pdf
+    pages:
+    - he: ['השער (עמ׳ 1)', 'כרך שלישי: עשרת הסודות הנודעים מן החלק השלישי של המורה.']
+      en: ['Title (p. 1)', 'Volume 3: the ten secrets known from the third part of the Guide.']
+    - he: ['תוכן העניינים (עמ׳ 2)', 'פתח ועשרה סודות, מסתרי תורה עד עבודת השם מאהבה.']
+      en: ['Contents (p. 2)', 'An opening and ten secrets, from the hidden things of the Torah to serving God from love.']
+    - he: ['שיר הנפש (עמ׳ 5)', 'שירו של אבולעפיה: ירידת האור אל הנפשות, אל הגלגלים ואל היסודות, ושיבת הנפש אל אור מחצבתה.']
+      en: ['The song of the soul (p. 5)', 'Abulafia’s poem: the light coming down to the souls, the spheres and the elements, and the soul’s way back to the light it was hewn from.']
+    - he: ['השכל והדמיון (עמ׳ 15)', 'יעקב ועשו באדם אחד: הדמיון הוא הבכור, והשכל האח הקטן.']
+      en: ['Mind and imagination (p. 15)', 'Yaakov and Esav within one man: imagination is the firstborn, and the mind the younger brother.']
+    - he: ['ב. מעשה מרכבה (עמ׳ 20)', 'מרכבה מלמדת על מרכיב: ״שהמורכב לא הרכיב עצמו״.']
+      en: ['2. The work of the Chariot (p. 20)', 'A chariot, מרכבה, tells of one who joined it: “for what is joined did not join itself.”']
+    - he: ['שי״ן של ארבעה ראשים, ושל שלושה (עמ׳ 27)', 'שתי השיני״ן שבתפילין של ראש; וארבעת היסודות כנגד שלוש הנפשות.']
+      en: ['The shin of four heads, and of three (p. 27)', 'The two letters shin on the head tefillin; and the four elements beside the three souls.']
+    - he: ['מהלך השמש במזרח (עמ׳ 33)', 'מקום הזריחה הולך בשנה מן האמצע אל הצפון, חוזר, אל הדרום וחוזר; ופירוש המילה גימטריא.']
+      en: ['The sun’s path along the east (p. 33)', 'Through the year the place of sunrise goes from the middle to the north and back, to the south and back; and what the word gematria means.']
+    - he: ['מה שראה יחזקאל (עמ׳ 35)', 'שלוש ההשגות, החיות, האופנים והאדם שעל הכסא, לפי סדרן ולפי מקומן.']
+      en: ['What Yechezkel saw (p. 35)', 'The three visions, the living beings, the wheels and the man upon the throne, in their order and in their places.']
+    - he: ['הפסוק הראשון (עמ׳ 54)', 'ראשי התיבות של ״בראשית ברא אלהים״ עולים 22, ואותיותיו 28: יחד ״בכוכב״.']
+      en: ['The first verse (p. 54)', 'The first letters of the words of the Torah’s first verse count 22, and its letters are 28: together בכוכב.']
+    - he: ['השירה, התנועה הישרה (עמ׳ 64)', '״וענתה השירה״ באותיות ״תנועה הישרה״; ושתי הדרכים שבהן כותבים שירה, אריח ולבנה.']
+      en: ['The song, the straight motion (p. 64)', 'וענתה השירה, “and the song shall answer”, in its letters תנועה הישרה, “the straight motion”; and the two ways a song is laid out in the scroll, half brick and brick.']
+    - he: ['אל, ויה (עמ׳ 65)', 'השירה, שפע סובב, מות וחיים, חכמת אליהו: כולם 520.']
+      en: ['אל and ויה (p. 65)', 'השירה, “the song”; שפע סובב, “an overflow that turns”; מות וחיים, “death and life”; חכמת אליהו, “the wisdom of Eliyahu”: each counts 520.']
+    - he: ['ענן בלב, אש במוח (עמ׳ 81)', 'עמוד הענן ועמוד האש כנגד הירח והחמה, הלילה והיום, הלב והמוח.']
+      en: ['Cloud in the heart, fire in the brain (p. 81)', 'The pillar of cloud and the pillar of fire beside the moon and the sun, night and day, the heart and the brain.']
+    - he: ['כל אות ואות (עמ׳ 83)', 'מידה כנגד מידה במניין, 175; ו״שאפילו העניין הקל, שם המפורש הוא״.']
+      en: ['Every single letter (p. 83)', '“Measure for measure” in its number, 175; and “even the slightest matter is the explicit Name.”']
+    - he: ['כתר תורה (עמ׳ 96)', 'מלחמת שני היצרים: מה עולה בידו של מי שניצח בו יצר הרע, ושל מי שניצח בו יצר הטוב.']
+      en: ['The crown of Torah (p. 96)', 'The war of the two inclinations: what becomes of the one in whom the evil has won, and of the one in whom the good has.']
+    - he: ['מן החשק אל חיי עד (עמ׳ 105)', 'החשק מביא ללימוד, הלימוד לדיבור, הדיבור לשכל, השכל לנבואה, הנבואה למציאת חן, ומציאת חן לחיי עד.']
+      en: ['From desire to life eternal (p. 105)', 'Desire brings to learning, learning to speech, speech to mind, mind to prophecy, prophecy to finding favour, and favour to life eternal.']
+    - he: ['הכריכה האחורית (עמ׳ 107)', 'בלשון הספרים עצמם: ״האוהב והאהוב קיימים לעד״.']
+      en: ['Back cover (p. 107)', 'In the books’ own words: “the lover and the beloved endure for ever.”']

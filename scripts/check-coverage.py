@@ -17,10 +17,11 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import coursebook  # noqa: E402
 import sourcelib as S  # noqa: E402
 
 BOOK = Path(sys.argv[1])
-book = yaml.safe_load((BOOK / "book.yaml").read_text(encoding="utf-8"))
+book = coursebook.load(BOOK)
 if book.get("also"):                                   # a volume of two works, chapter by chapter (discourse 011)
     WORKS = {"nefesh": "chayei-hanefesh-pdf", "sitrei": "sitrei-torah-pdf"}
     n = sys.argv[sys.argv.index("--chapter") + 1] if "--chapter" in sys.argv else None
@@ -49,7 +50,7 @@ if book.get("also"):                                   # a volume of two works, 
             clean = lambda x: html.unescape(re.sub(r'(?s)<p class="work">.*?</p>|<[^>]+>', " ", x))                        # noqa: E731
             have = letters(" ".join(clean(x) for _, _, x in blocks))
             over = [re.sub(r"\s+", " ", clean(x)).strip() for a, b, x in blocks if "passed" in (a, b)]
-            secs = ([int(n) + after] if n and int(n) else opening if n else         # the whole volume: its opening and its secrets
+            secs = (list(range(1, book["sections"] + 1)) if book.get("sections") else [int(n) + after] if n and int(n) else opening if n else         # the whole volume: its opening and its secrets
                     (opening if first else []) + [i + after for i, f in enumerate(files, 1) if (BOOK / f).exists()])
             t = letters(re.sub(r"⟦\w+:", " ", " ".join(x for j in secs for a, x in S.under(WORKS[key], str(j)) if f"{key} {a}" not in (book.get("twice") or {}))))
             i = next((i for i, (x, y) in enumerate(zip(t, have)) if x != y), min(len(t), len(have)))

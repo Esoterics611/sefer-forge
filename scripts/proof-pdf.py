@@ -132,6 +132,12 @@ PROFILES = {
                      "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold",
                                "EBGaramond-Regular", "EBGaramond-Italic", "EBGaramond-SemiBold"},
                      "heading": 18.0},
+    # The lexicon (scripts/build-lexicon.py): A5, a term to a heading, the subject at the top of each page.
+    "lexicon": {"css": "templates/lexicon.css", "script": ["scripts/build-lexicon.py"],
+                "page": "A5", "margins_mm": (17, 14, 15, 14), "numerals": "decimal", "running_header": False,
+                "cover": True, "back_cover": True, "margin_slack": 3.0,
+                "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"},
+                "heading": 15.0, "opening": 19.0},
     # A selection printed as a folded booklet (`page: A5` in its plan, scripts/build-reading-selection.py): the
     # same design zoomed onto A5, with A5's own margins (a5_style: 16 15 17 15 mm, the column measured at 15/15).
     "reading-a5": {"css": "templates/reading-pack.css",
@@ -141,7 +147,7 @@ PROFILES = {
                    # Keter YG: verses printed with their cantillation (templates/fonts, `close:` / `end:`)
                    "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold",
                              "KeterYG-Medium"},
-                   "heading": 15.0},
+                   "heading": 15.0, "opening": 19.0},
     # Study explanations (scripts/build-biur.py): A4, numbered from p.1, no cover, no running header.
     "biur": {"css": "templates/biur.css", "script": "scripts/build-biur.py", "page": "A4",
              "numerals": "hebrew", "running_header": False, "cover": False,
@@ -581,7 +587,7 @@ def main(argv: list[str]) -> int:
     if not profile and "reading" in pdf.parts:     # a selection's A5 booklet, or the A4 pack
         with pymupdf.open(pdf) as d:
             profile = "reading-a5" if abs(d[0].rect.width - SIZES["A5"][0]) < 2 else "reading"
-    profile = profile or (("kitzur-latin" if pdf.stem.endswith("-en") else "kitzur") if "kitzur" in pdf.parts else
+    profile = profile or ("lexicon" if pdf.stem == "lexicon" else ("kitzur-latin" if pdf.stem.endswith("-en") else "kitzur") if "kitzur" in pdf.parts else
                           "reading" if "reading" in pdf.parts else "pamphlet" if "pamphlets" in pdf.parts else
                           "references" if "references" in pdf.parts else
                           ("handout-latin" if pdf.stem.endswith(("-en", "-fr")) else "handout") if "handouts" in pdf.parts else

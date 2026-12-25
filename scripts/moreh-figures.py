@@ -30,6 +30,8 @@ zricha       where the sun rises along the east through the year, in four walks 
 merkava      what Ezekiel saw, from above down, and the order of his three visions (סתרי תורה 32.9-32.10)
 shirot       the two ways the songs are laid: half-brick over half-brick, or half-brick over brick (סתרי תורה 36.4)
 chesek       seven steps, from desire to life eternal (חיי הנפש 40.8)
+gan          the cover of the whole book: the Guide's 177 chapters round about, גן עדן, the 36 secrets in three rings, and in the
+             middle עץ החיים, זיו אחד (סתרי תורה 40.17)
 rayon        the eye, the sun and the book, in potential and in act (סתרי תורה 18.5)
 tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
@@ -37,6 +39,7 @@ kanfayim     שש כנפים turned to כשש פנים (סתרי תורה 11.3)
 shabtahu     שבתהו turned to השבות (סתרי תורה 11.7)
 lamud        the letters of צלם ודמות moved to למוד מצות (סתרי תורה 3.4), each letter's line computed
 """
+import math
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[1] / "discourses" / "011-sodot-hamoreh"
@@ -569,10 +572,58 @@ def chesek():
     return svg(w, base + 6, [f'<path d="{path}" fill="{PALE}" stroke="{INK}" stroke-width="1.3"/>'] + body)
 
 
+def titles(v):
+    """The secrets of a volume by their chapters' own headings, a name broken into two lines where it is long."""
+    names = [f.read_text(encoding="utf-8").split("\n", 1)[0].lstrip("# ").strip() for f in sorted((OUT / f"volume-{v}").glob("[0-9][0-9]-*.md"))[1:]]
+    def two(t):
+        w = t.split()
+        cut = min(range(1, len(w)), key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))), default=0) if len(t) > 7 and len(w) > 1 else 0
+        return [" ".join(w[:cut]), " ".join(w[cut:])] if cut else [t]
+    return [two(t) for t in names]
+
+
+def gan():
+    """The Guide a garden of 177 leaves in its three parts (75, 48, 54, as he counts them); in it the 36 secrets, part by part inward; the tree in the middle."""
+    c, body = 320.0, []
+    val = lambda t: sum(VAL.get(x, 0) for x in t)                                                                        # noqa: E731
+    parts, rings = (75, 48, 54), [titles(v) for v in (1, 2, 3)]
+    assert sum(parts) == val("גן עדן") == 177 and sum(map(len, rings)) == val("זיו אחד") == val("אלה") == 36
+    place = lambda a, r: (c + r * math.sin(math.radians(-a)), c - r * math.cos(math.radians(a)))      # from the top, to the left        # noqa: E731
+    gap, n = 2.4, 0
+    leaf = (360 - 3 * gap) / 177
+    a = gap / 2
+    for k in parts:                                    # a leaf for each chapter, the parts a little apart
+        for _ in range(k):
+            x, y = place(a + leaf / 2, 306)
+            body.append(f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="3.9" ry="10" fill="{"#fff" if n % 2 else PALE}" stroke="{INK}" stroke-width="0.7" '
+                        f'transform="rotate({-(a + leaf / 2):.2f} {x:.1f} {y:.1f})"/>')
+            a, n = a + leaf, n + 1
+        a += gap
+    edges = (288, 222, 156, 92)
+    for r in edges:
+        body.append(f'<circle cx="{c}" cy="{c}" r="{r}" fill="{PALE if r == 92 else "none"}" stroke="{INK}" stroke-width="{1.4 if r in (288, 92) else 0.8}"/>')
+    for names, r1, r0, size in zip(rings, edges, edges[1:], (15.5, 14, 12.5)):
+        step = 360 / len(names)
+        for i, lines in enumerate(names):
+            (x1, y1), (x0, y0) = place(i * step, r1), place(i * step, r0)
+            body.append(f'<line x1="{x0:.1f}" y1="{y0:.1f}" x2="{x1:.1f}" y2="{y1:.1f}" stroke="{SOFT}" stroke-width="0.6"/>')
+            mid = (i + 0.5) * step
+            up = mid <= 90 or mid >= 270
+            x, y = place(mid, (r0 + r1) / 2)
+            turn_ = -mid if up else 180 - mid
+            for j, t in enumerate(lines):
+                dy = (j - (len(lines) - 1) / 2) * size * 1.15 + size * 0.33
+                body.append(f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn_:.2f})">{text(0, dy, t, size, True)}</g>')
+    body += [text(c, c - 4, "עץ החיים", 34, True), text(c, c + 32, "זיו אחד", 21)]
+    return svg(640, 640, body)
+
+
 if __name__ == "__main__":
     VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
                2: (rayon, shevach, esh, tishrei, sulam, lashon),
                3: (shinin, zricha, merkava, shirot, chesek)}
+    (OUT / "whole" / "figures").mkdir(parents=True, exist_ok=True)
+    (OUT / "whole" / "figures" / "gan.svg").write_text(gan(), encoding="utf-8")
     for n, figures in VOLUMES.items():
         out = OUT / f"volume-{n}" / "figures"
         out.mkdir(parents=True, exist_ok=True)
