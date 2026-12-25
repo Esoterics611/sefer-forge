@@ -102,7 +102,7 @@ A means is what stands between two and binds them. So the Torah is a means betwe
 And what brings one to this, and what keeps it alive in the heart of the lover, is the study of Torah and good deeds, and nothing else but this.
 
 @| ושמחה ותענוג בנפשו
-And it will grow stronger in a man day by day, as he searches in his study into all the truths that are possible for him in his grasp. For whenever your mind goes further and grasps one of those high things, hidden and concealed from his fellows, he adds rank and wholeness to his intellect, and joy and delight to his soul.
+And it will grow stronger in a man day by day, as he searches in his study into all the truths that are possible for him in his grasp. For whenever his mind goes further and grasps one of those high things, which are hidden and concealed from his fellows, he adds rank and wholeness to his intellect, and joy and delight to his soul.
 
 > … this love is possible only by grasping the whole of what is, as it is, and by looking into His wisdom in it … {{moreh 3.28.1}}
 
@@ -198,7 +198,7 @@ The throne is a name for rank and wholeness {{nefesh 5.7}}. So a form engraved u
 ## Two Brothers in One Womb
 
 @| מפני היותו יושב אהלים
-The form of one father, upright and whole, whose offspring are whole, and he dwells in tents: he serves in the house of study, that is, he learns and teaches Torah. And he has one brother, who was born with him in his mother’s womb. And see, “In the womb he took his brother by the heel, and in his strength he strove with God” (Hosea 12:4), because he dwells in tents.
+It is the form of one father, upright and whole, whose offspring are whole; and he dwells in tents: he serves in the house of study, that is, he learns and teaches Torah. And he has one brother, who was born with him in his mother’s womb. And see, “In the womb he took his brother by the heel, and in his strength he strove with God” (Hosea 12:4), because he dwells in tents.
 
 @| ורב יעבד צעיר"
 And from the womb there is strife and war between them. “And the children struggled within her” (Genesis 25:22), in the womb of Rebecca their mother. “And she went to inquire of the LORD” (Genesis 25:22): she went to ask for teaching from before the LORD. “And the LORD said to her: Two nations are in your womb, and two peoples from within you will be parted, and one people will be stronger than the other, and the elder will serve the younger” (Genesis 25:23).
@@ -257,7 +257,7 @@ And even so, Jacob is quick to find game and to bring it to his father Isaac. An
 The camel is the serpent, which was the size of a camel, and its rider is Samael, the Satan, when they came to lead Eve astray. They are Esau’s side. God cries out against them and blesses Jacob, who came before them and brought his gift to his father.
 
 @| "ודגן ותירוש סמכתיו".
-And when the other came after this, he had received the blessing for himself, and this is that he is honored above him: “I have made him lord over you” (Genesis 27:37). And all his brothers would be his servants, “and all his brothers I have given him as servants” (Genesis 27:37). And that all his needs would be filled, and he would lack nothing, “and with grain and wine I have sustained him” (Genesis 27:37).
+And when the other came after this, Jacob had received the blessing for himself, and this is that he is honored above him: “I have made him lord over you” (Genesis 27:37). And all his brothers would be his servants, “and all his brothers I have given him as servants” (Genesis 27:37). And that all his needs would be filled, and he would lack nothing, “and with grain and wine I have sustained him” (Genesis 27:37).
 
 @| "הנה משמני הארץ יהיה מושבך ומטל השמים מעל".
 After this, what is left for his brother? “For you then, what can I do, my son?” (Genesis 27:37). Of Jacob it is written, “and he blessed him,” and of Esau it is written, “and he answered” (Genesis 27:39), that is, he gave him an answer to his words, without a blessing. And there is no name there at all, for God is not with him, but only: “See, of the fatness of the earth will your dwelling be, and of the dew of heaven from above” (Genesis 27:39).
@@ -268,9 +268,9 @@ In Jacob’s blessing it is said, “And may God give you” (Genesis 27:28). In
 He told him the place where he is found, and his matter. And in truth his dwelling is in the fatness of the earth, and the dew of heaven is above him, but not upon him: “and of the dew of heaven from above” (Genesis 27:39).
 
 @| זה בעל כרחו
-And he went on and began to explain his power: “and by your sword you will live” (Genesis 27:40). This is the flame of the sword. “And your brother you will serve” (Genesis 27:40), this one against his will.
+And he went on and began to explain his power: “and by your sword you will live” (Genesis 27:40). This is the flame of the sword. “And your brother you will serve” (Genesis 27:40), and this against his will.
 
-To Jacob the dew of heaven was said first, and after it the fatness of the earth. To Esau the earth was said first, and the dew stays above him. And the flame of the sword is “the flame of the sword that turns” before the tree of life (Genesis 3:24). What turns is the sights that change by the working of imagination, now a man and now a woman, now a wind and now an angel {{moreh 1.49.1}}. Imagination lives by this turning, from form to form.
+To Jacob the dew of heaven was said first, and after it the fatness of the earth. To Esau the earth was said first, and the dew stays above him. And the flame of the sword is “the flame of the sword that turns” before the tree of life (Genesis 3:24). What turns are the sights that change by the working of imagination, now a man and now a woman, now a wind and now an angel {{moreh 1.49.1}}. Imagination lives by this turning, from form to form.
 
 ## Who They Are Within a Man
 

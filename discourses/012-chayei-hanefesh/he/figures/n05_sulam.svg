@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 474" width="640" height="474" font-family="Frank Ruhl Libre, David Libre, serif">
+<rect x="190.0" y="8" width="260" height="48" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="1.8"/>
+<text x="320.0" y="29.5" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">השם</text>
+<text x="320.0" y="48.1" font-size="14" text-anchor="middle" direction="rtl" fill="#444">אחד לגמרי</text>
+<rect x="190.0" y="64" width="260" height="48" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="320.0" y="85.5" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">מה שלמעלה מן הגלגל</text>
+<text x="320.0" y="104.1" font-size="14" text-anchor="middle" direction="rtl" fill="#444">מופשט מחומר הגלגל</text>
+<rect x="190.0" y="120" width="260" height="48" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="320.0" y="141.5" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">הגלגל</text>
+<text x="320.0" y="160.1" font-size="14" text-anchor="middle" direction="rtl" fill="#444">חומר וצורה</text>
+<rect x="190.0" y="198" width="260" height="48" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="1.8"/>
+<text x="320.0" y="219.5" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">האדם</text>
+<text x="320.0" y="238.1" font-size="14" text-anchor="middle" direction="rtl" fill="#444">כל היסודות וכל ההרכבות</text>
+<rect x="190.0" y="254" width="260" height="34" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="320.0" y="277.2" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">החי</text>
+<rect x="190.0" y="296" width="260" height="34" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="320.0" y="319.2" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">הצומח</text>
+<rect x="190.0" y="338" width="260" height="34" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="320.0" y="361.2" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">הדומם</text>
+<rect x="190.0" y="380" width="260" height="48" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="320.0" y="401.5" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">היסודות</text>
+<text x="320.0" y="420.1" font-size="14" text-anchor="middle" direction="rtl" fill="#444">חומר וצורה</text>
+<line x1="620.0" y1="187" x2="20.0" y2="187" stroke="#777" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="484.0" y1="166.0" x2="484.0" y2="21.0" stroke="#111" stroke-width="2"/>
+<path d="M 484.0 12.0 L 488.5 21.0 L 479.5 21.0 Z" fill="#111"/>
+<line x1="484.0" y1="426.0" x2="484.0" y2="209.0" stroke="#111" stroke-width="2"/>
+<path d="M 484.0 200.0 L 488.5 209.0 L 479.5 209.0 Z" fill="#111"/>
+<text x="564.0" y="76.0" font-size="17" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">העליונים</text>
+<text x="564.0" y="98.0" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">המעלה גדלה</text>
+<text x="564.0" y="116.1" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">עם ההפשטה</text>
+<text x="564.0" y="286.0" font-size="17" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">התחתונים</text>
+<text x="564.0" y="308.0" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">המעלה גדלה</text>
+<text x="564.0" y="326.1" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">עם ההרכבה</text>
+<text x="96.0" y="30.0" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">ראש העליונים</text>
+<text x="96.0" y="220.0" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">ראש התחתונים</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 372" width="600" height="372" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<rect x="210.0" y="140" width="180" height="92" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="1.8"/>
+<text x="300.0" y="183.5" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">The Levites</text>
+<text x="300.0" y="202.1" font-size="14" text-anchor="middle" fill="#444">holy, within the camps</text>
+<rect x="222.0" y="8" width="156" height="84" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="300.0" y="38.4" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">banner of Dan</text>
+<text x="300.0" y="56.7" font-size="14" text-anchor="middle" fill="#444">North</text>
+<text x="300.0" y="74.2" font-size="14" text-anchor="middle" fill="#444">the face of a man</text>
+<rect x="434.0" y="144" width="156" height="84" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="512.0" y="174.4" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">banner of Judah</text>
+<text x="512.0" y="192.7" font-size="14" text-anchor="middle" fill="#444">East</text>
+<text x="512.0" y="210.2" font-size="14" text-anchor="middle" fill="#444">the face of a lion</text>
+<rect x="222.0" y="280" width="156" height="84" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="300.0" y="310.4" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">banner of Reuben</text>
+<text x="300.0" y="328.7" font-size="14" text-anchor="middle" fill="#444">South</text>
+<text x="300.0" y="346.2" font-size="14" text-anchor="middle" fill="#444">the face of an eagle</text>
+<rect x="10.0" y="144" width="156" height="84" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="88.0" y="174.4" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">banner of Ephraim</text>
+<text x="88.0" y="192.7" font-size="14" text-anchor="middle" fill="#444">West</text>
+<text x="88.0" y="210.2" font-size="14" text-anchor="middle" fill="#444">the face of an ox</text>
+<line x1="300.0" y1="92" x2="300.0" y2="140" stroke="#777" stroke-width="1.2"/>
+<line x1="300.0" y1="232" x2="300.0" y2="280" stroke="#777" stroke-width="1.2"/>
+<line x1="166.0" y1="186" x2="210.0" y2="186" stroke="#777" stroke-width="1.2"/>
+<line x1="390.0" y1="186" x2="434.0" y2="186" stroke="#777" stroke-width="1.2"/>
+</svg>
