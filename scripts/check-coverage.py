@@ -21,6 +21,10 @@ import coursebook  # noqa: E402
 import sourcelib as S  # noqa: E402
 
 BOOK = Path(sys.argv[1])
+if "lang: en" in (BOOK / "book.yaml").read_text(encoding="utf-8"):      # an English edition: every piece of its Hebrew twin, in its place
+    import subprocess
+    sys.exit(subprocess.run([sys.executable, str(Path(__file__).with_name("build-course-en.py")), "--book", str(BOOK), "--check",
+                             *(sys.argv[sys.argv.index("--chapter"):][:2] if "--chapter" in sys.argv else [])]).returncode)
 book = coursebook.load(BOOK)
 if book.get("also"):                                   # a volume of two works, chapter by chapter (discourse 011)
     WORKS = {"nefesh": "chayei-hanefesh-pdf", "sitrei": "sitrei-torah-pdf"}
