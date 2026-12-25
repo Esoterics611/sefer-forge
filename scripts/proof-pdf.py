@@ -118,6 +118,16 @@ PROFILES = {
                       "numerals": "decimal", "running_header": False, "cover": True, "back_cover": True,
                       "margin_slack": 3.0, "heading": 14.0, "text_blocks": True, "half_empty": "error",
                       "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"}},
+    # The English edition of a volume (scripts/build-course-en.py): EB Garamond, its Hebrew words in Frank Ruhl Libre. One
+    # chapter, and the whole with its back page.
+    "course-en": {"css": "templates/course-en.css", "script": "scripts/build-course-en.py", "page": "A4", "rtl": False,
+                  "numerals": "decimal", "running_header": False, "cover": True, "margin_slack": 3.0, "heading": 15.0,
+                  "text_blocks": True, "half_empty": "error",
+                  "fonts": {"EBGaramond-Regular", "EBGaramond-Italic", "EBGaramond-SemiBold", "FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold"}},
+    "course-volume-en": {"css": "templates/course-en.css", "script": "scripts/build-course-en.py", "page": "A4", "rtl": False,
+                         "numerals": "decimal", "running_header": False, "cover": True, "back_cover": True, "margin_slack": 3.0,
+                         "heading": 15.0, "text_blocks": True, "half_empty": "error",
+                         "fonts": {"EBGaramond-Regular", "EBGaramond-Italic", "EBGaramond-SemiBold", "FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold"}},
     # A קיצור (scripts/build-kitzur.py): A5 folded, cover and back without numbers (`back_cover`: the last page is
     # the outside, its large lines the text's words, not headings), a page per heading; the
     # work's poems' first letters and the figures' letters are set large, not headings. English: left to right.
@@ -592,7 +602,8 @@ def main(argv: list[str]) -> int:
                           "references" if "references" in pdf.parts else
                           ("handout-latin" if pdf.stem.endswith(("-en", "-fr")) else "handout") if "handouts" in pdf.parts else
                           "biur" if "biur" in pdf.parts else
-                          ("course-volume" if pdf.stem == "chayei-haolam-haba" else "course-he" if pdf.stem == "009-chochmat-hatzeruf" or "-edition" in pdf.stem else "course-doc") if "course" in pdf.parts else
+                          ("course-volume" if pdf.stem in ("chayei-haolam-haba", "chayei-hanefesh") else "course-volume-en" if pdf.stem == "chayei-hanefesh-en" else
+                           "course-en" if re.fullmatch(r"chayei-hanefesh-en-\d\d", pdf.stem) else "course-he" if re.fullmatch(r"chayei-hanefesh-\d\d", pdf.stem) else "course-he" if pdf.stem == "009-chochmat-hatzeruf" or "-edition" in pdf.stem else "course-doc") if "course" in pdf.parts else
                           "booklet-latin" if "booklets" in pdf.parts and pdf.parent.name in ("en", "fr") else
                           "booklet" if "booklets" in pdf.parts else "book")
     errors, warns, stats = proof(pdf, profile)

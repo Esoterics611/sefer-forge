@@ -72,7 +72,10 @@ def raster(svg: Path, scale: int = 3) -> Path:
     """An SVG figure as a PNG at print resolution, for the PDF (the SVG stays the source the apps use)."""
     m = re.search(r'width="(\d+)" height="(\d+)"', svg.read_text(encoding="utf-8"))
     w, h = int(m.group(1)), int(m.group(2))
-    out = OUT / "html" / "fig" / f"{svg.stem}.png"
+    import hashlib                                     # by its content: made once, and two books' figures of one name never meet
+    out = OUT / "html" / "fig" / f"{svg.stem}-{hashlib.md5(svg.read_bytes() + bytes([scale])).hexdigest()[:10]}.png"
+    if out.exists():
+        return out
     out.parent.mkdir(parents=True, exist_ok=True)
     page = out.with_suffix(".html")
     page.write_text(f'<html><body style="margin:0;background:#fff"><img src="file://{svg.resolve()}" '

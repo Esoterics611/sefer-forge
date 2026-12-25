@@ -154,7 +154,18 @@ def page_of(work: str, addr: str, phrase: str = "") -> str | None:
     return m.group(1) if m and raw.strip().startswith("<i data-overlay") else last
 
 
+def own_place(a: str) -> str:
+    """A place in חיי הנפש inside a volume of it alone: חלק ב, סוד ה, פסקה 2 (sections 1; 2-16; 17-29; 30-40)."""
+    s, _, p = a.partition(".")
+    s = int(s)
+    part, first = ("א", 2) if s < 17 else ("ב", 17) if s < 30 else ("ג", 30)
+    where = "הקדמת המחבר" if s == 1 else f"פתיחת חלק {part}" if s == first else f"חלק {part}, סוד {heb(s - first, False)}"
+    return where + (f", פסקה {p}" if p else "")
+
+
 def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
+    if key == "nefesh" and MAIN[0] == "nefesh" and not WOVEN[0]:
+        return own_place(a)
     if key in BAVLI:
         daf, side = a.split(".")[:2]
         return f"{BAVLI[key]} {heb(int(daf), False)} ע\"{'אב'[int(side) - 1]}"
@@ -296,6 +307,17 @@ def load_nusach(path: Path | None, work: str) -> None:
         COMPLETED[(work, k)] = "" if lines[k] == "-" else lines[k]
 
 
+def load_rows(book: dict) -> None:
+    """Lists and songs an import ran together (`rows:` in book.yaml), a line to a row (" / ") and a song's half-lines at " | ";
+    set with the marks שיר or טורים. Their letters are the text's, or the build stops."""
+    bare = lambda x: re.sub("[^א-ת]", "", re.sub(r"⟦\w+:", "", x))      # noqa: E731
+    for k, v in (book.get("rows") or {}).items():
+        key, a = k.split()
+        if bare(v) != bare(_ORIGINAL(WORKS[key], a)):
+            PROBLEMS.append(f"rows: the letters of {k} are not the text's")
+        COMPLETED[(WORKS[key], a)] = v
+
+
 TEXTLINE = re.compile(r"^@(\w+) ([\d.]+)(?:-([\d.]+))?(?: (שיר|טורים))?(?: עד: (.+?))?\s*$")
 PRINTED: dict[tuple[str, str], int] = {}               # (work key, address) → how far its text is printed
 BEGUN: list[tuple[str, str]] = []                       # the order paragraphs were begun in
@@ -402,6 +424,12 @@ def nusach_html(piece: str, num: str, mode: str | None) -> str:
         x = x.strip()
         if not x:
             continue
+        if mode and " / " in f" {x} " or (mode == "שיר" and " | " in x):      # a line of the list or the song to a row
+            for line in filter(None, (y.strip(" /") for y in x.split(" / "))):
+                halves = "".join(f"<span>{html.escape(h.strip(), quote=False)}</span>" for h in line.split(" | "))
+                out.append(f'<p class="row">{num if first else ""}{halves}</p>')
+                first = False
+            continue
         body = html.escape(x, quote=False)
         body = re.sub(r"\(([^()]*)\)", r'<span class="paren">(\1)</span>', body)
         if COMPLETED:
@@ -495,7 +523,8 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
     for k, first, piece, _ in paras:
         num = f'<span class="pn">{k.split(".")[-1]}</span>' if first else ("" if COMPLETED or MAIN[0] else '<span class="pn">…</span>')
         out.append(nusach_html(piece, num, mode))
-    return f'\n<div class="{cls}">\n' + "\n".join(out) + "\n</div>\n"
+    cls += " rowed" if any('<p class="row">' in x for x in out) else ""
+    return f'\n<div class="{cls}">\n' + "\n".join(out) + ("\n</div><!-- rows -->\n" if "rowed" in cls else "\n</div>\n")      # what follows a song opens its own block
 
 
 def coverage(key: str, complete: bool, prints: str | None = None) -> None:
@@ -816,6 +845,7 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
     load_completions(BOOK / book["completions"] if book.get("completions") else None)
     load_nusach(BOOK / book["nusach"] if book.get("nusach") else None, WORKS[book["main"]] if book.get("main") else "")
     load_pointing(BOOK / book["pointing"] if book.get("pointing") else None, WORKS[book["main"]] if book.get("main") else "")
+    load_rows(book)
     PROSE.clear()
     PROSE.update(tuple(x.split()) for x in book.get("prose") or [])
     CHARTS.clear()
@@ -862,7 +892,7 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
                 continue
         if part.get("restart"):                        # a book of several (`joins:`): each part counts its chapters from the first
             n = 0
-        if part.get("title"):
+        if part.get("title") and not (chapter is not None and book.get("by_file")):
             toc.append(("part", part["title"]))
             intro = "".join(f"<p>{html.escape(p)}</p>" for p in part.get("intro", []))
             if part.get("names"):                      # the part's names in the works, each with the work it is from
@@ -871,7 +901,8 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
             secs.append(f'<section class="parttitle"><p class="pn">{html.escape(part.get("label", ""))}</p>'
                         f'<h1>{html.escape(part["title"])}</h1>{intro}{line_of(part["line"], "pline") if part.get("line") else ""}</section>')
         for f in files:
-            if chapter is not None and (chapter != 0 if not part.get("numbered", True) else n + 1 != chapter):
+            if chapter is not None and (int(Path(f).name[:2]) != chapter if book.get("by_file") else         # NN = the chapter's file number
+                                        chapter != 0 if not part.get("numbered", True) else n + 1 != chapter):
                 n += 1 if part.get("numbered", True) else 0
                 unwritten = True
                 continue
@@ -892,12 +923,13 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
             coverage(key, complete=not unwritten, prints=(book.get("prints") or {}).get(key))
     rows = []
     k = 0
-    labels = iter([(p["label"], p.get("names")) for p in book["parts"] if p.get("title")] if book.get("joins") else [])
+    counted = book.get("joins") or any(p.get("restart") for p in book["parts"])      # the parts count their chapters each from the first
+    labels = iter([(p["label"], p.get("names")) for p in book["parts"] if p.get("title")] if counted else [])
     for j, (kind, t) in enumerate(toc):
         pg = (pages[j] or "") if pages else ""
         if kind == "ch":
             k += 1
-        if kind == "part" and book.get("joins"):
+        if kind == "part" and counted:
             k = 0
             t = f"{next(labels)[0]}: {t}"
         label = f'<span class="n">{heb(k, False) if book.get("label") == "סוד" else k}</span>' if kind == "ch" else ""
@@ -907,7 +939,7 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
     cover = (f'<section class="cover{" pic" if fig else ""}{" joined" if book.get("joins") else ""}"><p class="bs">בס"ד</p><p class="t">{html.escape(book["title"])}</p>'
              f'<p class="s">{html.escape(book["subtitle"])}</p>'
              + fig + "".join(f'<p class="w">{html.escape(w)}</p>' for w in book.get("works", []))
-             + (f'<p class="w">{html.escape((book.get("label", "פרק") + " " + heb(chapter) + ": " if chapter else "") + one)}</p>' if chapter is not None else "")
+             + (f'<p class="w">{html.escape((book.get("label", "פרק") + " " + heb(chapter) + ": " if chapter and not book.get("by_file") else "") + one)}</p>' if chapter is not None else "")
              + (f'<p class="m">{broken(book["motto"], book.get("motto_breaks", []))}</p>' if book.get("motto") else "")
              + (f'<p class="mc">{html.escape(motto_cite(book))}</p>' if book.get("motto_ref") else "")
              + f'<p class="d">{html.escape(book.get("draft", ""))}</p></section>')
@@ -973,7 +1005,8 @@ def report(pdf: Path) -> int:
     print(f"→ {pdf.relative_to(ROOT)}")
     # output/ is not in git: a book whose book.yaml says `keep_pdf: true` keeps its printed PDFs in the repo, in pdf/
     # beside its chapters (Ronnie, 2026-12-24: "i hope you saving these pdf to the repo").
-    if coursebook.load(BOOK).get("keep_pdf"):
+    bk = coursebook.load(BOOK)
+    if bk.get("keep_pdf") and not (bk.get("by_file") and pdf.stem != bk["name"]):      # `by_file`: the whole book is kept, not its chapters
         (BOOK / "pdf").mkdir(exist_ok=True)
         shutil.copyfile(pdf, BOOK / "pdf" / pdf.name)
         print(f"  kept: {(BOOK / 'pdf' / pdf.name).relative_to(ROOT)}")

@@ -1,0 +1,48 @@
+# חיי הנפש as a volume of its own (Ronnie, 2026-12-25): the whole text, every word, broken up and explained, in Hebrew; its twin
+# in English is ../en (scripts/build-course-en.py). A chapter's file number is the section's number in the library:
+# 03 = nefesh 3 = part I, secret 1. Built by
+#   python scripts/build-course-he.py --book discourses/012-chayei-hanefesh/he [--chapter NN] [--check]
+# -> output/course/chayei-hanefesh.pdf, or chayei-hanefesh-NN.pdf (one chapter).
+# Checks: scripts/check-section.py <chapter>, scripts/check-coverage.py discourses/012-chayei-hanefesh/he [--chapter NN].
+name: "chayei-hanefesh"
+title: "חיי הנפש"
+subtitle: "לרבי אברהם אבולעפיה, עם ביאור"
+main: nefesh
+prints: {nefesh: "1-40"}
+label: "סוד"
+by_file: true
+keep_pdf: true
+twice:                 # Gross prints his pages פא-פג again as פד-פו, letter for letter (the build compares them): printed once
+  nefesh 17.4: "17.1"
+  nefesh 17.5: "17.2"
+  nefesh 17.6: "17.3"
+lines: ["nefesh 2.1-2.2", "nefesh 10.9-10.10", "nefesh 17.8-17.9"]     # the import cut a verse in two between these paragraphs
+charts:                # drawings and poems the import flattened, set as Gross prints them (letters checked by the build)
+  nefesh 13.6: {set: "_ | י | י / הויה | י י | י י / יהוה | יהוה | יהוה"}
+rows:                  # lists and songs the import ran together, a line to a row, half-lines at | (letters checked by the build); set with
+                       # "טורים" (a list in two columns) or "שיר" (a song): @nefesh 30.4 שיר עד: <last words>
+  nefesh 1.4: "סוד א'-הוא סוד צלם ודמות. / סוד ב'-הוא סוד שתוף שם בן. / סוד ג'-הוא סוד עניין כסא. / סוד ד'-הוא סוד עניין פקידה. / סוד ה'-הוא סוד התחלה וסבה. / סוד ו'-הוא סוד מלאך ושכל."
+  nefesh 1.5: "סוד ז'-הוא סוד פנים ואחור. / סוד ח'-הוא סוד חיי הנפש."
+  nefesh 1.6: "סוד ט'-הוא סוד כנפים. / סוד י'-הוא סוד שם התאר."
+  nefesh 1.7: "סוד יא'-הוא סוד שם עצם. / סוד יב'-סוד דבור איוב וחבריו. / סוד יג-הוא סוד ממשלת הרוכב. / סוד יד'-הוא סוד בלבול הדתות."
+  nefesh 1.10: "סוד א'-הוא סוד כח הפעל. / סוד ב'-הוא סוד השבח האמיתי. / סוד ג'-הוא סוד שפע. / סוד ד'-הוא סוד חדוש העולם. / סוד ה-הוא סוד מעשה בראשית. / סוד ו'-הוא סוד שמים וארץ."
+  nefesh 1.11: "סוד ז'-הוא סוד קריאת השם. / סוד ח-הוא סוד אבני שיש טהור. / סוד ט'-הוא סוד מים העליונים. / סוד-י' הוא סוד גן עדן ועציו. / סוד יא'-הוא מועד ושבת וכפור. / סוד-יב' הוא סוד הנבואה."
+  nefesh 1.14: "סוד א'-הוא סוד סתרי התורה. / סוד ב'-הוא סוד מעשה מרכבה. / סוד ג'-הוא סוד החמר והצורה. / סוד ד'-הוא סוד הרעות והטובות. / סוד ה'-הוא סוד תכלית היצירה. / סוד ו-סוד ידיעת השם והשגחתו. / סוד ז'-הוא סוד עניין הנסיון. / סוד ח'-הוא סוד טעמי המצוות. / סוד ט'-הוא סוד ספורי התורה. / סוד י'-סוד עבודת השם מאהבה."
+  nefesh 30.4: "בני הט אזנך ושמע פלאות | ואגידך כהיום תעצומה / אלהים רם עלי כל רם ונאור | ושלח אור לתבל על בלימה / ומאורו לעולמי עד להאיר | נפשות אך בנפש החכמה / ומנפש חכמה אור לחיה | והחיה צומחת מקימה / ומאור צומחה נהיו שחקים | וכוכבים וירח וחמה / ומיסוד השחקים נהיתה אש | והרוח ומים ואדמה / וארבעתם יסודות לכל הברואים | למתחת שחקים לא לרומה / עצי שדה וכל עשב ואבן | וכל חיה ומיני בהמה / ושלח אלי קצות אורי שלשת | נפשות לחיות כל באדמה / מאור צמחה לכל צמח אדמה | ותחיה כל ותתן בו נשמה / והשליט את בני אדם עליהם | בשומו בם מאור חכמה נעימה / ובה ידע אנוש הטוב והרע | ולא ידע יקום בלתו מאומה / לזאת שדי יביאנה במשפט | על חטאה אשר עשתה ואשמה / ונפש היא בהולדה סבלה | ומדעת אלהיה ערומה / ועל איש לחנוך נפשו בהשכל | ודעת אל ולקח טוב וערמה / ותדרוש ממאור שכל תבונות | ותורה עוז שהוא מכל עלומה / ואם תטיב עשות תשוב לקונה | ותעלה אל יקר הודו וראמה / וכי תאמר בדרכה בעלותה | אני תמה באמונת אל שלימה / בגן עדן לפניה רצון אל | ותבל תעזוב מדבר שממה / ותלכי אל אור מחצבתה | מקום זהרה ועוז עם תעצומה / ולא תרגז לעולמי עד ולא את | תשא כלמת חט ואשמה / ותתעדן במעדני רצון אל | ותראה אור הדר כבוד פנימה / וכן ילמוד נפש ברום אל | מאור שכל דבר השכל וחכמה"
+  nefesh 30.5: "ואם תחכים ביראת אל ואם לא | לאולת תהילה עם כלימה / ותאכל מפרי ידה מגדים | ותרים מתבואתה תרומה / זאת היא נחלת עבדי יי' | ומשכורתם עלי חסד שלימה / והנפש אשר תהיה סכלה | פתיות סוררה כל ידעה מה / ותטוש את ברית יוצרה ותהי | דעתו פליאה נעלמה / אשר כמעט דבש תכל תפתה | ותתגאל בפת בגה ותצמא / הלא לכם עבוד אל חי בעודה | ואולי נפשכם מחר רחומה / והקיצו ואל נא תאהבו נום | הלא תחת אדמה רוב תנומה / ללמד נפשכם דעת קדושה | ונפש מבלי דעת שממה / ואם לא נפשכם תהיה שכולה | ומחסד אלהיה יתומה / והחכמה ידיעת אל ועובדו | וזאת תורת השם תמימה / לזאת עבדו אלהינו בשמחה | ביראה ובאהבה נעימה / תם ונשלם"
+  nefesh 30.6: "יום אחד בן ואח אין לו. | גם בשנה אין לו שני / יום ארוך הוא לשם כולו. | שבת ושמו מעשר עני."
+  nefesh 17.7: "שני ימים רצופים הם ולהם | שני שמות ושם אחד מיוחד / בני אדם מחוברים כמוהם | ביום שבת שני אחים ביחד."
+apart:                 # words the PDF sets without a space
+  nefesh 10.11: ["לג').|ורבים"]
+points: drop           # Gross points a few verses; their marks do not come out of the PDF in order, and they are not the author's
+parts:
+  - {numbered: false, files: [01-hakdamah.md]}
+  - {label: "חלק ראשון", title: "יום מועד", numbered: false, files: [02-petach-chelek-1.md]}
+  - restart: true
+    files: [03-tzelem-udmut.md, 04-shituf-shem-ben.md, 05-hakise.md, 06-pekida-uzechira.md, 07-hatchala-vesiba.md, 08-malach-vesechel.md, 09-panim-veachor.md, 10-chayei-hanefesh.md, 11-kenafayim.md, 12-shem-hatoar.md, 13-shem-haetzem.md, 14-dibur.md, 15-memshelet-harochev.md, 16-bilbul-hadatot.md]
+  - {label: "חלק שני", title: "יום שבת", numbered: false, files: [17-petach-chelek-2.md]}
+  - restart: true
+    files: [18-koach-ufoal.md, 19-hashevach-haamiti.md, 20-shefa.md, 21-chidush-haolam.md, 22-maase-bereshit.md, 23-shamayim-vaaretz.md, 24-kriat-shem.md, 25-avnei-shayish.md, 26-mayim-elyonim.md, 27-gan-eden.md, 28-moed-shabbat-kipur.md, 29-hanevua.md]
+  - {label: "חלק שלישי", title: "יום כפור", numbered: false, files: [30-petach-chelek-3.md]}
+  - restart: true
+    files: [31-sitrei-torah.md, 32-maase-merkava.md, 33-chomer-vetzura.md, 34-haraot-vehatovot.md, 35-tachlit-hayetzira.md, 36-yediat-hashem.md, 37-hanisayon.md, 38-taamei-hamitzvot.md, 39-sipurei-hatorah.md, 40-avodat-hashem-meahava.md]

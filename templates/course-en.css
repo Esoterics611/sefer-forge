@@ -1,0 +1,129 @@
+/* The English edition of a volume (scripts/build-course-en.py): A4, left to right, the twin of course-he.css. EB Garamond; Hebrew
+   words in Frank Ruhl Libre. Three voices: the work's text along a rule at its left, its paragraph number small; the explanation
+   under it, without a rule; the Rambam's words on a pale ground with their place below. Black and one grey.
+   Checked by scripts/proof-pdf.py --profile course-en (one chapter) or course-volume-en (the whole, with its back page). */
+
+@font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-Regular.ttf") format("truetype"); }
+@font-face { font-family: "EB Garamond"; font-weight: bold; src: url("fonts/EBGaramond-SemiBold.ttf") format("truetype"); }
+@font-face { font-family: "EB Garamond"; font-style: italic; src: url("fonts/EBGaramond-Italic.ttf") format("truetype"); }
+@font-face { font-family: "Frank Ruhl Libre"; src: url("fonts/FrankRuhlLibre-Regular.ttf") format("truetype"); }
+@font-face { font-family: "Frank Ruhl Libre"; font-weight: bold; src: url("fonts/FrankRuhlLibre-Bold.ttf") format("truetype"); }
+
+:root { --ink: #000; --soft: #4a4a4a; --rule: #777; --pale: #efefef; --mid: #d6d6d6; }
+@page {
+  size: A4;
+  margin: 21mm 23mm 22mm 23mm;
+  @bottom-center { content: counter(page); font-family: "EB Garamond"; font-size: 11.5pt; color: var(--soft); }
+}
+@page :first { @bottom-center { content: none; } }
+
+html { direction: ltr; }
+body { margin: 0; font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-size: 13.6pt; line-height: 1.56;
+       color: var(--ink); background: #fff; text-align: justify; hyphens: auto; font-variant-numeric: lining-nums; }
+.he { font-family: "Frank Ruhl Libre", serif; direction: rtl; unicode-bidi: isolate; font-size: 0.94em; }
+
+/* the cover */
+.cover { height: 252mm; display: flex; flex-direction: column; justify-content: center; text-align: center; break-after: page; hyphens: none; }
+.cover .bs { position: absolute; top: 0; right: 0; font-size: 11pt; margin: 0; }
+.cover .t { font-weight: bold; font-size: 48pt; line-height: 1.1; margin: 0 0 4mm; text-align: center; }
+.cover .ht { font-size: 26pt; margin: 0 0 4mm; text-align: center; }
+.cover .s { font-size: 17pt; line-height: 1.45; margin: 0 auto 12mm; max-width: 145mm; text-align: center; }
+.cover .w { font-weight: bold; font-size: 18pt; margin: 0 0 2.5mm; text-align: center; }
+.cover .m { font-weight: bold; font-size: 16pt; line-height: 1.5; margin: 12mm auto 1.5mm; max-width: 150mm; text-align: center; }
+.cover .mc { font-size: 11pt; color: var(--soft); margin: 0; text-align: center; }
+.cover.pic { justify-content: space-between; }
+.cover.pic .t { margin: 8mm 0 0; }
+.cover.pic .ht { margin: 0; }
+.cover.pic .s { margin: 0 auto; }
+.cover.pic .cfig { width: 146mm; margin: 0 auto; }
+.cover.pic .cfig svg { display: block; width: 100%; height: auto; }
+.cover.pic .m { margin: 0 auto -6mm; }
+.cover.pic .mc { margin-bottom: 4mm; }
+
+/* the contents */
+.toc { break-after: page; hyphens: none; }
+.toc .tt { font-size: 26pt; border: 0; margin: 0 0 4mm; text-align: center; }
+.toc ol { list-style: none; padding: 0; margin: 0; }
+.toc li { display: flex; align-items: baseline; margin: 0 0 0.6mm; font-size: 13pt; line-height: 1.28; text-align: left; }
+.toc li.part { font-weight: bold; font-size: 14.5pt; margin: 3mm 0 1mm; }
+.toc li .n { width: 9mm; flex: none; color: var(--soft); }
+.toc li.un .t { margin-left: 9mm; }
+.toc li .dots { flex: 1; border-bottom: 0.6pt dotted var(--rule); margin: 0 2mm; transform: translateY(-1mm); }
+.toc li .pg { flex: none; min-width: 8mm; text-align: right; }
+
+/* a part opens on its own page */
+.parttitle { break-before: page; break-after: page; padding-top: 58mm; text-align: center; hyphens: none; }
+.parttitle .pn { font-size: 16pt; color: var(--soft); margin: 0 0 3mm; text-align: center; }
+.parttitle h1 { font-size: 36pt; border: 0; margin: 0 0 10mm; text-align: center; }
+.pline { margin: 20mm auto 0; padding-top: 10mm; border-top: 0.8pt solid var(--rule); max-width: 125mm; text-align: center; }
+.pline p { text-align: center; }
+.pline p:first-child { font-size: 18pt; line-height: 1.5; margin: 0 0 1.5mm; }
+.pline .qs { font-size: 11pt; color: var(--soft); margin: 0; }
+
+.chapter { break-before: page; }
+.chno { font-size: 13pt; color: var(--soft); margin: 0 0 1mm; }
+h1 { font-size: 26pt; line-height: 1.2; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 0.8pt solid var(--ink); text-align: left; hyphens: none; }
+h2 { font-size: 17.5pt; line-height: 1.25; margin: 8.5mm 0 2.5mm; break-after: avoid; text-align: left; hyphens: none; }
+h3 { font-size: 15pt; margin: 6mm 0 2mm; break-after: avoid; text-align: left; hyphens: none; }
+p { margin: 0 0 3mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 3.5mm; padding-left: 7mm; }
+li { margin: 0 0 1.6mm; }
+strong { font-weight: bold; }
+em { font-style: italic; }
+h2 + p, h3 + p, h2 + ul, h2 + ol { break-before: avoid; }
+
+/* the work's own text, along its rule */
+.nusach { margin: 3.5mm 0 4mm; }
+.nusach p, .nusach li { font-size: 14.2pt; line-height: 1.55; }
+.nusach p { border-left: 1.4pt solid var(--ink); padding: 0.4mm 0 2.2mm 6mm; margin: 0; break-inside: avoid; }
+.nusach.long p { break-inside: auto; }
+.nusach p:last-child { padding-bottom: 0.4mm; }
+.nusach .pn { font-size: 9.5pt; color: var(--soft); margin-right: 1.2mm; vertical-align: 0.35em; }
+.nusach ul, .nusach ol { border-left: 1.4pt solid var(--ink); padding: 0.4mm 0 0.4mm 13mm; margin: 0; }
+.nusach.shir p { text-align: left; break-inside: avoid; }
+.nusach table { border-left: 0; }
+
+/* the Rambam's words and another work's */
+.src { font-size: 13.4pt; line-height: 1.52; background: var(--pale); border-left: 2.4pt solid var(--ink); padding: 3mm 5mm 2.3mm 5mm;
+       margin: 2mm 0 4.5mm; break-inside: avoid; }
+.src p { margin: 0 0 1.5mm; }
+.cite { font-size: 11pt; color: var(--soft); white-space: nowrap; font-style: normal; }
+.src p:last-child { margin: 0; text-align: right; line-height: 1.3; }
+
+/* reckonings, tables, figures */
+.heshbon { break-inside: avoid; border: 0.8pt solid var(--rule); padding: 2.5mm 5mm 1.5mm; margin: 3mm 0 5mm; font-size: 13pt; line-height: 1.55; }
+.heshbon::before { content: "In numbers"; display: block; font-weight: bold; font-size: 13pt; margin-bottom: 1mm; break-after: avoid; }
+.heshbon ul { list-style: none; padding: 0; margin: 0; }
+.heshbon li, .heshbon p { break-inside: avoid; margin: 0 0 1.4mm; text-align: left; }
+table { border-collapse: collapse; margin: 3mm auto 5mm; font-size: 12.8pt; line-height: 1.38; break-inside: avoid; hyphens: none; }
+th { border-bottom: 1pt solid var(--ink); padding: 1.3mm 3mm; font-weight: bold; text-align: left; }
+td { border-bottom: 0.5pt solid var(--mid); padding: 1.3mm 3mm; vertical-align: top; text-align: left; }
+tr { break-inside: avoid; }
+.flow table { break-inside: auto; width: 100%; }
+.flow thead { display: table-header-group; }
+figure { margin: 4mm 0 5.5mm; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; max-height: 150mm; }
+figcaption { font-size: 11.5pt; color: var(--soft); margin-top: 2mm; text-align: center; line-height: 1.35; hyphens: none; }
+.eq { white-space: nowrap; }
+.keep { break-inside: avoid; }
+.keep > p:first-child { margin-bottom: 2mm; }
+
+/* the outside of the last page */
+@page outside { @bottom-center { content: none; } }
+.back { page: outside; break-before: page; height: 250mm; display: flex; flex-direction: column; justify-content: space-between;
+        text-align: center; overflow: hidden; hyphens: none; }
+.back p { margin: 0; text-align: center; }
+.back .lead p { font-size: 18.5pt; line-height: 1.42; }
+.back .bhead p { font-size: 32pt; line-height: 1.18; font-weight: bold; }
+.back .bq p { font-size: 18pt; line-height: 1.42; font-weight: bold; }
+.back .gains { border-top: 0.7pt solid var(--soft); border-bottom: 0.7pt solid var(--soft); padding: 5mm 0 4mm; }
+.back .gains p { font-size: 17pt; font-weight: bold; }
+.back ul { list-style: none; padding: 0; margin: 2mm 0 1mm; }
+.back li { font-size: 18.5pt; line-height: 1.45; margin: 0; text-align: center; }
+.back div p.qs { font-size: 11pt; font-weight: normal; color: var(--soft); margin-top: 1mm; }
+.back .foot { display: flex; align-items: center; gap: 6mm; text-align: left; border-top: 0.7pt solid var(--soft); padding-top: 4mm; }
+.back .foot p { text-align: left; }
+.back .qr { width: 28mm; flex: none; }
+.back .qr svg { display: block; width: 100%; height: auto; }
+.back .bn { font-weight: bold; font-size: 18pt; }
+.back .tg { font-size: 13pt; color: var(--soft); }

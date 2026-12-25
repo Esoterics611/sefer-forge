@@ -72,6 +72,21 @@ if book.get("also"):                                   # a volume of two works, 
     over = [f"{len(x.split())}: {' '.join(x.split()[:3])}" for x in pieces + paras("src") if len(x.split()) > 60]
     print(f"pieces over 60 words: {len(over)}", *over)
     sys.exit(0 if got == want and not over else 1)
+if book["main"] == "nefesh":                           # חיי הנפש alone (discourse 012): section by section, letter by letter
+    n = sys.argv[sys.argv.index("--chapter") + 1] if "--chapter" in sys.argv else None
+    page = (Path("output/course/html") / f"{book['name']}{f'-{int(n):02}' if n else ''}.html").read_text(encoding="utf-8")
+    letters = lambda s: re.sub(r"[^א-ת]", "", unicodedata.normalize("NFKD", s))      # noqa: E731
+    pieces = [html.unescape(re.sub(r'(?s)<span class="pn">.*?</span>|<[^>]+>', " ", x))
+              for d in re.findall(r'<div class="nusach[^"]*">(.*?)</div>', page, re.S) for x in re.findall(r"<(?:p|td)\b[^>]*>(.*?)</(?:p|td)>", d, re.S)]
+    files = [int(Path(f).name[:2]) for part in book["parts"] for f in part["files"] if (BOOK / f).exists()]
+    got, want = letters(" ".join(pieces)), ""
+    for k in [int(n)] if n else files:
+        want += letters(re.sub(r"⟦\w+:", " ", " ".join(x for a, x in S.under("chayei-hanefesh-pdf", str(k)) if f"nefesh {a}" not in (book.get("twice") or {}))))
+    i = next((i for i, (x, y) in enumerate(zip(want, got)) if x != y), min(len(want), len(got)))
+    print(f"{len([n] if n else files)} section(s), {len(want)} letters,", "each once, in order" if got == want else f"DIFFER at letter {i}: {want[i:][:40]} | {got[i:][:40]}")
+    long = [f"{len(x.split())}: {' '.join(x.split()[:3])}" for x in pieces if len(x.split()) > 60]
+    print(f"pieces over 60 words: {len(long)}", *long)
+    sys.exit(0 if got == want and not long else 1)
 work = {"chayei": "chayei-haolam-haba"}.get(book["main"], book["main"])
 # (a word the typed copy splits before its last letter, "בגלגוליה ם", is one word)
 W = lambda s: re.findall(r"[א-ת]+", re.sub(r"(?<=[א-ת]{3}) ([םןץףך])(?![א-ת\"'])", r"\1", re.sub(r"[\"״'׳\u0591-\u05c7]", "", s)))

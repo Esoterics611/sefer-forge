@@ -270,3 +270,10 @@ h2.newpage { break-before: page; }
 .cover.joined .cfig { width: 152mm; }
 .cover.joined .m { margin: 0 auto -2mm; line-height: 1.5; }
 .cover.joined .mc { margin: 0; }
+/* lists and songs a volume sets a line to a row (`rows:` in book.yaml, discourse 012) */
+.volume .nusach.rowed.cols { column-count: 1; font-size: 13.2pt; line-height: 1.5; border-right: 1.4pt solid var(--ink); padding: 0.5mm 6mm 0.5mm 0; }
+.volume .nusach.rowed.cols p { margin: 0 0 0.6mm; }
+.volume .nusach.rowed.shir { position: relative; margin: 3mm 0 4mm; }
+.volume .nusach.rowed.shir p { display: flex; justify-content: center; gap: 9mm; text-align: center; margin: 0 0 0.6mm; }
+.volume .nusach.rowed.shir p span:not(.pn) { flex: 0 0 62mm; }
+.volume .nusach.rowed.shir p .pn { position: absolute; right: 0; margin: 0; }

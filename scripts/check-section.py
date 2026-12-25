@@ -38,6 +38,8 @@ def module(name: str):
 
 def check(path: Path) -> list[str]:
     book = yaml.safe_load((path.parent / "book.yaml").read_text(encoding="utf-8"))
+    if book.get("lang") == "en":                       # an English edition: against its Hebrew twin
+        return module("build-course-en").check(path)
     b, r = module("build-course-he"), module("check-reckonings")
     b.MAIN[0] = book.get("main")
     b.UNPOINTED[0] = book.get("points") == "drop"
@@ -45,6 +47,7 @@ def check(path: Path) -> list[str]:
     b.load_completions(path.parent / book["completions"] if book.get("completions") else None)
     b.load_nusach(path.parent / book["nusach"] if book.get("nusach") else None, b.WORKS[book["main"]] if book.get("main") else "")
     b.load_pointing(path.parent / book["pointing"] if book.get("pointing") else None, b.WORKS[book["main"]] if book.get("main") else "")
+    b.load_rows(book)
     with contextlib.redirect_stderr(io.StringIO()):
         b.prepare(path)
     out = list(dict.fromkeys(b.PROBLEMS))
@@ -52,6 +55,12 @@ def check(path: Path) -> list[str]:
         work = b.WORKS[book["main"]]
         whole = " ".join(b.S.text(w, k) for w in [work] + [b.WORKS[x] for x in book.get("also", [])] for k in b.S.paragraphs(w))
         text = re.sub(r"“[^”]*”|^>.*$|\{\{[^}]*\}\}|<!--.*?-->|⟨[^⟩]*⟩", " ", path.read_text(encoding="utf-8"), flags=re.M | re.S)
+        if book.get("by_file"):                        # discourse 012: ״…״ is a quotation too; a verse with its place is looked up there
+            sys.path.insert(0, str(ROOT / "scripts"))
+            import tanakh
+            text = re.sub(r"(?m)^@.*$", " ", text.replace("״", '"'))
+            out += [f"{path.name}: {x}" for ln in text.splitlines() for x in tanakh.wrong_places(ln)]
+            text = re.sub(r'"[^"]*"\s*\([^()]*[א-ת], [א-ת][^()]*\)', " ", text)
         # gershayim stand inside a word; a quotation's marks stand at its edges
         for q in re.findall(r'(?<![א-ת])"([^"\n]*(?:(?<=[א-ת])"(?=[א-ת])[^"\n]*)*)"(?![א-ת])', text):
             for piece in re.split(r"…|\.\.\.", q):
