@@ -7,3 +7,4 @@
 - 36: "repentance" → "return", "by accident" → "by chance", as in 6 (notes/terms.md).
 - 9 (English): the first column of the table of "face" and "back" is too narrow.
 - 17-20 (English): words of the same chapter quoted in the explanation have lost their address, so the build does not check them: put `{{nefesh 18.2}}` back; inside its own chapter it now prints only (§2) / (פסקה 2).
+- 25-26: Chagigah 14b and 21: Sukkah 53a-b are now in the library: quote them from there if the page needs them ("אל תאמרו מים מים"; "תהום על רום").

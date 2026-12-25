@@ -76,9 +76,15 @@ Seven, the number of the days of creation, is fixed throughout the calendar. Sev
 @| אשר כוחו מתפשט בכל הארץ
 And you can find the secret, in the number of the years of creation, in the sabbatical year; and then you will recognize that in it the Satan has died, whose power spreads over all the earth.
 
+::: {.heshbon}
+- **364** = שמיטה (the sabbatical year) · השטן (the Satan)
+:::
+
+The number of the sabbatical year is the number of the Satan: the year in which the earth rests is the year in which he comes to an end.
+
 > … “He is the Satan, he is the evil inclination, he is the angel of death” … {{moreh 3.22.7}}
 
-The Satan is the one who roams the earth {{moreh 3.22.2}}, and the evil inclination is another name of his. And of the seventh year it is written, “there shall be a Shabbat of complete rest for the land” (Leviticus 25:4): when the earth rests, his power on it is at an end.
+The Satan is the one who roams the earth {{moreh 3.22.2}}, and the evil inclination is another name of his. And of the seventh year it is written, “there shall be a Shabbat of complete rest for the land” (Leviticus 25:4).
 
 ## The Calendar Writes the Name
 
