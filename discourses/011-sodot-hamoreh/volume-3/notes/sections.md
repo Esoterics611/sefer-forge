@@ -35,3 +35,8 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 6.1 | m 1.58, 3.17; n 36.2-36.3 | Knowing by taking away; the overflow on all that is; the kinds endure; the mind is the measure of providence; Job | | ☑ |
 | 6.2 | m 3.36, 3.51; n 36.4-36.6 | Life in his own hand; as a child leaves the womb; the reward of knowing is knowing; he knows the Name and the Name knows him | | ☑ |
 | 6.3 | m 3.54, 3.27; s 36.3-36.4 | To be like his Maker; part and whole; what sets Israel apart; world wholly good and long; heaven and earth as witnesses; the song | figure shirot; box 520 | ☑ |
+## 7. הניסיון
+| 7.1 | m 2.4, 1.73; n 37.2-37.3 | Thought, speech, deed: from the mind they are of God, from the imagination of the demons, from habit human only; the mind grasps only what is | table | ☑ |
+| 7.2 | m 2.6; n 37.4 | In potential and in act; two angels in man, both good for the kind | table; box 466 | ☑ |
+| 7.3 | m 3.24, 2.30; n 37.5-37.7 | The trial lifts, that he may know himself; Abraham on the mountain: two pictures argue; God commands no madness; סמאל, גמל, נחש | | ☑ |
+| 7.4 | m 3.24; s 37.3 | The right and the left; who overcomes and who is overcome; one nation passes through the sea and one is drowned | boxes 110, 371, 112, 86 | ☑ |

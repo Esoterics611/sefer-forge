@@ -409,3 +409,9 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - cn 36.6 quotes m 3.51 at length and names Samuel ibn Tibbon's doubt on it (passed over in print).
 - st 36.3: to be like his Maker; he is part and whole. The general providence the philosophers grant too; what sets the nation and the man apart is the Torah and the commandment, done and understood.
 - st 36.4: his words themselves make one number, 520: השירה, הישרה, שפע סובב, מות וחיים, חכמת אליהו, האלהות חכמה, והאמת חיים, והחיים אמת. He does not say so; the box prints the reckoning.
+
+## ג, סוד ז: הניסיון (cn 37, st 37)
+- cn 37.2: speech and deed drawn after the mind's picture are of God, after the imagination's of the demons, after habit alone human. 37.3: the mind's picture reaches only what is true. 37.4: mind and imagination, two angels, both good for the kind, one good and one evil for the man: שכל ודמיון = המלאך והשטן = וזכות וחובה (466).
+- cn 37.5-37.7: the trial is for good and that he may know himself. Abraham: the imagination argues with verses, the mind answers. God commands no man a deed of madness: the command was a trial of the mind, in prophecy only.
+- cn 37.7 names m 2.30, 2.12, 1.73, 3.15, 2.6, 3.22 (passed over in print; their words stand in the boxes).
+- st 37.3: דמיון = ימין = מזגי האדם = נס (110); שמאל = מזגי האשה (371); אלה מאלה = יהוה אלה המה (112). "אל"ה ואל"ה הם י"ה והוא יהו"ה מלא": not found (78, three times the Name).

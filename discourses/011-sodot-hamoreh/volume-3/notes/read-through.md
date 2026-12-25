@@ -12,3 +12,4 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | 4 | 4 (sodot-hamoreh-3-04.pdf) | the last page of three lines closed |
 | 5 | 4 (sodot-hamoreh-3-05.pdf) | nothing to change after the first print |
 | 6 | 11 (sodot-hamoreh-3-06.pdf) | nothing to change after the first print |
+| 7 | 10 (sodot-hamoreh-3-07.pdf) | nothing to change after the first print |
