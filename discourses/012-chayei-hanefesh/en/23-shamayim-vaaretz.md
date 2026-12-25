@@ -15,7 +15,7 @@ At first “the heavens” and “the earth” were created, and after that, on 
 @| "אתה תשמע השמים" (מלאכים א' ח' מג')
 For everything that is upper and high is called heaven, as it says, “Is not God in the height of heaven?” (Job 22:12). And therefore we say “the fear of Heaven” for the fear of God, and so too “for the sake of Heaven,” and so too, “hear in heaven” (I Kings 8:43).
 
-“The height of heaven” in the book of Job is height, and from height people take a word for God. “The fear of Heaven” is the fear of God, and “for the sake of Heaven” is for His sake. And when Solomon said in his prayer “hear in heaven,” he turned to God, who is not in a place.
+“The height of heaven” in the book of Job is height, and from there the word was borrowed for God Himself. “The fear of Heaven” is the fear of God, and “for the sake of Heaven” is for His sake. And when Solomon said in his prayer “hear in heaven,” he turned to God, who is not in a place.
 
 @| הכל לשון מעלה ועליונות מציאה ורבים כהם
 “From heaven He let you hear His voice” (Deuteronomy 4:36). All this is the language of rank and of the height of His being, and there are many like these.
@@ -40,7 +40,7 @@ Birds fly in the air, and they do not fly in the spheres. So the air is called �
 @| "מלרע לרום שמיא" (תרגום יונתן יחזקאל א' טו')
 And so everything that is low is called earth; for its translation in Aramaic is *ar’a* (ארעא), that is, low: “and after you will arise another kingdom, lower than you” (Daniel 2:39); “below the height of the heavens” (Targum Yonatan to Ezekiel, 1:15).
 
-In Aramaic *ar’a* is “earth” and also “below”: the second kingdom in Nebuchadnezzar’s dream is “lower than you.” And Ezekiel saw “one wheel upon the earth” (Ezekiel 1:15), and the Targum explained “earth” as below the height of the heavens, even though the wheel is in the heavens.
+In Aramaic *ar’a* is “earth” and also “below”: the second kingdom in Nebuchadnezzar’s dream is “lower than you.” And Ezekiel saw “one wheel upon the earth” (Ezekiel 1:15), and the Targum, for which the wheels are the heavens, explained “earth” here as below the height of the heavens {{moreh 3.4.1}}.
 
 @| "והארץ היתה תהו ובהו"
 And the Land of Israel is higher than all the lands, and it is called the center of the world. “Earth” is the dry land: “And God called the dry land earth” (Genesis 1:10), “and the earth was formless and void” (Genesis 1:2).
@@ -63,7 +63,7 @@ And from this you will know that all the upper beings live, and all the lower ar
 
 > … “The upper ones live and the lower ones are dead”: here they have already made known that the heavens are living bodies, and not dead bodies like the elements … {{moreh 2.5.2}}
 
-Fire, air, water and dust have no life in them, and man and beast are made of them. So the life in them is not from the body: it is an overflow, a gift that comes down without a stop from the upper beings. A living body is a witness to what is above it.
+Fire, air, water and dust have no life in them, and man and beast are made of them. So the life in them is not from the body: it is an overflow from the upper beings. And so every living body is a witness to what is above it.
 
 @.
 And so for me this is the explanation of the first verse: “In the beginning God (*elohim*) created” (Genesis 1:1), those who lead the living and the dead. And *elohim* (אלהים) will be the angels, who are also called powers, and “earth” will be the Torah: “and out of His land they have gone” (Ezekiel 36:20).

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 276" width="640" height="276" font-family="Frank Ruhl Libre, David Libre, serif">
+<text x="533.0" y="100.0" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">החלק הראשון</text>
+<rect x="431.0" y="108" width="204" height="84" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="533.0" y="147.5" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">מועד</text>
+<text x="533.0" y="167.7" font-size="15" text-anchor="middle" direction="rtl" fill="#444">מכינים בו מאכל</text>
+<rect x="431.0" y="192" width="204" height="80" rx="0" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="533.0" y="237.9" font-size="17" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">העולם הזה</text>
+<text x="320.0" y="58.0" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">החלק השני</text>
+<rect x="218.0" y="66" width="204" height="84" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="320.0" y="105.5" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">שבת</text>
+<text x="320.0" y="125.7" font-size="15" text-anchor="middle" direction="rtl" fill="#444">אוכלים רק מה שכבר הוכן</text>
+<rect x="218.0" y="150" width="204" height="122" rx="0" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="320.0" y="216.9" font-size="17" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">גן עדן</text>
+<text x="107.0" y="16.0" font-size="14.5" text-anchor="middle" direction="rtl" fill="#444">החלק השלישי</text>
+<rect x="5.0" y="24" width="204" height="84" rx="0" fill="white" stroke="#111" stroke-width="1.8"/>
+<text x="107.0" y="63.5" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">יום כפור</text>
+<text x="107.0" y="83.7" font-size="15" text-anchor="middle" direction="rtl" fill="#444">אין מאכל לגוף, אלא לנפש</text>
+<rect x="5.0" y="108" width="204" height="164" rx="0" fill="#e8e8e8" stroke="#111" stroke-width="1.8"/>
+<text x="107.0" y="195.9" font-size="17" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">חיי העולם הבא</text>
+</svg>

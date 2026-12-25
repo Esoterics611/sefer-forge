@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 298" width="640" height="298" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<text x="98.5" y="24.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">The body in which it is seen</text>
+<rect x="54.0" y="42" width="64" height="64" rx="4" fill="white" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="86.0" cy="74" rx="16.0" ry="23.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 75.4 70.8 Q 79.3 67.6 83.1 70.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 88.9 70.8 Q 92.7 67.6 96.6 70.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 86.0 72.1 L 83.8 80.4 L 87.6 80.4" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 81.2 86.8 L 90.8 86.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="86.0" y="128.0" font-size="15" text-anchor="middle" fill="#111">clear water</text>
+<rect x="210.0" y="42" width="64" height="64" rx="4" fill="#b9b9b9" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="242.0" cy="74" rx="16.0" ry="23.0" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 231.4 70.8 Q 235.3 67.6 239.1 70.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 244.9 70.8 Q 248.7 67.6 252.6 70.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 242.0 72.1 L 239.8 80.4 L 243.6 80.4" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 237.2 86.8 L 246.8 86.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<text x="242.0" y="128.0" font-size="15" text-anchor="middle" fill="#111">thick water</text>
+<rect x="366.0" y="42" width="64" height="64" rx="4" fill="white" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="398.0" cy="74" rx="16.0" ry="23.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 387.4 70.8 Q 391.3 67.6 395.1 70.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 400.9 70.8 Q 404.7 67.6 408.6 70.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 398.0 72.1 L 395.8 80.4 L 399.6 80.4" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 393.2 86.8 L 402.8 86.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="398.0" y="128.0" font-size="15" text-anchor="middle" fill="#111">clear mirror</text>
+<rect x="522.0" y="42" width="64" height="64" rx="4" fill="#b9b9b9" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="554.0" cy="74" rx="16.0" ry="23.0" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 543.4 70.8 Q 547.3 67.6 551.1 70.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 556.9 70.8 Q 560.7 67.6 564.6 70.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 554.0 72.1 L 551.8 80.4 L 555.6 80.4" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 549.2 86.8 L 558.8 86.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<text x="554.0" y="128.0" font-size="15" text-anchor="middle" fill="#111">cloudy mirror</text>
+<text x="98.8" y="170.0" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">The light by which it is seen</text>
+<rect x="18.0" y="188" width="60" height="60" rx="4" fill="#cfcfcf" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="48.0" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 38.1 215.0 Q 41.7 212.0 45.3 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 50.7 215.0 Q 54.3 212.0 57.9 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 48.0 216.2 L 45.9 224.0 L 49.5 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 43.5 230.0 L 52.5 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="48.0" y="268.0" font-size="14" text-anchor="middle" fill="#111">lamp</text>
+<rect x="108.5" y="188" width="60" height="60" rx="4" fill="#cfcfcf" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="138.5" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 128.6 215.0 Q 132.2 212.0 135.8 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 141.2 215.0 Q 144.8 212.0 148.4 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 138.5 216.2 L 136.4 224.0 L 140.0 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 134.0 230.0 L 143.0 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="138.5" y="268.0" font-size="14" text-anchor="middle" fill="#111">stars</text>
+<rect x="199.0" y="188" width="60" height="60" rx="4" fill="#cfcfcf" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="229.0" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 219.1 215.0 Q 222.7 212.0 226.3 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 231.7 215.0 Q 235.3 212.0 238.9 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 229.0 216.2 L 226.9 224.0 L 230.5 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 224.5 230.0 L 233.5 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="229.0" y="268.0" font-size="14" text-anchor="middle" fill="#111">moon</text>
+<rect x="289.5" y="188" width="60" height="60" rx="4" fill="#cfcfcf" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="319.5" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 309.6 215.0 Q 313.2 212.0 316.8 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 322.2 215.0 Q 325.8 212.0 329.4 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 319.5 216.2 L 317.4 224.0 L 321.0 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 315.0 230.0 L 324.0 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="319.5" y="268.0" font-size="14" text-anchor="middle" fill="#111">lightning</text>
+<rect x="380.0" y="188" width="60" height="60" rx="4" fill="#cfcfcf" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="410.0" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 400.1 215.0 Q 403.7 212.0 407.3 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 412.7 215.0 Q 416.3 212.0 419.9 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 410.0 216.2 L 407.9 224.0 L 411.5 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 405.5 230.0 L 414.5 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="410.0" y="268.0" font-size="14" text-anchor="middle" fill="#111">shining stone</text>
+<rect x="470.5" y="188" width="60" height="60" rx="4" fill="#e6e6e6" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="500.5" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 490.6 215.0 Q 494.2 212.0 497.8 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 503.2 215.0 Q 506.8 212.0 510.4 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 500.5 216.2 L 498.4 224.0 L 502.0 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 496.0 230.0 L 505.0 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="500.5" y="268.0" font-size="14" text-anchor="middle" fill="#111">sun in cloud</text>
+<rect x="561.0" y="188" width="60" height="60" rx="4" fill="white" stroke="#111" stroke-width="1.8"/>
+<ellipse cx="591.0" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 581.1 215.0 Q 584.7 212.0 588.3 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 593.7 215.0 Q 597.3 212.0 600.9 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 591.0 216.2 L 588.9 224.0 L 592.5 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 586.5 230.0 L 595.5 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="591.0" y="268.0" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">sun at midday</text>
+<text x="591.0" y="288.0" font-size="15" text-anchor="middle" fill="#111" font-weight="bold">Moses</text>
+</svg>

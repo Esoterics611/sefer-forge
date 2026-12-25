@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 298" width="640" height="298" font-family="Frank Ruhl Libre, David Libre, serif">
+<text x="585.2" y="24.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">הגוף שבו רואים</text>
+<rect x="522.0" y="42" width="64" height="64" rx="4" fill="white" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="554.0" cy="74" rx="16.0" ry="23.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 543.4 70.8 Q 547.3 67.6 551.1 70.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 556.9 70.8 Q 560.7 67.6 564.6 70.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 554.0 72.1 L 551.8 80.4 L 555.6 80.4" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 549.2 86.8 L 558.8 86.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="554.0" y="128.0" font-size="15" text-anchor="middle" direction="rtl" fill="#111">מים זכים</text>
+<rect x="366.0" y="42" width="64" height="64" rx="4" fill="#b9b9b9" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="398.0" cy="74" rx="16.0" ry="23.0" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 387.4 70.8 Q 391.3 67.6 395.1 70.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 400.9 70.8 Q 404.7 67.6 408.6 70.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 398.0 72.1 L 395.8 80.4 L 399.6 80.4" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 393.2 86.8 L 402.8 86.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<text x="398.0" y="128.0" font-size="15" text-anchor="middle" direction="rtl" fill="#111">מים עבים</text>
+<rect x="210.0" y="42" width="64" height="64" rx="4" fill="white" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="242.0" cy="74" rx="16.0" ry="23.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 231.4 70.8 Q 235.3 67.6 239.1 70.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 244.9 70.8 Q 248.7 67.6 252.6 70.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 242.0 72.1 L 239.8 80.4 L 243.6 80.4" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 237.2 86.8 L 246.8 86.8" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="242.0" y="128.0" font-size="15" text-anchor="middle" direction="rtl" fill="#111">מראה זכה</text>
+<rect x="54.0" y="42" width="64" height="64" rx="4" fill="#b9b9b9" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="86.0" cy="74" rx="16.0" ry="23.0" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 75.4 70.8 Q 79.3 67.6 83.1 70.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 88.9 70.8 Q 92.7 67.6 96.6 70.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 86.0 72.1 L 83.8 80.4 L 87.6 80.4" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<path d="M 81.2 86.8 L 90.8 86.8" fill="none" stroke="#8c8c8c" stroke-width="1.1"/>
+<text x="86.0" y="128.0" font-size="15" text-anchor="middle" direction="rtl" fill="#111">מראה עכורה</text>
+<text x="577.6" y="170.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">האור שלפיו רואים</text>
+<rect x="562.0" y="188" width="60" height="60" rx="4" fill="#cfcfcf" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="592.0" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 582.1 215.0 Q 585.7 212.0 589.3 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 594.7 215.0 Q 598.3 212.0 601.9 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 592.0 216.2 L 589.9 224.0 L 593.5 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 587.5 230.0 L 596.5 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="592.0" y="268.0" font-size="14" text-anchor="middle" direction="rtl" fill="#111">נר</text>
+<rect x="471.5" y="188" width="60" height="60" rx="4" fill="#cfcfcf" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="501.5" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 491.6 215.0 Q 495.2 212.0 498.8 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 504.2 215.0 Q 507.8 212.0 511.4 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 501.5 216.2 L 499.4 224.0 L 503.0 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 497.0 230.0 L 506.0 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="501.5" y="268.0" font-size="14" text-anchor="middle" direction="rtl" fill="#111">כוכבים</text>
+<rect x="381.0" y="188" width="60" height="60" rx="4" fill="#cfcfcf" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="411.0" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 401.1 215.0 Q 404.7 212.0 408.3 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 413.7 215.0 Q 417.3 212.0 420.9 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 411.0 216.2 L 408.9 224.0 L 412.5 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 406.5 230.0 L 415.5 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="411.0" y="268.0" font-size="14" text-anchor="middle" direction="rtl" fill="#111">ירח</text>
+<rect x="290.5" y="188" width="60" height="60" rx="4" fill="#cfcfcf" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="320.5" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 310.6 215.0 Q 314.2 212.0 317.8 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 323.2 215.0 Q 326.8 212.0 330.4 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 320.5 216.2 L 318.4 224.0 L 322.0 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 316.0 230.0 L 325.0 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="320.5" y="268.0" font-size="14" text-anchor="middle" direction="rtl" fill="#111">ברק</text>
+<rect x="200.0" y="188" width="60" height="60" rx="4" fill="#cfcfcf" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="230.0" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 220.1 215.0 Q 223.7 212.0 227.3 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 232.7 215.0 Q 236.3 212.0 239.9 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 230.0 216.2 L 227.9 224.0 L 231.5 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 225.5 230.0 L 234.5 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="230.0" y="268.0" font-size="14" text-anchor="middle" direction="rtl" fill="#111">אבן מאירה</text>
+<rect x="109.5" y="188" width="60" height="60" rx="4" fill="#e6e6e6" stroke="#111" stroke-width="0.9"/>
+<ellipse cx="139.5" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 129.6 215.0 Q 133.2 212.0 136.8 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 142.2 215.0 Q 145.8 212.0 149.4 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 139.5 216.2 L 137.4 224.0 L 141.0 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 135.0 230.0 L 144.0 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="139.5" y="268.0" font-size="14" text-anchor="middle" direction="rtl" fill="#111">שמש ביום ענן</text>
+<rect x="19.0" y="188" width="60" height="60" rx="4" fill="white" stroke="#111" stroke-width="1.8"/>
+<ellipse cx="49.0" cy="218" rx="15.0" ry="21.6" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 39.1 215.0 Q 42.7 212.0 46.3 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 51.7 215.0 Q 55.3 212.0 58.9 215.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 49.0 216.2 L 46.9 224.0 L 50.5 224.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<path d="M 44.5 230.0 L 53.5 230.0" fill="none" stroke="#111" stroke-width="1.3"/>
+<text x="49.0" y="268.0" font-size="14" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">שמש בחצי היום</text>
+<text x="49.0" y="288.0" font-size="15" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">משה</text>
+</svg>

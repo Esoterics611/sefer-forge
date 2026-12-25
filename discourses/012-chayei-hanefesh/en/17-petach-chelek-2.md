@@ -8,7 +8,7 @@ The second part. The life of the soul is eternal. On the day when a body goes do
 @nefesh 17.2 עד: שאי אפשר שהיא העקר
 The World to Come is that for which every man of understanding should put his body and his soul to labor in this world, until its secret is revealed to him, in its truth and as what it is. What he first received about it is not enough, for that cannot be the root of the matter.
 
-“What he first received” is what a person heard about the World to Come when he was a child. Its secret, “in its truth and as what it is” {{nefesh 17.2}}, is what the World to Come really is, and this is not revealed to him by hearing, but after labor of body and soul.
+“What he first received” is what a person heard about the World to Come when he was a child. Its secret, “in its truth and as what it is”, is what the World to Come really is, and this is not revealed to him by hearing, but after labor of body and soul.
 
 @| משאות שוא ומדוחים
 For nature and habit, which come before the intellect in time, force what he then received to be imagination, all of it or most of it. This is because of the days of youth, and because of the love of the life of this world and the strength of its imagined cravings, which bring about most evil happenings, and give birth to thoughts of falsehood, and see visions that are “false and misleading” (Lamentations 2:14).
@@ -38,7 +38,7 @@ And they say in their hearts, “Whom would God wish to honor more than me? And 
 @| בשררה וכבוד ועושר רב
 Is this not the excellent recompense to which God, blessed be He, bears witness in His perfect Torah, for serving Him and keeping His commandments: length of days in a good old age, and the birth of children and grandchildren, and to have office and honor and great wealth?”
 
-“Whom would God wish to honor more than me?” {{nefesh 17.2}} is the language of Haman: “Whom would the king wish to honor more than me?” (Esther 6:6). The rich sage says of God what Haman said of the king. He has a proof from the Torah as well, which promised days, children and wealth to those who keep the commandments, and he sees that he has them all. His mistake is that he takes them for “true success” {{nefesh 17.2}}. Possession is the lowest of the four perfections of man:
+“Whom would God wish to honor more than me?” is the language of Haman: “Whom would the king wish to honor more than me?” (Esther 6:6). The rich sage says of God what Haman said of the king. He has a proof from the Torah as well, which promised days, children and wealth to those who keep the commandments, and he sees that he has them all. His mistake is that he takes them for “true success”. Possession is the lowest of the four perfections of man:
 
 > … whoever gives his effort and labor to this kind of perfection has labored for nothing but an imagined thing … and even if that possession stays in his hand all the days of his life, there will be no perfection in the man himself. {{moreh 3.54.5}}
 
@@ -118,7 +118,7 @@ And if someone says, “The soul will eat them,” it is easy to picture that it
 @| בפרק חלק
 And if so, we already know that the reward of the soul is another matter and not this. For in the World to Come there is no eating and no drinking, but the righteous sit with their crowns on their heads and take delight in the splendor of the Shechinah. And so the Rav explained all of this, in a broader explanation than this one, on the chapter *Chelek*.
 
-“The splendor of the Shechinah” {{nefesh 17.3}} is the light of the intellect that flows from the Creator {{nefesh 18.3}}, and to delight in it is to grasp. The crowns and the sitting are the language of parable, and the hint that they are stands beside them: “there is no eating and no drinking” {{nefesh 17.3}}. Of this delight the Rav wrote in the *Guide for the Perplexed*:
+“The splendor of the Shechinah” is the light of the intellect that flows from the Creator {{nefesh 18.3}}, and to delight in it is to grasp. The crowns and the sitting are the language of parable, and the hint that they are stands beside them: “there is no eating and no drinking”. Of this delight the Rav wrote in the *Guide for the Perplexed*:
 
 > … and after that the intellect remains forever in one state, for the barrier that at times parted it from what it understands has been removed; and it abides in that great delight, which is not of the kind of the delights of the body … {{moreh 3.51.22}}
 

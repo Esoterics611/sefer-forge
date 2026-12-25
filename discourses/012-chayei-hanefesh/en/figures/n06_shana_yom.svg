@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<path d="M 216 200 A 104 104 0 0 1 424 200 Z" fill="white" stroke="#111" stroke-width="1.4"/>
+<path d="M 216 200 A 104 104 0 0 0 424 200 Z" fill="#e8e8e8" stroke="#111" stroke-width="1.4"/>
+<text x="320.0" y="160.0" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">all is day</text>
+<text x="320.0" y="250.0" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">all is night</text>
+<text x="108.0" y="180.0" font-size="21" text-anchor="middle" fill="#111" font-weight="bold">Nisan</text>
+<text x="108.0" y="206.0" font-size="16" text-anchor="middle" fill="#111">the head of the day</text>
+<text x="108.0" y="229.0" font-size="14" text-anchor="middle" fill="#444">day and night equal</text>
+<text x="532.0" y="180.0" font-size="21" text-anchor="middle" fill="#111" font-weight="bold">Tishrei</text>
+<text x="532.0" y="206.0" font-size="16" text-anchor="middle" fill="#111">the head of the night</text>
+<text x="532.0" y="229.0" font-size="14" text-anchor="middle" fill="#444">day and night equal</text>
+<text x="320.0" y="28.0" font-size="21" text-anchor="middle" fill="#111" font-weight="bold">Tammuz</text>
+<text x="320.0" y="52.0" font-size="16" text-anchor="middle" fill="#111">the middle of the day</text>
+<text x="320.0" y="74.0" font-size="14" text-anchor="middle" fill="#444">the longest day</text>
+<text x="320.0" y="336.0" font-size="21" text-anchor="middle" fill="#111" font-weight="bold">Tevet</text>
+<text x="320.0" y="360.0" font-size="16" text-anchor="middle" fill="#111">the middle of the night</text>
+<text x="320.0" y="382.0" font-size="14" text-anchor="middle" fill="#444">the longest night</text>
+<line x1="204.0" y1="104.0" x2="224.7" y2="89.2" stroke="#111" stroke-width="1.4"/>
+<path d="M 232.0 84.0 L 227.3 92.9 L 222.1 85.6 Z" fill="#111"/>
+<line x1="408.0" y1="84.0" x2="428.7" y2="98.8" stroke="#111" stroke-width="1.4"/>
+<path d="M 436.0 104.0 L 426.1 102.4 L 431.3 95.1 Z" fill="#111"/>
+<line x1="436.0" y1="296.0" x2="415.3" y2="310.8" stroke="#111" stroke-width="1.4"/>
+<path d="M 408.0 316.0 L 412.7 307.1 L 417.9 314.4 Z" fill="#111"/>
+<line x1="232.0" y1="316.0" x2="211.3" y2="301.2" stroke="#111" stroke-width="1.4"/>
+<path d="M 204.0 296.0 L 213.9 297.6 L 208.7 304.9 Z" fill="#111"/>
+</svg>

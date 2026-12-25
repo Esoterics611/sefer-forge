@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Frank Ruhl Libre, David Libre, serif">
+<path d="M 216 200 A 104 104 0 0 1 424 200 Z" fill="white" stroke="#111" stroke-width="1.4"/>
+<path d="M 216 200 A 104 104 0 0 0 424 200 Z" fill="#e8e8e8" stroke="#111" stroke-width="1.4"/>
+<text x="320.0" y="160.0" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">הכול יום</text>
+<text x="320.0" y="250.0" font-size="20" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">הכול לילה</text>
+<text x="532.0" y="180.0" font-size="21" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ניסן</text>
+<text x="532.0" y="206.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111">ראש היום</text>
+<text x="532.0" y="229.0" font-size="14" text-anchor="middle" direction="rtl" fill="#444">היום והלילה שווים</text>
+<text x="108.0" y="180.0" font-size="21" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">תשרי</text>
+<text x="108.0" y="206.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111">ראש הלילה</text>
+<text x="108.0" y="229.0" font-size="14" text-anchor="middle" direction="rtl" fill="#444">היום והלילה שווים</text>
+<text x="320.0" y="28.0" font-size="21" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">תמוז</text>
+<text x="320.0" y="52.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111">חצי היום</text>
+<text x="320.0" y="74.0" font-size="14" text-anchor="middle" direction="rtl" fill="#444">היום הארוך ביותר</text>
+<text x="320.0" y="336.0" font-size="21" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">טבת</text>
+<text x="320.0" y="360.0" font-size="16" text-anchor="middle" direction="rtl" fill="#111">חצי הלילה</text>
+<text x="320.0" y="382.0" font-size="14" text-anchor="middle" direction="rtl" fill="#444">הלילה הארוך ביותר</text>
+<line x1="436.0" y1="104.0" x2="415.3" y2="89.2" stroke="#111" stroke-width="1.4"/>
+<path d="M 408.0 84.0 L 417.9 85.6 L 412.7 92.9 Z" fill="#111"/>
+<line x1="232.0" y1="84.0" x2="211.3" y2="98.8" stroke="#111" stroke-width="1.4"/>
+<path d="M 204.0 104.0 L 208.7 95.1 L 213.9 102.4 Z" fill="#111"/>
+<line x1="204.0" y1="296.0" x2="224.7" y2="310.8" stroke="#111" stroke-width="1.4"/>
+<path d="M 232.0 316.0 L 222.1 314.4 L 227.3 307.1 Z" fill="#111"/>
+<line x1="408.0" y1="316.0" x2="428.7" y2="301.2" stroke="#111" stroke-width="1.4"/>
+<path d="M 436.0 296.0 L 431.3 304.9 L 426.1 297.6 Z" fill="#111"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 208" width="640" height="208" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<rect x="8.0" y="70" width="116" height="68" rx="6" fill="white" stroke="#111" stroke-width="1.8"/>
+<text x="66.0" y="102.1" font-size="19" text-anchor="middle" fill="#111" font-weight="bold">God</text>
+<text x="66.0" y="120.5" font-size="13.5" text-anchor="middle" fill="#444">the Giver</text>
+<line x1="124.0" y1="104.0" x2="167.0" y2="104.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 176.0 104.0 L 167.0 108.5 L 167.0 99.5 Z" fill="#111"/>
+<circle cx="222.0" cy="104" r="42" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="222.0" y="109.9" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">Sun</text>
+<line x1="260.0" y1="84.0" x2="461.2" y2="45.7" stroke="#111" stroke-width="1.4"/>
+<path d="M 470.0 44.0 L 462.0 50.1 L 460.3 41.3 Z" fill="#111"/>
+<rect x="474.0" y="14" width="158" height="54" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="553.0" y="38.4" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">light of the day</text>
+<text x="553.0" y="56.3" font-size="13.5" text-anchor="middle" fill="#444">through one</text>
+<line x1="260.0" y1="124.0" x2="317.5" y2="143.2" stroke="#111" stroke-width="1.4"/>
+<path d="M 326.0 146.0 L 316.0 147.4 L 318.9 138.9 Z" fill="#111"/>
+<circle cx="366.0" cy="156" r="36" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="366.0" y="161.5" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">Moon</text>
+<line x1="403.0" y1="160.0" x2="461.0" y2="165.2" stroke="#111" stroke-width="1.4"/>
+<path d="M 470.0 166.0 L 460.6 169.7 L 461.4 160.7 Z" fill="#111"/>
+<rect x="474.0" y="140" width="158" height="54" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="553.0" y="164.4" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">light of the night</text>
+<text x="553.0" y="182.3" font-size="13.5" text-anchor="middle" fill="#444">through two</text>
+</svg>

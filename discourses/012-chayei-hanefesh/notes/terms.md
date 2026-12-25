@@ -48,6 +48,12 @@
 | מצוה, עבירה | commandment, transgression |
 | יצר הרע, יצר הטוב, יצר | the evil inclination, the good inclination, inclination |
 | השטן | the Satan |
+| תשובה | return (the first time in a chapter: “return to God”); not “repentance” |
+| תקופה; מולד | turning (of the year); birth of the moon |
+| תמורה | exchange |
+| מדת הדין / מדת הרחמים | the attribute of justice / of mercy |
+| חוק / משפט | statute / judgment |
+| קרי, במקרה | by chance |
 | שם המפורש | the Explicit Name |
 | כינוי | byname |
 | שלמות | wholeness (perfection only where a ladder of ranks is meant) |

@@ -30,8 +30,8 @@ A proof shows what must be so. What hangs on a will could also have been otherwi
 
 | A world by necessity | A world by will |
 |---|---|
-| [“and no nature ever changes”]{he="ולא ישתנה טבע כלל" at="moreh 2.25.2"} {{moreh 2.25.2}} | [“all the signs are possible”]{he="יהיו האותות כולם אפשריות" at="moreh 2.25.3"} {{moreh 2.25.3}} |
-| [“it contradicts the Torah at its root”]{he="סותרת הדת מעיקרה" at="moreh 2.25.2"} {{moreh 2.25.2}} | [“and the Torah is possible”]{he="ותהיה התורה אפשרית" at="moreh 2.25.3"} {{moreh 2.25.3}} |
+| [“and no nature ever changes”]{he="ולא ישתנה טבע כלל" at="moreh 2.25.2"} | [“all the signs are possible”]{he="יהיו האותות כולם אפשריות" at="moreh 2.25.3"} |
+| [“it contradicts the Torah at its root”]{he="סותרת הדת מעיקרה" at="moreh 2.25.2"} | [“and the Torah is possible”]{he="ותהיה התורה אפשרית" at="moreh 2.25.3"} |
 
 ## The First Word
 
@@ -66,12 +66,12 @@ The world is everlasting because it is always being made new. So we say of God e
 @| י' ימים הנקראים אצלנו עשרת ימי תשובה
 Know and understand and take to mind the secret that the world was made new, beyond any doubt. And you will recognize that it is by this hint that we ask for mercy from Rosh Hashanah to the Day of Atonement, the ten days that we call the Ten Days of Return.
 
-One prayer says both things: that today the world was conceived, and that today all the creatures of the world stand in judgment {{nefesh 6.5}}. On the day the world is made new it is settled for every creature whether it will be in it. That is why mercy is asked then, and one who returns to God in these days stands at the start of creation.
+One prayer says both things: that today the world was conceived, and that today all the creatures of the world stand in judgment {{nefesh 6.5}}. On the day the world is made new it is settled for every creature whether it will be in it. That is why mercy is asked then.
 
 @| ודין שבע שבתות תמימות
 Their secret is wondrous and exalted and covered, according to the true tradition. It is that in the Ten Days of Return are found the judgments of the seven days of creation, by way of the secret of the added month, and by the statute of the sabbatical year, and the law of the seven full weeks.
 
-Seven, the number of the days of creation, is fixed throughout the calendar. Seven days are a week, seven years are a sabbatical cycle, and seven weeks are counted from Passover to Shavuot: “seven full weeks” (Leviticus 23:15). In the Ten Days of Return too there is a whole week, and in it all that was created in seven days is judged. And the word for adding a month to the year, *ibbur* (עיבור), is the word for pregnancy, as in “the world was conceived” {{nefesh 6.8}}.
+Seven, the number of the days of creation, is fixed throughout the calendar. Seven days are a week, seven years are a sabbatical cycle, and seven weeks are counted from Passover to Shavuot: “seven full weeks” (Leviticus 23:15). In the Ten Days of Return too there is a whole week, and in it all that was created in seven days is judged. And the word for adding a month to the year, *ibbur* (עיבור), is the word for pregnancy, the same likeness as in the prayer {{nefesh 6.8}}.
 
 @| אשר כוחו מתפשט בכל הארץ
 And you can find the secret, in the number of the years of creation, in the sabbatical year; and then you will recognize that in it the Satan has died, whose power spreads over all the earth.
@@ -115,7 +115,7 @@ Twelve months of the moon are shorter than a year of the sun. So a month is adde
 @| וכ"א שנות פשוט
 And the years of the sun in its cycle are twenty-eight in all. And the sign for the two of them is “for their eyes are plastered over (כי טח) from seeing, and their hearts from understanding” (Isaiah 44:18). And so the sun has seven years with an added day, and twenty-one plain years.
 
-The year of the sun has three hundred and sixty-five days and a quarter {{otzar 13.41}}. The quarters are gathered into one day every four years, and in twenty-eight years there are seven such years. Then the start of the year comes back to the same day of the week and the same hour. In the verse the two counts stand side by side: the letters of כי טח are כ״ח (28) and י״ט (19), and the verse speaks of those who have eyes and do not see.
+The year of the sun has three hundred and sixty-five days and a quarter {{otzar 13.41}}. The quarters are gathered into one day every four years, and in twenty-eight years there are seven such years. Then the year begins again on the same day and at the same hour. In the verse the two counts stand side by side: the letters of כי טח are כ״ח (28) and י״ט (19), and the verse speaks of those who have eyes and do not see.
 
 @| אז יכזב בהכחשת האמת
 And if a man wishes to deny this, and does not set his mind to bring the reckoning to light, then he lies, by denying the truth.
@@ -130,4 +130,4 @@ And according to this, in the number of the sun and of the moon, which are two w
 
 Each of the lights has a cycle, and every cycle has a head to which it returns. The count of the two cycles together is the count of the two Names: יהוה, the Name that tells of God Himself and not of one of His acts {{moreh 1.61.1}}, and “I will be who I will be” (אהיה, Exodus 3:14), the Name told to Moses about His being. The name of the Maker is sealed in His work, and the sun and the moon stand as two witnesses, and “on the word of two witnesses or on the word of three witnesses shall a matter stand” (Deuteronomy 19:15).
 
-Man too is sealed with these letters. In another place he says that man is sealed with four letters, א, ה, ו and י {{nefesh 32.5}}. The two Names are built of them, and they are the letters counted in the days of Tishrei. So the faith that the world was made new does not stand on a proof from nature. It stands on the Torah, which opened with it, on the witness of the lights, and on the seal that is in man.
+Man too is sealed with these letters, the four letters אהו״י {{nefesh 32.5}}. The two Names are built of them, and they are the letters counted in the days of Tishrei. So this faith stands on the Torah, which opened with it, on the witness of the lights, and on the seal that is in man, and not on a proof from nature.

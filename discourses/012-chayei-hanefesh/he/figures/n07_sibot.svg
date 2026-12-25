@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 104" width="640" height="104" font-family="Frank Ruhl Libre, David Libre, serif">
+<rect x="500.0" y="14" width="136" height="76" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="1.8"/>
+<text x="568.0" y="49.5" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">השם</text>
+<text x="568.0" y="68.1" font-size="14" text-anchor="middle" direction="rtl" fill="#444">שציווה</text>
+<rect x="336.0" y="14" width="136" height="76" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="404.0" y="58.2" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">המצווה</text>
+<line x1="498.0" y1="52.0" x2="484.0" y2="52.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 475.0 52.0 L 484.0 47.5 L 484.0 56.5 Z" fill="#111"/>
+<rect x="172.0" y="14" width="136" height="76" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="240.0" y="58.2" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">הברכה</text>
+<line x1="334.0" y1="52.0" x2="320.0" y2="52.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 311.0 52.0 L 320.0 47.5 L 320.0 56.5 Z" fill="#111"/>
+<rect x="8.0" y="14" width="136" height="76" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="76.0" y="49.5" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">המעשה</text>
+<text x="76.0" y="68.1" font-size="14" text-anchor="middle" direction="rtl" fill="#444">משלח ידך</text>
+<line x1="170.0" y1="52.0" x2="156.0" y2="52.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 147.0 52.0 L 156.0 47.5 L 156.0 56.5 Z" fill="#111"/>
+</svg>

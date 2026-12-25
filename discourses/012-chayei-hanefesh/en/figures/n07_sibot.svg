@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 104" width="640" height="104" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<rect x="4.0" y="14" width="136" height="76" rx="6" fill="#e8e8e8" stroke="#111" stroke-width="1.8"/>
+<text x="72.0" y="49.5" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">God</text>
+<text x="72.0" y="68.1" font-size="14" text-anchor="middle" fill="#444">who commanded</text>
+<rect x="168.0" y="14" width="136" height="76" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="236.0" y="47.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">the</text>
+<text x="236.0" y="69.5" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">commandment</text>
+<line x1="142.0" y1="52.0" x2="156.0" y2="52.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 165.0 52.0 L 156.0 56.5 L 156.0 47.5 Z" fill="#111"/>
+<rect x="332.0" y="14" width="136" height="76" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="400.0" y="58.2" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">the blessing</text>
+<line x1="306.0" y1="52.0" x2="320.0" y2="52.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 329.0 52.0 L 320.0 56.5 L 320.0 47.5 Z" fill="#111"/>
+<rect x="496.0" y="14" width="136" height="76" rx="6" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="564.0" y="49.5" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">the deed</text>
+<text x="564.0" y="68.1" font-size="14" text-anchor="middle" fill="#444">the work of your hands</text>
+<line x1="470.0" y1="52.0" x2="484.0" y2="52.0" stroke="#111" stroke-width="1.4"/>
+<path d="M 493.0 52.0 L 484.0 56.5 L 484.0 47.5 Z" fill="#111"/>
+</svg>

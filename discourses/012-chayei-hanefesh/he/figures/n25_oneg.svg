@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 192" width="560" height="192" font-family="Frank Ruhl Libre, David Libre, serif">
+<circle cx="280.0" cy="113" r="74" fill="none" stroke="#111" stroke-width="0.9"/>
+<circle cx="280.0" cy="39" r="25" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="280.0" y="47.6" font-size="25" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ע</text>
+<circle cx="215.6" cy="150.0" r="25" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="215.6" y="158.6" font-size="25" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">נ</text>
+<circle cx="344.4" cy="150.0" r="25" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="344.4" y="158.6" font-size="25" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ג</text>
+<path d="M211.4 83.8 L213.4 66.4 L225.5 73.4 Z" fill="#111"/>
+<path d="M289.0 187.0 L273.0 194.0 L273.0 180.0 Z" fill="#111"/>
+<path d="M339.6 68.2 L353.6 78.6 L341.5 85.6 Z" fill="#111"/>
+<text x="515.5" y="60.0" font-size="16" text-anchor="middle" direction="rtl" fill="#444">מתחילים בע׳</text>
+<text x="537.5" y="88.0" font-size="24" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ענג</text>
+<text x="43.2" y="146.0" font-size="16" text-anchor="middle" direction="rtl" fill="#444">מתחילים בנ׳</text>
+<text x="22.5" y="174.0" font-size="24" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">נגע</text>
+</svg>
