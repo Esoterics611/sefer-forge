@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" width="640" height="150" font-family="EB Garamond, Frank Ruhl Libre, serif">
+<rect x="12.0" y="50" width="28" height="32" rx="0" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="26.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111" font-weight="bold">1</text>
+<rect x="40.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="54.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">2</text>
+<rect x="68.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="82.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">3</text>
+<rect x="96.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="110.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">4</text>
+<rect x="124.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="138.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">5</text>
+<rect x="152.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="166.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">6</text>
+<rect x="180.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="194.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">7</text>
+<rect x="208.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="222.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">8</text>
+<rect x="236.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="250.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">9</text>
+<rect x="264.0" y="50" width="28" height="32" rx="0" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="278.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111" font-weight="bold">10</text>
+<rect x="292.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="306.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">11</text>
+<rect x="320.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="334.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">12</text>
+<rect x="348.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="362.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">13</text>
+<rect x="376.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="390.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">14</text>
+<rect x="404.0" y="50" width="28" height="32" rx="0" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="418.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111" font-weight="bold">15</text>
+<rect x="432.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="446.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">16</text>
+<rect x="460.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="474.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">17</text>
+<rect x="488.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="502.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">18</text>
+<rect x="516.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="530.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">19</text>
+<rect x="544.0" y="50" width="28" height="32" rx="0" fill="white" stroke="#111" stroke-width="0.9"/>
+<text x="558.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111">20</text>
+<rect x="572.0" y="50" width="28" height="32" rx="0" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="586.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111" font-weight="bold">21</text>
+<rect x="600.0" y="50" width="28" height="32" rx="0" fill="#e8e8e8" stroke="#111" stroke-width="0.9"/>
+<text x="614.0" y="71.0" font-size="14.5" text-anchor="middle" fill="#111" font-weight="bold">22</text>
+<text x="56.5" y="40.0" font-size="14.5" text-anchor="middle" fill="#444">Rosh Hashanah</text>
+<text x="278.0" y="40.0" font-size="14.5" text-anchor="middle" fill="#444">Day of Atonement</text>
+<text x="418.0" y="40.0" font-size="14.5" text-anchor="middle" fill="#444">Sukkot</text>
+<text x="563.9" y="40.0" font-size="14.5" text-anchor="middle" fill="#444">Willow Day</text>
+<text x="587.2" y="16.0" font-size="14.5" text-anchor="middle" fill="#444">Simchat Torah</text>
+<line x1="614.0" y1="22" x2="614.0" y2="48" stroke="#777" stroke-width="1.2"/>
+<line x1="15.0" y1="92" x2="289.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<line x1="15.0" y1="87" x2="15.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<line x1="289.0" y1="87" x2="289.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<text x="152.0" y="118.0" font-size="25" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<text x="152.0" y="138.0" font-size="14.5" text-anchor="middle" fill="#444">ten days</text>
+<line x1="295.0" y1="92" x2="429.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<line x1="295.0" y1="87" x2="295.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<line x1="429.0" y1="87" x2="429.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<text x="362.0" y="118.0" font-size="25" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ה</text>
+<text x="362.0" y="138.0" font-size="14.5" text-anchor="middle" fill="#444">five</text>
+<line x1="435.0" y1="92" x2="597.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<line x1="435.0" y1="87" x2="435.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<line x1="597.0" y1="87" x2="597.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<text x="516.0" y="118.0" font-size="25" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ו</text>
+<text x="516.0" y="138.0" font-size="14.5" text-anchor="middle" fill="#444">six</text>
+<line x1="603.0" y1="92" x2="625.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<line x1="603.0" y1="87" x2="603.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<line x1="625.0" y1="87" x2="625.0" y2="92" stroke="#777" stroke-width="1.2"/>
+<text x="614.0" y="118.0" font-size="25" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">א</text>
+<text x="614.0" y="138.0" font-size="14.5" text-anchor="middle" fill="#444">one</text>
+</svg>

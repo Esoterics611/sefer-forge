@@ -11,6 +11,7 @@
 <text x="448.0" y="152.0" font-size="16" text-anchor="middle" fill="#444">beginning</text>
 <text x="112.0" y="126.0" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">10</text>
 <text x="112.0" y="152.0" font-size="16" text-anchor="middle" fill="#444">end</text>
-<text x="280.0" y="152.0" font-size="16" text-anchor="middle" direction="rtl" fill="#444">כן, “so”</text>
+<text x="280.0" y="142.0" font-size="17" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">כן</text>
+<text x="280.0" y="164.0" font-size="16" text-anchor="middle" fill="#444">so</text>
 <line x1="336.0" y1="118" x2="224.0" y2="118" stroke="#777" stroke-width="1.2"/>
 </svg>

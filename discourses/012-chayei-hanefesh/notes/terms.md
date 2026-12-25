@@ -48,6 +48,13 @@
 | מצוה, עבירה | commandment, transgression |
 | יצר הרע, יצר הטוב, יצר | the evil inclination, the good inclination, inclination |
 | השטן | the Satan |
+| שם המפורש | the Explicit Name |
+| כינוי | byname |
+| שלמות | wholeness (perfection only where a ladder of ranks is meant) |
+| מחויב המציאות | He whose being is necessary |
+| מין / איש | kind / the single one (a single man) |
+| עשרת הדיברות | the Ten Words |
+| אשר, אושר | blessedness |
 | דומם, צומח, חי, מדבר | mineral, plant, animal, the one who speaks |
 | המדברים (the school the Rambam disputes with) | the *Medabrim* |
 | זכות / חובה | merit / guilt |

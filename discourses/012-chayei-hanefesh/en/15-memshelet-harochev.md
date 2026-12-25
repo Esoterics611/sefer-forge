@@ -62,7 +62,9 @@ And we shall acknowledge that the firmament is above the four living beings, as 
 @| לא במקום ולא במעלה
 And if so, there is no body above it, not in place and not in degree.
 
-“It” is the firmament. In Ezekiel’s vision the order from below to above is the living beings, a firmament, a throne (Ezekiel 1:22; 1:26). The throne is not a body, for God has no body, and has no matter that would carry Him {{nefesh 5.2}}. So the firmament is the last body, and what is above it is not a body.
+“It” is the firmament. In Ezekiel’s vision the order from below to above is the living beings, a firmament, a throne (Ezekiel 1:22; 1:26). The throne is not a body: God has no body, and so there is no matter that would carry Him {{nefesh 5.2}}. The firmament, then, is the last body, and what is above it is not a body.
+
+![The Rider moves Aravot, and He is apart from it](figures/n15_aravot.svg)
 
 ## He Dwells Upon It
 
@@ -72,8 +74,6 @@ And because of its great height it was said of it in the words of our Sages, of 
 > … and they did not say “dwells in it”; for had they said “dwells in it,” it would have given God a place, or made God a power within the sphere … {{moreh 1.70.2}}
 
 There were some who thought that God is the spirit of the sphere {{moreh 1.70.2}}, as the soul is in the body. The word “upon” keeps from this mistake: even the highest of bodies is moved by God, and God is not in it.
-
-![The Rider moves Aravot, and He is apart from it](figures/n15_aravot.svg)
 
 @| הבדל אמיתי
 And the Rav has already explained wonders and lofty matters, by proofs of the Torah that were received from their words, of blessed memory, as they come in proofs of the intellect; and it is that God is separate from every sphere, with a true separation.

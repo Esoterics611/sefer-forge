@@ -370,7 +370,7 @@ And this is the third: “I put you under oath, daughters of Jerusalem: if you f
 @| חזק ותקיף ואמיץ
 Now the first came to teach by whom they were put under oath, and it is by this or by that. And צבאות (gazelles) is of the same word as צבי (gazelle), and אילות (hinds) is of the same word as איל (stag). And so among the animals there come the stag and the gazelle; and the secret is a light power, quick to move like a gazelle, “be swift as a gazelle.” And what moves it is the will (צביון) and the wish and the desire, and that is a power strong and firm and bold.
 
-The gazelles and the hinds of the oath are two powers. צבי, an animal light on its feet, is also a word for will, צביון. איל, a strong animal, is a word for strength, אילות.
+The gazelles and the hinds of the oath are two powers. צבי, an animal light on its feet, is also a word for will (צביון). And איל, a strong animal, is a word for strength (אילות).
 
 @| בהן אם ואם
 These powers, then, are will and strength, that is, wish and might, and they are two attributes that in truth turn about; and both of them are masters of the oath of love. And so the second oath came to strengthen this. And in these two there came “if” (אם) and “if.”
@@ -433,7 +433,7 @@ Now the angel came after this teaching with which He taught Moses; that is, afte
 @| יהוה יביט
 And in reward for the hiding of his face he was granted a shining face; and in reward for “he was afraid to look” he was granted “and he looks upon the likeness of the LORD” (Numbers 12:8).
 
-The reward is measure for measure: he hid his face, and his face was given light; he was afraid to look, and he was granted to look {{berakhot 7.1.32}}. To hide the face is to fear breaking in. One who comes to know God first learns, and mends his traits, [“and stands until he rises step by step”]{he="ויעמוד עד שיעלה ראשון ראשון" at="moreh 1.5.2"}.
+The “shining face” is the light that shone from the face of Moses (Exodus 34:30), and it is his reward for hiding it {{berakhot 7.1.32}}. To hide the face is to fear breaking in. One who comes to know God first learns, and mends his traits, [“and stands until he rises step by step”]{he="ויעמוד עד שיעלה ראשון ראשון" at="moreh 1.5.2"}.
 
 ## The Throne and the Angel
 
@@ -441,7 +441,7 @@ The reward is measure for measure: he hid his face, and his face was given light
 And this first “God” (האלהים) is with the letter *he* that means “the,” and it is the secret of the divine powers that act in mankind by opposites, according to what the nature of matter and form makes necessary. Therefore nature (הטבע) is *Elohim* (אלהים).
 
 @| על השם המיוחד
-But האלהים is an angel (מלאך), the angel of God, who holds אדני, יה and וה, and also the secret of אהיה. And upon this byname is the throne (הכסא), which is nature, upon which dwells the glory of the radiance, and the glory of the radiance is he; and he is without doubt also the angel of God, as I have said; that is, the radiance of the Shechinah, which tells of the Name that is His alone.
+But האלהים is an angel (מלאך), the angel of God, who holds אדני and יה and וה, and also the secret of אהיה. And upon this byname is the throne (הכסא), which is nature, upon which dwells the glory of the radiance, and the glory of the radiance is he; and he is without doubt also the angel of God, as I have said; that is, the radiance of the Shechinah, which tells of the Name that is His alone.
 
 Nature is not another power beside God. It is God’s powers as they act in matter and form, and so they act by opposites. Nature is the throne, and the glory dwells upon it: the radiance of the Shechinah, His presence; and that is the angel who appeared to Moses. The angel tells of the Name that is God’s alone, as the byname אדני (Lord) is said in place of the Name that is written.
 

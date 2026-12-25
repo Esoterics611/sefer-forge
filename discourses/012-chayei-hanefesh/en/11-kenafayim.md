@@ -8,7 +8,7 @@ The ninth secret is known from chapters 42 and 48 of the first part, and, in the
 @nefesh 11.2 עד: בין בדברי התלמוד
 The root of the secret of the wings. You will find me at times waking you to one shared name. From the name I mentioned you must understand another name, which I did not mention, when you find it written joined to the one I mentioned, whether in the words of the prophets or in the words of the Talmud.
 
-A “shared name” is one word that has more than one meaning. To explain words of this kind that came in the books of the prophets is the first purpose of the *Guide for the Perplexed* {{moreh 0.4}}. Here is a rule for reading: one word has been explained, and the word that stands beside it in the verse or in the saying of the Sages needs explaining as much, even where no one says so. The *Guide* too asks to be read in this way:
+A “shared name” is one word that has more than one meaning: the wing (כנף) of a bird, the “wing” of a garment, which is its corner, and a wing that is a hiding {{moreh 1.43.1-4}}. To explain words of this kind that came in the books of the prophets is the first purpose of the *Guide for the Perplexed* {{moreh 0.4}}. Here is a rule for reading: one word has been explained, and the word that stands beside it in the verse or in the saying of the Sages needs explaining as much, even where no one says so. The *Guide* too asks to be read in this way:
 
 > … let it not be your purpose, in a chapter, to understand only its general matter, but to take hold also of the meaning of every word that came in the course of what was said … {{moreh 0.27}}
 
@@ -43,9 +43,3 @@ In this same psalm it is said, “and under His wings you shall shelter” (Psal
 > … the word was lent to everything that stands at rest and does not change … {{moreh 1.11.1}}
 
 He who sits in the hiding place of the Most High is one who stands there and does not change. The shade he leaves to the reader.
-
-| The word | Of a body | Of what is not a body |
-|---|---|---|
-| wing (כנף) | the wing of a bird, the corner of a garment | hiding |
-| dwelling (שכינה) | standing in one place | a created light, watching over |
-| sitting (ישיבה) | a man on a chair | standing without change |

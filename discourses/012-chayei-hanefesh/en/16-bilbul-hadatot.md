@@ -19,7 +19,7 @@ The Torah speaks of God in the language of a body, because most people do not at
 Now there is the leading of mankind, for which there is a great need, so that the kind may be upheld always, by keeping the faith, and the single man upheld all the days of his life; because it is not possible that the whole kind should be people of understanding, with no fools among them.
 
 @| וכיוצא בהם הרבה
-But by its nature it is necessary for the kind that there be found in it, in every generation, fools and people of understanding, rich and poor, mighty and weak, wicked and righteous, sick and healthy, beautiful and ugly, living and dead, near and far, young and old, and many like these.
+But by its nature it is necessary for the kind that there be found in it, in every generation, fools and people of understanding, rich and poor, mighty and weak, wicked and righteous, healthy and sick, beautiful and ugly, living and dead, near and far, young and old, and many like these.
 
 @| ומצד האלהות
 By all this it followed, of necessity and in truth, that they must have one thing equal for all, until there comes to each and every single one of the kind his law and his portion, which is fitting for him according to his being, by the ways of mankind, as it came to him by nature and by the Godhead.
@@ -84,7 +84,7 @@ And more than this, he himself acknowledges that he was forbidden to write it. A
 
 This is an argument from the greater to the less. The Torah, which all acknowledge to be from God, was confused; how much more a book whose author says that it is from his wisdom. And the Oral Torah was forbidden to be written: [“Words that I have told you by mouth, you are not permitted to say in writing”]{he="דברים שאמרתי לך על פה אי אתה רשאי לאמרם בכתב" at="moreh 1.71.1"}. The prohibition came to keep away this very confusion:
 
-> … it fled from what fell upon it in the end; I mean, the multitude of opinions and their tangling, and doubts that fall upon the wording of what is put together in a book … and strife came newly about among people, and they became bands, and confusion came newly about in deeds. {{moreh 1.71.1}}
+> … for it fled from what fell upon it in the end; I mean, the multitude of opinions and their tangling, and doubts that fall upon the wording of what is put together in a book … and strife came newly about among people, and they became bands, and confusion came newly about in deeds. {{moreh 1.71.1}}
 
 @| על ששה סדרים
 And after him came great Sages, and they disputed with one another in great disputes over his words. And what was brought forth from what he put together, and was born of his words, is called Gemara; it is the Babylonian Talmud. And others put together the Jerusalem Talmud; and after this came Ravina and Rav Ashi, and they arranged what was written on the *mishnayot*, and that is an arrangement of sixty tractates in six orders.
