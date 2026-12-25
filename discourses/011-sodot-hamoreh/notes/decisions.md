@@ -30,5 +30,8 @@
   mine on it, and one reckoning of it left out of the box. Whether it goes to the public site as it stands is his to say. So too volume 2, secret יא: סתרי תורה 28.3 on the nations ("גופם ערל ואינם כי אם גולם ועפר"), printed whole, no word of mine on it.
 - **Volume 1's back page** (chosen by Claude, he was away; `back:` in `volume-1/book.yaml`): two of its lines stood in the introductions that are now passed over, and were replaced by lines
   printed inside. The front page is plain: a figure on it, as he asked for חיי העולם הבא, is his to ask for.
+- **Volume 3** is written whole in the new form (the opening, א-י, the volume whole), 2026-12-25; not on the site or in main. Its back page (chosen by Claude; `back:` in `volume-3/book.yaml`): lines of the
+  volume itself, the headline "האוהב והאהוב קיימים לעד". Passed over in it, besides the lists and what he says of his books: his defence against his critics (סתרי תורה 40.8, 40.11, 40.13) and his closing song
+  (40.18); the opening's poem on the soul (חיי הנפש 30.4-30.5) is printed. Secret י speaks of man's begetting in plain words (סתרי תורה 40.5-40.6), printed as they stand.
 - **Volume 2's back page** (chosen by Claude; `back:` in `volume-2/book.yaml`): lines of the volume itself, the headline "הנבואה היא עניין שכולו אהבה".
 - **Volume 2, the opening**: Gross's edition prints three pages of חיי הנפש twice (פא-פג, פד-פו), letter for letter. They are printed once. Nothing of the text is left out.

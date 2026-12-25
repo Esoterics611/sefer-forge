@@ -23,3 +23,26 @@ parts:
     files: [00-petach.md]
   - files: [01-sitrei-torah.md, 02-maase-merkava.md, 03-chomer-vetzura.md, 04-haraot-vehatovot.md, 05-tachlit-hayetzira.md,
             06-yediat-hashem.md, 07-hanisayon.md, 08-taamei-hamitzvot.md, 09-sipurei-hatorah.md, 10-avodat-hashem.md]
+back:                      # the outside of the last page: the text's own lines, each printed inside (CLAUDE.md, "back page"); lines chosen by Claude
+  lines:
+    - as: lead
+      at: nefesh 40.6
+      text: "ודע וחקור שלא נשאר לך דרך בינך ובין אלהים כי אם אחת מיוחדת לבדה"
+      breaks: ["דרך בינך", "כי אם אחת"]
+    - as: bhead
+      at: nefesh 30.3
+      text: "האוהב והאהוב קיימים לעד"
+      breaks: ["קיימים לעד"]
+    - as: gains
+      at: nefesh 40.8
+      text: "החשק יביא לידי תשוקת למוד"
+      items: ["והלמוד לדבור", "והדבור לשכל", "והשכל לנבואה", "והנבואה למציאת חן", "ומציאת חן לחיי עד"]
+    - at: nefesh 36.5
+      text: "שכר מדע, מדע, כמו ששכר מצוה, מצוה"
+      breaks: ["כמו ששכר"]
+    - at: sitrei 31.6
+      text: "סתרי תורה אינם נסתרים, כי אם מעיני הפתאים"
+      breaks: ["כי אם מעיני"]
+  qr: qr-sefer-forge-he.svg
+  brand: "ספר פורג׳"
+  tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"
