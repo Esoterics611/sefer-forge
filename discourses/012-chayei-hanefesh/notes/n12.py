@@ -6,6 +6,7 @@
     ... n12.py num "צלם ודמות" "למוד מצות"                                the number of each phrase (and whether two have the same letters)
     ... n12.py check 8                                                   everything a script can check in chapter 8, Hebrew and English
     ... n12.py print 8                                                   prints both PDFs, proofs them, and makes pictures of the pages, two to a picture
+    ... n12.py written                                                   ◐ in both trackers at every paragraph that is on disk and not yet checked; how many stand
     ... n12.py done 8.1 8.2                                              marks these paragraphs checked in both trackers (after `check`)
 """
 import re
@@ -107,6 +108,19 @@ def main(a: list[str]) -> int:
                     f = LOOK / f"{pdf.stem}-p{i + 1:02}.png"
                     pg.get_pixmap().save(f)
                     print(f"  look: {f}")
+    elif what == "written":
+        import fcntl
+        for ed in ("he", "en"):
+            lock = open(HOME / ed / "notes" / ".lock", "w")
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            p = HOME / ed / "notes" / "sections.md"
+            t = p.read_text(encoding="utf-8")
+            on = {m for f in (HOME / ed).glob("[0-9]*.md") for m in re.findall(r"(?m)^@nefesh ([\d.]+)", f.read_text(encoding="utf-8"))}
+            for k in on:
+                t = re.sub(rf"(?m)^(\| {re.escape(k)} \|.*\| )☐ \|$", r"\1◐ |", t)
+            p.write_text(t, encoding="utf-8")
+            rows = re.findall(r"(?m)^\| \d+\.\d+ \|.*$", t)
+            print(f"{ed}: {sum('☑' in x for x in rows)} checked by their writer, {sum('◐' in x for x in rows)} written, {sum('☐' in x for x in rows)} to write, of {len(rows)}")
     elif what == "done":
         for ed in ("he", "en"):
             print(ed, run(ROOT / "scripts" / "section-done.py", HOME / ed, *rest, "--no-commit")[1])

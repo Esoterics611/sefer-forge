@@ -15,7 +15,7 @@
 <line x1="310.0" y1="54" x2="380.0" y2="142" stroke="#777" stroke-width="1.3"/>
 <line x1="240.0" y1="54" x2="240.0" y2="142" stroke="#777" stroke-width="1.3"/>
 <text x="105.0" y="26.0" font-size="16" text-anchor="middle" fill="#444">the staff’s name</text>
-<text x="105.0" y="50.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">חובלים (Injurers)</text>
+<text x="105.0" y="50.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">חובלים (Injurers)</text>
 <text x="515.0" y="158.0" font-size="16" text-anchor="middle" fill="#444">in the same letters</text>
-<text x="515.0" y="182.0" font-size="18" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">בחלה (loathed)</text>
+<text x="515.0" y="182.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">בחלה (loathed)</text>
 </svg>

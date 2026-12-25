@@ -26,7 +26,7 @@ By all this it followed, of necessity and in truth, that they must have one thin
 
 > … as if they were of two kinds, in every trait … it is not possible in any way that their gathering be complete except, of necessity, by a leader … who makes them all to one law always, until the natural difference is hidden in the breadth of the agreement … {{moreh 2.40.1-2}}
 
-“The kind” is mankind as a whole, and “the single one” is each man in it. A man cannot live alone, and no two men are alike. This is why a faith (דת) is needed, a law that a people lives by: it is one thing for all, and it gives to each his portion according to what he is. The difference between people is not a fault. It is of the nature of the kind, and the faith comes because of it.
+“The kind” is mankind as a whole, and “the single one” is each man in it. A man cannot live alone, and no two men are alike. This is why a faith (דת) is needed, a law that a people lives by: it is one thing for all, and it gives to each his portion according to what he is. The difference between people is of the nature of the kind, and because of it the faith comes.
 
 ## The Law of Man and the Law of God
 
@@ -95,7 +95,7 @@ And in four of them the whole matter of Gemara is found, and in two of them this
 @| ואפילו בהיותם הפכים
 For it is a gathering of many opinions, which at times differ by a small difference and by a great difference, until they become opposites, and both these and those are written. It is said in the course of the words, “These and these are the words of the living God,” even when they are opposites.
 
-The Mishnah is the words of Rabbi Judah the Prince, and the Gemara is what was born of them. Two opposite opinions were written one beside the other, and both are called the words of the living God. So one who comes to know what he is to do cannot know it from what is written alone.
+The Mishnah, in its six orders, is the words of Rabbi Judah the Prince, and the Gemara is what was born of them. Two opposite opinions were written one beside the other, and both are called the words of the living God. So one who comes to know what he is to do cannot know it from what is written alone.
 
 ## Habit Becomes Nature
 
@@ -210,7 +210,7 @@ But they judged its matters by a first thought, and erred, and made others err b
 @| דבר אחד
 For he and they have saved their souls, and it is enough for him and for them that his intention and their intention are one thing.
 
-A “first thought” is the opinion that rises at once, before study. One who judged the book in this way did exactly what the testament sought to prevent: he harmed the author’s name, and did himself no good.
+A “first thought” is the opinion that rises at once, before study. One who judged the book in this way did what the testament sought to prevent, and the harm was left with him: the author’s name was hurt only in appearance.
 
 ## The Small Student
 

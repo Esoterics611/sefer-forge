@@ -77,7 +77,7 @@ class Fig:
             raise ValueError(f"“{s}” runs out of the figure ({left:.0f} to {left + n:.0f} of {self.w})")
         # placed by its left edge, whatever its direction: the same in every browser
         esc = s.replace("&", "&amp;").replace("<", "&lt;")
-        self.out.append(f'<text x="{left + n / 2:.1f}" y="{y:.1f}" font-size="{size}" text-anchor="middle"{" direction=" + chr(34) + "rtl" + chr(34) if he else ""}'
+        self.out.append(f'<text x="{left + n / 2:.1f}" y="{y:.1f}" font-size="{size}" text-anchor="middle"{" direction=" + chr(34) + "rtl" + chr(34) if he and (self.lang == "he" or not re.search("[A-Za-z]", s)) else ""}'
                         f' fill="{fill}"{" font-weight=" + chr(34) + "bold" + chr(34) if bold else ""}>{esc}</text>')
 
     def wrap(self, s: str, size: float, bold: bool, wide: float) -> list[str]:
