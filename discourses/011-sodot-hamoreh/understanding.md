@@ -415,3 +415,10 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - cn 37.5-37.7: the trial is for good and that he may know himself. Abraham: the imagination argues with verses, the mind answers. God commands no man a deed of madness: the command was a trial of the mind, in prophecy only.
 - cn 37.7 names m 2.30, 2.12, 1.73, 3.15, 2.6, 3.22 (passed over in print; their words stand in the boxes).
 - st 37.3: דמיון = ימין = מזגי האדם = נס (110); שמאל = מזגי האשה (371); אלה מאלה = יהוה אלה המה (112). "אל"ה ואל"ה הם י"ה והוא יהו"ה מלא": not found (78, three times the Name).
+
+## ג, סוד ח: טעמי המצוות (cn 38, st 38)
+- cn 38.2-38.3: the Rambam gave reasons by the plain sense; the Torah asks only what nature can bear; its one aim, to bring the יצר under. Each power gets its share in its time (זמן ועת). st 38.4-38.6: שוע טווי נוז = initials שטן; כלאים = מיכאל in its letters, and כף למד אלף יוד מם = מכף לדם מאף לדיו (computed, letter for letter). "משני יצרים נפשות" not found.
+
+## ג, סוד ט: סיפורי התורה (cn 39, st 39)
+- cn 39.2 cites the Ramban: the whole Torah His Names. The first six Names of the 72 turn to "שס"ה יום ולילה מעלה ט"ל": all their letters but one י (computed). עמוד הענן = גלגול הירח = נענוע הדם (295); עמוד האש = הוד עם אש (426). Learners of wisdom turn night to day.
+- st 39.4: בג בג הא הא = טובה (22); בן בן = לעד (104); together נכון (126); מדה כנגד מדה = הענן = המעין = המניע (175); מדה = הדם = גויל = אד דם = אדדם (49).

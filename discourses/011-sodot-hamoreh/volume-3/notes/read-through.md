@@ -13,3 +13,5 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | 5 | 4 (sodot-hamoreh-3-05.pdf) | nothing to change after the first print |
 | 6 | 11 (sodot-hamoreh-3-06.pdf) | nothing to change after the first print |
 | 7 | 10 (sodot-hamoreh-3-07.pdf) | nothing to change after the first print |
+| 8 | 6 (sodot-hamoreh-3-08.pdf) | nothing to change after the first print |
+| 9 | 5 (sodot-hamoreh-3-09.pdf) | nothing to change after the first print |

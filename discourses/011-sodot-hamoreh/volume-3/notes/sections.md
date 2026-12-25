@@ -40,3 +40,9 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 7.2 | m 2.6; n 37.4 | In potential and in act; two angels in man, both good for the kind | table; box 466 | ☑ |
 | 7.3 | m 3.24, 2.30; n 37.5-37.7 | The trial lifts, that he may know himself; Abraham on the mountain: two pictures argue; God commands no madness; סמאל, גמל, נחש | | ☑ |
 | 7.4 | m 3.24; s 37.3 | The right and the left; who overcomes and who is overcome; one nation passes through the sea and one is drowned | boxes 110, 371, 112, 86 | ☑ |
+## 8. טעמי המצוות
+| 8.1 | m 3.26, 3.43, 3.8; n 38.2-38.3 | No commandment without a reason; only what nature can bear; to bring the יצר under; each its share in its time | | ☑ |
+| 8.2 | m 3.26, 3.29; s 38.4-38.6 | שעטנז holds שטן; כלאים turns to מיכאל; from measure to measure | table; box 101, 830 | ☑ |
+## 9. סיפורי התורה
+| 9.1 | m 3.50; n 39.2 | Every story a Name; the first six Names; cloud and fire, moon and sun, heart and brain; night as day | tables; boxes 295, 426 | ☑ |
+| 9.2 | s 39.4 | Turn it and turn it: בג בג, הא הא; measure for measure; the smallest matter is a Name | boxes 22, 104, 126, 175, 72, 49 | ☑ |
