@@ -1,0 +1,63 @@
+# סודות מורה הנבוכים, whole: the three volumes as one book of 36 secrets (Ronnie, 2026-12-25: "arrange them in one single work with
+# a nice front page and our back page ... so now 1 book that includes all of them"). The chapters and everything said of the text live in
+# the volumes (scripts/coursebook.py): a change there is a change here. Built by
+#   python scripts/build-course-he.py --book discourses/011-sodot-hamoreh/whole [--check]
+# -> output/course/sodot-hamoreh.pdf, kept in pdf/.
+name: "sodot-hamoreh"
+title: "סודות מורה הנבוכים"
+subtitle: "חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה, על מורה הנבוכים לרמב\"ם, עם ביאור"
+works: []
+main: nefesh
+also: [sitrei]
+prints: {nefesh: "1-40", sitrei: "1-40"}
+sections: 40          # both works whole, sections 1-40 (check-coverage.py)
+label: "סוד"
+woven: true
+keep_pdf: true
+points: drop
+cover_figure: figures/gan.svg      # the garden of 177 chapters, the 36 secrets and the tree in it (scripts/moreh-figures.py), from the words below it
+motto: "ושים המורה לפניך ויהיה לך כמו ג\"ן עד\"ן כמספר פרקיו, ויהיה לך זה זי\"ו אח\"ד כמספר סודותיו אל\"ה. וכאילו הוא עץ החיים אשר בתוכו"
+motto_ref: "sitrei 40.17"
+motto_breaks: ["ויהיה לך זה", "וכאילו הוא"]
+toc_line:                          # over the list of the secrets
+  at: sitrei 1.14
+  text: "וכלל הסודות הם ל\"ו, ואשר ישים דעתו עליהם להבינם בעיון ולהשיג הכוונה מהם, גאולה תהיה לו"
+  breaks: ["ואשר ישים", "גאולה תהיה"]
+joins:                             # the parts by the names he gave them, חיי הנפש first; a line of the part on its page
+  - from: ../volume-1
+    label: "חלק ראשון"
+    title: "יום מועד"
+    names: [["יום מועד", "חיי הנפש"], ["אורח חיים", "סתרי תורה"]]
+    line: {at: nefesh 10.11, text: "חיי הנפש באמת הם השכל והמדע והחסד והצדק"}
+  - from: ../volume-2
+    label: "חלק שני"
+    title: "יום שבת"
+    names: [["יום שבת", "חיי הנפש"], ["מקור מים חיים", "סתרי תורה"]]
+    line: {at: nefesh 19.2, text: "השבח אשר תשבח לשם במה שתמצא מסודותיו, הוא שתשכיל כל סוד וסוד", breaks: ["הוא שתשכיל"]}
+  - from: ../volume-3
+    label: "חלק שלישי"
+    title: "יום כפור"
+    names: [["יום כפור", "חיי הנפש"], ["תוכחת חיים", "סתרי תורה"]]
+    line: {at: nefesh 40.6, text: "ודע וחקור שלא נשאר לך דרך בינך ובין אלהים כי אם אחת מיוחדת לבדה", breaks: ["כי אם אחת"]}
+back:                              # the outside of the last page: the text's own lines, each printed inside (CLAUDE.md, "back page"); lines chosen by Claude
+  lines:
+    - as: lead
+      at: nefesh 29.4
+      text: "ואתה בן אדם שים לבך אל השרש אשר ממנו לוקחת וחוצבת. ודע כי מכסא הכבוד נלקחת ומאור השכל נחצבת"
+      breaks: ["אל השרש", "ודע כי", "ומאור השכל"]
+    - as: bhead
+      at: nefesh 29.2
+      text: "הנבואה היא עניין שכולו אהבה"
+      breaks: ["שכולו אהבה"]
+    - as: gains
+      at: nefesh 40.8
+      text: "החשק יביא לידי תשוקת למוד"
+      items: ["והלמוד לדבור", "והדבור לשכל", "והשכל לנבואה", "והנבואה למציאת חן", "ומציאת חן לחיי עד"]
+    - at: nefesh 30.3
+      text: "האוהב והאהוב קיימים לעד"
+    - at: sitrei 31.6
+      text: "סתרי תורה אינם נסתרים, כי אם מעיני הפתאים"
+      breaks: ["כי אם מעיני"]
+  qr: qr-sefer-forge-he.svg
+  brand: "ספר פורג׳"
+  tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"

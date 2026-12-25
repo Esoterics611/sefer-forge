@@ -3,13 +3,13 @@ term: ראשי פרקים (דרך המסירה)
 forms:
 - ראשי פרקים
 - בראשי פרקים
-category: נבואה והשגה (אבולעפיה)
+category: ההזכרה
 senses:
 - meaning: רמז שהלומד משלים מדעתו. סודות השמות אינם נמסרים אלא כך, אפילו פנים בפנים.
   rests_on:
   - work: chayei-haolam-haba
     ref: '1.223'
-    quote: ואפילו פנים בפנים כל שכן בכתוב
+    quote: שאי אפשר לזאת החכמה בדרך אחרת ואפילו פנים בפנים כל שכן בכתוב
 status: draft
 learned_from:
 - discourses/009-chochmat-hatzeruf

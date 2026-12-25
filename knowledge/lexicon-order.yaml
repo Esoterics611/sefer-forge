@@ -1,0 +1,69 @@
+# The lexicon in its order: parts, subjects, and the terms of each from the root down (Ronnie, 2026-12-25: "arrange, review and
+# organize it nicely"). The printed lexicon (scripts/build-lexicon.py) and lexicon/INDEX.md follow it; `lexicon.py --check` refuses an
+# entry that is not here, or twice, or whose `category:` is not its subject's name. A new entry is given its place here.
+parts:
+  - title: קבלה וחסידות
+    subjects:
+      - name: אין סוף והצמצום
+        terms: [tzimtzum, reshimu, kav, memale-sovev, or-pnimi-makif, makif-hayashar-vehachozer, orot-vekelim, itu-vechayohi, shlosha-kelim]
+      - name: העולמות
+        terms: [penimiyut-chitzoniyut, almin-stimin-ditgalyan, atzilut-shebebya, chochma-dichlalut, shoresh-neshama-guf-levush-heichal,
+                domem-tzomeach, sof-maaseh-bemachshava, dirat-arai-keva, gan-eden-haelyon]
+      - name: הספירות והפרצופים
+        terms: [nekuda-sefira-partzuf, avira-botzina, paroh-keter, chochma-stimaa, chochma, ima-bina, tevuna, daat, daat-elyon-tachton,
+                zeir-anpin-middot, ibur-yenika-mochin, menatzpach, yesod, tzaddik-elyon-tachton, nukva, leah-rachel, yisrael-yaakov,
+                eshet-chayil-ateret-baala, nachala-umatana]
+      - name: השבירה, הקליפות והבירור
+        terms: [tohu-tikun, shivat-hamelachim, pgam-bitul-mita, hevel-degarmei, kelipa, kelipat-noga, elokut-shebenoga, yud-alef-samanim,
+                birur, birur-ban-mah, zun-bebya-bechol, yeridat-haatzilut-bechol, yemei-hashavua]
+      - name: מ"ן ומ"ד והזיווג
+        terms: [mayin-nukvin, mayin-duchrin, banim-mevarerim, zivuga-shelim, zivug-chayot-neshamot, ein-zivug-bebya]
+      - name: הנשמה ולבושיה
+        terms: [naran, chaya-yechida, nefesh-elokit-behamit, ahava-mesuteret, adam-kalul, tzelem, tzelem-deima, kelim, levushim,
+                levush-elyon-tachton, chashmal, ketonot-or, neshamot-chadashot, ibur-haneshama]
+      - name: עבודת השם
+        terms: [hitbonenut, omek-orech-rochav, hitpaalut, hitkalelut, bitul-hayesh, bitul-beetzem, bitul-hamiut-berov, hishtavut,
+                mesirat-nefesh, itkafya-ithapcha, nisayon, merkava, hodaa-hosafa, dira-betachtonim, erevut]
+      - name: תורה ומצוות
+        terms: [mikra-mishna-talmud, talmud-maaseh, kavana, mitzvot-asei-chasadim, gimmel-tachtonot, tallit, tzitzit, kotzin-nimin-searot,
+                tefillin, kesher-shel-rosh, nekudat-haketer-derachel, ruchah-dechayei, mazon-chitzoniyut-ima]
+      - name: התפילה
+        terms: [tefila-leani, shaat-tzlota-krava, machshavot-zarot, maaseh-vedibur, daled-yichudim, daled-tikunei-hatefila, matbea-haberacha,
+                havayot-menukadot, chet-yud-birchot, korban, amud-hakaddish, heichal-kodesh-hakodashim, shema-shem-ayin, daled-rabati-deechad,
+                heichal-ahava-ratzon, smichat-geula-litefila]
+      - name: המשיח והגאולה
+        terms: [melech-nasi, eved-neeman]
+  - title: רבי אברהם אבולעפיה ומורה הנבוכים
+    subjects:
+      - name: האותיות ודרכי הצירוף
+        terms: [shalosh-hatchalot, chakika-abulafia, even-bayit, shaar-tzeruf, tzeruf-machshavi, chiluf-tmura, notarikon, gematria-abulafia,
+                cheshbon-meruba, miluy-heelem, chalukat-haotiyot-abulafia, dilug, hanekuda-abulafia, nikud-shaveh]
+      - name: השמות הקדושים
+        terms: [shem-haetzem-abulafia, shem-hatoar-abulafia, shem-ben-abulafia, shem-dalet, yud-bet-tzerufim, shem-yud-bet, shem-mem-bet,
+                shem-ayin-bet, maaracha-bayit, muvan-yotze, ahvi-abulafia, shemot-atzmiyim, chatzi-hashem-abulafia, el-eloha-elohim-abulafia,
+                im-mah-abulafia]
+      - name: ההזכרה
+        terms: [rashei-perakim-abulafia, neshimot-hazkarah, tesha-nekudot-guf, emesh-guf, chotam-yhv, teli-galgal-lev]
+      - name: השכל והדמיון
+        terms: [sechel-hapoel, metatron-sar-hapanim, sandalfon, malach-abulafia, satan-abulafia, koach-hamedameh, tzelem-udmut-abulafia,
+                mefursam-muskal, mofet-abulafia, arba-sheelot-abulafia, tziyur-dibur-maase-abulafia, dibur-abulafia]
+      - name: הנפש
+        terms: [chayei-hanefesh-abulafia, shalosh-darkei-hanefesh-abulafia, ahava-kirvat-min, nisayon-abulafia, kayin-hevel-shet-abulafia,
+                lilit-abulafia, yaakov-esav-abulafia, laasot-nefashot, techiyat-hametim-abulafia, haolam-haba-abulafia]
+      - name: הנבואה והשפע
+        terms: [nevua-abulafia, shefa-abulafia, chachmei-lev-abulafia, avodat-hashem-meahava-abulafia, hashira-abulafia, raziel-abulafia]
+      - name: סתרי תורה ומעשה מרכבה
+        terms: [sitrei-torah-abulafia, shem-meshutaf-mashal-abulafia, sipurei-hatorah-abulafia, sitrei-arayot, merkava-abulafia,
+                chashmal-abulafia, arba-chayot-degalim-abulafia, kise-abulafia, kanaf-abulafia, rochev-abulafia, panim-achor-abulafia,
+                rosh-yad-mila-abulafia]
+      - name: מעשה בראשית
+        terms: [chidush-haolam-abulafia, sibah-hatchala-abulafia, chomer-rishon-abulafia, chomer-vetzura-abulafia, shalosh-harkavot-abulafia,
+                chibur-tzemach-chayut-dibur-abulafia, shalosh-tnuot-abulafia, zman-abulafia, shamayim-vaaretz-abulafia, mayim-elyonim-abulafia,
+                avnei-shayish-abulafia, gan-eden-abulafia, mazalot-yesodot-abulafia, tekufot-simanim-abulafia, tachlit-hayetzira-abulafia,
+                tipa-serucha-abulafia]
+      - name: ההשגחה והמצוות
+        terms: [yediat-hashem-abulafia, hashgacha-abulafia, pekida-zechira-abulafia, malchut-umemshala-abulafia, etzba-elohim-abulafia,
+                mida-kneged-mida-abulafia, shevach-amiti-abulafia, taamei-hamitzvot-abulafia, mitzva-guf-nefesh-abulafia, chok-hashabbat-abulafia,
+                moed-abulafia, tefillin-abulafia, mezuza-abulafia, tekiat-shofar-abulafia]
+      - name: האומה והגאולה
+        terms: [avraham-avinu-abulafia, uma-abulafia, bilbul-hadatot-abulafia, arba-geulot-hashbaot-abulafia, et-ketz-abulafia]

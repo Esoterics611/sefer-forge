@@ -1,5 +1,5 @@
 # Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
-term: מצוות עשה בחסדים (רמ"ח מ"ע, ה"ח דז"א)
+term: מצוות עשה בחסדים (רמ"ח מצוות עשה)
 forms:
 - רמ"ח מ"ע
 - ה"ח דז"א
@@ -9,15 +9,21 @@ forms:
 abbrev:
   מ"ע: מצוות עשה
   ה"ח: ה' חסדים
-category: תורה, מצוות ותפילה
+category: תורה ומצוות
 senses:
-- meaning: מצוות העשה תלויות בחסדים (בה' החסדים דז"א), ובחסדים יש מכוסים ומגולים. ההגהה בונה על זה ש"בירור הלבושים
-    ע"י המצות הוא במ"ד דז"א, והיינו המשכת האור דלעילא, והן הם ה"ח דז"א".
+- meaning: מצוות העשה תלויות בחסדים, ומצוות לא תעשה בגבורות. ובחסדים שתי בחינות, חסדים מכוסים וחסדים מגולים.
   rests_on:
+  - work: tanya
+    ref: Part V; Kuntres Acharon.4.10
+    quote: שרמ"ח מצות עשה – הן בה' חסדים ושס"ה לא תעשה בה' גבורות
   - work: shaar-hamitzvot
     ref: Introduction.2.10
     quote: שכל מ"ע הם בחסדים כנז"ל אלא שיש בהם ב' בחי' והם חסדים מכוסים וחסדים מגולים
-  - cite: טעמי המצוות, סוף ההקדמה (ד"ה סוד מציאות המצות כולם), the Alter Rebbe's citation; not in sources/
+- meaning: ובמקום אחר כל תרי"ג המצוות הן תרי"ג "ארחין", דרכים, הנמשכים מ"חד ארחא", דרך אחת, שהיא הלבנונית.
+  rests_on:
+  - work: tanya
+    ref: Part V; Kuntres Acharon.4.10
+    quote: שהן תרי"ג ארחין נמשכין מחד ארחא כו', שהוא לבנונית
 related:
 - mayin-duchrin
 - levushim

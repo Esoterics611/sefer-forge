@@ -3,13 +3,13 @@ term: תפילה לעני
 forms:
 - תפילה לעני
 - תפלה לעני
-category: תפילה וכוונות
+category: התפילה
 senses:
 - meaning: התפילה היא המלכות השואלת צרכיה מז"א; לכן כל תפילה היא בעולם העשיה, הנקרא נפש.
   rests_on:
   - work: shaar-hakavanot
     ref: Sermons on Morning Blessings.1
-    quote: כל תפילה היא בעולם העשיה בסוד תפילה לעני והיא המלכות השואלת צרכיה ומתפללת אל זעיר
+    quote: כל תפילה היא בעולם העשיה בסוד תפילה לעני והיא המלכות השואלת צרכיה ומתפללת אל זעיר אנפין
 related:
 - nukva
 status: draft

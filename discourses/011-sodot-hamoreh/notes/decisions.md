@@ -35,3 +35,15 @@
   (40.18); the opening's poem on the soul (חיי הנפש 30.4-30.5) is printed. Secret י speaks of man's begetting in plain words (סתרי תורה 40.5-40.6), printed as they stand.
 - **Volume 2's back page** (chosen by Claude; `back:` in `volume-2/book.yaml`): lines of the volume itself, the headline "הנבואה היא עניין שכולו אהבה".
 - **Volume 2, the opening**: Gross's edition prints three pages of חיי הנפש twice (פא-פג, פד-פו), letter for letter. They are printed once. Nothing of the text is left out.
+
+## 2026-12-25: one book, and the lexicon in print
+Asked by Ronnie: "take all the different pamphlets and arrange them in one single work with a nice front page and our back page, picking the
+best enticing lines etc. like we did before, so now 1 book that includes all of them (you can leave the individual pamphlets on the site for
+now, but move them down to the bottom)"; asked which, he chose **the 36 secrets** (the three volumes as one book). Built as `whole/`: the
+volumes' own chapters (`joins:`, `scripts/coursebook.py`), so a change in a volume is a change in the book. Chosen by Claude: the parts'
+names (his own, חיי הנפש first and סתרי תורה under it), the drawing on the front (the garden of סתרי תורה 40.17), the line over the list of
+the secrets (1.14), a line on each part's page, the back page's lines. His words are also the word to put it on the site.
+
+"and of course publish a new lexicon, we have it as a document, and arrange, review and organize it nicely as well and publish": the lexicon
+reviewed, put in order (`knowledge/lexicon-order.yaml`) and printed (`scripts/build-lexicon.py`). Merging into main was not asked this time.
+
