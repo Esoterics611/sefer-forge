@@ -49,3 +49,8 @@ Paragraphs: n = חיי הנפש, s = סתרי תורה, m = מורה.
 | 9.2 | m 2.30; s 26.4 | The waters under the Tree of Life; those that give drink and those that flood; a heart of flesh | | ☑ |
 ## 10. גן עדן ועציו
 | 10.1 | m 2.30, 3.22, 1.2; n 27.2, s 27.4 | A locked garden; counsel of life and of knowledge; two trees, tefillin; body and soul; the lots; the fools and the wise | boxes 209, 474, 570, 576, 519, 529, 160, 450, 124, 239, 645 | ☑ |
+## 11. מועד, שבת וכיפור
+| 11.1 | m 3.43; n 28.2 | The three holy times: י"ה ו' י"ה, from freedom to the joy of the Torah; מועד is making ready | box 36; a table of the days | ☑ |
+| 11.2 | m 3.43; s 28.3-28.4 | Foot and pace; earth and man; the lot and the end; Nisan and Tishrei two opposites; the forty-nine; the lot turned over; the one day | boxes 401, 44, 404, 233, 190, 240, 661, 660, 1080, 49, 737 | ☑ |
+| 11.3 | m 3.43; s 28.5 | This is My Name for ever; leaving one dwelling for another; the leaven in the dough; the four kinds; the eighth day | boxes 68, 69, 277, 50, 1148 | ☑ |
+| 11.4 | m 2.31, 3.43; n 28.2, s 28.6 | Shabbat, all forms; Kippur, all soul; three ranks of being; the moon made small | boxes 1178, 362, 442, 74, 1128 | ☑ |

@@ -353,3 +353,10 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 
 ## ב, סוד י: גן עדן ועציו (cn 27, st 27)
 - גן נעול = לב גן עדן (209); אחתי כלה = כח אלהית (474). שני עצים = תפלין and six more (570). ג"ן = גוף נפש = חכמה אלהית (519). ועץ החיים = יוסיף חכמה = גורל = יוסיף גלם (239); ועץ הדעת = יוסיף החכמות = גורלות (645).
+
+## ב, סוד יא: מועד, שבת וכיפור (cn 28, st 28)
+- n 28.2: Pesach 15, Shavuot 6, Sukkot 15: י"ה ו' י"ה = אלה (36, "אלה הם מועדי"); seven days more to שמחת תורה, א"ו. מועד, קדש, זמן all mean making ready: in act from Him, in potential from us. His three parts are named by them: מועד (food made that day), שבת (only what was made ready), כיפור (no food but the soul's); so the three ranks of being.
+- s 28.3: אדם ועפר = רופא מדע = אפר מודע = אפר עומד = פאר מועד (401). פעם = קץ = פנימי = נעלם (190); פעמים = עמלק (240); רגל = גרל. The Purim lot. s 28.4: תשרי ניסן = נתן שיסיר = יסיר שנתן = ראש חיים וזנב מות (1080), and החמר והצורה שני הפכים (1080). "יסיר מה שנתן" and "תנין שר ים" do not come to it; not in the box. מד"ה = הגול"ה = 49.
+- s 28.5: יזל מהש עלם, three of the 72 Names, are the letters of "זה שמי לעלם". The four kinds: לולב = לו לב, הדס = הידים, ערבה/עברה. ליציאת מצרים = למציאת יצרים.
+- s 28.6: שין בית תו = אותיות השכל and six more (1178). צום כפור = מצר כופו (442); זכאי וחייב = דיין = עד (74). מועד שבת כפור = מושך דעת בפור = כו מפורש בדעת = כתרו שופע בדם (1128).
+- s 28.3 speaks of the nations' bodies as "גולם ועפר": printed whole, as he decided ("every word"); with secret יד of volume 1, for Ronnie to weigh before the public site.

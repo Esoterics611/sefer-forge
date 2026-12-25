@@ -27,7 +27,7 @@
 - **What is passed over** of Abulafia's words is listed chapter by chapter in `volume-1/notes/passed-over.md`; any of it goes back if he wants it. The opening keeps the teachings of the two
   introductions only (11 pages): his two songs, the lists, how he came to write and his students are passed over. If he wants no opening at all it comes out.
 - **Secret יד before it is published**: סתרי תורה 16.10 speaks at length, by name, against the founder of Christianity. It is printed whole, as he decided ("every word"), with no word of
-  mine on it, and one reckoning of it left out of the box. Whether it goes to the public site as it stands is his to say.
+  mine on it, and one reckoning of it left out of the box. Whether it goes to the public site as it stands is his to say. So too volume 2, secret יא: סתרי תורה 28.3 on the nations ("גופם ערל ואינם כי אם גולם ועפר"), printed whole, no word of mine on it.
 - **Volume 1's back page** (chosen by Claude, he was away; `back:` in `volume-1/book.yaml`): two of its lines stood in the introductions that are now passed over, and were replaced by lines
   printed inside. The front page is plain: a figure on it, as he asked for חיי העולם הבא, is his to ask for.
 - **Volume 2, the opening**: Gross's edition prints three pages of חיי הנפש twice (פא-פג, פד-פו), letter for letter. They are printed once. Nothing of the text is left out.

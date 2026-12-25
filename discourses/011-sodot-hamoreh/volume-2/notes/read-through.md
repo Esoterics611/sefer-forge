@@ -39,3 +39,4 @@ Each woven from the chapter as it was read before, its texts read whole again, a
 | 8 | 7 (sodot-hamoreh-2-08.pdf) | two breaks in the middle of a sentence joined; the Rambam's words on the elements changed for ones that speak of their mingling |
 | 9 | 5 (sodot-hamoreh-2-09.pdf) | nothing to change after the first print |
 | 10 | 5 (sodot-hamoreh-2-10.pdf) | a word that is not in his reckoning taken out of a box |
+| 11 | 12 (sodot-hamoreh-2-11.pdf) | nothing to change after the first print |
