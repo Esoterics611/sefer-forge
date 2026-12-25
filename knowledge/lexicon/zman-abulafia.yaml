@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: זמן, הוה והיום (אבולעפיה והמורה)
+forms:
+- זמן
+- ההוה אינו זמן
+- מספר תנועות הגוף
+category: בריאה וחידוש (אבולעפיה)
+senses:
+- meaning: הזמן הוא מספר תנועות הגוף המתגלגל. הוא מושכל, ואינו נמצא בלי תנועה, ואין תנועה בלי גוף. לכן גם הוא מכלל הנבראים.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '21.5'
+    quote: אינו אלא מספר תנועות הגוף המתגלגל בסבוב
+  - work: moreh-nevuchim
+    ref: Part 2.13.2
+    quote: ושהזמן עצמו גם כן מכלל הנבראים
+- meaning: ההוה אינו זמן, כי אין בו תנועה. הוא מציאות קיים בלי שינוי.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '21.6'
+    quote: ואמנם ההוה אינו מורה על זמן כלל כי אין ההוה בעל תנועות
+related:
+- chidush-haolam-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

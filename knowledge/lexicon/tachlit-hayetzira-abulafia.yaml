@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: תכלית היצירה (אבולעפיה והמורה)
+forms:
+- תכליות היצירה
+- בכוכב נברא העולם
+category: סתרי תורה ומרכבה (אבולעפיה)
+senses:
+- meaning: 'אין לבקש תכלית למציאות כולה אלא רצונו יתברך.'
+  rests_on:
+  - work: moreh-nevuchim
+    ref: 'Part 3.13.9'
+    quote: 'ולא נבקש לו עילה ולא תכלית אחרת כלל'
+- meaning: 'כ"ב האותיות הן תכליות היצירה, שלא נברא העולם אלא בעבורן. ראשי התיבות של הפסוק הראשון 22 ואותיותיו 28, בכוכב.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '35.4'
+    quote: 'כ"ב אותיות שהם תכליות היצירה, כלומר לא נברא העולם אלא בעבורם'
+related:
+- chidush-haolam-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

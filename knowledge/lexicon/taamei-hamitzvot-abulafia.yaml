@@ -1,0 +1,31 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: טעמי המצוות (אבולעפיה והמורה)
+forms:
+- חק ומשפט
+- ידידות השאר
+category: סתרי תורה ומרכבה (אבולעפיה)
+senses:
+- meaning: 'לא ציווה השם דבר בלי טעם, והתורה ציוותה רק מה שהטבע יכול לסבול. כוונת נתינתה לכבוש ולהכניע את היצר.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '38.2'
+    quote: 'שלא צוה השם דבר בלי טעם'
+  - work: chayei-hanefesh-pdf
+    ref: '38.3'
+    quote: 'שכל כוונת נתינת התורה על זה לכבוש ולהכניע היצר והתאוה הנותרים'
+  - work: moreh-nevuchim
+    ref: 'Part 3.8.5'
+    quote: 'אמנם הם לכבוש תאוות החומר כולם'
+- meaning: 'שעטנז: שוע טווי נוז, ובראשיהם שטן. כלאים באותיות מיכאל.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '38.4'
+    quote: 'והסוד נוטריקון שט"ן'
+  - work: sitrei-torah-pdf
+    ref: '38.6'
+    quote: 'ושאל מיכא"ל והוא יגיד לך סודו'
+related:
+- hashgacha-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

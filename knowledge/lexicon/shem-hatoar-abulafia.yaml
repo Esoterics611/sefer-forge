@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שם התואר (אבולעפיה)
+forms:
+- שם התואר
+- תארי השם
+- תארי הפעולות
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'כל שמותיו של השם הם שמות תואר, חוץ מן השם המיוחד שהוא שם העצם. התואר מורה על פעולתו או על שלמותו, ואין
+    הוא נוסף על עצמו: התואר המחוייב הוא המתואר בעצמו, כבסוד אהיה אשר אהיה.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '12.3'
+    quote: אין השם ההוא כי אם שם התואר, חוץ מן השם המיוחד שהוא לבדו שם העצם
+  - work: chayei-hanefesh-pdf
+    ref: '12.3'
+    quote: כשתמצא לו תואר מחוייב דע שהוא המתואר בעצמו
+  - work: moreh-nevuchim
+    ref: Part 1.63.3
+    quote: וכאילו הראה שהמתואר הוא התואר בעצמו
+  - work: moreh-nevuchim
+    ref: Part 1.61.1
+    quote: כל שמותיו ית׳ הנמצאים בספרים כולם נגזרים מן הפעולות
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

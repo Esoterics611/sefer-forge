@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: העולם הבא (אבולעפיה)
+forms:
+- העולם הבא
+- חיי העולם הבא
+- חיי עולם הבא
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'שכר הנפש, שאין בו אכילה ושתייה: הדיבוק של מדע היודע בידוע הנצחי, עולם השכלים. הוא אצלנו בכח ובפועל.
+    נקרא אוהל מועד.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '17.3'
+    quote: ששכר הנפש עניין אחר לא זה, כי העולם הבא אין בו לא אכילה ולא שתיה
+  - work: chayei-hanefesh-pdf
+    ref: '18.3'
+    quote: אלא הוא דבוק מדע היודע בידוע הנצחי ית' שמו
+  - work: chayei-hanefesh-pdf
+    ref: '18.5'
+    quote: הוא עולם השכלים, הוא העולם הבא באמת
+related:
+- chayei-hanefesh-abulafia
+- techiyat-hametim-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

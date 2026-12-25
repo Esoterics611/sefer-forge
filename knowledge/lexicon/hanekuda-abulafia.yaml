@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: הנקודה (אבולעפיה)
+forms:
+- הנקודות באותיות
+- רוח הנקדה
+category: סתרי תורה ומרכבה (אבולעפיה)
+senses:
+- meaning: 'האות כחומר והנקודה כצורה המניעה אותו, כנשמת החיים בגוף.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '32.3'
+    quote: 'והנה האות כחומר ונקודתו כצורה, מניעה אותו'
+- meaning: 'הנקודה ברואה, ובמניין חשמל (378).'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '32.15'
+    quote: 'ברוא"ה בלא ספק'
+related:
+- chashmal-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

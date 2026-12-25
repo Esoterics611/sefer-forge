@@ -1,0 +1,55 @@
+# סודות מורה הנבוכים, volume 2: the opening of part II of both books and the 12 secrets known from part II of the Guide
+# (Ronnie, 2026-12-24: every word of חיי הנפש and סתרי תורה, three volumes, one secret at a time, each its own PDF;
+# the Rambam's passages a secret rests on stand first). Built by
+#   python scripts/build-course-he.py --book discourses/011-sodot-hamoreh/volume-2 [--chapter N] [--check]
+# -> output/course/sodot-hamoreh-2.pdf, or sodot-hamoreh-2-NN.pdf (one secret; 0 the opening).
+name: "sodot-hamoreh-2"
+title: "סודות מורה הנבוכים"
+subtitle: "חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה, על מורה הנבוכים לרמב\"ם, עם ביאור"
+works: ["חלק שני"]
+main: nefesh
+also: [sitrei]
+prints: {nefesh: "17-29", sitrei: "17-29"}
+opening_sections: [17]
+sections_after: 17
+label: "סוד"
+woven: true           # the works under the Guide's words, topic by topic (Ronnie, 2026-12-24: "I want the Abulafia explanation to follow the Rambam's words")
+keep_pdf: true        # every built PDF is also kept in pdf/, in git
+twice:                 # Gross prints his pages פא-פג again as פד-פו, letter for letter (the build compares them): printed once
+  nefesh 17.4: "17.1"
+  nefesh 17.5: "17.2"
+  nefesh 17.6: "17.3"
+lines: ["nefesh 17.8-17.9"]     # the import cut a verse in two between these paragraphs: printed as one
+charts:                          # a drawing the import flattened, set as Gross prints it
+  sitrei 17.2: {set: "חלק שלם | נפש משלים / שני נקרא | אצל ראשון / לב כל עלם | בשמו מעלים / שפע נברא | בדמות לחשון / קניין גלם | כל חי מכלים / כי בגבורה | הומת שמשון / בדמות צלם | תחתיו כוללים / סתרי תורה | שבעים לשון"}
+  sitrei 29.22: {set: "השכל ילוד אשה והנבא | ווים והאים ילבשו עורות / הן הם יפתוך ואם תאבה | יודים והאים יבראו צורות"}
+together:                        # a verse Gross points: its type broke the words apart
+  sitrei 29.3: ["אריה שאג מי לא יירא אדני יהוה דבר מי לא ינבא", "הן אדני יהוה יעזר לי מי הוא ירשיעני"]
+points: drop          # Gross points a few verses; their marks do not come out of the PDF in order, and they are not the author's
+parts:
+  - numbered: false
+    files: [00-petach.md]
+  - files: [01-koach-ufoal.md, 02-hashevach.md, 03-shefa.md, 04-chidush-haolam.md, 05-maase-bereshit.md, 06-shamayim-vaaretz.md,
+            07-kriat-shem.md, 08-avnei-shayish.md, 09-mayim-elyonim.md, 10-gan-eden.md, 11-moed-shabbat-kipur.md, 12-hanevua.md]
+back:                      # the outside of the last page: the text's own lines, each printed inside (CLAUDE.md, "back page"); lines chosen by Claude
+  lines:
+    - as: lead
+      at: nefesh 29.4
+      text: "ואתה בן אדם שים לבך אל השרש אשר ממנו לוקחת וחוצבת. ודע כי מכסא הכבוד נלקחת ומאור השכל נחצבת"
+      breaks: ["אל השרש", "ודע כי", "ומאור השכל"]
+    - as: bhead
+      at: nefesh 29.2
+      text: "הנבואה היא עניין שכולו אהבה"
+      breaks: ["שכולו אהבה"]
+    - as: gains
+      at: sitrei 29.18
+      text: "האותיות הנקראים אורים ותומים"
+      items: ["שהם מאירים עיני הלבבות", "ומשלימים רעיוני המחשבות", "ומזכים הדעות העליונות", "ומראים דרכי התבונות"]
+    - at: nefesh 19.2
+      text: "השבח אשר תשבח לשם במה שתמצא מסודותיו, הוא שתשכיל כל סוד וסוד"
+      breaks: ["הוא שתשכיל"]
+    - at: nefesh 29.7
+      text: "רוץ ושוב כמו תייר שמתייר הדרך"
+  qr: qr-sefer-forge-he.svg
+  brand: "ספר פורג׳"
+  tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"

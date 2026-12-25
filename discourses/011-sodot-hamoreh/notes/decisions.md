@@ -15,6 +15,23 @@
 | 2026-12-24 | Publishing | "when yuo are done publish them to the site": to the site when the work is done; his own words, so his approval to publish then | Ronnie |
 | 2026-12-24 | When to publish, asked "wait for the whole work, or take the six finished secrets now?" | "Publish the six now": secrets א-ו to the site, one work with six parts (`catalog/catalog.yaml`, `sodot-hamoreh`) | Ronnie (his own words the same day, "publish them to the site"; the time by a button) |
 | 2026-12-24 | "Merge this branch into main?", so that the live site is in main | "Merge into main" | Ronnie (asked) |
+| 2026-12-24 | "Should each new secret go onto the site and into main as soon as it is finished?" | **"Only when I say"**: a finished secret is committed and pushed on its working branch, its PDF kept and sent to him; nothing goes to the site or into main without his word for it, each time | Ronnie (asked) |
+| 2026-12-25 | Publishing the whole work, after he was told what is in it (the passages against the founder of Christianity, on the nations and on man's begetting, printed as they stand; that no one but Claude has read it) | **"publish the three volumes to the site and merge into main"**: the three volumes in the place of the first six secrets; the branch merged into main | Ronnie, in his own words |
+| 2026-12-24 | **The form, for every secret, and going back over all of tonight's** | "I want to bring the Abulafia explanation following the Rambam section that you brought ... I don't need any prefaces or any extra things about the Abulafia explanation. I want the Abulafia explanation to follow the Rambam's words, and I don't need all this academic extra information around Abulafia or even the introduction ... make this throughout this repo, you cut to the chase ... I actually want to go back now and change it for all of the parts that we did tonight" | Ronnie |
+| 2026-12-24 | The same, said again | "fix all the previous outputs you did in this session, all of them should be in this new form" | Ronnie |
+| 2026-12-24 | How Claude read it (told to him with the model, כח ופועל; his to correct) | Woven, topic by topic; our prefaces, summaries, glosses of apparatus and closing notes gone; figures, tables and reckonings that open the teaching stay; Abulafia's own lists of chapters, remarks about his book and his two introductions passed over, each listed (`check-coverage.py --passed`), every other word of his printed | Claude |
 
 ## Waiting for him
-- Nothing now. (Before that, told him that "done" is read as the whole work, or a whole volume if he says so; he can have the finished secrets go up sooner.)
+- **Published 2026-12-25 at his word** (table above): the three volumes, 46 of their pages in the viewer, on the site; everything in main. The six old addresses (`sodot-hamoreh-1-01.pdf` to `-06`) open the same secrets in the new form.
+- **What is passed over** of Abulafia's words is listed chapter by chapter in `volume-1/notes/passed-over.md`; any of it goes back if he wants it. The opening keeps the teachings of the two
+  introductions only (11 pages): his two songs, the lists, how he came to write and his students are passed over. If he wants no opening at all it comes out.
+- **On the public site as they stand, by his word**: volume 1, secret יד (סתרי תורה 16.10, against the founder of Christianity, by name) and volume 2, secret יא (סתרי תורה 28.3, on the nations), printed whole with no word of
+  mine on them; volume 3, secret י (סתרי תורה 40.5-40.6). None of these pages is among those the viewer shows.
+- **A reader who did not write it**: no one but Claude has read the three volumes.
+- **Volume 1's back page** (chosen by Claude, he was away; `back:` in `volume-1/book.yaml`): two of its lines stood in the introductions that are now passed over, and were replaced by lines
+  printed inside. The front page is plain: a figure on it, as he asked for חיי העולם הבא, is his to ask for.
+- **Volume 3** is written whole in the new form (the opening, א-י, the volume whole), 2026-12-25; published the same day. Its back page (chosen by Claude; `back:` in `volume-3/book.yaml`): lines of the
+  volume itself, the headline "האוהב והאהוב קיימים לעד". Passed over in it, besides the lists and what he says of his books: his defence against his critics (סתרי תורה 40.8, 40.11, 40.13) and his closing song
+  (40.18); the opening's poem on the soul (חיי הנפש 30.4-30.5) is printed. Secret י speaks of man's begetting in plain words (סתרי תורה 40.5-40.6), printed as they stand.
+- **Volume 2's back page** (chosen by Claude; `back:` in `volume-2/book.yaml`): lines of the volume itself, the headline "הנבואה היא עניין שכולו אהבה".
+- **Volume 2, the opening**: Gross's edition prints three pages of חיי הנפש twice (פא-פג, פד-פו), letter for letter. They are printed once. Nothing of the text is left out.

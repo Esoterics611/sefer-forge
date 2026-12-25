@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אותיות אהו"י
+forms:
+- אהו"י
+- אותיות ההעלם
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'ארבע אותיות הנגלות ונסתרות כאחת, שמהן שם העצם. הן מורות סוד עשר ספירות: א ראש, ה"ו אמצע, י תכלית. נשמתן
+    בכל, כנשמה הנסתרת בגוף הנגלה.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '13.3'
+    quote: ואע"פ שגם אלה גלויים גם כן, והנה גם אלה יקראו נגלים ונסתרים, מה שאין כן בשאר אותיות
+  - work: chayei-hanefesh-pdf
+    ref: '13.4'
+    quote: והנה א' הוא ראשיהם והנה יו"ד תכליתם וגם ה"ו אמצעיתם
+  - work: otzar-eden-haganuz-pdf
+    ref: '30.20'
+    quote: ראוי שיקרא שם המפורש והמיוחד לשם יתע' באותיות אהו"י לבדם
+related:
+- shem-haetzem-abulafia
+- chatzi-hashem-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

@@ -1,0 +1,28 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חומר ראשון (אבולעפיה)
+forms:
+- חומר ראשון
+- חמר ראשון
+- החומר הראשון
+- החמר הראשון
+category: בריאה ועולמות (אבולעפיה)
+senses:
+- meaning: המצוי הכולל, שנמצא בכח ומוכן לקבל כל הצורות. אינו עומד בצורה אחת, כאישה שבעלה אינו יכול לפרנסה והיא מחזרת
+    על הפתחים. הוא המונע מהשיג את החכמה על אמתתה. החמר הראשון עולה כחק השבת, כנברא העולם יש מאין וכמנהיג הצורות
+    (815).
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '17.8'
+    quote: והוא היות מציאות החמר הראשון מוכן לקבל כל הצורות, והוא נמצא על זה בכח
+  - work: sitrei-torah-pdf
+    ref: '17.7'
+    quote: והנה החמ"ר הראשו"ן שסודו ח"ק השב"ת יעיד לך במספרו איך נבר"א העול"ם י"ש מאי"ן
+  - work: moreh-nevuchim
+    ref: Part 1.28.7
+    quote: וזה כדמות החומר הראשון אשר הוא בבחינת אמתתו נעדר הצורות כולם
+  - work: moreh-nevuchim
+    ref: Part 3.8.2
+    quote: הצורה ההיא תכינהו לקבל צורה אחרת
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

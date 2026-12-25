@@ -1,0 +1,48 @@
+# סודות מורה הנבוכים, volume 3: the opening of part III of both books and the 10 secrets known from part III of the Guide.
+# The two works woven under the Guide's words, topic by topic (Ronnie, 2026-12-24). Built by
+#   python scripts/build-course-he.py --book discourses/011-sodot-hamoreh/volume-3 [--chapter N] [--check]
+# -> output/course/sodot-hamoreh-3.pdf, or sodot-hamoreh-3-NN.pdf (one secret; 0 the opening).
+name: "sodot-hamoreh-3"
+title: "סודות מורה הנבוכים"
+subtitle: "חיי הנפש וסתרי תורה לרבי אברהם אבולעפיה, על מורה הנבוכים לרמב\"ם, עם ביאור"
+works: ["חלק שלישי"]
+main: nefesh
+also: [sitrei]
+prints: {nefesh: "30-40", sitrei: "30-40"}
+opening_sections: [30]
+sections_after: 30
+label: "סוד"
+woven: true
+keep_pdf: true        # every built PDF is also kept in pdf/, in git
+charts:                          # the poem set in couplets: the import ran some of its lines out of the table (letters checked by the build)
+  nefesh 30.4: {all: "בני הט אזנך ושמע פלאות | ואגידך כהיום תעצומה / אלהים רם עלי כל רם ונאור | ושלח אור לתבל על בלימה / ומאורו לעולמי עד להאיר | נפשות אך בנפש החכמה / ומנפש חכמה אור לחיה | והחיה צומחת מקימה / ומאור צומחה נהיו שחקים | וכוכבים וירח וחמה / ומיסוד השחקים נהיתה אש | והרוח ומים ואדמה / וארבעתם יסודות לכל הברואים | למתחת שחקים לא לרומה / עצי שדה וכל עשב ואבן | וכל חיה ומיני בהמה / ושלח אלי קצות אורי שלשת | נפשות לחיות כל באדמה / מאור צמחה לכל צמח אדמה | ותחיה כל ותתן בו נשמה / והשליט את בני אדם עליהם | בשומו בם מאור חכמה נעימה / ובה ידע אנוש הטוב והרע | ולא ידע יקום בלתו מאומה / לזאת שדי יביאנה במשפט | על חטאה אשר עשתה ואשמה / ונפש היא בהולדה סבלה | ומדעת אלהיה ערומה / ועל איש לחנוך נפשו בהשכל | ודעת אל ולקח טוב וערמה / ותדרוש ממאור שכל תבונות | ותורה עוז שהוא מכל עלומה / ואם תטיב עשות תשוב לקונה | ותעלה אל יקר הודו וראמה / וכי תאמר בדרכה בעלותה | אני תמה באמונת אל שלימה / בגן עדן לפניה רצון אל | ותבל תעזוב מדבר שממה / ותלכי אל אור מחצבתה | מקום זהרה ועוז עם תעצומה / ולא תרגז לעולמי עד ולא את | תשא כלמת חט ואשמה / ותתעדן במעדני רצון אל | ותראה אור הדר כבוד פנימה / וכן ילמוד נפש ברום אל | מאור שכל דבר השכל וחכמה"}
+  nefesh 30.5: {all: "ואם תחכים ביראת אל ואם לא | לאולת תהילה עם כלימה / ותאכל מפרי ידה מגדים | ותרים מתבואתה תרומה / זאת היא נחלת עבדי יי' | ומשכורתם עלי חסד שלימה / והנפש אשר תהיה סכלה | פתיות סוררה כל ידעה מה / ותטוש את ברית יוצרה ותהי | דעתו פליאה נעלמה / אשר כמעט דבש תכל תפתה | ותתגאל בפת בגה ותצמא / הלא לכם עבוד אל חי בעודה | ואולי נפשכם מחר רחומה / והקיצו ואל נא תאהבו נום | הלא תחת אדמה רוב תנומה / ללמד נפשכם דעת קדושה | ונפש מבלי דעת שממה / ואם לא נפשכם תהיה שכולה | ומחסד אלהיה יתומה / והחכמה ידיעת אל ועובדו | וזאת תורת השם תמימה / לזאת עבדו אלהינו בשמחה | ביראה ובאהבה נעימה"}
+points: drop          # Gross points a few verses; their marks do not come out of the PDF in order, and they are not the author's
+parts:
+  - numbered: false
+    files: [00-petach.md]
+  - files: [01-sitrei-torah.md, 02-maase-merkava.md, 03-chomer-vetzura.md, 04-haraot-vehatovot.md, 05-tachlit-hayetzira.md,
+            06-yediat-hashem.md, 07-hanisayon.md, 08-taamei-hamitzvot.md, 09-sipurei-hatorah.md, 10-avodat-hashem.md]
+back:                      # the outside of the last page: the text's own lines, each printed inside (CLAUDE.md, "back page"); lines chosen by Claude
+  lines:
+    - as: lead
+      at: nefesh 40.6
+      text: "ודע וחקור שלא נשאר לך דרך בינך ובין אלהים כי אם אחת מיוחדת לבדה"
+      breaks: ["דרך בינך", "כי אם אחת"]
+    - as: bhead
+      at: nefesh 30.3
+      text: "האוהב והאהוב קיימים לעד"
+      breaks: ["קיימים לעד"]
+    - as: gains
+      at: nefesh 40.8
+      text: "החשק יביא לידי תשוקת למוד"
+      items: ["והלמוד לדבור", "והדבור לשכל", "והשכל לנבואה", "והנבואה למציאת חן", "ומציאת חן לחיי עד"]
+    - at: nefesh 36.5
+      text: "שכר מדע, מדע, כמו ששכר מצוה, מצוה"
+      breaks: ["כמו ששכר"]
+    - at: sitrei 31.6
+      text: "סתרי תורה אינם נסתרים, כי אם מעיני הפתאים"
+      breaks: ["כי אם מעיני"]
+  qr: qr-sefer-forge-he.svg
+  brand: "ספר פורג׳"
+  tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"

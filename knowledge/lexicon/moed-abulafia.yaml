@@ -1,0 +1,27 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מועד, שבת וכיפור (אבולעפיה)
+forms:
+- מועד
+- מועד ושבת וכפור
+- יום מועד
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: מועד, קדש וזמן הם לשון הכנה והזמנה. הכח האלוהי בפועל מצדו, ובכח מצדנו.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '28.2'
+    quote: ודע שעניין שם מועד הוא מורה על הכנה וכן קדש וכן זמן
+- meaning: 'שלוש מדרגות בקדושת הזמן: במועד מתקנים את מזון הגוף, בשבת ניזונים מן המוכן, ובכיפור אין מזון לגוף כלל. כנגדן העולם
+    הזה, גן עדן ותחיית המתים.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '28.6'
+    quote: ואמנם מועד מותר לתקן בו מזון הגוף, אבל שבת יזון הגוף מן המוכן בששי
+  - work: chayei-hanefesh-pdf
+    ref: '28.2'
+    quote: והם מועד ויום שבת ויום כפור
+related:
+- zman-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

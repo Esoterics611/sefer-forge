@@ -1,0 +1,28 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: השבח האמיתי (אבולעפיה)
+forms:
+- השבח האמיתי
+- השבח האמתי
+- שב"ח
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: ציור הדבר באמת והשגתו במציאות הם השבח עצמו. שאר השבחות הם שבח מוכרח, הקודם לו בזמן ומאוחר ממנו במעלה. כן במורה,
+    ההשגה עצמה היא השבח, והדיבור בא להבין אחרים.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '19.2'
+    quote: שעצם הציור במה שיצויר באמת ויושג במציאות הוא השבח האמיתי
+  - work: moreh-nevuchim
+    ref: Part 2.5.1
+    quote: ועצם הציור ההוא הוא השבח האמיתי
+- meaning: 'שב"ח הוא ראשי תיבות של שלוש הצורות שבכל בעל חומר: שוקעת, בולטת וחלקית. שלושתן מעידות על הפועל, כחותם בשעווה וכדיו
+    על הקלף.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '19.3'
+    quote: והם שלשה עדים נאמנים מעידים על הפועל
+related:
+- shefa-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

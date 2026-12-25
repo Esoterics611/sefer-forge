@@ -56,6 +56,9 @@ these rules to protect me from you in the future." Read at the start of every se
     publish: he is asked again in plain words, told exactly what will be public and where, and that is what is written down.
 27. A review never makes the work worse: the state is saved first, every change is compared with the version before it, and what
     works is left alone. After the last change, however small, the checks and the look at the pages are done again.
+28. **Cut to the chase.** The page opens on the teaching. An explanation stands directly under the words it explains, topic by topic; never a
+    source whole and then its explanation whole. No preface, no summary, no list of chapters, no note on editions, numbering or parallels, no
+    line that only shows thoroughness. A line of ours is there only if the meaning would not open without it. The apparatus lives in `notes/`.
 
 ## The mistakes (חיי העולם הבא, December 2026)
 
@@ -93,6 +96,11 @@ these rules to protect me from you in the future." Read at the start of every se
 | (same) Went on with English translations of the works | Ronnie ("this is all in hebrew") | 17 |
 | (same) Wrote "committed and pushed" after each secret and did not say that its PDF was only in the container: `output/` is not in git | Ronnie ("i hope you saving thse pdf to the repo") | `keep_pdf: true` in the book's `book.yaml` keeps every built PDF in `pdf/`, in git; what is saved is said by name |
 | (same) The live site held a booklet published the same day from another branch, in neither main nor this copy: publishing from here would have taken it off | Claude, comparing with the live site before publishing | `scripts/deploy-site.sh` refuses to publish from a branch that does not contain the last commit published |
+| (same) Finished six secrets while the tracker went on saying "in progress" for all of them: the command that marks the rows changed nothing and said nothing | Claude, from the notice at the start of the session | 15: `notes/tools/mark.py` runs the checks again, marks the rows, and stops if none was marked |
+| (same) The contents page of volume 1 sent one secret to the wrong page, and the proof said 0 errors | Claude, looking at the page | 11: the contents page is read line by line against the pages; the build now takes the titles in their order |
+| (same) Wrote the opening of volume 2 after reading three of the nine paragraphs of חיי הנפש 17: the command that printed the text was given a range | Claude, by the letter check, before printing | 2: a section is printed whole for reading, and the number of its paragraphs is compared before writing |
+| (same) Fifteen secrets set as all of the Rambam, then all of one book, then all of the other, each with a preface, a summary, notes on chapter numbers and "so too in the Guide": the reader never had a teaching beside the words it speaks of | Ronnie: "I want the Abulafia explanation to follow the Rambam's words ... I don't need all this academic extra information ... it's destroying the flow" | 28 |
+| (same, 2026-12-25) Passed over five teachings of Abulafia's together with the references and asides beside them ("מעשה מרכבה עניינו עולם התנועה"; "ותקרא אז בשם אלהים חיים"), one of them the very words a heading of ours stood on | Claude, on reading the page, and then on reading the whole list of what was passed over, after the volume had been sent | 11: before a volume is sent, `notes/passed-over.md` is read whole, line by line, asking of each: does it teach? What teaches goes back |
 
 ## What holds them
 

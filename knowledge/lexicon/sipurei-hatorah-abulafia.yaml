@@ -1,0 +1,27 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: סיפורי התורה (אבולעפיה והמורה)
+forms:
+- עמוד הענן ועמוד האש
+category: סתרי תורה ומרכבה (אבולעפיה)
+senses:
+- meaning: 'כל סיפור שבתורה לתועלת הכרחית, ואפילו העניין הקל שבה הוא שם מפורש.'
+  rests_on:
+  - work: moreh-nevuchim
+    ref: 'Part 3.50.2'
+    quote: 'הוא לתועלת הכרחית בתורה'
+  - work: sitrei-torah-pdf
+    ref: '39.4'
+    quote: 'שאפילו העניין הקל, שם המפורש הוא'
+- meaning: 'עמוד הענן הוא גלגול הירח, שממנו נענוע הדם בלב (295). עמוד האש הוא גלגול אש החמה, הוד עם אש במוח.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '39.2'
+    quote: 'סודו גלגו"ל היר"ח'
+  - work: chayei-hanefesh-pdf
+    ref: '39.2'
+    quote: 'אשר עניינו הוד עם אש במוח'
+related:
+- sitrei-torah-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

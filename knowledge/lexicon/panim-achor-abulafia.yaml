@@ -1,0 +1,39 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: פנים ואחור (אבולעפיה)
+forms:
+- פנים ואחור
+- אחוריים
+- רוח אופנים
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: שמות משותפים, ולא מקום בגוף. הפנים הם הדעות הנפרדות, שהן לפניו בחוזק ההשגחה; האחור הוא עצם החומר והצורה,
+    שרחקו ממציאותו.
+  rests_on:
+  - work: moreh-nevuchim
+    ref: Part 1.37.4
+    quote: הדעות הנפרדות ויחסם לאלוה שהם לפניו ובין ידיו תדיר לחוזק ההשגחה בהם תמיד
+  - work: sitrei-torah-pdf
+    ref: '9.6'
+    quote: וקרא עצם החומר והצורה מה שאחריו לרחקם ממציאותו ית'
+  - work: chayei-hanefesh-pdf
+    ref: '9.4'
+    quote: אין שום דרך להאמר בהם שיש להם בגופם וכחם ופעולתם מצדם פנים ואחור
+- meaning: סיבוב גלגל האותיות לשני צדדיו, ענג ונגע. פנים ואחור הוא רוח אופנים באותן אותיות; וכך "אחרים על פני" הוא
+    "נפעלים אחרי", הנבראים.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '9.4'
+    quote: הנקרא פני"ם ואחו"ר שסודם רו"ח אופני"ם
+  - work: sitrei-torah-pdf
+    ref: '9.7'
+    quote: לא יהיה לך אלהים נפעלי"ם אחר"י
+  - work: sefer-yetzirah
+    ref: '2.4'
+    quote: וחוזר הגלגל פנים ואחור
+related:
+- metatron-sar-hapanim
+- malach-abulafia
+- merkava
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

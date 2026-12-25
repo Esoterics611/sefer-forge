@@ -94,3 +94,154 @@ Every page read at reading size; after the corrections every page that moved (3-
 | 11 | a line on "שרו של עולם" before the words it speaks of | moved after them |
 
 Not done: a reading by someone who did not write it.
+
+## Secret ז (sodot-hamoreh-1-07.pdf, 15 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size, the cover's words too; after the corrections the pages changed (5, 6, 10, 14, 15) and page 11 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 5 | a "…" alone on a line; and the words "חלוקה הכרחית", which he cites, left out | the passage begun at them |
+| 6 | one citation printed twice | once |
+| 10 | שר"ו counted as שר, with no word of it | said in the box |
+| 14 | a line of mine that said again what the text says | cut |
+| 14 | "האמת היא" where the Guide speaks of the right word | the Guide's own two phrases |
+| 16 | the closing alone on a page | on page 15 |
+
+Left open, and written in understanding.md: "נפע"ל אח"ר מ"י".
+Not done: a reading by someone who did not write it.
+
+## Secret ח (sodot-hamoreh-1-08.pdf, 24 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size, the cover too; after the corrections pages 16-24 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 16 | a verse the import cut in two between paragraphs 9 and 10 | printed as one (`lines:` in book.yaml) |
+| 17 | two words without a space after a reference | set apart (`apart:`) |
+| 23 | "פחותה ממנו" in a table of mine, the genders not agreeing | "למטה מחיי העולם הבא" |
+| 24 | the closing said "the intellect" where the text cited says "הדבר המגיע בפועל" | the text's own words |
+
+Not done: a reading by someone who did not write it.
+
+## Secret ט (sodot-hamoreh-1-09.pdf, 15 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; after the corrections pages 2, 3, 6, 7 and 10-15 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 3 | the Guide's words cut in the middle of a clause | cut where the thought turns |
+| 7 | a line of mine that repeated the text | the match of the wings and the causes, only |
+| 10 | "קשר של תפילין" with no word of where it is said | the Gemara's words, Berakhot 7a |
+| 13, 14 | two lines of mine not clear at first reading | written again |
+| 15 | a verse quoted with no address | Shabbat 49a |
+
+Left open, and written in understanding.md: "והבית פתוח", "ו' ו' והכל ראש".
+Not done: a reading by someone who did not write it.
+
+## Secret י (sodot-hamoreh-1-10.pdf, 19 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size (as 20 pages); after the corrections pages 2-5 and 12-19 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 3 | the table of the five attributes with no address on the page | a line over it with the address |
+| 12, 15, 17 | four cuts in the middle of a sentence | moved to where the thought turns |
+| 12 | a reckoning far from its words | set at them |
+| 14 | a table of mine that paired redemption and oath one to one; the text only says four and four | the oaths alone |
+| 20 | the closing alone on a page | on page 19 |
+
+Not done: a reading by someone who did not write it.
+
+## Secret יא (sodot-hamoreh-1-11.pdf, 34 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; after the corrections pages 18-34 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 13 | a drawing the import had flattened | set as Gross prints it (his p. עא, looked at) |
+| 18 | sums with no word of what they are | said beside them |
+| 20, 27, 29, 34 | lines of mine that repeated or were not exact | written again |
+| 23 | the signs that close 13.7 not explained | read by the table of the seasons |
+| 25, 26 | two cuts in the middle of a sentence | moved |
+| 30, 31 | a table of the text torn after its first row | a short table is now kept whole (the build) |
+| 33 | "the letter not in the name is ג" without its point | three, and in its place three verses |
+
+The letter check did not read tables inside the text; it does now (and passes for secrets 3-6 and 11).
+Not done: a reading by someone who did not write it.
+
+## Secret יב (sodot-hamoreh-1-12.pdf, 11 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; after the corrections pages 2-7, 10 and 11 read again (page 5 once more by its text, for one mark).
+
+| Pages | Found | Done |
+|---|---|---|
+| 3, 5 | a "…" alone on a line | cut, or tied to the word before it (`gen.py`) |
+| 4 | the Guide's words cut in the middle of a clause | cut where the thought turns |
+| 5 | a passage on חשמל that did not speak of speech | the one that does (mn 3.7.7, "פעמים חשות פעמים ממללות") |
+| 7 | "so opens ספר יצירה" of words that are not its opening | "in the words of" |
+| 10 | a table heading that did not read as Hebrew | written again |
+
+Not done: a reading by someone who did not write it.
+
+## Secret יג (sodot-hamoreh-1-13.pdf, 8 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; after the correction page 8 read again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 7 | חיי הנפש ends on a comma | so in Gross's print (his p. עו, checked); left |
+| 8 | a table that set names side by side as if they were pairs; the text lists them | set by rows |
+
+Not done: a reading by someone who did not write it.
+
+## Secret יד (sodot-hamoreh-1-14.pdf, 18 pages), 2026-12-24, by the one who wrote it
+Every page read at reading size; page 8 once more by its text after a line on it was written again.
+
+| Pages | Found | Done |
+|---|---|---|
+| 8 | a line of mine that did not read well | written again |
+| 10 | a stray dot on a letter (a letter and its point in one sign in the PDF) | taken off by the build; secrets ח and י had one each and are printed again, nothing else in them changed |
+| 18 | his song in two charts | one, its four lines |
+
+Not done: a reading by someone who did not write it.
+
+## The opening, פתח הספר (sodot-hamoreh-1-00.pdf, 29 pages), 2026-12-24, by the one who wrote it
+Every page of the last print read at reading size.
+
+| Pages | Found | Done |
+|---|---|---|
+| 3, 5 | two breaks inside a sentence of the Guide | moved to where the sentence ends |
+| 7, 14-19 | the lists of secrets and chapters torn by the import; the edition's two columns run down page by page, so the numbers jumped | set whole, the 177 chapters number after number; each cell compared with the edition's |
+| 10, 20 | lines of mine that said what the text says | cut |
+| 12 | a verse cut in two by the import | one line |
+| 21 | the song's last half-line in a column of its own | the two halves as in the print |
+| 27 | a reference torn from its verse | not cut there |
+| 30 | the summary alone on a page | now under the text, 29 pages |
+
+Not done: a reading by someone who did not write it.
+
+## Volume 1 whole (sodot-hamoreh-1.pdf, 293 pages), 2026-12-24
+Compared by script, page against page, with the prints of the opening and the fourteen secrets: pages 3 to 292 are those pages, word for word and break for break, each read in its place
+above. The cover, the contents and the back page were read here.
+
+| Pages | Found | Done |
+|---|---|---|
+| 2 | the contents sent חיי הנפש to page 7, where the same words are a heading, not to 171 | the build takes the titles alone, in their order; each number compared with its title's page; the published חיי העולם הבא never had it |
+| 2 | the secrets numbered 1, 2, 3 | א, ב, ג, as they are called |
+| 293 | | the text's own lines, each checked at its place |
+
+## New form (Ronnie, 2026-12-24): Abulafia under the words of the Rambam
+Each woven from the chapter as it was read before, its texts read whole again, and every page of the new print read, by the one who wrote it. Not done: a reading by someone who did not write it.
+
+| Secret | Pages | Found, and done |
+|---|---|---|
+| 1 | 10 (sodot-hamoreh-1-01.pdf) | nothing to change after the first print |
+| 2 | 17 (sodot-hamoreh-1-02.pdf) | nothing to change after the first print |
+| 3 | 20 (sodot-hamoreh-1-03.pdf) | a pointer to an explanation that no longer follows at once: passed over |
+| 4 | 37 (sodot-hamoreh-1-04.pdf) | nothing to change after the first print |
+| 5 | 8 (sodot-hamoreh-1-05.pdf) | two of the Rambam's boxes cut to the words the teaching stands on |
+| 6 | 9 (sodot-hamoreh-1-06.pdf) | the repeated quotation of the Guide in the teaching passed over |
+| 7 | 10 (sodot-hamoreh-1-07.pdf) | nothing to change after the first print |
+| 8 | 21 (sodot-hamoreh-1-08.pdf) | a box of the Rambam broken in the middle of a sentence: moved |
+| 9 | 13 (sodot-hamoreh-1-09.pdf) | our note on the ר"ע phrase cut to the words themselves |
+| 10 | 16 (sodot-hamoreh-1-10.pdf) | a small table and a line of ours that only repeated the text taken out; the four redemptions put under their own heading |
+| 0 | 11 (sodot-hamoreh-1-00.pdf) | a line left dangling, a table a paragraph too low and a clause on why he wrote: mended. What is passed over: his two songs, the lists of the Guide's chapters and of the 36 secrets, how he came to write, his students (listed by check-coverage.py --passed) |
+| 11 | 33 (sodot-hamoreh-1-11.pdf) | the seventh name of the 42 letters stood outside its grid: set in it |
+| 12 | 8 (sodot-hamoreh-1-12.pdf) | our note on the colours cut to the letters |
+| 13 | 5 (sodot-hamoreh-1-13.pdf) | the Rambam's words on the camp above set over Abulafia's |
+| 14 | 15 (sodot-hamoreh-1-14.pdf) | nothing to change after the first print |
+| whole | 221 (sodot-hamoreh-1.pdf) | every page the same as the chapters' own prints (compared by script); contents page right at every title; two secrets ended on a page of three lines: their quotations of the Rambam shortened; two lines of the back page stood in what is now passed over: replaced |

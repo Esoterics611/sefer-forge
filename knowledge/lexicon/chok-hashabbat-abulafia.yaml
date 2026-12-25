@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חק השבת (אבולעפיה)
+forms:
+- חק השבת
+- חק ומשפט
+- חוק ומשפט
+category: מצוות ומועדים (אבולעפיה)
+senses:
+- meaning: 'חק ומשפט שנצטוו במרה: החק הוא שבת, עדות על הבריאה, והמשפט הוא הדינים. במורה: עיקר מצוות שבת לחזק את
+    אמונת חידוש העולם.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '17.7'
+    quote: ואמנם חק שבת הוא להעיד על הבריאה שכללה עניין חמר ראשון
+  - work: moreh-nevuchim
+    ref: Part 3.32.8
+    quote: הוא ה׳שבת׳ וה׳משפט׳ הוא ה׳דינים׳
+related:
+- chomer-rishon-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

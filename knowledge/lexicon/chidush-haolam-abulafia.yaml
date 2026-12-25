@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חידוש העולם (אבולעפיה והמורה)
+forms:
+- חידוש העולם
+- חדוש העולם
+- קדמון מצד וחדש מצד
+category: בריאה וחידוש (אבולעפיה)
+senses:
+- meaning: אמונת חידוש העולם היא יסוד התורה כולה. העולם תלוי ברצון השם, ואינו מחויב ממנו כעלול מעילתו.
+  rests_on:
+  - work: moreh-nevuchim
+    ref: Part 2.27.1
+    quote: שהאמנת חידוש העולם הוא יסוד התורה כולה בהכרח
+  - work: chayei-hanefesh-pdf
+    ref: '21.2'
+    quote: כי הוא תלה המציאות ברצון השם ית'
+- meaning: העולם חדש לבד, או קדמון מצד וחדש מצד. אין להכריע ביניהם, כי צד החידוש מספיק לאמת את התורה, והנביא לבדו משיג את אמיתת הדבר.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '21.9'
+    quote: ואחר שהוא כן לא נחוש להכריע אחת מאלו הדרכים השנים זו על זו ולהורות איזו היא האמת משתיהן
+related:
+- zman-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

@@ -17,12 +17,18 @@ def block(spec):
             h=L.locate(t,c,p); assert h,(a,c); e=h[1]+len(re.match(r'[׳״.,;:!?)]*',t[h[1]:])[0]); pcs.append(t[p:e].strip(' –')); p=e
         pcs.append(t[p:hi].strip(' –'))
         if lo>0: pcs[0]='… '+pcs[0] if not re.search(r'[.!?]\s*[״׳(]*$',t[:lo]) else pcs[0]
-        if hi<len(t) and not re.search(r'[.!?]$',pcs[-1]): pcs[-1]=pcs[-1].rstrip(' ,;:–')+' …'
+        if hi<len(t) and not re.search(r'[.!?]$',pcs[-1]): pcs[-1]=pcs[-1].rstrip(' ,;:–')+'\u00a0…'
         for x in pcs:
             n=len(x.split()); 
             if n>60: print('OVER 60',a,n,x[:50],file=sys.stderr)
         out+=pcs
     span=addrs[0] if len(addrs)==1 else f'{addrs[0]}-{addrs[-1]}'
     return '\n>\n'.join('> '+x.replace(' –','\u00a0–') for x in out)+' {{moreh '+span+'}}'
+BAD=[]
+def safe(spec):
+    try: return block(spec)
+    except AssertionError as e: BAD.append(e); return ''
 src=open(sys.argv[1],encoding='utf-8').read()
-print(re.sub(r'^@@ (.+)$',lambda m:block(m[1]),src,flags=re.M),end='')
+print(re.sub(r'^@@ (.+)$',lambda m:safe(m[1]),src,flags=re.M),end='')
+for e in BAD: print('NOT FOUND',e,file=sys.stderr)
+sys.exit(bool(BAD))

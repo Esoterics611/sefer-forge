@@ -1,0 +1,31 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: תחיית המתים וחיי העולם הבא (אבולעפיה)
+forms:
+- תחיית המתים
+- חיי העולם הבא
+- העולם הבא
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: שני דברים הם. תחיית המתים היא שוב הנפש לגוף; היא מקובלת, ומצד השכל אפשרית, לא מחוייבת ולא נמנעת. חיי
+    העולם הבא הם חיי הנפש הנצחיים בלא גוף; הם מקובלים וגם מושכלים, והם תכלית הכוונה, כי כל חומר מונע השגה.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '10.7'
+    quote: ותחיית המתים מקובלת, ותחיית העולם הבא מקובלת ומושכלת
+  - work: sitrei-torah-pdf
+    ref: '10.8'
+    quote: אחר שאין תחיית המתים נמנעת ואע"פ שאינה מחויבת הנה היא אפשרית
+  - work: sitrei-torah-pdf
+    ref: '10.5'
+    quote: כי העולם הבא אצלם הוא תכלית הכוונה
+  - work: sitrei-torah-pdf
+    ref: '10.9'
+    quote: כי כל חומר מונע השגה
+  - work: chayei-haolam-haba
+    ref: '1.168'
+    quote: ובסיבה זו תחיה הנפש תחיית המתים לעולמי עד
+related:
+- chayei-hanefesh-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

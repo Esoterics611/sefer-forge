@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 142" width="560" height="142" font-family="Frank Ruhl Libre, David Libre, serif">
+<line x1="20" y1="92" x2="540" y2="92" stroke="#111" stroke-width="1.4"/>
+<text x="20.0" y="84.0" font-size="14" text-anchor="end" direction="rtl" fill="#111">צפון</text>
+<text x="540.0" y="84.0" font-size="14" text-anchor="start" direction="rtl" fill="#111">דרום</text>
+<path d="M45 92 A15 15 0 0 1 75 92 Z" fill="#e8e8e8" stroke="#111" stroke-width="1.2"/>
+<text x="60.0" y="114.0" font-size="15" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">תמוז</text><text x="60.0" y="134.0" font-size="13" text-anchor="middle" direction="rtl" fill="#111">היום ארוך</text>
+<path d="M265 92 A15 15 0 0 1 295 92 Z" fill="#e8e8e8" stroke="#111" stroke-width="1.2"/>
+<text x="280.0" y="114.0" font-size="15" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ניסן, תשרי</text><text x="280.0" y="134.0" font-size="13" text-anchor="middle" direction="rtl" fill="#111">היום והלילה שווים</text>
+<path d="M485 92 A15 15 0 0 1 515 92 Z" fill="#e8e8e8" stroke="#111" stroke-width="1.2"/>
+<text x="500.0" y="114.0" font-size="15" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">טבת</text><text x="500.0" y="134.0" font-size="13" text-anchor="middle" direction="rtl" fill="#111">הלילה ארוך</text>
+<line x1="258" y1="34" x2="90" y2="34" stroke="#111" stroke-width="1.2"/><path d="M82 34 L93 29 L93 39 Z" fill="#111"/><text x="170.0" y="27.0" font-size="13" text-anchor="middle" direction="rtl" fill="#111">מניסן עד תמוז</text>
+<line x1="82" y1="62" x2="250" y2="62" stroke="#111" stroke-width="1.2"/><path d="M258 62 L247 57 L247 67 Z" fill="#111"/><text x="170.0" y="55.0" font-size="13" text-anchor="middle" direction="rtl" fill="#111">מתמוז עד תשרי</text>
+<line x1="302" y1="34" x2="470" y2="34" stroke="#111" stroke-width="1.2"/><path d="M478 34 L467 29 L467 39 Z" fill="#111"/><text x="390.0" y="27.0" font-size="13" text-anchor="middle" direction="rtl" fill="#111">מתשרי עד טבת</text>
+<line x1="478" y1="62" x2="310" y2="62" stroke="#111" stroke-width="1.2"/><path d="M302 62 L313 57 L313 67 Z" fill="#111"/><text x="390.0" y="55.0" font-size="13" text-anchor="middle" direction="rtl" fill="#111">מטבת עד ניסן</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 524 198" width="524" height="198" font-family="Frank Ruhl Libre, David Libre, serif">
+<text x="450.0" y="26.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ל</text>
+<path d="M494 42 V34 H406 V42" fill="none" stroke="#111" stroke-width="1"/>
+<rect x="456" y="46" width="38" height="38" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/><text x="475.0" y="73.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">כ</text>
+<rect x="406" y="46" width="38" height="38" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/><text x="425.0" y="73.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<rect x="356" y="46" width="38" height="38" fill="white" stroke="#111" stroke-width="1.1"/><text x="375.0" y="73.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ש</text>
+<rect x="306" y="46" width="38" height="38" fill="white" stroke="#111" stroke-width="1.1"/><text x="325.0" y="73.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ו</text>
+<rect x="256" y="46" width="38" height="38" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/><text x="275.0" y="73.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ן</text>
+<rect x="206" y="46" width="38" height="38" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/><text x="225.0" y="73.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ה</text>
+<rect x="156" y="46" width="38" height="38" fill="white" stroke="#111" stroke-width="1.1"/><text x="175.0" y="73.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ק</text>
+<rect x="106" y="46" width="38" height="38" fill="white" stroke="#111" stroke-width="1.1"/><text x="125.0" y="73.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ד</text>
+<rect x="56" y="46" width="38" height="38" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/><text x="75.0" y="73.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ש</text>
+<line x1="475.0" y1="84" x2="425.0" y2="154" stroke="#111" stroke-width="1"/>
+<line x1="425.0" y1="84" x2="375.0" y2="154" stroke="#111" stroke-width="1"/>
+<line x1="275.0" y1="84" x2="325.0" y2="154" stroke="#111" stroke-width="1"/>
+<line x1="225.0" y1="84" x2="275.0" y2="154" stroke="#111" stroke-width="1"/>
+<line x1="75.0" y1="84" x2="475.0" y2="154" stroke="#111" stroke-width="1"/>
+<line x1="375.0" y1="84" x2="49.0" y2="154" stroke="#777" stroke-width="1"/>
+<line x1="325.0" y1="84" x2="99.0" y2="154" stroke="#777" stroke-width="1"/>
+<line x1="175.0" y1="84" x2="199.0" y2="154" stroke="#777" stroke-width="1"/>
+<line x1="125.0" y1="84" x2="149.0" y2="154" stroke="#777" stroke-width="1"/>
+<rect x="456" y="154" width="38" height="38" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/><text x="475.0" y="181.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ש</text>
+<rect x="406" y="154" width="38" height="38" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/><text x="425.0" y="181.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">כ</text>
+<rect x="356" y="154" width="38" height="38" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/><text x="375.0" y="181.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">י</text>
+<rect x="306" y="154" width="38" height="38" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/><text x="325.0" y="181.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">נ</text>
+<rect x="256" y="154" width="38" height="38" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/><text x="275.0" y="181.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ה</text>
+<rect x="180" y="154" width="38" height="38" fill="white" stroke="#111" stroke-width="1.1"/><text x="199.0" y="181.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ק</text>
+<rect x="130" y="154" width="38" height="38" fill="white" stroke="#111" stroke-width="1.1"/><text x="149.0" y="181.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ד</text>
+<rect x="80" y="154" width="38" height="38" fill="white" stroke="#111" stroke-width="1.1"/><text x="99.0" y="181.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ו</text>
+<rect x="30" y="154" width="38" height="38" fill="white" stroke="#111" stroke-width="1.1"/><text x="49.0" y="181.0" font-size="22" text-anchor="middle" direction="rtl" fill="#111" font-weight="bold">ש</text>
+</svg>

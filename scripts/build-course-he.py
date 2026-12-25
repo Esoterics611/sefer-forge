@@ -53,6 +53,7 @@ import re
 import subprocess
 import shutil
 import sys
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -73,6 +74,12 @@ WORKS = {"sulam": "sulam-haaliyah", "tz": "sefer-hatzeruf-pdf", "chayei": "chaye
          "or": "or-hasechel", "otzar": "otzar-eden-haganuz-pdf", "st": "shaarei-tzedek",
          "chg": "chayei-haolam-haba-gross", "nefesh": "chayei-hanefesh-pdf", "sitrei": "sitrei-torah-pdf",
          "moreh": "moreh-nevuchim"}
+BAVLI = {"berakhot": "ברכות", "shabbat": "שבת", "chagigah": "חגיגה", "sanhedrin": "סנהדרין", "chullin": "חולין",
+         "pesachim": "פסחים", "rosh": "ראש השנה", "yevamot": "יבמות", "kiddushin": "קידושין", "yoma": "יומא", "sukkah": "סוכה",
+         "menachot": "מנחות", "megillah": "מגילה", "taanit": "תענית", "nedarim": "נדרים", "bava_batra": "בבא בתרא", "makkot": "מכות",
+         "avodah": "עבודה זרה", "ketubot": "כתובות", "gittin": "גיטין", "sotah": "סוטה", "eruvin": "עירובין", "niddah": "נידה"}
+BAVLI_NAMES = {"rosh": "Rosh_Hashanah", "bava_batra": "Bava_Batra", "avodah": "Avodah_Zarah"}      # the name in the library, where not the key's own
+WORKS.update({k: "bavli" for k in BAVLI})              # {{shabbat 49.1.7}}: daf, side, segment (scripts/bavli-passages.py)
 TITLES = {"sulam": "סולם העליה", "tz": "ספר הצירוף", "chayei": "חיי העולם הבא", "maf": "מפתח השמות",
           "sy": "ספר יצירה", "pardes": "פרדס רמונים", "or": "אור השכל", "otzar": "אוצר עדן גנוז",
           "st": "שערי צדק", "chg": "חיי העולם הבא, מהדורת גרוס",
@@ -80,6 +87,11 @@ TITLES = {"sulam": "סולם העליה", "tz": "ספר הצירוף", "chayei":
 REF = re.compile(r"\{\{(\w+) (L?[\d.]+)(?:-(L?[\d.]+))?\}\}")       # L15730: a line of Gross's OCR
 PAGE = re.compile(r'<i data-overlay="Pages" data-value="([^"]*)"></i>')
 QUOTE = re.compile(r"“([^”]+)”(\s*)(\{\{\w+ L?[\d.]+(?:-L?[\d.]+)?\}\})")
+
+
+def numeral(s: str) -> int:
+    """The number a Hebrew numeral writes: נ"ד = 54."""
+    return sum(dict(zip("אבגדהוזחטיכלמנסעפצקרשת", [*range(1, 11), *range(20, 100, 10), 100, 200, 300, 400])).get(c, 0) for c in s)
 
 
 def heb(n: int, marks: bool = True) -> str:
@@ -142,6 +154,9 @@ def page_of(work: str, addr: str, phrase: str = "") -> str | None:
 
 
 def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
+    if key in BAVLI:
+        daf, side = a.split(".")[:2]
+        return f"{BAVLI[key]} {heb(int(daf), False)} ע\"{'אב'[int(side) - 1]}"
     work, title = WORKS[key], TITLES[key]
     span = a + ("-" + b if b else "")
     if key == "sulam":
@@ -194,7 +209,10 @@ UNPOINTED: list[bool] = [False]                         # book.yaml `points: dro
 
 def _text(work: str, addr: str) -> str:
     t = COMPLETED[(work, addr)] if (work, addr) in COMPLETED else _ORIGINAL(work, addr)
-    return re.sub("[\u0591-\u05bd\u05bf-\u05c7]", "", t) if UNPOINTED[0] and work != WORKS["moreh"] else t
+    if not UNPOINTED[0] or work == WORKS["moreh"]:
+        return t
+    t = re.sub("[\ufb1d-\ufb4f]", lambda m: unicodedata.normalize("NFKD", m[0]), t)      # a letter and its point in one sign
+    return re.sub("[\u0591-\u05bd\u05bf-\u05c7]", "", t)
 
 
 S.text = _text                                         # this process only: the library's files are not touched
@@ -285,6 +303,9 @@ LINES: dict[tuple[str, str], int] = {}                 # book.yaml `lines:`, e.g
 FIGURE_LETTER = re.compile(r"[א-ת]")                    # a cell of one bare letter: the figure beside the lines
 CHARTS: dict[tuple[str, str], dict] = {}               # book.yaml `charts:`, a chart the import set short
 APART: dict[tuple[str, str], list[str]] = {}           # book.yaml `apart:`, words the decode ran together
+TOGETHER: dict[tuple[str, str], list[str]] = {}        # book.yaml `together:`, words the decode of pointed type broke apart
+TWICE: set[tuple[str, str]] = set()                     # paragraphs the edition prints a second time, letter for letter (`twice:`)
+WITHIN: set[tuple[str, str]] = set()                    # paragraphs set whole in the list of the one before (`all:`, `with:`)
 ABSORBED: set[tuple[str, str]] = set()                 # paragraphs whose chart is set as rows of the one before
 
 
@@ -294,6 +315,27 @@ def mend_chart(piece: str, how: dict) -> str:
     m = BCP.RP.CHART.search(piece)
     if not m:
         return piece
+    if how.get("all"):                                 # the whole paragraph (and the `with` after it) is a list the import tore:
+        text = " ".join([re.sub(r"⟦\w+:|⟧", " ", piece)] + [re.sub(r"⟦\w+:|⟧", " ", t) for t in how["_with"]])      # its rows, letters checked
+        want, i = re.sub("[^א-ת]", "", how["all"]), 0
+        for j, c in enumerate(text):
+            if i == len(want):
+                break
+            if re.match("[א-ת]", c):
+                if c != want[i]:
+                    PROBLEMS.append(f"charts: the letters of the list part from the text at “{text[j:j + 30]}”")
+                    return piece
+                i += 1
+        if how.get("sort"):                             # the edition's columns run down page by page: here number after number, across
+            c = re.split(r"\s+[|/]\s+", how["all"])
+            pairs = sorted(zip(c[::2], c[1::2]), key=lambda p: numeral(p[0].split()[1]))
+            rows = [" | ".join(x for p in pairs[i:i + 2] for x in p) for i in range(0, len(pairs), 2)]
+            return "⟦טבלה: " + " / ".join(rows) + "⟧ " + text[j:].lstrip("'\"⟧ .|/")
+        return f"⟦טבלה: {how['all']}⟧ " + text[j:].lstrip("'\"⟧ .|/")
+    if how.get("set"):                                 # the rows as the page has them (`_` an empty cell), letters checked
+        if re.sub("[^א-ת]", "", how["set"]) != re.sub("[^א-ת]", "", m.group(2)):
+            PROBLEMS.append(f"charts: the letters of “{how['set']}” are not the chart's")
+        return piece[:m.start()] + "⟦טבלה: " + how["set"].replace("_", "\u200f") + "⟧" + piece[m.end():]
     cells = lambda body: [[c.strip() for c in r.split("|") if c.strip()] for r in re.split(r"\s+/\s+", body)]
     rows = cells(m.group(2))
     rest = piece[m.end():]
@@ -343,10 +385,15 @@ def nusach_html(piece: str, num: str, mode: str | None) -> str:
     for kind, x in parts:
         if kind == "c":
             if first:
-                out.append(f'<p class="lead">{num}</p>')
+                listed = " only" if re.match(r"\s*(?:פרק|סוד)\b", x.group(2)) else ""
+                out.append(f'<p class="lead{listed}">{num}</p>')
                 first = False
             h = (square_html(x.group(2)) if x.group(1) == "טבלה" and "‖" in x.group(2)
                  else BCP.RP.chart_html(x.group(1), x.group(2), PROBLEMS, "text"))
+            if re.match(r"\s*(?:פרק|סוד)\b", x.group(2)):               # a list of chapters or secrets, not a chart of letters
+                h = h.replace('class="chart', 'class="chart list', 1)
+            if len(re.split(r"\s+/\s+", x.group(2))) <= 14:              # a short chart is not torn between two pages
+                h = h.replace('class="chart', 'class="chart whole', 1)
             if max(len(re.sub(r"[^א-ת]", "", r)) for r in re.split(r"\s+/\s+", x.group(2))) > WIDE_LETTERS:
                 h = h.replace('class="chart', 'class="chart wide', 1).replace(" wide wide", " wide")
             out.append(h)
@@ -408,9 +455,13 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
         if start == 0:
             BEGUN.append((key, k))
         PRINTED[(key, k)] = end if re.search("[א-ת]", t[end:]) else len(t)
-        piece = STRAY.sub("", t[start:end]).strip()
+        piece = re.sub(r"(?<=[א-ת]) \.(?=\s|$)", ".", STRAY.sub("", t[start:end]).strip())      # a space the decode left before a full stop
         for glued in APART.get((key, k), []):
             piece = piece.replace(glued.replace("|", ""), glued.replace("|", " "))
+        for whole in TOGETHER.get((key, k), []):         # words the pointed type broke: written as they are, met with or without spaces
+            piece = re.sub(r"\s*".join(map(re.escape, whole.replace(" ", ""))), whole, piece)
+        if (key, k) in WITHIN and start == 0:
+            piece = ""
         if (key, k) in ABSORBED and start == 0:
             piece = BCP.RP.CHART.sub(" ", piece, count=1).strip()
         if (key, k) in CHARTS and start == 0:
@@ -424,6 +475,8 @@ def text_block(key: str, a: str, b: str | None, mode: str | None, upto: str | No
             if line and FIGURE_LETTER.fullmatch(piece):
                 piece = ""                 # a line holding only a letter of the figure
         piece = piece if start == 0 else piece.lstrip(".,:; ")
+        if PASSED_TO.pop((key, k), None) == start and start and not re.search(r"[.!?]\W*$", t[:start]):
+            piece = "… " + piece                 # the words before it, of the same sentence, were passed over
         for o, c in ("[]", "()"):                    # an addition cut in two is closed and opened again
             inside = re.escape(o) + "[^" + re.escape(o + c) + "]*$"
             if start and re.search(inside, t[:start]):
@@ -453,7 +506,7 @@ def coverage(key: str, complete: bool, prints: str | None = None) -> None:
     keys = list(S.paragraphs(work))
     if prints:
         lo, _, hi = str(prints).partition("-")
-        keys = [a for a in keys if int(lo) <= int(a.split(".")[0]) <= int(hi or lo)]
+        keys = [a for a in keys if int(lo) <= int(a.split(".")[0]) <= int(hi or lo) and (key, a) not in TWICE]
         if not complete:
             begun = {a.split(".")[0] for k, a in BEGUN if k == key}
             keys, complete = [a for a in keys if a.split(".")[0] in begun], True
@@ -479,6 +532,7 @@ def coverage(key: str, complete: bool, prints: str | None = None) -> None:
 
 def check(key: str, a: str, b: str | None, quote: str, where: str) -> None:
     work = WORKS[key]
+    a = f"{BAVLI_NAMES.get(key, key.capitalize())}.{a}" if key in BAVLI else a
     try:
         text = " ".join(S.text(work, k) for k in addresses(work, a, b))
         text = re.sub(r"⟦(?:טבלה|שורות|ציור):|⟧", " ", text)   # a chart's marker is not the work's words
@@ -522,6 +576,43 @@ WAVE = ('<svg width="34" height="9" viewBox="0 0 34 9" style="vertical-align:mid
         + '" fill="none" stroke="#111" stroke-width="1.4"/></svg>')
 
 
+WOVEN = [False]      # `woven: true`: the works set under the Guide's words, each stretch named at its end (Ronnie, 2026-12-24)
+PASSED_TO: dict[tuple[str, str], int] = {}
+PASSLINE = re.compile(r"^@- (?:(nefesh|sitrei|chayei) (\d[\d.]*(?:-(\d[\d.]*))?)(?:\s+עד: .+)?\s*$|\S)")
+
+
+def named(text: str) -> str:
+    """The name of the work, small, under the last piece of each stretch of it (a stretch ends at a heading, at the Guide's
+    words, or where the other work begins); its pieces with nothing between them stand along one rule."""
+    text = re.sub(r'<span class="pn">.*?</span>', "", text)
+    text = re.sub(r'\n</div>\s*<div data-work="(\w+)" class="nusach">\n', lambda m: f"\n\x01{m.group(1)}\x01\n", text)
+    text = re.sub(r'(<div data-work="(\w+)" class="nusach">)((?:(?!</div>).)*)</div>', _runs, text, flags=re.S)
+    parts = re.split(r'(<div data-work="\w+" class="nusach">(?:(?!</div>).)*</div>)', text, flags=re.S)
+    for i in range(1, len(parts), 2):
+        work = re.match(r'<div data-work="(\w+)"', parts[i]).group(1)
+        after = parts[i + 1] if i + 1 < len(parts) else ""
+        nxt = re.match(r'<div data-work="(\w+)"', parts[i + 2]).group(1) if i + 2 < len(parts) else None
+        if nxt != work or re.search(r"^#|::: \{\.src\}", after, re.M):
+            parts[i] = parts[i][:-6].rstrip() + f'\n<p class="work">{NAMES[work]}</p>\n</div>'
+    return "".join(parts)
+
+
+NAMES = {"nefesh": "חיי הנפש", "sitrei": "סתרי תורה"}
+
+
+def _runs(m) -> str:
+    """Stretches of two works that met with nothing between them, each in its own block."""
+    out, work = [], m.group(2)
+    for piece in re.split("(\x01\\w+\x01)", m.group(3)):
+        if piece.startswith("\x01"):
+            if piece.strip("\x01") != work:
+                work = piece.strip("\x01")
+                out.append(f'\n</div>\n\n<div data-work="{work}" class="nusach">\n')
+            continue
+        out.append(piece)
+    return m.group(1) + "".join(out) + "</div>"
+
+
 def prepare(md: Path) -> str:
     """The chapter's markdown with its quotations checked and its citations rendered."""
     text = md.read_text(encoding="utf-8")
@@ -536,6 +627,13 @@ def prepare(md: Path) -> str:
             line = f"@{last[0]} {last[1]} עד: {line[3:].strip()}"
         elif last and line.strip() == "@.":
             line = f"@{last[0]} {last[1]}"
+        elif p := PASSLINE.match(line):                  # words passed over: named, not printed (`woven:`)
+            if p.group(1):
+                last = (p.group(1), p.group(3) or p.group(2))
+                line = "@-" + line[2:].strip()
+            else:
+                rest = line[2:].strip()
+                line = f"@-{last[0]} {last[1]}" + ("" if rest == "." else f" עד: {rest}")
         lines.append(line)
     text = "\n".join(lines)
     out, block = [], []
@@ -559,15 +657,25 @@ def prepare(md: Path) -> str:
             block.append(line)
             continue
         flush()
-        m = TEXTLINE.match(line)
+        passed = line.startswith("@-") and WOVEN[0]
+        m = TEXTLINE.match("@" + line[2:] if passed else line)
         if m:
-            out.append(text_block(*m.groups(), md.name))
+            block_html = text_block(*m.groups(), md.name)
+            if passed:
+                PASSED_TO.update({x: PRINTED[x] for x in PRINTED if x[0] == m.group(1)})
+            if passed:                                   # kept in the page's source, unseen, so that the letters can be counted
+                words = re.sub(r"\s+", " ", re.sub(r'<span class="pn">.*?</span>|<[^>]+>', " ", block_html)).strip()
+                out.append(f'\n<div class="passed" data-work="{m.group(1)}" hidden="hidden">{words}</div>\n')
+            else:
+                out.append(block_html.replace('<div class="nusach', f'<div data-work="{m.group(1)}" class="nusach', 1) if WOVEN[0] else block_html)
             continue
         out.append(line)
     flush()
     text = "\n".join(out)
     # pieces of the text with nothing between them stand along one rule
     text = re.sub(r'\n</div>\s*<div class="nusach">\n', "\n", text)
+    if WOVEN[0]:
+        text = named(text)
 
     def inline(m):
         r = REF.match(m.group(3))
@@ -585,6 +693,17 @@ def prepare(md: Path) -> str:
 
 LONG_TABLE = 9      # rows: a table longer than this may break across pages
 LONG_COMPUTE = 6    # items: a reckoning longer than this may break across pages
+
+
+def _under_passed(k, under):
+    """The same where words were passed over between the Guide's words and the text: those stand first."""
+    cut = k.group(2).rindex('<div class="nusach"')
+    hidden, head = k.group(2)[:cut], k.group(2)[cut:]
+
+    class Part:
+        def group(self, i):
+            return {1: k.group(1), 2: head, 3: k.group(3), 4: k.group(4)}[i]
+    return hidden + under(Part())
 
 
 def chapter_html(md: Path, n: int | None, label: str | None = None) -> tuple[str, str]:
@@ -616,6 +735,15 @@ def chapter_html(md: Path, n: int | None, label: str | None = None) -> tuple[str
     body = re.sub(r'(<p>(?:(?!</p>).)*:</p>)\s*(<div class="(?:src|grid|small|verses|heshbon)(?: [^"]*)?">.*?</div>|<figure>.*?</figure>|<table.*?</table>)',
                   lambda k: ('<div class="keep long">' if re.search(r'class="long[ "]', k.group(2)) else '<div class="keep">')
                   + k.group(1) + k.group(2) + "</div>", body, flags=re.S)
+    if WOVEN[0]:                                       # the Guide's words stay with the first of the teaching under them
+        def under(k):
+            head, first, rest = k.group(2), k.group(3), k.group(4)
+            more = head + rest + "</div>" if re.search(r"[א-ת]", re.sub(r"<[^>]+>", "", rest)) else ""
+            if re.fullmatch(r'\s*<p class="work">.*?</p>\s*', rest, re.S):
+                first, more = first + rest, ""
+            return f'<div class="keep under">{k.group(1)}{head}{first}</div></div>{more}'
+        body = re.sub(r'(<div class="src">(?:(?!</div>).)*</div>\s*)((?:<div class="passed"[^>]*>(?:(?!</div>).)*</div>\s*)*<div class="nusach"[^>]*>)(\s*<p>(?:(?!</p>).)*</p>)((?:(?!</div>).)*)</div>',
+                      lambda k: under(k) if "passed" not in k.group(2) else _under_passed(k, under), body, flags=re.S)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
     title = re.sub(r"<[^>]+>", "", m.group(1)) if m else md.stem
     if m and n is not None:
@@ -673,6 +801,8 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
     PROSE.update(tuple(x.split()) for x in book.get("prose") or [])
     CHARTS.clear()
     CHARTS.update({tuple(x.split()): how for x, how in (book.get("charts") or {}).items()})
+    TOGETHER.clear()
+    TOGETHER.update({tuple(x.split()): ws for x, ws in (book.get("together") or {}).items()})
     APART.clear()
     APART.update({tuple(x.split()): ws for x, ws in (book.get("apart") or {}).items()})
     LINES.clear()
@@ -680,8 +810,21 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
         key, span = x.split()
         a, _, b = span.partition("-")
         LINES.update({(key, k): i for k in addresses(WORKS[key], a, b or None)})
+    WOVEN[0] = bool(book.get("woven"))
+    TWICE.clear()
+    for again, before in (book.get("twice") or {}).items():       # printed once, and only if the two are one text
+        key, a = again.split()
+        one, two = (re.sub("[^א-ת]", "", S.text(WORKS[key], x)) for x in (str(before), a))
+        assert one == two, f"twice: {key} {a} is not {before}"
+        TWICE.add((key, a))
     ABSORBED.clear()
+    WITHIN.clear()
     for (key, k), how in CHARTS.items():
+        if how.get("all"):
+            keys = list(S.paragraphs(WORKS[key]))
+            after = [keys[keys.index(k) + j] for j in range(1, how.get("with", 0) + 1)]
+            how["_with"] = [S.text(WORKS[key], x) for x in after]
+            WITHIN.update((key, x) for x in after)
         if how.get("next"):
             keys = list(S.paragraphs(WORKS[key]))
             how["_next"] = [(key, keys[keys.index(k) + j]) for j in range(1, how["next"] + 1)]
@@ -704,7 +847,7 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
             secs.append(f'<section class="parttitle"><p class="pn">{html.escape(part.get("label", ""))}</p>'
                         f'<h1>{html.escape(part["title"])}</h1>{intro}</section>')
         for f in files:
-            if chapter is not None and (not part.get("numbered", True) or n + 1 != chapter):
+            if chapter is not None and (chapter != 0 if not part.get("numbered", True) else n + 1 != chapter):
                 n += 1 if part.get("numbered", True) else 0
                 unwritten = True
                 continue
@@ -729,20 +872,20 @@ def build(pages: dict[str, int] | None = None, only: int | None = None, chapter:
         pg = (pages or {}).get(t, "")
         if kind == "ch":
             k += 1
-        label = f'<span class="n">{k}</span>' if kind == "ch" else ""
+        label = f'<span class="n">{heb(k, False) if book.get("label") == "סוד" else k}</span>' if kind == "ch" else ""
         rows.append(f'<li class="{kind}">{label}<span class="t">{html.escape(t)}</span>'
                     f'<span class="dots"></span><span class="pg">{pg}</span></li>')
     fig = cover_figure(book["cover_figure"]) if book.get("cover_figure") else ""
     cover = (f'<section class="cover{" pic" if fig else ""}"><p class="bs">בס"ד</p><p class="t">{html.escape(book["title"])}</p>'
              f'<p class="s">{html.escape(book["subtitle"])}</p>'
              + fig + "".join(f'<p class="w">{html.escape(w)}</p>' for w in book.get("works", []))
-             + (f'<p class="w">{html.escape(book.get("label", "פרק"))} {heb(chapter)}: {html.escape(one)}</p>' if chapter is not None else "")
+             + (f'<p class="w">{html.escape((book.get("label", "פרק") + " " + heb(chapter) + ": " if chapter else "") + one)}</p>' if chapter is not None else "")
              + (f'<p class="m">{html.escape(book["motto"])}</p>' if book.get("motto") else "")
              + (f'<p class="mc">{html.escape(motto_cite(book))}</p>' if book.get("motto_ref") else "")
              + f'<p class="d">{html.escape(book.get("draft", ""))}</p></section>')
     doc = (f'<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">'
            f'<title>{html.escape(book["title"])}</title>'
-           f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body{' class="volume"' if COMPLETED or MAIN[0] else ""}>'
+           f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body{' class="volume woven"' if WOVEN[0] else ' class="volume"' if COMPLETED or MAIN[0] else ""}>'
            + cover + ("" if chapter is not None else
                       f'<section class="toc"><h1 class="tt">תוכן העניינים</h1><ol>{"".join(rows)}</ol></section>')
            + "".join(secs)
@@ -786,10 +929,12 @@ def main(argv: list[str]) -> int:
     import pymupdf
     with pymupdf.open(pdf) as d:
         outline = d.get_toc()
-    pages = {}
-    for _, t, p in outline:
-        pages.setdefault(re.sub(r"\s+", "", t), p)      # Chrome's outline can drop a space at a line break
-    want = {t: pages.get(re.sub(r"\s+", "", t)) for _, t in toc}
+    # A chapter's title can stand again as a heading inside another (חיי הנפש, 2026-12-24): only the titles, in their order.
+    bare = lambda t: re.sub(r"\s+", "", t)               # Chrome's outline can drop a space at a line break
+    titles = iter([(bare(t), p) for lv, t, p in outline if lv == 1])
+    want = {}
+    for _, t in toc:
+        want[t] = next((p for x, p in titles if x == bare(t)), None)
     missing = [t for t, p in want.items() if not p]
     PROBLEMS.clear()
     pdf, _ = build({t: p for t, p in want.items() if p}, only)

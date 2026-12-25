@@ -1,0 +1,16 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מזוזה (אבולעפיה)
+forms:
+- מזוזה זה מזה
+category: סתרי תורה ומרכבה (אבולעפיה)
+senses:
+- meaning: 'מזוזה מצורפת מ"זה" ו"מזה": החומר מן הצורה והצורה מן החומר, ומניינה כשם אדני (65).'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '32.3'
+    quote: 'כלומר החמר מהצורה והצורה מהחמר'
+related:
+- tefillin-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

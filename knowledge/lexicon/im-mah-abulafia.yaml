@@ -1,0 +1,27 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אם ומה (אבולעפיה)
+forms:
+- אם ומה
+- שאלת היש
+- שאלת המהות
+- כופו
+category: צירוף והשמות (אבולעפיה)
+senses:
+- meaning: 'אם הוא שאלת היש, ומה שאלת המהות. אותיותיהם מ"ם ה"א, ומניינן אלהים (86). שני השמות יחד, השם ואלהים, הם
+    כופו (112): זה כופה לזה.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '12.8'
+    quote: וסוד אם הוא שאלת היש כלומר אם יש דבר נמצא בך. וסוד מה הוא שאלת המהות
+  - work: chayei-hanefesh-pdf
+    ref: '12.7'
+    quote: והסוד תלוי במלות אם ומה שעניינם מ"ם וה"א
+  - work: chayei-hanefesh-pdf
+    ref: '12.7'
+    quote: כלומר שני השמות שזה השם כופו לזה השם וזה השם כופו לזה השם
+related:
+- arba-sheelot-abulafia
+- el-eloha-elohim-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

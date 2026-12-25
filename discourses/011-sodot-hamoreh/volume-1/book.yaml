@@ -11,7 +11,18 @@ main: nefesh
 also: [sitrei]
 prints: {nefesh: "1-16", sitrei: "1-16"}
 label: "סוד"
+woven: true           # the works under the Guide's words, topic by topic (Ronnie, 2026-12-24)
+opening_sections: [1, 2]
+sections_after: 2
 keep_pdf: true        # every built PDF is also kept in pdf/, in git
+lines: ["nefesh 2.1-2.2", "nefesh 10.9-10.10"]     # the import cut a verse in two between these paragraphs: printed as one
+charts:                          # a drawing the import flattened, set as Gross prints it (his p. עא)
+  nefesh 13.6: {set: "_ | י | י / הויה | י י | י י / יהוה | יהוה | יהוה"}
+  sitrei 13.11: {more: 1}
+  sitrei 2.3: {set: "חלק בשובו כל | חיוב מציאה לו / ראשון למתכלכל | הושם ורב חילו / לו כל בני מחול | עמדו להבהילו / זכרון שמם בחול | יטמין בכף רגלו / קדוש בעת יפול | מות בגורלו / צור באמת יכפול | חייו בתגמולו / אשרי אנוש יכול | לבוא בהיכלו / ידך שלח ואכול | משכיל פרי שכלו"}
+  sitrei 16.11: {next: 1}        # his song, its four lines in one
+apart:                           # words the PDF sets without a space
+  nefesh 10.11: ["לג').|ורבים"]
 points: drop          # Gross points a few verses; their marks do not come out of the PDF in order, and they are not the author's
 parts:
   - numbered: false
@@ -19,3 +30,25 @@ parts:
   - files: [01-tzelem-udmut.md, 02-shituf-shem-ben.md, 03-hakise.md, 04-pekida-uzechira.md, 05-hatchala-vesiba.md,
             06-malach-vesechel.md, 07-panim-veachor.md, 08-chayei-hanefesh.md, 09-kenafayim.md, 10-shem-hatoar.md,
             11-shem-haetzem.md, 12-dibur.md, 13-memshelet-harochev.md, 14-bilbul-hadatot.md]
+back:                      # the outside of the last page: the text's own lines (CLAUDE.md, "back page"); lines chosen by Claude
+  lines:
+    - as: lead
+      at: nefesh 1.17
+      text: "והעקר הוא ידיעת השם והשגת פעולותיו ושמירת מצוותיו ית', שבזה ירש המשכיל הגמול האחרון והוא חיי הנפש"
+      breaks: ["והשגת פעולותיו", "שבזה ירש", "הגמול האחרון"]
+    - as: bhead
+      at: nefesh 10.11
+      text: "חיי הנפש באמת הם השכל והמדע והחסד והצדק"
+      breaks: ["הם השכל"]
+    - as: gains
+      at: nefesh 10.5
+      text: "תגיע אל מה שאפשר לאדם להגיע"
+      items: ["מן ההצלחה האלהית", "ומן המעלה השכלית", "ומן השלמות האנושית", "ומן השמחה התכליתית"]
+    - at: sitrei 6.13
+      text: "ובעל הדעת מכבד מאהבה הכוללת גם יראה"
+    - at: sitrei 2.9
+      text: "ואם לא ילמד אדם חכמה איך ישכיל, ואם לא ישכיל איך יזהיר, ואם לא יזהיר איך יהיה נצחי וקיים ככוכבים לעולם ועד"
+      breaks: ["ואם לא ישכיל", "ואם לא יזהיר"]
+  qr: qr-sefer-forge-he.svg
+  brand: "ספר פורג׳"
+  tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"

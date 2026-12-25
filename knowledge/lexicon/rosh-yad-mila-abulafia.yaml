@@ -1,0 +1,30 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אות בראש, אות ביד ואות במילה (אבולעפיה)
+forms:
+- אות בראש
+- אות ביד
+- אות במילה
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'שלוש האותות כנגד שלושת הסודות שאין דורשין: הראש למרכבה ליחיד, היד לבראשית לשניים, המילה לעריות לשלושה.
+    המניין הוא מניין הכוחות שכל אות כוללת: שכל; משכיל ושכל; מושכל, משכיל ושכל. והם אדם העליון, האמצעי והתחתון, ושלוש
+    הכתות האומרות קדוש.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '11.4'
+    quote: והנה אות בראש למרכבה, ואות ביד לבראשית, ואות במילה לעריות
+  - work: sitrei-torah-pdf
+    ref: '11.4'
+    quote: וסוד המילה אדם התחתון הכולל שלשה, מושכל תחילה, משכיל באמצע, ושכל בסוף
+  - work: sitrei-torah-pdf
+    ref: '11.3'
+    quote: וצורת אדם האמצעי אשר בחיות, וצורת אדם העליון אשר למעלה מן הכסא
+  - work: bavli
+    ref: Chagigah.11.2.6
+    quote: אין דורשין בעריות בשלשה ולא במעשה בראשית בשנים ולא במרכבה ביחיד
+related:
+- tefillin-abulafia
+- sitrei-arayot
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

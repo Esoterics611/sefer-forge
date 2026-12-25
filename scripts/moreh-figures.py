@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The figures of סודות מורה הנבוכים (discourse 011), drawn by code: black and greys, Hebrew, right to left.
 
-    python scripts/moreh-figures.py      → discourses/011-sodot-hamoreh/volume-1/figures/*.svg
+    python scripts/moreh-figures.py      → discourses/011-sodot-hamoreh/volume-<N>/figures/*.svg
 
 mitnabim     the letters of בנים אתם moved to מתנבאים (חיי הנפש 4.6)
 shefa        כי לא ישא לפשעכם turned to כי מלאך שפע לאיש (סתרי תורה 8.5)
@@ -13,15 +13,38 @@ sibot        the near cause and the far cause (מורה א, סט)
 tekufot      the year as one day, its four turnings (חיי הנפש 6.15)
 tekiot       the three sounds of the shofar (סתרי תורה 6.13)
 grasps       the three grasps and the three joinings of חיי הנפש 3.3
+imma         אם מה turned to מם הא (חיי הנפש 12.7)
+mieleh       מי אלה turned to אלהים (חיי הנפש 12.8)
+chatzi       יוד הא turned to הוא די, and the Name made of it (חיי הנפש 13.4)
+shalosh      the first six of the 72, from the three verses (סתרי תורה 13.15-13.16)
+zachar       זכר ונקבה turned to ברכה ונזק (סתרי תורה 16.6)
+bereshit     בראשית turned to שבראתי (סתרי תורה 2.7)
+moznayim     the scales of עת קץ (סתרי תורה 2.9) with the tongue between (ספר יצירה ג:א)
+shevach      the three forms of שב"ח: sunk, raised and flat, the ring, the wax and the ink (סתרי תורה 19.3)
+esh          one heat of the fire, six works (the Guide I:53), the likeness סתרי תורה 20.3 points to
+tishrei      the first twenty-two days of the year, the letters of יהו"א (חיי הנפש 21.2)
+sulam        the overflow from the Active Intellect down to the written form, and back (סתרי תורה 29.4)
+lashon       לשון הקדש: the ל two letters, כ and י; the outer letters שכינה, the inner קדוש (סתרי תורה 29.14)
+shinin       the two shins of the head tefillin, of three heads and of four (חיי הנפש 32.5)
+zricha       where the sun rises along the east through the year, in four walks (סתרי תורה 32.6)
+merkava      what Ezekiel saw, from above down, and the order of his three visions (סתרי תורה 32.9-32.10)
+shirot       the two ways the songs are laid: half-brick over half-brick, or half-brick over brick (סתרי תורה 36.4)
+chesek       seven steps, from desire to life eternal (חיי הנפש 40.8)
+rayon        the eye, the sun and the book, in potential and in act (סתרי תורה 18.5)
+tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
+tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
+kanfayim     שש כנפים turned to כשש פנים (סתרי תורה 11.3)
+shabtahu     שבתהו turned to השבות (סתרי תורה 11.7)
 lamud        the letters of צלם ודמות moved to למוד מצות (סתרי תורה 3.4), each letter's line computed
 """
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parents[1] / "discourses" / "011-sodot-hamoreh" / "volume-1" / "figures"
+OUT = Path(__file__).resolve().parents[1] / "discourses" / "011-sodot-hamoreh"
 VAL = dict(zip("אבגדהוזחטיכלמנסעפצקרשתךםןףץ", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300,
                                                400, 20, 40, 50, 80, 90]))
 PLAIN = str.maketrans("ךםןףץ", "כמנפצ")
 INK, SOFT, PALE = "#111", "#777", "#e8e8e8"
+HEB = [""] + "א ב ג ד ה ו ז ח ט י יא יב יג יד טו טז יז יח יט כ כא כב".split()
 
 
 def text(x, y, s, size=15, bold=False, fill=INK, anchor="middle"):
@@ -68,6 +91,121 @@ def lamud():
 
 def mitnabim():
     return turn("בנים אתם", "מתנבאים", 543)
+
+
+def ofanim():
+    return turn("פנים ואחור", "רוח אופנים", 401)
+
+
+def nifalim():
+    return turn("אחרים על פני", "נפעלים אחרי", 499)
+
+
+def tarshish():
+    return turn("כתרשיש", "כתרי שש", 1230)
+
+
+def kanfayim():
+    return turn("שש כנפים", "כשש פנים", 800)
+
+
+def shabtahu():
+    return turn("שבתהו", "השבות", 713)
+
+
+def imma():
+    return turn("אם מה", "מם הא", 86)
+
+
+def mieleh():
+    return turn("מי אלה", "אלהים", 86)
+
+
+def chatzi():
+    """יו"ד ה"א: ד and א joined are ה, and the four letters are the Name (חיי הנפש 13.4)."""
+    assert VAL["ד"] + VAL["א"] == VAL["ה"] and sum(VAL[c] for c in "יודהא") == 26
+    w, body = 330, []
+    top = [(c, 285 - 60 * i) for i, c in enumerate("יודהא")]
+    low = [(c, 255 - 60 * i) for i, c in enumerate("יהוה")]
+    to = {0: 0, 1: 2, 3: 1, 2: 3, 4: 3}                                 # י to י, ו to ו, ה to ה, and ד with א to the last ה
+    for i, (c, x) in enumerate(top):
+        hot = c in "דא"
+        body.append(f'<line x1="{x}" y1="56" x2="{low[to[i]][1]}" y2="142" stroke="{INK if hot else SOFT}" stroke-width="{1.8 if hot else 1}"/>')
+    for row, y, ly in ((top, 38, 14), (low, 160, 192)):
+        for i, (c, x) in enumerate(row):
+            hot = (row is top and c in "דא") or (row is low and i == 3)
+            body.append(f'<rect x="{x - 18}" y="{y - 18}" width="36" height="36" fill="{PALE if hot else "white"}" stroke="{INK}" stroke-width="0.9"/>')
+            body.append(text(x, y + 8, c, 23, True))
+            body.append(text(x, ly, VAL[c], 12, fill="#444"))
+    return svg(w, 200, body)
+
+
+def shalosh():
+    """The heads of the three verses, the middle one read from its end, and the names they give together."""
+    a, b, c = ("ויסעמל", "הלילהל", "ויטמשה")
+    names = [x + y + z for x, y, z in zip(a, b, c)]
+    assert names == ["והו", "ילי", "סיט", "עלמ", "מהש", "ללה"], names
+    w, body = 470, []
+    for r, (row, says) in enumerate(((a, "ויסע, ישר"), (b, "ויבא, הפוך"), (c, "ויט, ישר"))):
+        y = 34 + 48 * r
+        body.append(text(462, y + 6, says, 14, anchor="start"))
+        for i, ch in enumerate(row):
+            x = 340 - 58 * i
+            body.append(text(x, y + 8, ch, 23, True))
+    for i, n in enumerate(names):
+        x = 340 - 58 * i
+        body.append(f'<rect x="{x - 21}" y="8" width="42" height="148" fill="none" stroke="{INK}" stroke-width="0.9"/>')
+        body.append(text(x, 188, n[:-1] + n[-1].replace("מ", "ם") if n != "מהש" else n, 19, True))
+    body.append(text(462, 187, "השם", 14, anchor="start"))
+    return svg(w, 200, body)
+
+
+def zachar():
+    return turn("זכר ונקבה", "ברכה ונזק", 390)
+
+
+def bereshit():
+    return turn("בראשית", "שבראתי", 913)
+
+
+def moznayim():
+    """The two pans level and the tongue between them; the words are one number."""
+    value = lambda t: sum(VAL.get(c, 0) for c in t)
+    assert value("כף זכות וכף חובה") == value("עת קץ") == value("משקל נעלם") == 660
+    w, mid, body = 470, 235, []
+    body.append(f'<line x1="75" y1="52" x2="395" y2="52" stroke="{INK}" stroke-width="2.4"/>')
+    body.append(f'<path d="M{mid - 6} 52 L{mid} 20 L{mid + 6} 52 Z" fill="{INK}"/>')
+    body.append(f'<line x1="{mid}" y1="52" x2="{mid}" y2="176" stroke="{INK}" stroke-width="2.4"/>')
+    body.append(f'<line x1="{mid - 48}" y1="176" x2="{mid + 48}" y2="176" stroke="{INK}" stroke-width="2.4"/>')
+    for x, word in ((395, "כף זכות"), (75, "כף חובה")):
+        body.append(f'<path d="M{x - 58} 118 L{x} 52 L{x + 58} 118" fill="none" stroke="{SOFT}" stroke-width="1"/>')
+        body.append(f'<path d="M{x - 62} 118 H{x + 62} Q{x} 152 {x - 62} 118 Z" fill="{PALE}" stroke="{INK}" stroke-width="1"/>')
+        body.append(text(x, 108, word, 19, True))
+    body.append(text(mid, 13, "לשון חק", 14))
+    body.append(text(mid, 200, "עת קץ", 19, True))
+    return svg(w, 208, body)
+
+
+def tnuot():
+    """From the middle, to the middle, round the middle, and the causes of each (סתרי תורה 11.2)."""
+    from math import cos, pi, sin
+    w, h, y, r = 470, 176, 74, 46
+    body = []
+    for x, name, kind in ((400, "מן האמצע", "out"), (236, "אל האמצע", "in"), (72, "סביב האמצע", "round")):
+        body.append(f'<circle cx="{x}" cy="{y}" r="3.6" fill="{INK}"/>')
+        if kind == "round":
+            body.append(f'<path d="M {x + r} {y} A {r} {r} 0 1 0 {x + r * cos(pi / 7):.1f} {y + r * sin(pi / 7):.1f}" fill="none" stroke="{INK}" stroke-width="1.6"/>')
+            body.append(f'<path d="M {x + r} {y - 2} l -6 10 l 11 1 Z" fill="{INK}" transform="rotate(180 {x + r} {y + 2})"/>')
+        else:
+            for k in range(4):
+                c, s = round(cos(k * pi / 2)), round(sin(k * pi / 2))
+                a, b = (11, r - 8) if kind == "out" else (r, 19)
+                body.append(f'<line x1="{x + a * c}" y1="{y + a * s}" x2="{x + b * c}" y2="{y + b * s}" stroke="{INK}" stroke-width="1.6"/>')
+                tip = r if kind == "out" else 10
+                body.append(f'<path d="M {x + tip * c} {y + tip * s} L {x + b * c - 5 * s} {y + b * s + 5 * c} L {x + b * c + 5 * s} {y + b * s - 5 * c} Z" fill="{INK}"/>')
+        body.append(text(x, y + r + 30, name, 16, True))
+        body.append(text(x, y + r + 48, "סיבובית" if kind == "round" else "ישרה", 12.5, fill="#333"))
+    return svg(w, h, body)
 
 
 def shefa():
@@ -224,9 +362,220 @@ def grasps():
     return svg(w, 232, body)
 
 
+def rayon():
+    """The eye, the sun and the book: three things in potential; the bar taken away, one act in the three."""
+    w, body = 470, []
+    def eye(x, y):
+        return (f'<path d="M{x - 30} {y} Q{x} {y - 26} {x + 30} {y} Q{x} {y + 26} {x - 30} {y} Z" fill="white" stroke="{INK}" stroke-width="1.2"/>'
+                f'<circle cx="{x}" cy="{y}" r="8" fill="{INK}"/>')
+    def sun(x, y, shining):
+        rays = "".join(f'<line x1="{x + 17 * c}" y1="{y + 17 * d}" x2="{x + 25 * c}" y2="{y + 25 * d}" stroke="{INK}" stroke-width="1.1"/>'
+                       for c, d in ((1, 0), (0, -1), (-1, 0), (.7, .7), (.7, -.7), (-.7, .7), (-.7, -.7), (0, 1)))
+        return f'<circle cx="{x}" cy="{y}" r="13" fill="{"white" if shining else PALE}" stroke="{INK}" stroke-width="1.2"/>' + rays
+    def book(x, y):
+        return (f'<path d="M{x} {y - 16} Q{x - 16} {y - 24} {x - 32} {y - 16} V{y + 16} Q{x - 16} {y + 8} {x} {y + 16} Q{x + 16} {y + 8} {x + 32} {y + 16} V{y - 16} '
+                f'Q{x + 16} {y - 24} {x} {y - 16} V{y + 16}" fill="white" stroke="{INK}" stroke-width="1.2"/>')
+    for row, (cx, head, tags) in enumerate(((352, "בכח", ("רואה בכח", "נראה בכח")), (118, "בפועל", ("רואה", "נראה")))):
+        acts = row == 1
+        body.append(text(cx, 18, head, 17, True))
+        sx, sy, ex, bx, y = cx, 62, cx + 66, cx - 66, 168
+        dash = "" if acts else ' stroke-dasharray="3 4"'
+        tone = INK if acts else "#aaa"
+        body.append(f'<line x1="{sx + 14}" y1="{sy + 24}" x2="{ex - 8}" y2="{y - 20}" stroke="{tone}" stroke-width="1.2"{dash}/>')
+        body.append(f'<line x1="{sx - 14}" y1="{sy + 24}" x2="{bx + 8}" y2="{y - 26}" stroke="{tone}" stroke-width="1.2"{dash}/>')
+        body.append(f'<line x1="{ex - 33}" y1="{y}" x2="{bx + 36}" y2="{y}" stroke="{tone}" stroke-width="1.2"{dash}/>')
+        body += [sun(sx, sy, acts), eye(ex, y), book(bx, y)]
+        if not acts:
+            body.append(f'<rect x="{sx - 52}" y="{sy + 34}" width="104" height="20" fill="{INK}"/>')
+            body.append(text(sx, sy + 49, "המונע", 14, True, "white"))
+        body.append(text(ex, y + 40, tags[0], 14))
+        body.append(text(bx, y + 40, tags[1], 14))
+    body.append(f'<line x1="235" y1="10" x2="235" y2="212" stroke="#c9c9c9" stroke-width="0.8"/>')
+    return svg(w, 218, body)
+
+
+def shevach():
+    """Cross-sections: the ring's raised form sinks in the wax, its sunk form rises in it, and ink lies flat on parchment."""
+    w, body = 560, []
+    def block(cx, top, h, bump, fill, down):
+        """a block whose lower (`down`) or upper edge carries a form: bump > 0 stands out of it, < 0 goes into it"""
+        l, r, b, y = cx - 70, cx + 70, 24, top + h if down else top
+        e = y + bump if down else y - bump
+        edge = f'L{r if down else l} {y} L{cx + (b if down else -b)} {y} L{cx + (b if down else -b)} {e} L{cx - (b if down else -b)} {e} L{cx - (b if down else -b)} {y} L{l if down else r} {y}'
+        far = top if down else top + h
+        return f'<path d="M{r if down else l} {far} {edge} L{l if down else r} {far} Z" fill="{fill}" stroke="{INK}" stroke-width="1.2"/>'
+    for cx, head, up, bump in ((472, "שוקעת", "הטבעת בולטת", 14), (280, "בולטת", "הטבעת שוקעת", -14)):
+        body += [text(cx, 18, up, 13, fill=SOFT), block(cx, 28, 30, bump, "#cfcfcf", True), block(cx, 92, 34, -bump, PALE, False),
+                 text(cx, 150, head, 17, True), text(cx, 168, "בשעווה", 13, fill=SOFT)]
+    cx = 88
+    body += [text(cx, 74, "דיו", 13, fill=SOFT), f'<rect x="{cx - 24}" y="88" width="48" height="4" fill="{INK}"/>',
+             f'<rect x="{cx - 70}" y="92" width="140" height="8" fill="white" stroke="{INK}" stroke-width="1.2"/>',
+             text(cx, 150, "חלקה", 17, True), text(cx, 168, "על הקלף", 13, fill=SOFT)]
+    return svg(w, 176, body)
+
+
+def esh():
+    """One quality, the heat, and the six different works the things that receive it show."""
+    w, h, cx, cy = 480, 196, 240, 98
+    body = []
+    for x, y, s, anchor in ((400, 34, "מתיך", "start"), (430, 98, "מקפיא", "start"), (400, 162, "מבשל", "start"),
+                            (80, 34, "שורף", "end"), (50, 98, "מלבין", "end"), (80, 162, "משחיר", "end")):
+        d = 1 if x > cx else -1
+        ex, ey = x - d * 34, y
+        dx, dy = ex - cx, ey - cy
+        n = (dx * dx + dy * dy) ** .5
+        sx, sy = cx + dx / n * 34, cy + dy / n * 34
+        body.append(f'<line x1="{sx:.1f}" y1="{sy:.1f}" x2="{ex - d * 6:.1f}" y2="{ey:.1f}" stroke="{INK}" stroke-width="1.2"/>')
+        ux, uy = dx / n, dy / n
+        tx, ty = ex - d * 6, ey
+        body.append(f'<path d="M{tx:.1f} {ty:.1f} L{tx - 10 * ux - 5 * uy:.1f} {ty - 10 * uy + 5 * ux:.1f} L{tx - 10 * ux + 5 * uy:.1f} {ty - 10 * uy - 5 * ux:.1f} Z" fill="{INK}"/>')
+        body.append(text(x, y + 6, s, 17))
+    body += [f'<circle cx="{cx}" cy="{cy}" r="32" fill="{PALE}" stroke="{INK}" stroke-width="1.4"/>', text(cx, cy + 7, "החום", 19, True)]
+    return svg(w, h, body)
+
+
+def tishrei():
+    """From the first of Tishrei to the twenty-second: ten days, five, six and one, the letters יהו and א."""
+    step, x0, y = 24, 596, 52
+    body = []
+    marks = {1: "ראש השנה", 10: "כיפור", 15: "סוכות", 21: "ערבה", 22: "שמחת תורה"}
+    for d in range(1, 23):
+        x = x0 - step * d
+        body.append(f'<rect x="{x}" y="{y}" width="{step}" height="26" fill="{PALE if d in marks else "white"}" stroke="{INK}" stroke-width="1"/>')
+        body.append(text(x + step / 2, y + 18, HEB[d], 12, d in marks))
+    at = {1: (x0 - 30, 40), 10: (x0 - step * 9.5, 40), 15: (x0 - step * 14.5, 40), 21: (x0 - step * 20.2, 24), 22: (x0 - step * 21.5 - 24, 40)}
+    for d, s in marks.items():
+        body.append(text(*at[d], s, 12, fill=SOFT))
+    body.append(f'<line x1="{x0 - step * 20.5}" y1="28" x2="{x0 - step * 20.5}" y2="50" stroke="{SOFT}" stroke-width="0.8"/>')
+    for a, b, letter in ((1, 10, "י"), (11, 15, "ה"), (16, 21, "ו"), (22, 22, "א")):
+        r, l = x0 - step * (a - 1) - 2, x0 - step * b + 2
+        body.append(f'<path d="M{r} 84 V92 H{l} V84" fill="none" stroke="{INK}" stroke-width="1.1"/>')
+        body.append(text((r + l) / 2, 116, letter, 22, True))
+    return svg(602, 130, body)
+
+
+def sulam():
+    """The stations of the inner speech, down from the Active Intellect to the letters written in a book, and up again."""
+    names = ["השכל הפועל", "הנבואי", "הדיבור הפנימי", "המדמה", "המתעורר", "ההרגשי", "הציורי, הכתוב בספר"]
+    w, step, body = 400, 40, []
+    for k, n in enumerate(names):
+        y = 12 + step * k
+        body.append(f'<rect x="100" y="{y}" width="200" height="28" fill="{PALE if k in (0, len(names) - 1) else "white"}" stroke="{INK}" stroke-width="1.1"/>')
+        body.append(text(200, y + 20, n, 16, k in (0, len(names) - 1)))
+    top, end = 20, 12 + step * (len(names) - 1) + 20
+    for x, a, b, s in ((340, top, end, "יורד"), (60, end, top, "ועולה")):
+        d = 1 if b > a else -1
+        body.append(f'<line x1="{x}" y1="{a}" x2="{x}" y2="{b - 8 * d}" stroke="{INK}" stroke-width="1.4"/>')
+        body.append(f'<path d="M{x} {b} L{x - 6} {b - 12 * d} L{x + 6} {b - 12 * d} Z" fill="{INK}"/>')
+        body.append(text(x + (26 if x > 200 else -28), (a + b) / 2 + 5, s, 15))
+    return svg(w, 12 + step * len(names), body)
+
+
+def lashon():
+    """The nine letters after the ל is opened to כ and י: the outer five make שכינה, the inner four קדוש."""
+    row, w, size, step = "כישוןהקדש", 524, 38, 50
+    outer = {0: 1, 1: 2, 4: 3, 5: 4, 8: 0}          # place in the row → place in שכינה
+    inner = {2: 3, 3: 2, 6: 0, 7: 1}                 # → place in קדוש
+    x = lambda k: w - 30 - step * k - size                                                       # noqa: E731
+    def cell(px, y, c, dark):
+        return (f'<rect x="{px}" y="{y}" width="{size}" height="{size}" fill="{PALE if dark else "white"}" stroke="{INK}" stroke-width="1.1"/>'
+                + text(px + size / 2, y + 27, c, 22, True))
+    body = [text((x(0) + x(1) + size) / 2, 26, "ל", 22, True)]
+    body.append(f'<path d="M{x(0) + size} 42 V34 H{x(1)} V42" fill="none" stroke="{INK}" stroke-width="1"/>')
+    for k, c in enumerate(row):
+        body.append(cell(x(k), 46, c, k in outer))
+    a = lambda j: w - 30 - step * j - size                                                       # noqa: E731
+    b = lambda j: 30 + step * (3 - j)                                                            # noqa: E731
+    lines = [(k, a(j)) for k, j in outer.items()] + [(k, b(j)) for k, j in inner.items()]
+    for k, px in lines:
+        body.append(f'<line x1="{x(k) + size / 2}" y1="{46 + size}" x2="{px + size / 2}" y2="154" stroke="{SOFT if k in inner else INK}" stroke-width="1"/>')
+    for j, c in enumerate("שכינה"):
+        body.append(cell(a(j), 154, c, True))
+    for j, c in enumerate("קדוש"):
+        body.append(cell(b(j), 154, c, False))
+    assert sorted("שכינהקדוש") == sorted(row.replace("ן", "נ"))
+    return svg(w, 198, body)
+
+
+def shinin():
+    """The letter ש with three heads and with four."""
+    def shin(x0, n):
+        step, top, base = 34, 16, 92
+        w = step * (n - 1)
+        out = [f'<path d="M{x0} {top} V{base - 14} Q{x0} {base} {x0 + 14} {base} H{x0 + w - 14} Q{x0 + w} {base} {x0 + w} {base - 14} V{top}" fill="none" stroke="{INK}" stroke-width="6"/>']
+        out += [f'<line x1="{x0 + step * k}" y1="{top}" x2="{x0 + step * k}" y2="{base}" stroke="{INK}" stroke-width="6"/>' for k in range(1, n - 1)]
+        out += [f'<rect x="{x0 + step * k - 9}" y="{top - 8}" width="18" height="14" fill="{INK}"/>' for k in range(n)]
+        return "".join(out) + text(x0 + w / 2, base + 26, {3: "שלושה ראשים", 4: "ארבעה ראשים"}[n], 15)
+    return svg(330, 124, [shin(200, 4), shin(40, 3)])
+
+
+def zricha():
+    """The horizon of the east, the north on the left of one who faces it: the sun's rising goes to its end and returns, twice in the year."""
+    w, y, left, mid, right = 560, 92, 60, 280, 500
+    body = [f'<line x1="{left - 40}" y1="{y}" x2="{right + 40}" y2="{y}" stroke="{INK}" stroke-width="1.4"/>',
+            text(left - 40, y - 8, "צפון", 14, anchor="end"), text(right + 40, y - 8, "דרום", 14, anchor="start")]
+    for x, name, day in ((left, "תמוז", "היום ארוך"), (mid, "ניסן, תשרי", "היום והלילה שווים"), (right, "טבת", "הלילה ארוך")):
+        body.append(f'<path d="M{x - 15} {y} A15 15 0 0 1 {x + 15} {y} Z" fill="{PALE}" stroke="{INK}" stroke-width="1.2"/>')
+        body.append(text(x, y + 22, name, 15, True) + text(x, y + 42, day, 13))
+    def walk(a, b, up, label):
+        d = 1 if b > a else -1
+        h = 34 if up else 62
+        x1, x2 = a + 22 * d, b - 22 * d
+        return (f'<line x1="{x1}" y1="{h}" x2="{x2 - 8 * d}" y2="{h}" stroke="{INK}" stroke-width="1.2"/>'
+                f'<path d="M{x2} {h} L{x2 - 11 * d} {h - 5} L{x2 - 11 * d} {h + 5} Z" fill="{INK}"/>' + text((a + b) / 2, h - 7, label, 13))
+    body += [walk(mid, left, True, "מניסן עד תמוז"), walk(left, mid, False, "מתמוז עד תשרי"), walk(mid, right, True, "מתשרי עד טבת"), walk(right, mid, False, "מטבת עד ניסן")]
+    return svg(w, 142, body)
+
+
+def merkava():
+    """From above: the man on the throne, parted at the loins; the throne; the firmament; the living beings; the wheels."""
+    rows = [("ממתניו ולמעלה", "כעין החשמל", True), ("ממתניו ולמטה", "כמראה אש ונוגה", True), ("דמות כסא", "כמראה אבן ספיר", False),
+            ("רקיע", "כעין הקרח הנורא", False), ("ארבע חיות", "כעין נחושת קלל", True), ("ארבעה אופנים", "כעין תרשיש", True)]
+    step, x, bw, body = 38, 150, 270, []
+    for k, (name, like, shade) in enumerate(rows):
+        y = 6 + step * k + (10 if k >= 4 else 0) + (10 if k >= 5 else 0)
+        body.append(f'<rect x="{x}" y="{y}" width="{bw}" height="30" fill="{PALE if shade else "white"}" stroke="{INK}" stroke-width="1.1"/>')
+        body.append(text(x + bw - 10, y + 21, name, 16, True, anchor="start") + text(x + 10, y + 21, like, 14, anchor="end"))
+    for a, b, name in ((6, 6 + step * 3 + 30, "השלישית"), (6 + step * 4 + 10, 6 + step * 4 + 40, "הראשונה"), (6 + step * 5 + 20, 6 + step * 5 + 50, "השנייה")):
+        body.append(f'<path d="M{x - 10} {a} H{x - 18} V{b} H{x - 10}" fill="none" stroke="{INK}" stroke-width="1.1"/>')
+        body.append(text(x - 26, (a + b) / 2 + 5, "ההשגה " + name, 14, anchor="start"))
+    return svg(440, 6 + step * 6 + 20, body)
+
+
+def shirot():
+    """The two ways of laying a song: like over like, and each over the other."""
+    body, cw, ch = [], 62, 24
+    for x0, turned in ((236, False), (8, True)):
+        for r in range(4):
+            for c in range(3):
+                half = (c + (r if turned else 0)) % 2 == 0
+                x, y = x0 + cw * (2 - c), 6 + ch * r
+                body.append(f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" fill="{PALE if half else "white"}" stroke="{INK}" stroke-width="1"/>')
+                body.append(text(x + cw / 2, y + 17, "אריח" if half else "לבנה", 13))
+    return svg(430, 108, body)
+
+
+def chesek():
+    """Seven steps, each brought by the one before it."""
+    names = ["חשק", "לימוד", "דיבור", "שכל", "נבואה", "מציאת חן", "חיי עד"]
+    w, dx, dy, right, base = 480, 66, 26, 474, 208
+    pts, body = [(right, base)], []
+    for k in range(len(names)):
+        x, y = right - dx * k, base - 24 - dy * k
+        pts += [(x, y), (x - dx, y)]
+        body.append(text(x - dx / 2, y - 7, names[k], 15, k in (0, len(names) - 1)))
+    pts.append((right - dx * len(names), base))
+    path = "M" + " L".join(f"{x} {y}" for x, y in pts) + " Z"
+    return svg(w, base + 6, [f'<path d="{path}" fill="{PALE}" stroke="{INK}" stroke-width="1.3"/>'] + body)
+
+
 if __name__ == "__main__":
-    OUT.mkdir(parents=True, exist_ok=True)
-    FIGURES = (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni)
-    for f in FIGURES:
-        (OUT / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
-    print(len(FIGURES), "figures →", OUT)
+    VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
+               2: (rayon, shevach, esh, tishrei, sulam, lashon),
+               3: (shinin, zricha, merkava, shirot, chesek)}
+    for n, figures in VOLUMES.items():
+        out = OUT / f"volume-{n}" / "figures"
+        out.mkdir(parents=True, exist_ok=True)
+        for f in figures:
+            (out / f"{f.__name__}.svg").write_text(f(), encoding="utf-8")
+        print(len(figures), "figures →", out)

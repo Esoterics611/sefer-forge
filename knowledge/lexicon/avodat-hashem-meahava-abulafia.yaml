@@ -1,0 +1,33 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: עבודת השם מאהבה (אבולעפיה והמורה)
+forms:
+- תכלית התכליות
+- מן החשק אל חיי עד
+category: סתרי תורה ומרכבה (אבולעפיה)
+senses:
+- meaning: 'תכלית התכליות של מציאות האדם ושל כל התורה, שקולה כנגד כל הסודות שבתורה, ותלויה ביד האדם בכוח וביד השם בפועל.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '40.2'
+    quote: 'זה סוד שקול כנגד כל הסודות שבתורה'
+  - work: chayei-hanefesh-pdf
+    ref: '40.10'
+    quote: 'להגיע אל עבודת השם מאהבה'
+- meaning: 'החשק מביא ללימוד, הלימוד לדיבור, הדיבור לשכל, השכל לנבואה, הנבואה למציאת חן, ומציאת חן לחיי עד.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '40.8'
+    quote: 'כי החשק יביא לידי תשוקת למוד, והלמוד לדבור, והדבור לשכל, והשכל לנבואה'
+  - work: moreh-nevuchim
+    ref: 'Part 3.51.20'
+    quote: 'כי הפלגת האהבה עד שלא תשאר מחשבה בדבר אחר אלא באהוב ההוא'
+- meaning: 'בהיפרד המונע שהוא הגוף הנפש שבה שכל, ואז היא שכל, משכיל ומושכל בפועל.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '40.8'
+    quote: 'ובזה ישוב הכח הנקרא נפש, שכל'
+related:
+- yediat-hashem-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

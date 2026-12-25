@@ -1,0 +1,20 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: יעקב ועשו (אבולעפיה)
+forms:
+- השכל האח הקטן
+- הדמיון הבכור
+category: סתרי תורה ומרכבה (אבולעפיה)
+senses:
+- meaning: 'עשו הבכור הוא הדמיון, ויעקב האח הקטן הוא השכל האנושי, ואיתו הבכורה והברכה. הבנים הם מחשבותיו, ודינה מחשבה אחת מבלבלת.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '31.6'
+    quote: 'השכל האנושי אשר הוא אח קטן לדמיון'
+  - work: moreh-nevuchim
+    ref: 'Part 3.22.8'
+    quote: 'אמנם ימצא לו אחר שלמות שכלו'
+related:
+- satan-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

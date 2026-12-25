@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שמים וארץ (אבולעפיה והמורה)
+forms:
+- שמים וארץ
+- העליונים חיים והתחתונים מתים
+category: בריאה וחידוש (אבולעפיה)
+senses:
+- meaning: 'שני השמות משתתפים. שמים הוא כל דבר עליון וגבוה, וארץ כל דבר שפל, ובכלל זה ארבעת היסודות.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '23.2'
+    quote: כי שמים יקרא כל דבר עליון וגבוה
+  - work: moreh-nevuchim
+    ref: 'Part 2.30.5'
+    quote: יאמר בכלל על כל מה שתחת גלגל הירח
+- meaning: 'כל העליונים חיים וכל התחתונים מתים, ומה שחי בתחתונים הושפע עליו מן העליונים.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '23.2'
+    quote: כי כל העליונים חיים, וכל התחתונים מתים
+related:
+- mayim-elyonim-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

@@ -1,0 +1,26 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חלוקת האות לשתיים (אבולעפיה)
+forms:
+- גלגל הצירוף
+- תעשהו נפרד
+- קח ל' ועשה ממנה שתי אותיות
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'כל אות נחלקת לשתי אותיות העולות למניינה, כגון ל לכ"י, צ לפ"י או ע"כ, ומן החלקים נעשים צירופים חדשים. האל"ף אינה נחלקת.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '29.15'
+    quote: חלק צ' ועשהו תחילה פ"י
+  - work: sitrei-torah-pdf
+    ref: '29.15'
+    quote: אמנם א' אינה מקבלת חלוקה
+- meaning: 'לשון הקדש, כשהל נחלקת לכ"י, נעשה שכינה וקדוש.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '29.14'
+    quote: ותמצא הדיבור כולו שכינ"ה
+related:
+- shaar-tzeruf
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

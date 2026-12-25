@@ -19,8 +19,18 @@ senses:
   - work: chayei-haolam-haba
     ref: '1.24'
     quote: מפני מציאות כח המדמה שבו
+- meaning: 'אינו עד נאמן: ברוב הפעמים הוא עד זומם. כשהשכל או ההרגש מודים לו הוא עומד במקום האחר מהם, ולבדו אין מאמינים
+    לו.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '10.6'
+    quote: אך הדמיון אינו עד נאמן תמיד באלו כי הוא עד זומם ברוב הפעמים
+  - work: chayei-hanefesh-pdf
+    ref: '10.6'
+    quote: ואם יעיד לבדו כי יחנן קולו אל תאמין בו
 related:
 - sechel-hapoel
 status: draft
 learned_from:
 - discourses/009-chochmat-hatzeruf
+- discourses/011-sodot-hamoreh

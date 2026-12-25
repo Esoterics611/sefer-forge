@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: ארבע שאלות החכמה
+forms:
+- יש ומה ואיך ולמה
+- שאלת התכלית
+- ארבע שאלות
+category: נבואה והשגה (אבולעפיה)
+senses:
+- meaning: 'יש, מה, איך ולמה: המציאות, המהות, האיכות והתכלית. יש היא הראשית, מה ואיך אמצעיות, ולמה היא התכלית, ואליה
+    מכוונות כולן.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '10.5'
+    quote: מד' שאלות החכמה שהם יש ומה ואיך ולמה
+  - work: chayei-hanefesh-pdf
+    ref: '10.5'
+    quote: כי שאלת למה היא שאלת התכלית, והשגת סוד התכלית היא תכלית התכליות
+related:
+- chayei-hanefesh-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

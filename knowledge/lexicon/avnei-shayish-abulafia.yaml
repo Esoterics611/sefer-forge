@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אבני שיש טהור (אבולעפיה)
+forms:
+- אבני שיש טהור
+- שני ראשי טובה
+category: בריאה וחידוש (אבולעפיה)
+senses:
+- meaning: 'האותיות נקראות אבנים והתיבות בתים, ולכן אבני שיש טהור הן אותיות הקודש. במניין (893) הן שני ראשי טובה, וגם יצר טוב ויצר רע.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '25.2'
+    quote: דע כי בספר יצירה קורא האותיות
+  - work: sitrei-torah-pdf
+    ref: '25.4'
+    quote: הנה קרא לאותיות אבנים וקרא לתיבות בתים
+- meaning: 'שתי אבנים הן, אבן השתייה שממנה הושתת העולם ואבן הספיר שהיא דמות הכסא. מן האחת התחתונים, מן האחרת העליונים.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '25.3'
+    quote: האחת אבן שתיה שממנה הושתת העולם
+related:
+- mayim-elyonim-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

@@ -108,3 +108,10 @@ Every story not flagged MATURE has an English and a French episode planned
   174, 181, 187, 195, 198, 199, 206, 208) have no episode: the build refuses
   them. Ask the user before planning any.
 - **Publishing to YouTube**: `scripts/youtube-publish.py`, `docs/youtube-publishing.md` (its upgrades: the audit for public videos and more quota, captions, a stored sign-in, scheduled publishing).
+
+## "Cut to the chase" in the works made before (Ronnie, 2026-12-24)
+
+"Even for all the discourses we did until now, or on this at least." Discourse 011 is being redone now. Still in the older form, to be gone over when he says, one at a
+time (each is published, so nothing changes on the site without his word):
+- חיי העולם הבא (009, `chayei-haolam-haba/`): prefaces, lines that only point to parallels.
+- The ביאורים (006 and the others), the kitzurim, the reading selections, the handouts: openings, summaries, apparatus on the page.

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 254" width="440" height="254" font-family="Frank Ruhl Libre, David Libre, serif">
+<rect x="150" y="6" width="270" height="30" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/>
+<text x="410.0" y="27.0" font-size="16" text-anchor="start" direction="rtl" fill="#111" font-weight="bold">ממתניו ולמעלה</text><text x="160.0" y="27.0" font-size="14" text-anchor="end" direction="rtl" fill="#111">כעין החשמל</text>
+<rect x="150" y="44" width="270" height="30" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/>
+<text x="410.0" y="65.0" font-size="16" text-anchor="start" direction="rtl" fill="#111" font-weight="bold">ממתניו ולמטה</text><text x="160.0" y="65.0" font-size="14" text-anchor="end" direction="rtl" fill="#111">כמראה אש ונוגה</text>
+<rect x="150" y="82" width="270" height="30" fill="white" stroke="#111" stroke-width="1.1"/>
+<text x="410.0" y="103.0" font-size="16" text-anchor="start" direction="rtl" fill="#111" font-weight="bold">דמות כסא</text><text x="160.0" y="103.0" font-size="14" text-anchor="end" direction="rtl" fill="#111">כמראה אבן ספיר</text>
+<rect x="150" y="120" width="270" height="30" fill="white" stroke="#111" stroke-width="1.1"/>
+<text x="410.0" y="141.0" font-size="16" text-anchor="start" direction="rtl" fill="#111" font-weight="bold">רקיע</text><text x="160.0" y="141.0" font-size="14" text-anchor="end" direction="rtl" fill="#111">כעין הקרח הנורא</text>
+<rect x="150" y="168" width="270" height="30" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/>
+<text x="410.0" y="189.0" font-size="16" text-anchor="start" direction="rtl" fill="#111" font-weight="bold">ארבע חיות</text><text x="160.0" y="189.0" font-size="14" text-anchor="end" direction="rtl" fill="#111">כעין נחושת קלל</text>
+<rect x="150" y="216" width="270" height="30" fill="#e8e8e8" stroke="#111" stroke-width="1.1"/>
+<text x="410.0" y="237.0" font-size="16" text-anchor="start" direction="rtl" fill="#111" font-weight="bold">ארבעה אופנים</text><text x="160.0" y="237.0" font-size="14" text-anchor="end" direction="rtl" fill="#111">כעין תרשיש</text>
+<path d="M140 6 H132 V150 H140" fill="none" stroke="#111" stroke-width="1.1"/>
+<text x="124.0" y="83.0" font-size="14" text-anchor="start" direction="rtl" fill="#111">ההשגה השלישית</text>
+<path d="M140 168 H132 V198 H140" fill="none" stroke="#111" stroke-width="1.1"/>
+<text x="124.0" y="188.0" font-size="14" text-anchor="start" direction="rtl" fill="#111">ההשגה הראשונה</text>
+<path d="M140 216 H132 V246 H140" fill="none" stroke="#111" stroke-width="1.1"/>
+<text x="124.0" y="236.0" font-size="14" text-anchor="start" direction="rtl" fill="#111">ההשגה השנייה</text>
+</svg>
