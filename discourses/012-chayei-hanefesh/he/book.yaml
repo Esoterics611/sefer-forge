@@ -11,6 +11,7 @@ main: nefesh
 prints: {nefesh: "1-40"}
 label: "סוד"
 by_file: true
+tight: [10, 13, 18, 28]     # set a hair closer: they would end on a page of two or three lines
 keep_pdf: true
 twice:                 # Gross prints his pages פא-פג again as פד-פו, letter for letter (the build compares them): printed once
   nefesh 17.4: "17.1"

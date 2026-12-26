@@ -165,15 +165,15 @@ SAMPLES = {
     "sodot-book": (ROOT / "discourses/011-sodot-hamoreh/whole/pdf/sodot-hamoreh.pdf", "sodot-hamoreh", "book",
                    [1, 2, 4, 15, 22, 49, 58, 89, 113, 182, 195, 250, 255, 330, 356, 371, 400, 432, 441, 443], 1240,
                    "sodot-hamoreh.pdf"),
-    # Published at Ronnie's word, 2026-12-25 ("call it draft, make pdf in english and hebrew and publish to site what we have so far"): חיי הנפש
-    # (012), a draft of the secrets finished so far, in Hebrew and in English. Build and proof first (the chapters of the draft in --draft):
-    #   python scripts/build-course-he.py --book discourses/012-chayei-hanefesh/he --draft 3,4,5,…,40 (all but 1, 2 and 13; 2026-12-26)
-    #   python scripts/build-course-en.py --book discourses/012-chayei-hanefesh/en --draft (the same)
-    # When chapters are added: the page numbers here and in the catalog's captions move, and the ?v= marks in the catalog with them.
-    "nefesh-he": (ROOT / "output/course/chayei-hanefesh-draft.pdf", "chayei-hanefesh", "he",
-                  [1, 2, 4, 6, 62, 84, 92, 99, 111, 158, 232, 241, 255, 276, 291, 304, 325, 338, 342], 1240, "chayei-hanefesh-draft.pdf"),
-    "nefesh-en": (ROOT / "output/course/chayei-hanefesh-en-draft.pdf", "chayei-hanefesh", "en",
-                  [1, 2, 4, 7, 77, 107, 118, 127, 143, 204, 294, 305, 323, 351, 368, 383, 409, 425, 430], 1240, "chayei-hanefesh-draft-en.pdf"),
+    # Published at Ronnie's word, 2026-12-26 ("publish the finished book to the site when it's done"): חיי הנפש (012), the whole book, in Hebrew and
+    # in English, in the place of its drafts (2026-12-25, 2026-12-26). Build and proof first:
+    #   python scripts/build-course-he.py --book discourses/012-chayei-hanefesh/he
+    #   python scripts/build-course-en.py --book discourses/012-chayei-hanefesh/en
+    # When a page moves: the numbers here and in the catalog's captions, and the ?v= marks in the catalog with them.
+    "nefesh-he": (ROOT / "discourses/012-chayei-hanefesh/he/pdf/chayei-hanefesh.pdf", "chayei-hanefesh", "he",
+                  [1, 2, 3, 19, 22, 77, 99, 107, 114, 125, 141, 189, 262, 271, 286, 306, 321, 334, 355, 368, 372], 1240, "chayei-hanefesh.pdf"),
+    "nefesh-en": (ROOT / "discourses/012-chayei-hanefesh/en/pdf/chayei-hanefesh-en.pdf", "chayei-hanefesh", "en",
+                  [1, 2, 3, 22, 25, 96, 126, 137, 146, 162, 182, 244, 335, 347, 366, 394, 411, 426, 452, 469, 474], 1240, "chayei-hanefesh-en.pdf"),
     "lexicon": (ROOT / "knowledge/lexicon-print/lexicon.pdf", "lexicon", "lexicon",
                 [1, 2, 4, 9, 24, 35, 44, 69, 74, 83, 93, 119, 124], 1240, "lexicon.pdf"),
     # Published at Ronnie's word, 2026-12-25 ("publish the three volumes to the site"): סודות מורה הנבוכים (011), whole:
@@ -197,6 +197,8 @@ SAMPLES = {
 
 # PDFs published beside a sample's own, at addresses once given out: key -> [(PDF, published name)]
 ALSO = {
+    "nefesh-he": [(ROOT / "discourses/012-chayei-hanefesh/he/pdf/chayei-hanefesh.pdf", "chayei-hanefesh-draft.pdf")],
+    "nefesh-en": [(ROOT / "discourses/012-chayei-hanefesh/en/pdf/chayei-hanefesh-en.pdf", "chayei-hanefesh-draft-en.pdf")],
     "sodot-1": [(ROOT / f"discourses/011-sodot-hamoreh/volume-1/pdf/sodot-hamoreh-1-{n:02d}.pdf", f"sodot-hamoreh-1-{n:02d}.pdf")
                 for n in range(1, 7)],
 }

@@ -345,6 +345,7 @@ def build(folder: Path, chapter: int | None, pages: list | None, html_only: bool
     for i, part in enumerate(book["parts"]):
         files = part.get("files", [])
         near = files + (book["parts"][i + 1]["files"] if i + 1 < len(book["parts"]) and book["parts"][i + 1].get("restart") else [])
+        B.HERE[0] = None
         if part.get("restart"):
             n = 0
         if part.get("title") and chapter is None and any(B.drafted(f) for f in near):
@@ -366,7 +367,8 @@ def build(folder: Path, chapter: int | None, pages: list | None, html_only: bool
             t, b = chapter_html(folder / f, f"Secret {n}" if numbered else None, pictures=not html_only)
             one = (f"Secret {n}: " if numbered else "") + t
             toc.append((f"ch{n}" if numbered else "un", t))
-            secs.append(f'<section class="chapter">{b}</section>')
+            secs.append(f'<section class="chapter{" tight" if int(f[:2]) in book.get("tight", []) else ""}">{b}</section>')
+    B.HERE[0] = None                                   # the cover and the back page name their places in full
     rows = "".join(f'<li class="{re.sub("[0-9]", "", k)}">' + (f'<span class="n">{k[2:]}</span>' if k.startswith("ch") else "")
                    + f'<span class="t">{html.escape(t)}</span><span class="dots"></span><span class="pg">{(pages[j] or "") if pages else ""}</span></li>'
                    for j, (k, t) in enumerate(toc))

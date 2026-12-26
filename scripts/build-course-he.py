@@ -905,6 +905,7 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
             if k != only:
                 n += sum(1 for f in files if part.get("numbered", True))
                 continue
+        HERE[0] = None
         if part.get("restart"):                        # a book of several (`joins:`): each part counts its chapters from the first
             n = 0
         near = files + (book["parts"][i + 1]["files"] if i + 1 < len(book["parts"]) and book["parts"][i + 1].get("restart") else [])
@@ -937,7 +938,8 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
             if chapter is not None:
                 one = t
             toc.append(("ch" if numbered else "un", t))
-            secs.append(f'<section class="chapter">{b}</section>')
+            secs.append(f'<section class="chapter{" tight" if book.get("by_file") and int(Path(f).name[:2]) in book.get("tight", []) else ""}">{b}</section>')      # `tight:` chapters set a hair closer, that would end on a page of two lines
+    HERE[0] = None                                     # the cover and the back page name their places in full
     for key in WORKS:
         if key != "moreh":                             # the Guide is quoted, not printed whole
             coverage(key, complete=not unwritten, prints=(book.get("prints") or {}).get(key))
