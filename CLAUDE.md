@@ -78,6 +78,7 @@ Hooks hold what a script can see (`.claude/hooks/guard.py`): his rules restated 
 
 ## Checking work
 - `python scripts/session-status.py [path]` — where each session stands and its next step (also after a crash: an interrupted transcription resumes by rerunning `transcribe.py`).
+- `python scripts/plant-errors.py` — plants known errors in a throwaway copy and says which the checks catch; run it after any change to a check, and add a trial for each new one (a check never seen to fail is not believed: 2026-12-26, one had been dead for most of every chapter).
 - `python scripts/check-session.py [path]` — every rule above that a script can check; run it after changing a session. A project hook runs it after each edit of a session file and reports errors.
 - `python scripts/proof-pdf.py <pdf>` — a printed PDF against `docs/print-standard.md` (fonts, palette, leaks, margins, stranded headings, page numbers, lines where the document describes itself), plus spread images for the visual review. The book's PDF comes from `bash scripts/docx-to-pdf.sh output/<book>.docx`.
 

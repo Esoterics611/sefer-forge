@@ -11,3 +11,5 @@
 - Critic 5 (29-32): 15 errors of meaning, 5 omissions, 6 of the writer's own, 9 bare stretches. Among them: two Hebrew words quoted in the English without their "and" so that a sum would fit (the sum check was green because the writer had changed the words).
 - Critic 6 (33-40): 16 errors of meaning, 4 omissions, 7 of the writer's own or padding, 4 bare stretches. The worst: on the Binding of Isaac the page showed only where Abulafia agrees with the Rambam and passed over where he does not.
 - **In all: 81 errors of meaning in 40 chapters whose every automatic check was green.** Critics: 6 parts, ~260-290k tokens each, one at a time.
+
+- 2026-12-26: written, as a Claude doc of Ronnie's ("How we keep a language model honest in Sefer Forge"), private until he shares it. Its trial of the checks: `scripts/plant-errors.py`.
