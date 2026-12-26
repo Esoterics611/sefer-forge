@@ -379,7 +379,7 @@ def build(folder: Path, chapter: int | None, pages: list | None, html_only: bool
              + f'<p class="s">{html.escape(book["subtitle"])}</p>' + (f'<p class="dr">{html.escape(book["draft_label"])}</p>' if B.DRAFT else "") + fig
              + (f'<p class="w">{html.escape(one)}</p>' if chapter is not None else
                 f'<p class="m">{lined(m["text"], m.get("breaks"))}</p><p class="mc">{words_of(m, theirs, "cover")}</p>' if m else "") + "</section>")
-    toc_html = "" if chapter is not None else f'<section class="toc"><h1 class="tt">Contents</h1><ol>{rows}</ol></section>'
+    toc_html = "" if chapter is not None else f'<section class="toc{" many" if len(toc) > 30 else ""}"><h1 class="tt">Contents</h1><ol>{rows}</ol></section>'
     back = ""
     if book.get("back") and chapter is None:
         def q(d):
@@ -420,8 +420,12 @@ def main(argv: list[str]) -> int:
         with pymupdf.open(pdf) as d:
             outline = d.get_toc()
         bare = lambda t: re.sub(r"\W+", "", t).lower()      # noqa: E731
-        titles = iter([(bare(t), p) for lv, t, p in outline if lv == 1])
-        want = [next((p for x, p in titles if x == bare(re.sub(r"^Part \w+: ", "", t) if k == "part" else t)), None) for k, t in toc]
+        tops, want, at = [(bare(t), p) for lv, t, p in outline if lv == 1], [], 0      # Chrome writes a title that runs to two lines twice
+        for k, t in toc:
+            name = bare(re.sub(r"^Part \w+: ", "", t) if k == "part" else t)
+            j = next((j for j in range(at, len(tops)) if tops[j][0] in (name, name * 2)), None)
+            want.append(tops[j][1] if j is not None else None)
+            at = j + 1 if j is not None else at
         if None in want:
             print("no page found for: " + "; ".join(t for (_, t), p in zip(toc, want) if not p))
         pdf, _ = build(folder, None, want, False)

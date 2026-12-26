@@ -10,7 +10,7 @@ subtitle: "Rabbi Abraham Abulafia, with an explanation"
 keep_pdf: true
 cover_figure: figures/shaar.svg
 motto: {at: nefesh 10.11, text: "The life of the soul, in truth, is intellect and knowledge and kindness and righteousness", breaks: ["is intellect"]}
-draft_label: "Draft · 17 of the 36 secrets"
+draft_label: "Draft · 35 of the 36 secrets"
 back:
   lines:
     - as: lead
@@ -36,7 +36,7 @@ parts:
   - {label: "Part One", title: "The Day of the Festival", line: {at: nefesh 10.4, text: "There is no divinity in false imaginings, but only in true things that are known by clear proofs", breaks: ["but only"]}, numbered: false, files: [02-petach-chelek-1.md]}
   - restart: true
     files: [03-tzelem-udmut.md, 04-shituf-shem-ben.md, 05-hakise.md, 06-pekida-uzechira.md, 07-hatchala-vesiba.md, 08-malach-vesechel.md, 09-panim-veachor.md, 10-chayei-hanefesh.md, 11-kenafayim.md, 12-shem-hatoar.md, 13-shem-haetzem.md, 14-dibur.md, 15-memshelet-harochev.md, 16-bilbul-hadatot.md]
-  - {label: "Part Two", title: "The Day of Shabbat", numbered: false, files: [17-petach-chelek-2.md]}
+  - {label: "Part Two", title: "The Day of Shabbat", line: {at: nefesh 29.2, text: "Prophecy is a matter that is all love of the one God"}, numbered: false, files: [17-petach-chelek-2.md]}
   - restart: true
     files: [18-koach-ufoal.md, 19-hashevach-haamiti.md, 20-shefa.md, 21-chidush-haolam.md, 22-maase-bereshit.md, 23-shamayim-vaaretz.md, 24-kriat-shem.md, 25-avnei-shayish.md, 26-mayim-elyonim.md, 27-gan-eden.md, 28-moed-shabbat-kipur.md, 29-hanevua.md]
   - {label: "Part Three", title: "The Day of Atonement", line: {at: nefesh 40.6, text: "Know, and search it out, that no road is left to you between you and God but one, single and alone", breaks: ["that no road", "but one"]}, numbered: false, files: [30-petach-chelek-3.md]}

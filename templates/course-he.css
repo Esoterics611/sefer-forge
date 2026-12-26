@@ -279,3 +279,7 @@ h2.newpage { break-before: page; }
 .volume .nusach.rowed.shir p .pn { position: absolute; right: 0; margin: 0; }
 .cover .dr { font-family: "Frank Ruhl Libre", serif; font-size: 14pt; color: var(--ink); max-width: none; margin: 5mm auto 0; }
 .cover.pic .dr { margin: -3mm auto 0; }
+/* a contents of more than thirty lines, held to one page */
+.toc.many .tt { margin-bottom: 2.5mm; }
+.toc.many li { font-size: 11.6pt; line-height: 1.17; margin: 0 0 0.15mm; }
+.toc.many li.part { font-size: 13pt; margin: 2.2mm 0 0.6mm; }

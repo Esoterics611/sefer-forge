@@ -12,7 +12,8 @@
 | 2026-12-25 | The page | A4, the house style of the volumes, black and grey | Claude, as before |
 | 2026-12-25 | Publishing in parts | "let's do it in parts ... take the stuff you have already - call it draft, make pdf in english and hebrew and publish to site so we have so far"; "start them again once you merged and published to site": the finished secrets as a draft, on the site and in `main`; the rest go on being written | Ronnie, in his own words |
 | 2026-12-25 | What the draft holds | The 17 secrets finished by their writers in both languages (1, 6-10, 12-14 of part one; 3-10 of part three); chapters still being written are left out | Claude |
+| 2026-12-26 | Publishing what there is | "summarize where we're at, publish what you have": the draft on the site and in `main` now holds 35 of the 36 secrets | Ronnie, in his own words |
 
 ## Waiting for him
-- The draft's 17 secrets have not had their critic yet (a reading by one who did not write them); it comes with the rest.
+- The draft's 35 secrets have not had their critic yet (a reading by one who did not write them); it comes with the rest.
 - When more secrets are done: does each batch go to the site as it is finished, or only at his word?

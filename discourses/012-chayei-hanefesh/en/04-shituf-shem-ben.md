@@ -23,7 +23,7 @@ For when a man begets one son, he does not beget him so that this son should beg
 In this parable the son is the saying that is written in the book. The grandchildren are the sayings that were not written, and the reader draws them out of what was.
 
 @| ואת יקשן וגומר
-And this may be from his one wife or from his two wives, from his one maidservant or from his two maidservants, or from more than these. For see, you know that Abraham begot Isaac from Sarah his wife, and begot Ishmael from Hagar his maidservant, and also begot many sons from another woman, as it says, “And Abraham took another wife, and her name was Keturah” (Genesis 25:1), and it says, “And she bore him Zimran and Jokshan,” and so on (Genesis 25:2).
+And this may be from his one wife or from his two wives, from his one maidservant or from his two maidservants, or from more than these. For you know that Abraham begot Isaac from Sarah his wife, and begot Ishmael from Hagar his maidservant, and also begot many sons from another woman, as it says, “And Abraham took another wife, and her name was Keturah” (Genesis 25:1), and it says, “And she bore him Zimran and Jokshan,” and so on (Genesis 25:2).
 
 @| מן רבקה אשתו
 And you must know that he made these sons ready so that they too should beget many sons, each one of them according to the capacity of his fruit and his seed and his strength. There is in a son also the strength to beget twins from one woman, [even] if they are opposites; for see, Isaac begot Jacob and Esau from Rebecca his wife.
@@ -50,7 +50,7 @@ And if you find in it a second matter besides, which the story can bear together
 What the intellect reasons is what it concludes from what it already knows. A story that sits well with the way of nature and with the intellect is read first as it stands. The second matter, the higher one, is added to it and does not come in its place, and that is the point of the two verses from Ecclesiastes: take hold of this, and do not let go of that.
 
 @| ברוך כבוד יהוה ממקומו
-And see, the Rav, the Rambam, of blessed memory, stirred us to this when he spoke of the shared name “place.” In chapter 8 he said: “An example of this is what we explained of the matter of ‘place’ when we say, ‘Blessed is the glory of the LORD from His place’ (Ezekiel 3:12).
+Now the Rav, the Rambam, of blessed memory, stirred us to this when he spoke of the shared name “place.” In chapter 8 he said: “An example of this is what we explained of the matter of ‘place’ when we say, ‘Blessed is the glory of the LORD from His place’ (Ezekiel 3:12).
 
 @| ההתבודדות והשגת השלמות
 “For you will know that this very matter is the matter of ‘Here is a place by Me’ (Exodus 33:21): a rank of study and the gaze of the intellect, not the gaze of the eye, joined to the place on the mountain that the verse points to, where he was alone and where wholeness was grasped.”
@@ -106,7 +106,7 @@ The last intention is the end for the sake of which everything before it was don
 ## What Is Against Nature, and What the Torah Calls a Wonder
 
 @nefesh 4.4 עד: הראשונים והאחרונים בתחילת המחשבה
-And see, the Rav, of blessed memory, hung the understanding of the plain sense on the will of the one who studies it, when he said “if you wish.” And by saying “hold fast to the root” he taught that it is not fitting that you should wish this; what is fitting is that you understand what is nobler and higher than this. And this is so although the verse bears both matters together, and perhaps bears the revealed better than the hidden, when its earlier words and its later words are tied to one another at the first thought.
+Now the Rav, of blessed memory, hung the understanding of the plain sense on the will of the one who studies it, when he said “if you wish.” And by saying “hold fast to the root” he taught that it is not fitting that you should wish this; what is fitting is that you understand what is nobler and higher than this. And this is so although the verse bears both matters together, and perhaps bears the revealed better than the hidden, when its earlier words and its later words are tied to one another at the first thought.
 
 The Rav said also, “you may do so”: whoever stands on the plain sense is not mistaken. But he has stopped short of that for the sake of which the verse was written.
 
@@ -171,7 +171,7 @@ And neither of them is called “son”; Seth alone is called so. And he too was
 At the birth of Cain it is written, “and she bore Cain,” and at the birth of Abel, “to bear his brother.” Only at the birth of Seth is it written, “and she bore a son” (Genesis 4:25).
 
 @| וכל כוחותיו חיים עמו
-And see, of these two brothers, who were born one after the other, the one is a king and the other is a shepherd of flocks. And his powers are his flock, for he leads them like a flock; and he is alive, and all his powers are alive with him.
+Now of these two brothers, who were born one after the other, the one is a king and the other is a shepherd of flocks. And his powers are his flock, for he leads them like a flock; and he is alive, and all his powers are alive with him.
 
 @| אך הם בעלי צמיחה
 And he is the younger in time and the greater in rank. And his brother is a living servant, and he serves a dead thing, and all his powers are dead during his life, but they are powers that grow.
@@ -205,7 +205,7 @@ And the curse of Cain, “a wanderer and a drifter you shall be on the earth” 
 And the serpent is more cunning than all and more cursed than all, and as is his greatness, so is his lowness.
 
 @| וערמתו רוכבת עליו
-And see, he is of the size of a camel, that is, a living thing that carries a heavy load, and his cunning rides upon him.
+And he is of the size of a camel, that is, a living thing that carries a heavy load, and his cunning rides upon him.
 
 @| מנצחות את בעלי ריבו
 And he is a very large body, and his movements are quiet, like the movements of a thief. And all his words are in questions and answers that defeat those who dispute with him.
@@ -273,7 +273,7 @@ And Cain, the serpent and Eve are all three of them murderers, for Cain killed A
 And the serpent committed adultery with Eve. And Adam found pretexts, until he transgressed the command of God and worshiped idols, “for he has despised the word of the LORD and broken His commandment” (Numbers 15:31).
 
 @| ויתעצב אל לבו
-And the witness is that God was angry with him and cursed him. And see, it said, “And the LORD regretted that He had made man on the earth, and He was grieved to His heart” (Genesis 6:6).
+And the witness is that God was angry with him and cursed him, and it said, “And the LORD regretted that He had made man on the earth, and He was grieved to His heart” (Genesis 6:6).
 
 In the Torah, “for he has despised the word of the LORD” comes after the one who sins “with a high hand” (Numbers 15:30), and it was received that the verse speaks of the worship of idols, because one who worships them disputes the foundations of the Torah {{moreh 3.41.21}}. This is how the sin of Adam is called here: he disputed the command, and that is the worship of idols.
 
@@ -286,7 +286,7 @@ So at the beginning of the formation of the world three kinds of transgressions 
 And this is in order to turn over what was formed opposite the last, divine intention; and that is the first, natural intention.
 
 @| באמצעות גלוי עריות
-For the natural intention, which is the Work of Creation, is to keep the kind always, and to keep its single ones for the measure of one time, by means of the uncovering of nakedness.
+For the natural intention, which is the Work of Creation, is to keep the kind always, and to keep its single ones for one measure of time, by means of the uncovering of nakedness.
 
 @| להאמין הכתובים כפשוטם
 And the divine intention, which is the Work of the Chariot, is to keep the man who is singled out always, by the uncovering of hidden things. And these, to the many who are the kind, are like the uncovering of nakedness, matters ugly to speak of, and not fit to be heard, like words of lewdness; and they are the root, and what is other than they is secondary. And because of this the many of the kind were obliged to believe the verses as their plain sense has them.
@@ -305,7 +305,7 @@ And that no hidden thing in them should be revealed to them, for it is nakedness
 @| ולעזוב את הנגלה לפסלת
 And the few are obliged to believe the opposite of them: to uncover the nakedness of the revealed for themselves, and to cover it from others; and to take the hidden as the fine flour, and to leave the revealed as the waste.
 
-Fine flour is what passes clean through the sieve, and the waste is what is left in it. The many are commanded to believe the story as it is written, and its hidden side is not revealed to them. The few are commanded to do the opposite for themselves, and to hide it from others.
+Fine flour is what passes clean through the sieve, and the waste is what is left in it. One verse lays down two duties: on the many, to believe it as its plain sense has it, and on the few, to understand its hidden side and not to reveal it.
 
 @| מעידים על שני יצרים
 And of what is like this Solomon, peace be upon him, said, “Stolen waters are sweet, and bread of secrets is pleasant” (Proverbs 9:17). That is, the secrets of the Torah are secrets that are said in a whisper, and they become known to the intellect by much thought; and they are stolen, and covered from all the many; and all of them are hidden things that testify to two inclinations.
@@ -343,7 +343,7 @@ And the mercy of a father on his son is very strong: “As a father has mercy on
 
 A cause is that by whose power a thing exists, and an effect is what exists by its power. In flesh and blood a man is called a son because his father begot him. Here the son is one who fears God and seeks prophecy from Him.
 
-![The letters of בנים אתם (you are sons) are the letters of מתנבאים (prophesying)](figures/n04_mitnabim.svg)
+![The letters of בנים אתם (you are sons) are the letters of מתנבאים (prophesying)](figures/n04_mitnabim.svg){height=56mm}
 
 @| גם הם התחלה לכל שם
 But אנכי הייתי ואהיה (I was and I will be) is in the secret of twenty beings (הוויות). And they are “in Israel, statute and judgment” (בישראל חק ומשפט) (Ezra 7:10), “and the LORD at their head” (Micah 2:13); they too are a beginning for every name.

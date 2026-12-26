@@ -167,13 +167,13 @@ SAMPLES = {
                    "sodot-hamoreh.pdf"),
     # Published at Ronnie's word, 2026-12-25 ("call it draft, make pdf in english and hebrew and publish to site what we have so far"): חיי הנפש
     # (012), a draft of the secrets finished so far, in Hebrew and in English. Build and proof first (the chapters of the draft in --draft):
-    #   python scripts/build-course-he.py --book discourses/012-chayei-hanefesh/he --draft 3,8,9,10,11,12,14,15,16,33,34,35,36,37,38,39,40
+    #   python scripts/build-course-he.py --book discourses/012-chayei-hanefesh/he --draft 3,4,5,…,40 (all but 1, 2 and 13; 2026-12-26)
     #   python scripts/build-course-en.py --book discourses/012-chayei-hanefesh/en --draft (the same)
     # When chapters are added: the page numbers here and in the catalog's captions move, and the ?v= marks in the catalog with them.
     "nefesh-he": (ROOT / "output/course/chayei-hanefesh-draft.pdf", "chayei-hanefesh", "he",
-                  [1, 2, 4, 6, 24, 32, 39, 51, 97, 110, 131, 144, 148], 1240, "chayei-hanefesh-draft.pdf"),
+                  [1, 2, 4, 6, 62, 84, 92, 99, 111, 158, 232, 241, 255, 276, 291, 304, 325, 338, 342], 1240, "chayei-hanefesh-draft.pdf"),
     "nefesh-en": (ROOT / "output/course/chayei-hanefesh-en-draft.pdf", "chayei-hanefesh", "en",
-                  [1, 2, 4, 7, 30, 41, 50, 66, 123, 138, 164, 180, 185], 1240, "chayei-hanefesh-draft-en.pdf"),
+                  [1, 2, 4, 7, 77, 107, 118, 127, 143, 204, 294, 305, 323, 351, 368, 383, 409, 425, 430], 1240, "chayei-hanefesh-draft-en.pdf"),
     "lexicon": (ROOT / "knowledge/lexicon-print/lexicon.pdf", "lexicon", "lexicon",
                 [1, 2, 4, 9, 24, 35, 44, 69, 74, 83, 93, 119, 124], 1240, "lexicon.pdf"),
     # Published at Ronnie's word, 2026-12-25 ("publish the three volumes to the site"): סודות מורה הנבוכים (011), whole:

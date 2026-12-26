@@ -968,7 +968,7 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
            f'<title>{html.escape(book["title"])}</title>'
            f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body{' class="volume woven"' if WOVEN[0] else ' class="volume"' if COMPLETED or MAIN[0] else ""}>'
            + cover + ("" if chapter is not None else
-                      f'<section class="toc"><h1 class="tt">תוכן העניינים</h1>{line_of(book["toc_line"], "tline") if book.get("toc_line") else ""}<ol>{"".join(rows)}</ol></section>')
+                      f'<section class="toc{" many" if book.get("by_file") and len(rows) > 30 else ""}"><h1 class="tt">תוכן העניינים</h1>{line_of(book["toc_line"], "tline") if book.get("toc_line") else ""}<ol>{"".join(rows)}</ol></section>')
            + "".join(secs)
            + (back_page(book["back"]) if book.get("back") and only is None and chapter is None else "") + "</body></html>")
     (OUT / "html").mkdir(parents=True, exist_ok=True)

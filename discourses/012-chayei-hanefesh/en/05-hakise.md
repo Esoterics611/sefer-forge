@@ -122,7 +122,7 @@ But the third composition, which is the composition of dwelling together, is the
 This composition is not found in the plant [part by part], for its root is not its leaves, and its leaves are not its branches, and its branches are not its fruit. But the tree is composed of the three compositions together, since it is one body that has a root and a branch and leaves and fruits.
 
 @| גם בפריו לבדו
-And see, each one of these is composed of two compositions only, taken one by one; and they are the composition of matter and form, which every one of the elements has, and the composition of all four elements together: in the root alone, and in the branch alone, and in the leaf alone, and in the fruit alone.
+And each one of these is composed of two compositions only, taken one by one; and they are the composition of matter and form, which every one of the elements has, and the composition of all four elements together: in the root alone, and in the branch alone, and in the leaf alone, and in the fruit alone.
 
 @| שתבין ממנו כוונת דברי
 And although you may find in these too, when their truth is tested further than what I have mentioned, some composition of dwelling together, since there is a fruit in which there are seeds, and this and what is like it is also a kind of composition of dwelling together, still I have brought you an example, so that you should understand from it what I mean by my words.
@@ -239,7 +239,7 @@ The man among the four is Dan, and he is the one who judges. “The watching” 
 ## Four Banners, and the Holy in the Middle
 
 @nefesh 5.8 עד: והוא תוך המחנות
-And see, Dan is in the north, and the banner of his camp is on the north side; and Reuben is in the south, and the banner of his camp is on the south side. And Judah is in the east, and the banner of his camp is on the east side; and Ephraim is in the west, and the banner of his camp is on the west side, and that is the banner of Joseph. But the banner of the camp of the Levites is holy, and it is within the camps.
+Now Dan is in the north, and the banner of his camp is on the north side; and Reuben is in the south, and the banner of his camp is on the south side. And Judah is in the east, and the banner of his camp is on the east side; and Ephraim is in the west, and the banner of his camp is on the west side, and that is the banner of Joseph. But the banner of the camp of the Levites is holy, and it is within the camps.
 
 This is how Israel camped in the wilderness, four banners around the Tent of Meeting (Numbers 2:2-25).
 
@@ -257,7 +257,7 @@ In Ezekiel’s first vision there is the face of an ox, and in the second the fa
 And from the brightness of the fire, out of which goes the lightning that gives light, these four living beings were born, for they are living beings of fire that speak; and so it is said, “and from within it the likeness of four living beings” (Ezekiel 1:5), as in the midst of the camps, for there is the root of the fire that flashes and gives light.
 
 @| והוא תוך הארבעה
-And see, the breastplate of judgment is within four rows of stone; for the onyx stones and the stones for setting are for the ephod and for the breastplate, and it is they that are needed for the ephod and the breastplate; and they are upon the heart of Aaron, for a remembrance, always; and he is within the four.
+And the breastplate of judgment is within four rows of stone; for the onyx stones and the stones for setting are for the ephod and for the breastplate, and it is they that are needed for the ephod and the breastplate; and they are upon the heart of Aaron, for a remembrance, always; and he is within the four.
 
 @| וד' יסודות ד' חיות
 And two stones build two houses; and four rows are four banners; and four rings are four feet, which are four winds, and four elements, and four living beings.
