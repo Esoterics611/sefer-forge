@@ -238,7 +238,7 @@ And the two questions in the middle, which are “What?” and “How?”, are i
 @| במקום למה וכן השאר
 And these are also joined one to another; for you may ask, “What is the end of the existence of man?” and you put “what” joined to “end,” which comes in place of “why”; and so with the rest.
 
-“What is the end of man” is the question “Why?” in the words of “What?”
+“What is the end of the existence of man?” is the question “Why?” in the words of “What?”
 
 @| ואז תצליח את דרכיך ואז תשכיל
 And when you know what you are, that is, what your body is, and what your soul is, and what your intellect is, and what the powers of each one of them are, and how all these are put together, and of what quality they are, then strive to reach the knowledge of their end; and then you will make your ways succeed, and then you will have understanding.

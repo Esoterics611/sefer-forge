@@ -110,7 +110,7 @@ def number(s: str) -> int:
     return sum(dict(zip("אבגדהוזחטיכלמנסעפצקרשת", [*range(1, 11), *range(20, 100, 10), 100, 200, 300, 400])).get(c, 0) for c in s)
 
 
-HE_REF = re.compile(r"([א-ת]+(?: [א-ת]+)?(?: [אב]['׳]?)?) ([א-ת]{1,3}(?:[\"״'׳][א-ת]?)?), ([א-ת]{1,3}(?:[\"״'׳][א-ת]?)?)")
+HE_REF = re.compile(r"([א-ת]+(?: [א-ת]+)?(?: [אב]['׳]?)?) ([א-ת]{1,3}(?:[\"״'׳][א-ת]?)?), ([א-ת]{1,3}(?:[\"״'׳][א-ת]?)?)(?:-([א-ת]{1,3}(?:[\"״'׳][א-ת]?)?))?")
 EN_REF = re.compile(r"((?:(?:I{1,2}|[12]) )?(?:Song of Songs|[A-Z][a-z]+)) (\d+):(\d+)(?:[-–](\d+))?")
 
 
@@ -131,11 +131,14 @@ def wrong_places(line: str, hebrew: str | None = None) -> list[str]:
             out.append(f"{m[0]} is “{vs[0][:60]}”: its words are not in the Hebrew here")
     for m in re.finditer(r"[\"״”]\s*\(([^()]+)\)", line):
         for r in HE_REF.finditer(m[1]):
-            v = at(r[1], number(r[2]), number(r[3]))
+            if m[1].startswith(('רש"י', "רש״י")):       # Rashi's words on a verse, not the verse's
+                continue
+            vs = [at(r[1], number(r[2]), n) for n in range(number(r[3]), number(r[4] or r[3]) + 1)]
+            v = None if None in vs else " ".join(vs)
             quote = re.split(r"[\"״“]", line[:m.start()])[-1]
             if v is None:
                 out.append(f"no such verse: {r[0]}")
-            elif len(plain(quote).split()) > 1 and not shares(v, quote) and ";" not in m[1]:
+            elif len(plain(quote).split()) > 1 and not shares(v, quote) and plain(quote).replace(" ", "") not in plain(v).replace(" ", "") and ";" not in m[1]:
                 out.append(f"{r[0]} is “{v[:60]}”, not “{quote[:50]}”")
     return out
 

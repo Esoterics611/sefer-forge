@@ -54,6 +54,7 @@ en:
   - '\b(?:understandable|accessible) (?:to|for)\b'
   # announcing its contents
   - '\b(?:this|these|the present) (?:booklet|pamphlet|handout|leaflet|document|edition|collection|selection|anthology|summary|page|pages)\b'
+  - '\bthis (?:book|volume) (?:explains|presents|offers|brings together|aims|sets out)\b'
   - '\bin these pages\b|\bhere (?:we|you will find|are (?:the|some|three|two|a few))\b|\bbelow (?:we|you will find)\b'
   - '\b(?:a|this) collection of\b|\bthe best (?:quotes|quotations|passages|pearls)\b'
   # the request quoted back

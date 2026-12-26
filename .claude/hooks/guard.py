@@ -48,7 +48,7 @@ RULES = ("Guard (Ronnie, 2026-12-23; CLAUDE.md, Guard against yourself): 1. Noth
          "reading size. 8. Cut to the chase (2026-12-24): the teaching comes first, directly under the words it explains; no preface, "
          "no summary, no chapter lists, no notes on editions or parallels, nothing academic on the page; a line of ours only where it opens "
          "the meaning. All of it, with the mistakes that made it: docs/guardrails.md.")
-HIS = re.compile(r"deploy-site\.sh|git\s+push\b[^\n;|&]*\b(?:main|master)\b|git\s+merge\b|/pulls/\d+/merge|dedications\.yaml")
+HIS = re.compile(r"deploy-site\.sh|git\s+push\b[^\n;|&]*\b(?:main|master)\b|git\s+merge\b|/pulls/\d+/merge|/merges\b|dedications\.yaml")
 
 
 def load() -> dict:

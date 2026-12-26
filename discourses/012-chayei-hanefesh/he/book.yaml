@@ -11,6 +11,8 @@ main: nefesh
 prints: {nefesh: "1-40"}
 label: "סוד"
 by_file: true
+outside:            # quoted words of a book the library does not have, and where they were read
+  "תבא פרה ותכפר על העגל": "Rashi on Numbers 19:22, the parable of the maidservant's son; Sefaria (Rosenbaum and Silbermann), 2026-12-26"
 tight: [10, 13, 18, 28]     # set a hair closer: they would end on a page of two or three lines
 keep_pdf: true
 twice:                 # Gross prints his pages פא-פג again as פד-פו, letter for letter (the build compares them): printed once
