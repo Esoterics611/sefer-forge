@@ -28,7 +28,7 @@ And I will let you know this wondrous secret in such a way that you will underst
 ## The Body Has No Life of Its Own
 
 @| ותשאר בלתי רשותו
-It is this. If you rouse yourself to look at your body, you will find that it hates you with all its might, and that it has no true faith with you at all, as a straying woman has no faith with her husband, who is faithful to her, but seeks with all her might to kill him or to drive him out, and lays false charges against him, until she is parted from him and is left out of his power.
+It is this. If you rouse yourself to look at your body, you will find that it hates you with all its might, and that it has no true faith with you at all, as a harlot has no faith with her husband, who is faithful to her, but seeks with all her might to kill him or to drive him out, and lays false charges against him, until she is parted from him and is left out of his power.
 
 > … and though she is a married woman, she always seeks another man to put in her husband’s place … this is how it is with matter … {{moreh 3.8.2}}
 

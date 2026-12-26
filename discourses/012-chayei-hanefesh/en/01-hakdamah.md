@@ -27,7 +27,7 @@ and those who dwell in dust would live forever.
 “Book, telling and number” (ספר ספור וספר) are the three books with which the world was created: [“and He created His world with three books: with a book, and with number, and with telling”]{he="וברא את עולמו בשלשה ספרים בספר וספר וספור" at="sy 1.1"}. The Torah is written, spoken and counted, for each of its letters has a number as well. “If they were wise, they would understand this” is from the song of Moses (Deuteronomy 32:29), and “those who dwell in dust” are the dead, whom the prophet calls to wake (Isaiah 26:19). So life forever hangs on seeing and understanding, and the eyes of man do not yet see.
 
 @| רצץ את מוחי
-The eyes of my heart were opened, and my spirit awoke. My speech flows like dew; let my teaching fall like rain, for I did not make gold my trust and did not call it my brother. It is my thorns, my nettles and my thistles; in its might it fouled my spirit and took my strength from me. It was a nettle to my shrub, and were it not for Him who was my strength and my trust, it would have crushed my brain with its weight.
+The eyes of my heart were opened, and my spirit awoke. My speech flows like dew; let my teaching fall like rain, for I did not make gold my trust and did not call it my brother. It is my thorns, my nettles and my thistles; in its might it fouled my spirit and took my strength from me. It was a nettle to my shrub, and were it not for Him who was my strength and my trust, it would have crushed my brain with its glory.
 
 Job too testified of himself that he did not trust in wealth: “if I have made gold my trust” (Job 31:24). And although the author did not trust in gold, gold did him harm. Thorns, nettles and thistles are what grows in palaces that have been laid waste (Isaiah 34:13), and “his strength left him” is said of Samson (Judges 16:19). The word for “my shrub” (שיחי) also means “my speech”: the thorns covered his words. What saved his brain was God, “my strength and my trust.”
 
@@ -44,7 +44,7 @@ God answers him in verses. In Job it is asked where wisdom is to be found, and f
 @| הן לו יהי כדבריך
 Return, and see: “the Torah of the LORD is whole” (Psalms 19:8), and it is there “to give good sense to the simple, knowledge and counsel to the young” (Proverbs 1:4). Is not the shadow of wisdom like the shadow of silver? Open your mouth, and let your words give light. “Let your spring be blessed, and rejoice in the wife of your youth” (Proverbs 5:18). And I answered and said: Yes, let it be as You say.
 
-The two shadows come from Ecclesiastes, and there it is also said in what wisdom is better: “the advantage of knowledge is that wisdom gives life to those who have it” (Ecclesiastes 7:12). Silver and wisdom both shelter, and only wisdom gives life. “Let your spring be blessed” is said in Proverbs to one who is drawn after a strange woman and is called back to the wife of his youth (Proverbs 5:18). Here it is said to one who chased after gold and has come back to the Torah.
+The two shadows come from Ecclesiastes, and there it is also said in what wisdom is better: “the advantage of knowledge is that wisdom gives life to those who have it” (Ecclesiastes 7:12). Silver and wisdom both shelter, and only wisdom gives life. “Let your spring be blessed” is said in Proverbs to one who is warned not to be drawn after a strange woman, and to rejoice in the wife of his youth (Proverbs 5:18). Here it is said to one who chased after gold and has come back to the Torah.
 
 @| ונוראות עתידות
 And I will open my mouth without parables and riddles, to save the understanding soul from the elements, which come to be and pass away. And I will tell her secrets, and awesome things that are to come.
@@ -111,7 +111,7 @@ Secret 10: the secret of the Garden of Eden and its trees. \
 Secret 11: festival, Shabbat and atonement. \
 Secret 12: the secret of prophecy.
 
-“Potential” is what can be and is not yet, and “act” is what already is. The overflow is what comes from God to every thing that is, and in it are intellect and prophecy. “The giving of names” is the names by which things were called in the creation. And the stones of pure marble are what was seen by the four sages who entered the orchard, the study of the secrets of the Torah {{chagigah 14.2.8}}.
+“Potential” is what can be and is not yet, and “act” is what already is. The overflow is what comes from God to every thing that is, and in it are intellect and prophecy. “The giving of names” is the names by which things were called in the creation. And the stones of pure marble are what Rabbi Akiva warned his companions of, when four entered the orchard, the study of the secrets of the Torah {{chagigah 14.2.8}}.
 
 @nefesh 1.12
 These are the twelve secrets in the second part. Of these too, some are general and some are particular, as we said of the first; and there are some in the second that answer in their matters to the first and to the last. And so again these answer to those, for all of them are bound together as one.
@@ -216,7 +216,7 @@ The two men stand one against the other. The one “parts them” (יפרישם)
 ## The Radiance of the Shekhinah
 
 @| אשר ירשה קהלת
-Therefore my heart woke me, for the honor of the God of my father, who put His spirit within me; and “the spirit of the LORD spoke in me” (2 Samuel 23:2), to write this book, to give life by it to the understanding soul, on whom are the hope and the waiting; to bring her honor and majesty by the power in which there is benefit; and to give us as an inheritance the kingdom and the dominion that Kohelet inherited.
+Therefore my heart woke me, for the honor of the God of my father, who put His spirit within me; and “the spirit of the LORD spoke in me” (2 Samuel 23:2), to write this book, to give life by it to the understanding soul, on whom are the hope and the waiting; to bring her honor and majesty by the power in which there is benefit; and to make her heir to the kingdom and the dominion that Kohelet inherited.
 
 “The spirit of the LORD spoke in me,” said David (2 Samuel 23:2), and the spirit in this verse is the overflow of intellect that comes from God {{moreh 1.40.5}}. Abulafia says this of his own book: it was written to give life to the understanding soul. And the kingdom that Kohelet, who is Solomon, inherited is this:
 
@@ -265,9 +265,9 @@ And I will also awaken you to the chapters in which the secrets were hinted at a
 At the head of each secret are written the chapters of the *Guide for the Perplexed* from which it is known. In the first part, from chapter 27 on, the number here is one less than the number in the printed *Guide*, because the chapter on Onkelos is not counted here by itself: his chapter 60 is chapter 61 in print.
 
 @| הרב ההוא איש האלהים המחברו לבא לסבות אלו
-And I will reveal some hidden things from it, and I will spare the honor of my Maker, and the honor of His Torah, and the honor of that Rav, the man of God, who composed it and who came to it for these reasons.
+And I will reveal some hidden things from it, and I will have care for the honor of my Maker, and for the honor of His Torah, and for the honor of that Rav, the man of God, who composed it and who came to it for these reasons.
 
-[“And whoever does not spare the honor of his Maker, it would have been better for him had he not come into the world”]{he="וכל שלא חס על כבוד קונו ראוי לו שלא בא לעולם" at="chagigah 11.2.7"}. One who spares the honor of his Maker knows where to stop {{moreh 1.32.5}}. So the author will reveal here some of what is hidden, and not all of it.
+[“And whoever has no care for the honor of his Maker, it would have been better for him had he not come into the world”]{he="וכל שלא חס על כבוד קונו ראוי לו שלא בא לעולם" at="chagigah 11.2.7"}. One who has care for the honor of his Maker knows where to stop {{moreh 1.32.5}}. So the author will reveal here some of what is hidden, and not all of it.
 
 ## The Main Thing Forgotten, the Lesser Remembered
 
@@ -284,10 +284,10 @@ And these are things that are neither natural nor needed, but extras that do har
 
 > … but the things that are needed are all few in number and have an end, and what is extra has no end. For if you crave to have your vessels of silver, is it not finer that they should be of gold? … {{moreh 3.12.7}}
 
-What the body needs is little, and it has an end. The extras are what lies beyond the need, and the wish for them never comes to its end; so they are a “wheel,” which turns and does not arrive. The body does not live by them, because little is enough for it. And the soul dies of them, because all her days go to them and not to the main thing.
+The lesser stands against the main thing, the knowledge of God, and holds it back. What the body needs is little, and it has an end. The extras are what lies beyond the need, and the wish for them never comes to its end; so they are a “wheel,” which turns and does not arrive. The body does not live by them, because little is enough for it. And the soul dies of them, because all her days go to them and not to the main thing.
 
 @| אשר לא נבחרו לשם
-And when the holy Rav felt what he felt of this evil matter, which was very foreign to all our nation, the one nation, chosen by God, in those good early days, he saw that most of those in it who make themselves wise had already gone back to the evil wheel that was mentioned, that is, the wheel of the evil inclination, the master of cravings; and the rest of the nations of the world, who were not chosen for God, turned them as that wheel turns.
+And when the holy Rav felt what he felt of this evil matter, which was very foreign to all our nation, the one nation, chosen by God, in those good early days, he saw that most of those in it who make themselves wise had already gone back to the evil wheel that was mentioned, that is, the wheel of the evil inclination, the master of cravings; and it turned them as it turns the rest of the nations of the world, who were not chosen for God.
 
 Israel was chosen in order to know God. The Rav saw that even “those who make themselves wise,” who were thought to be its wise men, were turning in the wheel of cravings like those who were not chosen for this.
 

@@ -52,18 +52,18 @@ The two other compositions will come in paragraph 5. The elements are the simple
 ## The Six Beginnings of Existence
 
 @| והצורות, והחומרים
-For the beginnings of existence are six ranks, as Abu Nasr al-Farabi mentioned in *The Book of the Beginnings*. And they are: God, blessed be He; and the angels; and the Active Intellect that is in us; and also the souls; and the forms; and the matters.
+For the beginnings of existence are six ranks, as Abu Nasr al-Farabi mentioned in *The Book of the Beginnings*. And they are: God, blessed be He; and the angels; and the Active Intellect, which acts in us; and also the souls; and the forms; and the matters.
 
 @| ואינו נושא לעולם שום עצם
 And he did not mention the accidents, because they are not beginnings; and for this they are called accidents, because they are not of the essence. But all those that were mentioned are of the essence; and an accident is an attribute which is carried, and which never carries any essence.
 
 @| הנפשות והצורות והחומרים
-But of the essences there are some that carry, by accident; and these are the last three essences, I mean, the souls, the forms and the matters.
+But of the essences there are some that carry accidents; and these are the last three essences, I mean, the souls, the forms and the matters.
 
 @.
 And therefore, although the essence of these three is not a composed body, they are composed with one another, and when they are composed they are called bodies.
 
-The Active Intellect is an intellect that has no body, and from it understanding comes to the intellect of man {{moreh 2.4.3}}. The first three ranks, God, the angels and the Active Intellect, carry nothing, and no body is made of them. The last three, the souls, the forms and the matters, carry accidents, and when they are joined bodies come to be.
+The Active Intellect is an intellect that has no body, and from it understanding comes to the intellect of man {{moreh 2.4.3}}. The first three ranks, God, the angels and the Active Intellect, carry no accidents, and no body is made of them. The last three, the souls, the forms and the matters, carry accidents, and when they are joined bodies come to be.
 
 ## Accidents Befall Whatever Is Composed
 
@@ -155,14 +155,14 @@ And know that the more a thing was composed out of the first matter and out of t
 And these ranks in composed things are five, and they are from the elements to man, in whom all the elements and the compositions were made whole. And from the elements began the three in the middle, and they are the minerals, the plants, and the animals that do not speak.
 
 @| אחריהם אל ה' ית'
-But those that were stripped of the compositions, and became more one than the matter of the sphere and its form, and upward from there, were refined and rose the more, until the last stripping and oneness and rank and perfection were reached, after which there is no stripping and oneness and rank and perfection, nor any of the names like these that fall upon this matter: up to God, blessed be He.
+But those that were stripped of the compositions, and became more one, from the matter of the sphere and its form and upward, were refined and rose the more, until the last stripping and oneness and rank and perfection were reached, after which there is no stripping and oneness and rank and perfection, nor any of the names like these that fall upon this matter: up to God, blessed be He.
 
 Rank is reached in two opposite ways. Among the lower beings, what is more composed is higher: from the elements to the mineral, the plant and the animal, and up to man, in whom everything is found. Among the upper beings, what is less composed is higher: from the sphere and upward every rank is more stripped and more one than the rank beneath it, up to God, who is wholly one.
 
 ![Among the lower beings rank grows with composition, and among the upper with stripping](figures/n05_sulam.svg)
 
 @| ושוליו מלאים את ההיכל
-And so, because of this, He is at the height of rank among the upper beings, and man is at the height of rank among the lower. And all this is as when it is said that God, blessed be He, sits upon a throne high and lifted up, and His hem fills the temple.
+And so, because of this, He is at the height of rank among the upper beings, and man is at the height of rank among the lower. And all this is what is meant when it is said that God, blessed be He, sits upon a throne high and lifted up, and His hem fills the temple.
 
 @| כמראה אדם עליו מלמעלה
 And it said too, for this reason, that man also is in His likeness, blessed be He, in this matter; and therefore it is said, “And upon the likeness of the throne, like the look of a man upon it above” (Ezekiel 1:26).
@@ -185,7 +185,7 @@ And of the two ranks that were mentioned, one is a human rank, and it is great r
 @.
 And although there are two more ranks for man as well, which are perfections for him, one of them is human only, and it is the beauty of the body and its strength; and the second is shared between the human and the divine, and it is the wisdom of the balanced traits, as this was explained in the third part, in chapter 54, which is the last. And we will speak of it, with God’s help, in the secret of the service of God out of love, which is the seal of this work.
 
-The Rav, the Rambam, counts the four perfections from the lowest to the highest {{moreh 3.54.5-3.54.8}}, and for him kingship belongs to the first of them: [“and that a man should be a great king is of this kind”]{he="ושיהיה האדם מלך גדול – הוא מזה המין" at="moreh 3.54.5"}.
+The Rav, the Rambam, counts the four perfections from the lowest to the highest {{moreh 3.54.5-3.54.8}}, and for him kingship belongs to the first of them: [“and that a man should be a great king is of this kind”]{he="ושיהיה האדם מלך גדול – הוא מזה המין" at="moreh 3.54.5"}. Riches, which are called here one of the two highest ranks, are for the Rav the lowest of the four.
 
 | The perfection | What it is | Its place with the Rav |
 |---|---|---|
@@ -249,9 +249,9 @@ This is how Israel camped in the wilderness, four banners around the Tent of Mee
 And the beginning of the Chariot is in the north: “And I looked, and see, a storm wind was coming from the north” (Ezekiel 1:4). And so is judgment, as it is written of judgment in the matter of the throne, “Righteousness and judgment are the foundation of Your throne” (Psalms 89:15).
 
 @| מפני ששכינה במערב
-And the end of the Chariot, which goes around, is the west, that is, the form of the ox. And therefore his look was changed from an ox to a cherub, because the Divine Presence is in the west.
+And the end of the Chariot, which goes around, is the west, that is, the form of the ox. And therefore his look was changed from an ox to a cherub, because the Shekhinah is in the west.
 
-In Ezekiel’s first vision there is the face of an ox, and in the second the face of a cherub comes in its place (Ezekiel 1:10; 10:14). Two cherubs stood upon the Ark, and the Holy of Holies was in the west {{moreh 3.45.2}}. The Chariot begins in the north, with Dan, in judgment, and comes to the west, to the Presence.
+In Ezekiel’s first vision there is the face of an ox, and in the second the face of a cherub comes in its place (Ezekiel 1:10; 10:14). Two cherubs stood upon the Ark, and the Holy of Holies was in the west {{moreh 3.45.2}}. The Chariot begins in the north, with Dan, in judgment, and comes to the west, to the Shekhinah.
 
 @| האש המברקת המאירה
 And from the brightness of the fire, out of which goes the lightning that gives light, these four living beings were born, for they are living beings of fire that speak; and so it is said, “and from within it the likeness of four living beings” (Ezekiel 1:5), as in the midst of the camps, for there is the root of the fire that flashes and gives light.

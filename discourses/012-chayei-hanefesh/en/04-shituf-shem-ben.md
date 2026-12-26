@@ -156,10 +156,10 @@ Adam begot Seth with his body, and when he taught him he begot him in knowledge 
 @| ואם הוא גדול מנשוא
 And Abel (הבל) is as his name is; and although his offering was accepted, his end was to be killed in the field, outside the settled land, by the hand of his brother Cain, the murderer. And Cain’s sin will be forgiven him, even though it is too great to bear.
 
-*Hevel* (הבל) is the breath that leaves the mouth, a thing that does not last: “Man is like a breath” (Psalms 144:4).
+*Hevel* (הבל) is the breath that leaves the mouth, a thing that does not last: “Man is like a breath” (Psalms 144:4). “My sin is too great to bear,” Cain said to God after he had killed his brother (Genesis 4:13).
 
 @| וקין היה עובד אדמה
-And Cain (קין) is from the word for acquiring (קניין), and he acquired knowledge in order to harm Abel, the one who was harmed. This one murders and that one is murdered, and both of them are equal brothers, born from the building of the woman, who is the wife of Adam, as it says, “And the man knew Eve his wife, and she conceived and bore Cain, and she said, ‘I have acquired a man with the LORD.’ And she went on to bear his brother, Abel. And Abel was a shepherd of flocks, and Cain was a worker of the ground” (Genesis 4:1–2).
+And Cain (קין) is from the word for acquiring (קניין), and he acquired knowledge in order to harm Abel, the one who was harmed. This one murders and that one is murdered, and both of them are equal brothers, born from the building of the woman, who is the wife of Adam, as it says, “And the man knew Eve his wife, and she conceived and bore Cain, and she said, ‘I have acquired a man with the LORD.’ And she went on to bear his brother, Abel. And Abel was a shepherd of flocks, and Cain was a worker of the ground” (Genesis 4:1-2).
 
 “The building of the woman” is after the verse “And the LORD God built the rib” (Genesis 2:22). And what it is to acquire knowledge “in order to harm,” the Rav says of the sons who were born before Seth:
 
@@ -194,7 +194,7 @@ In the Torah, “thorns and thistles” is said to Adam when he is punished, and
 ## The Serpent and Its Rider
 
 @| שלא בפני בעלה
-And it is he who incites and seduces the straying woman, until he comes upon her and lies with her when her husband is not present.
+And it is he who incites and seduces the harlot, until he comes upon her and lies with her when her husband is not present.
 
 @| משוט בארץ ומהתהלך בה
 And the curse of Cain, “a wanderer and a drifter you shall be on the earth” (Genesis 4:12), is like “from roaming the earth and from walking about in it” (Job 1:7).
@@ -222,7 +222,7 @@ As they said, “He takes leave and takes the soul.” And the gaze of the Maker
 
 > … “Rabbi Shimon ben Lakish said: He is the Satan, he is the evil inclination, he is the angel of death” … And the early Sages of the Mishnah said as well: “It was taught: he goes down and leads astray, goes up and accuses, takes leave and takes the soul” … {{moreh 3.22.7}}
 
-The inclination that seduces a man, the one who accuses him, and the angel who puts him to death are one, and he is sent by God. He takes leave before he takes a soul, and he does nothing on his own.
+The inclination that seduces a man, the one who accuses him, and the angel who puts him to death are one, and he is sent by God. He takes leave before he takes a soul, and he does nothing on his own. Of the laughter the Midrash said: [“Samael was riding upon it, and the Holy One, blessed be He, laughs at the camel and its rider”]{he="היה סמאל רוכב עליו – והקב״ה שוחק על גמל ורוכבו" at="moreh 2.30.21"}.
 
 ## The Serpent Does Not Speak to Adam
 
@@ -291,7 +291,7 @@ For the natural intention, which is the Work of Creation, is to keep the kind al
 @| להאמין הכתובים כפשוטם
 And the divine intention, which is the Work of the Chariot, is to keep the man who is singled out always, by the uncovering of hidden things. And these, to the many who are the kind, are like the uncovering of nakedness, matters ugly to speak of, and not fit to be heard, like words of lewdness; and they are the root, and what is other than they is secondary. And because of this the many of the kind were obliged to believe the verses as their plain sense has them.
 
-The Work of Creation is the wisdom of nature, and the Work of the Chariot is the wisdom of the divine {{moreh 0.8}}. Nature guards the kind: people are born and die, and the kind remains {{moreh 2.10.4}}. The divine intention is for the one man, that he should grasp the hidden things and himself last always. Circumcision is done in the place by which nature keeps the kind, and it cuts away a covering and reveals: “the secret of the foreskin (ערלה) is covering, and the secret of uncovering (פריעה) is revealing” {{nefesh 3.3}}. In this way it turns the first intention toward the last.
+The Work of Creation is the wisdom of nature, and the Work of the Chariot is the wisdom of the divine {{moreh 0.8}}. Nature guards the kind: people are born and die, and the kind remains {{moreh 2.10.4}}. “The uncovering of nakedness” (גילוי עריות) is the Hebrew name for forbidden relations; here it is the coupling of man and woman, by which people are born. The divine intention is for the one man, that he should grasp the hidden things and himself last always. Circumcision is done in the place by which nature keeps the kind, and it cuts away a covering and reveals: “the secret of the foreskin (ערלה) is covering, and the secret of uncovering (פריעה) is revealing” {{nefesh 3.3}}. In this way it turns the first intention toward the last.
 
 | | The natural intention, the first | The divine intention, the last |
 |---|---|---|
@@ -305,12 +305,12 @@ And that no hidden thing in them should be revealed to them, for it is nakedness
 @| ולעזוב את הנגלה לפסלת
 And the few are obliged to believe the opposite of them: to uncover the nakedness of the revealed for themselves, and to cover it from others; and to take the hidden as the fine flour, and to leave the revealed as the waste.
 
-Fine flour is what passes clean through the sieve, and the waste is what is left in it. One verse lays down two duties: on the many, to believe it as its plain sense has it, and on the few, to understand its hidden side and not to reveal it.
+Fine flour is what passes clean through the sieve, and the waste is what is left in it. One verse lays down two opposite duties: on the many, to believe it as its plain sense has it, and on the few, to believe its hidden side, the opposite of the plain sense, and not to reveal it.
 
 @| מעידים על שני יצרים
 And of what is like this Solomon, peace be upon him, said, “Stolen waters are sweet, and bread of secrets is pleasant” (Proverbs 9:17). That is, the secrets of the Torah are secrets that are said in a whisper, and they become known to the intellect by much thought; and they are stolen, and covered from all the many; and all of them are hidden things that testify to two inclinations.
 
-In Proverbs this verse is spoken by the woman of folly, who sits at the door of her house and calls to those who pass by (Proverbs 9:13–17). The evil inclination hears in it the call to forbidden relations, and the good inclination hears in it the secrets of the Torah, which are learned in a whisper.
+In Proverbs this verse is spoken by the woman of folly, who sits at the door of her house and calls to those who pass by (Proverbs 9:13-17). The evil inclination hears in it the call to forbidden relations, and the good inclination hears in it the secrets of the Torah, which are learned in a whisper.
 
 @| מכלל הנסתר בסוג ולא במין
 And [when] in their revealed side they are one of the commandments, which are for the mending of the body or for the mending of the soul, the necessary ones or the useful ones, then that revealed side is a key with which to open the gates of the hidden; and it is counted with the hidden in genus, and not in species.
@@ -349,7 +349,7 @@ A cause is that by whose power a thing exists, and an effect is what exists by i
 But אנכי הייתי ואהיה (I was and I will be) is in the secret of twenty beings (הוויות). And they are “in Israel, statute and judgment” (בישראל חק ומשפט) (Ezra 7:10), “and the LORD at their head” (Micah 2:13); they too are a beginning for every name.
 
 ::: {.heshbon}
-- **543** = בנים אתם (you are sons) · מתנבאים (prophesying) · אהיה אשר אהיה (I will be what I will be) · אנכי הייתי ואהיה (I was and I will be) · חק ומשפט (statute and judgment)
+- **543** = בנים אתם (you are sons) · מתנבאים (prophesying) · אהיה אשר אהיה (I will be what I will be) · אנכי הייתי ואהיה (I was and I will be) · בישראל (in Israel) · חק ומשפט (statute and judgment) · בראשם (at their head)
 :::
 
 > … to which the proof brings one by necessity: that there is a thing whose being is necessary, that was never absent and will never be absent … {{moreh 1.63.3}}

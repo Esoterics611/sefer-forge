@@ -48,6 +48,7 @@
 | מצוה, עבירה | commandment, transgression |
 | יצר הרע, יצר הטוב, יצר | the evil inclination, the good inclination, inclination |
 | השטן | the Satan |
+| אשה זונה / אשת איש זונה | a harlot / a married harlot |
 | תשובה | return (the first time in a chapter: “return to God”); not “repentance” |
 | תקופה; מולד | turning (of the year); birth of the moon |
 | תמורה | exchange |

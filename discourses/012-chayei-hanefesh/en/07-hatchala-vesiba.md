@@ -49,7 +49,7 @@ So it testified that the cause of the commandment is the LORD, blessed be He, wh
 
 ![Each is the cause of the one after it](figures/n07_sibot.svg)
 
-The verse is said of giving to a poor man: “You shall surely give him” (Deuteronomy 15:10). One who gives does a commandment, the commandment brings a blessing, and by the blessing all that his hands do succeeds. Even a deed that seems to be a man's alone comes, when its causes are followed, to God {{moreh 1.69.4}}.
+The verse is said of giving to a poor man: “You shall surely give him” (Deuteronomy 15:10). One who gives does a commandment, the commandment brings a blessing, and by the blessing all that his hands do succeeds. Even a deed that seems to be a man’s alone comes, when its causes are followed, to God {{moreh 1.69.4}}.
 
 @| פירוש מספיק ואין לי צורך לפרשו. כי מדבריו הוא מובן
 Now the Rav did not mention plainly that the explanation of “your foot” is that it is a cause; but it is known from his words, when they are understood, that he intended this. There he also mentioned “and under His feet” (Exodus 24:10), and he explained it in the chapter 27 that was mentioned, and in chapter 26 of the second part, with explanation enough, and I have no need to explain it; for from his words it is understood.
@@ -74,4 +74,4 @@ A chest stands even after the carpenter has died, because he only made it. The w
 > … “and you shall stand upon the rock”: lean and stand on contemplating that He, blessed be He, is a beginning; for this is the way in by which you will reach Him … {{moreh 1.16.2}}
 
 @.
-But of the causes of the commandment, that is, the reasons of the commandments, which the Rav brought by the plain sense of what is written, I have many words, when I come to their matter, with God's help. And I have to make clear of them a very high rule, and also some particulars, as God will teach me, in the secret of the reasons of the commandments, which is the eighth secret in the third part; and there I will tell you what I received about their cause, with the help of God, blessed be He.
+But of the causes of the commandment, that is, the reasons of the commandments, which the Rav brought by the plain sense of what is written, I have many words, when I come to their matter, with God’s help. And I have to make clear of them a very high rule, and also some particulars, as God will teach me, in the secret of the reasons of the commandments, which is the eighth secret in the third part; and there I will tell you what I received about their cause, with the help of God, blessed be He.

@@ -33,7 +33,7 @@ As when you say that a virgin is, in potential, a woman who has known a husband,
 @| אם זנתה היא בעולת בעל בפעל
 And even if she strayed, she is, in act, a woman who has known a husband.
 
-> … How wonderful is what Solomon said in his wisdom, when he likened matter to a married woman who strays. For matter is never found without form; so it is always a married woman … and though she is a married woman she is always seeking another man … {{moreh 3.8.2}}
+> … How wonderful is what Solomon said in his wisdom, when he likened matter to a married harlot. For matter is never found without form; so it is always a married woman … and though she is a married woman she is always seeking another man … {{moreh 3.8.2}}
 
 Matter does not stay in one form. It puts one off and puts on another {{moreh 3.8.1}}, and then too there is a form in it. That is why the woman who strayed is still, in act, a woman who has known a husband.
 
