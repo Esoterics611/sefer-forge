@@ -25,12 +25,12 @@ def _tree(f, cx, base, k, dash=False, mark=None):
 
 
 def n01_pri(L):
-    f = Fig(660, 372, L)
-    x, y = _tree(f, 160, 300, 1.0, mark=24)
-    f.circle(500, 168, 136, heavy=True)
-    f.arrow(x + 13, y, 360, y)
-    _tree(f, 500, 262, 0.80, dash=True)
-    f.text(160, 344, ("השורש ושלושים וששה פירותיו", "The root and its thirty-six fruits"), 16, bold=True)
-    f.text(500, 330, ("בפועל: פרי אחד", "In act: one fruit"), 16, bold=True)
-    f.text(500, 354, ("בכח: שורש, אילן וכל הפירות", "In potential: root, tree and all the fruit"), 15, soft=True)
+    f = Fig(660, 300, L)
+    x, y = _tree(f, 160, 236, 0.84, mark=24)
+    f.circle(500, 126, 118, heavy=True)
+    f.arrow(x + 12, y, 377, y)
+    _tree(f, 500, 206, 0.69, dash=True)
+    f.text(160, 280, ("השורש ושלושים וששה פירותיו", "The root and its thirty-six fruits"), 16, bold=True)
+    f.text(500, 266, ("בפועל: פרי אחד", "In act: one fruit"), 16, bold=True)
+    f.text(500, 288, ("בכח: שורש, אילן וכל הפירות", "In potential: root, tree and all the fruit"), 15, soft=True)
     return f

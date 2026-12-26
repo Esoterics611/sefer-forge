@@ -5,7 +5,7 @@
 @nefesh 1.1
 “Happy is the man who has found wisdom, the man who draws out understanding” (Proverbs 3:13). “Coral and crystal will not be mentioned, and the drawing up of wisdom is above pearls” (Job 28:18). “For wisdom is better than pearls, and all desirable things do not equal her” (Proverbs 8:11). “She is more precious than pearls, and all your desirable things do not equal her” (Proverbs 3:15).
 
-Coral and crystal are precious things, and the verse says that beside wisdom they are not to be mentioned. The last two verses are almost the same: one has “desirable things” (חפצים) and the other “your desirable things” (חפציך). The Rav, the Rambam, brings what the Sages said of this:
+Coral and crystal are precious things, and the verse says that beside wisdom they are not to be mentioned. The last two verses are almost the same: one has “desirable things” (חפצים) and the other “your desirable things” (חפציך). Of this it is written in the *Guide for the Perplexed*:
 
 > … “desirable things”: these are commandments and good deeds; “your desirable things”: these are precious stones and pearls … {{moreh 3.54.11}}
 
@@ -16,7 +16,7 @@ Even commandments and good deeds do not equal wisdom. And the wisdom that is mea
 @nefesh 1.2 עד: ר' אברהם בעל המורה
 An opening to thirty-six secrets of the Torah. These are the secrets of the *Guide for the Perplexed*, which Rabbi Abraham, master of the *Guide*, revealed.
 
-Rabbi Abraham is the author, Rabbi Abraham Abulafia. The *Guide for the Perplexed*, written by the Rambam, Rabbi Moses ben Maimon (Maimonides), explains the hard names and the parables in the books of the prophets {{moreh 0.4}}, {{moreh 0.6}}, and the secrets of the Torah it hints at and does not say outright. In this book the Rambam is called “the Rav” (paragraph 17).
+Rabbi Abraham is the author, Rabbi Abraham Abulafia. The *Guide for the Perplexed*, written by the Rambam, Rabbi Moses ben Maimon (Maimonides), explains the hard names and the parables in the books of the prophets {{moreh 0.4}}, and the secrets of the Torah it hints at and does not say outright. In this book the Rambam is called “the Rav” (paragraph 17).
 
 @| חיו לעד שוכני עפר
 If only the eyes of man were seeing \
@@ -34,7 +34,7 @@ Job too testified of himself that he did not trust in wealth: “if I have made 
 @| והיה שם מסלול ודרך
 And He before whom every knee shall bow, seeing that gold made me work with crushing labor, set between me and it the worth of your book, and a highway was there, and a way.
 
-“To Me every knee shall bow,” God says (Isaiah 45:23). “With crushing labor” is said of Israel’s work in Egypt (Exodus 1:13): the chase after gold is slavery. And the way out of it, too, is written in the language of redemption. Of the “highway and a way” the prophet says “and it will be called the holy way,” and “the redeemed will walk there” (Isaiah 35:8-9).
+“To Me every knee shall bow,” God says (Isaiah 45:23). “With crushing labor” is said of Israel’s work in Egypt (Exodus 1:13): the chase after gold is slavery. And the way out of it, which came by a book, is also written in the language of redemption. Of the “highway and a way” the prophet says “and it will be called the holy way,” and “the redeemed will walk there” (Isaiah 35:8-9).
 
 @| פרוצה אין חומה
 And He taught me and said to me: “The fear of the LORD, that is wisdom, and to turn from evil is understanding” (Job 28:28) and good counsel. Why chase after a body without breath, warm yourself at what cannot stand, and shelter in the shadow of a breached city that has no wall?
@@ -232,7 +232,7 @@ And her three witnesses are the world, and the soul, and the year. And because t
 
 > … for as the powers of the body grow weak and the fire of the cravings goes out, the intellect grows strong and its light increases, and its grasp is made pure, and it rejoices in what it has grasped … {{moreh 3.51.21}}
 
-The First Cause is God, from whom is all that is. The life of the soul hangs on Him, and the body neither gives it nor takes it away. Of the delight in it the Sages said: [“the righteous sit with their crowns on their heads and take joy in the radiance of the Shekhinah”]{he="צדיקים יושבין ועטרותיהם בראשיהם ונהנים מזיו השכינה" at="berakhot 17.1.12"}.
+The First Cause is God, from whom is all that is. The life of the soul hangs on Him, and the body neither gives it nor takes it away. Of the delight in it the Sages said: [“the righteous sit with their crowns on their heads and take joy in the radiance of the Shekhinah”]{he="צדיקים יושבין ועטרותיהם בראשיהם ונהנים מזיו השכינה" at="berakhot 17.1.12"}. The Shekhinah is the light that God creates and causes to dwell in a place {{moreh 1.25.3}}.
 
 ## A Fruit That Holds the Whole Tree
 
@@ -292,7 +292,7 @@ And when the holy Rav felt what he felt of this evil matter, which was very fore
 Israel was chosen in order to know God. The Rav saw that even “those who make themselves wise,” who were thought to be its wise men, were turning in the wheel of cravings like those who were not chosen for this.
 
 @| לחבר הספר הנכבד ההוא
-He was moved to this by the compelling force of that true overflow from above, of Him who chose us from every people and tongue, to compose that honored book.
+He was moved to this by the compelling force of that true overflow from above, which chose us from every people and tongue, to compose that honored book.
 
 > … and it may be that what flows upon him is of such a measure that it moves him by necessity to compose and to teach … {{moreh 2.37.4}}
 
@@ -321,7 +321,7 @@ So the two extremes are bad: to reveal what ought to be covered, and to cover wh
 @| וכל מחשבה בלעדם מחשבת שוא
 And that is to hint with hints that are near to the mind, because minds differ, and because the matters are deep and their height is so fine. Every good apart from them is evil, and every height without them is lowness, and every thought without them is an empty thought.
 
-“Minds differ”: people are not equal in what they understand. A hint fits them all: one who has knowledge finds the matter in it, and one who has none is not harmed, because he does not see that anything has been said.
+“Minds differ”: people are not equal in what they understand. A hint fits them all: one who has knowledge finds the matter in it, and one who has none is not harmed, because he does not see that anything has been said {{moreh 3.0.5}}.
 
 @| לטוב לנו כל הימים לחיותינו כיום הזה
 But to grasp the depth of them is the highest height, “for our good all the days, to keep us alive as on this day” (Deuteronomy 6:24).
