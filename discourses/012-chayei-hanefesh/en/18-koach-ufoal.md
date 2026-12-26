@@ -89,7 +89,7 @@ And the higher soul is called the Assembly of Israel, whose providence is over u
 For it cannot be that a man is righteous and wicked together at one time. That is why God is one who bears “iniquity and transgression and sin” (Exodus 34:7).
 
 @| בסוד פקידה
-And this is so even though He visits the iniquity of the fathers upon the children and upon the third generation, and so on, as the Rav was mentioned in the first part, in the secret of visiting.
+And this is so even though He visits the iniquity of the fathers upon the children and upon the third generation, and so on, as was mentioned, [in the name of] the Rav, in the first part, in the secret of visiting.
 
 One who was wicked and has become righteous is not wicked now, for two opposites are not found together in one bearer. The wickedness that was in him in act has gone back to potential, and so there is room for his iniquity to be borne away. And in the secret of visiting he wrote that God punishes only one who has sinned very much {{nefesh 6.13}}.
 

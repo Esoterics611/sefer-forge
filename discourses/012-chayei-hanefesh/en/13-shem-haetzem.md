@@ -76,7 +76,7 @@ And you should know that of these, four were chosen to be a name for God, blesse
 @| מה שאין כן בשאר אותיות
 And when a thing is hidden, it is right that from it another hidden thing should be understood. And although these too are revealed, even so they will be called both revealed and hidden, and this is not so of the rest of the letters.
 
-א, ה, ו and י are four of the serving letters. Every other letter is heard when it is read. These are at times heard, and at times written and not heard, like the א in ראש (*rosh*, head). So they are fit for the name of One whose deeds are revealed and who is Himself hidden. And the “other hidden thing” is what he will say now: from what is hidden in man, what is hidden in the world will be understood.
+א, ה, ו and י are four of the serving letters. “Sweet” (נעימים) seems to stand for “hidden” (נעלמים), for the next sentence goes on, “And when a thing is hidden.” Every other letter is heard when it is read. These are at times heard, and at times written and not heard, like the א in ראש (*rosh*, head). So they are fit for the name of One whose deeds are revealed and who is Himself hidden. And the “other hidden thing” is what he will say now: from what is hidden in man, what is hidden in the world will be understood.
 
 @| הוא האלוה ית' שמו
 And know that the body is revealed and the soul is hidden, and here they are joined together. And the world is a revealed body, and its soul, by way of a parable, is hidden; and that is the First Cause, and He is God, blessed be His Name.
@@ -160,7 +160,7 @@ And because matter is not found without form, and a natural form is not found wi
 And therefore half of it is as all of it, for in truth its half will not be found unless all of it is found, and when its half is found all of it will be found.
 
 @| זוהר זך ונקי וטהור נשפע מהשם
-And therefore half the Name is as all the Name, and so are הוד and אב, and form and matter. And here הוד is a created radiance; it is light, and the glory of the LORD, a shining that is pure and clean and clear, flowing from God.
+And therefore half the Name is as all the Name, and so are the splendor (הוד) and [the mist (אד)], and form and matter. And here הוד is a created radiance; it is light, and the glory of the LORD, a shining that is pure and clean and clear, flowing from God.
 
 Matter is never found without form, nor the mist without its splendor, and so one who has found the one has found both. So it is with the Name: two letters of it, י״ה, are a whole name. And splendor is “a created radiance,” a light that God creates to show His greatness, and it is not God Himself {{moreh 1.64.2}}.
 

@@ -99,7 +99,7 @@ So, if it is so, the difference between them is great on many sides. Yet it too 
 The ה of “the sixth” (הששי) and the ה of “the seventh” (השביעי), which are added to the number that tells their place in time, come to point out that the two share in the creation: for in this one is the ה that says “the,” and in that one too is the ה that says “the.”
 
 @.
-But the day of Shabbat alone is holy to the LORD, as it is written, “And the seventh day is Shabbat to the LORD your God” (Exodus 20:10), who blessed it and made it holy, because on it He rested and drew breath.
+But the day of Shabbat alone is holy to the LORD, as it is written, “And the seventh day is Shabbat to the LORD your God” (Exodus 20:10), who blessed it and made it holy, because on it He rested and was refreshed.
 
 Of the first five days it is written “a second day,” “a third day,” without the ה that is the word “the.” Only “the sixth day” (Genesis 1:31) and “the seventh day” (Genesis 2:3) have it. One letter is shared by the last weekday and the holy day, and it ties them together.
 
@@ -132,9 +132,9 @@ So the intellects are the hands, which act, and the spheres are the feet, which 
 So too we bless over a good scent. We smell it with the breath of our nostrils, to point to “and He breathed into his nostrils the breath of life” (Genesis 2:7),
 
 @| שבנו חול כבתחילה
-and to “He rested and drew breath” (Exodus 31:17): that an added soul was given to us when Shabbat came in, and it goes out when Shabbat goes out, and parts from us. For its sake we were holy, and when it goes out we are weekday again as at first.
+and to “He rested and was refreshed” (Exodus 31:17): that an added soul was given to us when Shabbat came in, and it goes out when Shabbat goes out, and parts from us. For its sake we were holy, and when it goes out we are weekday again as at first.
 
-“Drew breath” (וינפש) is from the word soul (נפש): with Shabbat a soul is added in a person, and so he himself is holy on that day and weekday after it. At Havdalah he smells spices, and the breath he draws reminds him where his soul came from.
+“Was refreshed” (וינפש) is from the word soul (נפש): with Shabbat a soul is added in a person, and so he himself is holy on that day and weekday after it. At Havdalah he smells spices, and the breath he draws reminds him where his soul came from.
 
 @| מה יאכל בשבת
 From this you will already understand the secret of Shabbat, made plain (מפורש), which is in the Explicit Name (שם המפורש), with explanation enough for one who understands. For one who has not prepared on the eve of Shabbat, what will he eat on Shabbat?
@@ -488,7 +488,7 @@ Therefore “his hands were faith (אמונה) until the sun went down” (Exodu
 @.
 Its matter is the passing away of Amalek's power: Moses would lift his palms upward to annul him by his known prayer, which is called faith. For faith is not the matter that is said with the mouth, but the matter that is pictured in the soul, as the Rav mentioned in chapter 49 of the first part.
 
-> Know, you who study this treatise of mine, that belief is not the matter that is said with the mouth, but the matter that is pictured in the soul, when it is believed that it is so as it has been pictured. {{moreh 1.50.1}}
+> Know, you who study this treatise of mine, that belief is not the thing said with the mouth, but the thing pictured in the soul, when one believes of it that it is so, as it was pictured. {{moreh 1.50.1}}
 
 Amalek is “for depth,” downward, and he prevails when the hands go down. The raised hands are called faith in the verse, and it is not written that Moses said anything. From this one learns what faith is: a man who says with his mouth that he believes, and has in his soul no picture of what he has said, does not yet believe. First he must understand the thing until it is pictured in him, and then believe that it is so.
 
@@ -700,4 +700,4 @@ Although they despised My statutes and their soul loathed My judgments, and they
 @.
 Know that commandments, in the tongue of the Targum, are *pikudaya* (פקודייא), and so too in the Hebrew tongue: “The precepts (פקודי) of the LORD are upright” (Psalms 19:9). Understand all of it in this way.
 
-They despised and loathed, and He “has not despised and has not loathed”: the covenant does not hang on their deeds, and their deeds are visited within it. The commandments too are called by the word for visiting, פקודים: what was given into a man's hand to keep, and for which he is visited.
+They despised and loathed, and He says, “I have not despised them and I have not loathed them”: the covenant does not hang on their deeds, and their deeds are visited within it. The commandments too are called by the word for visiting, פקודים: what was given into a man's hand to keep, and for which he is visited.

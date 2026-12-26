@@ -352,7 +352,7 @@ The four words come one after another in God’s speech to Moses: “I will brin
 @| בחלק ב' בפרק ל'
 And therefore in the taking there is, “And I will take you to Me as a people, and I will be your God, and you shall know that I am the LORD your God” (Exodus 6:7). And this is the secret of the divine degree that is in man: “And the LORD God took the man” (Genesis 2:15), which the Rav, of blessed memory, explained as “He raised him up”; that is, He raised the degree of his being; in chapter 30 of the second part.
 
-> … “And the Lord God took the man,” He raised him up … they did not say this to mean that He lifted him from one place and set him down in another, but that He raised the degree of his being … {{moreh 2.30.26}}
+> … “And the LORD God took the man,” He raised him up … they did not say this to mean that He lifted him from one place and set him down in another, but that He raised the degree of his being … {{moreh 2.30.26}}
 
 The taking of Israel is also such a raising, and what is in it is knowledge: “and you shall know that I am the LORD your God.”
 

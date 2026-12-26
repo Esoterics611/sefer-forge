@@ -68,7 +68,7 @@ parts:
   - {label: "חלק ראשון", title: "יום מועד", line: {at: nefesh 10.4, text: "ואין אלהות בדמיונות השקריות כי אם באמיתיות הנודעים במופתים ברורים", breaks: ["כי אם"]}, numbered: false, files: [02-petach-chelek-1.md]}
   - restart: true
     files: [03-tzelem-udmut.md, 04-shituf-shem-ben.md, 05-hakise.md, 06-pekida-uzechira.md, 07-hatchala-vesiba.md, 08-malach-vesechel.md, 09-panim-veachor.md, 10-chayei-hanefesh.md, 11-kenafayim.md, 12-shem-hatoar.md, 13-shem-haetzem.md, 14-dibur.md, 15-memshelet-harochev.md, 16-bilbul-hadatot.md]
-  - {label: "חלק שני", title: "יום שבת", line: {at: nefesh 29.2, text: "הנבואה היא עניין שכולו אהבה"}, numbered: false, files: [17-petach-chelek-2.md]}
+  - {label: "חלק שני", title: "יום שבת", line: {at: nefesh 29.2, text: "הנבואה היא עניין שכולו אהבה ליי' אחד"}, numbered: false, files: [17-petach-chelek-2.md]}
   - restart: true
     files: [18-koach-ufoal.md, 19-hashevach-haamiti.md, 20-shefa.md, 21-chidush-haolam.md, 22-maase-bereshit.md, 23-shamayim-vaaretz.md, 24-kriat-shem.md, 25-avnei-shayish.md, 26-mayim-elyonim.md, 27-gan-eden.md, 28-moed-shabbat-kipur.md, 29-hanevua.md]
   - {label: "חלק שלישי", title: "יום כפור", line: {at: nefesh 40.6, text: "ודע וחקור שלא נשאר לך דרך בינך ובין אלהים כי אם אחת מיוחדת לבדה", breaks: ["כי אם אחת"]}, numbered: false, files: [30-petach-chelek-3.md]}

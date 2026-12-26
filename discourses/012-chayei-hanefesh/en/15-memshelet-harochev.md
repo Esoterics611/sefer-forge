@@ -84,4 +84,4 @@ And He pours His light upon it, and with this it is the beginning of every body 
 He is separate, and His light flows. “In the beginning” does not say what was first in time. A “beginning” is that from which all the rest comes, like the heart in a living thing {{moreh 2.30.1}}. The beginning of every body and of every motion is *Aravot*: when it moves, all that is within it moves with it {{moreh 1.70.3}}. So the verse is read in this way: by a beginning, which is *Aravot*, God created the heavens and the earth.
 
 @.
-And the other matters of this secret are understood from the words of the Rav, of blessed memory,
+And the other matters of this secret are understood from the words of the Rav, of blessed memory.

@@ -68,7 +68,7 @@ And he said further, at the end of his introduction: “But with most parables l
 @| הראות והנראה אלה דבריו ג"כ
 “And my saying that it is a parable will be like someone taking away the thing that stands between the sight and what is seen.” These too are his words.
 
-When something stands between the eye and what it looks at, there is no need to bring the eye light or to explain anything to it. One takes away what stands between, and it sees. So it is with the reader: as long as he thought that the words were as their plain sense has it, he looked for nothing in them, and once he is told that they are a parable, he understands what they were said about. And the whole is enough for him. The straying woman in the book of Proverbs is a warning against the desires, and there is no need to look for a hint in every word she says {{moreh 0.25}}.
+When something stands between the eye and what it looks at, there is no need to bring the eye light or to explain anything to it. One takes away what stands between, and it sees. So it is with the reader: as long as he thought that the words were as their plain sense has it, he looked for nothing in them, and once he is told that they are a parable, he understands what they were said about. And the whole is enough for him. The harlot in the book of Proverbs is a warning against the desires, and there is no need to look for a hint in every word she says {{moreh 0.25}}.
 
 ## When the Letters of One Name Are Another Name
 

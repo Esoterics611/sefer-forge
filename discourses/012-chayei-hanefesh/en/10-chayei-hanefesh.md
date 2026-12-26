@@ -469,7 +469,7 @@ And so they are the ones who testify, further, that the highest degree and the g
 @| כהם רבו מספור
 And this is its saying, “In all your ways know Him, and He will make your paths straight” (Proverbs 3:6). And it is written, “to understand and to know Me” (Jeremiah 9:23); “for all of them will know Me” (Jeremiah 31:34). And those like them are too many to count.
 
-The verses came in three orders: that He is to be sought, that the lack of His knowledge is the evil over which the prophets cried out, and that His knowledge is the reward.
+The verses came in three orders: that He is to be sought, that the lack of the knowledge of Him is the evil over which the prophets cried out, and that the knowledge of Him is the reward.
 
 ## The Life of the Soul and Its Death
 
