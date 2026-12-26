@@ -15,6 +15,7 @@
 | 2026-12-26 | Publishing what there is | "summarize where we're at, publish what you have": the draft on the site and in `main` now holds 35 of the 36 secrets | Ronnie, in his own words |
 | 2026-12-26 | The critics and what is left | "do the critics and everything else now using only 1 agent and take your time, we don't have tokens to waste this week": one agent at a time, each chapter read once | Ronnie |
 | 2026-12-26 | Publishing the finished book | "publish the finished book to the site when it's done": his approval, given in advance, for the site, once it is done (the text whole, the critic's reading, the printing and the look at the pages) | Ronnie, in his own words |
+| 2026-12-26 | A document for his programmer friends | "at the end, after merging and publishing etc. give me a document I can share with programmer friends about how we do it in this repo and especially in the latest discourses - how do we overcome the AI slop and hallucinations, mistakes, through the rigor, structure and tools in this repo" | Ronnie |
 
 ## Waiting for him
 - Nothing now. (`main`: the earlier drafts were merged at his word; the finished book is merged with its publishing, as those were, and he is told.)

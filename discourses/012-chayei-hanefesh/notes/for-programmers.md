@@ -1,0 +1,8 @@
+# Raw material for the document for programmers (kept as the work goes; the document is written at the end)
+
+- Writers: 11 agents, 40 chapters, ~5.9M agent tokens in all; each about 550-650k. Critics: ~260k a part, 6 parts.
+- Critic 1 (chapters 1-5, 7): 14 errors of meaning, 11 bare stretches, 2 things not in the sources, in text whose every script check was green.
+- Critic 2 (6, 8-10): 7 errors of meaning, 4 passed over in silence, 2 of the writer's own.
+- Green proof, wrong page: a grey box swallowed the text under it; the contents lost all page numbers after part one.
+- A sum of a writer's own (הדשן = שטן) taken off; one that Abulafia sends the reader to (שמיטה = השטן, 364) found after an earlier pass had it "not found".
+- "63 paragraphs" said, 56 counted. Eleven agents at once emptied the token window before one chapter stood.
