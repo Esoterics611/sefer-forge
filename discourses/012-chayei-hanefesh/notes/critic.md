@@ -1,20 +1,32 @@
-# The critic's reading of a chapter (by one who did not write it)
+# The critic's reading (by one who did not write the chapter)
 
-Read first: `docs/guardrails.md`; `notes/brief.md` (what a chapter must be); `notes/terms.md`; the model `he/03`, `en/03`; the writer's `notes/found/NN.md`.
-Your question is **what is wrong**, not what is fine. A writer's work, a script's "0 errors" and the understanding file are not proof: the source is (`n12.py text N`, `n12.py guide …`).
+Ronnie, 2026-12-26: one agent, take your time, no tokens wasted. So: **each chapter is read once, whole, slowly, on its sheet**, and corrected in one step. Everything needed is here and in
+`notes/terms.md`; do not read the brief, the guardrails, understanding.md or the found files unless a doubt sends you to one line of them (grep).
 
-## Three readings of each chapter
-1. **The Hebrew against the source.** The section open, stretch by stretch. For every line of explanation: where does the text, the Rambam or a verse say this? Is that what the words mean, in their place? Is a harder or less comfortable
-   thing said more softly than he says it? Does a piece end inside a sentence? Is a hard sentence left bare? Is anything said twice, padded, or built for effect? Are the numbers he builds on computed and told rightly? Is the drawing true to the text?
-2. **The English against the Hebrew**, clause by clause. This is a translation of a book: each clause there, none added, the subject of each verb right, "he" and "it" clear, negations kept, verses at their places. The commonest faults: a clause skipped in a long sentence;
-   "כי" or "ואם" read the wrong way; a quotation begun or ended in the wrong place; a term rendered in two ways. Then the explanation: does it say what the Hebrew one says, in English a person would write?
-3. **As the student**: only the English, then only the Hebrew, from the first word, someone who never opened the Guide. Where does he stop? Which word was never explained in this chapter? Can he say at the end what it teaches a person to believe and to do? Does any sentence sound generated
-   (praise, "not X but Y", three-part flourishes, a question asked to be answered, "this shows that", empty connecting lines)?
-Then the pages: `n12.py print N`, every page of both looked at: a gap, a torn table, a heading alone at the foot, a figure too small or wrong.
+The work: Rabbi Abraham Abulafia's חיי הנפש, the whole text explained for a student who never opened the Guide or a book of Kabbalah, for **teaching faith**, in Hebrew and in English. The writers
+checked their own chapters by script (every letter there, quotations and sums exact) and looked at the pages. What a script cannot see is yours: **what is wrong?**
 
-## What you do with what you find
-- **Correct it yourself**, in the chapter's own style, both languages together (they stay block for block the same); a figure in `figures/fNN.py`. An error of meaning always; wording only where it is really better: a review never makes the work worse, and what is good is left alone.
-- After the last change: `n12.py check N` holds, `n12.py print N`, and the changed pages looked at again; `n12.py done …`.
-- Write `notes/found/NN-critic.md`: a table `| place | what was wrong | what was done |`, each finding on a line, errors of meaning first; then what is still open. Honest counts.
-- Same rules of the house as the writers: only your chapters; no git; no shared files; short commands. A thing that repeats across chapters, or a fault in the frame, goes into your report.
-- Your report: per chapter, the number of errors of meaning, omissions, inventions and stretches left bare that you found and corrected; the two or three worst; what is open.
+## The steps, for each chapter
+1. `python3 discourses/012-chayei-hanefesh/notes/n12.py sheet N` writes the sheet and prints its path (long chapters in parts); Read it whole, once. T = a piece of Abulafia's text, `=` its English;
+   PARA, RAMBAM, BOX, TABLE, FIG, LIST = the explanation, Hebrew, then `=` English.
+2. While reading, ask of each piece, in this order:
+   - **English of the text**: every clause there, none added, none softened; who does what to whom right; negations; "כי", "ואם", "אלא" read rightly; a quotation begun and ended in its place; the term of terms.md. The Hebrew is hard: where the English
+     is smooth and the Hebrew is not, look twice.
+   - **The explanation**: is it what the words mean here? Does the text, the Rambam or a verse say it? A sentence that only the writer says: out. The same thing said twice, padding, a line for effect: out. A hard sentence of the text left with nothing under it, or a
+     word a student does not know, never explained in the chapter: one or two exact sentences in. Say plainly what he says, also where it is not comfortable.
+   - **The two editions**: does the English explanation say what the Hebrew one says?
+   - A doubt about a place in the Rambam, a verse, a number: `n12.py guide 1.70.4`, `python3 scripts/tanakh.py "..."`, `n12.py num "..."`. Nothing from memory.
+3. Correct all of it in **one** python script of exact replacements over `he/NN-….md` and `en/NN-….md` (assert that each old text is found once). The two files stay block for block the same: a paragraph added or taken out goes in both. Text pieces in Hebrew are directives and are not
+   changed (a cut may be moved, in both files). Fix only what is wrong or clearly better; good work is left alone.
+4. `n12.py check N` once; if it fails, correct and check again. Then `n12.py done N.1 N.2 …`. No printing and no looking at pages: that is done once for the whole book at the end. If a correction changes a figure, say so in the findings.
+5. `notes/found/NN-critic.md`: `| place | what was wrong | what was done |`, a line each, errors of meaning first; then what is still open. Short.
+
+## Economy
+Few turns: sheet and Read; then one call with the script, the check, `done` and the findings file. Two short chapters can go together. No re-reading of files, no whole-book builds, no git, no other agent's files.
+
+## Also, where it falls to you
+- 6: the references to the Talmud written in words are now in the library: `{{rosh 18.1.5}}` and so on (`grep` the segment in sources/chazal/bavli.he.json through scripts/sourcelib); 6.9-6.10: the paragraph number falls inside a sentence, cut so that it reads well.
+- 36: "repentance" → "return", "by accident" → "by chance" (terms.md). 17-20 (English): words of the chapter itself quoted in the explanation get their address back, `“…” {{nefesh 18.2}}`; inside its own chapter it prints only (§2). 10.8: one inference is the writer's
+  own (that the proof answers whether the soul is an element): keep it only if his words carry it. 29.2 "והתלמוד כבר אמר אפילו לזקנים": כבר or כבד? 3: "a living being that is circumcised" for חי שמל.
+
+Your report at the end: for each chapter, how many errors of meaning, omissions, inventions and bare stretches were found and corrected; the worst ones; what is open. Plainly.

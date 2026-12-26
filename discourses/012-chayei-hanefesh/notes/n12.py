@@ -6,6 +6,7 @@
     ... n12.py num "צלם ודמות" "למוד מצות"                                the number of each phrase (and whether two have the same letters)
     ... n12.py check 8                                                   everything a script can check in chapter 8, Hebrew and English
     ... n12.py print 8                                                   prints both PDFs, proofs them, and makes pictures of the pages, two to a picture
+    ... n12.py sheet 8                                                   the critic's sheet: each piece of the text, its English under it, and the explanation in both languages, once, numbered
     ... n12.py written                                                   ◐ in both trackers at every paragraph that is on disk and not yet checked; how many stand
     ... n12.py done 8.1 8.2                                              marks these paragraphs checked in both trackers (after `check`)
 """
@@ -108,6 +109,40 @@ def main(a: list[str]) -> int:
                     f = LOOK / f"{pdf.stem}-p{i + 1:02}.png"
                     pg.get_pixmap().save(f)
                     print(f"  look: {f}")
+    elif what == "sheet":
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("bce", ROOT / "scripts" / "build-course-en.py")
+        e = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(e)
+        n = int(rest[0])
+        he, en = (e.blocks(chapter(n, ed).read_text(encoding="utf-8")) for ed in ("he", "en"))
+        pos: dict[str, int] = {}
+        out: list[str] = []
+        for i, (h, x) in enumerate(zip(he, en), 1):
+            if h["k"] == "piece":
+                t = re.sub("[\u0591-\u05c7]", "", S.text("chayei-hanefesh-pdf", h["at"]))
+                a0 = pos.get(h["at"], 0)
+                end = S.locate(t, h["upto"], a0)[1] if h["upto"] else len(t)
+                pos[h["at"]] = end
+                out.append(f"{i} T[{h['at']}] {t[a0:end].strip()}\n   = {' '.join(x['body'].split())}")
+            elif h["k"] == "head":
+                out.append(f"\n{i} ## {h['t']} | {x['t']}")
+            elif h["k"] == "quote":
+                out.append(f"{i} RAMBAM {' '.join(h['raw'].replace('>', '').split())}\n   = {' '.join(x['raw'].replace('>', '').split())}")
+            else:
+                out.append(f"{i} {h['k'].upper()} {' '.join(h['raw'].split())}\n   = {' '.join(x['raw'].split())}")
+        folder, size, part = LOOK.parent / "sheets", 0, [[]]
+        folder.mkdir(parents=True, exist_ok=True)
+        for x in out:                                          # parts that one reading holds whole
+            if size + len(x.encode()) > 48000:
+                part.append([])
+                size = 0
+            part[-1].append(x)
+            size += len(x.encode())
+        for k, x in enumerate(part, 1):
+            f = folder / f"{n:02}-{k}.txt"
+            f.write_text("\n".join(x) + "\n", encoding="utf-8")
+            print(f)
     elif what == "written":
         import fcntl
         for ed in ("he", "en"):

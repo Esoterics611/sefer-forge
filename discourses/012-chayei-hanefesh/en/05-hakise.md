@@ -39,7 +39,7 @@ And this is a witness to the intellect, by sense as well, that this body had bee
 While a man lives, his body and his soul seem to be one thing. When he dies, the eye sees a body in which something is missing. The body was the carrier, and the soul was what it carried. Wherever there is a carrier and a thing carried there are two, and what is made of the two is composed. On this the proof in paragraph 4 will be built.
 
 @| הגופניות הם ג' מינין
-And if it is more than one, then all the more will that existing thing be composed; for the true compositions of bodies are of three kinds.
+And if it is more than one, then that existing thing will be all the more composed; for the true compositions of bodies are of three kinds.
 
 @| ורוח ומים ועפר
 And they are: the composition of a particular matter with a particular form; and this is the first composition. It is the composition of the matter of each one of the elements, regarded in its own truth, and they are fire, air, water and earth.
@@ -165,7 +165,7 @@ Rank is reached in two opposite ways. Among the lower beings, what is more compo
 And so, because of this, He is at the height of rank among the upper beings, and man is at the height of rank among the lower. And all this is as when it is said that God, blessed be He, sits upon a throne high and lifted up, and His hem fills the temple.
 
 @| כמראה אדם עליו מלמעלה
-And it said this for the same reason, that man too is in His likeness, blessed be He, in this matter; and therefore it is said, “And upon the likeness of the throne, like the look of a man upon it above” (Ezekiel 1:26).
+And it said too, for this reason, that man also is in His likeness, blessed be He, in this matter; and therefore it is said, “And upon the likeness of the throne, like the look of a man upon it above” (Ezekiel 1:26).
 
 In the first verse, from Isaiah (6:1), God is the one who sits, and in the verse from Ezekiel the likeness of a man is seen upon the throne. God is the highest among the upper beings and man is the highest among the lower, and this is the likeness between them. In both verses “throne” says: the one who is above all that is beneath him.
 
@@ -185,7 +185,7 @@ And of the two ranks that were mentioned, one is a human rank, and it is great r
 @.
 And although there are two more ranks for man as well, which are perfections for him, one of them is human only, and it is the beauty of the body and its strength; and the second is shared between the human and the divine, and it is the wisdom of the balanced traits, as this was explained in the third part, in chapter 54, which is the last. And we will speak of it, with God’s help, in the secret of the service of God out of love, which is the seal of this work.
 
-The Rav counts the four perfections from the lowest to the highest {{moreh 3.54.5-3.54.8}}, and for him kingship belongs to the first of them: [“and that a man should be a great king is of this kind”]{he="ושיהיה האדם מלך גדול – הוא מזה המין" at="moreh 3.54.5"}.
+The Rav, the Rambam, counts the four perfections from the lowest to the highest {{moreh 3.54.5-3.54.8}}, and for him kingship belongs to the first of them: [“and that a man should be a great king is of this kind”]{he="ושיהיה האדם מלך גדול – הוא מזה המין" at="moreh 3.54.5"}.
 
 | The perfection | What it is | Its place with the Rav |
 |---|---|---|
