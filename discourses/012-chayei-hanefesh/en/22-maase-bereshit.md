@@ -46,14 +46,12 @@ In Ezekiel the living beings stand below the firmament: “and over the heads of
 
 > … And so every “wing” that comes with the angels means hiding … that the cause of its being (I mean, the angel’s) is hidden and very much concealed, and that is “its face” … {{moreh 1.43.5}}
 
-The faces are the cause that they exist, and the wings are the cause that they move. Both are hidden from the eye. What is seen of a living being is a body, and what gives it its worth is what is not seen.
-
 ## Alive of Itself and Dead of Itself
 
 @| וכל מה שהורכב מן התחתון הוא ארצי ומת בעצם
 And in truth the whole intention is that all the Work of the Chariot teaches of the thing made from the first, lower matter. And all that was put together from the upper is heavenly, and alive of itself; and all that was put together from the lower is earthly, and dead of itself.
 
-In Hebrew “chariot” (מרכבה) too is from the word for putting together (הרכבה) {{nefesh 32.2}}: this work teaches of a thing that was put together. And there are two matters from which it can be put together, the matter of the heavens and the matter of the earth {{moreh 2.26.6}}. “Of itself” means by what the thing is, and not by what comes to it from outside. For a heavenly body, life belongs to what it is. An earthly body is dead on its own account, and if there is life in it, it came to it from elsewhere. From where it comes, he will say in the next secret {{nefesh 23.2}}.
+In Hebrew “chariot” (מרכבה) too is from the word for putting together (הרכבה) {{nefesh 32.2}}: this work teaches of a thing that was put together. And there are two matters from which it can be put together, the matter of the heavens and the matter of the earth. “The first, lower matter” is the Rav’s phrase on the verse “and under His feet something like a work of sapphire brightness” (Exodus 24:10): the white that is under the throne is the matter of the earth, and it was seen in the vision of prophecy {{moreh 2.26.6}}. So what is made from the lower matter belongs to the Work of the Chariot too. “Of itself” means by what the thing is, and not by what comes to it from outside. For a heavenly body, life belongs to what it is. An earthly body is dead on its own account, and if there is life in it, it came to it from elsewhere. From where it comes, he will say in the next secret {{nefesh 23.2}}.
 
 @.
 And further on we will explain this, in the secret that comes after this one; and it is this.

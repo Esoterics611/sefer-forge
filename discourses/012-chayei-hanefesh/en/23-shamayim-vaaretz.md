@@ -59,7 +59,7 @@ The four elements are fire, air, water and earth, and every body below the spher
 ## Life Comes from Above
 
 @| הוא מורה שהושפע עליהם מן העליונים
-And from this you will know that all the upper beings live, and all the lower are dead. And if there are living beings among the lower, this teaches that it was poured upon them from the upper.
+And from this you will know that all the upper beings live, and all the lower are dead. And if there is life in the lower, this teaches that it flowed upon them from the upper.
 
 > … “The upper ones live and the lower ones are dead”: here they have already made known that the heavens are living bodies, and not dead bodies like the elements … {{moreh 2.5.2}}
 

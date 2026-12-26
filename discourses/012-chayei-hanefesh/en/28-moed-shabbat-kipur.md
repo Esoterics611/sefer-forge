@@ -55,7 +55,7 @@ And know that freedom too is included, for so our Sages, of blessed memory, hint
 
 Of the tablets of the covenant it is said that the writing was “engraved on the tablets” (Exodus 32:16). The Sages read: freedom. The freedom of Passover is not whole with the going out of Egypt. It is whole in the Torah, and so the year goes from freedom to Torah, and from Torah to joy, and at its end the joy itself is in the Torah.
 
-## A Festival Is an Invitation
+## A Festival Is a Making Ready
 
 @| ובכח מצדנו
 And know that the name *moed* (מועד, festival) tells of making ready, and so do “holy” (קדש) and “time” (זמן). In all of them there is one and the same intention, and it is for a witness to the divine power, which acts: on its own side in act, and on our side in potential.
@@ -65,14 +65,14 @@ And know that the name *moed* (מועד, festival) tells of making ready, and so
 @| ותזמנון וזמן ידוע
 For *moed* (מועד) is from the language of “and I will meet with you there” (Exodus 25:22), and its Aramaic translation is “and I will appoint My word for you”; and so “holy”: “and make them holy today and tomorrow” (Exodus 19:10), “and you shall make them ready”; and “time” is a known time.
 
-Onkelos translated “and I will meet” with a word for appointing (זימון), and he translated “and make them holy” with the same word. So “festival,” “holy” and “time” say one thing: a place and an hour that were set for a meeting. At Mount Sinai Israel was commanded, “and make them holy today and tomorrow” (Exodus 19:10), to make themselves ready for two days before God would speak to them.
+Onkelos translated “and I will meet” with a word for appointing (זימון), and he translated “and make them holy” with the same word. So “festival,” “holy” and “time” say one thing, making ready: a place and an hour that were set for a meeting, and a man who makes himself ready for it. At Mount Sinai Israel was commanded, “and make them holy today and tomorrow” (Exodus 19:10), to make themselves ready for two days before God would speak to them.
 
 ## Why the Parts of the Book Are Named for the Days
 
 @| דעת ותבונה" (משלי ב' ו')
-And so it is clear why I called the first part “the Day of the Festival.” It is a parable, teaching of an invitation that is prepared and made ready, to receive what may come after it. And the readiness is threefold: “For the LORD gives wisdom; from His mouth come knowledge and understanding” (Proverbs 2:6).
+And so it is clear why I called the first part “the Day of the Festival.” It is a parable, teaching of a readiness that is prepared and set, to receive what may come after it. And the readiness is threefold: “For the LORD gives wisdom; from His mouth come knowledge and understanding” (Proverbs 2:6).
 
-The first part invites: it makes the reader ready to receive what will come after it, and does not yet give all. The readiness is threefold to answer what God gives in the verse: wisdom, knowledge and understanding.
+The first part is a making ready: it prepares the reader to receive what will come after it, and does not yet give all. The readiness is threefold to answer what God gives in the verse: wisdom, knowledge and understanding.
 
 @| כמו שיש ז' ימי בראשית משבת לשבת
 And I called the second part “the Day of Shabbat” because the Shabbatot of the year are many: they are seven sevens of Shabbatot from Rosh Hashanah to Rosh Hashanah, as there are seven days of creation from Shabbat to Shabbat.
@@ -88,7 +88,7 @@ And I called the third part “the Day of Atonement” because it is “a Shabba
 The Shabbatot are many, and the Day of Atonement is one. So is the third part, and so is the man for whom it is written: he is singled out because his readiness is whole, and in this he is like God, who is one.
 
 @| צריך שיהיה כולו קדש ליי' כציץ המכפר
-And this day is the one hinted at in the creation of “one day” (Genesis 1:5) that is singled out, and from it is prophecy, which is tenth in its secret. It is a day that is all of the soul, and all a Shabbat for the LORD; there is no food in it for bodies, but only food for mouths and for hearts, to make the souls whole. And as it is, so one who makes himself holy for the sake of Heaven must be all “holy to the LORD” (Exodus 28:36), like the gold plate that atones.
+And just as this day, hinted at in the creation of “one day” (Genesis 1:5) that is singled out, from which prophecy comes, and which is tenth in its secret, is a day that is all of the soul, and all a Shabbat for the LORD, with no food in it for bodies, but only food for mouths and for hearts, to make the souls whole: so one who makes himself holy for the sake of Heaven must be all “holy to the LORD” (Exodus 28:36), like the gold plate that atones.
 
 > … And so every pleasure of the body is forbidden on it, and all toil for the good of the body … {{moreh 3.43.3}}
 

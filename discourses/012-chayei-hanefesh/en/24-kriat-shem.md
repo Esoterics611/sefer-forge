@@ -34,7 +34,7 @@ For it is written, “For with You is the source of life; in Your light we see l
 
 > … “In Your light we see light” is this very matter: for by the overflow of the intellect that flowed from You, we understand and are set straight and grasp the intellect … {{moreh 2.12.5}}
 
-Light cannot be seen by any other light. So it is with the intellect: man understands God by the overflow of the intellect that God poured on him, and not by a power that he has of himself.
+Man understands God by the overflow of the intellect that God poured on him, and not by a power that he has of himself.
 
 @| "אור זרוע לצדיק ולישרי לב שמחה" (תהלים צז' יא')
 “And the path of the righteous is like the light of dawn, that grows brighter and brighter until the full day” (Proverbs 4:18). “Light is sown for the righteous, and joy for the upright in heart” (Psalms 97:11).
@@ -46,7 +46,7 @@ The righteous man does not receive all the light at once. His light grows bright
 @| "להאיר להם ללכת יומם ולילה" (שמות יג' כא')
 “If My covenant with day and night did not stand” (Jeremiah 33:25). “And you shall meditate on it day and night” (Joshua 1:8). “To give them light, so that they could go by day and by night” (Exodus 13:21).
 
-“Day and night” comes in all three verses: in the covenant, in the study of the Torah, and on the way that Israel went in the wilderness. In each of them the night is found beside the day. The reason comes at once:
+“Day and night” comes in all three verses: in the covenant, in the study of the Torah, and on the way that Israel went in the wilderness. In each of them the night is found beside the day.
 
 @| וכשיושגו ישובו אור יום
 And this is because there are in the Torah and in wisdom things that are withheld from the one who looks into them. At the beginning of thought He called them darkness and night; and when they are grasped, they turn into light and day.
@@ -56,7 +56,7 @@ And this is because there are in the Torah and in wisdom things that are withhel
 @| "ולילה כיום יאיר כחשיכה כאורה" (תהלים קלט' יב')
 “And the night shines like the day; darkness is as light” (Psalms 139:12).
 
-This verse is said of God: “Even darkness is not dark to You” (Psalms 139:12). Before Him there is no night at all, and the man who grasps comes near to this little by little, as one more thing of his night becomes day.
+This verse is said of God: “Even darkness is not dark to You” (Psalms 139:12). Before Him there is no night at all. And in the first secret he said it of the rank of Moses too, “until the night is to him equal to the bright day that gives light” {{nefesh 18.4}}.
 
 @.
 And from these the rest will be understood, and we have already explained some of them.

@@ -80,7 +80,7 @@ And the secret is that fire acts in spirit, and spirit acts in fire: in spirit t
 @.
 And all this is the true secret of the whole formation and of what it is; and so it is among things of the spirit as it is among bodies, in a hidden way. For in this is what is in that, and in that is what is in this. Understand this, “for this is the whole of man” (Ecclesiastes 12:13).
 
-From the letters he passes to things. Fire, spirit (which is also wind) and water are the elements of the world, and in each of them the power of the other is found. So it is also in what has no body, but there it is hidden from the eye. “In this is what is in that” is the rule he learned from the wheel: there is no thing in the world that stands alone. And he ends in the words of Ecclesiastes: “Fear God and keep His commandments, for this is the whole of man” (Ecclesiastes 12:13).
+From the letters he passes to things. Fire, spirit (which is also wind) and water are the elements of the world, and in each of them the power of the other is found. So it is also in what has no body, but there it is hidden from the eye. “In this is what is in that” is the rule he learned from the wheel. And he ends in the words of Ecclesiastes: “Fear God and keep His commandments, for this is the whole of man” (Ecclesiastes 12:13).
 
 ## Two Stones and the Builders of the Tower
 
@@ -138,7 +138,7 @@ This is when you compare it with the being of God, blessed be He, who is all lig
 
 ![Light with no darkness in it is God’s alone](figures/n25_or.svg)
 
-In the next paragraph he calls the darkness “ignorance,” the opposite of wisdom, what is not known. With God there is nothing that is not known. An angel is light when he is compared with man, and there is darkness in him when he is compared with God. So there is no being, however high, of whom one may say what is said of God.
+The darkness is “ignorance,” the opposite of wisdom: what is not known. With God there is nothing that is not known. An angel is light when he is compared with man, and there is darkness in him when he is compared with God. So there is no being, however high, of whom one may say what is said of God.
 
 @.
 And I cannot uncover more, for I have gone past the limit.

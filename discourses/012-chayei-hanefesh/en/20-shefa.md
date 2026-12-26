@@ -31,4 +31,4 @@ And from all of this it will be understood that the whole world is from the over
 
 > … by the being of the Creator all things are found, and He makes them last, by the thing that is called “overflow” … and if it were possible that the Creator should not be, the whole of existence would not be … {{moreh 1.69.5}}
 
-The spring does not give once and depart. So it is with God, who “always guards what He made to flow”: the world was created, and it stands at every moment because the overflow does not cease. And because He guards all of it, even what is farthest in rank, the last of the creatures, is under His watching.
+The spring does not give once and depart. So it is with God, who “always guards what He made to flow” {{nefesh 20.2}}: the world was created, and it stands at every moment because the overflow does not cease. And because He guards all of it, even what is farthest in rank, the last of the creatures, is under His watching.

@@ -49,7 +49,7 @@ And we have received that the word *bereshit* (בראשית) is “at the heads 
 - **913** = בראשית (in the beginning) · בראשי שנים (at the heads of years) · בשני ראשים (in two heads) · באמצע שני יצרים (in the middle of two inclinations)
 :::
 
-The word that says the world was created also says when. Its last letter, ת, is four hundred, and so is the word “years” (שנים): so *bereshit* is “at the heads of years.” The same letters in another order are “in two heads,” and the year has two heads, Tishrei and Nisan {{nefesh 6.8}}. And the third number sets man inside the word, for he was given two inclinations {{sitrei 40.8}}, and it is he who stands in judgment at the head of the year.
+The word that says the world was created also says when. Its last letter, ת, is four hundred, and so is the word “years” (שנים): so *bereshit* is “at the heads of years.” The same letters in another order are “in two heads,” and the year has two heads, Tishrei and Nisan {{nefesh 6.8}}. And the third number is that of man, who was given two inclinations and stands in the middle {{sitrei 40.8}}.
 
 ## Today the World Was Conceived
 
@@ -61,10 +61,10 @@ On Rosh Hashanah we say “today the world was conceived.” When the word “to
 @| וכן רום על תהום י"ה
 And from them you will recognize this matter, the everlasting world. And you will know the secret of how the deep is above the height by fifteen (י״ה), and so too the height above the deep by fifteen (י״ה).
 
-The world is everlasting because it is always being made new. So we say of God every morning, that He makes the work of creation new each day, always {{nefesh 6.7}}.
+When David dug, the deep rose and sought to flood the world, and David said the fifteen Songs of Ascents and brought it down {{sukkah 53.1.12}}. It is told further that the deep went down too far, and David said them and raised it {{sukkah 53.2.2}}. By fifteen it goes down and by fifteen it comes up. And the world is everlasting because it is always being made new. So we say of God every morning, that He makes the work of creation new each day, always {{nefesh 6.7}}.
 
 @| י' ימים הנקראים אצלנו עשרת ימי תשובה
-Know and understand and take to mind the secret that the world was made new, beyond any doubt. And you will recognize that it is by this hint that we ask for mercy from Rosh Hashanah to the Day of Atonement, the ten days that we call the Ten Days of Return.
+You will know and understand and take to mind, beyond any doubt, the secret that the world was made new. And you will recognize that it is by this hint that we ask for mercy from Rosh Hashanah to the Day of Atonement, the ten days that we call the Ten Days of Return.
 
 One prayer says both things: that today the world was conceived, and that today all the creatures of the world stand in judgment {{nefesh 6.5}}. On the day the world is made new it is settled for every creature whether it will be in it. That is why mercy is asked then.
 
@@ -100,7 +100,7 @@ In Sefer Yetzirah, God sealed the six directions with the letters יהו: above 
 And so we have received to say on that day, “Remember us for life, and seal us for life.”
 
 @| הוא יום שמחת תורה הרי יהו"א
-And the completion that comes after the formation is one (א) day, the day of Simchat Torah. This makes יהוא.
+And the completion that comes after the formation is a first (א) day, the day of Simchat Torah. This makes יהוא.
 
 ![Twenty-two days, from Rosh Hashanah to Simchat Torah, and the letters of the Name that they count](figures/n21_tishrei.svg)
 

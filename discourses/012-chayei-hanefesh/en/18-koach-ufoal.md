@@ -11,14 +11,14 @@ The root of the secret of potential and act. Know, my son, that this wondrous se
 @| ובכח זולתו
 And I will let you know that the matter of potential tells of the absence of a thing that may be found or may not. It tells further of a being that is ready to receive something, an excellence or a lack, which it did not have; and at the time when it receives it, this is called act. And it tells further of a thing that is in act in itself and in potential for another.
 
-A thing is “in act” when it is there, and it is “in potential” when it can be and is not yet. Three things are called potential. The first is what is still missing, as old age is missing in a boy. The second is the one who is ready to receive, like the boy himself. The third is a thing that lacks nothing in itself, and only others have not yet received from it, like light for an eye that does not yet see. The examples will come in paragraph 10.
+A thing is “in act” when it is there, and it is “in potential” when it can be and is not yet. Three things are called potential. The first is what is still missing, as old age is missing in a boy. The second is the one who is ready to receive, like the boy himself. The third is a thing that lacks nothing in itself, and only others have not yet received from it, like light for an eye that does not yet see.
 
 @| בהקדמה הכ"ד
-And whatever is said to be another thing in potential must have a power in it, for possibility is always in matter, as the Rav, the Rambam, said in premise 24.
+And whatever is said to be another thing in potential must have potential in it, for possibility is always in matter, as the Rav, the Rambam, said in premise 24.
 
 > … whatever is in potential some thing must have matter, for possibility is always in matter. {{moreh 2.0.30}}
 
-Matter is what a thing is made from, and form is what makes it the thing it is, like wood and the form of a chair {{nefesh 33.2}}. One who can receive what he did not have has matter in him. And of what has no matter, all that it has is always in act {{moreh 2.18.1}}.
+What he calls having potential the Rambam calls having matter, for the possibility is in the matter {{moreh 2.0.30}}. Matter is what a thing is made from, and form is what makes it the thing it is, like wood and the form of a chair {{nefesh 33.2}}. One who can receive what he did not have has matter in him. And of what has no matter, all that it has is always in act {{moreh 2.18.1}}.
 
 @| כמו שזכר הרב בכ"ג
 And because matter, looked at in its own truth, is without any of the forms and the powers, like a mirror, for example, which is without any of the colors, and therefore receives them all one after another because of its great clearness, it follows that the first matter is matter in potential and is open to possibility, as the Rav said in premise 23.
@@ -57,7 +57,7 @@ The evil inclination too is an angel, a messenger created for its work. The war 
 @| תהלים קיח' יז'
 And from the secret of the mezuzah you will understand this, for “the heart in the soul is like a king at war.” And this is when they are angels who come upon each other in the field, until one kills the other: “I shall not die, but I shall live, and tell the deeds of the LORD” (Psalms 118:17).
 
-In the word mezuzah (מזוזה) he hears “this from that” (מזו זה), two that come one from the other, and in its parchment he sees one skin that was split in two {{nefesh 32.3}}. “The heart in the soul is like a king at war” is the language of Sefer Yetzirah, and there it is said right after: [“God also made every thing one over against the other: good over against evil”]{he="גם את כל חפץ זה לעומת זה עשה האלהים. טוב לעומת רע" at="sy 6.2"}. And the field is the field of Cain and Abel: “And when they were in the field, Cain rose up against his brother Abel and killed him” (Genesis 4:8). The one that has won says, “I shall not die, but I shall live” (Psalms 118:17).
+In the word mezuzah (מזוזה) he hears “this from that” (מזו זה), two that come one from the other, and in its parchment he sees one skin that was split in two {{nefesh 32.3}}. “The heart in the soul is like a king at war” {{nefesh 18.2}} is the language of Sefer Yetzirah, and there it is said right after: [“God also made every thing one over against the other: good over against evil”]{he="גם את כל חפץ זה לעומת זה עשה האלהים. טוב לעומת רע" at="sy 6.2"}. And the field is the field of Cain and Abel: “And when they were in the field, Cain rose up against his brother Abel and killed him” (Genesis 4:8). The one that has won says, “I shall not die, but I shall live” (Psalms 118:17).
 
 @| כמו הרך והקשה
 And although the two of them are brothers, of one father and one mother, it is not possible for both of them to be found in the act of might equally; for the mighty one and the weak one are two opposites, like the soft and the hard.
@@ -78,28 +78,28 @@ The inclination that was beaten has not ceased to be; it is in potential once mo
 And therefore the Torah was given to us: because these two traits are entrusted to the authority of our higher soul, and she is the one who leads them both, and who brings each and every one of them out from potential to act, always, one time after another.
 
 @| כף זכות וכף חובה
-With the higher soul they are called the measure of judgment and the measure of mercy, and with us they are called the pan of merit and the pan of guilt.
+With the higher soul they are called the attribute of justice and the attribute of mercy, and with us they are called the pan of merit and the pan of guilt.
 
 @| ובכח מצדינו
 And the higher soul is called the Assembly of Israel, whose providence is over us always, over all of us together and over each of us apart, in act on her side and in potential on our side.
 
-“The higher soul” is the soul that rules over both traits, and she is one soul for all of Israel; that is why her name is the Assembly of Israel. She watches always, over all and over each one: this is “in act on her side.” To receive her watching depends on one who is ready for it, and this is “in potential on our side.”
+“The higher soul” is the soul that rules over both traits, and she is one soul for all of Israel; that is why her name is the Assembly of Israel. She watches always, over all and over each one: this is “in act on her side” {{nefesh 18.3}}. To receive her watching depends on one who is ready for it, and this is “in potential on our side” {{nefesh 18.3}}.
 
 @| נושא עון ופשע וחטאה
 For it cannot be that a man is righteous and wicked together at one time. That is why God is one who bears “iniquity and transgression and sin” (Exodus 34:7).
 
 @| בסוד פקידה
-And this is so even though He visits the iniquity of the fathers upon the children and upon the third generation, and so on, as was mentioned in the first part, in the secret of visiting.
+And this is so even though He visits the iniquity of the fathers upon the children and upon the third generation, and so on, as the Rav was mentioned in the first part, in the secret of visiting.
 
 One who was wicked and has become righteous is not wicked now, for two opposites are not found together in one bearer. The wickedness that was in him in act has gone back to potential, and so there is room for his iniquity to be borne away. And in the secret of visiting he wrote that God punishes only one who has sinned very much {{nefesh 6.13}}.
 
 @| המצוות שנצטוינו בהם
-And for this reason it was right that we be commanded by God with commandments to do and commandments not to do. And the Torah was with us in potential, and was made ready to go out to act; and so all the commandments with which we were commanded were possible.
+And for this reason it had to be that we are commanded by God with commandments to do and commandments not to do. And the Torah was with us in potential, and was made ready to go out to act; and so all the commandments with which we were commanded were possible.
 
 > … a foundation of the Torah of Moses our teacher … is that man has full ability … by his nature and his choice and his will he does whatever a man is able to do … {{moreh 3.17.7}}
 
 @| והפכה נקראת עבירה
-And the commandment in itself stands firm in act on the side of the One who commands it, and with us it is in potential: it is possible that we do it, and it is possible that we stand against it and do its opposite, and its opposite is called a transgression.
+And the commandment in itself is binding in act on the side of the One who commands it, and with us it is in potential: it is possible that we do it, and it is possible that we stand against it and do its opposite, and its opposite is called a transgression.
 
 @| וזו מחייבת עונש
 And He warned us to bring the one near and to put the other far away, because of the recompense and the punishment; for the one calls for recompense, and the other calls for punishment.
@@ -144,7 +144,7 @@ For there are the majesty and the beauty and the splendor and the light and the 
 @.
 And as to this they have nothing at all to keep them from grasping their delights and their pleasures, always; and their rank is with them in act forever, with no break and with nothing to hold it back.
 
-“The higher forms that are separate from all matter” are the intellects that have no body. In this world the grasp is broken off, for whoever has matter is always in potential as well. There, there is no matter, and there is nothing to break it off.
+“The higher forms that are separate from all matter” {{nefesh 18.3}} are the intellects that have no body. In this world the grasp is broken off, for whoever has matter is always in potential as well. There, there is no matter, and there is nothing to break it off.
 
 ## One Face, by the Light
 
@@ -167,7 +167,7 @@ And the likeness of the grasp of the prophets and the seers and the watchers, an
 @| לאור השמש הבהיר תמיד
 and another sees it in light, at night, by the light of a lamp, and another by the light of the stars, and another by the light of the moon, and another by the light of lightning, and another by the light of a clear stone that shines at night, and another by the light of the sun on a day of cloud and mist, and another from near and another from far, and another at midday, by the light of the sun, which is always bright.
 
-These are different men, and one face is before them all. The first four differ in the body in which they see, water or a mirror, clear or cloudy. The others differ in the light by which they see. The face does not change, and the grasp is by the measure of the one who grasps.
+These are different men, and one face is before them all. The first four differ in the body in which they see, water or a mirror, clear or cloudy. The others differ in the light by which they see, and two of them in being near or far. The face does not change, and the grasp is by the measure of the one who grasps.
 
 ![The same face appears to all, to each in the body into which he looks or by the light he has](figures/n18_panim.svg)
 
@@ -230,7 +230,7 @@ And this praise is very awesome, and its meaning is: these sense, and these sens
 @| משכילים ומושכלים ושכלים
 But among those above, these are understood, and these understand and are understood, and these understand and are understood and are intellect.
 
-With him each “Holy” is one rank of grasping, and whoever grasps more says more {{chullin 91.2.18}}. “Understood” is said of a thing that another’s intellect grasps, “the one who understands” is the one who grasps, and “intellect” is the grasp itself.
+The three companies that say “Holy” once, twice and three times are from the Talmud {{chullin 91.2.18}}. With him each “Holy” is one rank of grasping, and whoever grasps more says more. “Understood” is said of a thing that another’s intellect grasps, “the one who understands” is the one who grasps, and “intellect” is the grasp itself.
 
 | | Below | Above |
 |---|---|---|
@@ -247,7 +247,7 @@ And those who are like men are the ones of the soul, and they are called those i
 @.
 And those who are like the others are the ones of the body, and they are called wholly wicked, and of them it was said, “The wholly wicked are written and sealed at once for death, and go down to the pit of destruction.”
 
-“The ones of the soul” are those who live in the powers of the soul, and whose intellect has not yet gone out to act. “The ones of the body” are those who live the life of the body, and “the others” whom they are like are the demons. Those in between are not a fixed kind: they become angels or demons, and this depends on their merit. Those who are judged go down, [“and they cry out and come up”]{he="ומצפצפין ועולין" at="rosh 17.1.1"}. And a man’s descent from the sons of Shem, Japheth or Ham does not close him in his place either: in paragraph 9 it will be said that it is in his hand to go out of one nation and to come into another.
+“The ones of the soul” are those who live in the powers of the soul, and whose intellect has not yet gone out to act. “The ones of the body” are those who live the life of the body, and “the others” whom they are like are the demons. Those in between are not a fixed kind: they become angels or demons, and this depends on their merit. Those who are judged go down, [“and they cry out and come up”]{he="ומצפצפין ועולין" at="rosh 17.1.1"}. And a man’s descent from the sons of Shem, Japheth or Ham does not close him in his place either: it is in his hand to go out of one nation and to come into another {{nefesh 18.9}}.
 
 ## Three Worlds: The Lower World
 
@@ -288,9 +288,9 @@ If from what is understood it has become one who understands, and then intellect
 
 > … the intellect, the one who understands, and what is understood are always one thing in itself, in whatever is understood in act. {{moreh 1.68.4}}
 
-The tree is what is understood: it can be understood, and it does not understand. One who understands the form of the tree, what the tree is, is the one who understands. And at the time when he understands, what is found in his intellect is that very form, and the three are one. In the Creator this is so always {{moreh 1.68.8}}, and that is why one whose intellect has gone out to act “has become like its Creator.”
+The tree is what is understood: it can be understood, and it does not understand. One who understands the form of the tree, what the tree is, is the one who understands. And at the time when he understands, what is found in his intellect is that very form, and the three are one. In the Creator this is so always {{moreh 1.68.8}}, and that is why one whose intellect has gone out to act “has become like its Creator” {{nefesh 18.5}}.
 
-“Turning” here is the passing from rank to rank. Whatever is understood has a share in the World to Come “in potential,” for it can become one who understands; and the share belongs to each single one, “and not in the general whole,” that of the kind.
+“Turning” here is the passing from rank to rank. Whatever is understood has a share in the World to Come “in potential,” for it can become one who understands; and the share belongs to each single one, “and not in the general whole” {{nefesh 18.5}}, that of the kind.
 
 @| כלומר בגדי ישע והצלה והצלחה
 And he never again returns to matter. For how should he take off the garments of kingship and put on filthy garments, which in his life he hated with the utmost hatred, and labored with all his labor to take off himself and to put on robes of state, that is, garments of salvation and rescue and success?
@@ -330,7 +330,7 @@ And one who has reached this rank after his death has already lived, to give a l
 @.
 And he goes up and turns: if from what is understood he has become one who understands, and then intellect, his success is complete, as we have explained.
 
-“A far potential” and “a near potential” are two ranks of “not yet.” Jacob and Esau, in their mother’s womb, were righteous and wicked in a far potential, and when they grew up the potential became near (paragraph 10). The one in between who has died is in a near potential: his soul has gone out of the elements, and the Satan no longer has authority over it, but his intellect has not yet wholly gone out to act. So he has delight, and it is the delight of the Garden; and among those who understand he is like one of the common people among the wise, and he still has somewhere to rise.
+“A far potential” and “a near potential” are two ranks of “not yet.” Jacob and Esau, in their mother’s womb, were righteous and wicked in a far potential, and when they grew up the potential became near {{nefesh 18.10}}. The one in between who has died is in a near potential: his soul has gone out of the elements, and the Satan no longer has authority over it, but his intellect has not yet wholly gone out to act. So he has delight, and it is the delight of the Garden; and among those who understand he is like one of the common people among the wise, and he still has somewhere to rise.
 
 ## “And Now My Eye Has Seen You”
 
@@ -380,7 +380,7 @@ And do not be misled by the word of the Rav, who said, “It was not said of him
 @.
 And when his intellect went out to act he became intellect. For the two ranks that are called life are the life of the Garden of Eden and the life of the World to Come. But the third, even if it is alive, is death.
 
-The two ranks that are called life are those of the ones in between and of the righteous. The third, that of one who remains in the elements, is a life like the life of the beast, and it is death, because there is no grasp in it. This will be proved in the next paragraph.
+The two ranks that are called life are those of the ones in between and of the righteous. The third, that of one who remains in the elements, is a life like the life of the beast, and it is death, because there is no grasp in it.
 
 ## Three Souls
 
@@ -390,7 +390,7 @@ And you will understand this from the three souls that there are in this lower e
 @| שכל חי משיג וכל משיג חי
 For the natural soul, which is understood and grasped, does not grasp anything at all in the world. So it is as if dead, like natural matter, which likewise does not grasp anything at all in the world; and its natural form does not grasp either. And if so, both of them are dead; for whatever lives grasps, and whatever grasps lives.
 
-The natural soul is the soul of what grows: it makes the body grow, and knows nothing. From here comes the proof for the end of the paragraph before. Life is grasping. What others grasp, and which does not itself grasp, is dead, even though it grows.
+The natural soul is the soul of what grows: it makes the body grow, and knows nothing. From here comes the proof that the third rank is death. Life is grasping. What others grasp, and which does not itself grasp, is dead, even though it grows.
 
 @| כי אם יסודיות
 For most living creatures grasp and sense, and most of them imagine as well, but they do not speak and do not understand; and their souls are not of heaven, but only of the elements.
@@ -401,7 +401,7 @@ And the witness of the Torah for what grows is, “Let the earth bring forth gra
 Three verses bear witness to the three souls. What grows and what lives were brought forth by the earth, and so their soul is of the elements. Of man it was said, “Let us make” (Genesis 1:26), and not the earth alone brought him forth.
 
 @| והיא שנית למשכלת
-And if so, the highest rank in existence is that of intellect, and it is second to that of the one who understands.
+And if so, the highest rank in existence is that of intellect, and it comes second, after that of the one who understands.
 
 @| וצירוף למשנה נשמה
 And therefore Job’s matter was given back to him, to say, “twice as much” (למשנה), and he became one who understands, and intellect, after he had been what is understood, and one who understands; and then his form was complete. And the letters of “twice as much” (למשנה) join into “soul” (נשמה).
@@ -409,7 +409,7 @@ And therefore Job’s matter was given back to him, to say, “twice as much” 
 @| וחיה חיים נצחיים לעד בפעל
 And it says that he gave the end of all his powers to the soul, in order to make her complete, until he merited “twice as much,” and she was completed; and God helped him to go out from potential to whole act, and he lived an eternal life, forever, in act.
 
-Job had been “what is understood, and one who understands,” and became one who understands and intellect. This is the “twice” that was given him, a second rank upon the first. The same letters tell the way as well: “twice as much” (למשנה), “to the soul” (לנשמה), “she was completed” (נשלמה). He gave all his powers to the soul, and she was completed.
+Job had been “what is understood, and one who understands” {{nefesh 18.8}}, and became one who understands and intellect. This is the “twice” that was given him, a second rank upon the first. The same letters tell the way as well: “twice as much” (למשנה), “to the soul” (לנשמה), “she was completed” (נשלמה). He gave all his powers to the soul, and she was completed.
 
 ::: {.heshbon}
 - **425** = למשנה (twice as much) · לנשמה (to the soul) · נשלמה (she was completed)
@@ -430,13 +430,13 @@ And know that every one of the three companies mentioned, in the human kind, has
 There is nothing that “wholly keeps him”: nothing closes the crossing before a man. What there is, is help. When one has taken a step toward one side, a further door is opened to him on that same side. This is a recompense and a punishment that come within the deeds themselves, and the sayings that follow tell of it:
 
 @| ושכר עבירה עבירה" (שם)
-As our Sages, of blessed memory, said, “One who comes to be made pure is helped, and one who comes to be made unclean, a door is opened to him.” And in this way they said further, “A commandment draws a commandment after it, and a transgression draws a transgression after it.” And they said further that “the reward of a commandment is a commandment, and the reward of a transgression is a transgression.”
+As our Sages, of blessed memory, said, “One who comes to be made pure is helped, and one who comes to be made unclean, a door is opened to him” (Menachot 29b). And in this way they said further, “A commandment draws a commandment after it, and a transgression draws a transgression after it” (Avot, chapter 4). And they said further that “the reward of a commandment is a commandment, and the reward of a transgression is a transgression” (Avot, chapter 4).
 
 @| שנעשית לו כהיתר" (יומא פו:)
-And they said further, “A man has a small limb: when he feeds it, it is hungry; when he starves it, it is sated.” And they said further, “If a man has done one transgression, and has done it a second time and a third time, it has become permitted to him. Permitted to him, does that enter your mind? Rather say that it has become for him as if it were permitted.”
+And they said further, “A man has a small limb: when he feeds it, it is hungry; when he starves it, it is sated” (Sukkah 52b). And they said further, “If a man has done one transgression, and has done it a second time and a third time, it has become permitted to him. Permitted to him, does that enter your mind? Rather say that it has become for him as if it were permitted” (Yoma 86b).
 
 @| והולך ועובד" (שבת קה:)
-And they said further, “This is the way of the evil inclination: today it says to a man, ‘Do this,’ and tomorrow it says to him, ‘Do this and that,’ until it says to him, ‘Go and serve idols,’ and he goes and serves them.”
+And they said further, “This is the way of the evil inclination: today it says to a man, ‘Do this,’ and tomorrow it says to him, ‘Do this and that,’ until it says to him, ‘Go and serve idols,’ and he goes and serves them” (Shabbat 105b).
 
 The “small limb” is the sexual organ: satisfying it makes its craving greater, and holding back quiets it. Every deed brings nearer the potential from which it came. The first transgression is hard, the third already seems permitted, and after it comes what would not have entered his mind on the first day.
 
@@ -444,9 +444,9 @@ The “small limb” is the sexual organ: satisfying it makes its craving greate
 And so there is in man a further potential and possibility and natural readiness, with which he was created, to change from one in between to a righteous man or to a wicked one, or from a wicked man to one in between or to a righteous one. For upon these three ways he was stamped by nature, to turn and to change among them all the days of his life.
 
 @| ר"ל על כח ופועל
-And of this our Sages, of blessed memory, said, “Do not trust in yourself until the day of your death.” And on this the whole Torah was built, that is, on potential and act.
+And of this our Sages, of blessed memory, said, “Do not trust in yourself until the day of your death” (Berakhot 29). And on this the whole Torah was built, that is, on potential and act.
 
-“Until the day of your death” is a word of warning, and there is hope in it as well: until that day the wicked man too can become righteous. The whole Torah is built on this, for there is no sense in commanding one who is not able to change.
+“Until the day of your death” {{nefesh 18.8}} is a word of warning, and there is hope in it as well: until that day the wicked man too can become righteous. The whole Torah is built on this, for there is no sense in commanding one who is not able to change.
 
 @.
 And they said in the tractate Rosh Hashanah, “Let a man always make himself as if he were one in between, that is, half of him guilty and half of him with merit. If he has done one transgression, he has tipped himself and the whole world to the pan of guilt. If he has done one commandment, he has tipped himself and the whole world to the pan of merit.”

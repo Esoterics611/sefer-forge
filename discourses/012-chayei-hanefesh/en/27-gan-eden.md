@@ -29,6 +29,6 @@ This says why the garden is locked. Its place is understanding, and one who has 
 ## The Trees Give Counsel
 
 @.
-And in the garden they sow and plant many kinds of growing things, and bring them forth by nature, and those who live and understand delight in them, and receive from them counsel of life and counsel of knowledge. These counsel knowledge, and these counsel good counsel.
+And in the garden they sow and plant many kinds of growing things, and these bring forth by nature, and those who live and understand delight in them, and receive from them counsel of life and counsel of knowledge. These counsel knowledge, and these counsel good counsel.
 
 In Hebrew “tree” (עץ) and “counsel” (עצה) are close in their letters, and in this way he reads the two trees in the midst of the garden. The tree of life gives counsel of life, and the tree of knowledge gives counsel of knowledge, and one who eats of their fruit receives counsel. The one who sows and plants is the man of understanding; the plants come out by nature, and he lives and delights in them: what a person sows in his intellect grows in him, and becomes his food and his counsel.

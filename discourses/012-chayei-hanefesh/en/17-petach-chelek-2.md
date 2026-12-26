@@ -8,7 +8,7 @@ The second part. The life of the soul is eternal. On the day when a body goes do
 @nefesh 17.2 עד: שאי אפשר שהיא העקר
 The World to Come is that for which every man of understanding should put his body and his soul to labor in this world, until its secret is revealed to him, in its truth and as what it is. What he first received about it is not enough, for that cannot be the root of the matter.
 
-“What he first received” is what a person heard about the World to Come when he was a child. Its secret, “in its truth and as what it is,” is what the World to Come really is, and this is not revealed to him by hearing, but after labor of body and soul.
+“What he first received” is what a person heard about the World to Come when he was a child. Its secret, “in its truth and as what it is” {{nefesh 17.2}}, is what the World to Come really is, and this is not revealed to him by hearing, but after labor of body and soul.
 
 @| משאות שוא ומדוחים
 For nature and habit, which come before the intellect in time, force what he then received to be imagination, all of it or most of it. This is because of the days of youth, and because of the love of the life of this world and the strength of its imagined cravings, which bring about most evil happenings, and give birth to thoughts of falsehood, and see visions that are “false and misleading” (Lamentations 2:14).
@@ -78,7 +78,7 @@ And the three books that are opened on Rosh Hashanah are in the same manner as �
 
 > So must one understand “the heavens were opened,” … “from Your book which You have written” … all of this is by way of likeness, and not that God, blessed be He, has a book in which He writes and from which He erases, as the many think … {{moreh 2.47.5}}
 
-These are things that language needs in order to complete its likeness: whoever likened judgment to writing must speak of a book. The three books of Rosh Hashanah are those of the wholly righteous, of those in between, and of the wholly wicked {{rosh 16.2.12}}. What they truly are will be explained in the first secret, when he divides mankind into three companies {{nefesh 18.4}}.
+These are things that language needs in order to complete its likeness: whoever likened judgment to writing must speak of a book. The three books of Rosh Hashanah are those of the wholly righteous, of those in between, and of the wholly wicked {{rosh 16.2.12}}. In the first secret they are three companies of men {{nefesh 18.4}}.
 
 ## The Hint Stands beside the Parable
 
@@ -105,7 +105,7 @@ And with all of these, which awaken a man, and many like them in the two true To
 ## The Soul Has No Mouth
 
 @| וכל שכן המת
-Now our eyes see that bodies are buried under the dust, and we know from what we have received that things which served a commandment are thrown away, and things which served what is holy are hidden away. How then shall we think that this body, which has been hidden away, receives recompense or punishment? For a living donkey does not receive recompense or punishment, like all the beasts, and all the more a dead one.
+Now our eyes see that bodies are buried under the dust, and we know from what we have received that things which served a commandment are thrown away, and things which served what is holy are hidden away. How then shall we think that this body, which has been hidden away, receives recompense or punishment? For a living donkey does not receive recompense or punishment, like the beasts, and all the more a dead one.
 
 When their use is over, things which served a commandment are thrown away and things which served what is holy are hidden away, and they have no reward. The body is hidden away in the grave like a vessel that served something holy. The living donkey walks and feels, and it has no reward and punishment, because it has no mind {{nefesh 40.2}}. The body by itself has no mind either, and the dead body does not even feel.
 
@@ -120,7 +120,7 @@ And if someone says, “The soul will eat them,” it is easy to picture that it
 @| בפרק חלק
 And if so, we already know that the reward of the soul is another matter and not this. For in the World to Come there is no eating and no drinking, but the righteous sit with their crowns on their heads and take delight in the splendor of the Shechinah. And so the Rav explained all of this, in a broader explanation than this one, on the chapter *Chelek*.
 
-“The splendor of the Shechinah” is the light of the intellect that flows from the Creator {{nefesh 18.3}}, and to delight in it is to grasp. The crowns and the sitting are the language of parable, and the hint that they are stands beside them: “there is no eating and no drinking.” Of this delight the Rav wrote in the *Guide for the Perplexed*:
+The chapter *Chelek* (“share”), in the tractate Sanhedrin, is named for the words of the Mishnah, “All Israel have a share in the World to Come.” “The splendor of the Shechinah” is the light of the intellect that flows from the Creator {{nefesh 18.3}}, and to delight in it is to grasp. The crowns and the sitting are the language of parable, and the hint that they are stands beside them: “there is no eating and no drinking” {{nefesh 17.3}}. Of this delight the Rav wrote in the *Guide for the Perplexed*:
 
 > … and after that the intellect remains forever in one state, for the barrier that at times parted it from what it understands has been removed; and it abides in that great delight, which is not of the kind of the delights of the body … {{moreh 3.51.22}}
 
@@ -130,7 +130,7 @@ So then, the delight of the soul is like the delight of the angels and like the 
 @.
 Only that we, in our intellects, go out from potential to act. And because the World to Come is with us in potential and in act, I have set out this introduction.
 
-The angels and God are not body, and their delight is the grasp alone. The spheres are the bodies of the heavens, and according to the Rambam they are alive and they grasp {{moreh 2.5.1}}. So their delight is of the same kind as the delight of the wise man in his life, who is also an understanding soul within a body. The difference is that the sphere grasps always, and man goes out from potential to act at one time and another {{moreh 1.68.8}}. A thing is “in potential” when it can be and is not yet, and it is “in act” when it is there. So the World to Come is found in man already now: in potential in one who is able to understand, and in act when he understands.
+The angels and God are not body, and their delight is the grasp alone. The spheres are the bodies of the heavens, and according to the Rambam they are alive and they grasp {{moreh 2.5.1}}. So their delight is of the same kind as the delight of the wise man in his life, who is also an understanding soul within a body. The difference is that man goes out from potential to act at one time and another {{moreh 1.68.8}}. A thing is “in potential” when it can be and is not yet, and it is “in act” when it is there. So the World to Come is found in man already now: in potential in one who is able to understand, and in act when he understands.
 
 ## The Day of Shabbat
 

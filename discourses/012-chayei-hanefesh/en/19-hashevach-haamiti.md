@@ -58,7 +58,7 @@ And what God, blessed be He, asked of us is to keep His commandments and to hear
 @| ועוד נזכרהו בע"ה בסוף הספר
 And this is the cleaving that we mentioned above, and we shall mention it again, with God’s help, at the end of the book.
 
-Cleaving is the joining of “the knowledge of the one who knows to the One who is known” {{nefesh 18.3}}. The commandments and the hearing of His voice lead to it, and it is itself understanding. So one who praises in truth also cleaves. “The end of the book” is the last secret, serving God from love.
+Cleaving is the joining of “the knowledge of the one who knows to the One who is known” {{nefesh 18.3}}. The commandments and the hearing of His voice lead to it, and it is itself understanding. So one who praises in truth also cleaves. “The end of the book” {{nefesh 19.2}} is the last secret, serving God from love.
 
 ## The Praise That Is Forced upon Us
 
@@ -70,12 +70,12 @@ But any praise other than this is a praise that is forced upon us. It comes befo
 
 > … that two necessities came together for our praying with them: the one, that they came in the Torah, and the other, that the prophets set the prayer in order with them … {{moreh 1.59.7}}
 
-The praise that is “forced upon us” is the praise in words. Of ourselves we would not dare to describe God, and we say the descriptions that are in the prayer only because the Torah said them and the prophets fixed them. This praise comes before the other in time, for a man says the words of the prayer before he understands them. And it is behind it in rank: words without understanding are a praise only in name. Of those who pray in this way he wrote, in the secret of the life of the soul, that they thought “that it is enough for a man to say them with his mouth, without any picture in the intellect and without any added knowledge, each and every day” {{nefesh 10.11}}.
+The praise that is “forced upon us” is the praise in words. Of ourselves we would not dare to describe God, and we say the descriptions that are in the prayer only because the Torah said them and the prophets fixed them. This praise comes before the other in time, for a man says the words of the prayer before he understands them. And it is behind it in rank: the words themselves share with the true praise nothing but the name. Of those who pray in this way he wrote, in the secret of the life of the soul, that they thought “that it is enough for a man to say them with his mouth, without any picture in the intellect and without any added knowledge, each and every day” {{nefesh 10.11}}.
 
 @| כי אם בשיתוף שם לבד ולא בעניין כלל
 As there is no likeness between the spirit that is the spirit of holiness and the wind that is one of the elements, except that they share a name (רוח) alone, and nothing at all of the matter.
 
-The one word רוח is said of the spirit of holiness, the overflow that comes to the prophet, and of the wind that blows, one of the four elements {{moreh 1.40.1}}. So it is with “praise”: one word for two things. A prayer without understanding and a prayer with understanding are called by the same name, and whoever hears them cannot tell one from the other. The difference is in what is found in the heart.
+The one word רוח is said of the spirit of holiness, the overflow that comes to the prophet, and of the wind that blows, one of the four elements {{moreh 1.40.1}}. So it is with “praise”: one word for two things, for what the mouth says and for what the intellect pictures.
 
 @.
 And the Rav brought proofs of this from the Torah. Understand them from there, that is, from chapter 5 of the second part and from the other places that are hinted at for it, which are written at the head of this secret, and from them you will understand great matters. And there is no need to explain them here at greater length, for the Rav explained them in a way that is enough and more than enough.
