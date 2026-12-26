@@ -6,3 +6,4 @@
 - Green proof, wrong page: a grey box swallowed the text under it; the contents lost all page numbers after part one.
 - A sum of a writer's own (הדשן = שטן) taken off; one that Abulafia sends the reader to (שמיטה = השטן, 364) found after an earlier pass had it "not found".
 - "63 paragraphs" said, 56 counted. Eleven agents at once emptied the token window before one chapter stood.
+- Critic 3 (11-16): 13 errors of meaning, 1 omission, 3 of the writer's own, 11 bare stretches. The critic himself added two sums; one stayed (Abulafia says "its double is the Name in its pronouncing"), one was taken off (true, but he does not say it).

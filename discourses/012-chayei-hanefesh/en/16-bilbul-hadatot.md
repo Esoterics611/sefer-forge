@@ -64,7 +64,7 @@ And you know that the confusion of faiths and opinions and beliefs follows after
 @| והתערבו זה בזה
 And as mixing was made necessary in the elements, and they were put together and became gold and also silver and copper and iron and lead, and were confused and mixed together so as to make passing away necessary, and so in plants and so in living things and so in those that speak, by the way nature forms them, so this was made necessary also in the faiths, which were confused and mixed one with another.
 
-Every translation is a decision between meanings. One who translated by his own opinion handed his nation his opinion, and it was received as Torah. And the confusion comes even when no one intends it. The four elements, fire, wind, water and earth, mix with one another, and out of them every body in the low world is made, from metal to man; and what has been mixed will in the end come apart. The faiths too are found in people, who have a body, a place and a time, and so what happens to bodies happens to them.
+One who translated by his own opinion handed his nation his opinion, and it was received as Torah. And the confusion comes even when no one intends it. The four elements, fire, wind, water and earth, mix with one another, and out of them every body in the low world is made, from metal to man; and what has been mixed will in the end come apart. The faiths too are found in people, who have a body, a place and a time, and so what happens to bodies happens to them.
 
 @| וחכמינו פרשום
 Until even the holy faith was mixed and confused by many of the children of our own nation, until these say one thing and those say another; I mean the Karaites and the Cuthites and the Samaritans, who press us with questions against the truth, and say that with them it is a matter known to the intellect that God did not command the commandments that came in the Torah in the way that the men of our Torah and our Sages explained them.
@@ -72,7 +72,7 @@ Until even the holy faith was mixed and confused by many of the children of our 
 @| מפורש כרצונם
 But they have another interpretation, which is not the one we say; and with them Scripture has come to be interpreted as they wish.
 
-The Karaites accept what is written, and do not accept the interpretation of the Sages. The Cuthites came of the peoples whom the king of Assyria settled in the cities of Samaria in place of the children of Israel (2 Kings 17:24). The three sects hold to the Torah itself, and change its interpretation for one that seems to them known to the intellect.
+The Karaites accept what is written, and do not accept the interpretation of the Sages. The Cuthites and the Samaritans are called after Cuthah and after Samaria: they came of the peoples whom the king of Assyria settled in the cities of Samaria in place of the children of Israel (2 Kings 17:24). The three sects hold to the Torah itself, and change its interpretation for one that seems to them known to the intellect.
 
 ## The Words of the Sages Too
 
@@ -146,7 +146,7 @@ And in it he made known to us that this whole nation, that is, the nation of man
 > … and that in the beginning they were in one place and all had one tongue, for so it is fitting that they should be, being the children of one man. {{moreh 3.50.3}}
 
 @| אדם ונח אבותיה
-And afterward it thought to stand against the divine decrees. And this was a cause to part it and to scatter it by the attribute of judgment, and to judge it by its deeds and by the spoiling of its thoughts, and to set it apart from its families, which trace their line to the name of Adam and of Noah, its fathers;
+And afterward it thought to stand against the divine decrees. And this was a cause to part it and to scatter it by the attribute of justice, and to judge it by its deeds and by the spoiling of its thoughts, and to set it apart from its families, which trace their line to the name of Adam and of Noah, its fathers;
 
 @| כאילו אינם מדברים
 and to change its tongues into many strange tongues, until one does not understand the tongue of his fellow, almost like the beasts, which do not understand one another; and it came to be with them as if the others did not speak.
@@ -156,7 +156,7 @@ In the beginning “the whole earth was one tongue” (Genesis 11:1), and after 
 @| בפרק כ"ט
 For when a man hears a tongue that he has not grown used to speaking, he recognizes at once that this speaker is a living being that speaks in act; only he will not understand anything of him, except that he speaks. And this makes it follow that he does not know his intention, as the Rav, of blessed memory, recorded in the second part, chapter 29.
 
-Man is “the living being that speaks,” and speech sets him apart from the beast. One who hears a strange tongue knows that a man is speaking before him, and does not know what he intends. So the nations seem to one another: each hears a voice, and does not hear a mind.
+Man is “the living being that speaks,” and speech sets him apart from the beast. One who hears a strange tongue knows that a man is speaking before him, and does not know what he intends. So the nations became to one another as if they did not speak.
 
 ## Strife and Those Who Decide
 
@@ -223,7 +223,7 @@ And if my words do good, then my intention has come whole into my hand; and if n
 @| על חיבורו
 And such is the way of everyone who puts together a book for the sake of Heaven, in every time and in every place; that is, he is bound to bear what happens to him for his work.
 
-“Rabbi Moses” is the Rav, the author of the *Guide*. The Torah of Moses, the words of the prophets, the words of the Sages, the books of the Rav: all of them are true, and all of them were confused in the hands of those who read them. So one who writes for the sake of Heaven does not measure what he did by what will happen to his book.
+“Rabbi Moses” is the Rav, the author of the *Guide*. The Torah of Moses, the words of the prophets, the words of the Sages, the books of the Rav: all of them were confused in the hands of those who read them. One who writes for the sake of Heaven knows this, and takes it upon himself to bear it.
 
 @.
 And may the LORD God, who knows that Moses is true and his Torah is true, wake the hearts to truth, and uphold in us the verse that is written, “The LORD is near to all who call on Him, to all who call on Him in truth” (Psalms 145:18). With this the first part is completed, and in it fourteen secrets were laid down.

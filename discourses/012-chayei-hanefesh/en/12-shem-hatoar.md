@@ -16,7 +16,7 @@ A describing name says something of God: compassionate, wise, mighty. The Name o
 > … for love is according to the grasp, and after love will come that service … {{moreh 3.51.10}}
 
 @| שמו והשגתו
-And there is a third secret, in the third part, and that is the secret of God’s knowledge of us. For these two teach how we, the children of man, may know God, blessed be He, and that is when we know His name. And then we shall be able to serve Him in truth, out of the love that comes of knowing His name and grasping it.
+And there is a third secret, in the third part, and that is the secret of God’s knowledge of us. For these two teach how we, the children of man, may know God, blessed be He, and that is when we know His name. And then we shall be able to serve Him in truth, out of the love of knowing His name and of grasping Him.
 
 Knowledge runs in two directions. In these two secrets man knows God, and the way to it is to know His name. In the third, the sixth secret of the third part, God knows man.
 
@@ -66,7 +66,7 @@ A name that is “drawn” from something is made out of another word: one who h
 ## I Will Be What I Will Be
 
 @| סוד "אהיה אשר אהיה"
-Now as for his words, of blessed memory, that “if the attribute were the essence of what is described, the attribute would be no more than the same thing said twice, as if you said that man is man,” this has already been taught by the secret of “I will be what I will be” (Exodus 3:14).
+Now as for his words, of blessed memory, that “if the attribute were the essence of what is described, the attribute would be no more than the same thing said twice, as if you said that man is man,” by this he has already taught the secret of “I will be what I will be” (Exodus 3:14).
 
 @| וזה כפל במאמר
 For the first name, which is the name “I will be” (אהיה), is what is described, and it is the Name of the essence. And the second name, which is also the name “I will be,” is the attribute, and it is the very same as the first. For what is described is the attribute, and this is a thing said twice.
@@ -183,7 +183,7 @@ He is the last maker: whatever moves another is itself moved by something, up to
 @| והוא הכל ית' שמו
 For He is cause and source, head and first beginning to all; and in Him is all, and from Him is all. And He is all to the whole, and all to every part that is held in the whole; and He is all, blessed be His name.
 
-There are no parts in Him; and so every part of the world, even a small one, stands in all of Him.
+All is found in Him and from Him, and so it is said that He is all. And there are no parts in Him: every part of the world, even a small one, stands in all of Him.
 
 @| מצד נפשו ושכלו
 And for this every man of understanding is bound to become like Him, until he is one whole, he who is a part. And it is not possible for him to be whole on the side of his body, but only on the side of his soul and his intellect.
@@ -218,7 +218,7 @@ Every one of the host could have not been. He alone, even when we look at Him wi
 And this is what the faith in His oneness, His lasting and His being before all makes necessary, as the sign of His name bears witness. And in truth this name is a byname of the Name that is His alone, and it also holds the Name that is His alone, because all is His portion, blessed be He.
 
 @| חייבה השם מציאותו
-And so He is called by a name that is taken from Him and spreads out in all His creatures, and that is the name *Shaddai* (שדי). For it tells that a being must be which is enough (שדי בו) for itself alone, and for His creatures. And so of each thing that is in being *Shaddai* will be said, of its very self, since the wisdom of God made its being necessary.
+And so He is called by a name that is taken from Him and spreads out in all His creatures, and that is the name *Shaddai* (שדי). For it tells of a being that must be, in which there is enough (שדי בו) for Himself alone and for His creatures. And so of each thing that is in being *Shaddai* will be said, of its very self, since the wisdom of God made its being necessary.
 
 > … “who is enough” (אשר די). The meaning is that for the being of what He brought into being, and for its lasting, He needs none other than Himself; His own being is enough for it. {{moreh 1.63.5}}
 
@@ -252,7 +252,7 @@ But *Elohim* (אלהים), *Eloah* (אלוה) and *El* (אל), which mean God, a
 @| כלל המציאות שהם ל'
 Now the name *El* (אל) tells of the power of Him who is whole, and of His rule over the three parts of being, each of which is completed in ten *sefirot*. And therefore His byname, blessed be He, by the tradition, is ייי, three letters *yod*; and they are three letters that are points, which tell of the whole of being, and they are ל, thirty.
 
-The three parts of being are the separate intellects, the bodies of the spheres, and the changing bodies beneath them {{nefesh 8.2}}. Each is completed in ten, and the number of the letter *yod* (י) is ten. So three *yods* are the whole of being, and they are the letter *lamed* (ל), thirty.
+The three parts of being are the separate intellects, the bodies of the spheres, and the changing bodies beneath them {{nefesh 8.2}}. Each is completed in ten *sefirot*, which are the ten numbers, and the number of the letter *yod* (י) is ten. So three *yods* are the whole of being, and they are the letter *lamed* (ל), thirty.
 
 ![The alef before the lamed: the One before the three parts of being](figures/n12_el.svg)
 
@@ -276,7 +276,7 @@ You already know that the name אל is an attribute, and the name יה is of the
 | אלוה | אל | וה |
 | אלהים | אל | הי, and a מ |
 
-יה is the first half of the Name that is His alone, and וה is the second. So one who says *Eloah* or *Elohim* says in one word the power of God, and points to God Himself.
+יה is the first half of the Name that is His alone, and וה is the second. In *Elohim* the letters of יה stand in reverse order, הי. So one who says *Eloah* or *Elohim* says in one word the power of God, and points to God Himself.
 
 ## Redemption Comes by Knowing the Name
 
@@ -291,9 +291,9 @@ The word לעלם is written here without the letter *vav*, and so one can hear 
 And it is known that this prophecy was for Moses our teacher, peace be upon him, the beginning of his prophesying, and it came to him to make known the redemption of Israel, that is, the going out from Egypt. And God taught us that by the knowledge of His name redemption comes.
 
 @| הוא מגדל מציאותו
-And so the Name, when it is spoken in full, comes in number to דם (blood), the blood of the redemption. For He is in truth the redeemer of the blood from the hand of one who has killed by mistake, since for this a man goes into exile (גולה); and every body is likewise a body from the blood, by which it makes its being grow.
+And so the Name, when it is spoken in full, comes in number to דם (blood), the blood of the redemption. For He is in truth the redeemer of the blood from the hand of one who has killed by mistake, since for this a man goes into exile (גולה); and every body that imagines (גוף מדמה) is a body from the blood, by which it makes its being grow.
 
-In the Torah the redeemer of blood pursues one who has killed, and one who killed by mistake goes into exile, to his city of refuge (Numbers 35:19; 35:25). Here God is the Redeemer. When the letters of His name are read out in full, their number is the number of “blood,” and also of “goes into exile.” The body lives by the blood, and the soul is in it: “for the blood is the soul” (Deuteronomy 12:23). So He who redeems the blood redeems the soul.
+In the Torah the redeemer of blood pursues one who has killed, and one who killed by mistake goes into exile, to his city of refuge (Numbers 35:19; 35:25). Here God is the Redeemer. When the letters of His name are read out in full, their number is the number of “blood,” and also of “goes into exile.” The imagining power is a power of the body {{moreh 2.36.5}}, and the body grows from the blood. The body lives by the blood, and the soul is in it: “for the blood is the soul” (Deuteronomy 12:23). So He who redeems the blood redeems the soul.
 
 ::: {.heshbon}
 - **44** = יוד הא וו הא (the letters of the Name in full) · דם (blood) · גולה (goes into exile)
@@ -307,7 +307,7 @@ And these are open matters, by which you will uncover the secret of the soul’s
 It was said above of the intellect that it is the one who understands, and it is what is understood. Here the same is said of love. One who knows and loves becomes one with what he knows and loves.
 
 @| הוא המצוייר בעצמו
-Only the names are many, as with the praise of the mouth, in which a man praises, lauds, glorifies, extols, honors, raises up, gives glory and exalts, and the like; for all are held in the name “praise.” And all these answer to one single picture, until the one who pictures, and the picture, is the very thing that is pictured.
+Only the names are many, as with the praise of the mouth, in which a man praises, lauds, glorifies, extols, honors, raises up, gives glory and exalts, and the like; for all are held in the name “praise.” And all these answer to one single picture, until the one who pictures, and the picture, become the very thing that is pictured.
 
 @| השבח האמיתי בע"ה
 For this is the true praise, as we shall explain in the second part, in the secret of the true praise, with God’s help.
@@ -316,15 +316,15 @@ There are eight words of praise, and one picture in the heart. The mouth says wo
 
 > … belief is not the thing said with the mouth but the thing pictured in the soul … {{moreh 1.50.1}}
 
-## From Judgment to Mercy
+## From Justice to Mercy
 
 @| וידע אלהים" (שמות ב')
 Now at the beginning of this prophecy there came, “and their cry went up to God” (Exodus 2:23), “and God heard” (2:24), “and God remembered” (2:24), “and God saw” (2:25), “and God knew” (2:25).
 
 @| וישועה אמיתית שלימה
-And these are wonders of Him whose knowledge is whole, which these powers have taught: the going up of a cry, the hearing of a groan, the remembering of the covenant of the fathers, the seeing of the children, and the knowing of what is right to do after this. And the matter teaches the turning of the wheel of the attributes; that is, that the attribute of judgment, in its wholeness and at the utmost of its degree and in the height of its being, turns back into the attribute of mercy, which decrees a true and whole redemption and deliverance.
+And these are wonders of Him whose knowledge is whole, which these powers have taught: the going up of a cry, the hearing of a groan, the remembering of the covenant of the fathers, the seeing of the children, and the knowing of what is right to do after this. And the matter teaches the turning of the wheel of the attributes; that is, that the attribute of justice, in its wholeness and at the utmost of its degree and in the height of its being, turns back into the attribute of mercy, which decrees a true and whole redemption and deliverance.
 
-Five times “God,” *Elohim*, is said there, and it is the name of the attribute of judgment. The cry goes up; He hears, remembers, sees and knows; and when judgment has reached its end it turns to mercy. The turning is seen at once, in the name of the one who comes to Moses:
+Five times “God,” *Elohim*, is said there, and it is the name of the attribute of justice. The cry goes up; He hears, remembers, sees and knows; and when justice has reached its end it turns to mercy. The turning is seen at once, in the name of the one who comes to Moses:
 
 @| מתוך הסנה" (שמות ג' ב')
 And for this there came first the sending of an angel to the prophet, and he is the angel of the LORD, and he is called the LORD, and he is *Elohim*, as it is written, “And the angel of the LORD appeared to him in a flame of fire out of the midst of the bush” (Exodus 3:2).
@@ -347,7 +347,7 @@ Redemption comes from God, and the love must also be upheld from the side of the
 @nefesh 12.7 עד: לוקח מאתך" (מלכים ב' ב' י')
 bringing out, and rescuing, and redeeming, and taking. And taking is higher than all of them. And it said, “with glory You will take me” (Psalms 73:24); “He will take me, *Selah*” (Psalms 49:16); “for God took him” (Genesis 5:24); “if you see me taken from you” (2 Kings 2:10).
 
-The four words come one after another in God’s speech to Moses: “I will bring you out,” “I will rescue you,” “I will redeem you,” “I will take you” (Exodus 6:6; 6:7). The first three say what Israel are brought out of. The taking says to whom: “to Me as a people.” In this word it is said also of Enoch and of Elijah that God took them.
+The four words come one after another in God’s speech to Moses: “I will bring you out,” “I will rescue you,” “I will redeem you,” “I will take you” (Exodus 6:6; 6:7). The first three are said of the going out from Egypt. The taking says to whom Israel come: “to Me as a people.” In this word it is said also of Enoch and of Elijah that God took them.
 
 @| בחלק ב' בפרק ל'
 And therefore in the taking there is, “And I will take you to Me as a people, and I will be your God, and you shall know that I am the LORD your God” (Exodus 6:7). And this is the secret of the divine degree that is in man: “And the LORD God took the man” (Genesis 2:15), which the Rav, of blessed memory, explained as “He raised him up”; that is, He raised the degree of his being; in chapter 30 of the second part.
@@ -391,6 +391,8 @@ And in the fourth too it is not told by whom they are put under oath, because it
 | the third | not said | if (אם), what (מה) | not said |
 | the fourth | not said | what (מה), and what | said |
 
+The word “or” is not written in the fourth oath. It is written in the first two, “by the gazelles or by the hinds” (Song of Songs 2:7). In the fourth, “what” and “what” are said, and there is no “if” in it: it does not hang on a condition.
+
 @| כמו השם
 And the secret hangs on the words אם (if) and מה (what), whose matter is *mem* and *he*. And the secret of מ"ם ה"א is known when you divide מ"ם into לי לי, for its secret is אלהים, and He is the LORD Himself, in full, which is יו"ד ה"א; and half the Name is as the Name.
 
@@ -399,7 +401,7 @@ The letters of אם and מה are two *mems*, a *he* and an *alef*, and these spe
 @| לזה השם וזה השם כופו לזה השם
 And so is the meaning in the secret of the two of them together, or the reverse: for they are כ"ו (twenty-six), it is כ"ו; this bends (כופו) that, and that bends this. And understand this: that is, the two names, for this name bends that name, and that name bends this name.
 
-*Elohim* is the name of the attribute of judgment, and the Name that is His alone is the name of the attribute of mercy. Each of them bends the other, as the judgment in Egypt turned to mercy. The number of כופו, “bends it,” is the number of the two together, and its letters are the two numbers themselves, כ"ו (twenty-six) and פ"ו (eighty-six).
+*Elohim* is the name of the attribute of justice, and the Name that is His alone is the name of the attribute of mercy. Each of them bends the other, as the justice in Egypt turned to mercy. The number of כופו, “bends it,” is the number of the two together, and its letters are the two numbers themselves, כ"ו (twenty-six) and פ"ו (eighty-six).
 
 ::: {.heshbon}
 - **86** = מם הא (the letters mem and he, spelled out) · אלהים (Elohim)
@@ -417,7 +419,7 @@ In both verses “what” (מה) is the question, and “only” (כי אם), in
 @nefesh 12.8 עד: ומיד "ויאמר אלהים"
 And the secret of “if” (אם) is the question whether it is; that is, whether there is some thing that is found in you. And the secret of “what” (מה) is the question what it is, what the thing is that is found, after it has been made clear that it must be, and that we have what tells of it, in the name. As he said, “and they will say to me, What is His name? What shall I say to them?” (Exodus 3:13). And its secret is אלהים. And at once, “And God said” (3:14).
 
-Every inquiry has an order: first whether the thing is, and after that what it is {{nefesh 10.5}}. Moses asks “what” when it has already been made clear that God is. The answer stands in the letters of the question: the letters of אליהם, “to them,” are the letters of אלהים, God.
+Every inquiry has an order: first whether the thing is, and after that what it is {{nefesh 10.5}}. Moses asks “what” when it has already been made clear that God is. The answer stands in the letters of the question: the letters of אליהם, “to them,” with a *yod*, as the word is written here, are the letters of אלהים, God.
 
 @| הכוחות המרגישות
 And so every man must say in his heart, What are these? And if there are many powers within himself, it is upon him to ask his intellect, Who are these? And he will find one who answers him: These are the powers that sense.
@@ -441,9 +443,9 @@ The “shining face” is the light that shone from the face of Moses (Exodus 34
 And this first “God” (האלהים) is with the letter *he* that means “the,” and it is the secret of the divine powers that act in mankind by opposites, according to what the nature of matter and form makes necessary. Therefore nature (הטבע) is *Elohim* (אלהים).
 
 @| על השם המיוחד
-But האלהים is an angel (מלאך), the angel of God, who holds אדני and יה and וה, and also the secret of אהיה. And upon this byname is the throne (הכסא), which is nature, upon which dwells the glory of the radiance, and the glory of the radiance is he; and he is without doubt also the angel of God, as I have said; that is, the radiance of the Shechinah, which tells of the Name that is His alone.
+But האלהים is an angel (מלאך), the angel of God, who holds אדני and יה and וה, and also the secret of אהיה. And therefore the byname is the throne (הכסא), which is nature, upon which dwells the glory of the radiance, and the glory of the radiance is he; and he is without doubt also the angel of God, as I have said; that is, the radiance of the Shechinah, which tells of the Name that is His alone.
 
-Nature is not another power beside God. It is God’s powers as they act in matter and form, and so they act by opposites. Nature is the throne, and the glory dwells upon it: the radiance of the Shechinah, His presence; and that is the angel who appeared to Moses. The angel tells of the Name that is God’s alone, as the byname אדני (Lord) is said in place of the Name that is written.
+Nature is not another authority beside God. It is God’s powers as they act in matter and form, and so they act by opposites. Nature is the throne, and the glory dwells upon it: the radiance of the Shechinah, His presence; and that is the angel who appeared to Moses. The angel tells of the Name that is God’s alone, as the byname אדני (Lord) is said in place of the Name that is written.
 
 ::: {.heshbon}
 - **86** = אלהים (Elohim) · הטבע (nature) · הכסא (the throne)

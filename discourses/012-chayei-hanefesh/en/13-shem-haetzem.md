@@ -96,7 +96,7 @@ So the revealed world has a hidden soul of its own, the one called divinity, and
 | what is hidden | the soul, “the only one” | the First Cause, God |
 | the attendants | the powers of the soul | the angels and the princes |
 
-No one sees his own soul, and he knows that it is in him, because the body lives. So God is not seen, and He is known from the world, to which He gives life. And this is said “by way of a parable,” because in one thing the soul and God are not alike:
+The evil powers too are attendants: those in man, of his soul, and those in the world, of God. No one sees his own soul, and he knows that it is in him, because the body lives. So God is not seen, and He is known from the world, to which He gives life. And this is said “by way of a parable,” because in one thing the soul and God are not alike:
 
 > … this power of speech is a power in a body and is not separate from it, and God, blessed be He, is not a power in the body of the world but is separate from all the parts of the world; and His leading, blessed be He, and His watching over are joined to the world as a whole … {{moreh 1.72.21}}
 
@@ -162,10 +162,10 @@ And therefore half of it is as all of it, for in truth its half will not be foun
 @| זוהר זך ונקי וטהור נשפע מהשם
 And therefore half the Name is as all the Name, and so are הוד and אב, and form and matter. And here הוד is a created radiance; it is light, and the glory of the LORD, a shining that is pure and clean and clear, flowing from God.
 
-Matter is never found without form, and so one who has found the one has found both. So it is with the Name: two letters of it, י״ה, are a whole name. And splendor is “a created radiance,” a light that God creates to show His greatness, and it is not God Himself {{moreh 1.64.2}}.
+Matter is never found without form, nor the mist without its splendor, and so one who has found the one has found both. So it is with the Name: two letters of it, י״ה, are a whole name. And splendor is “a created radiance,” a light that God creates to show His greatness, and it is not God Himself {{moreh 1.64.2}}.
 
 @.
-And י teaches of the “ten *sefirot* of nothing”; they are ten thoughts in the heart. And ה teaches of the five senses. And with both of them the whole of being is complete, that is, the being that comes to be and passes away, which is the world of man.
+And י teaches of the “ten *sefirot* without what”; they are ten thoughts in the heart. And ה teaches of the five senses. And with both of them the whole of being is complete, that is, the being that comes to be and passes away, which is the world of man.
 
 Man knows his world with two instruments, with the thoughts of the heart and with the five senses. י is the thoughts and ה is the senses, and both together are י״ה. In man too, half the Name is the whole.
 
@@ -206,9 +206,15 @@ And so in the Writings, “Praise Him” (הללוהו, Psalms). But by itself w
 “This half” is ו״ה, the second half of the Name. In Scripture its letters are always joined to others, as in הללוהו (“praise Him”).
 
 @| כי אם בעניין אחד בלבד
-Nor have we found there in any place the name of three letters from it, which are the six seals in *Sefer Yetzirah*, that is, יה״ו. But we have received that its secret is אהי״ה, and וי״ה in its number, and its double is the Name in its pronouncing. And “I will be” (אהיה) too, which is a name, comes only in the Torah and not in the other books; and more than this, in the Torah it came in one matter alone.
+And three letters of it, which are the six seals in *Sefer Yetzirah*, that is, יה״ו, we have not found as a name in any place either. But we have received that its secret is אהי״ה, and וי״ה in its number, and its double is the name in its pronouncing. And “I will be” (אהיה) too, which is a name, comes only in the Torah and not in the other books; and more than this, in the Torah it came in one matter alone.
 
-In *Sefer Yetzirah* God sealed the six ends of the world, above and below and the four directions, with the six orders of יה״ו {{sy 1.13}}. יה״ו too is not written by itself in any place, but its number is the number of אהי״ה (I will be), the name that was told to Moses at the bush (Exodus 3:14).
+In *Sefer Yetzirah* God sealed the six ends of the world, above and below and the four directions, with the six orders of יה״ו {{sy 1.13}}. יה״ו too is not written by itself in any place, but its number is the number of אהי״ה (I will be), the name that was told to Moses at the bush (Exodus 3:14). And when its three letters are said by their names, יו״ד ה״ה ו״ו, each one is doubled: ten becomes twenty, five becomes ten, and six becomes twelve.
+
+::: {.heshbon}
+- **21** = יהו · אהיה (I will be) · ויה
+- ⟨2 × 21 = 42⟩
+- **42** = יוד הה וו (the three letters by their names)
+:::
 
 ## One Who Knows This Name Goes Out of Darkness into Light
 
@@ -330,7 +336,7 @@ And this is the secret of the word אח״ד (one): א teaches of the oneness of 
 @| התחייב במציאותם כן
 And here the Rav said that from one, indeed, He created one. And since the borders are twelve, from what we have mentioned, it was necessary in their being that it be so.
 
-From what is simple, with no parts in it, there first comes one simple thing {{moreh 2.22.1}}, and the many come after it. The twelve borders are the ends of the world that *Sefer Yetzirah* counts {{sy 5.1}}.
+The Rambam brings this from the words of the philosophers {{moreh 2.22.1}}: from what is simple, with no parts in it, there first comes only one simple thing. The many come after it. The twelve borders are the ends of the world that *Sefer Yetzirah* counts {{sy 5.1}}.
 
 @| הרי א' וזה מבואר
 But ח״ד is the secret of the twelve spheres of the world, ח (eight) for heaven and ד (four) for earth, and One leads them all; that is א, and this is explained.
@@ -349,6 +355,8 @@ Of a name of twelve letters it is written in the *Guide* [“that it was not one
 י י \
 being (הויה) · י י · י י \
 יהוה · יהוה · יהוה
+
+Below, the Name is written three times. Above it are six *yods*, two for each name, and the word הויה, “being,” whose letters are the letters of the Name.
 
 ## Three Worlds and Three Times
 
@@ -382,7 +390,7 @@ And the change that we think is found in our world is no change in His act, exal
 The sphere turns, and from its turning come day and night, summer and winter, birth and death. The sphere itself remains what it is. So what looks new to our eyes is not a new will in God.
 
 @| "החכמה והמדע נתון לך" (ד"ה ב' א' יב')
-Not the change that seems to us to be a change in His works, blessed be He: they were and they are and they will be. The foundation is the two matters mentioned in the teaching of wisdom and knowledge, and that is the gift of Solomon: “wisdom and knowledge are given to you” (2 Chronicles 1:12).
+Not the change that seems to us to be a change in His works, blessed be He: they were and are and will be the foundation of the two matters mentioned in the teaching of wisdom and knowledge, and that is the gift of Solomon: “wisdom and knowledge are given to you” (2 Chronicles 1:12).
 
 @| ומהות השגחתו ית' בהם לעד
 And in truth, by knowing them a man grows wise and knows God, and recognizes His wonders and His acts, and grasps how He leads them always, and what His watching over them is, blessed be He, forever.
@@ -400,20 +408,20 @@ And because God is the first cause of every thing that is, first and last, and H
 ## The Lot in the Explicit Name
 
 @| שם הפור לכל נמצא נגלה
-And so it is right by law; for the name “the Being” (ההויה) is the Name, blessed be He, of the Creator, and the name of a created thing (בריה) is like the name of the Creator (הבורא), for the Explicit Name falls upon the name of the lot (פור) for every revealed thing that is.
+And so it stands to reason; for the name “the Being” (ההויה) is the Name, blessed be He, of the Creator, and the name of a created thing (בריה) is like the name of the Creator (הבורא), for the Explicit Name falls upon the name of the lot (פור) for every revealed thing that is.
 
 @| והולך ומתנועע לקבל צורה
 And the lots are two, without doubt, for they are two lots, “one lot for the LORD and one lot for Azazel” (Leviticus 16:8). And their meaning, by what is hidden, [the one] for form, I have already explained; and the other is a lot for matter, and its name is Azazel (עזאזל), that is, strong and fierce and hard (עז), and it goes (אזל), and walks and moves to receive a form.
 
 @| מהשם פורש ונבדל
-And for this its secret is שם המפורש, which is the name of man and of the goat (אדם ושעיר). And here it is from the Name (מהשם), one that keeps apart (פורש) and is divided.
+And for this its secret is שם המפורש, which is the name of man and of the goat (אדם ושעיר). And here, from the Name (מהשם) it keeps apart (פורש) and is divided.
 
 ::: {.heshbon}
 - **631** = המפורש (the Explicit) · אדם ושעיר (man and goat)
 - **971** = שם המפורש (the Explicit Name) · מהשם פורש (keeps apart from the Name; the same letters)
 :::
 
-*Pur* (פור) is a lot, “he cast *pur*, that is, the lot” (Esther 3:7), and its three letters are found in the word מפורש, “explicit.” On the Day of Atonement lots were cast upon two goats, “one lot for the LORD and one lot for Azazel” (Leviticus 16:8). In the language of the secret both are found in every revealed thing: form is the lot of God, and matter is Azazel, which is strong (עז) and goes (אזל) from form to form. So both of them are found in the number of “the Explicit,” “man and goat.” And God, from whom both of them came, is set apart from both.
+*Pur* (פור) is a lot, “he cast *pur*, that is, the lot” (Esther 3:7), and its three letters are found in the word מפורש, “explicit.” On the Day of Atonement lots were cast upon two goats, “one lot for the LORD and one lot for Azazel” (Leviticus 16:8). In the language of the secret both are found in every revealed thing: form is the lot of God, and matter is Azazel, which is strong (עז) and goes (אזל) from form to form. So both of them are found in the number of “the Explicit,” “man and goat.” And both of them came from God and are apart from Him.
 
 ## The Attributes of God and the Qualities of the Soul
 

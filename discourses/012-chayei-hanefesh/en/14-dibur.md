@@ -12,7 +12,7 @@ Speech needs a mouth and a voice, and God has no body. When the Torah says that 
 
 > … either a byname for the will and the wish, or a byname for the thing understood from God … not that He, blessed be He, spoke in letters and voice … {{moreh 1.65.3}}
 
-The fellows of speech are the other words that are said as of the act of a man, and are said of God:
+Job is not mentioned again in this secret. The fellows of speech are the other words that are said as of the act of a man, and are said of God:
 
 | What is said | What is meant |
 |---|---|

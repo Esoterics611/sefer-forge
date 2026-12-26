@@ -6,7 +6,7 @@ The thirteenth secret is known from chapters 69 and 71 of the first part, and fr
 ## Kingship in His Name, Rule in His Remembrance
 
 @nefesh 15.2 עד: וזה זכרי לדר דר" (שמות ג' טו')
-The root of the secret of the Rider’s rule. Rule and kingship are mentioned of God in many places, as you say, “Your kingship is a kingship of all the worlds, and Your rule is in every generation” (Psalms 145:13). And so this comes before this matter there, where it mentions, “This is My name forever, and this is My remembrance from generation to generation” (Exodus 3:15).
+The root of the secret of the Rider’s rule. Rule and kingship are mentioned of God in many places, as you say, “Your kingship is a kingship of all the worlds, and Your rule is in every generation” (Psalms 145:13). And so there came, before this, the matter of name and remembrance, “This is My name forever, and this is My remembrance from generation to generation” (Exodus 3:15).
 
 @| והממשלה בזכרו
 And there comes also, “LORD, Your name is forever; LORD, Your remembrance is from generation to generation” (Psalms 135:13); “The LORD has set His throne firm in the heavens, and His kingship rules over all” (Psalms 103:19). And if so, the kingship is in His name, and the rule is in His remembrance.
@@ -33,7 +33,7 @@ The brothers asked Joseph about both, about being king and about ruling. In the 
 ## The Rider Carries What He Rides
 
 @| מלכותו נושא הכל
-And upon this came the matter of riding and mounting, of God, blessed be He: not to teach that He needs someone to carry Him; for He, blessed be He, who rides and governs and rules over every people, carries all with His kingship.
+And of this came the matter of riding and mounting, of God, blessed be He: not to teach that He needs someone to carry Him; for He, blessed be He, who rides and governs and rules over every people, carries all with His kingship.
 
 The Rav in this secret is the Rambam, and he explained riding in a whole chapter {{moreh 1.70}}:
 
