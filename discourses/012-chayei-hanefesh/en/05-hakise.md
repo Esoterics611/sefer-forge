@@ -15,7 +15,7 @@ A throne carries the one who sits upon it. A man who reads that God sits upon a 
 @| אינו גוף ולא כח בגוף
 For this has already been made clear by many proofs in the *Guide*, and the sages of truth acknowledge it as well; and everyone who translated any of the matters of Scripture acknowledged it; and all the sages of our Torah have received it, without doubt: that God, blessed be He, is not a body and not a power in a body.
 
-A power in a body is a thing that is not itself a body and is found in a body, like color, and like the soul {{moreh 2.0.16-2.0.17}}. Four witnesses say the same thing: the proofs of the intellect, the sages of truth, the translators, and what the sages of the Torah received. The first among the translators is Onkelos, who in his Aramaic Torah took away from God every word that speaks of a body {{moreh 1.27.1}}.
+A power in a body is a thing that is not itself a body and is found in a body, like color, and like the soul {{moreh 2.0.16-2.0.17}}. Four witnesses say the same thing: the proofs of the intellect, the sages of truth, the translators, and what the sages of the Torah received. Among the translators is Onkelos, who in his Aramaic Torah took away from God every word that speaks of a body {{moreh 1.27.1}}.
 
 @| אחד מורכב באמתתם ובגדרם
 And since it is so, it is clear that it is impossible for Him to have matter upon which He would be carried; for this is the meaning of our saying “not a power in a body.” And what a body is, is a thing composed of matter and form. For matter is not a body, and form too is not a body; when the two of them are found together, it is called in our language a body, and the two are one thing, composed, in their truth and in their definition.
@@ -270,7 +270,7 @@ And all that are like them, wherever they are found in Scripture, came to teach 
 @.
 And we will hint at them in the secret of the attributes, and also in the secret of the names, and in other places, as their matter comes our way. And I trust in the greatness of your intellect that after you understand the matter of the throne, from what we hinted to you of its secret, I and the Rav, after whom I follow and on whose words I lean, you will not need me to explain it to you.
 
-All the fours in Scripture show one order in the upper world and in the lower world. God Himself no man grasps, but one can grasp Him from His works, and this is the far end of what is possible.
+All the fours in Scripture show one order in the upper world and in the lower world. What God is in Himself no man grasps. All that can be known of Him is known from His works {{moreh 1.54.3}}.
 
 ## The Torah Spoke in the Language of Men
 
