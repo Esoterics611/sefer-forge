@@ -1,0 +1,17 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: כח ופועל (אבולעפיה)
+forms:
+- כח ופועל
+- בכח
+- בפועל
+- בפעל
+category: מעשה בראשית
+senses:
+- meaning: 'שלושה מיני כח: מה שעדיין איננו; מי שמוכן לקבל; ומה שנמצא בפועל מצד עצמו, ובכח מצד זולתו, כאור לעין שאינה מוכנה.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '18.10'
+    quote: הכח השלישי הוא הנמצא בפעל מעצמו, ובכח מזולתו
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

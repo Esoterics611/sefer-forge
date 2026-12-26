@@ -1,0 +1,14 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: תשובה ותקופה (אבולעפיה)
+forms:
+- תשובה ותקופה
+category: ההשגחה והמצוות
+senses:
+- meaning: 'עניין אחד: דבר הסובב ושב אל תחילתו. כך השמש בתקופתה, וכך האדם בתשובתו.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '6.9'
+    quote: ואין הפרש בין אומרך תקופה לפי הוראת אמיתת עניין ובין אומרך תשובה
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

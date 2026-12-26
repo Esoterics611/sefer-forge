@@ -1,0 +1,18 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אספקלריה (אבולעפיה)
+forms:
+- אספקלריא
+- אספקלריה
+category: הנבואה והשפע
+senses:
+- meaning: החומר שדרכו רואים, כשהוא זך ובהיר. כל הנביאים מסתכלים באספקלריא שאינה מאירה, ומשה באספקלריה המאירה.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '18.4'
+    quote: ואם הוא זך ובהיר נקרא אספקלריא
+  - work: chayei-hanefesh-pdf
+    ref: '18.4'
+    quote: וכל הנביאים מסתכלים באספקלריא שאינה מאירה, ומשה רע"ה השתכל באספקלריה המאירה
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

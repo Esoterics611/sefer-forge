@@ -1,0 +1,19 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: חושק, חשק, חשוק (אבולעפיה)
+forms:
+- חושק חשק חשוק
+- החושק
+- חשוקו
+category: הנבואה והשפע
+senses:
+- meaning: האוהב, האהבה והאהוב. בגלגל שלושתם בפועל תמיד, ולכן אין מונע לתנועתו; באדם הם נעשים אחד כשנפשו שבה להיות שכל.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '40.4'
+    quote: החושק הנושא החשק, אשר חשוקו משפיעו עליו תמיד, מפני ששלשתן קיימים בפעל
+  - work: chayei-hanefesh-pdf
+    ref: '40.8'
+    quote: וישוב הדבור הנפשי השגה שכלית וציור אלהי, חושק חשק חשוק
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

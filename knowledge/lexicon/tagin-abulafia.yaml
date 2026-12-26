@@ -1,0 +1,15 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: תגין (אבולעפיה)
+forms:
+- תגין
+- כתרי האותיות
+category: האותיות ודרכי הצירוף
+senses:
+- meaning: 'האותיות נחלקות לשלושה חלקים לפי תגיהן בספר תורה: מלאכת סופר בלא תגין, בד"ה חק"י בתג אחד, ושעטנ"ז ג"ץ בשלושה.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '29.7'
+    quote: מלאכ"ת סופ"ר בכל התורה בלא תגין
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

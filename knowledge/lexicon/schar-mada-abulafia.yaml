@@ -1,0 +1,18 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שכר (אבולעפיה)
+forms:
+- שכר מדע
+- שכר מצוה מצוה
+category: ההשגחה והמצוות
+senses:
+- meaning: שכר הידיעה הוא ידיעה, כמו ששכר מצוה מצוה. הצדק, שהוא חיים, והרשע, שהוא מוות, הם עצמם הגמול והעונש.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '36.5'
+    quote: שכר מדע, מדע, כמו ששכר מצוה, מצוה
+  - work: chayei-hanefesh-pdf
+    ref: '10.11'
+    quote: והם הם באמת הגמול והעונש
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

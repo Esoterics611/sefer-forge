@@ -1,0 +1,14 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: תורה מלשון לתור (אבולעפיה)
+forms:
+- תורה מלשון חקירה
+category: סתרי תורה ומעשה מרכבה
+senses:
+- meaning: 'שמה האמיתי של התורה מלשון חקירה ועיון, כלשון "לתור": היא תרה את האדם ומלמדת אותו לחקור.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '31.9'
+    quote: שמה האמיתי הוא מלשון חקירה ועיון
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

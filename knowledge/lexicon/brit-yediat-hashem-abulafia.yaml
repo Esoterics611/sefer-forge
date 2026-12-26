@@ -1,0 +1,14 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: הברית היא ידיעת השם (אבולעפיה)
+forms:
+- בריתו זאת היא ידיעתו
+category: ההשגחה והמצוות
+senses:
+- meaning: הברית שבין השם לישראל היא ידיעתו. עזיבת הברית היא שכחתו, ומידתה כנגדה הסתר פניו.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '31.4'
+    quote: ומנין כי בריתו זאת היא ידיעתו ית'
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

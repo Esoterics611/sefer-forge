@@ -1,0 +1,22 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: הכח המתעורר (אבולעפיה)
+forms:
+- כח המתעורר
+- הכח המתעורר
+- המתעורר
+category: הנפש
+senses:
+- meaning: כוח שנמצא באדם ובבעלי החיים, ומצד עצמו הוא טבעי. באדם הבחירה מסורה לו, והשכל מעורר אותו באמצעות הדיבור.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '40.6'
+    quote: והנה גם הוא אם כן מצד עצמו טבעיי לבדו
+  - work: chayei-hanefesh-pdf
+    ref: '40.8'
+    quote: שגזרתה מכוונת להחיותך בבחירה המסורה לכח המתעורר
+  - work: chayei-hanefesh-pdf
+    ref: '40.8'
+    quote: השכל מעורר הכח המתעורר באמצעות הדבור
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

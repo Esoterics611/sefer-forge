@@ -1,0 +1,18 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: דמיון כעד (אבולעפיה)
+forms:
+- עד זומם
+- הדמיון אינו עד נאמן
+category: השכל והדמיון
+senses:
+- meaning: 'הדמיון אינו עד נאמן: ברוב הפעמים הוא עד זומם. מאמינים לו רק כשהחוש או השכל מעידים עמו.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '10.6'
+    quote: הדמיון אינו עד נאמן תמיד באלו כי הוא עד זומם ברוב הפעמים
+  - work: chayei-hanefesh-pdf
+    ref: '10.6'
+    quote: ואם יעיד בדבר ויורה לו השכל או ההרגש אז יאמינו דבריו ואם לאו לאו
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

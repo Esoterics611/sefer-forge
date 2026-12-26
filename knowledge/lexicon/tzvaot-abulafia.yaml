@@ -1,0 +1,15 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: צבאות (אבולעפיה)
+forms:
+- צבאות
+- יהוה צבאות
+category: השמות הקדושים
+senses:
+- meaning: הכוחות שבגופים, שהם כוחות אלהים.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '29.8'
+    quote: כוחות אלהים, שהם כוחות בגוף הנקראים צבאו"ת ה'
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

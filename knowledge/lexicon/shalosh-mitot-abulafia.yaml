@@ -1,0 +1,16 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שלוש מיתות (אבולעפיה)
+forms:
+- מיתה טבעית
+- מיתה רצונית
+- מיתה מקרית
+category: ההשגחה והמצוות
+senses:
+- meaning: מיתה בטבע, מיתה ברצון ומיתה במקרה. הדין והמשפט הם על הרצונית לבדה.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '6.12'
+    quote: והרצונית לבדה היא שעליה הדין והמשפט
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

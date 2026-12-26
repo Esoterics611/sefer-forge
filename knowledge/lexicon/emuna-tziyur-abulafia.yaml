@@ -1,0 +1,23 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: אמונה (אבולעפיה)
+forms:
+- אמונה
+- האמונה
+- ציור אמיתי
+category: השכל והדמיון
+senses:
+- meaning: ציור אמיתי המצויר בנפש כפי מה שהדבר הוא, ולא דיבור בפה. מי שיודע דבר במופת אינו מסתפק בו עוד. האמת והאמונה הן שורשי
+    הקיום.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '10.4'
+    quote: הכוונה במאמר ההוא אינה בעבור הדבור בפה לבד אלא בעבור הציור האמיתי המצוייר בנפש כפי מה שהיא
+  - work: chayei-hanefesh-pdf
+    ref: '10.4'
+    quote: כי האמת והאמונה הם שרשי הקיום והפכם אין להם עמידה כלל
+  - work: moreh-nevuchim
+    ref: Part 1.50.1
+    quote: ההאמנה אינה הענין הנאמר בפה אבל הענין המצויר בנפש
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

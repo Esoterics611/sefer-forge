@@ -1,0 +1,14 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: עזאזל (אבולעפיה)
+forms:
+- עזאזל
+category: מעשה בראשית
+senses:
+- meaning: 'החומר: חזק ועז וקשה, ואוזל מצורה לצורה.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '13.7'
+    quote: ושמו עזאזל כלומר חזק ועז וקשה ואזל
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

@@ -1,0 +1,15 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שלוש הכתות (אבולעפיה)
+forms:
+- שלש כתות
+- צדיקים בינונים ורשעים
+category: הנפש
+senses:
+- meaning: צדיקים, בינוניים ורשעים, כנגד השכל, הנפש והגוף. הגוף מעולם היסודות, הנפש מעולם הגלגלים, והשכל מן העולם העליון.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '18.5'
+    quote: ושכלינו מעולם העליון
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh
