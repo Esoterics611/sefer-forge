@@ -13,3 +13,4 @@ What was read, and by whom, said as it was:
 | Hebrew | 356 | a heading at the foot of the page | opens the next page |
 | both | ends of 10, 13, 18, 28 (he), 21, 30 (en) | a last page of two to four lines | set a hair closer |
 | English | figures of 9, 13, 29 | a Hebrew word and its English in reverse order | the drawing sets them left to right |
+| both | 107, 180, 182, 189 (he); 137, 234 (en) | after the book was up: a question of the text quoted with a word missing (10.5), two phrases quoted in another form (17.2, 18.4), the Mishnah with no address (17.3) | corrected; 107, 180, 189, 137, 234 looked at again at reading size |
