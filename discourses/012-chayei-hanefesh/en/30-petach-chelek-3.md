@@ -35,7 +35,7 @@ And even though a man’s strength is worn down by many days, and he does not wa
 Now to accept the yoke of Torah is to accept the yoke of the kingdom of Heaven. And that yoke, which is in truth the chain of gold, ought never to be taken off the neck, as it is said, “and lest they depart from your heart all the days of your life” (Deuteronomy 4:9).
 
 @| והרגישו עיניו
-And the wise men of truth explained it: a man is not guilty until he sits down and removes them from his heart, that is, until he casts the yoke of Torah off his neck and forgets what his heart saw and his eyes felt.
+And the sages of truth explained it: a man is not guilty until he sits down and removes them from his heart, that is, until he casts the yoke of Torah off his neck and forgets what his heart saw and his eyes felt.
 
 In an old man the inclination has already worn down of itself, and the man despises what he ran after. Still he does not cast off the yoke, because the yoke is the acceptance of the kingdom of Heaven. One who casts it off does not become free: he passes under the yoke of kings and the yoke of toiling for a living.
 
@@ -46,7 +46,7 @@ The chain of gold is what Pharaoh put on the neck of Joseph when he gave him the
 @| בצרכי חייו ההכרחיים
 And one who serves from love is always bound to make the end of his actions, and all his motions and all his thoughts and all his words, a root for love; and that love to which he is accustomed will bring forth from him new fruits at every time, to renew the true, divine love, even at the time when he is busy with the needs of life that he must have.
 
-Whatever a man does, intends and says is a root, and love is the fruit. The love to which he has accustomed himself brings forth the true love, and it is renewed at every time. Eating and labor enter into this too, if he takes from them what he needs.
+Whatever a man does, intends and says is a root for love. The love to which he has accustomed himself brings forth from him new fruits at every time, and they renew the true, divine love. Eating and labor enter into this too, if he takes from them what he needs.
 
 @| למי שנתנה לו טהורה
 And let him look at nothing but what he needs. And he must also put his soul in the palm of his hand at every moment and make it ready, so as to give it back pure to the One who gave it to him pure.
@@ -54,19 +54,17 @@ And let him look at nothing but what he needs. And he must also put his soul in 
 The soul in the palm of the hand is from the language of the verse, “My soul is always in the palm of my hand, and I have not forgotten Your Torah” (Psalms 119:109). One who holds in the palm of his hand something entrusted to him is ready to give it back at any moment, and so he takes care that it stay clean.
 
 @| וישנא השקר ויאהב האמת
-And if things befall him, let him not be bewildered in himself because of them. And if the nature of the weight of what has befallen compels him, let him chastise his inclination and subdue it, and entice it with devices and with a great bribe, until it is reconciled to them, and hates falsehood and loves truth.
+And if things befall him, let him not be bewildered in himself because of them. And if the nature of the weight of what has befallen compels him, let him chastise his inclination and subdue it, and entice it with devices and with a great bribe, until it is won over by them, and hates falsehood and loves truth.
 
 @.
 For one who loves God in truth [loves the truth], and “the LORD God is truth” (Jeremiah 10:10). And if some matter compels him and he is joined with one who loves falsehood, let him lift up his eyes to God until he is shown mercy and is parted from them.
 
-A hard event frightens a man’s nature, and he cannot prevent this. What is in his hand is to work on his inclination: to chastise it, to subdue it, and also to entice and bribe it, until the inclination itself is reconciled to what has come. And because God is called truth, “the LORD God is truth” (Jeremiah 10:10), one who loves Him loves the truth, and he cannot be joined with one who loves falsehood. If the matter compels him, he lifts up his eyes to God until he is parted from him.
+A man need not be bewildered by what has befallen him. And if the weight of it compels him, it is in his hand to work on his inclination: to chastise it, to subdue it, and also to entice and bribe it, until the inclination itself is won over, and hates falsehood and loves truth. And because God is called truth, “the LORD God is truth” (Jeremiah 10:10), one who loves Him loves the truth, and he cannot be joined with one who loves falsehood. If the matter compels him, he lifts up his eyes to God until he is parted from him.
 
 ## Servant and King
 
 @nefesh 30.3 עד: והוא מלך בשר ודם
 And know that the one who loves from love, he alone is worthy to glory in being the servant of the LORD (a line is missing) and he is a king of flesh and blood.
-
-A line is missing here in the manuscript.
 
 @| כדי לשמש את בוראו
 Whatever is found of his kind and his species, and of those who dwell in his world, was created to serve him, because he too was created to serve his Creator.
@@ -219,7 +217,7 @@ in the year, too, it has no second. \
 It is a long day, and all of it is for God; \
 Shabbat, and its name is the poor man’s tithe.
 
-The riddle tells of the Day of Atonement. “There is one, and he has no second; he has neither son nor brother” (Ecclesiastes 4:8): it is one day, singled out in the year, and there is no second day like it {{nefesh 28.2}}. All of it is for God, because there is in it no food for the body. A tithe (מעשר) is a tenth part, and the word for poor (עני) is near to the word for affliction: “on the tenth of the month you shall afflict your souls” (Leviticus 16:29).
+The riddle tells of the Day of Atonement. “There is one, and he has no second; he has neither son nor brother” (Ecclesiastes 4:8): it is one day, singled out in the year, and there is no second day like it {{nefesh 28.2}}. All of it is for God, because there is in it no food for the body. In the Torah it is called Shabbat: “It is a Shabbat of complete rest for you, and you shall afflict your souls” (Leviticus 16:31). A tithe (מעשר) is a tenth part, and the word for poor (עני) is near to the word for affliction: “on the tenth of the month you shall afflict your souls” (Leviticus 16:29).
 
 @nefesh 30.7
 The third part: its name is the Day of Atonement. “These three were the sons of Noah, and from these the whole earth was spread” (Genesis 9:19).

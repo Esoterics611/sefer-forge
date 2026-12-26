@@ -154,7 +154,7 @@ Each man gives half a shekel as a ransom for his soul, and the whole shekel is, 
 In Hebrew “covers” and “flies” are said here in the form of the future, and their sense is what is done always.
 
 @| במדת העוף בסוד נשר
-And “with two it flies” (Isaiah 6:2): at one time it hides and at another it reveals, in the measure of a bird, by the secret of the eagle.
+And “with two it flies” (Isaiah 6:2): at one time it hides and at another it reveals, in the manner of a bird, by the secret of the eagle.
 
 A bird is seen and afterward it is gone; it comes near and goes far in a little time {{moreh 1.49.4}}. By four wings the thing is covered always, and by two it is revealed for a moment and is covered again.
 
@@ -209,9 +209,9 @@ And it is called *tzitz* (ציץ) because it is “a flower and a blossom,” th
 When the צ at the end is counted ninety, *tzitz*, which is also a blossom, is *ketz* (קץ), an end, a purpose. The words are taken from the staff of Aaron: “and it had put out a flower, and brought forth a blossom, and borne almonds” (Numbers 17:23). From “borne” (ויגמל) he learns the recompense (גמול), and from the almonds (שקדים) the haste, as in “for I am quick (שקד) to do My word” (Jeremiah 1:12). What grew from the staff in one night says of the world that it was made for a purpose, and that for everything that is formed there is a recompense.
 
 @| ומתחדש תמיד
-And therefore it is the one that keeps the measures, I mean the measure of judgment and the measure of mercy, and by them it leads the world. For it is the one that keeps the likeness by which the world was created and made new, without doubt, and is made new always.
+And therefore it is the one that keeps the attributes (המדות), I mean the attribute of justice and the attribute of mercy, and by them it leads the world. For it is the one that keeps the likeness (הדמות) by which the world was created and made new, without doubt, and is made new always.
 
-The two scales above are here called measures: the scale of merit is the measure of mercy, and the scale of guilt is the measure of judgment.
+The two scales above are here called attributes: the scale of merit is the attribute of mercy, and the scale of guilt is the attribute of justice. In Hebrew “the attributes” (המדות) and “the likeness” (הדמות) are the same letters, and so the one that keeps the attributes keeps the likeness by which the world was created.
 
 ## Foursquare
 
@@ -255,12 +255,12 @@ The evil inclination is the matter of the good inclination, and the tefillin sta
 > … He gave it, I mean the human form, power over matter, and rule … until it should compel it, and hold back its cravings, and bring them to what is possible of uprightness and measure. {{moreh 3.8.3}}
 
 @| ומתמלא ומתרוקן כדלי
-And the sum of the tefillin is eighteen worlds (יח עולמות) and eighteen degrees (ויח מעלות). And the secret of head and hand (ראש ויד) is fire and wind (אש ורוח). And the secret of brain and heart (מוח לב) is אלהים, and by them there flow the light of שדי (אור שדי), the light of sense (אור חוש), which is hot and moist in the blood, which by its nature is hot and moist, and goes up and comes down, and is filled and emptied like a bucket (דלי).
+And the sum of the tefillin is eighteen worlds (יח עולמות) and eighteen degrees (ויח מעלות). And the secret of head and hand (ראש ויד) is fire and wind (אש ורוח). And the secret of brain and heart (מוח ולב) is אלהים, and by them there flow the light of שדי (אור שדי), the light of sense (אור חוש), which is hot and moist in the blood, which by its nature is hot and moist, and goes up and comes down, and is filled and emptied like a bucket (דלי).
 
 ::: {.heshbon}
 - **570** = תפלין (tefillin) · יח עולמות (eighteen worlds) · ויח מעלות (and eighteen degrees)
 - **521** = ראש ויד (head and hand) · אש ורוח (fire and wind) · אור שדי (the light of Shaddai) · אור חוש (the light of sense)
-- **86** = מוח לב (brain, heart) · אלהים (God)
+- **86** = מוח לב (brain, heart, without the “and”) · אלהים (God)
 :::
 
 The tefillin are placed against two places in the body, those of the head upon the brain and those of the hand against the heart {{otzar 4.37}}. The blood goes up and comes down between them, and with it the light by which a man grasps and the light by which he senses.
@@ -277,10 +277,10 @@ The Lamb is a sign of fire, and the Bucket is a sign of wind {{sitrei 5.7}}. The
 ## The Four Letters Sealed in Man
 
 @nefesh 32.5 עד: שמהם תולדות דם הבנים
-And therefore I have revealed to you the secret of fire and wind with head and hand, and with brain and heart, and this is blood. And its matter and its secret is יו"ד ה"א וא"ו ה"א, on which the angels of God go up and come down. And it is אהו"י doubled and tied, “I will be” in “I will be” (אהיה באהיה), like the tie of father and mother (אב אם), from whom comes the blood of the children.
+And therefore I have revealed to you the secret of fire and wind with head and hand, and with brain and heart, and this is blood. And its matter and its secret is יו"ד ה"א וא"ו ה"א, on which the angels of God go up and come down. And it is אהו"י doubled and tied, “I will be” in “I will be” (אהיה באהיה), like the tie of father and mother (אב ואם), from whom comes the blood of the children.
 
 ::: {.heshbon}
-- **44** = דם (blood) · אב אם (father, mother) · אהיה באהיה (“I will be” in “I will be”) · יוד הא וו הא (the Name, by the names of its letters)
+- **44** = דם (blood) · אב אם (father, mother, without the “and”) · אהיה באהיה (“I will be” in “I will be”) · יוד הא וו הא (the Name, by the names of its letters)
 - ⟨22 + 22 = 44⟩, אהו"י doubled
 - **45** = יוד הא ואו הא (the Name, by the names of its letters) · אדם (man)
 :::
@@ -295,7 +295,7 @@ The letters אהו"י are written, and in the reading they are hidden. So it is 
 @| הוא שר הפנים שהוא יהו"ה כלומר שם אהו"י
 And the knowledge of their secret and their number and their way is the highest rank for man, for by them the whole of the Explicit Name is known and grasped, and by nothing besides them in any way. And for each and every man this Name is the Prince of the Face, which is יהו"ה, that is, the Name אהו"י.
 
-The Prince of the Face is a name of the Active Intellect {{tz 1.11}}. For each and every man it is the Name: the measure of a man’s knowledge of the letters of the Name is the measure of what the intellect gives him.
+The Prince of the Face is a name of the Active Intellect {{tz 1.11}}. Here it is the Name itself, as was already said to one who is engaged in joining the letters: “and you will know the Name that is the Prince of the Face” {{nefesh 29.6}}.
 
 @| וסודם אותיות אהו"י ד' ראשים
 And it is made plain by the secret of מ"ם פ"א ר"ש שי"ן: the name of the Prince of the Face is יהו"ה. And this is engraved in the *shin* (שין) of four heads in the tefillin, which came to bear witness to a first Chariot, which has four heads, by the secret of “And a river goes out from Eden to water the garden, and from there it is parted and becomes four heads” (Genesis 2:10). And their secret is the letters אהו"י, four heads.

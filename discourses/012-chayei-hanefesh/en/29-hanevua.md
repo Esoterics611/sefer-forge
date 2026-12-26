@@ -34,10 +34,10 @@ The overflow awakens, moves and compels. A man’s love is an answer to somethin
 @| מר אהלים וקנמון
 And know that those who come to prophecy through the knowledge of the Name are those who come to love God. Therefore God awakened in my mind some of the wonders of that honored book which the Rav wrote; and I girded myself with a belt of desire, and armed my tongue, and hallowed my writing with myrrh, aloes and cinnamon.
 
-In Proverbs it is the strange woman who says, “I have perfumed my bed with myrrh, aloes and cinnamon” (Proverbs 7:17). In place of “my bed” (משכבי) he writes “my writing” (מכתבי), and the language of craving became the language of the love of God. The perfume is on the writing.
+In Proverbs it is the strange woman who says, “I have perfumed my bed with myrrh, aloes and cinnamon” (Proverbs 7:17). In place of “I have perfumed my bed” (נפתי משכבי) he writes “I hallowed my writing” (קדשתי מכתבי), and the language of craving became a language of holiness and of the love of God.
 
 @| והשלמות הנבואי
-And I wrote a little of what my intellect has brought into act, and this is the grace that God has granted me. And if in my own eyes it is little, because the blend of my own body holds me back, it is nonetheless near to the end of blessedness and to the highest rank and to the wholeness of prophecy.
+And I wrote a little of what my intellect has brought into act, and this is the grace that God has granted me. And if in my own eyes it is little, because my own blend holds me back, it is nonetheless near to the end of blessedness and to the highest rank and to the wholeness of prophecy.
 
 @| כאשר הראני ה' במחזה
 And He who has granted me this little, in the abundance of His kindness and His mercy, will grant me more than this, if I am good in His eyes. And if not, let Him not take from me such as this; for I have desired nothing but this, as the LORD showed me in a vision.
@@ -61,7 +61,7 @@ And of exile he wrote that no sadness is [“worse than being a slave, bought an
 @| חלק לעולם הבא
 And whatever is like these pretexts, which are very evil: I tell you that all of it is drawn after the evil inclination, which is enticing you until you die without wisdom, and are smeared with mortar and bricks, without straw (תבן) and without understanding (תבונה), until your enemy has no share in the World to Come.
 
-The things that hold him back are very evil, and the argument that leans on them comes from the evil inclination. In Egypt the slaves made bricks, and they were told, “no straw shall be given you” (Exodus 5:18). A man who is busy all his days with mortar and bricks because he puts off wisdom is making bricks without understanding. “Your enemy” is a courtesy of speech: an evil thing is said of the enemy, and the listener himself is meant.
+He calls these things pretexts: what holds a man back is there, but the argument that leans on it comes from the evil inclination. In Egypt the slaves made bricks, and they were told, “no straw shall be given you” (Exodus 5:18). A man who is busy all his days with mortar and bricks because he puts off wisdom is making bricks without understanding. “Your enemy” is a courtesy of speech: an evil thing is said of the enemy, and the listener himself is meant.
 
 ## Wisdom Is the Food of the Soul
 
@@ -94,15 +94,15 @@ Not that he should suppose and say, “My heart is in heaven, and all that I do 
 @| וכל שכן לבעלי דמיון השקרי
 And he does not know that learning brings a man to deeds, and deeds do not bring a man to learning; and he does not see that the deed is easy even for boys, and all the more for people of intellect. And the Talmud has already said this even to the elders, and all the more to people of false imagination.
 
-Rabbi Tarfon and the elders were asked whether learning is greater or deeds are greater, and all of them answered: [“Learning is greater, for learning brings a man to deeds”]{he="תלמוד גדול שהתלמוד מביא לידי מעשה" at="kiddushin 40.2.8"}. So even elders and wise men were told that learning comes first. One who is led by his imagination needs to hear it more than they. A deed is easy, and boys do it too; so it is no proof that the one who does it has come to wisdom.
+Rabbi Tarfon and the elders were asked whether learning is greater or deeds are greater, and all of them answered: [“Learning is greater, for learning brings a man to deeds”]{he="תלמוד גדול שהתלמוד מביא לידי מעשה" at="kiddushin 40.2.8"}. The deed is easy, even for boys. Learning is set here over against it, and so it seems that for “already” (כבר) one should read “heavy” (כבד), one letter away: learning is heavy even for elders, and all the more for one who is led by his imagination. An easy deed is no proof that the one who does it has come to wisdom.
 
 @| והמביא אל השתדלותה
-And he thinks that his deed is accepted because of what his mouth has said, or because of a false imagining that his heart has imagined. For there is no deed in the world that is truly good but one that is done to uphold wisdom by it, and one that brings a man to strive for it.
+And he thinks that his deed is accepted because of what his mouth has said, or because of a false imagining that his heart has imagined. For there is no deed in the world that is truly good but one that is done to uphold wisdom by it and that brings a man to strive for it.
 
 @.
 And everything that holds a man back from this is the work of the evil inclination, which puts the living to death.
 
-The mouth says “for the sake of Heaven,” and the heart pictures to itself that the deed has been accepted, and neither is a proof. A good deed is given two signs here: it upholds wisdom, or it brings a man to strive for it.
+The mouth says “for the sake of Heaven,” and the heart pictures to itself that the deed has been accepted, and neither is a proof. A good deed is given two signs here: it is done to uphold wisdom by it, and it brings a man to strive for it.
 
 ## To Flee from Death
 
@@ -110,12 +110,12 @@ The mouth says “for the sake of Heaven,” and the heart pictures to itself th
 And when you picture this to yourself, nothing that holds a man back will hold you back at all from seeking wisdom. For you know that if these same things sought to keep from you the food of your body, you would not bear it; you would cry out to God and to people for your livelihood, and you would run from city to city.
 
 @| אחריו בכל יכלתך
-And if you were able to fly in the air, you would fly, to seek your food on every side and in every corner. If only God would help you with this picture of the intellect, to receive it and to believe it and to be drawn after it with all your might!
+And if you were able to fly in the air, you would fly, to seek your food on every side and in every corner. And if God will help you with this picture of the intellect, to receive it and to believe it and to be drawn after it with all your might,
 
 @| החכמה והבינה והדעת
-Know that no blend and no poverty and no exile will hold you back, not even if you were in prison, from seeking wisdom and understanding and knowledge.
+know that no blend and no poverty and no exile will hold you back, not even if you were in prison, from seeking wisdom and understanding and knowledge.
 
-Bread is the test of the things that hold a man back. The same weak, poor and enslaved man runs from city to city in order to eat. What he lacks is the picture that wisdom is food, and that without it one dies. So Abulafia asks that God help him with this picture: to receive it, to believe it and to be drawn after it.
+Bread is the test of the things that hold a man back. The same weak, poor and enslaved man runs from city to city in order to eat. What he lacks is the picture that wisdom is food, and that without it one dies. So everything hangs on this picture: if God helps him to receive it, to believe it and to be drawn after it, nothing will hold him back from seeking wisdom.
 
 @| והחיים למות
 And who is the fool who would not flee from death, once he knew what death is, that it is a going down to the abyss? But most people do not know how to tell the living from the dead. They overturn the words of the living God, and take death for life and life for death.
@@ -270,7 +270,7 @@ And so when you make many words out of one word, you will marvel at the wisdom o
 
 ![The four letters of the Name, four words](figures/n29_shem.svg)
 
-The four letters of the Name open four words, and they are a command: to fear the fire and to know God. The two words, fire (אש) and God (אל), stand together in the verse he now brings:
+The verse opens with the Name: “Forever, O LORD, Your word stands firm in the heavens” (Psalms 119:89). The four letters of the Name open four words, and they are a command: to fear the fire and to know God. The two words, fire (אש) and God (אל), stand together in the verse he now brings:
 
 @| באש" (שמות יט' יח')
 “For the LORD your God is a consuming fire, a jealous God” (Deuteronomy 4:24). For God (אל) is all fire, and He is all (הוא כל), by the secret of יו"ד ה"א ו"ו ה"א. For its secret is, “the LORD came down upon it in fire” (Exodus 19:18).
@@ -278,7 +278,7 @@ The four letters of the Name open four words, and they are a command: to fear th
 @| באש בעבור ישראל עבדו
 And its meaning is: God came down and went up in fire for the sake of Israel His servant.
 
-In the word for “consuming” (אוכלה) stand the letters of “He is all” (הוא כל), and in the word for “upon it” (עליו) the letters of “and went up” (ויעל). This is how the verse of Mount Sinai is read: God came down in fire, and went up in fire. The word that says that the fire consumes says in its letters that He is all.
+יו"ד ה"א ו"ו ה"א is the Name when each letter is written by its full name. In the word for “consuming” (אוכלה) stand the letters of “He is all” (הוא כל), and in the word for “upon it” (עליו) the letters of “and went up” (ויעל). This is how the verse of Mount Sinai is read: God came down in fire, and went up in fire. The word that says that the fire consumes says in its letters that He is all.
 
 @| כל מה שהעירותיך עליו
 And in this divine way alone act, and in it walk, “for then you will make your ways prosper, and then you will understand” (Joshua 1:8). Only be strong and brave, and understand all that I have awakened you to.
@@ -310,12 +310,12 @@ And therefore run and return, like a traveler who explores the road, and underst
 @| וסוד בניהם ובנותיהם
 And by this the good inclination will help you and the evil inclination will flee from you. For both of them, the good inclination and the evil inclination, are brothers in nature, and they are sons of one father and sons of one mother. And they will make known to you the secret of the three fathers, and the secret of the three mothers, and the secret of their sons and their daughters.
 
-The traveler walks the road in order to know it, and comes back, like the spies who “returned from exploring the land” (Numbers 13:25). On this road good and evil come to a man together. He receives with joy what comes, directs the good and puts away the evil. The two inclinations are brothers, sons of one father and one mother, which is to say that both are of the nature of the same man. In the third part the house of the fathers and the sons will be explained in this way: Jacob and Esau are the intellect and the imagination in one man, and the sons and the daughter of Jacob are his thoughts {{nefesh 31.6}}.
+The traveler walks the road in order to know it, and comes back, like the spies who “returned from exploring the land” (Numbers 13:25). On this road good and evil come to a man together. He receives with joy what comes, directs the good and puts away the evil. The two inclinations are brothers, sons of one father and one mother, which is to say that both are of the nature of the same man. In *Sefer Yetzirah* the three mothers are the letters א, מ, ש, and from them the fathers were born {{sy 3.2}}. In the third part the house of the fathers and the sons will be explained in this way: Jacob and Esau are the intellect and the imagination in one man, and the sons and the daughter of Jacob are his thoughts {{nefesh 31.6}}.
 
 ## Delight and Plague
 
 @| ותתענג בדשן נפשך
-And whatever you write, write your joinings in large letters like these, ש מ ו ת, and roll the Name and join its letters forward and backward; and by it you will go up and up, and your soul will delight in richness.
+And on whatever you write, write your joinings in large letters like these, ש מ ו ת, and roll the Name and join its letters forward and backward; and by it you will go up and up, and your soul will delight in richness.
 
 @| כי "אין ברע למטה מנגע" (ס"י)
 For “in good there is nothing higher than delight.” And beware that you do not go down, for “in evil there is nothing lower than plague” (*Sefer Yetzirah*).
@@ -332,7 +332,7 @@ And I shall tell you how the letters were divided into three parts, for letters 
 @| וסימנם טוב"ה
 מלאכת סופר, in all the Torah without crowns; בדה חקי, in all the Torah with crowns of oneness; שעטנז גץ, in all the Torah with three crowns. And their sign is טובה (good).
 
-The crowns are the small strokes that a scribe makes on the heads of letters in a Torah scroll. “Crowns of oneness” are one crown to a letter. The sign, the word טובה, gives the number of the letters: ט is nine, ו is six, ב and ה together are seven, and all of them are twenty-two, all the letters of the Torah.
+The word for letters (אותיות) and the words “three parts” (שלשה חלקים) come to 823 each. The crowns are the small strokes that a scribe makes on the heads of letters in a Torah scroll. “Crowns of oneness” are one crown to a letter. The sign, the word טובה, gives the number of the letters: ט is nine, ו is six, ב and ה together are seven, and all of them are twenty-two, all the letters of the Torah.
 
 @| באמת את מספרו
 And now I shall reveal to you wondrous secrets in the reckoning of each one of them, until you truly know its number.
@@ -409,13 +409,13 @@ And it has been made clear also by proof that even the great wise man, surpassin
 @| וידבר ויחבר ברוח הקדש
 But he will grow wise and add learning every day, and he will speak and write by the holy spirit.
 
-The Rav made prophecy hang on the will of God, and here it is explained what is left to one who has prepared himself and is not sent. The Rav too distinguished two prophets: [“there may come to him from prophecy what makes the prophet whole and nothing beyond this”]{he="אפשר שיבואהו מן הנבואה מה שישלים הנביא לא זולת זה" at="moreh 2.37.4"}, and there may come to him what obliges him to teach. The sending is not in a man’s hands. The preparation is in his hands, and it is not lost: he grows wise, adds to it every day, and speaks and writes by the holy spirit.
+According to the Rav, even one who is fit for prophecy and has prepared himself for it may be held back from it, by the will of God. Here “may not prophesy” {{nefesh 29.9}} is explained: he will not be made a messenger, and his prophecy will be to make himself whole alone. The Rav too distinguished two prophets: [“there may come to him from prophecy what makes the prophet whole and nothing beyond this”]{he="אפשר שיבואהו מן הנבואה מה שישלים הנביא לא זולת זה" at="moreh 2.37.4"}, and there may come to him what obliges him to teach. The sending is not in a man’s hands. The preparation is in his hands, and it is not lost: he grows wise, adds to it every day, and speaks and writes by the holy spirit.
 
 @| וזקנים לנביאים וכו'
 This is our opinion and the opinion of the truth of our Torah, and it is not in the power of the receivers of the tradition to deny it. For the receivers are the sons of the prophets and their disciples, who received from the mouth of the receivers, generation after generation, back to Moses our master, peace be upon him. For Moses received the Torah from Sinai and handed it on to Joshua, and Joshua to the elders, and the elders to the prophets, and so on.
 
 @| ואם לא הרשות בידך
-Now they are the beginning of wisdom, and they are the true wise men who received from the prophets, they are the authors of the Talmud, of blessed memory; and from them and from their words everyone knows what they knew, and what I shall make known to you of the wisdom of prophecy, which I have told you. And if you too want the tradition that I too received, [it is yours]; and if not, the choice is in your hands.
+Now they are the beginning of wisdom, and they are the true wise men who received from the prophets, they are the authors of the Talmud, of blessed memory; and from them and from their words everyone knows what they knew, and what I know of the matter of the wisdom of prophecy, which I have told you. And if you too want the tradition that I too received, [it is yours]; and if not, the choice is in your hands.
 
 “The receivers” (המקובלים, the Kabbalists) are those who have received. The way of prophecy came by the same chain by which the Torah came, from Moses to the prophets, and from them to the Sages of the Talmud. What he reveals is what he received, and the reader is free to take it or to leave it. From the Talmud he now brings a proof that the Sages were engaged in joining letters.
 
@@ -429,7 +429,7 @@ But you should know something of a proof from their words, in the matter of Dani
 @| וכן תחשוב גם אתה אמן אמן
 And they said: it was written in *gematria*, that is, by the exchange of א"ת ב"ש: יטת יטת אדך פוג חמט. And so too: נמא נמא. And so you also should think: אמן אמן (amen, amen).
 
-The Sages differed over the order in which the thing was written, so that they could not read it. Rav said, [“It was written for them in *gematria*: יטת יטת אידך פוגחמט”]{he="בגימטריא איכתיב להון יטת יטת אידך פוגחמט" at="sanhedrin 22.1.8"}, and Rabbi Yochanan said, [“אנם אנם לקת ניסרפו”]{he="אנם אנם לקת ניסרפו" at="sanhedrin 22.1.10"}. *Gematria* here is the exchange of one letter for another. In א"ת ב"ש the first letter changes places with the last, and the second with the one before the last:
+The Sages differed over the order in which the thing was written, so that they could not read it. Rav said, [“It was written for them in *gematria*: יטת יטת אידך פוגחמט”]{he="בגימטריא איכתיב להון יטת יטת אידך פוגחמט" at="sanhedrin 22.1.8"}, and Rabbi Yochanan said, [“אנם אנם לקת ניסרפו”]{he="אנם אנם לקת ניסרפו" at="sanhedrin 22.1.10"}, and Rav Ashi said, [“נמא נמא קתל פורסין”]{he="נמא נמא קתל פורסין" at="sanhedrin 22.1.10"}. *Gematria* here is the exchange of one letter for another. In א"ת ב"ש the first letter changes places with the last, and the second with the one before the last:
 
 ::: {.grid}
 | א | ב | ג | ד | ה | ו | ז | ח | ט | י | כ |
@@ -471,7 +471,7 @@ And the matter of פס קר is a cold piece, and its number is “body and accid
 - **440** = פס קר (a cold piece) · גוף ומקרה (body and accident) · מת (dead)
 :::
 
-The Hebrew word פס is the palm of the hand that writes, and it is also a piece. A cold piece is the body when the soul has gone from it: a body, and the accidents that befall it. The word for lodging the night (תלין) is said in the Torah of the dead, “his body shall not lodge the night upon the tree” (Deuteronomy 21:23). And so the verse says that he was killed that very night (Daniel 5:30).
+The word פס is the palm of the hand that writes, and it is also a piece. A cold piece is the body when the soul has gone from it: a body, and the accidents that befall it. The word for lodging the night (תלין) is said in the Torah of the dead, “his body shall not lodge the night upon the tree” (Deuteronomy 21:23). And so the verse says that he was killed that very night (Daniel 5:30).
 
 @| נחיה לעד אמן ואמת
 Amen and amen: he is dead, and we shall live forever, amen and true.
@@ -493,7 +493,7 @@ And as for how Daniel interpreted “*mene mene tekel upharsin*” (Daniel 5:25)
 @.
 And we received it as “the counting of the kingdom” (ספירת מלכות), as if he had said, “count the countings of your kingdom.” And the secret of Persia and Media is number and measure (מספר ומדה). And there is still left ופרסין: Persia, Greece (פרס יון).
 
-The word פרס is read here in three ways. It is breaking, it is Persia, the kingdom that inherits, and its letters are the letters of ספר, to count. In the same manner the breaking of the kingdom (פריסת מלכות) is by its letters the counting of the kingdom (ספירת מלכות): the kingdom is broken when its days have been counted. And the letters of ופרסין are those of פרס יון, Persia and Greece, the two kingdoms that came after Babylon. So there stood in the four words the sentence of the king, the night on which he would die, and the kingdoms that would come after him.
+The word פרס is read here in three ways. It is breaking, it is Persia, the kingdom that inherits, and its letters are the letters of ספר, to count. In the same manner the breaking of the kingdom (פריסת מלכות) is by its letters the counting of the kingdom (ספירת מלכות): the kingdom is broken when its days have been counted. And Persia (פרס) is heard in the word for number (מספר), and Media (מדי) in the word for measure (מדה). And the letters of ופרסין are those of פרס יון, Persia and Greece, the two kingdoms that came after Babylon. So there stood in the four words the sentence of the king, the night on which he would die, and the kingdoms that would come after him.
 
 ## Awake, and Not in a Dream
 
@@ -503,7 +503,7 @@ And since this is so, the true and whole explanation that I have explained to yo
 The two ways of human grasp are sense and imagination, and the third is the intellect {{nefesh 3.3}}.
 
 @| פתרונים רבים
-Now understand, from what I have explained to you, that I [speak] of what I have grasped, of what happened to me; or I have told it to you as it happened to many others. And there is no doubt that for you this will be like something pictured in a dream whose interpretation you do not know, but your mind goes about to understand it, and you put many interpretations upon it.
+Now understand from what I have explained to you, I, out of what I have grasped, of what happened to me; or I have told it to you as it happened to many others. And there is no doubt that for you this will be like something pictured in a dream whose interpretation you do not know, but your mind goes about to understand it, and you put many interpretations upon it.
 
 @| שום עניין כלל
 Now its matter is doubtful for you. But when you test and join the letters and grasp from yourself the matter that I have explained to you, your mind will not be confused about it, and nothing at all will be in doubt for you.

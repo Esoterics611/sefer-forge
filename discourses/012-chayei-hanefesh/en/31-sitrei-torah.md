@@ -89,7 +89,7 @@ And the Rav explained this plainly there, and it is wonderful. And according to 
 
 > … the commandment as a whole has, of necessity, a reason, and was commanded for the sake of some use; but it is of its parts that it was said that they are for the commandment alone … {{moreh 3.26.2}}
 
-This is how the Rambam explains the saying about the one who slaughters from the front of the neck. Slaughtering as a whole has a use, and the place of the cut is a detail that is done “for the commandment alone.” One who keeps such details keeps them because of Him who commanded them. This is why “according to this matter” the secrets are kept for one to whom God is beloved.
+This is how the Rambam explains the saying about the one who slaughters from the front of the neck. Slaughtering as a whole has a use, and the place of the cut is a detail that is done “for the commandment alone.” And of the refined word, by which the commandments refine, it has already been said, “and Your servant loves it” (Psalms 119:140). That is why “according to this matter” the secrets are fitting only for those who love them.
 
 @| האהבה והחשק הראשון שבין שניהם
 So that the truth may be revealed to him that this lover needs, the one who loves God out of love, until he knows the things that stand as means between him and the One he loves and desires, blessed be He. And let him strive with all his ability to hold fast to the first love and desire that are between the two of them.
@@ -128,7 +128,7 @@ The right way is to hand it over by word of mouth. When there is no longer one w
 ## “And I Will Hide My Face”
 
 @nefesh 31.4 עד: לעד בבני ישראל" (דברים לא' יט').
-And so I too have tested and seen, in this generation of mine, and the measure of judgment decrees the hiding of the face. “And now write down for yourselves this song, and teach it to the children of Israel; put it in their mouths, so that this song may be a witness for Me among the children of Israel” (Deuteronomy 31:19).
+And so I too have tested and seen, in this generation of mine, and the attribute of justice decrees the hiding of the face. “And now write down for yourselves this song, and teach it to the children of Israel; put it in their mouths, so that this song may be a witness for Me among the children of Israel” (Deuteronomy 31:19).
 
 The song is “Give ear, O heavens” (Deuteronomy 32), and it is opened in paragraph 5.
 
@@ -225,7 +225,7 @@ The evil inclination comes with a man at his birth, and the intellect becomes wh
 @| משתער, וסופו למות
 “Heel” (עקב) is from the word “crooked” (מעוקב), and it is the end of the upper ones. “A hairy man” (שעיר) storms (משתער), and his end is to die.
 
-The hand is the strength of the intellect, and the heel is the lowest edge of imagination. The intellect holds it from the moment of birth and does not let go. And Esau is “the one of the deed” {{nefesh 31.5}}, for his name (עשו) is from *asah* (עשה), to do.
+The hand is the strength of the intellect. It holds the heel, the place where the upper ones end, from the moment of birth, and does not let go. And Esau is “the one of the deed” {{nefesh 31.5}}, for his name (עשו) is from *asah* (עשה), to do.
 
 @| ואין בכרה ולא ברכה
 “And what use is a birthright to me?” (Genesis 25:32). And it is for this reason, that his end is to die. And although he is the firstborn, “I am on my way to die” (Genesis 25:32), and there is neither birthright nor blessing.
@@ -254,7 +254,7 @@ And even so, Jacob is quick to find game and to bring it to his father Isaac. An
 
 > … “Samael was riding upon it, and the Holy One, blessed be He, laughs at the camel and its rider.” {{moreh 2.30.21}}
 
-The camel is the serpent, which was the size of a camel, and its rider is Samael, the Satan, when they came to lead Eve astray. They are Esau’s side. God cries out against them and blesses Jacob, who came before them and brought his gift to his father.
+The camel is the serpent, which was the size of a camel, and its rider is Samael, the Satan, when they came to lead Eve astray. They are Esau’s side. In the Rav’s words God laughs at them; here He cries out against them, and blesses Jacob, who came before them and brought his gift to his father.
 
 @| "ודגן ותירוש סמכתיו".
 And when the other came after this, Jacob had received the blessing for himself, and this is that he is honored above him: “I have made him lord over you” (Genesis 27:37). And all his brothers would be his servants, “and all his brothers I have given him as servants” (Genesis 27:37). And that all his needs would be filled, and he would lack nothing, “and with grain and wine I have sustained him” (Genesis 27:37).
@@ -299,7 +299,7 @@ And it has one daughter only, one thought, which confuses, and which strays with
 @| והשפחות שתי רוחות חכמה ובינה רוח עצה וגבורה
 And the wives are two spirits, the spirit of the LORD, and the spirit of knowledge and the fear of the LORD. And the maids are two spirits, the spirit of wisdom and understanding, and the spirit of counsel and might.
 
-The spirits are from the verse “And there will rest upon him the spirit of the LORD, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and the fear of the LORD” (Isaiah 11:2). They are four, two for the wives and two for the maids. From them the intellect fathers its thoughts, as Jacob fathered his sons from his four wives. And Dinah’s name is from *din* (דין), judgment.
+The spirits are from the verse “And there will rest upon him the spirit of the LORD, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and the fear of the LORD” (Isaiah 11:2). They are four, two for the wives and two for the maids. From them the intellect fathers its thoughts, as Jacob fathered his sons from his four wives. It was Shechem the son of Hamor who took Dinah (Genesis 34:2), and her name is from *din* (דין), judgment: “the thought of the Day of Judgment” {{nefesh 31.6}}.
 
 ![Jacob is the intellect, and his family is the spirits in it and the thoughts it fathers from them](figures/n31_habayit.svg)
 
@@ -382,7 +382,7 @@ On these words of the Rav he leans when he reveals in writing what ought to be h
 ## Hidden Things and Things That Contradict
 
 @| כגון בנין והיכל וכיוצא בהם
-And on this I will tell the matter of the words “secrets of the Torah” (סתרי תורה). I say that the matter of *sitrei Torah* comes in two senses, which are equal in sound and part in their meaning. And the root of both is, in truth, “he will hide” (יסתר), and it is “hidden” (נסתר), which is a past of the simple form, of the whole verbs. It tells of the tearing down (סתירה) of a thing that is built, such as a building and a palace and the like.
+And on this I will tell the matter of the words “secrets of the Torah” (סתרי תורה). I say that the matter of *sitrei Torah* comes in two senses, which are equal in sound and part in their meaning. And the root of both is, in truth, יסתר, and it is נסתר, which is a past of the simple form, of the whole verbs. It tells of the tearing down (סתירה) of a thing that is built, such as a building and a palace and the like.
 
 @| אלא שדבריך סותרין זה את זה".
 And it tells also of the contradicting (סתירה) of words, as they said, of blessed memory: “Solomon, is it not enough for you that your words contradict the words of David your father, but your words contradict one another as well?”
@@ -408,7 +408,7 @@ So it seems with the secret of Jacob and Esau. One who hears that the two brothe
 And this is that the whole Torah is divided into five parts, and therefore it was written in five books.
 
 @| והה' ספור מהות הגמול והעונש
-The first part tells of the forming of the world. The second tells of the forming, as it is watched over. The third tells the counsel for the one who is shared in his forming, how he may be saved from the part that is opposed to him, by doing the commandments and by putting transgressions far away. The fourth tells of recompense and punishment, to bring fear. And the fifth tells what recompense and punishment are.
+The first part tells of the forming [of the world]. The second tells of the forming, as it is watched over. The third tells the counsel for the one who is shared in his forming, how he may be saved from the part that is opposed to him, by doing the commandments and by putting transgressions far away. The fourth tells of recompense and punishment, to bring fear. And the fifth tells what recompense and punishment are.
 
 @.
 And all these kinds are found in each and every one of the five books, in matters that are scattered, when they are looked into closely and some of them are tied to others.
@@ -422,7 +422,7 @@ Two places that seem to contradict each other may be speaking each of a differen
 ## Golden Apples
 
 @nefesh 31.9 עד: מה שדעתם סובלת בתחילת מחשבה
-And if so, then according to this excellent matter just mentioned, the divine wisdom, from which the Torah flows so that by it this wisdom should be revealed, made it necessary that there be in the Torah words that contradict one another and are hidden one within another, so that what is understood by those who look into it, I mean the sages of its plain sense, is what their mind can bear at first thought.
+And if so, then according to this excellent matter just mentioned, the divine wisdom, from which the Torah flowed, so that in it the being of this wisdom should be revealed, made it necessary that there be in the Torah words that contradict one another and are hidden one within another, so that what is understood by those who look into it, I mean the sages of its plain sense, is what their mind can bear at first thought.
 
 @| כל עוד היות העולם קיים
 And all this is of the utmost excellence, so that the Torah that is revealed and known to all may be left in the hands of the many, wise and simple, men of understanding and fools, righteous and wicked together, for ever and ever, as long as the world stands.
@@ -458,7 +458,7 @@ And from this you will understand that it is called “Torah” because by means
 @| וצורפת הדעות והאמונות והמעשים
 And therefore it is called the holy tongue (לשון הקדש), and it sees and uncovers nakedness, and refines (צורפת) opinions and beliefs and deeds.
 
-The land that it spies out is man. It enters his heart, finds what he thinks and what he believes, uncovers what he covers, and parts the true from the false like the crucible in paragraph 2. So his intellect goes out from potential to act, and this is the watching over him that comes from God by means of it.
+The land that it spies out is man. It enters his heart, finds what he thinks and what he believes, uncovers what he covers, and parts the true from the false like the crucible in paragraph 2. In Hebrew “informs” (מלשנת) is from the word for tongue (לשון), and so it is called the holy tongue. So his intellect goes out from potential to act, and this is the watching over him that comes from God by means of it.
 
 ## Lamp and Light
 
