@@ -18,7 +18,7 @@ And therefore the Rav, the Rambam, sealed his honored book with this end, for it
 A man loves what he knows. So love comes after the grasp and by its measure, and service from love is the end: every knowledge and every virtue that came before made it ready. And because love cleaves to One who does not cease, the life of the one who serves does not cease either.
 
 @| אני חותמו גם כן
-I too began this book of mine with this secret, for it is the secret of image and likeness. And in the opening verses I hinted at the last end and the last wholeness, and with it I seal the book as well.
+I too began this book of mine with this secret, and it is the secret of image and likeness. And in the opening verses I hinted at the last end and the last wholeness, and with it I seal the book as well.
 
 The first secret taught that the image is the intellect, and that once it is joined to the soul it never parts from it {{nefesh 3.3}}. The last secret says what the image does in man: it is the one who serves God from love {{nefesh 38.3}}.
 
@@ -38,7 +38,7 @@ Matter puts off one form and puts on another, and never stays with the one it ha
 Your body you know by yourself, for every evil that befalls your soul is from the blows of the body. It is not alive at all, as your clothes are not alive; but it moves with your soul and with the soul’s bodily powers, as your clothes move with you.
 
 @| ומתפעל בטבע
-And if so, it has neither reward nor punishment in this world, for it is not alive, and all the more is it not wise. It acts only by accident, and it is acted on by nature.
+And if so, it has neither reward nor punishment in this world, for it is not alive, and all the more is it not wise. Rather, it acts by accident, and it is acted on by nature.
 
 An “accident” is what comes upon a thing and does not belong to what it is. The body’s acts are an accident in it, because it is the soul that moves it, and what is done in it is done by nature. So it is not called to account for what it did, as no one calls a garment to account.
 
@@ -143,7 +143,7 @@ Now the three are the eye, the sight and the light. In the sphere the one who de
 @| להשתתף עם הנמצאים
 So it is with the body, that is to say, the first near matter of man, I mean the drop of seed, which is called *keri* (קרי). When it moves from pouch to pouch, that is, from the chambers of the male’s body to the chambers of the female’s body, it begins to share with the things that are.
 
-The “near matter” of a thing is what it is made from directly, and for man it is the drop of seed. There is no life of its own in it, and there is in it a readiness to receive life, as in the eye.
+The “near matter” of a thing is what it is made from directly, and for man it is the drop of seed. The word *keri* is from the word for what merely happens (מקרה), as in “what happened to him at night” (Deuteronomy 23:11). There is no life of its own in it, and there is in it a readiness to receive life, as in the eye.
 
 @| להוליד כדומה לה
 And that matter which is sown, when it reaches the womb, is like a grain of wheat when it reaches the body of the earth. The earth buries it and hides it and gathers it in and binds it to her own body with a strong bond. And by the power of the dust and the water, the wind and the fire, of which the earth is put together, she nurses the wheat and raises it, and gives it power to bring forth its like.
@@ -185,7 +185,7 @@ And you ought to know as well that the imagining power, in living beings that sp
 @| יובנו הנזכרים יותר
 And all this I have mentioned to you by way of telling and recounting. The Rav, of blessed memory, has already explained it in the Chapters of the Fathers, and from there the things mentioned here will be better understood.
 
-“The imagining power” is the power to see in the heart the likeness of a thing that is not before us {{nefesh 3.3}}. The proof that it acts by nature comes from sleep: the growing power and the imagining power act even while a man sleeps, and his mind cannot stop them {{sitrei 40.7}}.
+“The imagining power” is the power to see in the heart the likeness of a thing that is not before us {{nefesh 3.3}}. The Rav said this [“at the beginning of the commentary on the tractate Avot”]{he="בהתחלת פירוש מסכת אבות" at="sitrei 40.7"}, which is the Chapters of the Fathers, and the proof is from sleep: the growing power and the imagining power act even while a man sleeps, and his mind cannot stop them {{sitrei 40.7}}.
 
 ## Five Powers, One Soul
 
@@ -345,7 +345,7 @@ It is right and fitting, by a duty that the intellect sees, to draw your mind, w
 @| והתענוג בם
 And this choice will not be chosen without intellect. But the intellect stirs the stirring power, by means of speech, until it sorts out good from evil and chooses truth from falsehood. And this is the choosing of life from death, and the saving of the part that is living, understanding and eternal from the parts that come to be and pass away, until the power of the intellect takes out of the hand of the stirring power the choice and the reward, that is to say, the choice of life and the delight in it.
 
-Here the choice comes in. The stirring power by itself is drawn after whatever stirred it, as in a beast. When the intellect speaks to it, it is able to tell one thing from another, and then it chooses. And at the end of the road the intellect takes the choice for itself: the man no longer stands between two things, but chooses life and delights in it.
+Here the choice comes in. The stirring power by itself is drawn after whatever stirred it, as in a beast. When the intellect speaks to it, it is able to tell one thing from another, and then it chooses. And at the end of the road the choice is no longer in the hand of the stirring power: the intellect itself chooses life and delights in it.
 
 @| חושק חשק חשוק
 And then fear and love will share together, to the end of the matter, from power to power. And the speech of the soul will become a grasp of the intellect and a divine picture: the one who desires, the desire, and the one desired.
@@ -389,7 +389,7 @@ And in one of the chapters to which he sends us at the head of the secret it is 
 @.
 And beware of making whole, after the thinking of the evil inclination, what God has not made whole, whose wholeness is nothing but its ruin. And a deed that God has not done, and which you do not want, who will think to do it but the fools and the senseless, who think accidental things essential and essential things accidental, and who imagine necessary things to be possible or impossible, and impossible things to be necessary or possible?
 
-The body cannot be whole, because its end is to come apart. One who labors to make it whole, and not the soul, has taken the accidental for the essential. “The necessary” is what cannot fail to be, “the possible” can be and can fail to be, and “the impossible” is what cannot be.
+Such is the body: it cannot be whole, because its end is to come apart. One who labors to make it whole, and not the soul, has taken the accidental for the essential. “The necessary” is what cannot fail to be, “the possible” can be and can fail to be, and “the impossible” is what cannot be.
 
 @nefesh 40.9 עד: (ישעיה סו' כד')
 In the end, with their imagined pictures they will never bring anything understood out to act. And of them Scripture says, “And they shall go out and look at the corpses of the men,” and so on (Isaiah 66:24).

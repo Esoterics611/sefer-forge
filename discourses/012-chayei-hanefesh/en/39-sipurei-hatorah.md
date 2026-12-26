@@ -25,7 +25,7 @@ And the great Rav, our master Moses son of Rabbi Nahman [the Ramban], who gave l
 @| כי אם לפי הנסתר שבהם
 And since this is so, everything that our fathers told us as plain stories is holy of holies to the LORD. And whoever knows the Name of seventy-two knows that their purpose is only according to what is hidden in them.
 
-“The Name of seventy-two” (שם בן ע״ב) is seventy-two names of three letters each. It comes out of three verses in the story of the splitting of the sea, which begin “and he journeyed” (ויסע), “and he came” (ויבא) and “and he stretched out” (ויט) {{chayei 1.34}}. From the first verse and the third the letters are taken in their order, and from the middle one from its end to its beginning, a letter from each verse for each name. One who reads the verses reads what happened at the sea, and in those very letters the Name is written.
+The Rav said that every story comes to establish a belief or to set right an act. Here more than that is said: the story is made of names, and its purpose is what is hidden in it. “The Name of seventy-two” (שם בן ע״ב) is seventy-two names of three letters each. It comes out of three verses in the story of the splitting of the sea, which begin “and he journeyed” (ויסע), “and he came” (ויבא) and “and he stretched out” (ויט) {{chayei 1.34}}. From the first verse and the third the letters are taken in their order, and from the middle one from its end to its beginning, a letter from each verse for each name. One who reads the verses reads what happened at the sea, and in those very letters the Name is written.
 
 @| מעל"ה ט"ל
 And it is that the first joining is like this: והו ילי סיט עלם מהש ללה. Its explanation is שס״ה יום ולילה מעלה ט״ל (three hundred sixty-five days and nights, raising dew).

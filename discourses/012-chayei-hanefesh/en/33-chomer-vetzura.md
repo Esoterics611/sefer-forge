@@ -31,7 +31,7 @@ As when you say that the wood is matter for the form of the chair, in potential,
 As when you say that a virgin is, in potential, a woman who has known a husband, before she has known him; and when she has known him she is, in act, a woman who has known a husband.
 
 @| אם זנתה היא בעולת בעל בפעל
-And even if she strayed, she is, in act, a woman who has known a husband.
+And nevertheless, if she strayed, she is, in act, a woman who has known a husband.
 
 > … How wonderful is what Solomon said in his wisdom, when he likened matter to a married harlot. For matter is never found without form; so it is always a married woman … and though she is a married woman she is always seeking another man … {{moreh 3.8.2}}
 
@@ -60,4 +60,4 @@ In each pair one is matter and one is form. The body is matter and the soul is i
 
 > … He gave it, I mean the human form, power over matter, and rule and lordship and dominion, so that it may compel it and hold back its desires, and bring them to whatever is possible of what is right and balanced. {{moreh 3.8.3}}
 
-This is the rider in a person. He does not live without the body and its desires, and the power to rule them is given into his hand. And of these pairs there is one whose tie is not undone, the joining of the intellect and the soul: “once it is joined, never comes apart” {{nefesh 3.3}}.
+This is the rider in a person. He is tied to the body and is not outside it, and to him is given the power to rule its desires. The joining of form and matter comes undone when matter puts off one form and puts on another; but of the joining of the intellect and the soul it was said that “once it is joined, never comes apart” {{nefesh 3.3}}.

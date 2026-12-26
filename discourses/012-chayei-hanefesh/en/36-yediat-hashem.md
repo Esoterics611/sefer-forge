@@ -21,10 +21,10 @@ A proof is what shows that a thing is so. There are proofs from the senses, ther
 ## Apart from All, Flowing upon All
 
 @| בתכלית ההבדל מכל כללי העולם
-And now set your heart to understand what I will tell you of it. You already know what has been made clear by all the proofs mentioned in the *Guide for the Perplexed*: that the Creator, blessed be He, and His attributes are not many things, but He, blessed be He, is an essence that is intellect, separate, with the utmost separateness, from all the wholes of the world.
+And now set your heart to understand what I will tell you of it. You already know what has been made clear by all the proofs mentioned in the *Guide for the Perplexed*: that the Creator, blessed be He, and His attributes are not many things, but He, blessed be He, is an essence that is intellect, separate, with the utmost separateness, from all that is general in the world.
 
 @| פרטי או כללי עצמי, או מקרי
-And there is no need to say that He is separate from all its parts. But the force of proof has decreed, to make us understand, that His overflow, blessed be He, flows upon everything that is, particular or general, of the essence or an accident.
+And there is no need to say that He is separate from all that is particular in it. But the force of proof has decreed, to make us understand, that His overflow, blessed be He, flows upon everything that is, particular or general, of the essence or an accident.
 
 @| מציאות דבר כללי או פרטי עצמי או מקרי
 For you know that once it is clear to us that He is the First Cause of all, it cannot be that we do not ascribe to Him the existence of every thing, general or particular, of the essence or an accident.
@@ -51,7 +51,7 @@ And the accident too, although it is in truth particular, its kind is kept, such
 @.
 So the accident, in the kind that is of the essence, comes to be constant, on account of the essence that carries it. All this is clear in the kinds, and even in the least of the kinds the accident that belongs to it is kept with it.
 
-The sickness of one man happened to him, and it passes with him. Sickness itself always remains in the human kind, and so do health, wealth and poverty, peace and war. In this way accidents are kept too, because they are carried by a kind that does not cease. Of keeping such as this the Rav, the Rambam, said that it is [“a providence of the kind, not of the single one”]{he="השגחה מינית לא אישית" at="moreh 3.17.12"}.
+The sickness of one man happened to him, and it passes with him. Sickness itself always remains in the human kind, and so do health, wealth and poverty, peace and war. In this way accidents are kept too, because they are carried by a kind that does not cease. Of keeping such as this in the other living creatures the Rav, the Rambam, said that it is [“a providence of the kind, not of the single one”]{he="השגחה מינית לא אישית" at="moreh 3.17.12"}.
 
 ## The Question of the Single Man
 
@@ -105,7 +105,7 @@ These are the three kinds of evils:
 2. What people do to one another: theft, murder and war {{moreh 3.12.6}}.
 3. What a man does to himself in chasing his desires, and this is the greater part {{moreh 3.12.7}}.
 
-One who asks of the second and the third why God decreed them is asking about what people did by their own will.
+The second and the third come from people’s own will, and so there is no need to hang them on God’s knowledge, or on His watching over each man’s body.
 
 ## What Was Given into the Hand of the Satan
 
@@ -122,7 +122,7 @@ And he sealed the matter of Job with this: that matter has no power and no rule 
 “The only one” is the soul, as it is said, “Save my soul from the sword, my only one from the power of the dog” (Psalms 22:21).
 
 @| אבל יוסיפו עליו אהבה
-And he said at the end of the matter of Job and his companions: “When his intellect is made whole, and when a man knows this, every accident is light upon him, and accidents will not add to him doubts about God, whether He knows or does not know, or watches over or does not watch over, or abandons; but they will add to him love.”
+And he said at the end of the matter of Job and his companions: “When his intellect is made whole, and when a man knows this, whatever befalls him is light upon him, and what befalls him will not add to him doubts about God, whether He knows or does not know, or watches over or does not watch over, or abandons; but they will add to him love.”
 
 What “a man knows” here is what Job learned at the end: God’s knowledge and His providence are not like the knowledge and the providence that are ours {{moreh 3.23.9}}. One who has learned this does not conclude, from the trouble that came upon him, that God did not know, or abandoned him.
 
@@ -139,12 +139,12 @@ And from the rest of his words you will understand his intent, for I have no way
 @| אשר השם משגיח בו ויודעו
 Only know that whoever has his God with him will have a portion, and he alone is the one whom God watches over and knows.
 
-“Whoever has his God with him” is one whose thought is on God. Of him it is said, [“for he is with God, and God is with him”]{he="כי הוא עם האלוה והאלוה עמו" at="moreh 3.51.18"}.
+“Whoever has his God with him” is one whose thought is on God. Of him it is said, [“for he is with God, and God is with him”]{he="כי הוא עם האלוה והאלוה עמו" at="moreh 3.51.18"}. “He alone”: watching over and knowing are said here of the tie between a man and God, and so God watches over and knows in this way only one who knows Him.
 
 @.
 But anyone else, I do not know how to picture his portion; his matter is in doubt with me to this day, and I have not grasped the way of it.
 
-The doubt is about the portion of one whose God is not with him. Of what happens to him in this world the Rav said that he is [“abandoned to accident”]{he="מופקר למקרה" at="moreh 3.51.19"}.
+The doubt is about the portion of one whose God is not with him. Of what happens to him in this world the Rav said that he is [“abandoned to chance”]{he="מופקר למקרה" at="moreh 3.51.19"}.
 
 ## The Fear of Heaven Is in Man’s Hands
 
@@ -176,8 +176,6 @@ As it says, “I will be gracious to whom I will be gracious, and I will have me
 @| פירוש לחיי עולם הבא
 And this is the secret of “Seek Me and live” (Amos 5:4), and of “the just man shall live by his faith” (Habakkuk 2:4), which is to say, for the life of the World to Come.
 
-“And live,” “shall live”: the life that the verses promise is the life that does not cease.
-
 ## Going Out of the World
 
 @| בעבור היותו בבטן אמו
@@ -193,30 +191,30 @@ And this remaining, which is called life, is not the body’s, but belongs to th
 
 The afterbirth wrapped the child and fed him all the time that he was in his mother’s womb, and there is no need of it once he is born. So is the body to the soul and the intellect.
 
-## If You Think It Is an Accident
+## If You Think It Is Chance
 
 @nefesh 36.5 עד: מכללי המצוות
 But as for the warning, the oath and the curse that came upon anyone who rebels against Him, they are the truth. And the matter is as the Rav, of blessed memory, recorded in the third part, in chapter 36, in the first class of the classes of the commandments.
 
 @| מקרה ודבר שאירע
-There he says that God grasps [our] affairs, and that it is in His hand to set them right if we serve Him, and to ruin them if we rebel against Him; and we are not to believe that it is an accident, a thing that merely happened.
+There he says that God grasps [our] affairs, and that it is in His hand to set them right if we serve Him, and to ruin them if we rebel against Him; and we are not to believe that it is chance, a thing that merely happened.
 
 The first class of the commandments is the opinions that the Torah commands us to believe. The opinion spoken of here is that God knows the affairs of men, and sets them right or ruins them according to what they do.
 
 @| יותר חזק ויותר קשה
-And this is the meaning of its words, “And if you walk with Me by accident” (Leviticus 26:21), that is: when I bring these troubles upon you to punish you, if you think of them that they are an accident, I will add to you of that accident, as your thoughts have it, stronger and harder.
+And this is the meaning of its words, “And if you walk with Me by chance” (Leviticus 26:21), that is: when I bring these troubles upon you to punish you, if you think of them that they are chance, I will add to you of that chance, as your thoughts have it, stronger and harder.
 
 @| "הכיתה אותם ולא חלו" (ירמיה ה' ג').
-And it is the meaning of its words, “and you walk with Me by accident, then I too will walk with you in the fury of accident” (Leviticus 26:27-28). For their belief that it is by accident is among the things that make them persist in their evil opinions and in their acts of wrong, and they do not turn back from them; as it says, “You struck them, and they felt no pain” (Jeremiah 5:3).
+And it is the meaning of its words, “and you walk with Me by chance, then I too will walk with you in the fury of chance” (Leviticus 26:27-28). For their belief that it is by chance is among the things that make them persist in their evil opinions and in their acts of wrong, and they do not turn back from them; as it says, “You struck them, and they felt no pain” (Jeremiah 5:3).
 
-“By accident” (קרי) is from the word for what merely happens (מקרה). One who says of his trouble that it is an accident does not look for its cause in himself. So he goes on with what brought it, and it comes again, and harder.
+“By chance” (קרי) is from the word for what merely happens (מקרה). One who says of his trouble that it is chance does not look for its cause in himself. So he goes on with what brought it, and it comes again, and harder.
 
 @| מה שהשלים בזה העניין
-And he recorded further that repentance too belongs to this class, and there he recorded its reason. And so his words stand, together with that by which he completed them in this matter.
+And he recorded further that return to God (תשובה) too belongs to this class, and there he recorded its reason. And so his words stand, together with that by which he completed them in this matter.
 
-> … If a man believed that he could never set this crookedness right, he would persist in his error, and perhaps he would add to his rebellion … but with the belief in repentance he will set it right, and will turn to the better of things … {{moreh 3.36.4}}
+> … If a man believed that he could never set this crookedness right, he would persist in his error, and perhaps he would add to his rebellion … but with the belief in return he will set it right, and will turn to the better of things … {{moreh 3.36.4}}
 
-Two beliefs are asked for here: that the trouble is not an accident, and that it is possible to mend. One who thinks that the trouble is an accident does not see what to turn back from, and one who thinks that there is no repentance does not see what to turn back for.
+Two beliefs are asked for here: that the trouble is not chance, and that it is possible to mend. One who thinks that the trouble is chance does not see what to turn back from, and one who thinks that there is no return does not see what to turn back for.
 
 ## Beneath Him and Above Him
 
@@ -228,7 +226,7 @@ Man’s matter is the matter of living creatures, and his form is [“the image 
 @| הכל אצלנו שווה אחר מרדו
 And he is made a vessel for whatever may happen, good or evil; it is all alike to us, once he has rebelled.
 
-“A vessel for whatever may happen” is one who is given over to accidents. So the Rav said of the fools who rebel: [“they were ranked in the order of the other living creatures”]{he="וסודרו בסדר שאר אישי מיני בעלי החיים" at="moreh 3.18.2"}. Even if good happens to him, that does not change where he stands: the life that he lost is not measured by this.
+“A vessel for whatever may happen” is one who is given over to chance. So the Rav said of the fools who rebel: [“they were ranked in the order of the single ones of the other kinds of living creatures”]{he="וסודרו בסדר שאר אישי מיני בעלי החיים" at="moreh 3.18.2"}. Even if good happens to him, that does not change where he stands: the life that he lost is not measured by this.
 
 @| והוא אדם בצלם אלהים ובדמותו
 And the cause of his gaining his World to Come is his being one who serves God. Then he has succeeded in all that he came to understand, and from his existence of matter he has turned to the higher existence, above him, and he is a man in the image of God and in His likeness.
@@ -244,7 +242,7 @@ And know that whatever is added to him as his recompense is knowledge. For the r
 Providence comes as the knowledge is (paragraph 3), and so the reward of knowledge is not some other thing that will be given after it. It is more knowledge, and in it more cleaving to God.
 
 @.
-And whoever adds rebellion to rebellion, punishment from God is added to him, and rebellion is added to him in his punishment. For the reward of a transgression is a transgression, until he is not given the means to repent.
+And whoever adds rebellion to rebellion, punishment from God is added to him, and rebellion is added to him in his punishment. For the reward of a transgression is a transgression, until he is not given the means to return.
 
 “He is not given the means”: he is not given the ability. To one who has persisted in rebellion the way back is closed, and this is his punishment.
 
@@ -264,7 +262,7 @@ It is what he says there: “And because of this it seems to me that whatever yo
 And he carried the matter on, and explained the whole secret. And he said further: “And the providence of God, blessed be He, will be constant over one whom that overflow of the intellect has reached, which is prepared for all who strive to reach it.”
 
 @| השפע ההוא השכלי
-And he carried this on, and said further: “For when a man takes his thought away from God, he is then separate from Him, and God is separate from him, and he is then exposed to every evil that may find him. For what brings providence, and escape from the hand of accident, is that overflow of the intellect.”
+And he carried this on, and said further: “For when a man takes his thought away from God, he is then separate from Him, and God is separate from him, and he is then exposed to every evil that may find him. For what brings providence, and escape from the hand of chance, is that overflow of the intellect.”
 
 The separation begins with man, when he takes his thought away. On the side of the One who gives it the overflow does not cease {{moreh 2.12.4}}, [“and it is we who make this curtain that parts us from Him”]{he="ואנחנו עושים זה המסך המבדיל בינינו ובינו" at="moreh 3.51.19"}.
 
@@ -277,7 +275,7 @@ But Rabbi Samuel ibn Tibbon said in his book that these last words of the Rav le
 @| אחרי שנתגלה בביאור מספיק
 But for my part I have no doubt that he too knew the secret. What he said, to cast doubt on that opinion, was for one who does not know the secret; or he did this to hide it altogether, after it had been revealed in a sufficient explanation.
 
-Rabbi Samuel ibn Tibbon is the one who translated the *Guide for the Perplexed* into Hebrew. The last words of the Rav say that one whose thought is on God escapes from accident. “The secret” is what was revealed in paragraph 3: what the Rav said of providence, he said of providence over the life of the World to Come.
+Rabbi Samuel ibn Tibbon is the one who translated the *Guide for the Perplexed* into Hebrew. The last words of the Rav say, of one whose thought is on God: [“it is impossible that any of the kinds of evil should then befall that man”]{he="אי אפשר שיקרה אז לאיש ההוא מין ממיני הרעות" at="moreh 3.51.18"}; and among them he counts [“the evils of the body”]{he="הרעות הגופניות" at="moreh 3.51.20"} too. Here his words are understood by “the secret,” which was revealed in paragraph 3: providence is over the life of the World to Come, and not over the life of this world.
 
 @| כי זה עיקר מציאותו
 And everyone who has understanding, and who fears Heaven, ought to strive always after the thing that makes him cleave to God, and to keep far from anything else, for this is the root of his existence.

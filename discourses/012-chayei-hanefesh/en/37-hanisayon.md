@@ -164,7 +164,7 @@ The words for “formed things” (יצורים) and “pictures” (ציורי�
 @| ואחד רע לאיש
 And without doubt these are the intellect and the imagination. Both of them are angels, even though this one is a good angel and that one is an angel who is its opposite; this one is an angel, and that one a Satan. And both of them alike are good for the kind, and one is good and one is evil for the single man.
 
-“Good for the kind”: desire is of the inclination, and the Sages called its power [“an angel who is appointed over desire”]{he="מלאך שהוא ממונה על התאוה" at="moreh 2.6.4"}. Without it no people would be born. Death too is good for the kind, [“for the lasting of coming-to-be, and the going on of existence, as this one comes after that one is gone”]{he="להתמדת ההויה והמשך המציאות בבוא זה אחר סור זה" at="moreh 3.10.4"}. For the single man the imagination is evil, when it turns him aside [“from the way of truth”]{he="מדרך האמת" at="moreh 3.22.8"}.
+“Good for the kind”: desire is of the inclination, and the Sages called its power [“an angel who is appointed over desire”]{he="מלאך שהוא ממונה על התאוה" at="moreh 2.6.4"}. Without it no people would be born. Death too is good for the kind, [“for the lasting of coming-to-be, and the going on of existence, as this one comes after that one is gone”]{he="להתמדת ההויה והמשך המציאות בבוא זה אחר סור זה" at="moreh 3.10.4"}. For the single man the imagination is evil, for it turns him aside [“from the way of truth”]{he="מדרך האמת" at="moreh 3.22.8"}.
 
 @.
 And the one is called the Angel of Death, and Satan, and the evil inclination; and the other is called the angel of God, and the angel of the LORD, and the glory of the LORD, and the splendor of the Shechinah, and so it has many good names. And both of them are called *Elohim* (אלהים).
@@ -207,7 +207,7 @@ The Rav said that a trial comes to let people know what they ought to do and to 
 ## Two Loves
 
 @| וישחטנו בעבור אהבת השם
-And this is because at times a man thinks in his heart that he loves God, blessed be He, with a great love, so great that even if a commandment came to him from Him, and it appeared to him that it is the will of God, he would take his only son and slaughter him for the love of God.
+And this is because at times a man thinks in his heart that he loves God, blessed be He, with a great love, so great that even if a commandment came to him from Him, and it appeared to him that it is the will of God that he take his only son and slaughter him for the love of God, [he would do it].
 
 @| לאיזה משני העניינים יטה
 In order to let himself know the measure that divides between the two kinds of love, that is, the love of God and the love of his son, a man thinks within his soul, and gives and takes in his mind, to which of the two matters he will lean.
@@ -265,7 +265,7 @@ And of arguments such as these, understood and received, the intellect has many 
 @nefesh 37.7 עד: לבד בנבואה
 And it is known that God has not commanded any creature to do a deed of madness, and all the more that He would not command him to slaughter his son, God forbid. And the witness is that Abraham did not slaughter his son at all. But the command is a testing of the intellect and a trial of the mind only, in prophecy.
 
-To slaughter one’s son is a deed of madness, and such a deed God does not command. What was asked of Abraham was that his intellect should prevail over his imagination, in the place where this is hardest of all. The end of the story is the witness: Isaac was not slaughtered. By the words of the Rav too this command came to Abraham [“‘in a dream’ or ‘in a vision’”]{he="׳בחלום׳ או ׳במראה׳" at="moreh 3.24.10"}.
+The deed of madness is the slaughter of one’s son. What was asked of Abraham was that his intellect should prevail over his imagination, in the place where this is hardest of all. In this his words are not as the words of the Rav. By the Rav too the command came [“‘in a dream’ or ‘in a vision’”]{he="׳בחלום׳ או ׳במראה׳" at="moreh 3.24.10"}; but for Abraham it was a truth with no doubt in it, and so he agreed to slaughter his son [“as he was commanded”]{he="כמו שצווה" at="moreh 3.24.10"}. Here it is said that God did not command the slaughter, and that the command came to test the mind alone.
 
 ## The Satan Who Came to Make Him Stumble
 
@@ -320,13 +320,13 @@ And so too, in the matter of the imagination and the intellect, he recorded word
 The *Medabrim* are scholars among the Ishmaelites who wrote on the foundations of faith. The Rav wrote of them that in many places [“they follow the imagination and call it intellect”]{he="ימשכו אחר הדמיון ויקראוהו שכל" at="moreh 1.71.8"}. This is the error of paragraph 4.
 
 @| המורכבים בדעתו"
-And he carried the matter on to the end of the premises, to show the great difference that there is between the two powers, that is, the intellect and the imagination, and between their pictures. And he said that “this one pictures bodily things or their powers, and that one the intellect will picture.” So too, “and this one pictures particulars, and that one generals. And this one puts together, in its picture, the things that are found, and that one separates, in its mind, the things that are put together.”
+And he carried the matter on to the end of the premises, to show the great difference that there is between the two powers, that is, the intellect and the imagination, and between their pictures. And he said that “this one pictures bodily things or their powers, and that one will picture what is of the intellect.” So too, “and this one pictures particulars, and that one generals. And this one puts together, in its picture, the things that are found, and that one separates, in its mind, the things that are put together.”
 
 | The imagination | The intellect |
 |---|---|
 | bodies and their powers | what the intellect grasps |
 | particulars, the single man | generals, the kind |
-| puts together: a man whose head is the head of a horse | separates: man apart and horse apart |
+| puts together: a man whose head is the head of a horse | separates what is put together into its parts |
 
 @| והאפשר והנמנע
 And the Rav said further in this matter, in the third part, in chapter 15, great things about the dispute that is always found between the intellect and the imagination, in picturing what must be, and what can be, and what cannot be.

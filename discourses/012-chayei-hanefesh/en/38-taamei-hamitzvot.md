@@ -39,8 +39,6 @@ The philosophers too said that nature is wise, but in truth it has no thought an
 @| שאפשר לטבע לסבלם
 And without doubt it is known from all this that the Torah did not command anything that nature cannot bear; it commanded the things that nature is able to bear.
 
-The order of nature comes from God, and the Torah resembles it and completes it. So there is no commandment in the Torah that the body cannot stand.
-
 @.
 But there are things that it is the nature of the inclination to seek, and they are not necessary for it. They are for it a surplus and an addition, and the intellect testifies that there is no need of them. And therefore we were commanded to overrule the inclination in them, and not to carry out what it intends.
 
@@ -100,7 +98,7 @@ And there came into the Torah parts that are necessary to make us whole. These a
 
 The goat that is sent away is the goat of the Day of Atonement. The priest confesses over it the sins of the people, and it is sent to the wilderness. The red heifer cleanses from the uncleanness of the dead {{moreh 3.47.9}}. This is how an offering helps the soul:
 
-> … and no man doubts that sins are not burdens that can be moved from the back of one man to the back of another; but all these acts are parables, to bring fear into the soul until it is moved to repent … {{moreh 3.46.20}}
+> … and no man doubts that sins are not burdens that can be moved from the back of one man to the back of another; but all these acts are parables, to bring fear into the soul until it is moved to return to God … {{moreh 3.46.20}}
 
 @| לידי מניעה מעבודתו
 And they are the root of every offering. Its purpose is to bring them near before God to atone for our sins, until God is pleased with us and smells our pleasing odor; that is, until He brings us near to Him after we were far from Him, and receives us with favor, to bring us out from under the times, which bring us to be held back from His service.
@@ -121,9 +119,9 @@ There were two goats on the Day of Atonement, and on them “one lot for the LOR
 As we have spoken of season and time, it is said of the Torah in Proverbs, “I was beside Him as one brought up with Him, and I was His delight day by day, playing before Him at every time” (Proverbs 8:30).
 
 @| ובין אלהים
-And it is said of prayer, “As for me, my prayer is to You, O LORD, in a time of favor; O God, in the greatness of Your kindness, answer me with the truth of Your salvation” (Psalms 69:14). There a time of favor stands between the two measures, the measure of mercy and the measure of judgment, that is to say, between the LORD (יי) and God (אלהים).
+And it is said of prayer, “As for me, my prayer is to You, O LORD, in a time of favor; O God, in the greatness of Your kindness, answer me with the truth of Your salvation” (Psalms 69:14). There a time of favor stands between the two attributes, the attribute of mercy and the attribute of justice, that is to say, between the LORD (יי) and God (אלהים).
 
-Each of the twenty-eight times comes to an end, and the Torah is before God “at every time.” And prayer has a time of its own. In the Hebrew of the verse the words stand in this order: the LORD, a time of favor, God. The time of favor is set there between the name of mercy and the name of judgment.
+Each of the twenty-eight times comes to an end, and the Torah is before God “at every time.” And prayer has a time of its own. In the Hebrew of the verse the words stand in this order: the LORD, a time of favor, God. The time of favor is set there between the name of mercy and the name of justice.
 
 ## The Counsel of the Whole Torah
 

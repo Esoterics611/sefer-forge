@@ -65,12 +65,12 @@ But as for the first man, I do not know how it stands with him, whether to judge
 @| והב"ה קללו וגרשו מגן עדן
 And therefore, without doubt, all the things that befell him came upon him. For first his first wife, who is Lilith, fled from him; and the second fed him the poison of death; and his sons killed one another; and the Holy One, blessed be He, cursed him and drove him out of the Garden of Eden.
 
-Lilith and the second wife are the two wives of Adam who were named in the first secret, and the second is Eve {{nefesh 3.3}}. “The poison of death” is the fruit of the tree that she gave him. “His sons killed one another” speaks of Cain and Abel.
+Lilith and the second wife are the two wives of Adam who were named in the first secret of the first part, and the second is Eve {{nefesh 3.3}}. “The poison of death” is the fruit of the tree that she gave him. “His sons killed one another” speaks of Cain and Abel.
 
 @.
 And I know of no evils greater than these, for all goods were cut off from him, and all evils came upon him. And all of this, without doubt, was the recompense of his father and his mother, who are dust and earth. And what is hidden is all explained, and very much revealed.
 
-Adam had neither a just father nor a wicked one. “And the LORD God formed man of dust from the earth” (Genesis 2:7): his father and his mother are the matter he was made of, and from them all the evils came upon him. This is the side on which the saying is true. Evil reaches a just man because he is a son, and the father from whom the evil comes is the dust, the father of all people. From the other side, the form of man, no evil comes:
+Adam had neither a just father nor a wicked one. “And the LORD God formed man of dust from the earth” (Genesis 2:7): his father and his mother are the matter he was made of, and from them all the evils came upon him. So it is that “from what we have said of matter and form, this secret will be understood”: the saying is true on the side of matter. Evil reaches a just man because he is a son, and the father from whom the evil comes is the dust, his matter. From the form of man no evil comes:
 
 > … And all the crimes of man and his sins follow only from his matter, which perishes, and not from his form; and all his virtues follow only from his form. … {{moreh 3.8.3}}
 
