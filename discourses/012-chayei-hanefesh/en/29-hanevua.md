@@ -50,7 +50,7 @@ The “blend” is the mixture of which the body is made, and on it depends also
 And you, son of man, if you say in your mind, and your heart murmurs and says, “When shall I rise to this highest degree? See, there are many things in me that hold me back: my weak blend, which holds me back by nature, and there is no device to turn it round and bring it to the end of this rank.
 
 @| בעבודה קשה בחמר ובלבנים
-And poverty, which makes a man chase after food and clothing and the upkeep of his house, which are needs of nature if a man is to stand for any time at all. And the slavery that is called exile, when a man is a slave sold to fools who go astray, and they enslave him with hard labor in mortar and bricks”:
+And poverty, which makes a man chase after food and clothing and the upkeep of his house, which are needs of nature if a man is to stand for any time at all. And the slavery that is called exile, when a man is a slave sold to fools who go astray, and they enslave him with hard labor in mortar and bricks.”
 
 One who speaks so leans on the words of the Rav himself. Of the blend the Rav wrote:
 

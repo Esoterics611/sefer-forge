@@ -8,7 +8,7 @@ The tenth secret is known from chapter 30 of the second part, and from chapter 2
 @nefesh 27.2 עד: שבתוכו מטיילין ומתעדנין בעלי השכל
 The root of the secret of the Garden of Eden and its trees. Scripture has said, “A locked garden is my sister, my bride” (Song of Songs 4:12), and that is the orchard in which those who have intellect walk and delight themselves.
 
-> … “And He set him in the Garden of Eden” … – they did not say this to mean that He lifted him from one place and set him in another place, but that He lifted the rank of his being … {{moreh 2.30.26}}
+> … “And He set him in the Garden of Eden” … they did not say this to mean that He lifted him from one place and set him in another place, but that He lifted the rank of his being … {{moreh 2.30.26}}
 
 The garden in the Song of Songs and the garden in which Adam was set are one garden, and the walking in it is not a walking of feet. God set man in the garden when He lifted the rank of his being. The garden is the grasp of wisdom, and the one who walks in it is one who has intellect. “Eden” (עדן) in Hebrew is delight, and the delight there is the delight of grasping.
 

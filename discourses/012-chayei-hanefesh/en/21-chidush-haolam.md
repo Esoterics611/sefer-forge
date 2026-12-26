@@ -134,6 +134,6 @@ And according to this, in the number of the sun and of the moon, which are two w
 - **47** = יהוה אהיה (the two Names)
 :::
 
-Each of the lights has a cycle, and every cycle has a head to which it returns. The count of the two cycles together is the count of the two Names: יהוה, the Name that tells of God Himself and not of one of His acts {{moreh 1.61.1}}, and “I will be who I will be” (אהיה, Exodus 3:14), the Name told to Moses about His being. The name of the Maker is sealed in His work, and the sun and the moon stand as two witnesses, and “on the word of two witnesses or on the word of three witnesses shall a matter stand” (Deuteronomy 19:15).
+Each of the lights has a cycle, and every cycle has a head to which it returns. The count of the two cycles together is the count of the two Names: יהוה, the Name that tells of God Himself and not of one of His acts {{moreh 1.61.1}}, and “I will be what I will be” (אהיה, Exodus 3:14), the Name told to Moses about His being. The name of the Maker is sealed in His work, and the sun and the moon stand as two witnesses, and “on the word of two witnesses or on the word of three witnesses shall a matter stand” (Deuteronomy 19:15).
 
 Man too is sealed with these letters, the four letters אהו״י {{nefesh 32.5}}. The two Names are built of them, and they are the letters counted in the days of Tishrei. So this faith stands on the Torah, which opened with it, on the witness of the lights, and on the seal that is in man, and not on a proof from nature.

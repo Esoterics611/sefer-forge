@@ -24,3 +24,12 @@
 | en 212 | 15 | the secret ends on a comma | a full stop |
 | en 240 | 18.3 | "as the Rav was mentioned" | "as was mentioned, [in the name of] the Rav" |
 | he 176 | part two | the line under the part's name cut before "ליי' אחד", which the English has | the whole line |
+| en 278 | 21 | "I will be who I will be"; everywhere else "what I will be" | "what" |
+| en 265 | 19 | the place in חיי העולם הבא as "§1.184"; the Hebrew says 184 | |
+| en 265, 278 | 19, 21 | lines pulled wide apart before a long address | |
+| en 304 | 27 | a dash left after an ellipsis in a quotation of the Guide | out |
+| en 281, 305 | 22, 27 | lines pulled wide apart before a long address | |
+| en 314 | 29.2 | a colon where the speech and the sentence end | a full stop |
+| en 279, 350 | 21, 30 | the chapter ends on a page of four lines | |
+| en 328, 337 | 29 | lines pulled wide apart before a long address | |
+| en 357, 365 | 31 | lines pulled wide apart before a long address | |
