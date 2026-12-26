@@ -391,7 +391,7 @@ And for this the Sages would hand it on to their sons and to their students once
 @| ולא בן שאינו ראוי
 For a man is envious of everyone except his son and his student. And this is the student or the son when he is bound to his father or to his teacher with the bond of an effect to its cause, and not a student who is not worthy, nor a son who is not fitting.
 
-The word for “seven years” is שבוע, which can also be a week; here it is seven years, as in the Talmud {{chullin 91.2.15}}. One hands on the secret to a person of whom one is not envious. Elisha asked for a double share of his teacher’s spirit (II Kings 2:9), and Elijah was not envious of him {{sanhedrin 105.2.15}}.
+The word for “seven years” is שבוע, which can also be a week; here it is seven years, as in the Talmud {{chullin 91.2.15}}. One hands on the secret to a person of whom one is not envious. Elisha asked for a double share of his teacher’s spirit (2 Kings 2:9), and Elijah was not envious of him {{sanhedrin 105.2.15}}.
 
 @| ולא ייפרד ממנה
 And all the days that the cause lasts, the effect lasts by its lasting, and it will not be parted from it.

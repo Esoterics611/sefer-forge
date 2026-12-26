@@ -28,7 +28,7 @@ Remembering too is said of a thing that was forgotten and is remembered again; a
 @| שמור את יום השבת
 Of what was forgotten, it says, “And the chief cupbearer did not remember Joseph, but forgot him” (Genesis 40:23); and afterward he remembered him before Pharaoh, as he said, “And there was with us there a young Hebrew” (Genesis 41:12). Of what remains, “Remember the day of Shabbat” (Exodus 20:8); and that is why it is written, “Keep the day of Shabbat” (Deuteronomy 5:12).
 
-The first time the Ten Commandments are written it says “remember,” and the second time “keep.” The second word explains the first: this remembering is a keeping.
+The first time the Ten Words, the Ten Commandments, are written it says “remember,” and the second time “keep.” The second word explains the first: this remembering is a keeping.
 
 @| כלומר דבר חדוש העולם
 You will understand this from chapter 31 of the second part. It is that there are two ways of remembering that we are bound to mention at all times. One follows the going out from slavery to freedom, when we say “a memorial of the going out of Egypt” in the Kiddush of Shabbat and of the festivals, and in *Yaaleh VeYavo*. One follows the going out from the weekday to the holy, when we also say “a memorial of the Work of Creation,” that is, of the world's having been made new (חדוש העולם).
@@ -40,7 +40,7 @@ That the world was made new means that it was not always there; the Creator brou
 @| וכיוצא בהם הרבה
 Of Noah: “And God remembered His covenant” (Exodus 2:24); and also, “And I will remember My covenant” (Genesis 9:15). The secret of the rainbow: “And I will see it, to remember the everlasting covenant between God and every living soul” (Genesis 9:16), “and I will remember My covenant.” Also, “and the land will I remember” (Leviticus 26:42), and many like these.
 
-Until now it was man who remembered; here it is God. And in all these verses what He remembers is a covenant: His covenant with the fathers, when their children are slaves in Egypt; His covenant with everything that lives, in the rainbow; and the covenant and the land, when Israel are in exile.
+Until now it was man who remembered; here it is God. The first verse is said of Israel in Egypt (Exodus 2:24); of Noah it is said, “And God remembered Noah” (Genesis 8:1). And in all these verses what He remembers is a covenant: His covenant with the fathers, when their children are slaves in Egypt; His covenant with everything that lives, in the rainbow; and the covenant and the land, when Israel are in exile.
 
 ## Two Remembrances on One Day
 
@@ -59,6 +59,8 @@ Do not think that either Rabbi Joshua or Rabbi Eliezer, who are Sages of Israel 
 
 @| ובניסן נגאלו ובניסן עתידין ליגאל
 And one says: In Nisan the world was created, in Nisan they were redeemed, and in Nisan they will be redeemed.
+
+In the Talmud both Sages agree that the redemption from Egypt was in Nisan; they differ over the creation of the world and over the redemption that will come {{rosh 11.1.1-2}}.
 
 @.
 For if they did not know the secret, I wonder whether there is in this generation of ours a man who has received the tradition and who knows it.
@@ -118,7 +120,7 @@ The matter is that the fingers are the ends of the body, and it is fitting to lo
 Of this it says in Sefer Yetzirah, “Ten *sefirot* without what (בלימה), in number like ten fingers, five facing five,” to point out that they are the ends of all that is, as the fingers are the ends of the body; and they are ten, facing the separate intellects.
 
 @| אלו פועלים ואלו מתנועעים
-There are ten spheres. They are like hands and feet: these act, and those are moved.
+And there are ten spheres. Intellects and spheres are like hands and feet: these act, and those are moved.
 
 The separate intellects are intellects that have no body. The spheres are the great globes in which the stars are set, and they are always turning:
 
@@ -146,7 +148,7 @@ The witness to what I hinted, that weekday and holy share, as the two ה's point
 | in the hands | right | left |
 | in the Name יהוה | ה | ה |
 
-“One who toiled on the eve of Shabbat will eat on Shabbat” (Avodah Zarah 3a). The holy meal is made on the weekday, and so the two letters stand together in one Name: the holy is set apart from the weekday, and it is fed by what was made ready in it.
+[“One who toiled on the eve of Shabbat will eat on Shabbat”]{he="מי שטרח בערב שבת יאכל בשבת" at="avodah 3.1.10"}. The holy meal is made on the weekday, and so the two letters stand together in one Name: the holy is set apart from the weekday, and it is fed by what was made ready in it.
 
 ## “Today” Is the Day a Person Stands In
 
@@ -192,7 +194,7 @@ This is a wondrous proof from the Torah, and a great, honored and most awesome s
 @| והוא שביעי לחדשים
 The Torah is for a witness that this day we have mentioned is the day of Rosh Hashanah, the day of the New Moon, and it is the seventh of the months.
 
-A thing that is made new every year is a thing that was once made new. So the words of the prayer are a witness to the faith that the world was formed and was not always there. And the Torah counts time by seven, like the days of creation: Shabbat, the seventh month, the year of release, and seven times seven years to the jubilee.
+A world that was always there would have no day of which one could say “today the world was conceived.” So the words of the prayer are a witness to the faith that the world was formed and was not always there. And the Torah counts time by seven, like the days of creation: Shabbat, the seventh month, the year of release, and seven times seven years to the jubilee.
 
 @| י' ספירות וכ"ב אותיות
 It is known that the year is the companion of the soul, according to Sefer Yetzirah, and so too the world is a companion to them both. The three of them are faithful witnesses: world, year, soul. The three of them are in judgment ten days, for they were formed by ten *sefirot* and twenty-two letters.
@@ -219,7 +221,7 @@ So too in Tishrei, at its turning, the day and the night are equal; and of this 
 @.
 It also set them apart, and said, “the great light to rule the day, and the small light to rule the night” (Genesis 1:16). The plain sense is what the eye sees: both of them are great against the rest of the stars, and when you measure the two of them one against the other, this one is great and that one is small.
 
-The power of the great light is the day, and the power of the small one is the night. Twice a year, in Nisan and in Tishrei, they are equal, and then both of them are great. The four turnings divide the year of the sun, three hundred and sixty-five days and a quarter, into four equal parts. Four times ninety-one days are three hundred and sixty-four, and the day and a quarter that remain are thirty hours: ⟨30 ÷ 4 = 7.5⟩, seven hours and a half for each turning {{otzar 13.41}}. By this measure he counts the hours in paragraph 14.
+The power of the great light is the day, and the power of the small one is the night. Twice a year, in Nisan and in Tishrei, they are equal, and then both of them are great. The four turnings divide the year of the sun, three hundred and sixty-five days and a quarter, into four equal parts. Four times ninety-one days are three hundred and sixty-four, and the day and a quarter that remain are thirty hours: ⟨30 ÷ 4 = 7.5⟩, seven hours and a half for each turning {{otzar 13.41}}. The words above say six hours and a half, and the reckoning gives seven; by this measure he counts the hours in paragraph 14.
 
 ## The World Is Made New, and the Soul Returns
 
@@ -248,7 +250,7 @@ To its being made new at the jubilees, each jubilee being of fifty years, the nu
 @| הוא סוד השנה
 The secret of the jubilees is the secret of the world (עולם), as it says, “and he shall serve him forever (לעולם)” (Exodus 21:6), which is the jubilee. The secret of the turning and of the days is the secret of the year.
 
-A Hebrew slave who chose to stay with his master serves him “forever” (Exodus 21:6), and yet he goes out in the jubilee (Kiddushin 15a). In Hebrew “forever” is “for the world,” and so the jubilee is called a world.
+A Hebrew slave who chose to stay with his master serves him “forever” (Exodus 21:6), and yet he goes out in the jubilee {{kiddushin 15.1.22}}. In Hebrew “forever” is “for the world,” and so the jubilee is called a world.
 
 @| וזמניהם קדש
 So from the two witnesses the secret of אד"נ (one, four and fifty) is complete, that is, in the world and in the year; and their times are holy.
@@ -349,11 +351,8 @@ Here he says why a man is visited. The soul was given to him, and with the givin
 
 ## Dust from the Ground
 
-@.
-Therefore we were commanded to take the first of the ground, for man is the end of the fruit of the ground, and also the first of its fruit. How is this? In this way:
-
-@nefesh 6.10
-it is written, “And the LORD God formed man” (Genesis 2:7).
+@nefesh 6.9-6.10
+Therefore we were commanded to take the first of the ground, for man is the end of the fruit of the ground, and also the first of its fruit. How is this? It is written, “And the LORD God formed man,” and so on.
 
 @nefesh 6.11 עד: ששם אדמה יותר מיוחד לו
 It is known to every man of understanding that the true name of the last and lowest of the four elements, which is the middle point, I mean the center of the world, is dust (עפר). It is also called earth (ארץ), and also ground (אדמה), except that the name ground belongs to it more.
@@ -374,7 +373,7 @@ The red heifer is called the mother of the calf because it comes to atone for it
 @| הבריה פחותה מכשעורה
 So too the fine creature, I mean the louse: its creation is from the dust of the earth, like man. Therefore it was said, “And the magicians said to Pharaoh: It is the finger of God” (Exodus 8:15), which does not come so in the other plagues. The teaching is known, that a demon cannot create a creature smaller than a barleycorn.
 
-The saying about the demon is learned from this very verse (Sanhedrin 67b). Over a thing so fine only the Maker has power. Man too was made of dust, of the smallest of parts, and his forming is “the finger of God.”
+The saying about the demon is learned from this very verse {{sanhedrin 67.2.15}}. Over a thing so fine only the Maker has power. Man too was made of dust, of the smallest of parts, and his forming is “the finger of God.”
 
 @| שמירת מינו תמיד
 Indeed, that man is the end of the fruits born from the earth is known to all, by tradition and by the intellect; for after man there is no fruit, but only the keeping of his kind always.
@@ -457,9 +456,9 @@ Sometimes visiting comes for pure good too, as it says, “And the LORD visited 
 Indeed this came for the good of one nation and for the evil of other nations, that is, the good of Israel, and the evil of the Egyptians and the evil of the seven nations.
 
 @| אחר כן ולרעת עמלק ועמו
-The like of this came too with Saul and Amalek, when He said, “I have visited what Amalek did to Israel” (I Samuel 15:2), for the good of Saul and his people then, or for the evil of Saul afterward, and for the evil of Amalek and his people.
+The like of this came too with Saul and Amalek, when He said, “I have visited what Amalek did to Israel” (1 Samuel 15:2), for the good of Saul and his people then, or for the evil of Saul afterward, and for the evil of Amalek and his people.
 
-Sarah was visited with a son, and Israel with redemption. Joseph left his brothers the words “God will surely visit you,” and when Moses came and said that God had visited them, the people believed. With Saul the same visiting was good at first, when he was sent by it to strike Amalek, and evil afterward, when he spared their king and the kingship was taken from him (I Samuel 15:9; 15:26).
+Sarah was visited with a son, and Israel with redemption. Joseph left his brothers the words “God will surely visit you,” and when Moses came and said that God had visited them, the people believed. With Saul the same visiting was good at first, when he was sent by it to strike Amalek, and evil afterward, when he spared their king and the kingship was taken from him (1 Samuel 15:9; 15:26).
 
 ## Amalek, and the Hands That Were Faith
 
@@ -469,7 +468,7 @@ God commanded us, “Remember what Amalek did to you” (Deuteronomy 25:17), and
 @| את זכר עמלק מתחת השמים" (שמות יז' יד')
 So too [He] said to Moses that He Himself would wipe out his remembrance, as it is written, “And the LORD said to Moses: Write this as a remembrance in a book, and put it in the ears of Joshua, that I will surely wipe out the remembrance of Amalek from under heaven” (Exodus 17:14).
 
-The one who says this to Moses is God, as the verse has it. Israel are commanded to remember the deed and to wipe out the remembrance, and God Himself wipes it out.
+The one who says this to Moses is God, as the verse has it, and not Jethro (יתרו), whose name stands here in the Hebrew. Israel are commanded to remember the deed and to wipe out the remembrance, and God Himself wipes it out.
 
 @| ואת עמו לפי חרב
 It is written, “The LORD's war is with Amalek from generation to generation” (Exodus 17:16); and from “heaven for height and the earth for depth (לעמק)” (Proverbs 25:3) comes the number of the secret of Amalek (עמלק). For his way is crooked (מעוקל) and spoiled (מקולקל), and he is עמ לק and קל (light). Therefore it was said, “And Joshua weakened Amalek and his people by the edge of the sword” (Exodus 17:13).
@@ -498,7 +497,7 @@ Amalek is “for depth,” downward, and he prevails when the hands go down. The
 @nefesh 6.14 עד: ועניינו בעבור בני האלהים לפני רוב עם
 So the secret of the matter of visiting and remembering has already been explained to you: that its root is in Rosh Hashanah, when all who come into the world pass before Him like a flock (כבני מרון). Its matter is in the passing of the sons of God before a multitude of people.
 
-“Like a flock,” *bnei maron*, is “like *bnei imrana*,” sheep (Rosh Hashanah 18a): every person passes before God like sheep that are being counted, and here visiting is counting once more. And “the sons of God” are those who come to stand before Him, “and the Satan also came among them” (Job 1:6). On the day of judgment there is an accuser too.
+“Like a flock,” *bnei maron*, is “like *bnei imrana*,” sheep {{rosh 18.1.13}}: every person passes before God like sheep that are being counted, and here visiting is counting once more. And “the sons of God” are those who come to stand before Him, “and the Satan also came among them” (Job 1:6). On the day of judgment there is an accuser too.
 
 @| נאחז בסבך בקרניו
 The Targum of ram (איל) is *imera* (אימרא): “And behold, a ram, behind, caught in the thicket by its horns” (Genesis 22:13).
@@ -506,7 +505,7 @@ The Targum of ram (איל) is *imera* (אימרא): “And behold, a ram, behind
 @| ולהבריח את עזזאל ממנו
 For this we blow the shofar on Rosh Hashanah, on that very day, and it is the horn, to accuse the Satan and to drive Azazel away from us.
 
-*Imera* is the word that was brought in paragraph 5 from the tongue of the Greeks, and there it means a day. The ram that came in place of Isaac and the day on which one stands in judgment are called by the same letters. And the sound that comes out of the ram's horn does one thing more in those who hear it:
+*Imera* is a sheep, as in *bnei imrana*, those who pass in judgment: the people who are judged and the ram that came in place of Isaac are called by one name. The same letters are, in paragraph 5, the Greek word for a day. And the sound that comes out of the ram's horn does one thing more in those who hear it:
 
 > So too Rosh Hashanah is one day, because it is a day of return, and of rousing people from their forgetting; and because of this the shofar is blown on it … {{moreh 3.43.7}}
 
@@ -521,7 +520,7 @@ In four years there is an added day for the sun, by the power (כח) of the year
 The power (כח) of the years is their number, twenty-eight (כ"ח): at their end the sun comes back to the same day of the week and the same hour. The year is three hundred and sixty-five days and a quarter; in four years the quarters make a day, and in twenty-eight years there are seven such days, ⟨28 ÷ 4 = 7⟩ {{nefesh 21.2}}. Each sign tells a year, night or day, a day of the week and an hour {{otzar 13.41}}: אלד"א is year one, the night of the fourth day, hour one; בלה"ו is year two, the night of the fifth day, hour six.
 
 @| "וירם קרן למשיחו"
-Ram (איל) too is from the language of kingship: “the rams (אילי) of Moab” (Exodus 15:15). Horn (קרן) too is a word for kingship: “and He will raise the horn of His anointed” (I Samuel 2:10).
+Ram (איל) too is from the language of kingship: “the rams (אילי) of Moab” (Exodus 15:15). Horn (קרן) too is a word for kingship: “and He will raise the horn of His anointed” (1 Samuel 2:10).
 
 @| הבא מזרע יצחק היחיד
 If so, when it says “the one with the horns” (Daniel 8:20), it points to four kingdoms, which hang and stand in judgment until the passing of the seed of Abraham that comes from the seed of Isaac, the only one.
@@ -686,14 +685,14 @@ An hour has a thousand and eighty parts. Tishrei and Nisan together are one hour
 @| "אף אני אלך עמם בקרי" (שם)
 It is that by which God frightened His people: “I too (אף) will do this to you” (Leviticus 26:16). “And I too (אף) will walk with you by chance” (Leviticus 26:24), “and I too (אף) will discipline you” (Leviticus 26:28). “And also (ואף) for the sins of their fathers they will waste away” (Leviticus 26:39). “And also (ואף) that they walked with Me by chance” (Leviticus 26:40). “I too (אף) will walk with them by chance” (Leviticus 26:41).
 
-“By chance” is said of one who thinks that what comes upon him has no cause. A man who says that his trouble is chance does not return, and the trouble goes on:
+“By chance” (בקרי) is said of what merely happens (מקרה), with no one who sent it. A man who says that his trouble is chance does not return, and the trouble goes on:
 
 > … if you think of them that they are chance, I will add to you of that chance … For their believing that it is by chance is one of the things that make them go on in their evil opinions and in deeds of wrong, and not turn back from them … {{moreh 3.36.3}}
 
 @| ואף גם זאת
 So He mentioned it ten times for evil; and He came back and taught that as He strikes with אף, so He heals with אף. He mentioned it for good half of six times, and they are three: “and also (ואף) My covenant with Isaac, and also (ואף) My covenant with Abraham” (Leviticus 26:42), “and even so, this too (ואף גם זאת)” (Leviticus 26:44).
 
-The six times are those in the verses he brought: אף comes in them six times for evil, and three for good.
+He counts ten times for evil, and in the verses that he brought there are six. It is of these six that he says “half of six times”: three for good.
 
 @| וזכרתי לכם ברית ראשונים
 Although they despised My statutes and their soul loathed My judgments, and they also despised My judgments and their soul loathed My statutes, “I have not despised them and I have not loathed them, to make an end of them, to break My covenant with them” (Leviticus 26:44), whether they sin or not. But He disciplines them with hard sufferings, as he said, “As a man disciplines his son” (Deuteronomy 8:5). After all this He said, “And I will remember for you the covenant of the first ones” (Leviticus 26:45).

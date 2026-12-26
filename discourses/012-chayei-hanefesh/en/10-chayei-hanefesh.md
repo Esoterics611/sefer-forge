@@ -8,7 +8,7 @@ The eighth secret is known from four chapters of the first part, which are 40, 4
 @nefesh 10.2 עד: חיים לבד ועניין נפש לבד
 The root of the secret of the life of the soul. It is that you need to know the matter of life by itself, and the matter of soul by itself.
 
-Each of the two words has several meanings. “Soul” (נפש) is what every living being that senses has; it is also the soul that speaks, which is the form of man, what makes him man; and it is also the thing that remains of a man after death {{moreh 1.41.1}}. “Life” (חיים) is said of one who grows and senses, and it is said of gaining wisdom as well {{moreh 1.42.4}}.
+Each of the two words has several meanings. “Soul” (נפש) is what every living being that senses has; it is also the soul that speaks, which is the form of man, what makes him man; and it is also the thing that remains of a man after death {{moreh 1.41.1}}. “Life” (חיים) is said of one who grows and senses {{moreh 1.42.1}}, and it is said of gaining wisdom as well {{moreh 1.42.4}}.
 
 @| הוא כח מקרי או עצמי
 And you need to know whether the life of the soul that lives in this world hangs on the very body of the living being, or on what it hangs; or whether life itself is what is called soul; and whether this soul is a power that is an accident, or one that is of the essence.
@@ -265,7 +265,7 @@ And if you look into the book of Ecclesiastes with a clear eye, you will know wh
 And because there are things which the nature of the human intellect is held back from grasping, Solomon said in Ecclesiastes: “All this I tried with wisdom; I said, I will be wise, and it was far from me. What has been is far off, and deep, deep; who can find it? I turned about, I and my heart, to know and to search and to seek wisdom and reckoning” (Ecclesiastes 7:23-25) and so on.
 
 @| המרגיש והמשכיל שהם שני כוחותיך
-And his words “I and my heart” are as if he said, my sense and my intellect, which are his two witnesses; as I told you, that your first witnesses are two, and they are what senses and what understands, which are two powers of yours.
+And his words “I and my heart” are as if he said, my sense and my intellect, which are his two witnesses; as I told you, that your first witnesses are two, and they are what senses and what understands, which are your two powers.
 
 “I” is what senses, and “my heart” is what understands. Ecclesiastes examined the world with the two witnesses that every man has.
 
@@ -354,7 +354,7 @@ And from this you will know that the body was put together of many joinings, and
 A man’s body is joined of many parts, and one power binds them to one another and leads them {{moreh 1.72.12}}.
 
 @| והשנאה והקנאה והדומים להם
-And if you say: if so, they ought to have come apart at once, just as the rest of the powers parted at once, such as the senses and the motions and thought and desire and speech and understanding and anger and will and love and hatred and envy and what is like them;
+And if you say: if so, they ought to have come apart at once, just as the rest of the powers parted at once, such as the senses and the motions and thought and craving and speech and understanding and anger and will and love and hatred and envy and what is like them;
 
 @| יסתלק אורו מיד עמו
 for since all of these parted at once at the time the power parted, and all of them departed together with it, we knew that it was their cause and that it gave birth to them, like a lamp, which gives birth to the light and is the cause of its existence, and when it departs its light departs with it at once.
@@ -379,7 +379,7 @@ In a living body there are two kinds of powers:
 | When the soul departs | they depart with it at once | they stay on with the body |
 | And after that | | they depart, and the body comes apart into its elements |
 
-By this one of the questions of the opening becomes clear, whether the soul is “a living element that comes from the elements when they are put together” {{nefesh 10.2}}. The powers of the elements are found in a dead body too, and they are not alive. The soul is the lamp, and sense and thought are its light.
+The powers of the elements are found in a dead body too, and they are not alive. Life came to the body from the thing that is added to it. The soul is the lamp, and sense and thought are its light.
 
 ## The Instruments of Intellect and of Tradition
 

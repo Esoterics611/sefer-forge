@@ -345,7 +345,7 @@ And these are the true oaths, to uphold the love from their side; and every oath
 Redemption comes from God, and the love must also be upheld from the side of the redeemed. So they are put under oath. An oath says three things: that the one who swears knows the matter, that his will stands and does not change, and that he will bring his wish to completion.
 
 @nefesh 12.7 עד: לוקח מאתך" (מלכים ב' ב' י')
-bringing out, and rescuing, and redeeming, and taking. And taking is higher than all of them. And it said, “with glory You will take me” (Psalms 73:24); “He will take me, *Selah*” (Psalms 49:16); “for God took him” (Genesis 5:24); “if you see me taken from you” (II Kings 2:10).
+bringing out, and rescuing, and redeeming, and taking. And taking is higher than all of them. And it said, “with glory You will take me” (Psalms 73:24); “He will take me, *Selah*” (Psalms 49:16); “for God took him” (Genesis 5:24); “if you see me taken from you” (2 Kings 2:10).
 
 The four words come one after another in God’s speech to Moses: “I will bring you out,” “I will rescue you,” “I will redeem you,” “I will take you” (Exodus 6:6; 6:7). The first three say what Israel are brought out of. The taking says to whom: “to Me as a people.” In this word it is said also of Enoch and of Elijah that God took them.
 

@@ -35,7 +35,7 @@ And as the prophets and the Sages did, so he did too, after he had opened our ey
 The Rav himself also wrote in shared names, and his key has to be brought to his own words as well. This sentence opens his explanation of Ezekiel’s vision.
 
 @| "ולא זו הדרך ולא זו העיר" (דומה לכתוב במל"ב ו' יט').
-And the simple, who did not understand this thing from his words, although they boast of them that they have grasped them, turned his intention upside down, and thought that when he said “the form of whose faces” he meant the looks of their faces. “This is not the way, and this is not the city” (II Kings 6:19).
+And the simple, who did not understand this thing from his words, although they boast of them that they have grasped them, turned his intention upside down, and thought that when he said “the form of whose faces” he meant the looks of their faces. “This is not the way, and this is not the city” (2 Kings 6:19).
 
 @| בעניין "צלם ודמות", ומשם תבין זה.
 For this is the blindness of those who are poor in mind. But his intention is understood and grasped and known to men of understanding, for he did not say this in the language of form except of the grasp of the intellect, and not of looks, as he explained in the first part, chapter 1, on the matter of “image and likeness”; and from there you will understand this.

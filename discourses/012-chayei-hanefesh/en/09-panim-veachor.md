@@ -50,7 +50,7 @@ At Mount Sinai the elders of Israel saw “under His feet something like a work 
 “And so in every place, he makes no effort in such a matter except to remove body, and that alone; for the removal of body is a thing that has been proven and that faith cannot do without. On this he decides, and he completes it in his way.
 
 @| ולזה לא קובץ בזה העניין
-“But the explanation of what the parable means is a doubtful matter; perhaps this is the intention, and perhaps something else. And these are also very hidden things. Understanding them is not one of the foundations of faith, and to grasp them is not easy for the many; and that is why nothing was gathered on this matter.”
+“But the explanation of what the parable means is a doubtful matter; perhaps this is the intention, and perhaps something else. And these are also very hidden things. Understanding them is not one of the foundations of faith, and to grasp them is not easy for the many; and that is why he did not enter into this matter.”
 
 @| חשש בזה אחר שנרחיק הגשמות
 These are the words of the Rav, of blessed memory, on the parable. And what he says of these matters is meant to let us know that when something comes in the words of prophecy that points to a body, there is no difference whether it is a parable or a shared name, for the intention in it is to remove body. And if it is a parable and it is not understood, there is no harm in this, once we remove body.
@@ -105,7 +105,7 @@ An exaggeration is a saying such as “cities great and fortified up to heaven�
 ## Face and Back
 
 @nefesh 9.4 עד: בדורנו זה כל שכן מזולתם
-Set your mind to understand all his words, for they are “the wonders of Him who is perfect in knowledge” (Job 37:16), and the words of the living God. They teach wonderful wisdom, hidden from most of the sages in this generation of ours, and all the more from others.
+Set your mind to understand all his words, the words of the Rav, for they are “the wonders of Him who is perfect in knowledge” (Job 37:16), and the words of the living God. They teach wonderful wisdom, hidden from most of the sages in this generation of ours, and all the more from others.
 
 @| הרבה ומכללם פנים ואחור
 Now of the kind that are shared names there are also many, and among them are face and back.

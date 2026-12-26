@@ -46,7 +46,7 @@ WORD = {1: "One", 2: "Two", 3: "Three"}
 TITLES = {"sitrei": "Sitrei Torah", "chayei": "Chayei HaOlam HaBa", "tz": "Sefer HaTzeruf", "or": "Or HaSechel", "otzar": "Otzar Eden Ganuz",
           "maf": "Mafteach HaShemot", "sulam": "Sulam HaAliyah", "st": "Shaarei Tzedek", "pardes": "Pardes Rimonim"}
 BAVLI = {k: B.BAVLI_NAMES.get(k, k.capitalize()).replace("_", " ") for k in B.BAVLI}
-KIND = re.compile(r"^@(\w+) ([\d.]+)(?:-[\d.]+)?(?: (שיר|טורים))?(?: עד: (.+?))?\s*$")
+KIND = re.compile(r"^@(\w+) ([\d.]+)(?P<to>-[\d.]+)?(?: (שיר|טורים))?(?: עד: (.+?))?\s*$")
 RATIO = (1.15, 3.1)            # English words to a Hebrew word: outside it a piece of twelve words or more is looked at
 
 
@@ -96,13 +96,14 @@ def blocks(md: str) -> list[dict]:
                     out.append({"k": "bad", "t": ln})
                     i += 1
                     continue
-                key, addr, mode, upto = m.groups()
+                key, addr, mode, upto, to = m[1], m[2], m[4], m[5], (m["to"] or "").lstrip("-") or None
             last = (key, addr)
+            to = to if ln.startswith(f"@{key} ") else None
             i, body = i + 1, []
             while i < len(lines) and lines[i].strip() and not lines[i].startswith(("@", "#", ":::")):
                 body.append(lines[i])
                 i += 1
-            out.append({"k": "piece", "key": key, "at": addr, "mode": mode, "upto": S.letters(upto)[0].strip() if upto else None,
+            out.append({"k": "piece", "key": key, "at": addr, "to": to, "mode": mode, "upto": S.letters(upto)[0].strip() if upto else None,
                         "body": "\n".join(body)})
         elif ln.startswith("#"):
             out.append({"k": "head", "n": len(ln) - len(ln.lstrip("#")), "t": ln.lstrip("# ").strip(), "raw": ln})
@@ -183,7 +184,7 @@ def check(path: Path, theirs: dict[str, str] | None = None) -> list[str]:
         if b["k"] != "piece":
             continue
         work = B.WORKS[b["key"]]
-        src, start = S.text(work, b["at"]), pos.get(b["at"], 0)
+        src, start = " ".join(S.text(work, x) for x in B.addresses(work, b["at"], b["to"])), pos.get(b["at"], 0)
         end = len(src)
         if b["upto"]:
             hit = S.locate(src, b["upto"], start)

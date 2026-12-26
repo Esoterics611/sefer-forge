@@ -72,7 +72,7 @@ Until even the holy faith was mixed and confused by many of the children of our 
 @| מפורש כרצונם
 But they have another interpretation, which is not the one we say; and with them Scripture has come to be interpreted as they wish.
 
-The Karaites accept what is written, and do not accept the interpretation of the Sages. The Cuthites came of the peoples whom the king of Assyria settled in the cities of Samaria in place of the children of Israel (II Kings 17:24). The three sects hold to the Torah itself, and change its interpretation for one that seems to them known to the intellect.
+The Karaites accept what is written, and do not accept the interpretation of the Sages. The Cuthites came of the peoples whom the king of Assyria settled in the cities of Samaria in place of the children of Israel (2 Kings 17:24). The three sects hold to the Torah itself, and change its interpretation for one that seems to them known to the intellect.
 
 ## The Words of the Sages Too
 

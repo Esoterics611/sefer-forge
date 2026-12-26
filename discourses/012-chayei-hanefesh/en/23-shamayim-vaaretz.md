@@ -13,7 +13,7 @@ At first “the heavens” and “the earth” were created, and after that, on 
 > … “And God called the firmament heaven”: as I explained to you, this is to show that the name is shared, and that the “heavens” said first, in the words “the heavens and the earth,” are not the ones that were called “heaven” … {{moreh 2.30.11}}
 
 @| "אתה תשמע השמים" (מלאכים א' ח' מג')
-For everything that is upper and high is called heaven, as it says, “Is not God in the height of heaven?” (Job 22:12). And therefore we say “the fear of Heaven” for the fear of God, and so too “for the sake of Heaven,” and so too, “hear in heaven” (I Kings 8:43).
+For everything that is upper and high is called heaven, as it says, “Is not God in the height of heaven?” (Job 22:12). And therefore we say “the fear of Heaven” for the fear of God, and so too “for the sake of Heaven,” and so too, “hear in heaven” (1 Kings 8:43).
 
 “The height of heaven” in the book of Job is height, and from there the word was borrowed for God Himself. “The fear of Heaven” is the fear of God, and “for the sake of Heaven” is for His sake. And when Solomon said in his prayer “hear in heaven,” he turned to God, who is not in a place.
 
