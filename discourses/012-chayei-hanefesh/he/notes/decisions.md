@@ -13,7 +13,8 @@
 | 2026-12-25 | Publishing in parts | "let's do it in parts ... take the stuff you have already - call it draft, make pdf in english and hebrew and publish to site so we have so far"; "start them again once you merged and published to site": the finished secrets as a draft, on the site and in `main`; the rest go on being written | Ronnie, in his own words |
 | 2026-12-25 | What the draft holds | The 17 secrets finished by their writers in both languages (1, 6-10, 12-14 of part one; 3-10 of part three); chapters still being written are left out | Claude |
 | 2026-12-26 | Publishing what there is | "summarize where we're at, publish what you have": the draft on the site and in `main` now holds 35 of the 36 secrets | Ronnie, in his own words |
+| 2026-12-26 | The critics and what is left | "do the critics and everything else now using only 1 agent and take your time, we don't have tokens to waste this week": one agent at a time, each chapter read once | Ronnie |
+| 2026-12-26 | Publishing the finished book | "publish the finished book to the site when it's done": his approval, given in advance, for the site, once it is done (the text whole, the critic's reading, the printing and the look at the pages) | Ronnie, in his own words |
 
 ## Waiting for him
-- The draft's 35 secrets have not had their critic yet (a reading by one who did not write them); it comes with the rest.
-- When more secrets are done: does each batch go to the site as it is finished, or only at his word?
+- Nothing now. (`main`: the earlier drafts were merged at his word; the finished book is merged with its publishing, as those were, and he is told.)
