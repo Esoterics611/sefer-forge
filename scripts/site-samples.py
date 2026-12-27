@@ -173,7 +173,7 @@ SAMPLES = {
     "nefesh-he": (ROOT / "discourses/012-chayei-hanefesh/he/pdf/chayei-hanefesh.pdf", "chayei-hanefesh", "he",
                   [1, 2, 3, 19, 22, 77, 99, 107, 114, 125, 141, 189, 262, 271, 286, 306, 321, 334, 355, 368, 372], 1240, "chayei-hanefesh.pdf"),
     "nefesh-en": (ROOT / "discourses/012-chayei-hanefesh/en/pdf/chayei-hanefesh-en.pdf", "chayei-hanefesh", "en",
-                  [1, 2, 3, 22, 25, 96, 126, 137, 146, 162, 181, 243, 333, 344, 363, 391, 408, 423, 449, 466, 471], 1240, "chayei-hanefesh-en.pdf"),
+                  [1, 2, 3, 22, 25, 96, 126, 137, 146, 162, 181, 243, 333, 345, 363, 391, 408, 423, 449, 466, 471], 1240, "chayei-hanefesh-en.pdf"),
     "lexicon": (ROOT / "knowledge/lexicon-print/lexicon.pdf", "lexicon", "lexicon",
                 [1, 2, 4, 9, 24, 35, 44, 69, 74, 83, 93, 119, 124], 1240, "lexicon.pdf"),
     # Published at Ronnie's word, 2026-12-25 ("publish the three volumes to the site"): סודות מורה הנבוכים (011), whole:
