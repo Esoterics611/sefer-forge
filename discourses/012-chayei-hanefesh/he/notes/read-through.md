@@ -3,7 +3,7 @@
 What was read, and by whom, said as it was:
 - **Every chapter by its writer**: every page of its own PDF at reading size, in both languages, corrected and looked at again (what each one did not look at a second time is in his report; small wordings).
 - **Every chapter by a critic who did not write it**: the whole text once, on sheets (source, English, explanation), not on the pages: `notes/found/NN-critic.md`. 81 errors of meaning corrected.
-- **The printed books by the leader**: the front page, contents, part pages and back page at reading size; of the pages inside, 200 of the 846 looked at for their layout, small (Hebrew 1-50 and 251-300; English 151-200 and 401-450), and a score at reading size. **The whole was not read from the first page to the last at reading size after the critic's changes.**
+- **The printed books by the leader**: the front page, contents, part pages and back page at reading size; of the pages inside, 200 of the 846 looked at for their layout, small (Hebrew 1-50 and 251-300; English 151-200 and 401-450), and a score at reading size. **Read on the page after the critic's changes, 2026-12-26/27: Hebrew 3-283, English 3-366 of the print of 2026-12-26; the rest not.** Findings by page: `../../notes/reading.md`.
 
 | Book | Pages | Found | Done |
 |---|---|---|---|

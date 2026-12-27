@@ -98,8 +98,8 @@ works:
     he: לרבי אברהם אבולעפיה, עם ביאור, בעברית ובאנגלית
     en: 'חיי הנפש · לרבי אברהם אבולעפיה'
   kicker:
-    he: ספר · A4 · 372 עמודים בעברית, 474 באנגלית
-    en: Book · A4 · 474 pages in English, 372 in Hebrew
+    he: ספר · A4 · 372 עמודים בעברית, 471 באנגלית
+    en: Book · A4 · 471 pages in English, 372 in Hebrew
   badge:
     he: עברית · English
     en: English · עברית
@@ -121,7 +121,7 @@ works:
       en: 'The Life of the Soul, in Hebrew'
     dir: samples/chayei-hanefesh/
     prefix: he
-    pdf: samples/chayei-hanefesh/chayei-hanefesh.pdf?v=372b
+    pdf: samples/chayei-hanefesh/chayei-hanefesh.pdf?v=372c
     pages:
     - he: ['השער (עמ׳ 1)', 'שלושים ושישה הסודות סביב, בשלושת ה"ימים" של המחבר, ובאמצע דבריו: "חיי הנפש באמת הם השכל והמדע והחסד והצדק".']
       en: ['Front page (p. 1)', 'The thirty-six secrets round about, in the author’s three “days”, and in the middle his words: “the life of the soul, in truth, is intellect and knowledge and kindness and righteousness.”']
@@ -170,14 +170,14 @@ works:
       he: English
       en: English
     note:
-      he: אנגלית · 21 מתוך 474 עמודים
-      en: English · A4 · 21 of 474 pages
+      he: אנגלית · 21 מתוך 471 עמודים
+      en: English · A4 · 21 of 471 pages
     name:
       he: חיי הנפש, באנגלית
       en: The Life of the Soul
     dir: samples/chayei-hanefesh/
     prefix: en
-    pdf: samples/chayei-hanefesh/chayei-hanefesh-en.pdf?v=474b
+    pdf: samples/chayei-hanefesh/chayei-hanefesh-en.pdf?v=471
     ltr: true
     pages:
     - he: ['השער (עמ׳ 1)', 'שלושים ושישה הסודות סביב, בשלושת ה"ימים" של המחבר, ובאמצע דבריו: "חיי הנפש באמת הם השכל והמדע והחסד והצדק".']
@@ -200,28 +200,28 @@ works:
       en: ['Three witnesses (p. 146)', 'What is sensed, what is understood and what is received, and how each one errs; and imagination, a witness not believed alone.']
     - he: ['מה נאמר על השם (עמ׳ 162)', 'חמישה מיני תואר, ורק האחרון, תואר המעשה, ראוי לו.']
       en: ['What may be said of God (p. 162)', 'The five kinds of attribute, and only the last, the attribute of an act, is fit for Him.']
-    - he: ['שנים עשר סדרי השם (עמ׳ 182)', 'מתוך סוד שם העצם: שנים עשר הסדרים של אותיות השם, ומניינם.']
-      en: ['The twelve orders of the Name (p. 182)', 'From the secret of the Name of the essence: the twelve orders of the letters of the Name, and their number.']
-    - he: ['פנים אחד לכל הרואים (עמ׳ 244)', 'מתוך סוד כח ופועל: אותם הפנים נראים לכל אחד לפי הגוף שבו הוא מביט ולפי האור שיש לו.']
-      en: ['One face, seen by many (p. 244)', 'From the secret of potential and act: the same face is seen by each in the body he looks into, and by the light he has.']
-    - he: ['הכתב על הקיר (עמ׳ 335)', 'מתוך סוד הנבואה: אותיות "מנא מנא תקל ופרסין" בסדרן ובחילופן.']
-      en: ['The writing on the wall (p. 335)', 'From the secret of prophecy: the letters of the writing on the wall, as they stand and turned.']
-    - he: ['ירידת האור ועליית הנפש (עמ׳ 347)', 'ציור לשיר שבפתיחת החלק השלישי: האור יורד עד הארץ, והנפש שבה אל האור שממנו נחצבה.']
-      en: ['The light comes down, the soul goes up (p. 347)', 'A drawing of the poem that opens part three: the light comes down to the earth, and the soul goes back to the light from which it was hewn.']
-    - he: ['בית יעקב באדם אחד (עמ׳ 366)', 'מתוך סוד סתרי תורה: יעקב הוא השכל, ומשפחתו היא כוחותיו ומחשבותיו.']
-      en: ['The house of Jacob in one man (p. 366)', 'From the secret of the secrets of the Torah: Jacob is the intellect, and his family is its powers and its thoughts.']
-    - he: ['תפילין: שתי השינין (עמ׳ 394)', 'מתוך סוד מעשה מרכבה: השין של שלושה ראשים והשין של ארבעה, משני צדי תפילין של ראש.']
-      en: ['Tefillin: the two shins (p. 394)', 'From the secret of the Chariot: the shin of three heads and the shin of four, on the two sides of the tefillin of the head.']
-    - he: ['שלושה דברים קיימים לעד (עמ׳ 411)', 'מתוך סוד ידיעת השם והשגחתו: המין, כל איש בזמנו, והמצליח, שנפשו נשארת.']
-      en: ['Three things that endure (p. 411)', 'From the secret of God’s knowledge and providence: the kind, each man for his time, and the one who succeeds, whose soul remains.']
-    - he: ['ראשון ואחרון (עמ׳ 426)', 'מתוך סוד הניסיון: סולם הסיבות. היורד בו מתחיל בשם, והעולה בו מגיע אליו.']
-      en: ['First and last (p. 426)', 'From the secret of the trial: the ladder of causes. One who goes down it begins from God, and one who goes up it comes to Him.']
-    - he: ['עבודת השם מאהבה (עמ׳ 452)', 'הסוד האחרון, השקול כנגד כל הסודות.']
-      en: ['Serving God from love (p. 452)', 'The last secret, which weighs as much as all the others.']
-    - he: ['שבע מדרגות (עמ׳ 469)', 'מן החשק ועד חיי עד: כל מדרגה מביאה את זו שאחריה.']
-      en: ['Seven steps (p. 469)', 'From desire to life eternal: each step brings the one after it.']
-    - he: ['גב הכריכה (עמ׳ 474)', 'משורות הספר: "האמת והאמונה הם שרשי הקיום".']
-      en: ['Back page (p. 474)', 'Lines of the book: “Truth and faith are the roots of all that lasts.”']
+    - he: ['שנים עשר סדרי השם (עמ׳ 181)', 'מתוך סוד שם העצם: שנים עשר הסדרים של אותיות השם, ומניינם.']
+      en: ['The twelve orders of the Name (p. 181)', 'From the secret of the Name of the essence: the twelve orders of the letters of the Name, and their number.']
+    - he: ['פנים אחד לכל הרואים (עמ׳ 243)', 'מתוך סוד כח ופועל: אותם הפנים נראים לכל אחד לפי הגוף שבו הוא מביט ולפי האור שיש לו.']
+      en: ['One face, seen by many (p. 243)', 'From the secret of potential and act: the same face is seen by each in the body he looks into, and by the light he has.']
+    - he: ['הכתב על הקיר (עמ׳ 333)', 'מתוך סוד הנבואה: אותיות "מנא מנא תקל ופרסין" בסדרן ובחילופן.']
+      en: ['The writing on the wall (p. 333)', 'From the secret of prophecy: the letters of the writing on the wall, as they stand and turned.']
+    - he: ['ירידת האור ועליית הנפש (עמ׳ 344)', 'ציור לשיר שבפתיחת החלק השלישי: האור יורד עד הארץ, והנפש שבה אל האור שממנו נחצבה.']
+      en: ['The light comes down, the soul goes up (p. 344)', 'A drawing of the poem that opens part three: the light comes down to the earth, and the soul goes back to the light from which it was hewn.']
+    - he: ['בית יעקב באדם אחד (עמ׳ 363)', 'מתוך סוד סתרי תורה: יעקב הוא השכל, ומשפחתו היא כוחותיו ומחשבותיו.']
+      en: ['The house of Jacob in one man (p. 363)', 'From the secret of the secrets of the Torah: Jacob is the intellect, and his family is its powers and its thoughts.']
+    - he: ['תפילין: שתי השינין (עמ׳ 391)', 'מתוך סוד מעשה מרכבה: השין של שלושה ראשים והשין של ארבעה, משני צדי תפילין של ראש.']
+      en: ['Tefillin: the two shins (p. 391)', 'From the secret of the Chariot: the shin of three heads and the shin of four, on the two sides of the tefillin of the head.']
+    - he: ['שלושה דברים קיימים לעד (עמ׳ 408)', 'מתוך סוד ידיעת השם והשגחתו: המין, כל איש בזמנו, והמצליח, שנפשו נשארת.']
+      en: ['Three things that endure (p. 408)', 'From the secret of God’s knowledge and providence: the kind, each man for his time, and the one who succeeds, whose soul remains.']
+    - he: ['ראשון ואחרון (עמ׳ 423)', 'מתוך סוד הניסיון: סולם הסיבות. היורד בו מתחיל בשם, והעולה בו מגיע אליו.']
+      en: ['First and last (p. 423)', 'From the secret of the trial: the ladder of causes. One who goes down it begins from God, and one who goes up it comes to Him.']
+    - he: ['עבודת השם מאהבה (עמ׳ 449)', 'הסוד האחרון, השקול כנגד כל הסודות.']
+      en: ['Serving God from love (p. 449)', 'The last secret, which weighs as much as all the others.']
+    - he: ['שבע מדרגות (עמ׳ 466)', 'מן החשק ועד חיי עד: כל מדרגה מביאה את זו שאחריה.']
+      en: ['Seven steps (p. 466)', 'From desire to life eternal: each step brings the one after it.']
+    - he: ['גב הכריכה (עמ׳ 471)', 'משורות הספר: "האמת והאמונה הם שרשי הקיום".']
+      en: ['Back page (p. 471)', 'Lines of the book: “Truth and faith are the roots of all that lasts.”']
 - slug: lexicon
   title:
     he: המילון

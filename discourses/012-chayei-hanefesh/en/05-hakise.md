@@ -249,9 +249,9 @@ This is how Israel camped in the wilderness, four banners around the Tent of Mee
 And the beginning of the Chariot is in the north: “And I looked, and see, a storm wind was coming from the north” (Ezekiel 1:4). And so is judgment, as it is written of judgment in the matter of the throne, “Righteousness and judgment are the foundation of Your throne” (Psalms 89:15).
 
 @| מפני ששכינה במערב
-And the end of the Chariot, which goes around, is the west, that is, the form of the ox. And therefore his look was changed from an ox to a cherub, because the Shekhinah is in the west.
+And the end of the Chariot, which goes around, is the west, that is, the form of the ox. And therefore his look was changed from an ox to a cherub, because the Shechinah is in the west.
 
-In Ezekiel’s first vision there is the face of an ox, and in the second the face of a cherub comes in its place (Ezekiel 1:10; 10:14). Two cherubs stood upon the Ark, and the Holy of Holies was in the west {{moreh 3.45.2}}. The Chariot begins in the north, with Dan, in judgment, and comes to the west, to the Shekhinah.
+In Ezekiel’s first vision there is the face of an ox, and in the second the face of a cherub comes in its place (Ezekiel 1:10; 10:14). Two cherubs stood upon the Ark, and the Holy of Holies was in the west {{moreh 3.45.2}}. The Chariot begins in the north, with Dan, in judgment, and comes to the west, to the Shechinah.
 
 @| האש המברקת המאירה
 And from the brightness of the fire, out of which goes the lightning that gives light, these four living beings were born, for they are living beings of fire that speak; and so it is said, “and from within it the likeness of four living beings” (Ezekiel 1:5), as in the midst of the camps, for there is the root of the fire that flashes and gives light.

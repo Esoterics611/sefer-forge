@@ -213,7 +213,7 @@ But every man who truly seeks them, and searches for them for the honor of his M
 
 The two men stand one against the other. The one “parts them” (יפרישם) from his heart, and the other “explains them” (יפרשם) and renews them out of his heart at all times; in Hebrew the two are nearly one word. The name of the first is blotted out, and the second is “everlasting in the Name” {{nefesh 1.16}}. And he “whispers them” because the secrets of the Torah are handed only to one who is fit for them, and one of the conditions that the Sages counted is that he be [“one who understands a whisper”]{he="ונבון לחש" at="chagigah 13.1.6"}.
 
-## The Radiance of the Shekhinah
+## The Splendor of the Shechinah
 
 @| אשר ירשה קהלת
 Therefore my heart woke me, for the honor of the God of my father, who put His spirit within me; and “the spirit of the LORD spoke in me” (2 Samuel 23:2), to write this book, to give life by it to the understanding soul, on whom are the hope and the waiting; to bring her honor and majesty by the power in which there is benefit; and to make her heir to the kingdom and the dominion that Kohelet inherited.
@@ -226,13 +226,13 @@ And that is the highest divine wisdom, from which every understanding overflows,
 Wisdom is not a thing that a man takes. It flows as a gift, and what is in a man’s hand is that his spirit should be ready to receive it, as David prayed: “and renew within me a ready spirit” (Psalms 51:12).
 
 @.
-And her three witnesses are the world, and the soul, and the year. And because the life of the World to Come is the last end of the faithful soul, its days are called days of delight (עדנה), even though they are the days of old age, which hang on the power of the First Cause; and that is the radiance of the Shekhinah.
+And her three witnesses are the world, and the soul, and the year. And because the life of the World to Come is the last end of the faithful soul, its days are called days of delight (עדנה), even though they are the days of old age, which hang on the power of the First Cause; and that is the splendor of the Shechinah.
 
 [“Faithful witnesses: world, year, soul”]{he="עדים נאמנין עולם שנה נפש" at="sy 6.1"}: place, time and man all three bear witness to the wisdom with which they were made. “Delight” (עדנה) is Sarah’s word in her old age: “After I have withered, shall I have delight?” (Genesis 18:12). The old age of the body is the delight of the soul:
 
 > … for as the powers of the body grow weak and the fire of the cravings goes out, the intellect grows strong and its light increases, and its grasp is made pure, and it rejoices in what it has grasped … {{moreh 3.51.21}}
 
-The First Cause is God, from whom is all that is. The life of the soul hangs on Him, and the body neither gives it nor takes it away. Of the delight in it the Sages said: [“the righteous sit with their crowns on their heads and take joy in the radiance of the Shekhinah”]{he="צדיקים יושבין ועטרותיהם בראשיהם ונהנים מזיו השכינה" at="berakhot 17.1.12"}. The Shekhinah is the light that God creates and causes to dwell in a place {{moreh 1.25.3}}.
+The First Cause is God, from whom is all that is. The life of the soul hangs on Him, and the body neither gives it nor takes it away. Of the delight in it the Sages said: [“the righteous sit with their crowns on their heads and take joy in the splendor of the Shechinah”]{he="צדיקים יושבין ועטרותיהם בראשיהם ונהנים מזיו השכינה" at="berakhot 17.1.12"}. The Shechinah is the light that God creates and causes to dwell in a place {{moreh 1.25.3}}.
 
 ## A Fruit That Holds the Whole Tree
 

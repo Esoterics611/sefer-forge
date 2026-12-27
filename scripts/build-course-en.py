@@ -72,7 +72,20 @@ def cite(key: str, a: str, b: str | None = None) -> str:
         return f"{BAVLI[key]} {a.split('.')[0]}{'ab'[int(a.split('.')[1]) - 1]}"
     if key == "sy":
         return f"Sefer Yetzirah {':'.join(a.split('.')[:2])}"
-    return f"{TITLES.get(key, B.WORKS[key])}, §{a}"
+    return f"{TITLES.get(key, B.WORKS[key])}, §{a.split('.')[1] if key == 'chayei' else a}"      # חיי העולם הבא is one run of paragraphs
+
+
+LIST = re.compile(r"(?<![א-ת״׳(] )(?<![א-ת״׳(])([א-ת][א-ת״׳]{0,4})((?:, (?!ו[א-ת]{2})[א-ת][א-ת״׳]{0,4})+)(?![א-ת״׳]| [א-ת])")
+
+
+def in_order(text: str) -> str:
+    """A list of Hebrew letters or words in an English line reads left to right, each word in itself right to left."""
+    return LIST.sub(lambda m: m[1] + m[2].replace(", ", "\u200e, "), text)
+
+
+def small(place: str) -> str:
+    """A place may break after a comma and nowhere else, so that a line before a long one is not pulled apart."""
+    return re.sub(r"(?<!,) ", "\u00a0", place)
 
 
 def blocks(md: str) -> list[dict]:
@@ -295,8 +308,9 @@ def chapter_html(md: Path, over: str | None, pictures: bool = True) -> tuple[str
             out.append(b["raw"])
     text = "\n\n".join(out)
     text = re.sub(r"(?<=[א-ת])\"(?=[א-ת])", "״", re.sub(r"(?<=[א-ת])'(?![a-z])", "׳", text))      # gershayim and geresh inside Hebrew words, never curled
-    text = B.REF.sub(lambda r: f"[({cite(r[1], r[2], r[3])})]{{.cite}}", text)
-    text = re.sub(r'\[(“[^”]*”)\]\{he="[^"]*" at="(\w+) ([\d.]+)(?:-[\d.]+)?"\}', lambda m: f"{m[1]} [({cite(m[2], m[3])})]{{.cite}}", text)
+    text = in_order(text)
+    text = B.REF.sub(lambda r: f"[({small(cite(r[1], r[2], r[3]))})]{{.cite}}", text)
+    text = re.sub(r'\[(“[^”]*”)\]\{he="[^"]*" at="(\w+) ([\d.]+)(?:-[\d.]+)?"\}', lambda m: f"{m[1]} [({small(cite(m[2], m[3]))})]{{.cite}}", text)
     body = subprocess.run(["pandoc", "-f", "markdown", "-t", "html5", "--wrap=none"], input=text, capture_output=True, text=True, check=True).stdout
     body = re.sub(r" (…|\.\.\.)(?=[\s<.,”])", "\u00a0\\1", body)       # the mark of words left out never opens a line by itself
     body = re.sub(r"⟨(.*?)⟩", r'<span class="eq">\1</span>', body)

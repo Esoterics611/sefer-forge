@@ -65,7 +65,7 @@ body { margin: 0; font-family: "EB Garamond", "Frank Ruhl Libre", serif; font-si
 h1 { font-size: 26pt; line-height: 1.2; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 0.8pt solid var(--ink); text-align: left; hyphens: none; }
 h2 { font-size: 17.5pt; line-height: 1.25; margin: 8.5mm 0 2.5mm; break-after: avoid; text-align: left; hyphens: none; }
 h3 { font-size: 15pt; margin: 6mm 0 2mm; break-after: avoid; text-align: left; hyphens: none; }
-p { margin: 0 0 3mm; orphans: 3; widows: 3; }
+p { margin: 0 0 3mm; orphans: 2; widows: 2; }
 ul, ol { margin: 0 0 3.5mm; padding-left: 7mm; }
 li { margin: 0 0 1.6mm; }
 strong { font-weight: bold; }
@@ -87,7 +87,7 @@ h2 + p, h3 + p, h2 + ul, h2 + ol { break-before: avoid; }
 .src { font-size: 13.4pt; line-height: 1.52; background: var(--pale); border-left: 2.4pt solid var(--ink); padding: 3mm 5mm 2.3mm 5mm;
        margin: 2mm 0 4.5mm; break-inside: avoid; }
 .src p { margin: 0 0 1.5mm; }
-.cite { font-size: 11pt; color: var(--soft); white-space: nowrap; font-style: normal; }
+.cite { font-size: 11pt; color: var(--soft); font-style: normal; }
 .src p:last-child { margin: 0; text-align: right; line-height: 1.3; }
 
 /* reckonings, tables, figures */
