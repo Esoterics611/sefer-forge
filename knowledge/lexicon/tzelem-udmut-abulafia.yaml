@@ -23,6 +23,14 @@ senses:
   - work: moreh-nevuchim
     ref: Part 1.1.9
     quote: מפני השכל האלהי המדובק בו
+- meaning: צלם הוא מצד הכח הדברי שבאדם, ודמות מצד הכח הדמיוני, שהוא כח הגוף; ובלימוד מצוות נעשה האדם בעל שניהם.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '40.7'
+    quote: כי מצד כח הדברי האדם בעל צלם, ומצד כח הדמיוני האדם בעל דמות
+  - work: mafteach-hashemot-pdf
+    ref: '2.21'
+    quote: כי עם למוד מצות יהיה אדם שלם בעל צלם ודמות
 related:
 - sechel-hapoel
 - koach-hamedameh

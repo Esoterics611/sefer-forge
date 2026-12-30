@@ -9,11 +9,11 @@ How an explanation of a hard text is written, checked and released in this repo,
 A language model writes a smooth explanation of a sentence it has misread, and says it is done. Scripts can hold the *words* to the source; they cannot see a wrong
 *idea*. So the process has three layers, and each catches what the one before cannot:
 
-| Layer | Catches | Measured on סוד ב of the Guide (276 explanations) |
+| Layer | Catches | Measured on סוד ב of the Guide (276 explanations; סוד א in brackets) |
 |---|---|---|
 | Scripts, on every change | words that are not in the source, dead addresses, wrong sums, a passage left bare, an explanation that repeats | every planted error of these kinds |
 | The writer, reading back as an accuser | his own thoughts, claims too wide, his slips | about 20 lines, before any outside reader |
-| A reader who did not write it | meanings turned round, words of one author put on another, hard words left silent | 58 findings, 18 of them errors of meaning, all with green scripts |
+| A reader who did not write it | meanings turned round, words of one author put on another, hard words left silent | 58 findings, 18 of them errors of meaning, all with green scripts (62 and 25) |
 
 ## The pipeline
 
@@ -60,7 +60,7 @@ A language model writes a smooth explanation of a sentence it has misread, and s
 python scripts/review-desk.py show moreh:1.7 nefesh:4 crescas:2.30-20,27
 ```
 ```bash
-python scripts/review-desk.py find moreh,nefesh,otzar,chayei "הויות"
+python scripts/review-desk.py find abulafia "הויות"
 ```
 ```bash
 python scripts/check-explained.py --proofs <work>/notes/milim-02.md
@@ -138,7 +138,7 @@ python scripts/plant-errors.py gates sends
 
 ## What it costs
 
-The critic of סוד ב, one agent on 98 passages, took ten and a half minutes.
+The critic of סוד ב, one agent on 98 passages, took ten and a half minutes; of סוד א, on 58 passages, eleven.
 
 ## Known limits
 

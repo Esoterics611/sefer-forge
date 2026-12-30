@@ -3,7 +3,7 @@
 Ronnie, 2026-12-30: "critically review everything you write - this is part of the repo and I want this for all the future sessions ... these are what makes the
 repo special". In every work that explains a text, after the writer's own passes and before the print, one who did not write it reads all of it once, slowly, with the
 sources open. The writer does not mark his own work: on סוד ב of the Guide his own critical reading had been done, every script was green and 71 proofs were
-found, and the critic then found 58 things, 18 of them errors of meaning.
+found, and the critic then found 58 things, 18 of them errors of meaning; on סוד א, which had been handed over without a critic, 62, 25 of them errors of meaning.
 
 ## What the critic is given
 - **The sheet**, text and explanation side by side: `python scripts/check-explained.py --sheet <chapter.md>`.
@@ -36,6 +36,17 @@ found, and the critic then found 58 things, 18 of them errors of meaning.
 | "Not found", and it was there | "כ' הוויות": he explains the words beside it in חיי העולם הבא. Search also for the neighbours of the hard word, in all his works |
 | The step before | "אלא אם תרצה" explained, and not what it is an exception to: that sentence had been passed over |
 | The verse is of someone else | "עשה את האדם" is of the generation of the flood; he reads it of אדם. Say so |
+
+And in סוד א (the same day; 62 findings, 25 of them errors of meaning, in a pamphlet already handed over):
+
+| The kind | The case |
+|---|---|
+| **He explains it himself**, elsewhere, nearly in the same words, and a commentator was used, or "not found" written | "הנפש כל ואינה חלק" (חיי הנפש 12.4); "למוד מצות" (מפתח השמות 2.21); "צורת שכל … דמיון דעת" (סתרי תורה 40.7); "שמו כשם רבו" (סתרי תורה 8.4). Eight places. First: `review-desk.py find abulafia "<words>"` |
+| Evidence turned into allegory | "ודעתן של נשים קלה", brought as proof from what the eye sees, explained as a symbol of matter and form |
+| The example teaches the mistake | form explained by the carpenter's chair, where the form is its shape; the Rambam has just said that shape is not what he calls form |
+| The right words of a commentator, said of someone else | "נטה לדברים השכליים": שם טוב on the father, printed on the son |
+| Half of a definition | השכל המעשי, by a sentence the Rambam says of one of its two parts |
+| The praise of one reading set on another | "נצחי וקיים", said of the acquired intellect only, put on any understanding |
 
 ## What he gives
 `notes/critic-NN.md`: a table, errors of meaning first, then hard words left silent, then the writer's own thoughts and repetitions:

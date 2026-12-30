@@ -28,3 +28,13 @@ the pages it touched (2, 3, 8, 9, 25, 31) looked at again and the rest compared 
 | 24 | "כ' הוויות" | what he writes of the same words in חיי העולם הבא |
 | 30 | the print's slip "(בראשיל ג' יט')", for בראשית | the edition's own; left, on the list in `fixes.md` |
 | 1, 36 | front: "שם" in broken stones and "בן" built over it; back: four lines of the secret, each printed inside | |
+
+**סוד א again, 24 pages, 2026-12-30**, in the new layout, after its critic (`critic-01.md`: 62 findings, 25 of them errors of meaning; all answered). The sheet read whole again by the writer;
+then every page looked at in the final layout, at reading size.
+
+| Pages | What was found | Done |
+|---|---|---|
+| 8-9 | a heading with one short frame at the foot of a page; a rule tried for it cut the next frame in two | the section opens a page; the rule taken out |
+| 5 | "ועליהם בנה חדרי בינה" stands with nothing under it | not found, searched again; Ronnie is told |
+| 7-8 | an address of a verse, "(ה, א)", turns with the page | left |
+| 10-11 | the small table of whole and part stands over the page from its passage | left |

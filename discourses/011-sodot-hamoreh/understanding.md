@@ -51,8 +51,13 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - **His reckonings, computed**: צלם ודמות = 616 = דורות; the same letters = למוד מצות; השכל והדמיון ידועים = 616 (st 3.5, "ידועים שהם צלם ודמות");
   הצלם והדמות = 626 = מפורש (st 3.5).
 - The soul's name called by its master's name (st 3.4) rests on mn 1.68.4, the intellect and what it grasps are one: his ס"ז, in his list.
-- Not settled: "ומדרגותיו למטה מן הכסא ולמעלה מן הכסא" (cn 3.3): man is among the living beings under the throne (mn 3.1.1) and on it (mn 1.46.11); more in
-  סוד א, ג (הכסא). לילית is opened in st 4.6; יומית (cn 3.3) and "ועליהם בנה חדרי בינה" (st 3.4): no source in hand says.
+- **He explains this secret's hard places himself, elsewhere** (its critic, 2026-12-30): the soul is whole "מצד מציאותה", a part "מצד הגוף", and joined to the intellect "הנה היא והוא כל, והנה
+  הם דבר אחד" (cn 12.4); צלם is from "כח הדברי" and דמות from "כח הדמיוני", and "הכח המדמה הוא כח הגוף" (st 40.7); "עם למוד מצות יהיה אדם שלם בעל צלם ודמות" (maf 2.21); שמו כשם רבו: מטטרון, the active
+  intellect, bears the Creator's name, and so does the man who becomes like Him (st 8.4; chayei 1.92); חשמל is the name of one who wakes in his intellect, "מכלל העליונים ומכלל התחתונים" (cn 32.3):
+  this settles "ומדרגותיו למטה מן הכסא ולמעלה מן הכסא" (cn 3.3): both in one man; circumcision is also of mouth, ear and heart (chayei 1.136).
+- He ranks the two the other way once: "בעל צלם הוא משכיל ... בעל דמות הוא שכל ... שלם אחרון", like the likeness on the throne (st 14.5).
+- "ודעתן של נשים קלה" (cn 3.2) he brings as evidence, that the צלם is said of the male alone; not as a figure.
+- Not settled: "ועליהם בנה חדרי בינה" (st 3.4); "והמציאות", one of the four likenesses (st 3.4). לילית is opened in st 4.6.
 
 ## א, סוד ב: שיתוף שם בן (cn 4, st 4)
 - "The greatest of the secrets of part I", built on the knowledge of the Name (cn 4.2).

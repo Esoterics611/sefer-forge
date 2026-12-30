@@ -3,6 +3,7 @@
 
     python scripts/review-desk.py show moreh:1.7 crescas:2.30-20,27 nefesh:4        # passages: work:chapter, or work:chapter-first,last paragraph
     python scripts/review-desk.py find moreh,nefesh,bavli "כמאה עדים" [--ctx 90] [--max 8]    # a regular expression, points ignored; each hit with its address
+    python scripts/review-desk.py find abulafia "כל ואינה חלק|הנפש כל"             # all his works at once (also: guide, rambam): the author on his own words, before any commentator
     python scripts/review-desk.py verse "גדול עוני"                                # where a verse stands, letters only
     python scripts/review-desk.py sum "בנים אתם" "מתנבאים"                          # the number of each
     python scripts/review-desk.py gloss <chapter.md> < edits.json                 # whole explanations replaced: [[bold words, which one, new paragraph or ""], ...]
@@ -29,6 +30,7 @@ import sourcelib as S  # noqa: E402
 
 POINTS = re.compile("[\u0591-\u05c7]")
 GUIDE = {"moreh", "efodi", "crescas", "shemtov"}           # their addresses open with "Part "
+GROUPS = {"abulafia": "nefesh,sitrei,otzar,maf,or,chayei,tz", "guide": "moreh,efodi,shemtov,crescas", "rambam": "moreh,higayon,prakim"}      # `find abulafia "..."`: the author on his own words, first
 VALUES = dict(zip("אבגדהוזחטיכלמנסעפצקרשתךםןףץ", [*range(1, 11), *range(20, 100, 10), 100, 200, 300, 400, 20, 40, 50, 80, 90]))
 
 
@@ -57,7 +59,7 @@ def show(args: list[str]) -> None:
 
 def find(args: list[str], ctx: int, most: int) -> None:
     w, rx = works(), re.compile(args[1])
-    for key in args[0].split(","):
+    for key in ",".join(GROUPS.get(k, k) for k in args[0].split(",")).split(","):
         n = 0
         for p in S.paragraphs(w[key]):
             t = POINTS.sub("", S.clean(S.text(w[key], p)))

@@ -48,7 +48,7 @@ parts:
         terms: [sechel-hapoel, metatron-sar-hapanim, sandalfon, malach-abulafia, satan-abulafia, koach-hamedameh, shalosh-hasagot-abulafia, tzura-tivit-moreh, tzelem-udmut-abulafia,
                 mefursam-muskal, sechel-iyuni-maasi, mofet-abulafia, arba-sheelot-abulafia, tziyur-dibur-maase-abulafia, dibur-abulafia, emuna-tziyur-abulafia, dimyon-ed-abulafia]
       - name: הנפש
-        terms: [ila-alul-davuk-abulafia, chayei-hanefesh-abulafia, shalosh-darkei-hanefesh-abulafia, ahava-kirvat-min, nisayon-abulafia, kayin-hevel-shet-abulafia,
+        terms: [nefesh-kol-chelek-abulafia, ila-alul-davuk-abulafia, chayei-hanefesh-abulafia, shalosh-darkei-hanefesh-abulafia, ahava-kirvat-min, nisayon-abulafia, kayin-hevel-shet-abulafia,
                 lilit-abulafia, yaakov-esav-abulafia, laasot-nefashot, techiyat-hametim-abulafia, haolam-haba-abulafia, shalosh-kitot-abulafia, koach-mitorer-abulafia]
       - name: הנבואה והשפע
         terms: [nevua-abulafia, shefa-abulafia, chachmei-lev-abulafia, avodat-hashem-meahava-abulafia, hashira-abulafia, raziel-abulafia, aspaklaria-abulafia, choshek-cheshek-chashuk-abulafia]

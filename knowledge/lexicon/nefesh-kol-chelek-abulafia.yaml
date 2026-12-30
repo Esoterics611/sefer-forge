@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: הנפש, כל וחלק (אבולעפיה)
+forms:
+- הנפש כל ואינה חלק
+- כל וחלק
+category: הנפש
+senses:
+- meaning: הנפש היא כל מצד מציאותה וחלק מצד הגוף; כשהיא נפרדת מן הגוף ודבקה בשכל, היא והוא דבר אחד, ואין שמה עוד נפש אלא שכל.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '12.4'
+    quote: שהנפש כל, מצד מציאותה וחלק מצד הגוף
+  - work: chayei-hanefesh-pdf
+    ref: '12.4'
+    quote: הנה היא והוא כל, והנה הם דבר אחד. ואז לא תקרא הנפש נפש כי אם שכל
+  - work: chayei-hanefesh-pdf
+    ref: '3.2'
+    quote: כי הנפש כל ואינה חלק, והגוף חלק ואינו כל
+related:
+- tzelem-udmut-abulafia
+- sechel-hapoel
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

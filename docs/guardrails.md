@@ -64,7 +64,8 @@ these rules to protect me from you in the future." Read at the start of every se
 29. An address is opened when it is cited, and its words stand beside it. An address with no words is where one author's thought was put on another.
 30. A conclusion or an "all" (לכן, אפוא, כל, רק) stands only where he says it. Where he says "most", it is most.
 31. What the notes call ours, unsure or not found does not stand on the page as his.
-32. Before "not found": search for the words **beside** the hard one, in all his works. He often explains himself in another book.
+32. **The author on his own words comes first**, before any commentator: `review-desk.py find abulafia "<words>"`. In סוד א he had explained eight of the hard places himself, in other
+    chapters. And before "not found": search also for the words **beside** the hard one.
 33. A word of the old translators is first asked: does it mean this today? (`glossary/false-friends.yaml`.) Silence over such a word misleads more than silence over a strange one.
 34. After corrections the whole is read again, not only what was corrected.
 35. A check's result is read **before** the work is saved or sent, not after.
@@ -153,6 +154,7 @@ where a script can see it, a check and a planted error, the same day.
 
 | (same, 2026-12-30, secret ב) In the first writing: a reason invented for why the curse of אדם is read on קין; "no second power in the world" where he says only "he sent him"; the two letters of "בן" said to open the word בינה, which they do not | Claude, reading back as a critic before the next section | 3, and the review above, step 4 |
 | (same) After the writer's own critical reading, green checks and 71 proofs found, a reader who had not written it found 58 things to correct in secret ב, 18 of them errors of meaning: one gloss said the reverse of his words, one put on Abulafia what שם טוב says, a matching of ours stood as his conclusion | the critic, before it was sent | the review, step 7: a writer does not see his own errors, and the pamphlet waits for its reader |
+| (same) סוד א had been handed to Ronnie as finished, and merged into `main`, before a second reader: he found 62 things, 25 of them errors of meaning (evidence turned to allegory, the wrong Master in "שמו כשם רבו", a commentator's words put on someone else) | its critic, after the fact | the review, step 7, for what was already handed over too |
 | (same) Wrote lexicon entries from the shell, where the lexicon's hook does not look, and saved and pushed them with an error the check had printed on the line above | Claude, on reading that line after the push | 35; a commit is now refused while the lexicon has errors |
 | (same) The first secret was handed over read by its writer alone, though the repo's way of working asks for a reader who did not write it | Claude, on listing for Ronnie what is really done | the review, step 7; the hook now refuses a pamphlet without it |
 | (same) The hook looked only at PDFs in `output/`: the copy of the same print kept in a work's `pdf/` could be sent with no check at all | Claude, reading the hook before describing it to Ronnie | what a check does is told from its code, not from memory; the copy is now held to the same |
