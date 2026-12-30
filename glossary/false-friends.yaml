@@ -1,77 +1,106 @@
 # Words of the medieval translators and of Abulafia that a reader of today takes in another sense. scripts/check-explained.py --doubts names those that stand in a
 # text with nothing said of them; --friends looks each proof up. Every entry rests on words at an address (keys: scripts/build-course-he.py WORKS); a new one
-# comes from a real case (a critic's finding, a word he stopped at), never from memory. `word:` is a regular expression on the text without points.
+# comes from a real case (a critic's finding, a word he stopped at), never from memory. `word:` is a regular expression on the text without points; `show:` the word as the printed lexicon lists it
+# (scripts/build-lexicon.py, "מילים שפירושן נשתנה").
 # Begun 2026-12-30: ten of the critic's 58 findings on secret ב of the Guide were words of this kind, passed over in silence.
 friends:
   - word: "הרמוז אליו"
+    show: הרמוז אליו
     today: שנרמז, לא נאמר במפורש
     here: שמצביעים עליו באצבע
     proof: {at: moreh 1.68.3, quote: "כשהשכיל צורת זה האילן הרמוז אליו"}
   - word: "נמשך (?:ל|אחר)"
-    today: נוטה אל, חפץ ב
-    here: בא מתוך, נובע מ
+    show: נמשך ל־
+    today: נוטה אליו, חפץ בו
+    here: בא מתוך דבר, נובע ממנו
     proof: {at: moreh 1.54.6, quote: "אשר הוא נמשך לחמלה ורחמנות והפעלות גמור"}
   - word: "משתומם"
+    show: משתומם
     today: מתפלא
     here: נעשה שממה
     proof: {at: sitrei 4.3, quote: "שם מלשון שממה וחורבן"}
   - word: "התבודדות|להתבודד"
+    show: התבודדות
     today: תפילה אישית
     here: להיות לבד
     proof: {at: moreh 3.51.10, quote: "ירבה כל חסיד להפרד ולהתבודד"}
   - word: "גוזר"
+    show: גוזר
     today: חותך; פוסק גזירה
     here: מחייב, אומר בהכרח
     proof: {at: moreh 1.63.3, quote: "גוזר זכרון התואר הנדבק בו"}
   - word: "ואם אינו|ואם הוא"
-    today: תנאי
-    here: אף על פי ש
+    show: ואם אינו
+    today: אם אינו, תנאי
+    here: אף על פי שאינו
     proof: {at: moreh 1.1.9, quote: "ואם אינו דמיון באמת אבל לנראה מן הדעת תחלה"}
   - word: "\\bזר\\b"
+    show: זר
     today: של מקום אחר, לא מוכר
     here: מופלא, שלא נמצא כמותו
     proof: {at: crescas 1.1.4, quote: "וקראו זר בעבור שלא נמצא לזולתו"}
   - word: "\\bנופל(?:ת|ים)? על|יפול על"
+    show: נופל על
     today: צונח
     here: נאמר על
     proof: {at: moreh 1.1.5, quote: "הוא נופל על הצורה הטבעית"}
   - word: "מקרה|מקרים|מקריו"
+    show: מקרה
     today: אירוע, דבר שקרה באקראי
     here: מה שיכול להיות בדבר או לא להיות, והוא נשאר הוא
     proof: {at: higayon 10.2, quote: "ולא יהיה מעמידו נקראהו – מקרה"}
   - word: "יתפעל|הפעלות|יפעל ויהמו"
+    show: הפעלות, יתפעל
     today: התלהבות
     here: השתנות מכוח דבר שבא מבחוץ
     proof: {at: moreh 1.54.6, quote: "לא להפעלות ולא לשינוי"}
   - word: "מאודיים"
+    show: מאודיים
     today: מאוד
     here: שהם כך על פי הרוב
     proof: {at: shemtov 2.20.2, quote: "אינם תמידיים ולא מאודיים, ר\"ל על הרוב"}
   - word: "היקש|להקש|חוץ להקש"
+    show: היקש
     today: השוואה
     here: מסקנה הבאה בהכרח משני משפטים
     proof: {at: higayon 6.1, quote: "הנה הרכבת אותם שני המשפטים, אז יקרא היקש"}
   - word: "מפורסמות|המפורסם"
-    today: ידוע לכול, סלבריטאי
+    show: מפורסמות
+    today: ידוע לכול
     here: מה שהכול מסכימים עליו, כנאה וכמגונה, ואינו הוכחה
     proof: {at: higayon 8.4, quote: "המפורסמות – כידיעתנו שגלוי הערוה מגונה"}
   - word: "גלוי עריות|גילוי עריות"
+    show: גילוי עריות
     today: שם של חטא בלבד
     here: אצל אבולעפיה גם הזיווג, שממנו המין מתקיים
     proof: {at: nefesh 4.6, quote: "ולקיים פרטיו מדת זמן אחד באמצעות גלוי עריות"}
   - word: "מיניים|מיניות"
+    show: מיניים
     today: של יחסי אישות
     here: של המין, לעומת היחיד
     proof: {at: nefesh 4.4, quote: "משותפות עם המעשים שהם מיניים"}
   - word: "דמיוניות|הדמיוניות"
+    show: דמיוניות
     today: לא אמיתיות
     here: הבאות מן הכוח המדמה
     proof: {at: shemtov 1.2.8, quote: "ירמוז אל התאוות הדמיוניות"}
   - word: "התחייב|ויתחייב|מתחייב"
+    show: התחייב
     today: הבטיח, קיבל על עצמו
     here: בא בהכרח מדבר אחר
     proof: {at: higayon 6.1, quote: "וזאת היא התולדה המתחייבת בהכרח מזה החיבור"}
   - word: "\\bסוג\\b|בסוג"
+    show: סוג
     today: אותו דבר כמו מין
     here: כלל הכולל כמה מינים
     proof: {at: higayon 10.4, quote: "ויקרא החי – סוג, להיותו כולל מספר מינים"}
+  - word: "הפסד|נפסד|הנפסדות"
+    show: הפסד, נפסד
+    today: נזק, אובדן כסף
+    here: כליון; מה שכלה
+    proof: {at: sitrei 5.8, quote: "כי ההויה היא סבת ההפסד וההפסד הוא סיבת ההויה"}
+  - word: "אישי כל|אישיהם|ואישיהם"
+    show: אישים
+    today: אנשים חשובים
+    here: היחידים שבכל מין, גם של בעלי חיים וצמחים
+    proof: {at: moreh 2.20.1, quote: "כצורות אישי כל מין ופעולותיו"}

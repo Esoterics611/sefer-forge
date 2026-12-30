@@ -42,6 +42,11 @@ h3 { font-size: 16pt; line-height: 1.25; margin: 0 0 1.2mm; break-after: avoid; 
 .see a { color: inherit; text-decoration: none; }
 
 /* the abbreviations and the index */
+.changed .ch { margin: 0 0 2.6mm; break-inside: avoid; }
+.changed p { font-size: 10.5pt; line-height: 1.38; margin: 0; text-align: start; }
+.changed b { font-family: "Frank Ruhl Libre", serif; font-size: 11.5pt; margin-inline-end: 1.2mm; }
+.changed .now { color: var(--soft, #4a4a4a); }
+.changed .q { font-size: 9.5pt; padding-inline-start: 6mm; }
 .abbr { columns: 2; column-gap: 7mm; }
 .abbr p { font-size: 10.5pt; line-height: 1.35; margin: 0 0 0.6mm; padding-inline-start: 17mm; text-indent: -17mm; text-align: start; break-inside: avoid; }
 .abbr b { font-family: "Frank Ruhl Libre", serif; display: inline-block; min-width: 17mm; text-indent: 0; }

@@ -3,7 +3,7 @@
 
 Each term with its meanings, and under each meaning the words it rests on, found again at their address, with the place in
 Hebrew; then the abbreviations in those words, and every term by the letters with its page. The common abbreviations of a
-meaning are opened (OPEN), never inside a quotation.
+meaning are opened (OPEN), never inside a quotation. After the terms: the words a reader of today takes otherwise (glossary/false-friends.yaml).
 
     python scripts/build-lexicon.py [--check]     → output/lexicon/lexicon.pdf, kept in knowledge/lexicon-print/
 
@@ -224,6 +224,19 @@ def abbreviations(es: dict) -> list[tuple[str, str]]:
     return sorted(((a, known[a]) for a in used), key=lambda x: re.sub("[^א-ת]", "", x[0]))
 
 
+def changed() -> str:
+    """The words a reader of today takes in another sense (glossary/false-friends.yaml): here, today, and the words that show it."""
+    out = []
+    for f in sorted(yaml.safe_load((ROOT / "glossary" / "false-friends.yaml").read_text(encoding="utf-8"))["friends"], key=lambda f: re.sub("[^א-ת ]", "", f["show"])):
+        key, ref = f["proof"]["at"].split()
+        src = {"work": CH.WORKS[key], "ref": ("Part " if key in CH.ON_THE_GUIDE else "") + ref, "quote": f["proof"]["quote"]}
+        if not LX.locate(src):
+            PROBLEMS.append(f"{f['show']}: {src['quote']}")
+        out.append(f'<div class="ch"><p><b>{E(f["show"])}</b> {E(f["here"])} <span class="now">(היום: {E(f["today"])})</span></p>'
+                   f'<p class="q">{E(src["quote"])} <span class="qs">({E(CH.cite(key, ref, None, src["quote"]))})</span></p></div>')
+    return "".join(out)
+
+
 def index_rows(es: dict, where: dict[str, str], at: dict) -> tuple[list[tuple[str, str]], dict[str, str]]:
     """Every term by the letters, the article set aside where the term is known without it, with its page or pages."""
     names = LX.order().get("index") or {}
@@ -268,7 +281,7 @@ def page(pages: list[int] | None = None) -> tuple[str, int]:
         rows.append((f'<p class="let">{first}</p>' if first != last else "")
                     + f'<p class="ix"><span class="t">{E(t)}</span><span class="dots"></span><span class="pg">{pg}</span></p>')
         last = first
-    tail = [("ראשי תיבות", f'<div class="abbr">{ab}</div>'), ("המונחים לפי האל״ף־בי״ת", f'<div class="index">{"".join(rows)}</div>')]
+    tail = [("מילים שפירושן נשתנה", f'<div class="changed">{changed()}</div>'), ("ראשי תיבות", f'<div class="abbr">{ab}</div>'), ("המונחים לפי האל״ף־בי״ת", f'<div class="index">{"".join(rows)}</div>')]
     for t, h in tail:
         at[t] = next(n, "")
         toc.append(f'<li class="end"><span class="t">{t}</span><span class="dots"></span><span class="pg">{at[t]}</span></li>')
@@ -313,7 +326,7 @@ def main() -> int:
                 d.saveIncr()
         if not last:                                    # the headings, in their order, give the pages of the contents and the index
             pages = [p for _, t, p in toc if p > 1 and t != "תוכן"]
-            want = n + sum(1 + len(p["subjects"]) for p in LX.order()["parts"]) + 2
+            want = n + sum(1 + len(p["subjects"]) for p in LX.order()["parts"]) + 3
             if len(pages) != want:
                 raise SystemExit(f"{len(pages)} headings in the outline, {want} in the book:\n" + "\n".join(f"{p} {t}" for _, t, p in toc))
             doc, _ = page(pages)
