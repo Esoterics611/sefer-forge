@@ -758,10 +758,18 @@ def _under_passed(k, under):
     return hidden + under(Part())
 
 
+NB = "\u00a0"
+
+
 def run_on(block: str) -> str:
     """The glosses of an explanation, one <p> each, set as one paragraph: <span class="mila"> after <span class="mila">."""
     block = re.sub(r"<p>(?=<strong>)((?:(?!</p>).)*)</p>", r'<p class="milim"><span class="mila">\1</span></p>', block, flags=re.S)
-    return re.sub(r'</p>\s*<p class="milim">', '<span class="gap">   </span>', block)      # spaces that hang at a line's end, so a bullet that opens a line stands at its edge
+    block = re.sub(r'(<span class="mila"><strong>)([^\s<]+)', r'\1<span class="nb">\2</span>', block)      # the bullet never parts from the first word
+    def whole(m):                                     # an address of up to three words stays on one line; of a longer one, the last two words
+        w = m[1].split(" ")
+        return '<span class="cite">' + (NB.join(w) if len(w) < 4 else " ".join(w[:-1]) + NB + w[-1]) + "</span>"
+    block = re.sub(r'<span class="cite">([^<]*)</span>', whole, block)
+    return re.sub(r'</p>\s*<p class="milim">', '<span class="gap">  </span>', block)      # spaces that hang at a line's end, so a bullet that opens a line stands at its edge
 
 
 def chapter_html(md: Path, n: int | None, label: str | None = None) -> tuple[str, str]:

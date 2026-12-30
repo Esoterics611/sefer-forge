@@ -66,13 +66,20 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - One saying is said so that the hearer will beget others from it (cn 4.2): how he wants his own books read.
 - **The Guide's closed lines opened** (mn 2.30.27, 2.30.21-22): the names of קין and הבל, "בשדה", the pardon, that only שת remained;
   the serpent the size of a camel and its rider; "ראש ועקב" = first and last.
-  The three brothers are the growing, the living and the speaking powers of mn 2.10.4; this is why ב, י is in his list. (The match is ours,
-  from his words "בעלי צמיחה", "חיים עמו", "בצלם".)
+  The three brothers are three ranks, by his own words: "בעלי צמיחה", "חיים עמו", "בצלם". That they are "the powers of the soul" of mn 2.10.4 was our matching, and
+  2.10 speaks of the forces the spheres send into the world, not of one soul (the critic of the pamphlet, 2026-12-30).
 - The two intentions (cn 4.6): nature's, מעשה בראשית, keeps the species always and the single for a time, in the Guide's words (mn 2.10.4); the
   divine, מעשה מרכבה, keeps the single man always.
 - **543** = בנים אתם = מתנבאים (the same letters) = אהיה אשר אהיה = אנכי הייתי ואהיה = חק ומשפט. In חיי העולם הבא 1.164 the first saying is
   "דברי השם" and the other "דברי אדם". **480** = לילית = נפש האדם; **75** = יללה = לילה.
-- Not settled: "בסוד כ' הוויות" (cn 4.6). "האחד מלך" of קין (cn 4.5) stands so in Gross; the Munich copy could not be read there; the
+- **His proof that אדם's sin was idolatry** (cn 4.6 "והעד שהשם כעס עליו") rests on two chapters of the Guide he does not name: "ויתעצב אל לבו" is anger (mn 1.29.2), and anger is
+  said only of idolatry (mn 1.36.2). He reads "עשה את האדם" of the first man.
+- The serpent is the imagination in שם טוב (2.30.17); Abulafia calls the **rider**, סמאל, by that name (cn 37.7). "ראש ועקב" as beginning and end: also קרשקש 2.30.26 (at the beginning it
+  can be driven off, once it is habit not).
+- The circumcision uncovers (cn 3.3 "וסוד פריעה גלוי"): so it turns the first intention, kept by גילוי עריות, into the last, kept by גילוי נסתרות.
+- "אנכי הייתי ואהיה" is present, past and to come: "ג' הויות" (חיי העולם הבא 1.164). Gross prints "כ' הוויות" in cn 4.6, most likely the same ג' misread.
+- "שמות רבים מורים עניין אחד" (st 4.3): the way he reads all shared names, here "בן" and "תלמיד".
+- Not settled: "גם הם התחלה לכל שם" (cn 4.6). "האחד מלך" of קין (cn 4.5) stands so in Gross; the Munich copy could not be read there; the
   Guide calls יצר הרע "מלך גדול" and יצר הטוב "ילד" (mn 3.22.8). "וקוץ ודרדר" is said of אדם (mn 1.2.7), he reads it on קין.
 
 ## א, סוד ג: הכסא (cn 5, st 5)

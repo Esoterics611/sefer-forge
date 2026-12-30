@@ -3,6 +3,7 @@ term: שטן (שכל, טבע, נפש)
 forms:
 - שט"ן
 - משטין
+- סמאל
 category: השכל והדמיון
 senses:
 - meaning: 'נוטריקון שכל טבע נפש: שלשת כחות האדם עצמו כשהם מונעים את השפע. מונע הכל הוא שטן גמור; מונע מעט הוא מלאך
@@ -17,8 +18,20 @@ senses:
   - work: chayei-haolam-haba
     ref: '1.140'
     quote: כי אין דרכו אלא ניסיון
+- meaning: סמאל, הרוכב על הנחש, הוא השטן, יצר הרע ומלאך המות, שלושה שמות לדבר אחד; הרב קרא לו דמיון. הוא שליח, ויוצרו שמח בפעולתו.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '37.7'
+    quote: וכבר קראו הרב דמיון, והוא המדמה הגופני הדבק לחומר
+  - work: chayei-hanefesh-pdf
+    ref: '4.5'
+    quote: ויוצרו שוחק ושמח בפעולתו, כי הוא שלחו בלי ספק
+  - work: moreh-nevuchim
+    ref: Part 3.22.7
+    quote: שענין אחד בעצמו יכונה בשלושת השמות האלה
 related:
 - nisayon
 status: draft
 learned_from:
 - discourses/009-chochmat-hatzeruf
+- discourses/011-sodot-hamoreh

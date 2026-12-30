@@ -1,4 +1,5 @@
 # Small things, for the next print
 
-- He stopped at "(מלות ההגיון, ט)": the page does not say whose book it is. Proposed: print it "הרמב״ם, מלות ההגיון" (and "הרמב״ם, שמונה פרקים"),
-  in `short()` of `scripts/build-course-he.py`. It moves lines, so with the next print, and the 24 pages looked at again.
+- Done 2026-12-30: the address says whose book it is ("הרמב״ם, מלות ההגיון").
+- סוד א in the new layout comes to 23 pages: a page to add or lose, so that it folds; its critic's reading first (`critic-01.md`), then its print.
+- The edition's own slips stand as printed: "(בראשיל ג' יט')" (סתרי תורה 4.5). To correct such plain slips of references in print, a word from Ronnie.

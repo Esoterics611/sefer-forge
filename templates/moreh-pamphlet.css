@@ -25,7 +25,7 @@ h1 { font-size: 23pt; margin-bottom: 5mm; }
 .volume .src .cite { display: inline; font-size: 9pt; color: var(--ink); font-weight: bold; }
 .volume .src > p:last-child > .cite::before { content: "הרמב״ם, "; }
 /* Abulafia */
-.volume .nusach:not(.cols) { margin: 0 0 3mm; font-size: 12.2pt; line-height: 1.51; font-weight: bold; }
+.volume .nusach:not(.cols) { margin: 0 0 2.4mm; font-size: 12.2pt; line-height: 1.51; font-weight: bold; }
 .volume .nusach:not(.cols):not(.shir) p { border-right: 2.6pt solid var(--ink); padding: 0.3mm 4mm 0.6mm 0; }
 .volume .nusach .paren { font-weight: normal; }
 .volume .nusach p.work, .volume .nusach:not(.cols):not(.shir) p.work { display: none; }
@@ -33,11 +33,12 @@ h1 { font-size: 23pt; margin-bottom: 5mm; }
 .volume .nusach[data-work=nefesh]::before { content: "אבולעפיה, חיי הנפש"; }
 .volume .nusach[data-work=sitrei]::before { content: "אבולעפיה, סתרי תורה"; }
 /* the explanation */
-.biur { margin: 0 6.5mm 4.4mm 0; font-family: "David Libre", serif; font-size: 11.4pt; line-height: 1.46; }
+.biur { margin: 0 6.5mm 3.7mm 0; font-family: "David Libre", serif; font-size: 11.4pt; line-height: 1.46; }
 .biur { border-right: 1.6pt dotted #777; padding: 0 3.5mm 0 0; text-align: justify; }
 .biur p { margin: 0; orphans: 2; widows: 2; }
 /* the wordings run on, a bullet before each, to save the page (Ronnie, 2026-12-30: "in bullets but rolling along in a paragraph") */
-.biur .mila::before { content: "■"; font-size: 5.6pt; vertical-align: 1.6pt; margin-left: 1.3mm; }
+.biur .nb { white-space: nowrap; }
+.biur .nb::before { content: ""; display: inline-block; width: 1.25mm; height: 1.25mm; background: var(--ink); vertical-align: 0.55mm; margin-left: 1.2mm; }      /* drawn: the house fonts have no square */
 .biur .gap { white-space: pre-wrap; }
 .biur ul { margin: 0; padding: 0 5mm 0.6mm 0; list-style: square; }
 .biur li { margin: 0 0 0.6mm; text-align: start; }

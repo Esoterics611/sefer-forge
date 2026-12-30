@@ -39,7 +39,7 @@ parts:
         terms: [shalosh-hatchalot, chakika-abulafia, even-bayit, shaar-tzeruf, tzeruf-machshavi, chiluf-tmura, notarikon, gematria-abulafia,
                 cheshbon-meruba, miluy-heelem, chalukat-haotiyot-abulafia, dilug, hanekuda-abulafia, nikud-shaveh, tagin-abulafia]
       - name: השמות הקדושים
-        terms: [shem-haetzem-abulafia, shem-hatoar-abulafia, shem-ben-abulafia, shem-dalet, yud-bet-tzerufim, shem-yud-bet, shem-mem-bet,
+        terms: [shem-haetzem-abulafia, shem-hatoar-abulafia, shem-ben-abulafia, ila-alul-davuk-abulafia, shem-dalet, yud-bet-tzerufim, shem-yud-bet, shem-mem-bet,
                 shem-ayin-bet, maaracha-bayit, muvan-yotze, ahvi-abulafia, shemot-atzmiyim, chatzi-hashem-abulafia, el-eloha-elohim-abulafia,
                 im-mah-abulafia, tzvaot-abulafia]
       - name: ההזכרה
@@ -53,7 +53,7 @@ parts:
       - name: הנבואה והשפע
         terms: [nevua-abulafia, shefa-abulafia, chachmei-lev-abulafia, avodat-hashem-meahava-abulafia, hashira-abulafia, raziel-abulafia, aspaklaria-abulafia, choshek-cheshek-chashuk-abulafia]
       - name: סתרי תורה ומעשה מרכבה
-        terms: [sitrei-torah-abulafia, shem-meshutaf-mashal-abulafia, sipurei-hatorah-abulafia, sitrei-arayot, merkava-abulafia,
+        terms: [sitrei-torah-abulafia, nigle-nistar-abulafia, shem-meshutaf-mashal-abulafia, sipurei-hatorah-abulafia, sitrei-arayot, merkava-abulafia,
                 chashmal-abulafia, arba-chayot-degalim-abulafia, kise-abulafia, kanaf-abulafia, rochev-abulafia, panim-achor-abulafia,
                 rosh-yad-mila-abulafia, tora-latur-abulafia]
       - name: מעשה בראשית

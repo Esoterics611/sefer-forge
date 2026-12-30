@@ -221,12 +221,13 @@ def tamireni():
     return turn("אל תמירני בו", "יאמתני רב לו", 749)
 
 
-def brothers():
-    """קין, הבל ושת by the words of חיי הנפש 4.5, over the powers of the soul in the Guide II:10."""
+def brothers(under=("הנפש הצומחת", "הנפש החיה", "הנפש המדברת")):
+    """קין, הבל ושת by the words of חיי הנפש 4.5, over the powers of the soul in the Guide II:10 (the matching is ours; the pamphlet sets under them only his own
+    words: its critic, 2026-12-30)."""
     w, body = 470, []
-    cols = [(385, "קין", ["עובד אדמה", "כוחותיו מתים,", "אך הם בעלי צמיחה"], "הנפש הצומחת"),
-            (235, "הבל", ["רועה צאן", "כוחותיו חיים עמו"], "הנפש החיה"),
-            (85, "שת", ["נולד בצלם", "בו התקיים המציאות"], "הנפש המדברת")]
+    cols = [(385, "קין", ["עובד אדמה", "כוחותיו מתים,", "אך הם בעלי צמיחה"], under[0]),
+            (235, "הבל", ["רועה צאן", "כוחותיו חיים עמו"], under[1]),
+            (85, "שת", ["נולד בצלם", "בו התקיים המציאות"], under[2])]
     body.append(f'<rect x="175" y="6" width="120" height="30" fill="white" stroke="{INK}" stroke-width="0.9"/>')
     body.append(text(235, 27, "אדם וחוה", 17, True))
     for x, name, says, power in cols:
@@ -736,6 +737,7 @@ def migdal():
 if __name__ == "__main__":
     (OUT / "kuntresim" / "figures" / "shaar-01.svg").write_text(mayim(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-02.svg").write_text(migdal(), encoding="utf-8")
+    (OUT / "kuntresim" / "figures" / "brothers.svg").write_text(brothers(("צומח", "חי", "צלם")), encoding="utf-8")
     VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
                2: (rayon, shevach, esh, tishrei, sulam, lashon),
                3: (shinin, zricha, merkava, shirot, chesek)}

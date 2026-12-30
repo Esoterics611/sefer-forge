@@ -1,0 +1,27 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: עילה, עלול ודבוק (אבולעפיה)
+forms:
+- עילה ועלול
+- קשר העלול לעילתו
+- דבוק
+category: הנפש
+senses:
+- meaning: עילה היא מה שממנו הדבר נמצא, ועלול מה שנמצא ממנה; כל ימי שהעילה קיימת העלול קיים. הבן הוא העלול, והאב עילתו.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '4.6'
+    quote: וכל בן הוא תולדה ועלול לאביו שהיא עילתו
+  - work: chayei-hanefesh-pdf
+    ref: '4.6'
+    quote: וכל ימי היות העילה קיימת הנה העלול קיים בקיומה ולא ייפרד ממנה
+- meaning: דבוק הוא הקשר הזה עצמו, ואינו של גוף בגוף אלא של היודע בידוע.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '18.3'
+    quote: אלא הוא דבוק מדע היודע בידוע הנצחי
+related:
+- shem-ben-abulafia
+- sechel-hapoel
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

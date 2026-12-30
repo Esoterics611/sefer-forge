@@ -1,0 +1,28 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: פשט ונסתר, פלא (אבולעפיה)
+forms:
+- נגלה ונסתר
+- שם פלא
+category: סתרי תורה ומעשה מרכבה
+senses:
+- meaning: סיפור הנוהג מנהג הטבע נקרא תחילה כפשוטו; סיפור נגד הטבע שהכתוב לא אמר בו שהוא פלא, מבקשים את נסתרו; ומה שהתורה מעידה שהוא פלא, אין מכחישים דבר ממנו.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '4.2'
+    quote: ראוי שתמשיכהו בהמשכת הפשט תחילה, כי אין מקרא יוצא מידי פשוטו
+  - work: chayei-hanefesh-pdf
+    ref: '4.4'
+    quote: ולא זכר הכתוב בו שהוא פלא שאתה צריך לדעת נסתרו
+  - work: chayei-hanefesh-pdf
+    ref: '4.4'
+    quote: אמנם מה שהתורה מעידה עליו שהוא פלא, אין צורך להכחיש דבר ממנו
+- meaning: פלא הוא עניין מכוסה ונסתר, וסתרי תורה הם נפלאות.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '4.4'
+    quote: כי שם פלא הוא עניין מכוסה ונסתר
+related:
+- sitrei-torah-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

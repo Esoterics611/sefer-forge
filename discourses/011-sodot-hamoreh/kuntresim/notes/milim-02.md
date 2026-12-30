@@ -22,20 +22,23 @@ read it there; what this pamphlet takes from it was looked up again here.
 | מופתי | proved, from two true premises | “שכל היקש אשר תהיינה שתי הקדמותיו יחד אמתיות הנה נקראהו – היקש מופתי” {{higayon 8.11}} |
 | הודעת בעל הריב, כמאה עדים | who admits needs no witness against him | “הודאת בעל דין כמאה עדים דמי” {{kiddushin 65.2.8}} |
 | אין לך עסק | the saying, in the Talmud with "נסתרות" | “אין לך עסק בנסתרות” {{chagigah 13.1.2}} |
-| נזוף, רצהו | sent off in anger; taken back | the text; and what he lacked: “שהיה נזוף אדם הראשון היה מוליד רוחות ושדים כי לא היה עושה הענין השכלי” {{shemtov 1.7.1}} |
-| רוחות, שדים | in man's shape, his thought used for harm | “ישתמש בהם במיני התחבולות המביאות לרע” {{moreh 1.7.3}}; “בהמה על צורת איש ותבניתו” {{moreh 1.7.3}} |
-| שבו התקיים המציאות | the two were lost, he remained | “ושהם יחד אבדו” {{moreh 2.30.27}} |
+| נזוף, רצהו | sent off; taken back | “שהיה נזוף אדם הראשון היה מוליד רוחות ושדים כי לא היה עושה הענין השכלי” {{shemtov 1.7.1}} |
+| רוחות, שדים | they had intellect, ready for a perfection they did not reach, and used it for harm | “השכל והמחשבה שהיו מוכנים להגעת השלמות אשר לא הגיע ישתמש בהם במיני התחבולות המביאות לרע” {{moreh 1.7.3}} |
+| בדמותו כצלמו | the intellect; and he taught him | “השכל הנקרא צלם” {{nefesh 3.3}}; “כאשר לימדהו והבינהו ונמצא שלם השלמות האנושי” {{moreh 1.7.3}} |
+| שבו התקיים המציאות | the two were lost, he remained, for the image | “ושהם יחד אבדו” {{moreh 2.30.27}}; “וההשארות הנצחי הוא לשת” {{crescas 2.30.31}} |
 | שת, מלשון יסוד | foundation | “והוא מענין יסוד כמו והיו שתותיה” {{crescas 2.30.31}} |
 | בשדה חוץ מהישוב | where the intellect is not | “במקום שאין שם אדם כי האדם שהוא השכל האנושי הוא בגן עדן” {{crescas 2.30.31}} |
 | קין, קניין; הבל, רועה | getting and owning; leading others | “ההשתדלות לקבוץ הממון וקנות הקניינים” {{efodi 2.30.26}}; “תאר ההנהגה לעם והיותה רועה להם” {{efodi 2.30.26}} |
-| חיים, מתים, בעלי צמיחה, צלם | the powers of the soul: growing, living, speaking (the matching with the three brothers is ours, from his words) | “וכח הנפש הצומחת, וכח הנפש החיה, וכח הנפש המדברת” {{moreh 2.10.4}}; “החלק הזן ממנו הכח המושך, והמחזיק, והמעכל, והדוחה למותרות, והמגדל” {{prakim 1.4}} |
+| חיים, מתים, בעלי צמיחה, צלם | three ranks, one over the other, by his own words; not the powers of one soul (that matching was ours, and is out) | “וכל כוחותיו מתים בחייו, אך הם בעלי צמיחה” {{nefesh 4.5}}; “החלק הזן ממנו הכח המושך, והמחזיק, והמעכל, והדוחה למותרות, והמגדל” {{prakim 1.4}} |
 | סמאל, שטן, יצר הרע, מלאך המות | names of one thing | “שענין אחד בעצמו יכונה בשלושת השמות האלה” {{moreh 3.22.7}}; “שסמאל הוא ה׳שטן׳” {{moreh 2.30.21}} |
 | האשה זונה | matter, as Solomon called it | “בדמותו החומר ב׳אשת איש זונה׳” {{moreh 3.8.2}} |
 | שלא בפני בעלה | when the intellect is not at work | “אי אפשר שיעשה פעולתו בעת היות שכל האדם המשכיל בפעל” {{shemtov 2.30.19}} |
 | חי נושא משא | the camel: matter, that carries | “גמל נושא משא תמיד כגולם והוא גלם וחומר” {{nefesh 37.7}} |
-| הנחש | the imagination that clings to matter | “וכבר קראו הרב דמיון, והוא המדמה הגופני הדבק לחומר” {{nefesh 37.7}} |
+| הנחש | the imagination: שם טוב says it | “הנחש הוא הכח המדמה” {{shemtov 2.30.17}} |
+| סמאל, the rider | of him Abulafia writes that the Rambam called him imagination | “וכבר קראו הרב דמיון, והוא המדמה הגופני הדבק לחומר” {{nefesh 37.7}} |
+| ובעלה | lay with her | “משבא נחש על חוה הטיל בה זוהמה” {{moreh 2.30.23}} |
 | יוצרו שוחק | the Midrash | “היה סמאל רוכב עליו – והקב״ה שוחק על גמל ורוכבו” {{moreh 2.30.21}} |
-| נוטל רשות | he does nothing unsent | “נוטל רשות ונוטל נשמה” {{bava_batra 16.1.6}} |
+| נוטל רשות | before he takes the soul | “נוטל רשות ונוטל נשמה” {{bava_batra 16.1.6}} |
 | חוה, אדם | matter, intellect | “האשה שהוא החומר” {{crescas 2.30.24}}; “כי האדם כנוי לשכל” {{crescas 2.30.24}} |
 | על האדם ולא על האשה | a command is given to who has intellect | “ולא תהיה הצואה לבהמות ולא למי שאין לו שכל” {{moreh 1.2.5}} |
 | ראש, עקב | first, last: at the start he can be driven off, once it is habit not | “אבל בתחלתו כשלא החזיק יוכל לגעור בשטן” {{crescas 2.30.26}}; “בהתמדת הפעולות ישובו לאדם תארים קיימים” {{crescas 2.30.26}} |
@@ -61,27 +64,41 @@ read it there; what this pamphlet takes from it was looked up again here.
 | בת קול | comes also to one not made ready | “ילוה לאיש שאינו מזומן” {{moreh 2.42.5}} |
 | בני האלהים | angels | “שהוא גם כן יקרא ׳מלאך׳ מפני שהוא בתוך ׳בני האלהים׳” {{moreh 3.22.8}} |
 | מן הכח אל הפועל, ממין המוצא | the carpenter's chest is first in his mind | “וצורת האוצר אשר בשכל הנגר היא אשר הוציאה צורת האוצר לפועל” {{moreh 2.4.3}} |
-| השכל הפועל | what brings our mind to act | “שהדבר המוציא שכלינו מכח לפועל הוא שכל נפרד מכל חומר” {{sitrei 8.4}} |
+| השגת השכל הפועל | that man grasps it; knower and known are one, so it is not forgotten | “ובו נשיג השכל הפועל” {{moreh 2.4.3}}; “היודע הוא הידוע” {{shemtov 1.62.9}} |
 | אי אפשר לשכחה | what the imagination holds is forgotten, not this | “הדבר אשר לא יפול תחת רשת הדמיון הוא מופשט” {{shemtov 1.62.9}}; “והדברים המדומים כבר ישכחם האדם” {{shemtov 1.62.9}} |
 | תאריו, ופעולותיו | He is known by what He does | “השגת הפעולות ההם, הם תאריו ית׳ אשר יודע מצידם” {{moreh 1.54.3}} |
 | הוראת העניין | what the letters mean, not their sound | “לא הדיבור לבד באותיות הערומות מכל ציור” {{moreh 1.62.4}} |
 | דבוק | knower to known, not body to body | “דבוק מדע היודע בידוע” {{nefesh 18.3}} |
 | המוסכם עליו | names are by agreement | “שהלשונות הסכמיות לא טבעיות” {{moreh 2.30.28}} |
 | הבל פיהם | the Talmud | “אין העולם מתקיים אלא בשביל הבל תינוקות של בית רבן” {{shabbat 119.2.10}} |
-| שנמחל לרוצח | he was given time | “אעפ"י שהאריך לרוצח” {{crescas 2.30.31}} |
+| שנמחל לרוצח | forgiven, as he reads it above; קרשקש and שם טוב explain another wording, "שהאריך" | “וימחול לו עונו” {{nefesh 4.5}} |
 | בשם משותף והוא אדם | the word is shared, no body is meant | “לא שהאלוה ית׳ גוף שיהיה בעל תמונה” {{moreh 1.1.9}} |
 | מי יודע רוח בני האדם | the Rambam reads "אדם" there as the species | “ויהיה שם המין ״לא ידון רוחי באדם״, ״מי יודע רוח בני האדם״” {{moreh 1.14.1}} |
+| להפך, by the milah | it uncovers | “וסוד ערלה כסוי וסוד פריעה גלוי” {{nefesh 3.3}} |
+| סוד המילה, the three sins in it | blood and nakedness (of the third he does not say) | “ודם נשפך ממנה וערות הנולד גלויה” {{nefesh 3.3}} |
+| הוויות, אנכי הייתי ואהיה | present, past, to come | “על ג' הויות המורים על הו"ה והי"ה ויהי"ה” {{chayei 1.164}} |
+| על האדם | commanded for his knowledge | “לא צווה אדם מצד היותו, כי אם מצד דעתו” {{nefesh 40.2}} |
+| עניין כולל שמות הרבה | many names, one matter | “ושמות רבים מורים עניין אחד” {{sitrei 4.3}} |
+| קרבה, ונגש | all of it is nearness of knowledge | “שאלו כולם קריבת מדע” {{moreh 1.18.4}} |
+| וינחם | said in the way men speak | “דברה תורה כלשון בני אדם” {{moreh 1.29.2}} |
+| כמו שאבאר בשתוף שם בן | there is no such chapter | “לא הביא במקום אחר שתוף שם בן” {{efodi 1.7.2}} |
+| זרעו בזרעה | the intellect's grasp; the imagination's works | “הכח העיוני והשכלת המושכלים” {{efodi 2.30.18}}; “פעולתו בדברים החמרים” {{efodi 2.30.18}} |
+| הטבעיים | birth said of nature | “בטרם הרים יולדו” {{moreh 1.7.1}} |
+| על שני יצרים | good and evil | “יצר טוב ויצר רע” {{moreh 3.22.8}} |
 
 ## Read one way, and could be read another
 - **"באשר הוא בעל הדעת ההוא"** (מורה א, ז): taken of the student. אפודי takes it of the teacher: "באשר המלמד בעל הדעת ההוא".
 - **"תאומים מאשה אחת אם הם הפכים"** (חיי הנפש 4.2): "even if they are opposites", as in 012, since יעקב and עשו follow; it could be "on condition that".
 - **"מתים בחייו"** (4.5): "his powers are without sense while he lives", since "אך הם בעלי צמיחה" follows.
-- **"מעידים על שני יצרים"** (4.6): that one verse is said in two voices, the tempting woman's and the wisdom's. He does not say how it testifies.
+- **"אלופים מיניים"** (4.2): taken as he uses the word later, "ההמון המיניים": of the species.
+- **"מציאות עצמו"** (4.6): the student's own self; in the Guide's chapter on the Names "עצמו" is the Creator's.
+- **"חייבו לו"** (סתרי תורה 4.3): of man ("the two sides of him"); it may be the Name, called "שם בן".
 - **"פעם אחת בשבוע"**: the week of "פעם אחת בשבוע" is taken as seven years by the order of the list in חולין; שם טוב on א, סב seems to take it so ("היה מספיק בזה פעם אחד בכל השנים").
 
 ## Not found, and left with nothing under it on the page
-- **"אלופים מיניים"** (4.2): what "מיניים" says of Esau's chiefs. He uses the word of what belongs to the whole species ("המעשים שהם מיניים", 4.4).
 - **"האחד מלך"** (4.5): why קין is called a king; a line later he is "עבד". (The Guide calls the evil inclination "מלך גדול", ג, כב; he does not say this here.)
-- **"ואדם עלל עלילות"** (4.6): which pretexts he means. The word elsewhere in his works is "pretexts" (חיי הנפש 40.2, אוצר עדן גנוז 1.8); so explained, without saying which.
-- **"בסוד כ' הוויות"**, **"התחלה לכל שם"** (4.6): which twenty; searched in all his works in the library.
+- **"ואדם עלל עלילות"** (4.6): pretexts are given after the deed, and he says "עד שעבר"; elsewhere in his works they are false charges (חיי הנפש 40.2, אוצר עדן גנוז 1.8).
+- **"כ' הוויות"** (4.6): in חיי העולם הבא 1.164 he writes of the same words "ג' הויות" (as in חיי הנפש 13.5). Gross prints כ' here, most likely a ג' misread; no manuscript in the library to
+  show it. Printed as Gross has it, with what the other book says. **"גם הם התחלה לכל שם"**: not found.
+- **"ועיון היוצר בגמל ורוכבו"** (4.5): the Midrash has "שוחק על גמל ורוכבו"; "עיון" may be a slip for "שחוק". Explained as printed.
 - **"וסוד הציווי ... מסוף פרק מ"ח"** (4.5): not printed (passed over in the volume too).
