@@ -142,7 +142,7 @@ And if of these, which are bodies, we may not say this, all the more of what is 
 @| הוא כונה אחרת ולשמות משותפים
 If so, with this it will be easy for you to understand that when face and back come in speaking of God, exalted be He, as in “and you shall see My back” (Exodus 33:23) and so on, or when they come in speaking of the living beings, as in “and the likeness of their faces was the face of a man” (Ezekiel 1:10) and the like, all this has another intention, and belongs to shared names.
 
-Moses asked, “Show me, please, Your glory” (Exodus 33:18), and was answered, “and you shall see My back, and My face shall not be seen” (Exodus 33:23). Since He has no sides, Moses was not told that he would see one side and not see another.
+Moses asked, “Show me, please, Your glory” (Exodus 33:18), and was answered, “and you shall see My back, and My face shall not be seen” (Exodus 33:23). Since He has no sides, Moses was not told that he would see one side and not see another. And the “face of a man” of the living beings is what they grasp, and not how they look {{nefesh 32.2}}.
 
 @.
 From what I have awakened you to about it, and from what the Rav mentioned in his chapters that are named at the head of this secret, and from what I will write further in the chapters on the Work of the Chariot, with God’s help, you will understand all that ought to be understood of this matter and of what is like it.

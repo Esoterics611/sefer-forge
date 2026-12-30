@@ -52,15 +52,13 @@ On the Day of Remembrance the two remembrances meet, the creation of the world a
 @| והתקופה היא חדוש החמה
 We count the births of the moon (מולדות) from Tishrei, and the turnings of the sun (תקופות) from Nisan. The birth is the making new of the moon; and therefore this New Moon comes on a holy day, which is not so at the other times, in all the months of the year. The turning is the making new of the sun.
 
-The New Moon of Tishrei is Rosh Hashanah, and it is the only New Moon that is a holy day. The turnings are four points in the year of the sun, in Nisan, in Tammuz, in Tishrei and in Tevet; paragraphs 6 and 7 will explain what happens at them. So the moon has one beginning, and the sun has another.
+The New Moon of Tishrei is Rosh Hashanah, and it is the only New Moon that is a holy day. The turnings are four points in the year of the sun, in Nisan, in Tammuz, in Tishrei and in Tevet. So the moon has one beginning, and the sun has another.
 
 @| ובתשרי נגאלו ובתשרי עתידים ליגאל
 Do not think that either Rabbi Joshua or Rabbi Eliezer, who are Sages of Israel and had received the secrets of the Torah, was in doubt about what appears from their words as a whole. It is what is written in tractate Rosh Hashanah, that one of them says: In Tishrei the world was created, in Tishrei they were redeemed, and in Tishrei they will be redeemed.
 
 @| ובניסן נגאלו ובניסן עתידין ליגאל
 And one says: In Nisan the world was created, in Nisan they were redeemed, and in Nisan they will be redeemed.
-
-In the Talmud both Sages agree that the redemption from Egypt was in Nisan; they differ over the creation of the world and over the redemption that will come {{rosh 11.1.1-2}}.
 
 @.
 For if they did not know the secret, I wonder whether there is in this generation of ours a man who has received the tradition and who knows it.
@@ -71,7 +69,7 @@ But know in truth that the words of both are words of the living God. There is n
 @| אם יש לך מח בקדקדך
 Here I reveal this most wondrous secret to you in such a way that you will understand it, if you have a brain in your skull.
 
-The world was created once, and it seems that one of the Sages is mistaken. The answer will come in paragraph 8. The way to it begins with the question of what makes one day different from another.
+The world was created once, and it seems that one of the Sages is mistaken.
 
 ## The Weekdays Have Numbers, Shabbat Has a Name
 
@@ -134,7 +132,7 @@ So too we bless over a good scent. We smell it with the breath of our nostrils, 
 @| שבנו חול כבתחילה
 and to “He rested and was refreshed” (Exodus 31:17): that an added soul was given to us when Shabbat came in, and it goes out when Shabbat goes out, and parts from us. For its sake we were holy, and when it goes out we are weekday again as at first.
 
-“Was refreshed” (וינפש) is from the word soul (נפש): with Shabbat a soul is added in a person, and so he himself is holy on that day and weekday after it. At Havdalah he smells spices, and the breath he draws reminds him where his soul came from.
+“Was refreshed” (וינפש) is from the word soul (נפש). At Havdalah he smells spices, and the breath he draws reminds him where his soul came from.
 
 @| מה יאכל בשבת
 From this you will already understand the secret of Shabbat, made plain (מפורש), which is in the Explicit Name (שם המפורש), with explanation enough for one who understands. For one who has not prepared on the eve of Shabbat, what will he eat on Shabbat?
@@ -310,7 +308,7 @@ For so we have said, “the world was conceived”; and there is no doubt that i
 @.
 Therefore there was given in exchange for Isaac, for a burnt offering, a certain ram that was created from the six days of creation. It is the day of the exchanging of the burnt offering, a burnt offering in place of a burnt offering, “a lamb in its first year for a burnt offering” (Leviticus 12:6), in the secret of the truth of sacrifice.
 
-Exchange is one thing coming in place of another. The day of birth shows one exchange, the death that comes after life. At the binding of Isaac there was another: Abraham offered the ram “in place of his son” (Genesis 22:13), and the death that stood to come upon Isaac came upon the ram. This is the truth of sacrifice, a living thing that comes in place of a man's life. The day is Rosh Hashanah, and on it the horn of a ram is blown, as he will say in paragraph 14.
+Exchange is one thing coming in place of another. The letters of הרת עולם, “the world was conceived,” are the letters of עולה תמר {{sitrei 6.11}}, the burnt offering that was exchanged. At the binding of Isaac Abraham offered the ram “in place of his son” (Genesis 22:13), and the death that stood to come upon Isaac came upon the ram. This is the truth of sacrifice, a living thing that comes in place of a man's life. The day is Rosh Hashanah, and on it the horn of a ram is blown, as he will say in paragraph 14.
 
 ## The Turning Is a Return
 
@@ -437,7 +435,7 @@ Sometimes it is for evil and not for death, as He said, “Only you have I known
 @| בנו ה' אלהיך מיסרך
 That is, I will bring upon you many evil troubles until you turn back in return. It is like what he said, “As a man disciplines his son, the LORD your God disciplines you” (Deuteronomy 8:5).
 
-The verse in Amos says “therefore”: because I have known you, I will visit you. One whom God knows is not left to his deeds, and trouble comes to him as from a father to a son, to bring him back.
+The verse in Amos says “therefore”: because I have known you, I will visit you. [“As we know Him, so He too knows us”]{he="כפי דעתנו אותו ידע גם הוא אותנו" at="sitrei 6.13"}, and trouble comes as from a father to a son, to bring him back.
 
 @| שהם אצלו ית' חול
 For He has already said that this is, for some, for good and for providence: He said, “Only you have I known of all the families of the earth” (Amos 3:2). This is a great secret in the difference of providence between Israel, who are holy to Him, and the other nations of the world, who are before Him, blessed be He, weekday.
@@ -507,7 +505,7 @@ For this we blow the shofar on Rosh Hashanah, on that very day, and it is the ho
 
 *Imera* is a sheep, as in *bnei imrana*, those who pass in judgment: the people who are judged and the ram that came in place of Isaac are called by one name. The same letters are, in paragraph 5, the Greek word for a day. And the sound that comes out of the ram's horn does one thing more in those who hear it:
 
-> So too Rosh Hashanah is one day, because it is a day of return, and of rousing people from their forgetting; and because of this the shofar is blown on it … {{moreh 3.43.7}}
+[“every person is as if asleep to the secrets of the Torah, and the one who wakes comes with the voice of a shofar”]{he="כל אדם כמו ישן מן סתרי תורה, ובא המעורר בקול שופר" at="sitrei 6.15"}. And “ram” (איל) is strength: it is in the hearer’s own hand, if he wishes to hear {{sitrei 6.15}}.
 
 @| על קרנותיו אחת בשנה
 The secret of ram (איל) is strength: “my strength (אילותי), hurry to help me” (Psalms 22:20). The secret of horn (קרן) is the side of the horns of the altar: “And Aaron shall make atonement on its horns once a year” (Exodus 30:10).
@@ -594,9 +592,9 @@ A day has two beginnings, evening and morning, and so has the year, Tishrei and 
 For of this it was said, “One day of the year is counted as a year” (tractate Rosh Hashanah 2b). This is the secret of His saying, “a day for a year, a day for a year, you shall bear your sins,” and He had already said, “by the number of the days in which you spied out the land” (Numbers 14:34).
 
 @| מדה מרובעת מדה כנגד מדה
-It is a divine measure, which is called among us a four-sided measure, measure for measure.
+It is a divine measure, which is called among us a squared measure, measure for measure.
 
-Forty days the spies walked through the land, and forty years Israel walked in the wilderness. A day and a year are built alike, and so the one can be paid back for the other. It is “four-sided” after the four parts that are in them both.
+Forty days the spies walked through the land, and forty years Israel walked in the wilderness. A day and a year are built alike, and so the one can be paid back for the other. “Squared” is a measure whose two sides are equal, like the square number {{otzar 2.92}}.
 
 @| שבע על חטאתיכם
 So too the attribute of justice is seven for one, as it says, “and I will discipline you seven times more for your sins” (Leviticus 26:18).
@@ -631,12 +629,12 @@ Therefore He began with them in the curses, “And if you despise My statutes, a
 @nefesh 6.16
 In the return He said nothing but remembering: “And I will remember My covenant with Jacob, and also My covenant with Isaac, and also My covenant with Abraham will I remember, and the land will I remember” (Leviticus 26:42).
 
-Here the two names from the start of the secret meet. The passage begins with visiting and ends with remembering: the visiting is for deeds, and the remembering is of the covenant. The covenant was kept in the time of the curses too, and so there is something to return to.
+Here the two names from the start of the secret meet. The passage begins with visiting and ends with remembering: “I have surely visited you” was said in the redemption from Egypt, and the redeemer who is to come will say [“I have surely remembered you”]{he="זכר זכרתי אתכם" at="maf 4.5"}. The covenant was kept in the time of the curses too, and so there is something to return to.
 
 @nefesh 6.17 עד: אשר נתן יהוה אלהים בינו ובין בני ישראל
 Because the secret is in Rosh Hashanah, which is a day of remembrance of the going out of Egypt, it was not needed to mention remembering for Isaac; and we were bound to say, “Remember us for life.” At the end He said, “These are the statutes and the judgments and the teachings that the LORD God gave between Him and the children of Israel” (Leviticus 26:46).
 
-In the verse remembering is said with Jacob, with Abraham and with the land, and with Isaac it is not said. His remembrance is the day itself, the day on which a ram came in his place and on which the horn of a ram is blown.
+In the verse remembering is said with Jacob, with Abraham and with the land, and with Isaac it is not said. [“Because his secret is the measure of fear”]{he="מפני שסודו מדת הפחד" at="maf 4.6"}, and his strength is in the hands of his children, who blow the ram's horn on Rosh Hashanah.
 
 @| כי ששת ימים עשה יהוה" וגו
 Between Him and the children of Israel alone, and not between Him and the other nations. They are an everlasting covenant between us and Him, in the secret of the Shabbats of the seventh, as it comes in the matter of Shabbat: “Between Me and the children of Israel it is a sign forever, for in six days the LORD made” (Exodus 31:17).

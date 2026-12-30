@@ -25,12 +25,12 @@ And the matter of male and female, which is included in this secret, you will un
 
 > … and Plato, and those before him, called matter the female and form the male. {{moreh 1.17.1}}
 
-So in every person there are male and female: the form, which is what makes him man, and the matter that receives it. This is how the next words are to be read:
+So in every person there are male and female: the form, which is what makes him man, and the matter that receives it.
 
 @| ודעתן של נשים קלה
 And although the two of them, male and female, bear one name, which is the name of the first man, and although the name of both is Man, only the man mentioned was created in the image. And Seth is a faithful witness, for he was created in the image. What we see with our senses is a witness too, for the man has understanding, and the mind of women is light.
 
-The witness that the senses give is what he says of man and woman: the understanding is in the man, and in the woman it is light. For him the man stands for the form, and the woman for the matter. Both are called Man, and the image is said of the form alone. That is why not everyone born of a man is born in his image:
+This is evidence from what the eye sees, of actual men and women: the understanding is in the man, and in the woman it is light. That is why, he says, only the male was created in the image. And not everyone born of a man is born in his image:
 
 > … but Seth, when he had taught him and given him understanding, and he was found whole with the wholeness of man, it was said of him, “and he fathered in his likeness, after his image.” {{moreh 1.7.3}}
 
@@ -42,7 +42,7 @@ The one who leads is the form, and the one who is led is the matter. “What the
 @.
 Now man is put together of each and every part, for the soul is a whole and not a part, and the body is a part and not a whole. If the soul is a part, it is so on account of its being joined to the body. And as the body, which is a part, is joined with the soul, which is a whole, so the understanding soul, which before God is a part, will cleave to the intellect, which is a whole, after it has separated from the parts of the body and from all its powers.
 
-What the body is to the soul, the soul is to the intellect. The body is a part, and it clings to the soul, which is a whole. And the soul, when it leaves the body and its powers, is the part, and the intellect is the whole to which it clings.
+What the body is to the soul, the soul is to the intellect. The body is a part, and it clings to the soul, which is a whole. The soul is a part only because it is tied to the body. When it leaves the body and cleaves to the intellect, [“she and it are a whole, and they are one thing”]{he="הנה היא והוא כל, והנה הם דבר אחד" at="nefesh 12.4"}.
 
 ## The Serpent and Mount Sinai
 
@@ -51,7 +51,7 @@ And if a serpent comes upon Eve, who is a harlot, and who is Adam’s second wif
 
 > … that the serpent never came near Adam and never spoke with him. Its effort was directed at Eve, and it was Eve it approached; through Eve Adam was harmed, and the serpent put him to death … {{moreh 2.30.22}}
 
-Eve is matter, which Solomon likened to a married harlot, because it puts off one form and puts on another {{moreh 3.8.2}}. The venom enters a person only through her: from the body and its desires to the intellect. Lilith is not written in the Torah: [“and this is a matter received by tradition, but she has no being by the plain sense of the Torah”]{he="וזהו עניין מקובל אבל אין לה מציאות לפי פשט התורה" at="sitrei 4.6"}.
+Eve is matter, which Solomon likened to a married harlot, because it puts off one form and puts on another {{moreh 3.8.2}}. The serpent is what seduces the intellect, before it has come into act, and keeps it from grasping the truth {{chayei 1.30}}. The venom enters a person only through her: from the body and its desires to the intellect. Lilith is not written in the Torah: [“and this is a matter received by tradition, but she has no being by the plain sense of the Torah”]{he="וזהו עניין מקובל אבל אין לה מציאות לפי פשט התורה" at="sitrei 4.6"}.
 
 @| כי לקח מעץ החיים ואכל ממנו
 But if a man stands at Mount Sinai, the filth of the serpent will cease from him; and if it bites him it will not kill him, for he has taken from the tree of life and eaten of it.
@@ -71,7 +71,7 @@ And of the last two joinings, imagination and intellect, the Torah spoke as like
 @| הוא פעולה אנושית רצונית
 And these two joinings alone are the act of God, but the third joining is an act of man, by his will.
 
-“These two joinings” are form in matter and intellect in the soul. God is the one who joins them. “The third” here is the one counted first above, a man and his wife, and it alone is left in man’s hand and in his will.
+“These two joinings” are form in matter and intellect in the soul. “The third” here is the one counted first above, a man and his wife.
 
 ## The Man in the Water and the Man in the Mind
 
@@ -84,7 +84,7 @@ And when you engrave a body by the grasp of the imagination, you see a man in a 
 @| לפי זכות הגוף שבו הושג
 So from a body that is found outside there follows something like it, which is not it, though it is in its likeness. And the clearer the body in which the imagined thing appears, the nearer the one who imagines comes, in his imagination, to grasping it, as with water, a mirror, a dream and waking. For each of these is a clearer grasp than the other, according to the clearness of the body in which it is grasped.
 
-Water, a mirror, a dream, waking: the clearer the body that shows the man, the nearer the likeness is to him. And in all of them what is seen is a likeness of a man, and not the man. The man himself is seen only by the intellect:
+Water, a mirror, a dream, waking: the clearer the body that shows the man, the nearer the likeness is to him. In a dream and in waking, this body is the heart and the brain of the one who sees {{maf 2.3}}. And in all of them what is seen is a likeness of a man, and not the man. The man himself is seen only by the intellect:
 
 @| ומכלל היושבים על הכסא
 And when you engrave a body by the grasp of the intellect, when you see by the intellect what it is, that is the true engraving; and the more you grasp of it by the intellect, the nearer you will be to its truth. And that is man in truth. His degrees are below the throne and above the throne: he is among the living beings that bear the throne, and he is among those who sit upon the throne.
@@ -111,7 +111,7 @@ As its secret is revealed from the secret of circumcision and from the secret of
 @| ממנה וערות הנולד גלויה
 The secret of circumcision (מילה) is cutting, the secret of the foreskin (ערלה) is covering, and the secret of uncovering (פריעה) is revealing. And circumcision contains this matter; blood is shed from it, and the nakedness of the newborn is revealed.
 
-The foreskin is the covering, circumcision cuts it, and uncovering reveals what was under it. In grasping too, taking away is not enough. One who has cut and has not uncovered is not yet reached by the light.
+This foreskin is on the mouth, on the ear and on the heart {{chayei 1.136}}. In grasping too, taking away is not enough. One who has cut and has not uncovered is not yet reached by the light.
 
 @.
 And accordingly the shared name “man” is divided into three: a name for the kind, a name for the many, and a name for the one who is singled out, as is mentioned in chapter 14.
@@ -128,7 +128,7 @@ And from this you can understand what the question and its answer in chapter 2 a
 @| קדמו לו בזמן
 And you will understand the difference between what is accepted and what is understood by the intellect. Know that what is accepted is born entirely from the practical intellect, which shares with the imagination, and what is understood is born entirely from the contemplative intellect, even though sense and imagination came before it in time.
 
-True and false come from the two trees together: the true from the tree of life, and the false from the tree of knowledge. Before the sin Adam saw what is true. After it he sees what is fine and what is ugly in the eyes of people. This is a descent, even though it looks like wisdom.
+True and false come from the two trees together: the true from the tree of life, and the false from the tree of knowledge. Before the sin Adam saw what is true. After it he sees what is fine and what is ugly in the eyes of people. This is a descent, even though it looks like wisdom. The contemplative intellect knows what is, and the practical intellect weighs what to do {{prakim 1.9}}.
 
 | The tree of life | The tree of knowledge |
 |---|---|
@@ -145,7 +145,7 @@ As regards the kind and the many, man was created in a divine likeness, for the 
 @| לסבה הראשונה בצבאות
 And as regards the one man who is singled out, he is the man of understanding, or the prophet, the father and first master of the whole kind that was created in the image of God, for he alone is a likeness to the First Cause among the hosts.
 
-Likeness was said of the many and image of the one. The many are like the hosts, which are many, and the man of understanding is like the One who is their cause.
+Likeness was said of the many and image of the one. The many are like the hosts, which are many, and the man of understanding, or the prophet, is like the One who is their cause.
 
 @| שקול כנגד כל נמצא
 Therefore, if Israel are the hosts of the LORD, then Moses their king is as God, and the house of David is as God, and Moses weighs as much as all Israel, and God weighs as much as all that is.

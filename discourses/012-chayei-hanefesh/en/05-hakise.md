@@ -36,7 +36,7 @@ And the proof of this is the living body, when it dies. For at the time when the
 @| ההרכבה האחת באמת
 And this is a witness to the intellect, by sense as well, that this body had been composed with something that parted from it, whether that is one or many. And if it is one, then it and the body that carried it are two; and this is the one composition in truth.
 
-While a man lives, his body and his soul seem to be one thing. When he dies, the eye sees a body in which something is missing. The body was the carrier, and the soul was what it carried. Wherever there is a carrier and a thing carried there are two, and what is made of the two is composed. On this the proof in paragraph 4 will be built.
+While a man lives, his body and his soul seem to be one thing. When he dies, the eye sees a body in which something is missing. The body was the carrier, and the soul was what it carried. Wherever there is a carrier and a thing carried there are two, and what is made of the two is composed.
 
 @| הגופניות הם ג' מינין
 And if it is more than one, then that existing thing will be all the more composed; for the true compositions of bodies are of three kinds.
@@ -47,7 +47,7 @@ And they are: the composition of a particular matter with a particular form; and
 @| נושא כח הגלגלים יקרא חמר
 And so the spheres are composed by this very composition, or by one that is like it, that is, they are composed of matter and form; or say, of a carrier and a thing carried, except that this carrier is not an accident in any way, for an accident has no being without a carrier. And so the carrier of the power of the spheres is called matter.
 
-The two other compositions will come in paragraph 5. The elements are the simple bodies of which all the bodies in the lower world are made, and the spheres are the globes of the heavens. An accident is what happens to a thing and does not make it the thing it is, like the color of a body; it does not stand alone, and always needs something to carry it. The essence is what the thing is.
+The elements are the simple bodies of which all the bodies in the lower world are made, and the spheres are the globes of the heavens. An accident is what happens to a thing and does not make it the thing it is, like the color of a body; it does not stand alone, and always needs something to carry it. The essence is what the thing is.
 
 ## The Six Beginnings of Existence
 
@@ -209,14 +209,14 @@ But when it says that the man, or his likeness, is above the throne, beneath whi
 @| אדם, אריה, שור, נשר
 And it is the being of a rank, in this, that that man is set apart, in the rank of his being, from all the ranks that the throne points to; and all the more is he set apart from the rank of being of the firmament, which is below the throne and above the four living beings that are seen in the vision of prophecy, in four likenesses, and they have four names: man, lion, ox, eagle.
 
-This is the order of Ezekiel’s vision, from below to above: four living beings, over their heads a firmament, above the firmament a throne, and upon the throne the likeness of a man (Ezekiel 1:5; 1:22; 1:26). The intellect does not allow it to be understood as an order of places. Each of these is a rank of being, and the man upon the throne is a rank set apart from them all.
+This is the order of Ezekiel’s vision, from below to above: four living beings, over their heads a firmament, above the firmament a throne, and upon the throne the likeness of a man (Ezekiel 1:5; 1:22; 1:26). The intellect does not allow it to be understood as an order of places. Each of these is a rank of being. The man upon the throne is [“the one who is whole among men”]{he="השלם בבני האדם" at="otzar 3.120"}, who rose from trait to trait until he became the middle of them all.
 
 ## Four Kinds of Man
 
 @| הם ד' מיני אדם
 And the likeness of their faces is the face of a man; and if so, they are four kinds of man.
 
-> It is known that among the sons of man there are people the form of whose faces is like the form of one of the other animals, until you see a man as if his face were like the face of a lion … {{moreh 3.1.1}}
+Not in the look of the face {{nefesh 32.2}}: the ox is one who rules by wealth, the lion by might, the eagle by office, and the man is king over them all {{otzar 3.120}}.
 
 @| בכור שורו הדר לו
 The form of one is like the form of a man, who is included with the beasts and the cattle and the birds, which is the world of the air. And the form of the second is like the form of a lion, and he is an evil beast that does harm, like Judah: “Judah is a lion’s cub” (Genesis 49:9), and so on; “an evil beast has eaten him, Joseph is torn, torn” (Genesis 37:33). And he [Joseph] is the ox; he is one of the cattle: “His firstborn ox, majesty is his” (Deuteronomy 33:17).
@@ -234,7 +234,7 @@ The eagle is Reuben, the firstborn, the light one, who goes upward. Of Reuben, g
 @.
 But the form of man is the form of judgment and of law, “Dan shall judge his people, as one of the tribes of Israel” (Genesis 49:16), and he is the root of the carrying of the throne. And therefore all the forms of the living beings were included in his form, over which the watching is stronger than over all of them; and so it is said, “And this was their look: they had the likeness of a man” (Ezekiel 1:5). And I have already explained to you the matter of likeness.
 
-The man among the four is Dan, and he is the one who judges. “The watching” is God’s watching over man, and it follows the intellect {{moreh 3.17.13}}; that is why it is stronger over the form of man than over all the others. The matter of likeness was explained in the first secret {{nefesh 3.3}}.
+The man among the four is Dan, and he is the one who judges. “The watching” is God’s watching over man, and it follows the intellect {{moreh 3.17.13}}; that is why it is stronger over the form of man than over all the others.
 
 ## Four Banners, and the Holy in the Middle
 
@@ -262,7 +262,7 @@ And the breastplate of judgment is within four rows of stone; for the onyx stone
 @| וד' יסודות ד' חיות
 And two stones build two houses; and four rows are four banners; and four rings are four feet, which are four winds, and four elements, and four living beings.
 
-“Living beings of fire that speak” is how the Sages explained the word *chashmal* (חשמל) {{chagigah 13.2.1}}. “Two stones build two houses” is from Sefer Yetzirah {{sy 4.12}}: the stones are the letters and the houses are the words, for two letters make two words, אב (father) and בא (came). Here the two onyx stones on the ephod are called so. On the breastplate there were four rows of stones, and on the Ark four rings on its four feet (Exodus 28:9; 28:17; 25:12). In all of them there are four around, and one thing within them: the Levites, the fire, Aaron.
+“Living beings of fire that speak” is how the Sages explained the word *chashmal* (חשמל) {{chagigah 13.2.1}}. “Two stones build two houses” is from Sefer Yetzirah {{sy 4.12}}: the stones are the letters and the houses are the words, for two letters make two words, אב (father) and בא (came). Here the two onyx stones on the ephod are called so. On the breastplate there were four rows of stones, and on the Ark four rings on its four feet (Exodus 28:9; 28:17; 25:12). In all of them there are four around, and one thing within them: the Levites, the fire, Aaron. And what is within is the holy: [“and the Shechinah of God is in the middle, and it is the Holy of Holies”]{he="ושכינת אל באמצע והוא קדש קדשים" at="nefesh 18.3"}.
 
 @| הכלליים האלה בע"ה
 And all that are like them, wherever they are found in Scripture, came to teach us the way of the Work of the Chariot and of the Work of Creation, from which God is grasped, to the utmost of what it is possible for us to grasp of Him, blessed be He. And that is from His works that were mentioned, which divide at first into two high kinds, I mean, the Work of the Chariot and the Work of Creation, as we will explain further on, when we come to these two general secrets, with God’s help.
@@ -285,7 +285,7 @@ And even to prophesy is impossible without imagination, and all the more without
 
 > … for the many do not grasp, at the first thought, the existence of anything but a body alone; and what is not a body, or found in a body, does not exist for them. {{moreh 1.26.1}}
 
-A man begins with the senses, from them he comes to imagination and to speech, and only at the end to the intellect. The Torah turns to him at the place where he begins, and so it says “throne” and says “sitting.” The intellect is higher than speech, and it comes after it in time.
+A man begins with the senses and with speech, from them he comes to imagination, and only at the end to the intellect. The Torah turns to him at the place where he begins, and so it says “throne” and says “sitting.” The intellect is higher than speech, and it comes after it in time.
 
 @| וכיוצא בם כולם
 And since it is so, I do not need to remark on those words that point to a body, such as the word “place,” or sitting on a place, or rising from it, or standing in it, or taking a stand upon it, or drawing near, or passing through it, or coming to it, or going out of it, or walking in it, or dwelling upon it, and all that are like them.
@@ -304,11 +304,11 @@ But there are the other attributes, of which it seems to the crowd that if God, 
 @| בעזרת יוצר הכל
 And some of them point to His sharing with us His watching and His love and His gladness, and to His choosing us from the rest of the nations when we serve Him, and to His anger at our enemies and His hatred of them when they transgress His will. All these are matters for which one must bring true proofs, of the intellect and of the Torah, as you will hear from our words when we come to the secret of the attributes and of the names, with the help of Him who formed all.
 
-That there is no eating or sleep in God, everyone understands. It is harder to take away from Him words such as “wise” and “loving,” because with us they are praise. Whoever says that God is wise by a wisdom that was added to Him says that something else made Him whole, and it has already become clear that He does not need anything other than Himself. How attributes and names are said of Him will be explained in the tenth secret {{nefesh 12.1}}.
+That there is no eating or sleep in God, everyone understands. It is harder to take away from Him words such as “wise” and “loving,” because with us they are praise. Whoever says that God is wise by a wisdom that was added to Him says that something else made Him whole, and it has already become clear that He does not need anything other than Himself.
 
 @.
 And know that the word “throne” (כסא) also points to the covering (כיסוי) of a thing and to its encompassing; and of this kind is “The heavens are My throne” (Isaiah 66:1). And know this.
 
 > … and because of this the heavens were called “throne,” since they point, for one who knows them and contemplates them, to the might of Him who brought them into being and moves them, and who leads the lower world by the overflow of their goodness … {{moreh 1.9.1}}
 
-The heavens cover the earth and encompass it. They are called the throne of God, though they do not carry Him, because one who contemplates them knows the greatness of Him who created them.
+The heavens encompass all that is under them, and God [“encompasses them by His knowledge”]{he="מקיפם בידיעתו" at="sitrei 5.3"}. They are called the throne of God, though they do not carry Him, because one who contemplates them knows the greatness of Him who created them.

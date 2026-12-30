@@ -24,7 +24,7 @@ the Torah of book, of telling and of number! \
 If only they were wise, they would understand this, \
 and those who dwell in dust would live forever.
 
-“Book, telling and number” (ספר ספור וספר) are the three books with which the world was created: [“and He created His world with three books: with a book, and with number, and with telling”]{he="וברא את עולמו בשלשה ספרים בספר וספר וספור" at="sy 1.1"}. The Torah is written, spoken and counted, for each of its letters has a number as well. “If they were wise, they would understand this” is from the song of Moses (Deuteronomy 32:29), and “those who dwell in dust” are the dead, whom the prophet calls to wake (Isaiah 26:19). So life forever hangs on seeing and understanding, and the eyes of man do not yet see.
+“Book, telling and number” (ספר ספור וספר) are the three books with which the world was created: [“and He created His world with three books: with a book, and with number, and with telling”]{he="וברא את עולמו בשלשה ספרים בספר וספר וספור" at="sy 1.1"}. The Torah is written in the book, spoken by the mouth, and understood in the heart {{sitrei 14.3}}. “If they were wise, they would understand this” is from the song of Moses (Deuteronomy 32:29), and “those who dwell in dust” are the dead, whom the prophet calls to wake (Isaiah 26:19). So life forever hangs on seeing and understanding, and the eyes of man do not yet see.
 
 @| רצץ את מוחי
 The eyes of my heart were opened, and my spirit awoke. My speech flows like dew; let my teaching fall like rain, for I did not make gold my trust and did not call it my brother. It is my thorns, my nettles and my thistles; in its might it fouled my spirit and took my strength from me. It was a nettle to my shrub, and were it not for Him who was my strength and my trust, it would have crushed my brain with its glory.
@@ -189,7 +189,7 @@ For this is what is asked by right of every created being who is called by His n
 @| הוא חי היום ולמחר נקברנו
 He seeks the honored and awesome Name so as to find Him and to know Him, and to serve Him with all his soul and with all his might; and he will receive delight from Him, and will refute the words of one who says “He is not,” a man who is alive today and tomorrow we will bury him.
 
-Each thing here brings the one after it: one who seeks finds, one who finds knows, one who knows serves with all his soul, and the service brings delight. This delight is his answer to one who says of God, “He is not.” Whoever has received delight from Him knows that He is.
+This delight is his answer to one who says of God, “He is not.” Whoever has received delight from Him knows that He is.
 
 ## The One Who Said “He Is Not” Is Himself No More
 
@@ -232,7 +232,7 @@ And her three witnesses are the world, and the soul, and the year. And because t
 
 > … for as the powers of the body grow weak and the fire of the cravings goes out, the intellect grows strong and its light increases, and its grasp is made pure, and it rejoices in what it has grasped … {{moreh 3.51.21}}
 
-The First Cause is God, from whom is all that is. The life of the soul hangs on Him, and the body neither gives it nor takes it away. Of the delight in it the Sages said: [“the righteous sit with their crowns on their heads and take joy in the splendor of the Shechinah”]{he="צדיקים יושבין ועטרותיהם בראשיהם ונהנים מזיו השכינה" at="berakhot 17.1.12"}. The Shechinah is the light that God creates and causes to dwell in a place {{moreh 1.25.3}}.
+The First Cause is God, from whom is all that is. The life of the soul hangs on Him, and the body neither gives it nor takes it away. Of the delight in it the Sages said: [“the righteous sit with their crowns on their heads and take joy in the splendor of the Shechinah”]{he="צדיקים יושבין ועטרותיהם בראשיהם ונהנים מזיו השכינה" at="berakhot 17.1.12"}. The splendor of the Shechinah is [“the light of the intellect that flows from the Creator, blessed be He”]{he="אור השכל הנשפע מן הבורא ית'" at="nefesh 18.3"}.
 
 ## A Fruit That Holds the Whole Tree
 
@@ -253,8 +253,6 @@ In the creation it was said, “a fruit tree bearing fruit of its kind, with its
 
 @| ישיג שהוא הכל
 For one who looks at its words with a slack spirit will think it a part, and one who looks at its secrets with very strong study of the intellect will grasp that it is the whole.
-
-So the difference between the part and the whole is in the reader too: with slack study he finds one fruit, and with strong study what will grow from it.
 
 @| משלשת חלקי המאמר הקדוש ההוא
 Now for the reason that I have mentioned, it is right that the man of understanding should not blame me for skipping over the chapters of the *Guide*, because I will write of it only their heads and their roots and their secrets, and that of some and not of all. They are a small part of the whole, that is, a few of the chapters, from the three parts of that holy treatise.

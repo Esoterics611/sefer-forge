@@ -12,7 +12,7 @@ A shared name is one word that has several meanings. A “son” (בן) is one w
 
 > … whoever teaches a man some matter, and gives him knowledge by it, it is as if he had begotten that man, as the man who has that knowledge; and in this sense the students of the prophets were called “the sons of the prophets” … {{moreh 1.7.2}}
 
-“Son” comes in the language of the Sages also about the Name of the Holy One, blessed be He, יהוה. They call it שם בן ארבע אותיות {{moreh 1.61.6}}. This is how Hebrew says “a name of four letters,” and word for word it says “a name, a son of four letters.” That is why this secret is built upon the knowledge of the Name. Why a name is called a son will be explained in paragraph 6.
+“Son” comes in the language of the Sages also about the Name of the Holy One, blessed be He, יהוה. They call it שם בן ארבע אותיות {{moreh 1.61.6}}. This is how Hebrew says “a name of four letters,” and word for word it says “a name, a son of four letters.” That is why this secret is built upon the knowledge of the Name.
 
 @| אל מאמרים אשר לא אזכירם
 Know that you must always let yourself be stirred, by the few sayings that I mention to you, toward sayings that I do not mention.
@@ -34,7 +34,7 @@ And Esau begot a number of chiefs of their kind, and Ishmael too begot twelve pr
 @| לא נולדה תאומה עם שת
 And according to what was received, twin sisters were born with each and every one of the tribes; and so too twin sisters were born with Cain and Abel, but no twin sister was born with Seth.
 
-All these sons belong to the parable. From one saying many sayings are born, each according to its strength, and two may be born of it that are opposites, like Jacob and Esau, who lay in one womb. Seth alone was born without a twin, and in paragraph 5 he alone will be called a son.
+All these sons belong to the parable. From one saying many sayings are born, each according to its strength, and two may be born of it that are opposites, like Jacob and Esau, who lay in one womb. Seth alone was born without a twin.
 
 ## A Story in the Torah: First as It Stands
 
@@ -118,7 +118,7 @@ When a story is read straight through, every verse is tied well to what comes be
 @| ומה הכוונה אליו
 And from this remark you will understand that if the matter of the story that comes in the verse is very strange, outside of what reason allows and against nature, and the verse did not mention of it that it is a wonder, then you must in any case know its hidden side, since its revealed side has no being, neither in what is sensed nor in what is understood. And it is right that you cast off from it what is imagined, and that you understand its matter and what is meant by it.
 
-Two conditions are needed here together: the thing is against nature, and the verse does not say that it is a wonder. A serpent speaks to a woman, and the Torah does not say that a wonder took place. That is why, in paragraph 5, the serpent will be explained by its hidden side.
+Two conditions are needed here together: the thing is against nature, and the verse does not say that it is a wonder.
 
 @| ומפיו של אדם כמאה עדים
 But whatever the Torah itself testifies to be a wonder, there is no need to deny anything of it. For when the party to the dispute admits the matter himself, we need no witnesses, and a man’s own mouth is like a hundred witnesses.
@@ -128,7 +128,7 @@ In a court of law, one who has admitted a thing himself needs no witnesses again
 | The story | The way to take it | An example |
 |---|---|---|
 | it sits well with nature | the plain sense first, and the hidden matter is added to it | Moses goes up the mountain |
-| it is against nature, and the verse did not say that it is a wonder | one seeks its hidden side | the serpent speaks to Eve |
+| it is against nature, and the verse did not say that it is a wonder | one seeks its hidden side | — |
 | it is against nature, and the Torah testifies that it is a wonder | one denies nothing of it | “Is anything too wondrous for the LORD?” (Genesis 18:14), said of Sarah, who will bear a child in her old age |
 
 @| וכן סתרי תורה הן נפלאות
@@ -142,7 +142,7 @@ The Aramaic explains “too wondrous”: is anything covered from before God? Th
 @.
 And of this it was said, “The hidden things belong to the LORD our God, and the revealed things,” and so on (Deuteronomy 29:28). That is, the hidden things are divine matters, and the revealed things are human; and therefore the revealed things came joined with the deeds, which belong to the kind, as it says, “to us and to our sons” (לנו ולבנינו), with the shared name “son.”
 
-The verse says, “and the revealed things belong to us and to our sons forever, to do” (Deuteronomy 29:28). The deeds belong to the kind, that is, to mankind as a whole: they were given to everyone, and they pass from father to son. Who the son is to whom the hidden things pass will be explained at the end of paragraph 6.
+The verse says, “and the revealed things belong to us and to our sons forever, to do” (Deuteronomy 29:28). The deeds belong to the kind, that is, to mankind as a whole: they were given to everyone, and they pass from father to son.
 
 ## Cain, Abel and Seth
 
@@ -176,7 +176,7 @@ Now of these two brothers, who were born one after the other, the one is a king 
 @| אך הם בעלי צמיחה
 And he is the younger in time and the greater in rank. And his brother is a living servant, and he serves a dead thing, and all his powers are dead during his life, but they are powers that grow.
 
-The Rav counts in the soul a growing power, a living power and a speaking power {{moreh 2.10.4}}. The growing power feeds and makes bigger, as in a plant, without any sense; these are the powers of Cain, and that is why they are “dead during his life.” The living power senses and moves, and it can be led like a flock; these are the powers of Abel, and he is greater in rank than his older brother. Above them both is Seth, who was born in the image.
+In man there are three souls {{nefesh 32.5}}: nature, life and speech. Nature, the growing power, feeds and makes bigger, as in a plant, without any sense; these are the powers of Cain, and that is why they are “dead during his life.” The living power senses and moves, and it can be led like a flock; these are the powers of Abel, and he is greater in rank than his older brother. Above them both is Seth, who was born in the image.
 
 ![Three were born of Eve, and only one of them is called a son](figures/n04_achim.svg)
 
@@ -189,7 +189,7 @@ And the curse of Cain is “Thorns and thistles it shall grow for you, and you s
 @| מכל חיית השדה
 And the serpent too was born from the field; and he is alive, and cunning to do evil, as it is said, “And the serpent was more cunning than every beast of the field” (Genesis 3:1).
 
-In the Torah, “thorns and thistles” is said to Adam when he is punished, and here it is read of Cain, whose food is like the food of cattle. The field ties them all together: from it comes the food of Cain, in it Abel was killed, and out of it comes the serpent.
+In the Torah, “thorns and thistles” is said to Adam when he is punished, and here it is read of Cain, whose food is like the food of cattle.
 
 ## The Serpent and Its Rider
 
@@ -237,7 +237,7 @@ And Eve kills her husband by the cunning of the adulterous serpent. And the natu
 Matter is what the body is made of, and form is what makes a man a man: the intellect. Eve is the matter and Adam is the form. Seduction speaks to the body and to its desires, and only through them does it reach the intellect and bring it down. The hatred is “And I will put enmity between you and the woman, and between your offspring and her offspring” (Genesis 3:15).
 
 @| כי לא נצטווית היא כי אם האדם
-The adulterer hates her, because on her account he was cursed; and the adulteress hates him, because through his seduction she strayed, and became liable to death for her straying. For her death is not for the sin of transgressing the command, since she was not commanded, but only Adam.
+The adulterer hates her, because on her account he was cursed; and the adulteress hates him, because through his seduction she played the harlot, and became liable to death for her harlotry. For her death is not for the sin of transgressing the command, since she was not commanded, but only Adam.
 
 @| על האדם ולא על האשה
 As it is said, “And the LORD God commanded the man” (Genesis 2:16): the man, and not the woman.
@@ -247,7 +247,7 @@ And so God said to Adam, “Have you eaten from the tree of which I commanded yo
 
 > … and because of it He spoke with him and commanded him, as it says, “And the LORD God commanded,” and so on; for a command is not given to beasts, nor to one who has no intellect … {{moreh 1.2.5}}
 
-“Because of it” is because of the intellect. One commands whoever has an intellect in him, and so the command was said to Adam. Both of them died, and each for a different sin: Adam transgressed what he was commanded, and Eve went after the seduction.
+“Because of it” is because of the intellect. One commands whoever has an intellect in him, and so the command was said to Adam. Both of them died, and each for a different sin: Adam transgressed what he was commanded, and Eve committed adultery, and “the adulterer and the adulteress shall be put to death” (Leviticus 20:10).
 
 @.
 And the secret of the commanding you will know from the end of chapter 48, and the secret of the eating you will know from chapter 29 in the first part. And the serpent’s sin is only for the seduction to adultery.
@@ -275,7 +275,7 @@ And the serpent committed adultery with Eve. And Adam found pretexts, until he t
 @| ויתעצב אל לבו
 And the witness is that God was angry with him and cursed him, and it said, “And the LORD regretted that He had made man on the earth, and He was grieved to His heart” (Genesis 6:6).
 
-In the Torah, “for he has despised the word of the LORD” comes after the one who sins “with a high hand” (Numbers 15:30), and it was received that the verse speaks of the worship of idols, because one who worships them disputes the foundations of the Torah {{moreh 3.41.21}}. This is how the sin of Adam is called here: he disputed the command, and that is the worship of idols.
+In the Torah, “for he has despised the word of the LORD” comes after the one who sins “with a high hand” (Numbers 15:30), and it was received that the verse speaks of the worship of idols, because one who worships them disputes the foundations of the Torah {{moreh 3.41.21}}. This is how the sin of Adam is called here: he disputed the command, and that is the worship of idols. In the Torah, “the LORD regretted” is said of the generation of the flood; here “man” is Adam.
 
 ## Nature Keeps the Kind, and God Keeps the Single Man
 
@@ -291,7 +291,7 @@ For the natural intention, which is the Work of Creation, is to keep the kind al
 @| להאמין הכתובים כפשוטם
 And the divine intention, which is the Work of the Chariot, is to keep the man who is singled out always, by the uncovering of hidden things. And these, to the many who are the kind, are like the uncovering of nakedness, matters ugly to speak of, and not fit to be heard, like words of lewdness; and they are the root, and what is other than they is secondary. And because of this the many of the kind were obliged to believe the verses as their plain sense has them.
 
-The Work of Creation is the wisdom of nature, and the Work of the Chariot is the wisdom of the divine {{moreh 0.8}}. Nature guards the kind: people are born and die, and the kind remains {{moreh 2.10.4}}. “The uncovering of nakedness” (גילוי עריות) is the Hebrew name for forbidden relations; here it is the coupling of man and woman, by which people are born. The divine intention is for the one man, that he should grasp the hidden things and himself last always. Circumcision is done in the place by which nature keeps the kind, and it cuts away a covering and reveals: “the secret of the foreskin (ערלה) is covering, and the secret of uncovering (פריעה) is revealing” {{nefesh 3.3}}. In this way it turns the first intention toward the last.
+The Work of Creation is the wisdom of nature, and the Work of the Chariot is the wisdom of the divine {{moreh 0.8}}. Nature guards the kind: people are born and die, and the kind remains {{moreh 2.10.4}}. “The uncovering of nakedness” (גילוי עריות) is the Hebrew name for forbidden relations; here it is the coupling of man and woman, by which people are born. The divine intention is for the one man, that he should grasp the hidden things and himself last always. In circumcision blood is shed and nakedness is uncovered {{nefesh 3.3}}. It is done in the place by which nature keeps the kind, and it cuts away a covering and reveals: “the secret of the foreskin (ערלה) is covering, and the secret of uncovering (פריעה) is revealing” {{nefesh 3.3}}. In this way it turns the first intention toward the last.
 
 | | The natural intention, the first | The divine intention, the last |
 |---|---|---|
@@ -310,7 +310,7 @@ Fine flour is what passes clean through the sieve, and the waste is what is left
 @| מעידים על שני יצרים
 And of what is like this Solomon, peace be upon him, said, “Stolen waters are sweet, and bread of secrets is pleasant” (Proverbs 9:17). That is, the secrets of the Torah are secrets that are said in a whisper, and they become known to the intellect by much thought; and they are stolen, and covered from all the many; and all of them are hidden things that testify to two inclinations.
 
-In Proverbs this verse is spoken by the woman of folly, who sits at the door of her house and calls to those who pass by (Proverbs 9:13-17). The evil inclination hears in it the call to forbidden relations, and the good inclination hears in it the secrets of the Torah, which are learned in a whisper.
+In Proverbs this verse is spoken by the woman of folly, who sits at the door of her house and calls to those who pass by (Proverbs 9:13-17). The two inclinations are the two opposite powers of man {{nefesh 18.2}}.
 
 @| מכלל הנסתר בסוג ולא במין
 And [when] in their revealed side they are one of the commandments, which are for the mending of the body or for the mending of the soul, the necessary ones or the useful ones, then that revealed side is a key with which to open the gates of the hidden; and it is counted with the hidden in genus, and not in species.
@@ -354,7 +354,7 @@ But אנכי הייתי ואהיה (I was and I will be) is in the secret of twe
 
 > … to which the proof brings one by necessity: that there is a thing whose being is necessary, that was never absent and will never be absent … {{moreh 1.63.3}}
 
-This is how the Rav explains “I will be what I will be,” the Name that was told to Moses at the bush (Exodus 3:14): He whose being is necessary, who always was and always will be. This is the number of the sons who prophesy. The son lasts as long as his father lasts, and the Father of these is never absent.
+This is how the Rav explains “I will be what I will be,” the Name that was told to Moses at the bush (Exodus 3:14): He whose being is necessary. “I, I was, and I will be” says it in three times: He is, He was, He will be {{chayei 1.164}}. This is the number of the sons who prophesy. The son lasts as long as his father lasts, and the Father of these is never absent.
 
 @| ועל כן החבור ביניהם חזק
 And daughters too are offspring, weaker ones, as the heavenly voice (בת קול, “the daughter of a voice”) is weak beside prophecy, and as Dinah was weak beside Simeon and Levi, her brothers; and therefore the joining between them is strong.
@@ -383,7 +383,7 @@ And by this he too will last, by the lasting of the thing that he understood, fr
 
 > … that this wisdom cannot be forgotten, I mean, the grasp of the Active Intellect; and this is the meaning of their saying, “and his learning stays in his hand” … {{moreh 1.62.4}}
 
-The Active Intellect is an intellect that has no body, and from it understanding comes to the intellect of man {{moreh 2.4.3}}. Whoever has understood a truth is born of it, and it is his cause. The truth does not pass away and is not forgotten, and so he too lasts.
+The Active Intellect is an intellect that has no body, and man grasps it with his own intellect {{moreh 2.4.3}}. Then the knower and the knowledge are one {{nefesh 12.6}}, and there is nothing to forget. Whoever has understood a truth is born of it, and it is his cause, and so he too lasts.
 
 @| פעם אחת בשבוע
 And for this the Sages would hand it on to their sons and to their students once in seven years.
@@ -399,7 +399,7 @@ And all the days that the cause lasts, the effect lasts by its lasting, and it w
 @| חיים כלכם יום
 And this is the matter that is called cleaving: “And you who cleave to the LORD are alive, all of you, today” (Deuteronomy 4:4).
 
-The whole secret stands in this verse. To cleave to God is the bond of an effect to its cause, and it is not broken as long as the cause lasts. That is why those who cleave to Him are alive.
+Those who cleave to God live as long as their cause is, and it is never absent.
 
 @.
 And in this matter, “son” (בן) is from the word for understanding (בינה) and for being made to understand (הבנה); and understand (הבן) this.

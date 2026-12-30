@@ -38,7 +38,7 @@ And so everything that exists besides Him, blessed be He, is called an angel, ev
 @| שלוחיו ומלאכיו ועבדיו
 And this is the truth: that all is from Him, blessed be He, and all are His messengers and His angels and His servants.
 
-What does harm has no authority of its own either. In Job the Satan is counted with the sons of God, and so he too is called an angel {{moreh 3.22.8}}. And when a deed passes from messenger to messenger, it remains the deed of the Sender:
+What does harm has no authority of its own either. A demon, for him, is whatever has [“this low matter”]{he="זה החמר השפל" at="maf 2.12"} and ends in destruction, and it too is a messenger. And when a deed passes from messenger to messenger, it remains the deed of the Sender:
 
 > … And in this way every act in existence is ascribed to God, even if it was done by whichever of the nearer agents did it … {{moreh 1.69.4}}
 
