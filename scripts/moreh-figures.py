@@ -748,7 +748,28 @@ def kise():
     return svg(640, 640, body)
 
 
+def zachor():
+    """זכור, whole and dark, over נשכח, which thins out line by line as it sinks: "לזכור את נשכח" (סתרי תורה 6.15)."""
+    c, r, line = 320, 300, 322
+    d = lambda ps: "".join("M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in p) + "Z" for p in ps)      # noqa: E731
+    half = lambda y: math.sqrt(max(r * r - (y - c) ** 2, 0))      # noqa: E731
+    up, down = outline("זכור", 236, c, line - 34), outline("נשכח", 214, c, line + 196)
+    ys = [q[1] for q in (p for g in down for p in g)]
+    top, bottom = min(ys), max(ys)
+    body = [f'<defs><clipPath id="down"><path d="{d(down)}"/></clipPath></defs>', f'<path d="{d(up)}" fill="{INK}"/>',
+            f'<path d="M{c - half(line):.1f} {line}H{c + half(line):.1f}" stroke="{INK}" stroke-width="1.4"/>', '<g clip-path="url(#down)">']
+    y = top
+    while y < bottom:                                  # dark at the line, a thread at the bottom
+        deep = (y - top) / (bottom - top)
+        body.append(f'<path d="M40 {y + 4.5:.1f}H600" stroke="{INK}" stroke-width="{7.2 * (1 - deep) ** 1.15 + 0.7:.2f}"/>')
+        y += 9
+    body += ['</g>', f'<circle cx="{c}" cy="{c}" r="{r}" fill="none" stroke="{INK}" stroke-width="1.6"/>',
+             f'<circle cx="{c}" cy="{c}" r="{r + 8}" fill="none" stroke="{SOFT}" stroke-width="0.7"/>']
+    return svg(640, 640, body)
+
+
 if __name__ == "__main__":
+    (OUT / "kuntresim" / "figures" / "shaar-04.svg").write_text(zachor(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-03.svg").write_text(kise(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-01.svg").write_text(mayim(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-02.svg").write_text(migdal(), encoding="utf-8")

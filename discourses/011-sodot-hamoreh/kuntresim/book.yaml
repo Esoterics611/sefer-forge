@@ -26,6 +26,9 @@ covers:                            # the front of each pamphlet: a picture from 
   3:
     figure: figures/shaar-03.svg
     line: {at: sitrei 5.10, text: "סוד הכסא וסוד הלוחות"}
+  4:
+    figure: figures/shaar-04.svg
+    line: {at: sitrei 6.15, text: "לזכור את נשכח"}
 backs:                             # the outside of each pamphlet: lines of the secret itself, each printed inside (CLAUDE.md, "back page"); chosen by Claude
   1:
     lines:
@@ -78,6 +81,27 @@ backs:                             # the outside of each pamphlet: lines of the 
       - at: sitrei 5.10
         text: "והם יגלו לך סוד הכסא וסוד הלוחות"
         breaks: ["סוד הכסא"]
+    qr: "qr-sefer-forge-he.svg"
+    brand: "ספר פורג׳"
+    tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"
+  4:
+    lines:
+      - as: lead
+        at: sitrei 6.15
+        text: "היות כל אדם כמו ישן מן סתרי תורה, ובא המעורר בקול שופר"
+        breaks: ["ובא המעורר"]
+      - as: bhead
+        at: sitrei 6.13
+        text: "כפי דעתנו אותו ידע גם הוא אותנו"
+        breaks: ["ידע גם"]
+      - at: sitrei 6.14
+        text: "כי המצוה היא כגוף וההבנה עליה כנפש"
+        breaks: ["וההבנה עליה"]
+      - at: sitrei 6.13
+        text: "כי כל אוהב ירא, ולא כל ירא אוהב"
+        breaks: ["ולא כל"]
+      - at: nefesh 6.18
+        text: "שכמו שבאף מכה באף מרפא"
     qr: "qr-sefer-forge-he.svg"
     brand: "ספר פורג׳"
     tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"
