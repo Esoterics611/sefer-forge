@@ -21,6 +21,10 @@ dotted line. No preface: the first line of the pamphlet is the Rambam's.
 6. **A reader who did not write it** (`prompts/critic-reading.md`): his findings in `critic-NN.md`, each answered.
 7. **Print, proof, every page read** (`read-through.md`), then to him.
 
+**Each secret stays its own pamphlet, its own PDF; they are not joined into a book** (Ronnie, 2026-12-30: "keep these as individual kuntresim, not a single book").
+**Lean**: a correction of meaning does not need a quotation beside it if a plain sentence says it; the proof stands in `milim-NN.md`. After its critic סוד א had grown from 1,668 words of explanation
+to 2,009, and from 44 addresses to 78 (Ronnie, the same day: "are you overdoing it now?").
+
 **From secret ב on** (Ronnie, 2026-12-30): "do it for the entire discourse, carefully, break it up into parts if you want ... the exact same treatment"; one at a time, each sent to
 him when it is done, the next begun without waiting. **The wordings run on in one paragraph, a bullet before each** ("instead of the meanings of the words being
 bullets [dropping down] ... in bullets but rolling along in a paragraph to take up less space"): in the file each is still its own paragraph
