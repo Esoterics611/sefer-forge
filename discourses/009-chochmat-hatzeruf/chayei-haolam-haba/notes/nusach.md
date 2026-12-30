@@ -15,3 +15,6 @@ final letters, from the typed copy, the same words · 37-90, the 54 lines, as ch
 Left out: notes of Gross's that only do a sum over again or say "not clear"; his short glosses and verse references stay in ( ).
 Found on his p. ב and missing until now: the table after the prayer (4), with the letters by their vowels.
 The stops in the end of 246, 247 and 248 are the editor's; Gross has none there.
+
+- The sixth Name, last word of its third part (paragraphs 145-147): Gross prints דין; the letters of the house it comes from require דיו, and so it is printed (moved here from the page, 2026-12-30).
+- The circles of אהי"ה, the fifth to the tenth (paragraph 214-216): in Gross (pp. צד-צה) the order of their beginnings differs from the circles of יהו"ה, and so they are printed (moved here from the page, 2026-12-30).

@@ -179,9 +179,9 @@ State: ☐ to write · ◐ written · ☑ checked.
 | # | Chapter | What | Findings | State |
 |---|---|---|---|---|
 | 301.1 | 1-10 | the מבוא and סיכום of each chapter out | 20 paragraphs; every reckoning still holds (551 phrases, 71 sums) | ☑ |
-| 302.1 | opening, 1-5 | read by one who did not write it | `critic-1.md` | ◐ |
-| 302.2 | 6-7 | the same | `critic-2.md` | ◐ |
-| 302.3 | 8-10 | the same | `critic-3.md` | ◐ |
-| 303.1 | all | every finding looked up and answered, lean |  | ☐ |
+| 302.1 | opening, 1-5 | read by one who did not write it | `critic-1.md` | ☑ |
+| 302.2 | 6-7 | the same | `critic-2.md` | ☑ |
+| 302.3 | 8-10 | the same | `critic-3.md` | ☑ |
+| 303.1 | all | every finding looked up and answered, lean |  | ◐ |
 | 304.1 | all | print, proof, every page looked at |  | ☐ |
 | 305.1 | all | the site: pages, captions, PDF |  | ☐ |
