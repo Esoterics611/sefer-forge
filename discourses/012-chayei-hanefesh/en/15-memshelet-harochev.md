@@ -18,7 +18,7 @@ In each verse there are two halves, and they can be set one against the other:
 | “Your kingship is a kingship of all the worlds” (Psalms 145:13) | “and Your rule is in every generation” |
 | “This is My name forever” (Exodus 3:15) | “and this is My remembrance from generation to generation” |
 | “LORD, Your name is forever” (Psalms 135:13) | “LORD, Your remembrance is from generation to generation” |
-| “has set His throne firm” (Psalms 103:19) | “and His kingship rules over all” |
+| “and His kingship” (Psalms 103:19) | “rules over all” |
 
 On one side stands what is forever, the Name and the kingship. On the other stands what goes out from it to every generation, the remembrance and the rule.
 

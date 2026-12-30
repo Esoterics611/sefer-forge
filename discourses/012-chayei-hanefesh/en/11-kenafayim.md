@@ -42,4 +42,4 @@ In this same psalm it is said, “and under His wings you shall shelter” (Psal
 
 > … the word was lent to everything that stands at rest and does not change … {{moreh 1.11.1}}
 
-He who sits in the hiding place of the Most High is one who stands there and does not change. The shade he leaves to the reader.
+He who sits in the hiding place of the Most High is one who has become holy, and answers “holy” with the angels {{sitrei 11.7}}.

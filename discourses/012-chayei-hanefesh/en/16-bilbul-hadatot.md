@@ -95,8 +95,6 @@ And in four of them the whole matter of Gemara is found, and in two of them this
 @| ואפילו בהיותם הפכים
 For it is a gathering of many opinions, which at times differ by a small difference and by a great difference, until they become opposites, and both these and those are written. It is said in the course of the words, “These and these are the words of the living God,” even when they are opposites.
 
-The Mishnah, in its six orders, is the words of Rabbi Judah the Prince, and the Gemara is what was born of them. Two opposite opinions were written one beside the other, and both are called the words of the living God. So one who comes to know what he is to do cannot know it from what is written alone.
-
 ## Habit Becomes Nature
 
 @nefesh 16.3 עד: ולפעמים יקבלו הפכו
@@ -111,8 +109,6 @@ And this is a cause for a nation to be divided into two nations whose opinions a
 And anyone who questions one of those received things is with them a heretic and an unbeliever; until it follows from this that the nations hate one another with the utmost strife, as if mankind had become two kinds, or more, by the number of the nations.
 
 ![One nation becomes two](figures/n16_minhag.svg)
-
-A custom that has been grown used to no longer looks like a custom. It looks like nature, and from there it is a short way to saying that it is from God. One who grew up in the opposite custom feels the same, and is as sure. So the question sounds to each of them like heresy.
 
 @| מינים רבים
 And in this they come near to being like the animals that do not speak, whose forms differ, and for this reason they have many kinds.
@@ -155,8 +151,6 @@ In the beginning “the whole earth was one tongue” (Genesis 11:1), and after 
 
 @| בפרק כ"ט
 For when a man hears a tongue that he has not grown used to speaking, he recognizes at once that this speaker is a living being that speaks in act; only he will not understand anything of him, except that he speaks. And this makes it follow that he does not know his intention, as the Rav, of blessed memory, recorded in the second part, chapter 29.
-
-Man is “the living being that speaks,” and speech sets him apart from the beast. One who hears a strange tongue knows that a man is speaking before him, and does not know what he intends. So the nations became to one another as if they did not speak.
 
 ## Strife and Those Who Decide
 

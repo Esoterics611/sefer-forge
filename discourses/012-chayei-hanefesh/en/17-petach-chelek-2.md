@@ -59,14 +59,12 @@ They are old in years and children in mind, for the picture they hold is the pic
 @| דמיוני שוא
 And why does he not ask what his end is in this existence, and by what road he should walk in it; and whether he will die on the day of his death, and now he is alive, or whether he will live on the day of his death, and now he is dead? But in all of these the imaginings of falsehood have been enough for him.
 
-Two possibilities lie on the scales. By the one, a man is alive now, and on the day of his death he will die. By the other, he is dead now, and on the day of his death he will live. The one who is alive already, and will not die even on the day of his death, is the one who has the life of the soul, and that is intellect and knowledge and kindness and righteousness. Of this it is said, “The righteous even in their death are called living, and the wicked even in their life are called dead” {{nefesh 10.11}}.
+Two possibilities lie on the scales. By the one, a man is alive now, and on the day of his death he will die. By the other, he is dead now, and on the day of his death he will live. The one who will live on the day of his death is the one who brought his power out to act {{otzar 12.50}}. Of this it is said, “The righteous even in their death are called living, and the wicked even in their life are called dead” {{nefesh 10.11}}.
 
 ## Books, a Ladder and Wings
 
 @| ישימו אותו בחדרי לבם
 And if this evil and repulsive mishap has befallen the wise, how should it not befall the simple, who are taken in all at once by the senses, and of whom it is said, “The simple man believes everything” (Proverbs 14:15)? For without doubt these and those like them take whatever they hear, as soon as their imagination pictures it, and put it at once into the chambers of their heart.
-
-In Hebrew the simple (פתאים), the ones taken in (נפתים) and “all at once” (פתאום) are three words of one sound. What they heard enters their heart at the moment when the imagination has pictured it, and it has not passed through the intellect.
 
 @| או במה ילמד
 And it is for them a secret that was received, hidden in the picture, that God learns from books which human beings composed. And I do not know by what ladder and on what feet the books went up to heaven, and wings they have none. And [the Rav] said that He has no books from which to learn or from which to teach.
@@ -105,14 +103,12 @@ And with all of these, which awaken a man, and many like them in the two true To
 ## The Soul Has No Mouth
 
 @| וכל שכן המת
-Now our eyes see that bodies are buried under the dust, and we know from what we have received that things which served a commandment are thrown away, and things which served what is holy are hidden away. How then shall we think that this body, which has been hidden away, receives recompense or punishment? For a living donkey does not receive recompense or punishment, like the beasts, and all the more a dead one.
+Now our eyes see that bodies are buried under the dust, and we know from what we have received that things which served a commandment are thrown away, and things which served what is holy are hidden away. How then shall we think that this body, which has been hidden away, receives recompense or punishment? For the living matter does not receive recompense or punishment, like the beasts, and all the more a dead one.
 
-When their use is over, things which served a commandment are thrown away and things which served what is holy are hidden away, and they have no reward. The body is hidden away in the grave like a vessel that served something holy. The living donkey walks and feels, and it has no reward and punishment, because it has no mind {{nefesh 40.2}}. The body by itself has no mind either, and the dead body does not even feel.
+When their use is over, things which served a commandment are thrown away and things which served what is holy are hidden away, and they have no reward. The body is hidden away in the grave like a vessel that served something holy. “The living matter” is the body: it has no mind, and so it has no reward and punishment, like the beasts {{nefesh 40.2}}.
 
 @| סם המות ובעדם מת
 And how can anyone think that he will eat of the apples of the Garden of Eden after his death? For it is said in what we have received that because the first man ate of them while he was alive they were a drug of death to him, and on their account he died.
-
-His objection comes from within the story itself: the fruit by which the first man died cannot be the food of the dead in a world that is all life.
 
 @| בטל כל זה ממנה
 And if someone says, “The soul will eat them,” it is easy to picture that it cannot be so; for the soul has no mouth, and no teeth, and no tongue, and no gullet, and no windpipe, and no belly, since all of this has already ceased from it.

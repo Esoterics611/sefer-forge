@@ -74,7 +74,7 @@ The tenth is the last, and it holds the nine before it. On the tablets the one t
 @| וזהרו המתפשט באויר
 But know that when they said “by the finger of God” of the magicians, and Onkelos translated it as “a blow,” that is, it is a blow, this is because the creature is created in the secret of the rainbow; and its matter and its color are known, that they are from the flash of the sword, from the sun and from its sparks and from its light and its radiance that spreads in the air.
 
-In Egypt too the magicians said “the finger of God” (Exodus 8:15), and there Onkelos did not leave the finger, and translated “a blow.” So with the tablets he left it on purpose. The “creature” is the louse, which the magicians could not create {{nefesh 6.11}}. It was made, like the rainbow, from the light and the color of the sun, which spread in the air. So there too the finger is tied to color:
+In Egypt too the magicians said “the finger of God” (Exodus 8:15), and there Onkelos did not leave the finger, and translated “a blow.” So with the tablets he left it on purpose. The “creature” is the louse, which the magicians could not create {{nefesh 6.11}}. The rainbow is made [“from the sparks of the sun when they strike the cloud”]{he="מניצוצי השמש בהכותם בענן" at="otzar 5.2"}, and the color of the low beings too comes from the sun. So there too the finger is tied to color:
 
 @| אדמדמת לבנה
 And by it the low beings receive color, and the radiance of the sun that acts by a finger, as it is said, “And the appearance of the glory of the LORD” (Exodus 24:17), and what follows. And the color of the four known tablets: red, black, reddish, white.
@@ -102,7 +102,7 @@ For from the blood man lives by a living soul, “for the blood is the soul” (
 @| כן צריך שתבין סתרי תורה לפי הקבלה
 And also, “the blood, by the soul, atones” (Leviticus 17:11), and “a soul for a soul” (Exodus 21:23). And from the ink man speaks, by the understanding soul. So you must understand the secrets of the Torah by the tradition.
 
-There are in man two souls, and two writings. The blood gives life to the body, and in it is the living soul, which an animal has too. The ink, the written Torah, brings the understanding soul to speak and to understand. This is the end for which the tablets were written, “to give life to our souls by His Torah.”
+Two of man’s souls are named here, and two writings. The blood gives life to the body, and in it is the living soul, which an animal has too. The ink, the written Torah, brings the understanding soul to speak and to understand. This is the end for which the tablets were written, “to give life to our souls by His Torah.”
 
 @.
 And the witness is that in the commandment of the fringes, and the commandment of tefillin, and many commandments, there comes the matter of remembrance.

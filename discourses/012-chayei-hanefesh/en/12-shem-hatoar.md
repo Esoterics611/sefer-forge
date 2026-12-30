@@ -285,7 +285,7 @@ And of the fathers it said, “The LORD, the God of your fathers, the God of Abr
 
 > … it is written, “This is My name forever (לעלם), and this is My remembrance from generation to generation.” The Holy One, blessed be He, said: Not as I am written am I read. I am written with *yod he*, and I am read with *alef dalet*. {{pesachim 50.1.21}}
 
-The word לעלם is written here without the letter *vav*, and so one can hear in it “to hide” (להעלים): the Name that is written is hidden, and the remembrance is what is said in every generation. In the verse before, the same wording comes: “So shall you say to the children of Israel, I will be has sent me to you” (Exodus 3:14). Both names send Moses in the same words.
+The word לעלם is written here without the letter *vav*. The people understand from it that the Name is to be hidden; the secret is a word of height, [“to raise them”]{he="לעלה אותם" at="or 7.3"}: to raise the letters of the Name by saying them. In the verse before, the same wording comes: “So shall you say to the children of Israel, I will be has sent me to you” (Exodus 3:14). Both names send Moses in the same words.
 
 @| הגאולה באה
 And it is known that this prophecy was for Moses our teacher, peace be upon him, the beginning of his prophesying, and it came to him to make known the redemption of Israel, that is, the going out from Egypt. And God taught us that by the knowledge of His name redemption comes.
@@ -293,7 +293,7 @@ And it is known that this prophecy was for Moses our teacher, peace be upon him,
 @| הוא מגדל מציאותו
 And so the Name, when it is spoken in full, comes in number to דם (blood), the blood of the redemption. For He is in truth the redeemer of the blood from the hand of one who has killed by mistake, since for this a man goes into exile (גולה); and every body that imagines (גוף מדמה) is a body from the blood, by which it makes its being grow.
 
-In the Torah the redeemer of blood pursues one who has killed, and one who killed by mistake goes into exile, to his city of refuge (Numbers 35:19; 35:25). Here God is the Redeemer. When the letters of His name are read out in full, their number is the number of “blood,” and also of “goes into exile.” The imagining power is a power of the body {{moreh 2.36.5}}, and the body grows from the blood. The body lives by the blood, and the soul is in it: “for the blood is the soul” (Deuteronomy 12:23). So He who redeems the blood redeems the soul.
+In the Torah the redeemer of blood pursues one who has killed, and one who killed by mistake goes into exile, to his city of refuge (Numbers 35:19; 35:25). Here God is the Redeemer. When the letters of His name are read out in full, their number is the number of “blood,” and also of “goes into exile.” The imagining power is a power of the body {{moreh 2.36.5}}, and the body grows from the blood. The body lives by the blood, and the soul is in it: “for the blood is the soul” (Deuteronomy 12:23). The redeemer is born in the soul of the one who grasps: [“the son who is hinted at, called Messiah and redeemer of the blood”]{he="הבן הנרמז הנקרא משיח וגואל הדם" at="maf 2.105"}.
 
 ::: {.heshbon}
 - **44** = יוד הא וו הא (the letters of the Name in full) · דם (blood) · גולה (goes into exile)
@@ -342,7 +342,7 @@ And this is what comes in the Song of Songs, of the true redemption, four times:
 @| דרכי הגאולות:
 And these are the true oaths, to uphold the love from their side; and every oath tells of knowing the matter, and of a will that is upheld without change, and of bringing one’s wish to completion. And because the redemptions are four, the oaths were four. And these are the ways of the redemptions:
 
-Redemption comes from God, and the love must also be upheld from the side of the redeemed. So they are put under oath. An oath says three things: that the one who swears knows the matter, that his will stands and does not change, and that he will bring his wish to completion.
+Redemption comes from God, and the love must also be upheld from the side of the redeemed. So they are put under oath. The known oath by the Name is its recitation {{chayei 1.240}}.
 
 @nefesh 12.7 עד: לוקח מאתך" (מלכים ב' ב' י')
 bringing out, and rescuing, and redeeming, and taking. And taking is higher than all of them. And it said, “with glory You will take me” (Psalms 73:24); “He will take me, *Selah*” (Psalms 49:16); “for God took him” (Genesis 5:24); “if you see me taken from you” (2 Kings 2:10).
@@ -375,8 +375,6 @@ The gazelles and the hinds of the oath are two powers. צבי, an animal light o
 @| בהן אם ואם
 These powers, then, are will and strength, that is, wish and might, and they are two attributes that in truth turn about; and both of them are masters of the oath of love. And so the second oath came to strengthen this. And in these two there came “if” (אם) and “if.”
 
-The will moves and the strength upholds, and a love that is sworn to needs them both.
-
 ## If and What
 
 @| והגדה מורה בזה
@@ -401,7 +399,7 @@ The letters of אם and מה are two *mems*, a *he* and an *alef*, and these spe
 @| לזה השם וזה השם כופו לזה השם
 And so is the meaning in the secret of the two of them together, or the reverse: for they are כ"ו (twenty-six), it is כ"ו; this bends (כופו) that, and that bends this. And understand this: that is, the two names, for this name bends that name, and that name bends this name.
 
-*Elohim* is the name of the attribute of justice, and the Name that is His alone is the name of the attribute of mercy. Each of them bends the other, as the justice in Egypt turned to mercy. The number of כופו, “bends it,” is the number of the two together, and its letters are the two numbers themselves, כ"ו (twenty-six) and פ"ו (eighty-six).
+*Elohim* is the name of the attribute of justice, and the Name that is His alone is the name of the attribute of mercy. What is judged by the attribute of justice does not stand unless the attribute of mercy is joined with it {{maf 2.25}}. The number of כופו, “bends it,” is the number of the two together, and its letters are the two numbers themselves, כ"ו (twenty-six) and פ"ו (eighty-six).
 
 ::: {.heshbon}
 - **86** = מם הא (the letters mem and he, spelled out) · אלהים (Elohim)
@@ -435,7 +433,7 @@ Now the angel came after this teaching with which He taught Moses; that is, afte
 @| יהוה יביט
 And in reward for the hiding of his face he was granted a shining face; and in reward for “he was afraid to look” he was granted “and he looks upon the likeness of the LORD” (Numbers 12:8).
 
-The “shining face” is the light that shone from the face of Moses (Exodus 34:30), and it is his reward for hiding it {{berakhot 7.1.32}}. To hide the face is to fear breaking in. One who comes to know God first learns, and mends his traits, [“and stands until he rises step by step”]{he="ויעמוד עד שיעלה ראשון ראשון" at="moreh 1.5.2"}.
+The “shining face” is the light that shone from the face of Moses (Exodus 34:30), and it is his reward for hiding it {{berakhot 7.1.32}}. Moses feared [“lest the picture of the imagination make him sin”]{he="שמא יחטיאנו הציור הדמיוני" at="maf 2.7"}: lest his imagination picture for him what he was looking at.
 
 ## The Throne and the Angel
 

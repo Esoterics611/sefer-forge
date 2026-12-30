@@ -83,7 +83,7 @@ With the higher soul they are called the attribute of justice and the attribute 
 @| ובכח מצדינו
 And the higher soul is called the Assembly of Israel, whose providence is over us always, over all of us together and over each of us apart, in act on her side and in potential on our side.
 
-“The higher soul” is the soul that rules over both traits, and she is one soul for all of Israel; that is why her name is the Assembly of Israel. She watches always, over all and over each one: this is “in act on her side” {{nefesh 18.3}}. To receive her watching depends on one who is ready for it, and this is “in potential on our side” {{nefesh 18.3}}.
+“The higher soul” is a power of intellect, called an assembly because she gathered all speech under her; and she is [“the one between us and God”]{he="האמצעית בינינו ובין ה'" at="sitrei 29.6"}. She watches always, over all and over each one: this is “in act on her side” {{nefesh 18.3}}. To receive her watching depends on one who is ready for it, and this is “in potential on our side” {{nefesh 18.3}}.
 
 @| נושא עון ופשע וחטאה
 For it cannot be that a man is righteous and wicked together at one time. That is why God is one who bears “iniquity and transgression and sin” (Exodus 34:7).
@@ -136,7 +136,7 @@ And so there are four camps of the Shechinah, Gabriel, Michael and Uriel, Raphae
 @| והיכל הקודש באמצע והבן זה
 And so there are six ends, for ever and ever, above and below, before and behind, right and left, and the holy palace is in the middle; and understand this.
 
-In the wilderness four camps lay toward the four directions, and the Tent, with the camp of the Levites, was in the middle (Numbers 2:17). “The fifth direction” is the middle, which is neither on the side of the east nor on the side of the west. So too with the six ends: they are what a body has, above and below, right and left, and of the holy palace in the middle of them it is said, [“and it bears them all”]{he="והוא נושא את כולן" at="sy 4.3"}. The Tabernacle, then, pictures in a place what was said above of the cleaving, which is to no side at all.
+In the wilderness four camps lay toward the four directions, and the Tent, with the camp of the Levites, was in the middle (Numbers 2:17). “The fifth direction” is the middle, which is neither on the side of the east nor on the side of the west. So too with the six ends: they are what a body has, above and below, right and left, and of the holy palace in the middle of them it is said, [“and it bears them all”]{he="והוא נושא את כולן" at="sy 4.3"}. The holy palace in the middle is [“the thought that is in the speaking soul”]{he="המחשבה שבנפש המדברת" at="maf 2.19"}.
 
 @| הנפרדות מכל חומר
 For there are the majesty and the beauty and the splendor and the light and the glory and the honor. And there is the delight of the souls, which delight in grasping the higher forms that are separate from all matter.
@@ -154,7 +154,7 @@ And therefore I let you know that what keeps a man from grasping is matter, whic
 @| באספקלריה המאירה
 And all the prophets look through an *aspaklaria* that does not give light, and Moses our teacher, peace be upon him, looked through the *aspaklaria* that gives light.
 
-*Aspaklaria* is the glass through which one sees, or in which one sees. Here it is the matter of the man himself: the clearer it is, the more the light passes through it. This was said of the prophets and of Moses in the Talmud {{yevamot 49.2.10}}.
+*Aspaklaria* is the glass through which one sees, or in which one sees. Here it is matter, the higher, which is like light, and the lower, which is like darkness: into the lower all the prophets looked, and Moses into the one that shines {{sitrei 32.14}}. This was said of the prophets and of Moses in the Talmud {{yevamot 49.2.10}}.
 
 @| ועל כן שם הנבואה מראה
 And the word for a mirror in a foreign tongue is *aspaklaria*, and the word for honor in a foreign tongue is *cloria*, and so the word for splendor in a foreign tongue is *claro*. And therefore the name of prophecy is “vision” (מראה).
@@ -247,7 +247,7 @@ And those who are like men are the ones of the soul, and they are called those i
 @.
 And those who are like the others are the ones of the body, and they are called wholly wicked, and of them it was said, “The wholly wicked are written and sealed at once for death, and go down to the pit of destruction.”
 
-“The ones of the soul” are those who live in the powers of the soul, and whose intellect has not yet gone out to act. “The ones of the body” are those who live the life of the body, and “the others” whom they are like are the demons. Those in between are not a fixed kind: they become angels or demons, and this depends on their merit. Those who are judged go down, [“and they cry out and come up”]{he="ומצפצפין ועולין" at="rosh 17.1.1"}. And a man’s descent from the sons of Shem, Japheth or Ham does not close him in his place either: it is in his hand to go out of one nation and to come into another {{nefesh 18.9}}.
+“The ones of the soul” are those who are busy with the commandments, and “the ones of the body” those who are busy with bodies only {{otzar 3.89}}; “the others” whom they are like are the demons. Those in between are not a fixed kind: they become angels or demons, and this depends on their merit. Those who are judged go down, [“and they cry out and come up”]{he="ומצפצפין ועולין" at="rosh 17.1.1"}. And one man can be all three, by his deeds {{otzar 3.89}}.
 
 ## Three Worlds: The Lower World
 
@@ -451,7 +451,7 @@ And of this our Sages, of blessed memory, said, “Do not trust in yourself unti
 @.
 And they said in the tractate Rosh Hashanah, “Let a man always make himself as if he were one in between, that is, half of him guilty and half of him with merit. If he has done one transgression, he has tipped himself and the whole world to the pan of guilt. If he has done one commandment, he has tipped himself and the whole world to the pan of merit.”
 
-When the two pans are equal, one deed tips them. The Talmud explains how the deed tips the world as well: the world is judged by its greater part, and the single man is judged by his greater part {{kiddushin 40.2.2}}. One who sees himself in the middle knows that the next deed decides.
+When the two pans are equal, one deed tips them. The scale tips when one inclination overcomes the other: a man whose good inclination has overcome tips himself and the whole world to the scale of merit {{sitrei 40.10}}.
 
 ## The Flame of the Sword and the Dew
 

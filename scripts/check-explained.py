@@ -90,13 +90,14 @@ def pieces(path: Path) -> list[tuple[str, str]]:
 
 
 def check(path: Path, show: bool = False) -> list[str]:
+    # A passage that is plain may stand with nothing under it (Ronnie, 2026-12-30: "your explanation should not explain if it is not necessary"). Until then this check
+    # refused a bare passage, and so it made the writer explain plain words: "לזולתו: למישהו אחר".
     bad, rows = [], []
     above, section, bare, taken, said = "", "", [], 0, 0
     closed = True
     bolds: list[str] = []
     for kind, t in pieces(path):
         if kind == "head":
-            bad += [f"no explanation under: {x[:70]}…" for x in bare]
             above, section, bare, closed = "", "", [], True
         elif kind == "text":
             if closed:
@@ -107,7 +108,6 @@ def check(path: Path, show: bool = False) -> list[str]:
         elif kind == "plain":
             bare = []
         elif kind == "end":                            # pieces that share a block: each of them must have something opened in it
-            bad += [f"nothing in it is explained: {x[:70]}…" for x in bare if not any(b in letters(x) for b in bolds)]
             bare, bolds, closed = [], [], True
         elif kind == "biur":
             bolds += [letters(y) for x in re.findall(r"\*\*(.+?)\*\*", t) for y in x.split("…") if letters(y)]
@@ -123,7 +123,6 @@ def check(path: Path, show: bool = False) -> list[str]:
                 if len(cw) >= 3 and share >= 0.5:
                     bad.append(f"repeats the text ({share:.0%} of its words stand in it): {bold} → {gloss.strip(' :.')[:90]}")
                 rows.append(f"  {share:4.0%}  {bold} → {gloss.strip(' :.')[:110]}")
-    bad += [f"no explanation under: {x[:70]}…" for x in bare]
     if show:
         print("\n".join(rows))
         print(f"{len(rows)} wordings explained; {taken} of the text's {said} words taken up ({taken / max(said, 1):.0%})")
@@ -254,5 +253,5 @@ if __name__ == "__main__":
         print("\n".join(out))
         sys.exit(1 if out else 0)
     out = [x for a in sys.argv[1:] if not a.startswith("--") for x in check(Path(a).resolve(), "--all" in sys.argv)]
-    print("\n".join(out) or "every wording explained stands in the text, none repeats it, no piece is left bare")
+    print("\n".join(out) or "every wording explained stands in the text, none repeats it")
     sys.exit(1 if out else 0)

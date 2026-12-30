@@ -109,7 +109,7 @@ Now when you set the name אהו״י by itself, there remains of the letters so 
 @.
 And know that your whole soul is in God, and your soul is from these; and as there is divinity in the world, so there is divinity in them too. And now I will let you know the intention of the hidden matter.
 
-“The beginning of your forming” is the beginning of the making of man: the four letters of the Name are in man as they are in all, and “your soul is from these” {{nefesh 13.3}}. So what a man can understand of God begins with what is hidden in himself.
+“The beginning of your forming” is the beginning of the making of man: the four letters of the Name are in man as they are in all, and “your soul is from these” {{nefesh 13.3}}. The soul comes from the letters, and there is divinity in them.
 
 ## Half the Name Is the Whole Name
 
@@ -174,7 +174,7 @@ Man knows his world with two instruments, with the thoughts of the heart and wit
 @nefesh 13.5 עד: כאשר אגלה סודו
 And know that every thing that is, its form is by the name imprinted in it, for the name is its form, and it is its name and its remembrance, as I will reveal its secret.
 
-Form is what the thing is. The true name of a thing says what it is, and so one who knows its name knows what it is.
+Form is what the thing is. The name here is not one given to the thing after it was made. It is imprinted in it, and the form is by the name.
 
 @| לא נכתב שם זה כלל
 Here I have let you know these four letters, which are אהו״י: from them is the Name of the essence. But that they themselves, the four of them, should be a name, this name is not written at all.
@@ -195,7 +195,7 @@ And this is the sign for you. Know that this Name is called explicit (מפורש
 @| בחשק שלם שישיגהו
 For the letters אהו״י are exchanged one for another; and its meaning is: He will be desired by the one who desires, with a whole desire to grasp Him.
 
-The word מפורש says two things: explained, from “explanation” (פירוש), and set apart, from “one who keeps apart” (פורש). This Name explains to man what he is able to know, and in it too it is said that God is set apart from all that is not He. And יא״ו he explains as a word of desire: when a man knows the Name, his desire goes to God {{nefesh 12.2}}.
+The word מפורש says two things: explained, from “explanation” (פירוש), and set apart, from “one who keeps apart” (פורש). This Name explains to man what he is able to know, and it is set apart from the other names as the holy of holies is from the holy. And יא״ו he explains as a word of desire: when a man knows the Name, his desire goes to God {{nefesh 12.2}}.
 
 @| ד') "הללו יה" (תהלים)
 And here it is divided into two matters. The one is found written in the Torah, the Prophets and the Writings, and it is י״ה: “for a hand is upon the throne of *Yah*” (Exodus 17:16), “My strength and my song is *Yah*” (Exodus 15:2), and so, “for in *Yah* the LORD is an everlasting rock” (Isaiah 26:4), “Praise *Yah*” (Psalms).

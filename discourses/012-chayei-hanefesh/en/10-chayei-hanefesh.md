@@ -164,8 +164,6 @@ And therefore those words of affirmation came together in the morning prayer, th
 @| איך מעיד שהוא אמת
 And the word “true” came several times more, up to “who redeemed Israel.” And if a man has not completed this matter and has not established it, how does he testify that it is true?
 
-One who says “true” is a witness, and a witness testifies to what he knows.
-
 @| תהיה הודעתך אמת ואם לאו לאו
 So in the evening prayer too there came wonderful affirmations, and testimonies wonderful and awesome. And of this kind is everything of the sort that came in all the prayers: you need to acknowledge what has been established for you by proof, and then your acknowledgment will be true; and if not, it will not.
 
@@ -379,8 +377,6 @@ In a living body there are two kinds of powers:
 | When the soul departs | they depart with it at once | they stay on with the body |
 | And after that | | they depart, and the body comes apart into its elements |
 
-The powers of the elements are found in a dead body too, and they are not alive. Life came to the body from the thing that is added to it. The soul is the lamp, and sense and thought are its light.
-
 ## The Instruments of Intellect and of Tradition
 
 @| חזקים מאד יותר מאלו
@@ -517,7 +513,7 @@ And the living body is [the dead one], the wicked one, for from it wickedness co
 @.
 And the living soul, which understands, is the righteous one, and it stands and is everlasting in its being alive, and from it righteousness comes, that is, from the form, which is of the soul and of the intellect, as the Rav, the Rambam, of blessed memory, hinted in the third part, in chapter 8. And from the places about which I have awakened you to these things you will understand the whole intention.
 
-The living body is called dead, because the life in it is not its own, and departs from it. In the chapter to which he points it is written:
+The living body is called dead, for it [“does not live at all, as your clothes do not live, but it moves with your soul”]{he="אינו חי כלל כמו שאין בגדיך חיים, אבל מתנועע עם נפשך" at="nefesh 40.2"}. In the chapter to which he points it is written:
 
 > … And all of a man’s transgressions and sins follow only from his matter, which perishes, and not from his form; and all his virtues follow only from his form … {{moreh 3.8.3}}
 
