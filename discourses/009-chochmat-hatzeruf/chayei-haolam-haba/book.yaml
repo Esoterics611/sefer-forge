@@ -33,6 +33,7 @@ back:                      # the outside of the last page: the text's own lines 
   tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"
 main: chayei
 nusach: nusach.txt
+tight: [1, 5, 10]        # set a hair closer: a page of three lines, a figure carried over, a heading left at the foot
 parts:
   - numbered: false
     files: [00-petach.md]

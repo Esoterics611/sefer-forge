@@ -284,6 +284,11 @@ h2.newpage { break-before: page; }
 .toc.many li { font-size: 11.6pt; line-height: 1.17; margin: 0 0 0.15mm; }
 .toc.many li.part { font-size: 13pt; margin: 2.2mm 0 0.6mm; }
 /* a chapter that would end on a page of two or three lines, set a hair closer (`tight:` in book.yaml) */
-.chapter.tight { line-height: 1.655; }
-.chapter.tight p { margin-bottom: 2.7mm; }
-.volume .chapter.tight .nusach { line-height: 1.675; }
+.chapter.tight { line-height: 1.6; }
+.chapter.tight > p { margin-bottom: 2.4mm; }
+.volume .chapter.tight .nusach { line-height: 1.64; }
+.volume .chapter.tight .nusach:not(.cols):not(.shir) p { padding-bottom: 1.6mm; }
+.volume .chapter.tight .nusach:not(.cols):not(.shir) p:last-child { padding-bottom: 0.4mm; }
+.chapter.tight h2 { margin-top: 7mm; }
+.volume .chapter.tight .nusach.shir:has(p:nth-of-type(14)) { break-inside: auto; }        /* a long song may turn the page, rather than leave half of one empty */
+.volume .chapter.tight .nusach.shir p { break-inside: avoid; }

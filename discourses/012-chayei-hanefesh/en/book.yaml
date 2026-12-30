@@ -3,7 +3,7 @@
 # -> output/course/chayei-hanefesh-en.pdf, or chayei-hanefesh-en-NN.pdf (one chapter). Terms: ../notes/terms.md.
 name: "chayei-hanefesh-en"
 lang: en
-tight: [21, 30]      # set a hair closer: they would end on a page of four lines
+tight: [23, 34, 36]      # set a hair closer: they would end on a page of two or three lines
 base: ../he
 title: "The Life of the Soul"
 hebrew_title: "חיי הנפש"

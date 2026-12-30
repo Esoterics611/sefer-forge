@@ -970,7 +970,7 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
             if chapter is not None:
                 one = t
             toc.append(("ch" if numbered else "un", t))
-            secs.append(f'<section class="chapter{" tight" if book.get("by_file") and int(Path(f).name[:2]) in book.get("tight", []) else ""}">{b}</section>')      # `tight:` chapters set a hair closer, that would end on a page of two lines
+            secs.append(f'<section class="chapter{" tight" if int(Path(f).name[:2]) in book.get("tight", []) else ""}">{b}</section>')      # `tight:` chapters set a hair closer, that would end on a page of two lines
     HERE[0] = None                                     # the cover and the back page name their places in full
     for key in WORKS:
         if key != "moreh":                             # the Guide is quoted, not printed whole
