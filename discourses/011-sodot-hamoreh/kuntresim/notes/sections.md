@@ -19,5 +19,7 @@ has seen the one before it.
 | 1.12 | s 3.5 | עוד שמות לצלם | ☑ |
 
 ## Waiting for him
-- Is this the form? The other 35 secrets wait for his word on the first.
+- **Next: סוד ב, שיתוף שם בן, in a fresh session** (Ronnie, 2026-12-30, on seeing the first: "otherwise put a nice front page image and we're
+  done. Will come back to it with a fresh session later"). Start: `way.md`, then `milim-02.md`, words and proofs before any writing; its
+  picture for the front from its own words (`covers:` in `book.yaml`, `scripts/moreh-figures.py`).
 - The published volumes keep "עם ביאור" on their title pages and the error in the table of the two trees (`review.md`) until he says.

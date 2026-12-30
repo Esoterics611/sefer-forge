@@ -37,6 +37,8 @@ tnuot        the three motions (סתרי תורה 11.2; the Guide II:24)
 tarshish     כתרשיש turned to כתרי שש (סתרי תורה 11.3)
 kanfayim     שש כנפים turned to כשש פנים (סתרי תורה 11.3)
 shabtahu     שבתהו turned to השבות (סתרי תורה 11.7)
+mayim        the front of the pamphlet on צלם ודמות: the word אדם over water, and what the water gives back (חיי הנפש 3.3, "בראותך אדם ...
+             במים", "דומה לו אבל אינו הוא"); its letters are outlines of Frank Ruhl Libre, so the drawing needs no font
 lamud        the letters of צלם ודמות moved to למוד מצות (סתרי תורה 3.4), each letter's line computed
 """
 import math
@@ -618,7 +620,79 @@ def gan():
     return svg(640, 640, body)
 
 
+def outline(word, size, cx, base):
+    """The word's letters as closed lines of points, right to left, centred on cx, standing on y = base."""
+    import subprocess
+    from fontTools.pens.recordingPen import DecomposingRecordingPen
+    from fontTools.ttLib import TTFont
+    f = TTFont(subprocess.run(["fc-match", "-f", "%{file}", "Frank Ruhl Libre:bold"], capture_output=True, text=True, check=True).stdout)
+    if "wght" in {a.axisTag for a in getattr(f.get("fvar"), "axes", [])}:
+        from fontTools.varLib.instancer import instantiateVariableFont
+        f = instantiateVariableFont(f, {"wght": 700})
+    gs, cmap, k = f.getGlyphSet(), f.getBestCmap(), size / f["head"].unitsPerEm
+    wide = sum(gs[cmap[ord(c)]].width for c in word) * k
+    x, out = cx + wide / 2, []
+    for c in word:
+        x -= gs[cmap[ord(c)]].width * k
+        pen = DecomposingRecordingPen(gs)
+        gs[cmap[ord(c)]].draw(pen)
+        at, line = None, []
+        def curve(pts):                                # any Bézier, by de Casteljau, in short steps
+            for i in range(1, 25):
+                p, t = [at, *pts], i / 24
+                while len(p) > 1:
+                    p = [(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t) for a, b in zip(p, p[1:])]
+                line.append(p[0])
+        for op, args in pen.value:
+            if op == "moveTo":
+                line = [args[0]]
+            elif op == "qCurveTo":
+                off = list(args)
+                for i, p in enumerate(off[:-1]):
+                    on = off[-1] if i == len(off) - 2 else ((p[0] + off[i + 1][0]) / 2, (p[1] + off[i + 1][1]) / 2)
+                    curve([p, on])
+                    at = on
+                if len(off) == 1:
+                    curve(off)
+            elif args:
+                curve(list(args))
+            if op in ("closePath", "endPath"):
+                at = line[-1]
+                curve([line[0]])
+                out.append([(x + a * k, base - b * k) for a, b in line])
+            else:
+                at = args[-1]
+    return out
+
+
+def mayim():
+    """The man, and the man in the water: like him, and not he."""
+    c, r, horizon = 320, 300, 330
+    d = lambda ps: "".join("M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in p) + "Z" for p in ps)      # noqa: E731
+    word = outline("אדם", 262, c, horizon - 7)
+    sway = lambda y: (1.2 + (y - horizon) * 0.055) * math.sin((y - horizon) / (6.5 + (y - horizon) * 0.028))      # noqa: E731
+    below = [[(x + sway(2 * horizon - y), 2 * horizon - y) for x, y in p] for p in word]
+    half = lambda y: math.sqrt(max(r * r - (y - c) ** 2, 0))      # noqa: E731
+    def wave(y, a, b, high):
+        n = max(int((b - a) / 6), 2)
+        pts = [(a + (b - a) * i / n, y + high * math.sin((a + (b - a) * i / n) / 31 + y)) for i in range(n + 1)]
+        return "M" + "L".join(f"{x:.1f} {q:.1f}" for x, q in pts)
+    body = [f'<path d="{d(word)}" fill="{INK}"/>']
+    y, i, dark, light = horizon + 10.0, 0, [], []
+    while y < c + r - 6:                               # the water: lines a little further apart as they come nearer
+        w, deep = half(y) - 5, (y - horizon) / r
+        dark.append(f'<path d="{wave(y, c - w * (0.99 - 0.13 * (i % 3)), c + w * (0.99 - 0.13 * ((i + 1) % 3)), 1 + 2 * deep)}" fill="none" stroke="{SOFT}" stroke-width="{0.6 + 0.9 * deep:.2f}"/>')
+        light.append(f'<path d="{wave(y + 5 + 5 * deep, c - w, c + w, 1 + 2.6 * deep)}" fill="none" stroke="#fff" stroke-width="{0.8 + 6.5 * deep:.2f}"/>')
+        y, i = y + 9 + 11 * deep, i + 1
+    body += [f'<path d="M{c - half(horizon):.1f} {horizon}H{c + half(horizon):.1f}" stroke="{INK}" stroke-width="1.2"/>', *dark,
+             f'<path d="{d(below)}" fill="{INK}"/>', *light,
+             f'<circle cx="{c}" cy="{c}" r="{r}" fill="none" stroke="{INK}" stroke-width="1.6"/>',
+             f'<circle cx="{c}" cy="{c}" r="{r + 8}" fill="none" stroke="{SOFT}" stroke-width="0.7"/>']
+    return svg(640, 640, body)
+
+
 if __name__ == "__main__":
+    (OUT / "kuntresim" / "figures" / "shaar-01.svg").write_text(mayim(), encoding="utf-8")
     VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
                2: (rayon, shevach, esh, tishrei, sulam, lashon),
                3: (shinin, zricha, merkava, shirot, chesek)}

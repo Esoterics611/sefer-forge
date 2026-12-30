@@ -974,11 +974,13 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
         label = f'<span class="n">{heb(k, False) if book.get("label") == "סוד" else k}</span>' if kind == "ch" else ""
         rows.append(f'<li class="{kind}">{label}<span class="t">{html.escape(t)}</span>'
                     f'<span class="dots"></span><span class="pg">{pg}</span></li>')
-    fig = cover_figure(book["cover_figure"]) if book.get("cover_figure") else ""
+    own = (book.get("covers") or {}).get(chapter) or {}      # `covers:` a chapter that is a pamphlet of its own: its picture (`figure:`) and its line
+    fig = cover_figure(own.get("figure") or book["cover_figure"]) if own.get("figure") or book.get("cover_figure") else ""
     cover = (f'<section class="cover{" pic" if fig else ""}{" joined" if book.get("joins") else ""}"><p class="bs">בס"ד</p><p class="t">{html.escape(book["title"])}</p>'
              f'<p class="s">{html.escape(book["subtitle"])}</p>' + (f'<p class="dr">{html.escape(book["draft_label"])}</p>' if DRAFT else "")
              + fig + "".join(f'<p class="w">{html.escape(w)}</p>' for w in book.get("works", []))
              + (f'<p class="w">{html.escape((book.get("label", "פרק") + " " + heb(chapter) + ": " if chapter and not book.get("by_file") else "") + one)}</p>' if chapter is not None else "")
+             + (line_of(own["line"], "cline") if own.get("line") else "")
              + (f'<p class="m">{broken(book["motto"], book.get("motto_breaks", []))}</p>' if book.get("motto") else "")
              + (f'<p class="mc">{html.escape(motto_cite(book))}</p>' if book.get("motto_ref") else "")
              + f'<p class="d">{html.escape(book.get("draft", ""))}</p></section>')

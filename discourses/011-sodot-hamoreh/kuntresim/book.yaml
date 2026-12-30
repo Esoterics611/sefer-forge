@@ -16,6 +16,10 @@ woven: true
 keep_pdf: true
 points: drop
 css: [templates/moreh-pamphlet.css]
+covers:                            # the front of each pamphlet: a picture from the secret's own words (scripts/moreh-figures.py) and the line it draws
+  1:
+    figure: figures/shaar-01.svg
+    line: {at: nefesh 3.3, text: "דומה לו אבל אינו הוא"}
 backs:                             # the outside of each pamphlet: lines of the secret itself, each printed inside (CLAUDE.md, "back page"); chosen by Claude
   1:
     lines:
