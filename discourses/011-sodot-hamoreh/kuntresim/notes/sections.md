@@ -1,7 +1,7 @@
 # The pamphlets, one by one
 
-The tracker (`way.md`). State: ☐ to write · ◐ written · ☑ checked (every check at 0, every page read). A secret is started when Ronnie
-has seen the one before it.
+The tracker (`way.md`). State: ☐ to write · ◐ written · ☑ checked (every check at 0, every page read). Each is sent to
+Ronnie when it is done, and the next goes on (his word, 2026-12-30).
 
 | # | Paragraphs | Section | State |
 |---|---|---|---|
@@ -31,9 +31,26 @@ has seen the one before it.
 | 2.12 | s 4.4 | שלוש דרכים ב"בן" שבתורה | ◐ |
 | 2.13 | m 2.30 · s 4.5-4.6 | מה שהשם אומר | ◐ |
 | 2.14 | s 4.7 | בן שאינו נולד, ובן שסובל שני עניינים | ◐ |
+| 3.1 | m 1.9 · s 5.3 | כסא מקיף וכסא מוקף | ◐ |
+| 3.2 | m 2.10 · s 5.4 | העולם כסולם | ◐ |
+| 3.3 | m 1.9 · s 5.4 | כל מקום שהאיר בו הוא כסא | ◐ |
+| 3.4 | m 1.9 · n 5.2 | שום דבר אינו נושא אותו | ◐ |
+| 3.5 | n 5.2-5.3 | שש ההתחלות והמקרים | ◐ |
+| 3.6 | m 1.70 · n 5.4 | אחד, ואינו נישא | ◐ |
+| 3.7 | n 5.5 | שלוש ההרכבות | ☐ |
+| 3.8 | n 5.6 | המעלה גדלה בהרכבה למטה, ובהפשטה למעלה | ☐ |
+| 3.9 | m 1.9 · n 5.6 | שלמה על כסא ה' | ☐ |
+| 3.10 | m 3.2 · n 5.7 | האדם שעל הכסא, וארבע הצורות | ☐ |
+| 3.11 | m 2.10 · n 5.8 | ארבעת הדגלים | ☐ |
+| 3.12 | m 1.46 · n 5.9 | דברה תורה כלשון בני אדם | ☐ |
+| 3.13 | m 1.72 · s 5.5-5.6 | ארבעה באדם | ☐ |
+| 3.14 | s 5.6 | מ"ב שעות | ☐ |
+| 3.15 | m 2.9 · s 5.7 | המזלות | ☐ |
+| 3.16 | m 2.20 · s 5.8 | מה משתנה ומה אינו משתנה | ☐ |
+| 3.17 | s 5.9 | החומר, הצורה והשם | ☐ |
+| 3.18 | s 5.9 | המטה שנהפך לנחש | ☐ |
+| 3.19 | m 1.28 · s 5.10 | הכסא והלוחות | ☐ |
 
 ## Waiting for him
-- **Next: סוד ב, שיתוף שם בן, in a fresh session** (Ronnie, 2026-12-30, on seeing the first: "otherwise put a nice front page image and we're
-  done. Will come back to it with a fresh session later"). Start: `way.md`, then `milim-02.md`, words and proofs before any writing; its
-  picture for the front from its own words (`covers:` in `book.yaml`, `scripts/moreh-figures.py`).
 - The published volumes keep "עם ביאור" on their title pages and the error in the table of the two trees (`review.md`) until he says.
+- He said to go on with the whole of it (2026-12-30): secret after secret, each sent to him when done.
