@@ -734,7 +734,22 @@ def migdal():
     return svg(640, 640, body)
 
 
+def kise():
+    """כסא above and לחת under it, each letter over the one that takes its place in א"ת ב"ש; the tablets are cut into the stone (סתרי תורה 5.10)."""
+    c, r, line = 320, 300, 320
+    d = lambda ps: "".join("M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in p) + "Z" for p in ps)      # noqa: E731
+    body = [f'<path d="M{c - r} {line}A{r} {r} 0 0 0 {c + r} {line}Z" fill="{INK}"/>']
+    for a, b, x in (("כ", "ל", c + 150), ("ס", "ח", c), ("א", "ת", c - 150)):
+        body.append(f'<path d="{d(outline(a, 218, x, line - 46))}" fill="{INK}" fill-rule="evenodd"/>')
+        body.append(f'<path d="{d(outline(b, 218, x, line + 190))}" fill="#fff" fill-rule="evenodd"/>')
+        body.append(f'<path d="M{x} {line - 30}V{line}" stroke="{INK}" stroke-width="2.4"/><path d="M{x} {line}V{line + (4 if b == "ל" else 38)}" stroke="#fff" stroke-width="2.4"/>')
+    body += [f'<circle cx="{c}" cy="{c}" r="{r}" fill="none" stroke="{INK}" stroke-width="1.6"/>',
+             f'<circle cx="{c}" cy="{c}" r="{r + 8}" fill="none" stroke="{SOFT}" stroke-width="0.7"/>']
+    return svg(640, 640, body)
+
+
 if __name__ == "__main__":
+    (OUT / "kuntresim" / "figures" / "shaar-03.svg").write_text(kise(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-01.svg").write_text(mayim(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-02.svg").write_text(migdal(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "brothers.svg").write_text(brothers(("צומח", "חי", "צלם")), encoding="utf-8")

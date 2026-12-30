@@ -22,7 +22,29 @@ what is taken from it is looked up again here. The order of the pamphlet follows
 | תלי, גלגל, לב | the world, the year, the soul | “תלי בעולם כמלך על כסאו, גלגל בשנה כמלך במדינה, לב בנפש כמלך במלחמה” {{nefesh 8.3}} |
 | הוא חנוך הוא מטטרון; שדי | the active intellect, his name as his master's | “שקראוהו חז"ל חנוך ואמרו חנוך זה מטטרו"ן” {{sitrei 8.4}} |
 | כס"א בא"ת ב"ש לח"ת | the tablets were taken from the throne | “וזהו שאמרו הלחות מכסא הכבוד נלקחו” {{otzar 3.77}} |
+| שכנות | things whole by themselves, living together | “אלא שכל אחד בריה בפני עצמה וחוברו לשכון כאחד” {{nefesh 5.5}} |
+| חמש מעלות; למטה בהרכבה, למעלה בהפשטה | below, the more composed is the higher; above, the simpler | “והמעלות האלה במורכבים חמש” {{nefesh 5.6}}; “אבל מה שהופשטו מן ההרכבות והתאחדו יותר” {{nefesh 5.6}} |
+| העושר, among the two highest | with the Rambam it is the lowest | “הראשון – והוא הפחות שבהם” {{moreh 3.54.5}} |
+| המלך שהשלום שלו | "שלמה" of the Song of Songs said of the Creator | “שיר למי שהשלום שלו” {{shevuot 35.2.16}} |
+| מדות ממוצעות | between two ends, as generosity | “וכן הנדיבות ממוצע בין הכילות והפזור” {{prakim 4.2}} |
+| ד' מיני אדם | men whose faces are like beasts' | “שמבני אדם – אנשים שצורת פניהם דומה לצורת אחד משאר בעלי החיים” {{moreh 3.1.1}} |
+| ההשגחה בו חזקה | it goes after the intellect | “שההשגחה נמשכת אחר השכל” {{moreh 3.17.13}} |
+| ששכינה במערב | the Holy of Holies was in the west | “ש׳קודש הקודשים׳ במערב” {{moreh 3.45.2}} |
+| חיות אש ממללות | the Sages on חשמל | “חיות אש ממללות” {{chagigah 13.2.1}} |
+| אבנים בונות בתים | letters make words | “שתי אבנים בונות שני בתים” {{sy 4.12}} |
+| מתוך מעשיו | Himself no man knows | “לא תוכל לראות את פני” {{moreh 1.54.3}} |
+| הכפל, חנוך | 42 twice, the hours of half a week | “חנו"ך שנאמר עליו זה מטטרו"ן כמספר שעות של חצי שבוע” {{otzar 13.48}} |
+| מטטרון | the active intellect, named as its Master | “שקראוהו חז"ל חנוך ואמרו חנוך זה מטטרו"ן” {{sitrei 8.4}} |
+| הללויה, הללוהו | the two halves of the Name: יה, הו | “והנה נחלק לשני עניינים” {{nefesh 13.5}}; “וכן בכתובים "הללוהו"” {{nefesh 13.5}} |
+| ארבעה כדורים | each moves one element | “ויהיה כדור הירח מניע המים, וכדור השמש מניע האש” {{moreh 2.10.2}} |
+| ההעדר | without it the matter would not receive the form | “ולולא התחברות ההעדר לחומר לא הגיע אליו הצורה” {{moreh 1.17.2}} |
+| שנים עשר מנהיגים בנפש | twelve limbs | “שנים עשר מנהיגין בנפש שתי ידים ושתי רגלים” {{sy 5.2}} |
+| הראש, הזנב | of the serpent in heaven, and of man's powers | “ראשו זכות, זנבו חובה” {{or 5.2}}; “ופעם יכוונו בזנבות ופעם בראשים” {{otzar 20.15}} |
+| וינס משה, ויחזק בו | the war of man with the creatures | “המלחמה החזקה שיש בין האדם ובין הבריות” {{maf 2.100}} |
+| תפילין של ראש, של יד | the chariot; the creation | “שתפילין שבראש יורו על מעשה מרכבה, ותפילין שביד יורו על מעשה בראשית” {{sitrei 11.4}} |
 
-## Not found so far, and to be looked for again before writing
-- "הללויה ... הללוהו" (סתרי תורה 5.6); "הו"א הו"א" beside חנוך; פרקי דרבי אליעזר ה (not in the library: the words stand in his text); שבועות לה ע"ב, "מי שהשלום שלו".
-- "עידן עידנין" (דניאל): only here and in סתרי תורה 28.3, 32.6, 35.4, as times counted.
+## Not found, and left with nothing under it on the page
+- **"המתגלגל מן ה"ה"** (סתרי תורה 5.9): that ט"מ are טלה ומאזנים follows from the two equinoxes he names; how they come out of ה"ה he does not say.
+- **"הו"א הו"א"** (5.6): each is 12, twice 24, like "ז"ה"; what it says of חנוך he does not say (it stands also in 13.10 and חיי הנפש 13.5, on the Name as it is pronounced).
+- **"בעלי המופתים כולם"** (5.9); **"סוד ההפוך הידוע"** (5.10); **"בארבע מלכיות"** with the ladder (5.9; elsewhere only חיי הנפש 6.14, on the four kingdoms).
+- פרקי דרבי אליעזר ה is not in the library: the words stand in his text.

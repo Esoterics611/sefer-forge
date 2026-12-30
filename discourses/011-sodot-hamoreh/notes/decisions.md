@@ -54,3 +54,8 @@ The review: `kuntresim/notes/review.md` (1.3% of the words explain anything). Th
 The three volumes and the one book are untouched, on the site as they were. Merged into `main` the same day at his word ("Merge into main"); not asked, and not done: the site. Chosen by Claude, his to
 change: the look of the three voices, the picture on the front (he asked for "a nice front page image": the word אדם over water, from "דומה לו אבל אינו
 הוא", חיי הנפש 3.3), the lines of the outside page, bringing back four sentences of סתרי תורה 3.5 the published secret passed over.
+
+## 2026-12-30, later: secret by secret, lean, and what goes to the site
+Ronnie: the pamphlets stay individual, "not a single book"; "are you overdoing it now?", and then "Trim secret 1": done. The same day, his word to publish: "go back to chayei haolam haba after this with these
+hooks and update, fix and publish a new pdf to the site, same for chayei hanefesh. then update the dictionary and republish, and publish the 2 existing moreh kuntresim." So: סוד ג is finished first; then
+חיי העולם הבא, חיי הנפש, the lexicon, and the two finished pamphlets (א, ב) go to the site. And then: "merge all into main of course when you're done and make sure all published nicely": merged into `main` when all of it is done.
