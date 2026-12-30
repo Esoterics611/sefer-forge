@@ -46,3 +46,13 @@ Every page seen at reading size, then once more, smaller, in the final layout. C
 Every chapter read again whole, text and explanation together, from the built page; about forty corrections (cuts that broke a sentence,
 explanations that quoted the old wording: 203 מהלב and מהמח are 130, 214 the lists of 484 and 650, 156, 217). Then all 157 pages
 viewed, eight to an image at a size where the text reads; changed: the near-empty p. 131, the letter groups of 224-236.
+
+## 2026-12-30: 150 pages, after three outside readers
+Our words read whole again after the corrections; every page of the print looked at.
+
+| Pages | What was found | Done |
+|---|---|---|
+| 31-33 | the square of the gates left a page half empty | the drawing stands right after the paragraph it draws |
+| 30-31, 128-130 | two lines alone on a page, twice | a line joined to the one before; two drawings a little smaller; a repeating line out |
+| 41 | a table carried over | a pointing line out, and it fits |
+| 60 | a box of the drawing looked like "??" in a small picture | it is 77; nothing to do |

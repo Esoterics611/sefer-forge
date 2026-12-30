@@ -49,9 +49,10 @@ text and, where it can be, computed and checked; **not yet** is said plainly.
     further in each circle, a 12 × 12 cyclic square; then the same pattern for אהיה (י → א, ו → י). One
     circle has 48 letters (כוכב, יובל, חיל) and the value 312 = חדש; all twelve have 144 words =
     מוחלין and 576 letters = תקע"ו.
-  - **The 42**: no source gives a letter-by-letter rule from the verse ("ויש בזה קצת בלבול", פרדס רמונים
-    21.12.5); what they give is the place and the count, three hands of 14 = יד, and the same 42 at the
-    Torah's end (21.12.6).
+  - **The 42**: every letter comes by exchange from the letter facing it in the verse, and פרדס רמונים gives it letter by letter
+    (21.13.2: ב→א; ר→ט→ב; א→י→ג; ש→י; י→א→ת; ת→כ→צ: בראשית, אבגיתץ). (Corrected 2026-12-30: this line had said that no source gives it,
+    from "ויש בזה קצת בלבול", 21.12.5, a sentence that goes on "כאשר נכתוב".) Also the place and the count, three hands of 14 = יד,
+    and the same 42 at the Torah's end (21.12.6).
   - **The ten names of 72** (understood 2026-12-08; Gross pp. מב-נא, transcribed and checked): 1.100's
     "עשרה צירופים חמש כנגד חמש … וחמשה מהם מובנים". Two steps alternate. **The understood step** (1 →
     2, 3 → 4, 5 → 6, 7 → 8) takes each house, three names one under another (1.107: "והו … הזי … לאו …
@@ -296,3 +297,14 @@ And he gives over in three ways, "ברמזים ... בראשי פרקים ... מ�
 - **1.218 is the six seals six times** (Gross p. צח), a table for each day of creation, each day beginning one seal later, as the circles do.
 - **The ten names**: a name that יוצא is woven from the one before it read house by house, not row by row (72 of 72).
 - **Still open**: 1.34's sign; why פרוזדור equals מלך וגבור (1.186); ב and ה in 1.237's בי"ו תקצ"ה; זטכס ספקש (1.260); 1.268's הוי"ה and חיי.
+
+## What the outside readers of חיי העולם הבא settled (2026-12-30; `../chayei-haolam-haba/notes/critic-1.md` to `critic-3.md`)
+- 187: the fire is the intention, not the act: "אבל אם תכוון לשם שמים בזה אל תירא". 243 says the same.
+- ירו של ים is ירושלים; the missing י is the ten names (102). יה"י אור: ישר, הפוך, ישר, the order of the three verses (ספר החשק 3.4); אור = העולם כלו, 207.
+- The body is planted in the soul, as the garden in Eden (31), not the soul in the body. בעד"ן is ע"ב and נ"ד (maf 2.130).
+- יראה is 216, and הר יהוה three pairs, הר יה וה (101; st 13.4). מום and אלהים, 86 (103).
+- The hinderer (139): not שכל, טבע ונפש themselves; "תמצא בכל שפע שט"ן". The holy spirit hinders the satan, and only tests the righteous (140). The ruler bears God's name and says "אנ"י נבר"א" (st 8.4).
+- אנכי, הייתי, ואהיה are the Name's words of itself; הוה, והיה, ויהיה man's of it (164). ברת = הוא עשירי, 602; כז = היא ששית, 1026: together רוח הקודש, 629 (161).
+- What turns nature is רוח י"ה, in the Creator and created in man (189). פרידיז"ו is paradiso, the garden of Eden (186; oeg 20.23).
+- אגהזטכמספקש and בדוחילנעצרת are the alphabet, every other letter (260). אי"ב תשצ"ג and בי"ו תקצ"ה: what a month leaves over four weeks, what nineteen years leave (oeg 12.35, 13.51).
+- Not settled: the lists at the end of each critic's file.

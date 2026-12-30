@@ -148,9 +148,9 @@ SAMPLES = {
                [1, 2, 3, 9, 21, 65, 122, 164, 198, 274, 308, 324, 347, 369, 407, 416, 422], 1240,
                "chochmat-hatzeruf.pdf"),
     # Published at Ronnie's word, 2026-12-24 ("yes update the website, replace the old one"): חיי העולם הבא as a volume of its own (009),
-    # sixteen chosen pages and the whole PDF.
+    # chosen pages and the whole PDF; read again by outside readers and published anew at his word, 2026-12-30.
     "chayei-volume": (ROOT / "output/course/chayei-haolam-haba.pdf", "chayei-haolam-haba-full", "volume",
-                      [1, 2, 3, 4, 8, 25, 30, 37, 54, 73, 88, 99, 103, 122, 145, 156, 158], 1240,
+                      [1, 2, 3, 4, 8, 25, 30, 36, 51, 69, 83, 93, 98, 115, 137, 148, 150], 1240,
                       "chayei-haolam-haba-full.pdf"),
     # Published at Ronnie's word, 2026-12-14: the condensed חיי העולם הבא, 16 pages in Hebrew and in
     # English, every page and both PDFs, each page pointing to its pages in the edition above.
