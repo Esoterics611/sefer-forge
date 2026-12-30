@@ -27,6 +27,14 @@ senses:
   - work: otzar-eden-haganuz-pdf
     ref: '21.7'
     quote: מה הוא ראש התלי וזנבו
+- meaning: ראש התלי הוא זכות וזנבו חובה, ובאדם הכוחות מכוונים פעם אל הראש ופעם אל הזנב.
+  rests_on:
+  - work: or-hasechel
+    ref: '5.2'
+    quote: ראשו זכות, זנבו חובה
+  - work: otzar-eden-haganuz-pdf
+    ref: '20.15'
+    quote: ודע כי כחותינו קשורות למעלה ופעם יכוונו בזנבות ופעם בראשים
 status: draft
 learned_from:
 - discourses/009-chochmat-hatzeruf

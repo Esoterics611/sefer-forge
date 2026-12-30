@@ -26,6 +26,19 @@ senses:
   - work: sitrei-torah-pdf
     ref: '5.4'
     quote: ויקרא הגובה כסא
+- meaning: '"כסא" באותיות א"ת ב"ש הוא "לחת": הלוחות נלקחו מכיסא הכבוד.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '5.10'
+    quote: כי כן כס"א בא"ת ב"ש לח"ת
+  - work: otzar-eden-haganuz-pdf
+    ref: '3.77'
+    quote: וזהו שאמרו הלחות מכסא הכבוד נלקחו
+- meaning: האדם שעל הכסא הוא האדם באמת, כפי שהשכל משיגו; והוא גם מן החיות הנושאות את הכסא.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '3.3'
+    quote: והוא האדם באמת ומדרגותיו למטה מן הכסא ולמעלה מן הכסא
 related:
 - merkava
 - teli-galgal-lev

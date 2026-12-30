@@ -14,6 +14,14 @@ senses:
   - work: chayei-hanefesh-pdf
     ref: '5.8'
     quote: והנה דן צפוני ודגל מחנהו ברוח צפון
+- meaning: 'האריה, השור והנשר הם גם בני אדם: לא בתואר פניהם, אלא לפי מה ששכלו של כל אחד משיג.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '32.2'
+    quote: לא זכר זה בלשון צורה, אלא על השגת השכל, לא על התואר
+  - work: chayei-hanefesh-pdf
+    ref: '32.2'
+    quote: ודע כי ד' חיות המרכבה הם בלא ספק בשמים והם ג"כ בארץ והם ג"כ במין האדם והם ג"כ באיש האדם
 related:
 - merkava
 - kise-abulafia

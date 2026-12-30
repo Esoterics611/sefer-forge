@@ -1,0 +1,27 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מ"ב שעות ומנהיגי השבוע (אבולעפיה)
+forms:
+- מ"ב שעות
+- מנהיגי השבוע
+- מועד מועדים וחצי
+category: מעשה בראשית
+senses:
+- meaning: רביע השבוע הוא מ"ב שעות, כמניין אותיות השם בן מ"ב; וחצי השבוע הוא 84 שעות, כמניין "חנוך".
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '5.6'
+    quote: וכל חלק וחלק מ"ב שעות שהן לילה ויום ולילה וחצי יום
+  - work: otzar-eden-haganuz-pdf
+    ref: '13.48'
+    quote: ורמזם חנו"ך שנאמר עליו זה מטטרו"ן כמספר שעות של חצי שבוע
+- meaning: כוכבי הלכת מושלים בשעות בזה אחר זה. הכוכב המושל בליל א' מושל גם ביום ד', כעבור חצי שבוע, וזה "היות הלילה יום".
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '35.4'
+    quote: והוא מושל גם כן יום ד' והוא סוד מועד מועדים וחצי
+related:
+- shem-mem-bet
+- metatron-sar-hapanim
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

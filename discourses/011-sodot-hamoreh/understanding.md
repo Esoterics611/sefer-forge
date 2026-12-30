@@ -105,7 +105,12 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - "העניינים המקריים אינם תמידיים ולא מאודיים" (st 5.8) is Aristotle's in mn 2.20.1 (Gross's note says ב, ב).
 - **A reading, ours**: ט"מ (st 5.9) = טלה and מאזנים, the two equinoxes. It rests on his initials for the signs in 5.7, his words "שתי תקופות השמש
   בשיווי אחד", and cn 6.6. ט"מ with ה is also the letters of מטה, his next word; not written in the chapter.
-- Not settled: "הו"א הו"א" beside חנוך and מטטרון; "סוד הללויה וסוד הללוהו" (86 and 82); "בכ"ף ו"ו" (st 5.6, 5.9).
+- **Settled by his own words elsewhere** (the pamphlet's critic, 2026-12-30): "ד' מיני אדם" are not men of such faces but of such minds: "על השגת השכל, לא על התואר", and he calls the other reading that of פתאים
+  (cn 32.2); "היות הלילה יום": the stars rule in turn, and the one of the first night rules the fourth day, 84 hours later (st 35.4; oeg 13.48: חנוך "כמספר שעות של חצי שבוע"); הללויה and הללוהו: the two halves of the
+  Name, י"ה and ה"ו (or 9.29); "בכ"ף ו"ו": כ"ו and פ"ו, הוי"ה and אלהים, "שהם שנים והוא אחד" (cn 13.5); the man on the throne is man as the intellect knows him, and he is also of those who carry it (cn 3.3);
+  נחש בריח is the תלי (maf 2.109), "ראשו זכות, זנבו חובה" (or 5.2), and of man's powers "פעם יכוונו בזנבות ופעם בראשים" (oeg 20.15); the proofs are three, and "תוריות מקובלות" is one of them, from the letters (cn 10.3, 10.8).
+- ט"מ with ה"ה are the letters of המטה, his next word: counted; that he means it is a reading (st 5.9).
+- Not settled: "הו"א הו"א" beside חנוך and מטטרון (st 5.6; also 13.10); "סוד ההפוך הידוע" (5.10); "והנה מגן" and "הכסא של שלש רגלים" (5.4); "עולם האוירי" (cn 5.7).
 
 ## א, סוד ד: פקידה וזכירה (cn 6, st 6)
 - The two names meet in one thing, His watching over man, and part in others: פקידה also counts and appoints; זכירה is of the forgotten and the
