@@ -225,7 +225,7 @@ def short(c: str) -> str:
     """A citation of the Guide inside a line: מורה א, ב."""
     c = c.replace("מורה נבוכים, פתיחה", "מורה, פתיחה")
     c = re.sub(r"^(אפודי|שם טוב|קרשקש), .*$", r"\1", c)      # inside a line the commentator's name is enough: his place is his chapter's
-    c = re.sub(r"^(מלות ההגיון|שמונה פרקים), פרק (.+)$", lambda m: f"{m[1]}, " + re.sub(r"['\"]", "", m[2]), c)
+    c = re.sub(r"^(מלות ההגיון|שמונה פרקים), פרק (.+)$", lambda m: f"הרמב״ם, {m[1]}, " + re.sub(r"['\"]", "", m[2]), c)      # whose book it is (Ronnie stopped at it)
     c = re.sub(r"^מורה נבוכים, חלק (\S+?)', ההקדמות$", r"מורה \1, ההקדמות", c)
     return re.sub(r"^מורה נבוכים, חלק (\S+?)' פרק (.+)$", lambda m: f"מורה {m[1]}, " + re.sub(r"['\"]", "", m[2]), c)
 
@@ -758,6 +758,12 @@ def _under_passed(k, under):
     return hidden + under(Part())
 
 
+def run_on(block: str) -> str:
+    """The glosses of an explanation, one <p> each, set as one paragraph: <span class="mila"> after <span class="mila">."""
+    block = re.sub(r"<p>(?=<strong>)((?:(?!</p>).)*)</p>", r'<p class="milim"><span class="mila">\1</span></p>', block, flags=re.S)
+    return re.sub(r'</p>\s*<p class="milim">', '<span class="gap">   </span>', block)      # spaces that hang at a line's end, so a bullet that opens a line stands at its edge
+
+
 def chapter_html(md: Path, n: int | None, label: str | None = None) -> tuple[str, str]:
     body = subprocess.run(["pandoc", "-f", "markdown-smart", "-t", "html5", "--wrap=none"], input=prepare(md),
                           capture_output=True, text=True, check=True).stdout
@@ -768,6 +774,8 @@ def chapter_html(md: Path, n: int | None, label: str | None = None) -> tuple[str
     body = re.sub(r'src="(?!/|https?:|file:)([^"]+)"', src, body)
     body = re.sub(r"⟨(.*?)⟩", r'<span class="eq" dir="ltr">\1</span>', body)
     body = body.replace("<table>", '<table dir="rtl">')
+    # the wordings explained run on in one paragraph, a bullet before each (Ronnie, 2026-12-30); a sentence that opens on no wording keeps its own line
+    body = re.sub(r'<div class="biur">.*?</div>', lambda k: run_on(k[0]), body, flags=re.S)
     if MAIN[0]:                                        # a volume's tables take the width their words need
         body = re.sub(r'<colgroup>.*?</colgroup>', "", body, flags=re.S)
         body = re.sub(r'<table style="[^"]*"', '<table dir="rtl"', body)

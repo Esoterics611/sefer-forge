@@ -691,8 +691,51 @@ def mayim():
     return svg(640, 640, body)
 
 
+def migdal():
+    """שם, broken stones on the ground; בן, a building that rises from them ("בנין השמם וקיום החרב", חיי הנפש 4.6)."""
+    import random
+    rnd = random.Random(4)
+    c, r, ground = 320, 300, 368
+    d = lambda ps: "".join("M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in p) + "Z" for p in ps)      # noqa: E731
+    half = lambda y: math.sqrt(max(r * r - (y - c) ** 2, 0))      # noqa: E731
+    ben, shem = outline("בן", 392, c, ground), outline("שם", 176, c, ground + 176)
+    body = ['<defs>', f'<clipPath id="ben"><path d="{d(ben)}" clip-rule="evenodd"/></clipPath>', f'<clipPath id="all"><circle cx="{c}" cy="{c}" r="{r - 3}"/></clipPath>']
+    # the ruin: the word cut by crossing cracks into pieces, each a little fallen
+    xs = [p[0] for q in shem for p in q]
+    ys = [p[1] for q in shem for p in q]
+    x0, x1, y0, y1 = min(xs) - 4, max(xs) + 4, min(ys) - 4, max(ys) + 4
+    nx, ny = 6, 3
+    node = [[(x0 + (x1 - x0) * i / nx + (rnd.uniform(-13, 13) if 0 < i < nx else 0), y0 + (y1 - y0) * j / ny + (rnd.uniform(-11, 11) if 0 < j < ny else 0)) for i in range(nx + 1)] for j in range(ny + 1)]
+    cells = [(node[j][i], node[j][i + 1], node[j + 1][i + 1], node[j + 1][i]) for j in range(ny) for i in range(nx)]
+    for k, q in enumerate(cells):
+        body.append(f'<clipPath id="s{k}"><path d="{d([q])}"/></clipPath>')
+    body += ['</defs>', '<g clip-path="url(#all)">']
+    # the building: dark courses, light mortar, all of one size
+    body.append(f'<path d="{d(ben)}" fill="{INK}" fill-rule="evenodd"/><g clip-path="url(#ben)" stroke="#fff" fill="none">')
+    top, y, row = min(p[1] for q in ben for p in q), ground + 76.0, 0
+    while y > top - 20:
+        h = 19.0
+        body.append(f'<path d="M20 {y:.1f}H620" stroke-width="2.4"/>')
+        x = 20 + (row % 2) * 19
+        while x < 620:
+            body.append(f'<path d="M{x:.1f} {y:.1f}V{y - h:.1f}" stroke-width="2.2"/>')
+            x += 38
+        y, row = y - h, row + 1
+    body.append("</g>")
+    body.append(f'<path d="M{c - half(ground):.1f} {ground}H{c + half(ground):.1f}" stroke="{INK}" stroke-width="1.4"/>')      # the last letter goes down under it: a foundation
+    for k, q in enumerate(cells):
+        mx, my = sum(p[0] for p in q) / 4, sum(p[1] for p in q) / 4
+        fall = (my - y0) / (y1 - y0)
+        dx, dy, a = rnd.uniform(-5, 5) + (mx - c) * 0.10, 4 + 9 * fall + rnd.uniform(-3, 4), rnd.uniform(-15, 15)
+        body.append(f'<g transform="translate({dx:.1f} {dy:.1f}) rotate({a:.1f} {mx:.1f} {my:.1f})"><g clip-path="url(#s{k})"><path d="{d(shem)}" fill="#777" fill-rule="evenodd"/></g></g>')
+    body += ["</g>", f'<circle cx="{c}" cy="{c}" r="{r}" fill="none" stroke="{INK}" stroke-width="1.6"/>',
+             f'<circle cx="{c}" cy="{c}" r="{r + 8}" fill="none" stroke="{SOFT}" stroke-width="0.7"/>']
+    return svg(640, 640, body)
+
+
 if __name__ == "__main__":
     (OUT / "kuntresim" / "figures" / "shaar-01.svg").write_text(mayim(), encoding="utf-8")
+    (OUT / "kuntresim" / "figures" / "shaar-02.svg").write_text(migdal(), encoding="utf-8")
     VOLUMES = {1: (lamud, grasps, mitnabim, brothers, camps, mazalot, tekufot, tekiot, sibot, shefa, tamireni, ofanim, nifalim, tnuot, tarshish, kanfayim, shabtahu, imma, mieleh, chatzi, shalosh, zachar, bereshit, moznayim),
                2: (rayon, shevach, esh, tishrei, sulam, lashon),
                3: (shinin, zricha, merkava, shirot, chesek)}

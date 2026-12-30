@@ -60,6 +60,31 @@ these rules to protect me from you in the future." Read at the start of every se
     source whole and then its explanation whole. No preface, no summary, no list of chapters, no note on editions, numbering or parallels, no
     line that only shows thoroughness. A line of ours is there only if the meaning would not open without it. The apparatus lives in `notes/`.
 
+## The critical review: what every piece of writing goes through
+
+Ronnie, 2026-12-30: "how you should critically review everything you write - this is part of the repo and I want this for all the future sessions ... make sure we
+maintain the same high quality". For **every** work, whatever its kind; the order is fixed, and none of it is skipped because the work is long.
+What made the numbers here: in secret ב of the Guide (2026-12-30) the writer's own critical reading found about twenty lines to change that no
+script had marked, more than half of them thoughts of his own; in חיי הנפש a reader who had not written it found 81 errors of meaning in chapters whose every check was green.
+
+1. **Understand first.** The text itself, whole; what the repo already understands of it (lexicon, understanding files, another work that explained the same
+   passage); its commentators. What an earlier session left unsettled is known before writing, not found out after.
+2. **Words and proofs, before a line is written.** Every hard word, its meaning, and the exact words it rests on at their address; each looked up by script. Two lists at the
+   end: what can be read another way, and what was not found (nothing is printed on it).
+3. **Write a few sections**, and stop.
+4. **Read them back as an accuser**, line by line, before the next: *where does he say this?* A line with no answer is cut, also when it is beautiful; most cut lines are the
+   ones the writer liked. Then: is it softer than he is? does it say the sentence above again? is there an author at an address who says it, to put his words in place of mine?
+5. **As a student**: what have I still not understood? A step he leaves unsaid is looked for in the sources (his proof that אדם's sin was idolatry stood on two
+   chapters of the Guide he does not name), and said.
+6. **The scripts** after each change: quotations, proofs, repetition, bare passages, sums, pieces over 60 words, every letter of the source there.
+7. **A reader who did not write it** reads all of it once, with the sources open, and writes his findings (`discourses/011-sodot-hamoreh/kuntresim/notes/critic.md` says how, for any work).
+   Each finding is answered: done, or why not. The writer does not mark his own work.
+8. **Print, proof, and every page looked at** at reading size, after the last change; what was found is written by page.
+9. **Then to Ronnie**, told plainly: what was found and corrected, what is open, what was not checked.
+
+A check is believed only after it was seen to fail (`scripts/plant-errors.py`, run after any change to a check). A new kind of mistake gets a rule here and,
+where a script can see it, a check and a planted error, the same day.
+
 ## The mistakes (חיי העולם הבא, December 2026)
 
 | What happened | Who caught it | Rule |
@@ -115,12 +140,17 @@ these rules to protect me from you in the future." Read at the start of every se
 | (same) Told him a check for repeated words covers these chapters; none did | Claude, on looking | 7: a check is named only after it was seen to run on that file. `scripts/check-explained.py` now does it, inside `check-section.py` |
 | (same) The new check passed a passage with nothing explained in it when another passage shared its block; told as closed, and not run again: it was still open, and hid a hard phrase of the Rambam with nothing under it | Claude, by planting errors, twice | 11: a new check is tried on planted errors before it is believed, and again after it is mended |
 
+| (same, 2026-12-30, secret ב) In the first writing: a reason invented for why the curse of אדם is read on קין; "no second power in the world" where he says only "he sent him"; the two letters of "בן" said to open the word בינה, which they do not | Claude, reading back as a critic before the next section | 3, and the review above, step 4 |
+| (same) The first secret was handed over read by its writer alone, though the repo's way of working asks for a reader who did not write it | Claude, on listing for Ronnie what is really done | the review, step 7; the hook now refuses a pamphlet without it |
+| (same) The hook looked only at PDFs in `output/`: the copy of the same print kept in a work's `pdf/` could be sent with no check at all | Claude, reading the hook before describing it to Ronnie | what a check does is told from its code, not from memory; the copy is now held to the same |
+
 ## What holds them
 
 - **The hook** (`.claude/hooks/guard.py`) sees: words not in the source and wrong numbers, the moment a chapter changes; silence;
   too much written without a mark in the tracker; publishing, `main`, prices; the works to be left alone; a PDF sent without a
   proof at 0 errors; and, for a volume of a work, a PDF sent with a block of the source over 60 words
-  (`scripts/check-coverage.py`) or with no reading written down for its pages (`notes/read-through.md`).
+  (`scripts/check-coverage.py`) or with no reading written down for its pages (`notes/read-through.md`); and, for a pamphlet that explains
+  the wording, without its words' proofs found and every finding of its critic answered.
 - **It cannot see** a wrong idea, a choice made silently, or a reading that was claimed and not done. Those rest on the rules, and
   on this list being read.
 

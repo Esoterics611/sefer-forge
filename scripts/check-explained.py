@@ -4,6 +4,7 @@ to the literal meaning"; "your words are only to elaborate or explain, make sure
 explaining it").
 
     python scripts/check-explained.py <chapter.md> [--all]
+    python scripts/check-explained.py --sheet <chapter.md>                   # text and explanation side by side, for the critic who did not write it
     python scripts/check-explained.py --proofs <work>/notes/milim-01.md      # the words each meaning rests on, looked up at their address
 
 A chapter whose explanation stands in `::: {.biur}` blocks under the text (scripts/build-course-he.py). In a block the words explained
@@ -75,7 +76,7 @@ def pieces(path: Path) -> list[tuple[str, str]]:
             ps = [t for t in (" ".join(p.text_content().split()) for p in e.iter("p")) if letters(t)]
             out.extend(("text", t) for t in ps or [" ".join(e.text_content().split())])      # two passages running on print as one block: each paragraph is asked about
         elif "biur" in cl:
-            for p in e.iter("p", "li"):
+            for p in (y for x in e.iter("p", "li") for y in (x.xpath('./span[@class="mila"]') or [x])):      # glosses run on in one paragraph, a span each
                 s = "".join(f"**{x.text_content()}**{x.tail or ''}" if x.tag in ("strong", "b") else x.text_content() + (x.tail or "") for x in p)
                 out.append(("biur", " ".join(((p.text or "") + s).split())))
             out.append(("end", ""))
@@ -146,7 +147,24 @@ def proofs(path: Path) -> list[str]:
     return bad
 
 
+def sheet(path: Path) -> str:
+    """The chapter for its critic: each piece of the text, and under it every wording with what was said of it."""
+    out, n = [], 0
+    for kind, t in pieces(path):
+        if kind == "head":
+            out.append(f"\n## {t}")
+        elif kind == "text":
+            n += 1
+            out.append(f"\n[{n}] {t}")
+        elif kind == "biur":
+            out.append(f"    - {t}")
+    return "\n".join(out)
+
+
 if __name__ == "__main__":
+    if "--sheet" in sys.argv:
+        print("\n".join(sheet(Path(a).resolve()) for a in sys.argv[1:] if not a.startswith("--")))
+        sys.exit(0)
     if "--proofs" in sys.argv:
         out = [x for a in sys.argv[1:] if not a.startswith("--") for x in proofs(Path(a).resolve())]
         print("\n".join(out))

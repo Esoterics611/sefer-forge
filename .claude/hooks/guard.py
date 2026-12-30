@@ -19,7 +19,9 @@ What each event does (.claude/settings.json):
 - PreToolUse (files) a file under KEEP is not edited without asking him.
 - PreToolUse (send)  a PDF of output/ goes to him only with a proof (scripts/proof-pdf.py) made after it, at 0 errors; a volume
                      of a work also with no block of the source over 60 words, whole (scripts/check-coverage.py), and with the
-                     reading of its pages written down after the last change (notes/read-through.md).
+                     reading of its pages written down after the last change (notes/read-through.md); a pamphlet that explains the
+                     wording also with its words' proofs found (notes/milim-NN.md) and every finding of a reader who did not write
+                     it answered (notes/critic-NN.md). The copy kept in a work's pdf/ is held to the same.
 - SessionStart       (also after the context is compacted) where each tracked work stands, its next section, and what waits
                      for his decision.
 - Stop               a chapter changed and its tracker did not: the turn does not end until the tracker says where it stands.
@@ -133,6 +135,33 @@ def chapters(work: Path) -> list[Path]:
     return sorted(work.glob("[0-9]*.md"))
 
 
+def explained(work: Path, stem: str) -> list[str]:
+    """What a pamphlet that explains the wording (::: {.biur}) still lacks before Ronnie gets it (2026-12-30): the words and their proofs, each
+    found at its address, and the reading of one who did not write it, every finding of it answered."""
+    n = re.search(r"-(\d\d)$", stem)
+    chapter = next(iter(work.glob(f"{n[1]}-*.md")), None) if n else None
+    if not chapter or "::: {.biur}" not in chapter.read_text(encoding="utf-8"):
+        return []
+    out, words, critic = [], work / "notes" / f"milim-{n[1]}.md", work / "notes" / f"critic-{n[1]}.md"
+    if not words.exists():
+        out.append(f"no list of its hard words and their proofs (notes/{words.name})")
+    else:
+        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "check-explained.py"), "--proofs", str(words)], cwd=ROOT,
+                           capture_output=True, text=True, timeout=60)
+        if r.returncode:
+            out.append("a proof of its words is not at its address: " + (r.stdout or r.stderr).strip()[-300:])
+    if not critic.exists():
+        out.append(f"no reading by one who did not write it (notes/{critic.name}; how: notes/critic.md)")
+    else:
+        rows = [x for x in critic.read_text(encoding="utf-8").splitlines() if x.startswith("|") and not re.match(r"\|\s*(?:piece|-+)", x)]
+        left = [x for x in rows if not x.rstrip().rstrip("|").split("|")[-1].strip()]
+        if not rows:
+            out.append(f"its critic's file has no findings in it (notes/{critic.name}): a reading that found nothing says what was read, in a row")
+        if left:
+            out.append(f"{len(left)} findings of its critic not answered (notes/{critic.name}): {left[0][:90]}")
+    return out
+
+
 def say(event: str, text: str) -> None:
     print(json.dumps({"hookSpecificOutput": {"hookEventName": event, "additionalContext": text}}, ensure_ascii=False))
 
@@ -154,7 +183,16 @@ def main() -> int:
         bad = []
         for f in (ev.get("tool_input") or {}).get("files", []):
             p = (ROOT / f) if not Path(f).is_absolute() else Path(f)
-            if p.suffix != ".pdf" or not p.exists() or not p.resolve().is_relative_to(ROOT / "output"):
+            if p.suffix != ".pdf" or not p.exists():
+                continue
+            made = [w / "pdf" for w in works() if (w / "pdf").is_dir()]
+            if p.resolve().parent in made:             # the copy kept in git: the same print as in output/, and held to the same checks
+                q = ROOT / "output" / "course" / p.name
+                if not q.exists() or q.read_bytes() != p.read_bytes():
+                    bad.append(f"{p.name}: the kept copy is not the print in output/course; build it again")
+                    continue
+                p = q
+            if not p.resolve().is_relative_to(ROOT / "output"):
                 continue
             r = p.with_suffix(".proof.md")
             if not r.exists() or r.stat().st_mtime < p.stat().st_mtime:
@@ -170,6 +208,7 @@ def main() -> int:
                                    capture_output=True, text=True, timeout=60)
                 if c.returncode:
                     bad.append(f"{p.name}: " + (c.stdout or c.stderr).strip()[-400:])
+                bad += [f"{p.name}: {x}" for x in explained(w, p.stem)]
                 log = w / "notes" / "read-through.md"
                 if not log.exists() or max(x.stat().st_mtime for x in chapters(w)) > log.stat().st_mtime:
                     bad.append(f"{p.name}: no reading of its pages written down after the last change (notes/read-through.md)")

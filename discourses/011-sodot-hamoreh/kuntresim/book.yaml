@@ -20,6 +20,9 @@ covers:                            # the front of each pamphlet: a picture from 
   1:
     figure: figures/shaar-01.svg
     line: {at: nefesh 3.3, text: "דומה לו אבל אינו הוא"}
+  2:
+    figure: figures/shaar-02.svg
+    line: {at: nefesh 4.6, text: "בנין השמם וקיום החרב"}
 backs:                             # the outside of each pamphlet: lines of the secret itself, each printed inside (CLAUDE.md, "back page"); chosen by Claude
   1:
     lines:
@@ -35,6 +38,25 @@ backs:                             # the outside of each pamphlet: lines of the 
       - at: nefesh 3.4
         text: "ועניין צלם צורת שכל ועניין דמות דמיון דעת"
         breaks: ["ועניין דמות"]
+    qr: "qr-sefer-forge-he.svg"
+    brand: "ספר פורג׳"
+    tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"
+  2:
+    lines:
+      - as: lead
+        at: nefesh 4.2
+        text: "צריך להתעורר תמיד מתוך קצת מאמרים שאזכיר לך אל מאמרים אשר לא אזכירם"
+        breaks: ["מתוך קצת", "אל מאמרים"]
+      - as: bhead
+        at: nefesh 4.6
+        text: "כל עוד שהשם קיים הבן קיים"
+        breaks: ["הבן קיים"]
+      - at: sitrei 4.3
+        text: "שם מלשון שממה וחורבן, ובן הוא מלשון בינה ובניין"
+        breaks: ["ובן הוא"]
+      - at: nefesh 4.6
+        text: "וכל ימי היות העילה קיימת הנה העלול קיים בקיומה ולא ייפרד ממנה"
+        breaks: ["הנה העלול", "ולא ייפרד"]
     qr: "qr-sefer-forge-he.svg"
     brand: "ספר פורג׳"
     tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"

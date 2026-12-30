@@ -18,7 +18,16 @@ dotted line. No preface: the first line of the pamphlet is the Rambam's.
 3. **Proof pass**: at each line, where does it say this? What has no answer goes.
 4. **Student pass**: what in this piece have I still not understood? A step the author leaves unsaid is said.
 5. **Critic pass**: does it repeat? does it say more than the words? could the words be read another way (written down in `milim-NN.md`)?
-6. **Print, proof, every page read** (`read-through.md`), then to him. The next secret after he has seen it.
+6. **A reader who did not write it** (`critic.md`): his findings in `critic-NN.md`, each answered.
+7. **Print, proof, every page read** (`read-through.md`), then to him.
+
+**From secret ב on** (Ronnie, 2026-12-30): "do it for the entire discourse, carefully, break it up into parts if you want ... the exact same treatment"; one at a time, each sent to
+him when it is done, the next begun without waiting. **The wordings run on in one paragraph, a bullet before each** ("instead of the meanings of the words being
+bullets [dropping down] ... in bullets but rolling along in a paragraph to take up less space"): in the file each is still its own paragraph
+beginning with the bold word; the build joins them. A sentence that opens on no wording keeps its own line.
+A long secret is written three or four sections at a time, each lot read back and checked before the next. What the volume passed over
+(`volume-N/notes/passed-over.md`) is passed over here too. The same section of חיי הנפש is explained whole in discourse 012 (`he/`, file number = section): it is
+read first, with what its critic found and left open (`notes/found/NN-critic.md`), and what is taken from it is looked up again.
 
 `scripts/check-explained.py` (run by the guard hook on each change, inside `check-section.py`) refuses: a wording in bold that is not in
 the text above it; an explanation half of whose words already stand there; a piece of either text with nothing in it explained.

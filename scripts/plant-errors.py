@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Plant known errors in a throwaway copy of the repo and see which of them the checks catch.
 
-    python scripts/plant-errors.py            # about half a minute; the working copy is not touched
+    python scripts/plant-errors.py                       # everything; the working copy is not touched
+    python scripts/plant-errors.py trials 1/3            # a part of it (also gates, sends): the parts do not depend on each other, run them side by side
 
 Each trial changes one thing in a chapter of חיי הנפש (discourse 012) as it stands in the last commit, runs the checks a chapter
 goes through, and puts it back. `script` = a check must catch it: if none does, the script exits 1. `reader` = an error of
@@ -49,11 +50,46 @@ GATES = [                                              # a command, and whether 
 ]
 
 
+SENDS = [                                              # a pamphlet about to be sent to Ronnie, and whether the hook must refuse it (2026-12-30)
+    ("a pamphlet with everything done", False, {}),
+    ("a finding of its critic left unanswered", True, {"critic-01.md": "| piece | what is wrong | done |\n|---|---|---|\n| 3 | a wrong meaning | |\n"}),
+    ("a critic's file with nothing in it", True, {"critic-01.md": "# read\n"}),
+    ("no critic's reading at all", True, {"critic-01.md": None}),
+    ("a proof that is not at its address", True, {"milim-01.md": "| x | y | “מילים שאינן כתובות שם כלל” {{moreh 1.1.6}} |\n"}),
+    ("no list of its words", True, {"milim-01.md": None}),
+]
+
+
+def sends(copy: Path, run) -> int:
+    """The hook at the moment of sending: a pamphlet built, proofed and read, then one thing missing at a time."""
+    work, out, wrong = copy / KUNTRES, copy / "output" / "course", 0
+    run("scripts/build-course-he.py", "--book", KUNTRES, "--chapter", "1", "--html")
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "sod-hamoreh-01.pdf").write_bytes(b"x")
+    (out / "sod-hamoreh-01.proof.md").write_text("0 error(s)", encoding="utf-8")
+    base = {"critic-01.md": "| piece | what is wrong | done |\n|---|---|---|\n| 3 | a wrong meaning | done |\n",
+            "milim-01.md": (work / "notes" / "milim-01.md").read_text(encoding="utf-8")}
+    for what, stop, change in SENDS:
+        for f, t in {**base, **change}.items():
+            (work / "notes" / f).unlink(missing_ok=True)
+            if t is not None:
+                (work / "notes" / f).write_text(t, encoding="utf-8")
+        (work / "notes" / "read-through.md").touch()
+        ev = {"hook_event_name": "PreToolUse", "tool_name": "SendUserFile", "tool_input": {"files": [str(out / "sod-hamoreh-01.pdf")]}}
+        said = run(".claude/hooks/guard.py", input=json.dumps(ev)).stdout
+        refused = '"deny"' in said
+        wrong += refused != stop
+        print(f"{'refused' if refused else 'let by':9} {what}" + ("" if refused == stop else "   WRONG " + said[-300:]))
+    return wrong
+
+
 def main() -> int:
+    part = next((a for a in sys.argv[1:] if "/" in a), "")
+    do = [a for a in sys.argv[1:] if a in ("trials", "gates", "sends")] or ["trials", "gates", "sends"]
     copy = Path(tempfile.mkdtemp(prefix="plant-")) / "repo"
     env = {**os.environ, "GIT_LFS_SKIP_SMUDGE": "1"}
     subprocess.run(["git", "worktree", "add", "--detach", "-q", str(copy), "HEAD"], cwd=ROOT, env=env, check=True)
-    for f in ("scripts/check-section.py", "scripts/check-explained.py", "scripts/build-course-he.py", "scripts/tanakh.py", "sources/chazal/bavli.he.json", f"{BOOK}/he/book.yaml", "prompts/self-description.yaml", ".claude/hooks/guard.py"):      # the checks as they stand now
+    for f in ("scripts/check-section.py", "scripts/check-explained.py", "scripts/check-coverage.py", "scripts/build-course-he.py", "scripts/tanakh.py", "sources/chazal/bavli.he.json", f"{BOOK}/he/book.yaml", "prompts/self-description.yaml", ".claude/hooks/guard.py"):      # the checks as they stand now
         (copy / f).write_bytes((ROOT / f).read_bytes())
 
     def run(*a: str, **k) -> subprocess.CompletedProcess:
@@ -61,7 +97,8 @@ def main() -> int:
 
     wrong = 0
     try:
-        for what, who, ed, n, old, new in TRIALS:
+        k, of = (map(int, part.split("/")) if part else (1, 1))
+        for what, who, ed, n, old, new in TRIALS[k - 1::of] if "trials" in do else []:
             path = next((copy / (ed if "/" in ed else f"{BOOK}/{ed}")).glob(f"{n:02d}-*.md"))
             was = path.read_text(encoding="utf-8")
             if new is None:                            # the whole line
@@ -75,11 +112,12 @@ def main() -> int:
             path.write_text(was, encoding="utf-8")
             wrong += who == "script" and not by
             print(f"{'caught' if by else 'MISSED' if who == 'script' else 'not seen':9} {what}" + (f"  [{', '.join(by)}]" if by else ""))
-        for command, stop in GATES:
+        for command, stop in GATES if "gates" in do else []:
             ev = {"hook_event_name": "PreToolUse", "tool_name": "Bash", "tool_input": {"command": command}}
             asked = '"ask"' in run(".claude/hooks/guard.py", input=json.dumps(ev)).stdout
             wrong += asked != stop
             print(f"{'asked' if asked else 'let by':9} {command}" + ("" if asked == stop else "   WRONG"))
+        wrong += sends(copy, run) if "sends" in do else 0
     finally:
         subprocess.run(["git", "worktree", "remove", "--force", str(copy)], cwd=ROOT)
     return 1 if wrong else 0
