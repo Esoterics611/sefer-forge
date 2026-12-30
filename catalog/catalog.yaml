@@ -20,6 +20,46 @@
 #             scripts/site-samples.py), pdf, ltr (a left-to-right document), pages: one
 #             [title, description] per image, he and en.
 # A link to a page of a work: read/<slug>.html#<n> (the first document), #<doc>, or #<doc>/<n>.
+# A work with a page of its own for all that belongs to it (site/<slug>.html, site/he/<slug>.html; Ronnie, 2026-12-30:
+# "when you click on it then you should have another page just for the Moreh showing all the individual pamphlets that
+# we could be giving out"). On The texts it is one card, in the place and with the picture of the work `at:`; its page
+# shows every document of the work `pamphlets:` as a pamphlet of its own (a card, a page read/<slug>-<doc>.html to
+# send, its PDF; the doc's about, kicker and back), then the works of `works:`. A new pamphlet: a doc there, nothing here.
+hubs:
+- slug: moreh
+  at: sodot-hamoreh
+  title:
+    he: סודות מורה הנבוכים
+    en: The Secrets of the Guide of the Perplexed
+  subtitle:
+    he: 'רבי אברהם אבולעפיה על מורה הנבוכים לרמב"ם'
+    en: 'סודות מורה הנבוכים · רבי אברהם אבולעפיה על מורה הנבוכים לרמב"ם'
+  kicker:
+    he: קונטרסים לחלוקה · הספר כולו
+    en: Pamphlets to give out · the whole book · Hebrew
+  about:
+    he: 'שלושים ושישה הסודות שר'' אברהם אבולעפיה מצא במורה הנבוכים לרמב"ם: דברי הרמב"ם, ומיד תחתיהם מה שאבולעפיה מלמד עליהם. כל סוד בקונטרס משלו, וגם הספר כולו.'
+    en: 'The thirty-six secrets R. Avraham Abulafia found in the Rambam''s Guide of the Perplexed: the Rambam''s words, and right under them what Abulafia teaches on them. Each secret as a pamphlet of its own, and the whole book.'
+  go:
+    he: לקונטרסים ולספר
+    en: The pamphlets and the book
+  pamphlets:
+    work: sodot-hamoreh-kuntresim
+    title:
+      he: הקונטרסים
+      en: The pamphlets
+    lead:
+      he: 'כל סוד עומד לעצמו. מדפיסים אותו כחוברת, מקפלים ומחלקים, או שולחים את הקישור שלו. הסודות הבאים יתווספו כאן, אחד אחד.'
+      en: 'Each secret stands by itself. Print it as a booklet, fold it and give it out, or send its link. The next secrets will be added here, one at a time.'
+    about:
+      he: 'דברי הרמב"ם במורה במסגרת, תחתיהם מה שר'' אברהם אבולעפיה מלמד עליהם בשני ספריו, חיי הנפש וסתרי תורה, ופירוש קצר במקום שהקורא צריך לו.'
+      en: 'The Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them in his two books, Chayei Ha-Nefesh and Sitrei Torah, and a short explanation where the reader needs one. In Hebrew.'
+  works:
+    title:
+      he: הספר כולו
+      en: The whole book
+    list: [sodot-hamoreh, sodot-hamoreh-volumes]
+
 works:
 - slug: sodot-hamoreh
   title:
@@ -106,6 +146,13 @@ works:
   card: [sod-1/1, sod-3/1]
   docs:
   - key: sod-1
+    about:
+      he: 'מה עושה את האדם לאדם.'
+      en: 'What makes a man a man.'
+    kicker:
+      he: 'קונטרס · A5 · 16 עמודים'
+      en: 'Pamphlet · A5 · 16 pages · Hebrew'
+    back: 5
     tab:
       he: 'סוד א׳: צלם ודמות'
       en: '1. Image and likeness'
@@ -136,6 +183,13 @@ works:
     - he: ['הכריכה האחורית (עמ׳ 16)', 'בלשון הסוד עצמו: ״הנפש כל ואינה חלק״.']
       en: ['Back cover (p. 16)', 'In the secret’s own words: “the soul is a whole, not a part.”']
   - key: sod-2
+    about:
+      he: 'מי נקרא בן, ומה נשאר ממנו.'
+      en: 'Who is called a son, and what remains of him.'
+    kicker:
+      he: 'קונטרס · A5 · 24 עמודים'
+      en: 'Pamphlet · A5 · 24 pages · Hebrew'
+    back: 4
     tab:
       he: 'סוד ב׳: שיתוף שם בן'
       en: '2. The word “son”'
@@ -164,6 +218,13 @@ works:
     - he: ['הכריכה האחורית (עמ׳ 24)', 'בלשון הסוד עצמו: ״כל עוד שהשם קיים הבן קיים״.']
       en: ['Back cover (p. 24)', 'In the secret’s own words: “as long as the name stands, the son stands.”']
   - key: sod-3
+    about:
+      he: 'מה נושא את מה.'
+      en: 'What carries what.'
+    kicker:
+      he: 'קונטרס · A5 · 32 עמודים'
+      en: 'Pamphlet · A5 · 32 pages · Hebrew'
+    back: 4
     tab:
       he: 'סוד ג׳: הכסא'
       en: '3. The throne'

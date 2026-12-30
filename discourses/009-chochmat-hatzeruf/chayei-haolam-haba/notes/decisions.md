@@ -36,3 +36,6 @@ booklet; the older English booklet stays, and the English of the new one was sto
 Ronnie: "go back to chayei haolam haba after this with these hooks and update, fix and publish a new pdf to the site", and "merge all into main when you're done". So: the מבוא and סיכום of each chapter are out
 (they had stayed by his answer of 2026-12-23; his rule of the next day, for the whole repo, takes both off the page: "cut to the chase"), and he is told; the whole read by outside readers (`critic-1.md`,
 `critic-2.md`, `critic-3.md`), which also answers the question waiting above. The opening chapter on how he is read stays: it was his to ask for.
+
+## 2026-12-30: only what a reader needs
+The same word of his ("fix them all and republish"): 79 lines of ours out, 56 shortened, 140 pages for 150. The teachings from סולם העליה and ספר הצירוף, the tables and the reckonings stand. Published the same day.

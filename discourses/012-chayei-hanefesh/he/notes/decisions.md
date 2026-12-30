@@ -19,3 +19,8 @@
 
 ## Waiting for him
 - Nothing now. (`main`: the earlier drafts were merged at his word; the finished book is merged with its publishing, as those were, and he is told.)
+
+## 2026-12-30: only what a reader needs
+Ronnie: "it's so much overexplaining ... fix them all and republish - you need to actually read as a reader". All forty chapters, Hebrew and English together: a line of ours stays only at a word a reader would not
+know, a sentence he would read wrongly, a step the author leaves out, or a phrase's source. Our words 32,674 → 13,937; 317 pages for 372, 407 for 471. Nothing of Abulafia's or the Guide's was touched. The outside
+reading of chapters 19-40 was not made. Published the same day at his word.

@@ -41,3 +41,7 @@ read first, with what its critic found and left open (`notes/found/NN-critic.md`
 
 `scripts/check-explained.py` (run by the guard hook on each change, inside `check-section.py`) refuses: a wording in bold that is not in
 the text above it; an explanation half of whose words already stand there; more than 40 words of ours to 100 of the text (these three stand at 17 to 31).
+
+## On the site
+A finished kuntres, once he has it and says so, goes on the Guide's page (`site/moreh.html`): its chosen pages in `scripts/site-samples.py` (`sod-<n>`), one more doc under `sodot-hamoreh-kuntresim` in
+`catalog/catalog.yaml` (with `about:` its one line, `kicker:` its size, `back:` the page behind its cover on the card), then `python scripts/build-catalog.py`. It gets its own page and link by itself.

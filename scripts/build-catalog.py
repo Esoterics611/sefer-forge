@@ -18,6 +18,10 @@ Writes:
   it, from the page images of scripts/site-samples.py), and the picture a shared link
   shows (WhatsApp, Facebook), <slug>-og.jpg.
 
+A hub (`hubs:`, site/<slug>.html and site/he/<slug>.html) is a page for all that belongs
+to one work, one card on The texts: its pamphlets, each a card with its own page and link
+to send, then its books (Ronnie, 2026-12-30, the Guide).
+
 Each page's header and footer are taken from the library page of its language, so a
 change to the site's navigation reaches them at the next build. An old link to a work
 on The texts (library.html#<slug>) forwards to its page. Publish with
@@ -52,7 +56,7 @@ T = {
         "inside": "מה בפנים", "more": "עוד מן הספרים", "all": "כל הספרים",
         "page": "עמוד", "of": "מתוך", "zoom": "בגודל מלא", "viewer": "מציג העמודים",
         "prev": "העמוד הקודם", "next": "העמוד הבא", "close": "סגירה", "drag": "· גררו כדי לזוז",
-        "sep": "‹", "arrow": "←",
+        "sep": "‹", "arrow": "←", "send": "להעתיק קישור",
     },
     "en": {
         "dir": "ltr", "locale": "en_US", "site": "Sefer Forge", "library": "The texts",
@@ -61,7 +65,7 @@ T = {
         "inside": "What is inside", "more": "More from The texts", "all": "All the texts",
         "page": "Page", "of": "of", "zoom": "View full size", "viewer": "Page viewer",
         "prev": "Previous page", "next": "Next page", "close": "Close", "drag": "· drag to move around",
-        "sep": "›", "arrow": "→",
+        "sep": "›", "arrow": "→", "send": "Copy link",
     },
 }
 
@@ -229,12 +233,17 @@ def first_pdf(w: dict, lang: str) -> str | None:
     return None
 
 
-def card(w: dict, lang: str, up: str, read: str, eager: bool, h: str = "h2") -> str:
+def card(w: dict, lang: str, up: str, read: str, eager: bool, h: str = "h2", send: bool = False) -> str:
     """One work as a card. `up` leads from the page to the site root, `read` to the
     folder of the work pages."""
     t = T[lang]
     s = w["slug"]
-    if w.get("docs"):
+    if w.get("hub_of"):                                  # one card for all of it: its page, the picture of the work it stands for
+        link = f"{up}{lang_root(lang)}{s}.html"
+        _, name = card_spec(w["hub_of"], lang)
+        pic = f'<img src="{up}assets/catalog/{name}.webp" width="720" height="540" alt=""{"" if eager else " loading=\"lazy\""}>'
+        go = w["go"][lang]
+    elif w.get("docs"):
         link = f"{read}{s}.html"
         _, name = card_spec(w, lang)
         pic = (f'<img src="{up}assets/catalog/{name}.webp" width="720" height="540" alt=""'
@@ -248,20 +257,23 @@ def card(w: dict, lang: str, up: str, read: str, eager: bool, h: str = "h2") -> 
                f'<span>{esc(small)}</span></span>')
         go = label
     badge = f'<span class="badge">{esc(w["badge"][lang])}</span>' if w.get("badge") else ""
-    sub = (w.get("subtitle") or {}).get(lang)
+    sub = None if w.get("line") else (w.get("subtitle") or {}).get(lang)      # a hub's pamphlet: said once, over all of them
     sub_html = ""
     if sub:
         attrs = ' lang="he" dir="rtl"' if lang == "en" else ""
         sub_html = f'\n        <p class="he-title"{attrs}>{esc(sub)}</p>'
     pdf = first_pdf(w, lang) if w.get("docs") else None
     pdf_html = (f'\n          <a class="btn small-btn" href="{up}{pdf}">{t["pdf_short"]}</a>' if pdf else "")
-    kind = "" if w.get("docs") else " type"
+    if send:
+        pdf_html += (f'\n          <button class="btn small-btn send" type="button" data-url="{BASE}{lang_root(lang)}read/{s}.html"'
+                     f' data-title="{esc(plain(w["title"][lang]))}" data-touch="{t["share_touch"]}" data-done="{t["copied"]}">{t["send"]}</button>')
+    kind = "" if w.get("docs") or w.get("hub_of") else " type"
     return f'''    <article class="product" id="{s}">
       <a class="product-img{kind}" href="{link}" tabindex="-1" aria-hidden="true">{pic}{badge}</a>
       <div class="product-body">
         <p class="product-kicker">{esc(w["kicker"][lang])}</p>
         <{h} class="product-title"><a href="{link}">{w["title"][lang]}</a></{h}>{sub_html}
-        <p class="product-about">{w["about"][lang]}</p>
+        <p class="product-about">{(w.get("line") or w["about"])[lang]}</p>
         <div class="product-actions">
           <span class="btn primary small-btn go">{esc(go)}</span>{pdf_html}
         </div>
@@ -272,6 +284,7 @@ def card(w: dict, lang: str, up: str, read: str, eager: bool, h: str = "h2") -> 
 def store(works: list[dict], lang: str) -> str:
     up = "../" if lang == "he" else ""
     readable = [w["slug"] for w in works if w.get("docs")]
+    works = [w.get("hub_card", w) for w in works if not w.get("hub") or w.get("hub_card")]
     cards = "\n".join(card(w, lang, up, "read/", i < 3) for i, w in enumerate(works))
     return f'''  <!-- catalog:start · built by scripts/build-catalog.py from catalog/catalog.yaml: edit there -->
   <script>/* An old link to a work here (library.html#padah) opens its own page. */
@@ -365,9 +378,15 @@ def work_page(w: dict, works: list[dict], lang: str) -> str:
     }
     data = json.dumps(viewer, ensure_ascii=False, indent=1).replace("</", "<\\/")
 
-    readable = [x for x in works if x.get("docs")]
-    i = readable.index(w)
-    more = [readable[(i + k) % len(readable)] for k in range(1, 4)]
+    crumb = ""
+    if w.get("hub"):                                     # the others of its hub, and the way back to it
+        mine = [x for x in works if x.get("hub") is w["hub"] and not x.get("forward")]
+        crumb = (f'<a href="../{w["hub"]["slug"]}.html">{esc(plain(w["hub"]["title"][lang]))}</a> '
+                 f'<span aria-hidden="true">{t["sep"]}</span> ')
+    else:
+        mine = [x for x in works if x.get("docs") and not x.get("hub")]
+    i = mine.index(w)
+    more = [mine[(i + k) % len(mine)] for k in range(1, min(4, len(mine)))]
     more_cards = "\n".join(card(x, lang, up, "", False, "h3") for x in more)
 
     return f'''<!doctype html>
@@ -399,7 +418,7 @@ def work_page(w: dict, works: list[dict], lang: str) -> str:
 {head}
 
 <main class="reader">
-  <p class="crumbs"><a href="../library.html">{esc(t["library"])}</a> <span aria-hidden="true">{t["sep"]}</span> {esc(title)}</p>
+  <p class="crumbs"><a href="../library.html">{esc(t["library"])}</a> <span aria-hidden="true">{t["sep"]}</span> {crumb}{esc(w.get("crumb", {}).get(lang) or title)}</p>
   <div class="reader-head">
     <div>
       <p class="product-kicker">{esc(w["kicker"][lang])}</p>
@@ -488,6 +507,147 @@ window.SF_VIEWER = {data};
 '''
 
 
+SEND_JS = """<script>
+/* The link of one card: copied on a computer, shared from a phone. */
+(function () {
+  var touch = window.matchMedia && matchMedia('(pointer: coarse)').matches && navigator.share;
+  document.querySelectorAll('.send').forEach(function (b) {
+    if (touch) b.textContent = b.dataset.touch;
+    var label = b.textContent;
+    b.addEventListener('click', function () {
+      var url = b.dataset.url;
+      if (touch) { navigator.share({ title: b.dataset.title, url: url }).catch(function () {}); return; }
+      var done = function () { b.textContent = b.dataset.done + ' ✓'; setTimeout(function () { b.textContent = label; }, 2200); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () { window.prompt('', url); });
+      else window.prompt('', url);
+    });
+  });
+})();
+</script>"""
+
+
+def expand(works: list[dict], hubs: list[dict]) -> list[dict]:
+    """The hubs' pamphlets as works of their own, each with its page; what belongs to a hub knows it."""
+    by = {w["slug"]: w for w in works}
+    out = list(works)
+    for hub in hubs:
+        src = by[hub["pamphlets"]["work"]]
+        src["forward"] = {d["key"]: f"{hub['slug']}-{d['key']}" for d in src["docs"]}
+        src["hub"] = hub
+        hub["cards"] = []
+        for d in src["docs"]:
+            one = {"slug": f"{hub['slug']}-{d['key']}", "hub": hub, "docs": [d], "card": [f"{d['key']}/1", f"{d['key']}/{d['back']}"],
+                   "title": d["tab"], "line": d["about"], "kicker": d["kicker"], "subtitle": hub["subtitle"],
+                   "about": {lang: f"{d['about'][lang]} {hub['pamphlets']['about'][lang]}" for lang in LANGS}}
+            hub["cards"].append(one)
+            out.append(one)
+        for s in hub["works"]["list"]:
+            by[s]["hub"] = hub
+        at = by[hub["at"]]
+        at["hub_card"] = {"slug": hub["slug"], "hub_of": at, **{k: hub[k] for k in ("title", "subtitle", "kicker", "about", "go")}}
+    return out
+
+
+def forward_page(w: dict, lang: str) -> str:
+    """An address once given out: a work whose documents are now pages of their own."""
+    hub = w["hub"]
+    return f'''<!doctype html>
+<html lang="{lang}" dir="{T[lang]["dir"]}">
+<head>
+<meta charset="utf-8">
+<title>{esc(plain(hub["title"][lang]))}</title>
+<meta property="og:title" content="{esc(plain(hub["title"][lang]))}">
+<meta property="og:image" content="{BASE}assets/catalog/{w["slug"]}-og.jpg">
+<script>
+var m = {json.dumps(w["forward"])}, k = location.hash.slice(1).split('/');
+location.replace(m[k[0]] ? m[k[0]] + '.html' + (k[1] ? '#' + k[1] : '') : '../{hub["slug"]}.html');
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=../{hub["slug"]}.html"></noscript>
+</head>
+<body><a href="../{hub["slug"]}.html">{esc(plain(hub["title"][lang]))}</a></body>
+</html>
+'''
+
+
+def hub_page(hub: dict, by: dict[str, dict], lang: str) -> str:
+    t = T[lang]
+    other = "en" if lang == "he" else "he"
+    s, up = hub["slug"], "../" if lang == "he" else ""
+    here_url, other_url = (f"{BASE}{lang_root(x)}{s}.html" for x in (lang, other))
+    head, foot, fonts = chrome(lang)
+    other_rel = f"../{s}.html" if lang == "he" else f"he/{s}.html"
+    head = re.sub(r'(<a class="lang-toggle" href=")[^"]*', r"\g<1>" + other_rel, head)
+    foot = re.sub(r'(<a href=")[^"]*("[^>]*lang="' + other + '")', r"\g<1>" + other_rel + r"\2", foot)
+    title = plain(hub["title"][lang])
+    sub_attrs = ' lang="he" dir="rtl"' if lang == "en" else ""
+    _, pic = card_spec(by[hub["pamphlets"]["work"]], lang)
+    pamphlets = "\n".join(card(w, lang, up, "read/", i < 3, "h3", send=True) for i, w in enumerate(hub["cards"]))
+    books = "\n".join(card(by[x], lang, up, "read/", True, "h3", send=True) for x in hub["works"]["list"])
+    return f'''<!doctype html>
+<html lang="{lang}" dir="{t["dir"]}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)} · {esc(t["site"])}</title>
+<meta name="description" content="{esc(short(hub["about"][lang]))}">
+<link rel="canonical" href="{here_url}">
+<link rel="alternate" hreflang="{lang}" href="{here_url}">
+<link rel="alternate" hreflang="{other}" href="{other_url}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(short(hub["about"][lang], 200))}">
+<meta property="og:image" content="{BASE}assets/catalog/{pic}-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="{here_url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{esc(t["site"])}">
+<meta property="og:locale" content="{t["locale"]}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{up}assets/favicon.webp" type="image/webp">
+{fonts}
+<link rel="stylesheet" href="{up}style.css">
+</head>
+<!-- built by scripts/build-catalog.py from catalog/catalog.yaml (hubs:): edit there -->
+<body class="home">
+{head}
+
+<main>
+  <p class="crumbs"><a href="library.html">{esc(t["library"])}</a> <span aria-hidden="true">{t["sep"]}</span> {esc(title)}</p>
+  <h1>{hub["title"][lang]}</h1>
+  <p class="he-title fit"{sub_attrs}>{esc(hub["subtitle"][lang])}</p>
+  <p class="lead">{hub["about"][lang]}</p>
+
+  <section class="block shop" id="pamphlets">
+    <h2>{hub["pamphlets"]["title"][lang]}</h2>
+    <p class="prose">{hub["pamphlets"]["lead"][lang]}</p>
+    <div class="products">
+{pamphlets}
+    </div>
+  </section>
+
+  <section class="block shop" id="book">
+    <h2>{hub["works"]["title"][lang]}</h2>
+    <div class="products">
+{books}
+    </div>
+  </section>
+</main>
+
+{foot}
+
+{SEND_JS}
+</body>
+</html>
+'''
+
+
+def write_hubs(works: list[dict], hubs: list[dict]) -> None:
+    by = {w["slug"]: w for w in works}
+    for hub in hubs:
+        for lang in LANGS:
+            (SITE / lang_root(lang) / f"{hub['slug']}.html").write_text(hub_page(hub, by, lang), encoding="utf-8")
+
+
 def write_pages(works: list[dict]) -> list[Path]:
     written = []
     for lang in LANGS:
@@ -498,7 +658,7 @@ def write_pages(works: list[dict]) -> list[Path]:
             if not w.get("docs"):
                 continue
             p = folder / f"{w['slug']}.html"
-            p.write_text(work_page(w, works, lang), encoding="utf-8")
+            p.write_text(forward_page(w, lang) if w.get("forward") else work_page(w, works, lang), encoding="utf-8")
             keep.add(p.name)
             written.append(p)
         for old in folder.glob("*.html"):
@@ -508,7 +668,9 @@ def write_pages(works: list[dict]) -> list[Path]:
 
 
 def main(argv: list[str]) -> int:
-    works = yaml.safe_load(DATA.read_text(encoding="utf-8"))["works"]
+    data = yaml.safe_load(DATA.read_text(encoding="utf-8"))
+    hubs = data.get("hubs") or []
+    works = expand(data["works"], hubs)
     errors = check(works)
     for e in errors:
         print("catalog:", e, file=sys.stderr)
@@ -520,7 +682,9 @@ def main(argv: list[str]) -> int:
     pictures(works)
     write_store(works)
     pages = write_pages(works)
-    print(f"catalog: {len(works)} cards on each of the library pages, {len(pages)} work pages, "
+    write_hubs(works, hubs)
+    cards = sum(1 for w in works if not w.get("hub") or w.get("hub_card"))
+    print(f"catalog: {cards} cards on each of the library pages, {len(pages)} work pages, {len(hubs)} page(s) of a work and its pamphlets, "
           f"pictures in {ASSETS.relative_to(ROOT)}")
     print("Publish with: bash scripts/deploy-site.sh")
     return 0

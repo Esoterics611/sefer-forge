@@ -59,3 +59,8 @@ change: the look of the three voices, the picture on the front (he asked for "a 
 Ronnie: the pamphlets stay individual, "not a single book"; "are you overdoing it now?", and then "Trim secret 1": done. The same day, his word to publish: "go back to chayei haolam haba after this with these
 hooks and update, fix and publish a new pdf to the site, same for chayei hanefesh. then update the dictionary and republish, and publish the 2 existing moreh kuntresim." So: סוד ג is finished first; then
 חיי העולם הבא, חיי הנפש, the lexicon, and the two finished pamphlets (א, ב) go to the site. And then: "merge all into main of course when you're done and make sure all published nicely": merged into `main` when all of it is done.
+
+## 2026-12-30: a page of its own on the site
+Ronnie: "show on the main site like you do now the text for the Moreh, but when you click on it then you should have another page just for the Moreh that's showing all the individual pamphlets that we could be giving
+out". Made: `site/moreh.html`, `site/he/moreh.html` (`hubs:` in `catalog/catalog.yaml`): each kuntres a card, a page and a link of its own; under them the one book and the three volumes, which left the list of texts.
+סוד ג went up with the first two under his "let's publish everything we have".
