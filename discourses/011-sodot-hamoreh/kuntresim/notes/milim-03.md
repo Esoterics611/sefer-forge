@@ -27,7 +27,7 @@ what is taken from it is looked up again here. The order of the pamphlet follows
 | העושר, among the two highest | with the Rambam it is the lowest | “הראשון – והוא הפחות שבהם” {{moreh 3.54.5}} |
 | המלך שהשלום שלו | "שלמה" of the Song of Songs said of the Creator | “שיר למי שהשלום שלו” {{shevuot 35.2.16}} |
 | מדות ממוצעות | between two ends, as generosity | “וכן הנדיבות ממוצע בין הכילות והפזור” {{prakim 4.2}} |
-| ד' מיני אדם | men whose faces are like beasts' | “שמבני אדם – אנשים שצורת פניהם דומה לצורת אחד משאר בעלי החיים” {{moreh 3.1.1}} |
+| ד' מיני אדם | not by the features: by what each one's intellect grasps; those who read it of the face he calls פתאים | “לא זכר זה בלשון צורה, אלא על השגת השכל, לא על התואר” {{nefesh 32.2}} |
 | ההשגחה בו חזקה | it goes after the intellect | “שההשגחה נמשכת אחר השכל” {{moreh 3.17.13}} |
 | ששכינה במערב | the Holy of Holies was in the west | “ש׳קודש הקודשים׳ במערב” {{moreh 3.45.2}} |
 | חיות אש ממללות | the Sages on חשמל | “חיות אש ממללות” {{chagigah 13.2.1}} |
@@ -35,16 +35,23 @@ what is taken from it is looked up again here. The order of the pamphlet follows
 | מתוך מעשיו | Himself no man knows | “לא תוכל לראות את פני” {{moreh 1.54.3}} |
 | הכפל, חנוך | 42 twice, the hours of half a week | “חנו"ך שנאמר עליו זה מטטרו"ן כמספר שעות של חצי שבוע” {{otzar 13.48}} |
 | מטטרון | the active intellect, named as its Master | “שקראוהו חז"ל חנוך ואמרו חנוך זה מטטרו"ן” {{sitrei 8.4}} |
-| הללויה, הללוהו | the two halves of the Name: יה, הו | “והנה נחלק לשני עניינים” {{nefesh 13.5}}; “וכן בכתובים "הללוהו"” {{nefesh 13.5}} |
+| הללויה, הללוהו | the two halves of the Name | “שסודו הללו י"ה” {{or 9.29}}; “שסודו הללו ה"ו” {{or 9.29}} |
+| היות הלילה יום; מנהיגי השבוע | the stars rule in turn; the one of the first night rules the fourth day, 84 = 12 × 7 hours later | “שהוא המושל ליל א'” {{sitrei 35.4}}; “והוא מושל גם כן יום ד' והוא סוד מועד מועדים וחצי” {{sitrei 35.4}} |
+| בכ"ף ו"ו | כ"ו and פ"ו, הוי"ה and אלהים | “כ"ו פ"ו שהם שנים והוא אחד והוא כ"ף ו"ו” {{nefesh 13.5}} |
+| תוריות מקובלות | one kind of proof, from the letters of the Torah; he counts three kinds | “מאחד משלשה מיני המופתים הנזכרים, ר"ל מורגש או מושכל או מקובל” {{nefesh 10.3}} |
+| האדם שעל הכסא | man as the intellect knows him | “והוא האדם באמת ומדרגותיו למטה מן הכסא ולמעלה מן הכסא” {{nefesh 3.3}} |
+| נחש בריח | the תלי | “ונקרא נחש בריח נחש עקלתון” {{maf 2.109}} |
+| הדבר הנשאר | the intellect in act | “והוא השכל הנמצא בנו בפועל” {{sitrei 7.6}} |
 | ארבעה כדורים | each moves one element | “ויהיה כדור הירח מניע המים, וכדור השמש מניע האש” {{moreh 2.10.2}} |
 | ההעדר | without it the matter would not receive the form | “ולולא התחברות ההעדר לחומר לא הגיע אליו הצורה” {{moreh 1.17.2}} |
 | שנים עשר מנהיגים בנפש | twelve limbs | “שנים עשר מנהיגין בנפש שתי ידים ושתי רגלים” {{sy 5.2}} |
-| הראש, הזנב | of the serpent in heaven, and of man's powers | “ראשו זכות, זנבו חובה” {{or 5.2}}; “ופעם יכוונו בזנבות ופעם בראשים” {{otzar 20.15}} |
-| וינס משה, ויחזק בו | the war of man with the creatures | “המלחמה החזקה שיש בין האדם ובין הבריות” {{maf 2.100}} |
+| הראש, הזנב | of the תלי | “ראשו זכות, זנבו חובה” {{or 5.2}} |
+| ואחז בזנבו | of the powers of man | “כחותינו קשורות למעלה ופעם יכוונו בזנבות ופעם בראשים” {{otzar 20.15}} |
 | תפילין של ראש, של יד | the chariot; the creation | “שתפילין שבראש יורו על מעשה מרכבה, ותפילין שביד יורו על מעשה בראשית” {{sitrei 11.4}} |
 
 ## Not found, and left with nothing under it on the page
-- **"המתגלגל מן ה"ה"** (סתרי תורה 5.9): that ט"מ are טלה ומאזנים follows from the two equinoxes he names; how they come out of ה"ה he does not say.
-- **"הו"א הו"א"** (5.6): each is 12, twice 24, like "ז"ה"; what it says of חנוך he does not say (it stands also in 13.10 and חיי הנפש 13.5, on the Name as it is pronounced).
-- **"בעלי המופתים כולם"** (5.9); **"סוד ההפוך הידוע"** (5.10); **"בארבע מלכיות"** with the ladder (5.9; elsewhere only חיי הנפש 6.14, on the four kingdoms).
+- **"המתגלגל מן ה"ה"** (סתרי תורה 5.9): that ט"מ and ה"ה are together the letters of המטה is counted, and his next words are "וא"ת המט"ה הז"ה"; that he means this is a reading.
+- **"הו"א הו"א"** (5.6): it may only say that the two are the very same one; it stands also in 13.10, unexplained. **"סוד ההפוך הידוע"** (5.10): nearest is אוצר עדן גנוז 2.48, "ראש התנין הפך זנבו".
+- **"בארבע מלכיות"** with the ladder (5.9; elsewhere only חיי הנפש 6.14). **"והנה מגן"**, **"הכסא של שלש רגלים"** (5.4). **"שהיא עולם האוירי"** (חיי הנפש 5.7).
+- "וזה בנפש האדם לבדו" (חיי הנפש 5.3): it may close only the second of the three answers.
 - פרקי דרבי אליעזר ה is not in the library: the words stand in his text.

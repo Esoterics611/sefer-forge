@@ -42,3 +42,13 @@ then every page looked at in the final layout, at reading size.
 **סוד א trimmed, 24 pages, 2026-12-30** (Ronnie: "Trim secret 1"): the explanation from 2,009 words and 78 addresses to 1,707 and 36; before the critic it was 1,668 and 44. A quotation that only backed a plain
 sentence went out; the proofs stay in `milim-01.md`. Each of the critic's 25 errors of meaning was held against the trimmed text: every correction still stands. The sheet read whole; every page looked at in the
 final layout: nothing cut, no heading left alone, no table parted. Page 6 opens with the drawing of the letters, its passage on page 5: left.
+
+**סוד ג, 44 pages, 2026-12-30.** Read by one who did not write it (`critic-03.md`: 38 findings, 14 of them errors of meaning; all answered). The sheet read whole again after the corrections; every page looked at in the
+final layout.
+
+| Pages | What was found | Done |
+|---|---|---|
+| all | 43 pages: does not fold | the spacing a little wider, 44 |
+| 23-24 | an address of verses, "(יחזקאל א, י; י, יד)", turns with the page | left |
+| 29 | a line of the Rambam opens with a dash | left: his punctuation |
+| 6, 30, 33, 42 | "והנה מגן", "הו"א הו"א", "סוד ההפוך הידוע" stand with nothing under them | not found; Ronnie is told |
