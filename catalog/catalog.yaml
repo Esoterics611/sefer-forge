@@ -90,6 +90,79 @@ works:
       en: ['From desire to life eternal (p. 441)', 'Desire brings to learning, learning to speech, speech to mind, mind to prophecy, prophecy to finding favour, and favour to life eternal.']
     - he: ['הכריכה האחורית (עמ׳ 443)', 'בלשון הספרים עצמם: ״הנבואה היא עניין שכולו אהבה״.']
       en: ['Back cover (p. 443)', 'In the books’ own words: “prophecy is a thing that is all love.”']
+- slug: sodot-hamoreh-kuntresim
+  title:
+    he: סודות מורה הנבוכים, סוד אחר סוד
+    en: The Secrets of the Guide, one by one, explained
+  subtitle:
+    he: 'דברי הרמב"ם ודברי רבי אברהם אבולעפיה, מבוארים'
+    en: 'סודות מורה הנבוכים · מבוארים, סוד אחר סוד'
+  kicker:
+    he: 'קונטרסים · A5 · סוד א׳ וסוד ב׳'
+    en: 'Pamphlets · A5 · secrets 1 and 2 · Hebrew'
+  about:
+    he: 'כל סוד בקונטרס משלו: דברי הרמב"ם במורה במסגרת, תחתיהם מה שר'' אברהם אבולעפיה מלמד עליהם, ותחת כל קטע פירוש המילים הקשות. הסוד הראשון, צלם ודמות: מה עושה את האדם לאדם. השני, שיתוף שם בן: מי נקרא בן, ומה נשאר ממנו.'
+    en: 'Each secret is a pamphlet of its own: the Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them, and under each passage the meaning of its hard words. The first, image and likeness: what makes a man a man. The second, the word “son”: who is called a son, and what remains of him. In Hebrew.'
+  card: [sod-1/1, sod-2/1]
+  docs:
+  - key: sod-1
+    tab:
+      he: 'סוד א׳: צלם ודמות'
+      en: '1. Image and likeness'
+    note:
+      he: 8 מתוך 24 עמודים · A5
+      en: A5 · 8 of 24 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד א׳: צלם ודמות'
+      en: 'The Secrets of the Guide, secret 1: image and likeness'
+    dir: samples/sodot-hamoreh-kuntresim/
+    prefix: sod-01
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-01.pdf
+    pages:
+    - he: ['השער (עמ׳ 1)', '״אדם״ ובבואתו במים: ״דומה לו אבל אינו הוא״.']
+      en: ['Front page (p. 1)', 'אדם, “man”, and its reflection in water: “like him, but not he.”']
+    - he: ['תואר וצלם (עמ׳ 2)', 'צורת הגוף נקראת ״תואר״. ״צלם״ הוא מה שעושה את האדם לאדם.']
+      en: ['Form and image (p. 2)', 'The shape of the body is called תואר. צלם, “image”, is what makes a man a man.']
+    - he: ['השכל, המשכיל והמושכל (עמ׳ 5)', 'ברגע ההבנה שלושתם אחד. ו״צלם ודמות״ באותיות ״למוד מצות״.']
+      en: ['The mind, the one who understands and what is understood (p. 5)', 'In the moment of understanding the three are one. And צלם ודמות has the letters of למוד מצות, “the study of the commandments”.']
+    - he: ['הנפש כל ואינה חלק (עמ׳ 10)', 'מה שקורה בין הגוף לנפש חוזר מדרגה אחת למעלה, בין הנפש לשכל.']
+      en: ['The soul is a whole, not a part (p. 10)', 'What happens between body and soul happens again one step higher, between soul and mind.']
+    - he: ['שלושה חיבורים (עמ׳ 13)', 'איש ואשתו, צורה וחומר, שכל ונפש: השלישי, כשחובר, ״לא ייפרד מעולם״.']
+      en: ['Three joinings (p. 13)', 'Man and wife, form and matter, mind and soul: the third, once joined, “will never part.”']
+    - he: ['חשמל (עמ׳ 16)', '״חש״ ו״מל״, שתיקה ודיבור; והאמת שמבהיקה כברק בלילה.']
+      en: ['Chashmal (p. 16)', 'חש and מל, silence and speech; and the truth that flashes like lightning in the night.']
+    - he: ['עץ הדעת ועץ החיים (עמ׳ 18)', 'אדם ידע מה אמת ומה שקר, ובמקום זה קיבל את הידיעה מה נאה ומה מגונה.']
+      en: ['The tree of knowledge and the tree of life (p. 18)', 'Adam knew what is true and what is false; in its place he received the knowledge of what is seemly and what is not.']
+    - he: ['הכריכה האחורית (עמ׳ 24)', 'בלשון הסוד עצמו: ״הנפש כל ואינה חלק״.']
+      en: ['Back cover (p. 24)', 'In the secret’s own words: “the soul is a whole, not a part.”']
+  - key: sod-2
+    tab:
+      he: 'סוד ב׳: שיתוף שם בן'
+      en: '2. The word “son”'
+    note:
+      he: 7 מתוך 36 עמודים · A5
+      en: A5 · 7 of 36 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד ב׳: שיתוף שם בן'
+      en: 'The Secrets of the Guide, secret 2: the word “son”'
+    dir: samples/sodot-hamoreh-kuntresim/
+    prefix: sod-02
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-02.pdf
+    pages:
+    - he: ['השער (עמ׳ 1)', '״בן״ נבנה מאבני ״שם״: ״בנין השמם וקיום החרב״.']
+      en: ['Front page (p. 1)', 'בן, “son”, built above the broken stones of שם, “name”: “the building of what is desolate.”']
+    - he: ['המלמד הוליד (עמ׳ 2)', 'מי שלימד אדם דעת, כאילו הוליד אותו.']
+      en: ['Who teaches, begets (p. 2)', 'Whoever taught a man knowledge is as if he had begotten him.']
+    - he: ['הסיפור שבתורה, נגלה ונסתר (עמ׳ 4)', 'שני עניינים בכל סיפור, ואיך ניגשים אל כל אחד מהם.']
+      en: ['The stories of the Torah, open and hidden (p. 4)', 'Two sides to every story, and how each is approached.']
+    - he: ['קין, הבל ושת (עמ׳ 12)', 'שלושה אחים: הצומח, החי והצלם.']
+      en: ['Cain, Abel and Seth (p. 12)', 'Three brothers: what grows, what lives, and the image.']
+    - he: ['שם הוא שממה, ובן הוא בניין (עמ׳ 20)', '״שם״ מלשון שממה, ו״בן״ מלשון בינה ובניין.']
+      en: ['Name is desolation, son is building (p. 20)', 'שם, “name”, from שממה, desolation; בן, “son”, from בינה and בניין, understanding and building.']
+    - he: ['בנים אתם (עמ׳ 24)', '״בנים אתם״ באותיות ״מתנבאים״.']
+      en: ['You are sons (p. 24)', 'בנים אתם, “you are sons”, has the letters of מתנבאים, “prophesying”.']
+    - he: ['הכריכה האחורית (עמ׳ 36)', 'בלשון הסוד עצמו: ״כל עוד שהשם קיים הבן קיים״.']
+      en: ['Back cover (p. 36)', 'In the secret’s own words: “as long as the name stands, the son stands.”']
 - slug: chayei-hanefesh
   title:
     he: חיי הנפש
