@@ -11,8 +11,6 @@ The root of the secret of the confusion of the faiths. Know that this secret is 
 @| דבר גדול או קטן
 Because all that came in this part, on the matters of God and His hidden things and the ways of the secrets of His Torah, is a matter in which many have been perplexed, on account of the necessity of the speech that comes in the Scriptures in its plain sense, so that great and small would receive it, and nothing, great or small, would be too heavy for their imagination to picture.
 
-The Torah speaks of God in the language of a body, because most people do not at first picture anything that is and is not a body, and one who is told that He has no body thinks that He is not {{moreh 1.26.1}}. In this way all came to know that there is a God. But one who learns and understands stands between his intellect and the plain sense of the verse, [“and in great perplexity”]{he="ובמבוכה גדולה" at="moreh 0.5"}: if he goes after his intellect, it seems to him that he has thrown away the Torah; if he stays with the plain sense, he throws away his intellect.
-
 ## One Thing Equal for All
 
 @| ולא סכלים גם כן
@@ -26,8 +24,6 @@ By all this it followed, of necessity and in truth, that they must have one thin
 
 > … as if they were of two kinds, in every trait … it is not possible in any way that their gathering be complete except, of necessity, by a leader … who makes them all to one law always, until the natural difference is hidden in the breadth of the agreement … {{moreh 2.40.1-2}}
 
-“The kind” is mankind as a whole, and “the single one” is each man in it. A man cannot live alone, and no two men are alike. This is why a faith (דת) is needed, a law that a people lives by: it is one thing for all, and it gives to each his portion according to what he is. The difference between people is of the nature of the kind, and because of it the faith comes.
-
 ## The Law of Man and the Law of God
 
 @| יענש על פי הדין
@@ -35,8 +31,6 @@ And if one is insolent and does wrong to his fellows, there will be someone ther
 
 @| הנשפעת מן האלהים
 And if it has not come about in act but only in potential, and he sought to bring it into act, his insolence will be taken away by some kind of the natural human wisdom that flows from God.
-
-Wrong that has gone out into act is punished. Wrong that is still “in potential,” in a man’s thought, cannot be punished. Wisdom takes it away: laws that teach a man before he has done it.
 
 @| בעניין הנבואה
 And these are the customs of states, and the statutes of faiths, and the judgments of the laws, of which some are divine and some are human, as the Rav, of blessed memory, explained in the matter of prophecy.
@@ -64,15 +58,13 @@ And you know that the confusion of faiths and opinions and beliefs follows after
 @| והתערבו זה בזה
 And as mixing was made necessary in the elements, and they were put together and became gold and also silver and copper and iron and lead, and were confused and mixed together so as to make passing away necessary, and so in plants and so in living things and so in those that speak, by the way nature forms them, so this was made necessary also in the faiths, which were confused and mixed one with another.
 
-One who translated by his own opinion handed his nation his opinion, and it was received as Torah. And the confusion comes even when no one intends it. The four elements, fire, wind, water and earth, mix with one another, and out of them every body in the low world is made, from metal to man; and what has been mixed will in the end come apart. The faiths too are found in people, who have a body, a place and a time, and so what happens to bodies happens to them.
-
 @| וחכמינו פרשום
 Until even the holy faith was mixed and confused by many of the children of our own nation, until these say one thing and those say another; I mean the Karaites and the Cuthites and the Samaritans, who press us with questions against the truth, and say that with them it is a matter known to the intellect that God did not command the commandments that came in the Torah in the way that the men of our Torah and our Sages explained them.
 
 @| מפורש כרצונם
 But they have another interpretation, which is not the one we say; and with them Scripture has come to be interpreted as they wish.
 
-The Karaites accept what is written, and do not accept the interpretation of the Sages. The Cuthites and the Samaritans are called after Cuthah and after Samaria: they came of the peoples whom the king of Assyria settled in the cities of Samaria in place of the children of Israel (2 Kings 17:24). The three sects hold to the Torah itself, and change its interpretation for one that seems to them known to the intellect.
+The Karaites accept what is written, and do not accept the interpretation of the Sages. The Cuthites and the Samaritans are called after Cuthah and after Samaria: they came of the peoples whom the king of Assyria settled in the cities of Samaria in place of the children of Israel (2 Kings 17:24).
 
 ## The Words of the Sages Too
 
@@ -82,7 +74,7 @@ And if to that which all acknowledge to be divine, of the Torah and of prophecy,
 @| חבר המשניות כולם
 And more than this, he himself acknowledges that he was forbidden to write it. And what I mean in this chapter is the Oral Torah, which was put together by our holy master, peace be upon him, and he is Rabbi Judah the Prince, who put together all the *mishnayot*.
 
-This is an argument from the greater to the less. The Torah, which all acknowledge to be from God, was confused; how much more a book whose author says that it is from his wisdom. And the Oral Torah was forbidden to be written: [“Words that I have told you by mouth, you are not permitted to say in writing”]{he="דברים שאמרתי לך על פה אי אתה רשאי לאמרם בכתב" at="moreh 1.71.1"}. The prohibition came to keep away this very confusion:
+And the Oral Torah was forbidden to be written: [“Words that I have told you by mouth, you are not permitted to say in writing”]{he="דברים שאמרתי לך על פה אי אתה רשאי לאמרם בכתב" at="moreh 1.71.1"}.
 
 > … for it fled from what fell upon it in the end; I mean, the multitude of opinions and their tangling, and doubts that fall upon the wording of what is put together in a book … and strife came newly about among people, and they became bands, and confusion came newly about in deeds. {{moreh 1.71.1}}
 
@@ -119,8 +111,6 @@ But mankind, all of whom are the children of one man, and he is Adam, and all of
 @| לכל המין בזו הדרך
 From it comes every evil counsel, and every scheme that spoils what is right, and every cunning that entices man; it wakes him to every strife and to every hatred, until the order of the first house is ruined, which is the first part of the gathering of men into a state; and in this way it brings evil upon the whole kind.
 
-Animals are set apart by their forms, and so they are many kinds. People have one form, the grasp of the intellect {{moreh 1.1.7}}, and they are one kind. When a nation treats another as if it were another kind, man becomes like a beast. The source is the evil inclination, and it begins in one house: the house is the first part of every gathering, and what is ruined in it is ruined in all that is built upon it.
-
 ## One Man with a True Form
 
 @| נשאר האיש והמין
@@ -128,8 +118,6 @@ And so this matter is told plainly in the Torah, from Adam to Noah; and it bore 
 
 @| תבין זה כולו
 And you will hear further on, in the third part, in the secret of the stories of the Torah, words to wake you on this matter, and from there you will understand all this.
-
-In the days of Noah “the earth was filled with violence” (Genesis 6:11). All of them were men to look at, and the form of man is the intellect, the image {{nefesh 3.3}}. One held to it, and by his merit the kind was not lost.
 
 ## One Nation, One Faith, One Tongue
 
@@ -147,8 +135,6 @@ And afterward it thought to stand against the divine decrees. And this was a cau
 @| כאילו אינם מדברים
 and to change its tongues into many strange tongues, until one does not understand the tongue of his fellow, almost like the beasts, which do not understand one another; and it came to be with them as if the others did not speak.
 
-In the beginning “the whole earth was one tongue” (Genesis 11:1), and after they had built a city and a tower their tongue was mixed, “so that they shall not understand one another’s tongue” (Genesis 11:7).
-
 @| בפרק כ"ט
 For when a man hears a tongue that he has not grown used to speaking, he recognizes at once that this speaker is a living being that speaks in act; only he will not understand anything of him, except that he speaks. And this makes it follow that he does not know his intention, as the Rav, of blessed memory, recorded in the second part, chapter 29.
 
@@ -163,23 +149,19 @@ For first there rose up wise men, writers of books and authors, and among them s
 @| הפסקנים והדרשנים
 And other *geonim* came and disputed the rulings that had been put together, and “instead of wheat thorns came up, and instead of barley, weeds” (Job 31:40); and the strife grew stronger still between those who rule and those who expound.
 
-Those who gave rulings came to bring one way for all, and over their rulings too there was dispute. This is what the verse says here: they sowed wheat, and thorns came up.
-
 @| וגלו סודותיהם
 And others explained the Torah and hid its secrets, except that they already gave signs of where they are. And others came after a long time and uncovered their secrets.
 
 @| בתוף ובכנור
 And because the Rav, of blessed memory, saw these confusions and the many disputes, his wisdom decreed that he should rule on all of it, and he put together fourteen books, without mentioning the names of those who dispute. And they spread through the lands, and most of the communities received them with great joy and with songs, with drum and with harp.
 
-The fourteen books are the Rambam’s great work, *Mishneh Torah* {{moreh 1.68.1}}. The law was written in it without the names of those who dispute, so that the whole nation would know what to do.
+The fourteen books are the Rambam’s great work, *Mishneh Torah* {{moreh 1.68.1}}.
 
 @| הנקרא "מורה הנבוכים"
 And afterward his intellect did not let him leave the wise of our nation with those rulings, which were for receiving the commandments and beliefs in a heart that has proof; but God woke him further, and he put together a treatise, awesome and great, called the *Guide for the Perplexed*.
 
 @| ומהות תכלית עבודתו
 And in it he brought proofs of the intellect, and proofs of the Torah that were received, divine and prophetic, on the being of God, and His oneness, and His being before all, and His attributes, and His words, and His ways, and His wonders, and His traits, and His wholeness, and His degree, and His overflow, and His leading, and His watching over, and His honored names, and the newness of His world, and how His world is with His prophets, and His testing of those who love Him and serve Him, and the reasons of His Torah, and what the end of His service is.
-
-*Mishneh Torah* fixes what is done. The *Guide for the Perplexed* brings proofs, from the intellect and from what was received, for what a Jew believes. Both were written against the confusion: the first in deeds, and the second in opinions.
 
 ## The Guide and the Foxes
 
@@ -188,8 +170,6 @@ And when he did so, he did not make it in our tongue; but a cause came about, an
 
 @| עליו חשדוהו
 And many of them sought to undo the Rav’s intention, and could not; and they made up, about his opinion and his intention, strange things out of their own hearts, and ascribed them to him and to his book. And many of these, which we have heard, are not to be found in his book even by a very far hint, and all the more not by a near one; and all the more will there not be found in it anything stated of what they thought about him, for which they suspected him.
-
-The vineyard is the book, and the little foxes are the learners who spoiled it: they ascribed to the Rav opinions that are not in it, and suspected him because of them.
 
 @| החבור הקדוש ההוא
 And if they had studied his book with the study that is fitting for it, and that he commanded us in his testament to do, that is, to bring its chapters to bear one upon another, and to explain every word that came in the course of what was said, even if it is not of the chapter’s matter, then they would have grasped his whole intention, in all that this holy work holds.
@@ -204,7 +184,7 @@ But they judged its matters by a first thought, and erred, and made others err b
 @| דבר אחד
 For he and they have saved their souls, and it is enough for him and for them that his intention and their intention are one thing.
 
-A “first thought” is the opinion that rises at once, before study. One who judged the book in this way did what the testament sought to prevent, and the harm was left with him: the author’s name was hurt only in appearance.
+A “first thought” is the opinion that rises at once, before study.
 
 ## The Small Student
 
@@ -217,7 +197,7 @@ And if my words do good, then my intention has come whole into my hand; and if n
 @| על חיבורו
 And such is the way of everyone who puts together a book for the sake of Heaven, in every time and in every place; that is, he is bound to bear what happens to him for his work.
 
-“Rabbi Moses” is the Rav, the author of the *Guide*. The Torah of Moses, the words of the prophets, the words of the Sages, the books of the Rav: all of them were confused in the hands of those who read them. One who writes for the sake of Heaven knows this, and takes it upon himself to bear it.
+“Rabbi Moses” is the Rav, the author of the *Guide*.
 
 @.
 And may the LORD God, who knows that Moses is true and his Torah is true, wake the hearts to truth, and uphold in us the verse that is written, “The LORD is near to all who call on Him, to all who call on Him in truth” (Psalms 145:18). With this the first part is completed, and in it fourteen secrets were laid down.

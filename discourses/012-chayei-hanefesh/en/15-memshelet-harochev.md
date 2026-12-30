@@ -20,15 +20,13 @@ In each verse there are two halves, and they can be set one against the other:
 | “LORD, Your name is forever” (Psalms 135:13) | “LORD, Your remembrance is from generation to generation” |
 | “and His kingship” (Psalms 103:19) | “rules over all” |
 
-On one side stands what is forever, the Name and the kingship. On the other stands what goes out from it to every generation, the remembrance and the rule.
-
 @| ואין כל מושל מלך
 And in truth the Name is a root, and the remembrance follows after the Name. So kingship is a root, and rule follows after kingship. And this is why every king rules, and not every ruler is a king.
 
 @| עניין אחד בלי ספק
 And it is written, “Will you be king over us, or will you rule us?” (Genesis 37:8). And rule and dominion are one matter without doubt.
 
-The brothers asked Joseph about both, about being king and about ruling. In the end he was “ruler over all the land of Egypt” (Genesis 45:26), and the king was Pharaoh: “only by the throne will I be greater than you” (Genesis 41:40). One who rules rules by the power of the king.
+The brothers asked Joseph about both, about being king and about ruling. In the end he was “ruler over all the land of Egypt” (Genesis 45:26), and the king was Pharaoh: “only by the throne will I be greater than you” (Genesis 41:40).
 
 ## The Rider Carries What He Rides
 
@@ -39,8 +37,6 @@ The Rav in this secret is the Rambam, and he explained riding in a whole chapter
 
 > … for the rider rules and governs what he rides … and it is also the rider who moves the animal and leads it as he wishes, and it is a tool of his, which he uses as he wills; and he is free of it, not attached to it, but outside it. {{moreh 1.70.1-3}}
 
-The word was chosen for the sake of the rule, and in one thing it is not as with a man: a horse carries its rider, and God carries all. So the Sages said:
-
 > … “He is the dwelling of His world, and His world is not His dwelling” … “the horse is secondary to the rider, and the rider is not secondary to the horse …” … {{moreh 1.70.4}}
 
 ## Aravot, Above Every Body
@@ -48,7 +44,7 @@ The word was chosen for the sake of the rule, and in one thing it is not as with
 @| כמו שתשמע בע"ה
 But as for what came about *Aravot* (ערבות), and that He, blessed be He, was connected with it: it is the firmament that was created on the second day, that is, in the second degree. And it is what divides between water and water, where the name “firmament,” the name “water” and the name “dividing” are shared names, as you will hear, with God’s help.
 
-Of God it is said, “Make a way for Him who rides upon *Aravot*” (Psalms 68:5). *Aravot* is the highest sphere, and it goes around all the spheres and the earth {{moreh 1.70.1}}. A sphere is a round body of the heavens that turns always. “The second day” is said here of a degree and not of a time: the intellects, which have no body, are the first part of being, and the spheres are the second {{nefesh 8.2}}.
+Of God it is said, “Make a way for Him who rides upon *Aravot*” (Psalms 68:5). *Aravot* is the highest sphere, and it goes around all the spheres and the earth {{moreh 1.70.1}}. “The second day” is said here of a degree and not of a time: the intellects, which have no body, are the first part of being, and the spheres are the second {{nefesh 8.2}}.
 
 @| על עילוי מקומו
 All this is to teach the degree of its being, which is raised above every body, and its nearness to the divine degree, a very great nearness according to its being; to teach how high its place is.
@@ -62,7 +58,7 @@ And we shall acknowledge that the firmament is above the four living beings, as 
 @| לא במקום ולא במעלה
 And if so, there is no body above it, not in place and not in degree.
 
-“It” is the firmament. In Ezekiel’s vision the order from below to above is the living beings, a firmament, a throne (Ezekiel 1:22; 1:26). The throne is not a body: God has no body, and so there is no matter that would carry Him {{nefesh 5.2}}. The firmament, then, is the last body, and what is above it is not a body.
+“It” is the firmament.
 
 ![The Rider moves Aravot, and He is apart from it](figures/n15_aravot.svg)
 
@@ -73,7 +69,7 @@ And because of its great height it was said of it in the words of our Sages, of 
 
 > … and they did not say “dwells in it”; for had they said “dwells in it,” it would have given God a place, or made God a power within the sphere … {{moreh 1.70.2}}
 
-There were some who thought that God is the spirit of the sphere {{moreh 1.70.2}}, as the soul is in the body. The word “upon” keeps from this mistake: even the highest of bodies is moved by God, and God is not in it.
+There were some who thought that God is the spirit of the sphere {{moreh 1.70.2}}, as the soul is in the body.
 
 @| הבדל אמיתי
 And the Rav has already explained wonders and lofty matters, by proofs of the Torah that were received from their words, of blessed memory, as they come in proofs of the intellect; and it is that God is separate from every sphere, with a true separation.
@@ -81,7 +77,7 @@ And the Rav has already explained wonders and lofty matters, by proofs of the To
 @nefesh 15.3 עד: והוא ערבות
 And He pours His light upon it, and with this it is the beginning of every body and of every motion. And of it is said, “In the beginning God created the heavens and the earth” (Genesis 1:1); and the Rav explained it as “by a beginning,” and that is *Aravot*.
 
-He is separate, and His light flows. “In the beginning” does not say what was first in time. A “beginning” is that from which all the rest comes, like the heart in a living thing {{moreh 2.30.1}}. The beginning of every body and of every motion is *Aravot*: when it moves, all that is within it moves with it {{moreh 1.70.3}}. So the verse is read in this way: by a beginning, which is *Aravot*, God created the heavens and the earth.
+A “beginning” is that from which all the rest comes, like the heart in a living thing {{moreh 2.30.1}}. So the verse is read in this way: by a beginning, which is *Aravot*, God created the heavens and the earth.
 
 @.
 And the other matters of this secret are understood from the words of the Rav, of blessed memory.

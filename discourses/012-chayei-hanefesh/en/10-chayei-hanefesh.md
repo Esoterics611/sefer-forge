@@ -21,7 +21,7 @@ An accident is what is found in another thing and does not stand without it, lik
 @| המצוות והעבירות או לאו
 Or whether it is a power in a body or not; or whether it receives reward and punishment from God, blessed be He, in this world, for commandments and transgressions, or not.
 
-A power in a body is what is found in a body and acts in it {{moreh 2.0.16}}. The questions of reward and of what remains hang on the question of what the soul is: what is an accident of a body cannot remain after the body.
+A power in a body is what is found in a body and acts in it {{moreh 2.0.16}}.
 
 @| לא בפרט ולא בכלל
 Whether there is a watching over it in particular, or in general, or whether there is no watching over it at all, neither in particular nor in general.
@@ -29,14 +29,12 @@ Whether there is a watching over it in particular, or in general, or whether the
 @| ואם תשוב למה תשוב
 Or whether something of it remains after the parting from the body, or not. And if something of it remains, whether it has punishment or reward in the World to Come for all the deeds that it did in this world, or not. And whether it will return again to a body in the world, or not; and if it will not return, why it will not return, and if it will return, why it will return.
 
-To be watched over in particular is that God watches over this man and his deeds; in general, that He watches over mankind as a whole. And the questions about what is after death are three: whether the soul remains, whether it then receives reward and punishment, and whether it will return to a body.
+To be watched over in particular is that God watches over this man and his deeds; in general, that He watches over mankind as a whole.
 
 ## The Peg on Which the Torah Hangs
 
 @| דעת האדם נשען עליו
 All these are wondrous matters, and each and every one of them needs to be established by a proof; for this is the first peg, on which the Torah hangs, and the pillar on which the mind of man leans.
-
-The Torah commands and promises reward, and both the command and the reward are spoken to the soul. A man who does not know what his soul is does not know to whom the Torah was given. So he will say in paragraph 4: “if there is no one who is commanded, what need is there of one who commands” {{nefesh 10.4}}.
 
 @| זה החבור חיי הנפש
 And because of this matter, which is the first root of faith and of the wisdom of man, I gave this whole work the name *The Life of the Soul* (חיי הנפש).
@@ -44,14 +42,14 @@ And because of this matter, which is the first root of faith and of the wisdom o
 @| לשוני בזה המאמר מעט
 And there is a great need for everyone who truly has understanding to inquire into all this with clear proofs; for once the truth of this thing and what it is has become clear to him, his speech will be made complete, and he will hold his success whole in his hand. And therefore I will speak a little more broadly in this discourse.
 
-“His speech” is the power of speech, by which man is man, the soul that speaks. It is made complete when it knows what it itself is.
+“His speech” is the power of speech, by which man is man, the soul that speaks.
 
 ## What Is Not Brought as Proof
 
 @nefesh 10.3 עד: מרגיש וכל מרגיש חי
 It is known and clear to every human being that a man, on the day he is born, has intellect in potential, and is alive in act. And the definition of every living being is: living, sensing, dying. And every living being senses, and everything that senses is living.
 
-“In potential” is what can be and is not yet; “in act” is what already is. A man is born alive, and he is not born understanding. The life of the body was given to him on the day he was born, and the life of the intellect it is for him to bring to act. The definition says that every living being lives, senses, and in the end dies.
+“In potential” is what can be and is not yet; “in act” is what already is. The definition says that every living being lives, senses, and in the end dies.
 
 @| או נח לסבה מן הסבות
 And for every living being, the motion that comes of its will shows the rest of the living that it is alive. And when it does not move with that motion, it is asleep, or dead, or resting for some reason.
@@ -59,7 +57,7 @@ And for every living being, the motion that comes of its will shows the rest of 
 @| תנועה רצונית לפי הטבע
 If it is resting for the moment, it will return to its motion, and so if it is asleep. But if it is dead, the living will not believe that it will in any way move with a motion of will, according to nature.
 
-A motion of will is one in which the living being moves of itself, and not like a leaf that the wind moves. By it a man knows that the one before him is alive. And the dead do not return to it, as far as nature is known to us:
+A motion of will is one in which the living being moves of itself, and not like a leaf that the wind moves.
 
 @| על דרך פלא
 We too have not seen this to this day, nor have we seen a living man who would testify that he truly saw it. But we have seen those who heard of it, that this happened at one time to one man, or to more, by way of a wonder.
@@ -72,7 +70,7 @@ Such is the son of the woman of Zarephath, whom Elijah brought back to life: “
 @| מעניין פשטי הכתובים
 And one does not bring proof from a miracle; all the more does one not bring proof from what happened to one man, on account of merit, at some few times, even if it was a natural thing; and all the more if it is outside nature and outside what the intellect concludes; and all the more does one not bring proof, to those who inquire into the truth of wisdom and search for the secrets of the Torah, from the plain sense of the verses.
 
-A proof is what compels: one who has understood it knows that the thing is so and cannot be otherwise. The miracle happened once, to one man, by his merit, and against the way of nature, and one cannot learn from it what the nature of every soul is. Nor is there proof from a natural thing that happened once. And the plain sense of a verse can be explained in more than one way. He does not say that these things were not so; he says that there is no proof in them.
+A proof is what compels: one who has understood it knows that the thing is so and cannot be otherwise.
 
 ## Three Kinds of Proof
 
@@ -84,7 +82,7 @@ What is sensed is known by the senses, what is understood is known by the intell
 @| שם העצם בה"א הידיעה
 As, for example, that “the man” (האדם), in every place where it comes in the Torah, is of necessity the name of the kind; for a name of the essence will not be found with the definite ה.
 
-In Hebrew, as in English, one does not put “the” before a man’s own name: one does not say “the Moses.” The Torah writes “the man,” with the letter ה, and so this is not the name of one man, but the name of the whole kind. No eye saw this and no reasoning uncovered it. It is known from one letter in the Torah.
+In Hebrew, as in English, one does not put “the” before a man’s own name: one does not say “the Moses.” The Torah writes “the man,” with the letter ה, and so this is not the name of one man, but the name of the whole kind.
 
 @| הוא סוד ד
 And as, for example, the secret of the word “today” (היום), at which I hinted in the secret of visiting, which is the fourth secret.
@@ -102,12 +100,10 @@ And there are many like these among the secrets of the Torah, nothing of which i
 @| לעולם הבא ומה הם
 And of this kind are the secret of the world’s being made new, and the secret of providence, and the secret of the knowledge of God, and the secret of His judgments and His commandments and His attributes, and the secret of reward and punishment in this world, and the secret of punishment and reward for the World to Come, and what they are.
 
-The senses and the intellect examine the things that are, as they are. That the world was made new, that God watches over man, what His judgments and His commandments are, and what will be in the World to Come, is known from the third proof, the one passed on from the prophets.
-
 @| או מקובל כמו שאמרתי
 And since this is so, it is right that you understand, with every proof that comes to you in this matter, whether it is brought forward as a building strongly built, as it should be, with its true foundations and premises and what is born of them, from one of the three kinds of proof mentioned, that is, sensed, or understood, or received, as I said.
 
-Premises are the things already known from which one sets out, and what is born of them is the conclusion. If one of the foundations is not true, the building falls, even if it is beautiful.
+Premises are the things already known from which one sets out, and what is born of them is the conclusion.
 
 ## A Faith With No Doubt After It
 
@@ -124,8 +120,6 @@ And if you think that just as one proof or more was brought to you on a doubtful
 @| אמיתי אחד למופת אמיתי אחר
 And for this reason your ideas were thrown into confusion; for it is not possible in any way in the world that one true proof should deny another true proof.
 
-This doubt is a sign. A man who fears that tomorrow someone will prove the opposite to him has not yet had a proof in his hand. He had a belief that the imagination pictured for him. It is for him to go back and seek the thing in one of the three kinds.
-
 @| אין להם עמידה כלל
 Therefore you need to establish the truth in everything you seek, and not to be left in doubt about any belief that is a cornerstone of the Torah and one of the foundations of the divine tradition. For truth and faith are the roots of all that lasts, and their opposites have no standing at all.
 
@@ -139,24 +133,18 @@ These two blessings are said right after the reading of the Shema: “True and f
 @| כבדוני ולבו רחוק ממני
 And the true intention of that honored and divine saying, spoken by one who had received the truth, is not what it is thought to be by the many sages who keep to their habit and call it Torah or commandment, as if God had not laid blame on everyone who does so, by the hand of a prophet, peace be upon him, when He said, “Because this people has come near, with its mouth and with its lips it has honored Me, and its heart is far from Me” (Isaiah 29:13).
 
-This is said of sages too, and of many of them: they say the blessing because they are used to saying it, and it is this habit that they call Torah and commandment.
-
 @| בנפש כפי מה שהיא
 But the intention of that saying is not for the sake of speaking with the mouth alone, but for the sake of the true picture that is pictured in the soul, as the thing is.
 
-What is pictured in the soul is faith itself:
-
 > … Belief is not the thing said with the mouth, but the thing pictured in the soul, when one believes of it that it is so, as it was pictured. {{moreh 1.50.1}}
 
-To picture a thing in the soul is to know what the words say and to hold to it. It is possible to say with the mouth that God is one, and to think of Him in one’s thought as of many {{moreh 1.50.3}}. What is in the thought is the faith.
+It is possible to say with the mouth that God is one, and to think of Him in one’s thought as of many {{moreh 1.50.3}}.
 
 @| לאלהים אני יהוה אליהכם
 And the witness is that this matter came after the reading of the Shema, for there is the root of the grasp of His oneness, and of the knowledge of God, and of loving Him, and of keeping His commandments, blessed be He. And it was joined to the words “to be your God; I am the LORD your God” (Numbers 15:41).
 
 @| לא על המסופק כל שכן על השקר
 And there is no divinity in false imaginings, but only in true things that are known by clear proofs. And it is upon the knowledge of the truth that a man answers “true,” and not upon what is doubtful, and all the more not upon what is false.
-
-The order is the proof: first a man says “I am the LORD your God” (Numbers 15:41), and right after it, “true.” “True” is an answer to what has just become known to him. One who has pictured to himself an imagined god has nothing to which he can answer “true.”
 
 @| להעיר לבנו אל האמת
 And therefore those words of affirmation came together in the morning prayer, that is, their saying, “True and firm, certain and lasting, and right and faithful, and beloved and dear, and desired and pleasant, awesome and mighty, and well ordered and accepted is this word upon us.” See how many expressions came to awaken our heart to the truth.
@@ -178,7 +166,7 @@ And if you do not do this, know that you will not be able to grasp what you are 
 @| בעברו על המצוה
 For if there is no one who is commanded, what need is there of one who commands, or of the commandment itself? And therefore the root is to know what the one commanded is; and after that it is examined closely whether he was commanded; and after that it is known what He commanded him; and further it is understood why He commanded; and it is looked into what his reward is for keeping what he was commanded to keep, and what his punishment is for transgressing the commandment.
 
-In Hebrew three words stand here in the same letters (מצוה): the one commanded, the one who commands, and the commandment itself. If there is no one who is commanded, there is no one to command and nothing to command. The one commanded is the soul. So the first thing to be known is what it is, and after it come the other questions in their order: whether it was commanded, what, why, and what its reward and its punishment are.
+In Hebrew three words stand here in the same letters (מצוה): the one commanded, the one who commands, and the commandment itself. The one commanded is the soul.
 
 @| לשרידים אשר השם קוראם
 And all these are the ends of mankind. And they were not truly passed on, in proofs of the intellect, to those who received the tradition last, but only to the remnant whom God calls.
@@ -186,7 +174,7 @@ And all these are the ends of mankind. And they were not truly passed on, in pro
 @| בציורים דמיוניים מספיקים להם
 But they were passed on to the people as well, according to what they could grasp, in imagined pictures that were enough for them.
 
-“And among the remnant whom the LORD calls” (Joel 3:5): these are the few. Most of the people received the same truths in parables and pictures, because that is how they are able to receive them {{moreh 3.27.2}}.
+“And among the remnant whom the LORD calls” (Joel 3:5): these are the few.
 
 @| כי עמך מקור חיים וגו
 And therefore the man who is whole, and set apart from them, is obligated in the life of the soul, to keep it constant as it was constant before, and to see his light and theirs, as it is written, “For with You is the source of life” (Psalms 36:10) and so on.
@@ -194,8 +182,6 @@ And therefore the man who is whole, and set apart from them, is obligated in the
 The verse ends, “in Your light we see light” (Psalms 36:10). Life and light are said here of the grasp that comes to man from God:
 
 > … And so they said “for with You is the source of life,” meaning by it the overflow of existence. And so the end of the saying, the words “in Your light we see light,” is the same matter: by the overflow of the intellect that has flowed from You we understand, and are set straight, and grasp the intellect. Understand it! {{moreh 2.12.5}}
-
-One who is able to know by proof is obligated to do so, and the pictures that are enough for others do not free him from it.
 
 ## Four Questions: Is It, What, How and Why
 
@@ -208,8 +194,6 @@ For you yourself are a witness that you are and that you exist, and that others 
 @| על מהותך ולאמתו במופתים
 And since this is so, this inquiry and this question, which is one of the four questions of wisdom, namely “Is it?” and “What?” and “How?” and “Why?”, stands in such a way that there is no need to ask it, the question of whether you are. But after it you need to ask what you are, and to establish this by proofs.
 
-Everyone knows that he is, and does not know, for all that, what he is:
-
 > … There is a great difference between being shown that a thing exists and establishing what it is and what its essence is … {{moreh 1.46.1}}
 
 @| עצמך אבל עשאוך אחרים
@@ -218,7 +202,7 @@ For this question is more hidden than the first. And you have clear testimony as
 @| עוד תשאל למה נבראת בעולם
 And further, after you know this, you should also ask why you were created in the world.
 
-What is made by a maker with intention is made for the sake of something. So of every created thing one must ask why; and of God, whom no one made, this question is not asked {{moreh 3.13.2}}. This is a man’s question about himself: I am, I did not make myself, and why was I made.
+What is made by a maker with intention is made for the sake of something. So of every created thing one must ask why; and of God, whom no one made, this question is not asked {{moreh 3.13.2}}.
 
 @| ומן השמחה התכליתית
 And when you know these four questions with their proofs, you will reach what it is possible for a man to reach of divine success, and of the degree of the intellect, and of the wholeness of man, and of the final joy.
@@ -241,7 +225,7 @@ And these are also joined one to another; for you may ask, “What is the end of
 @| ואז תצליח את דרכיך ואז תשכיל
 And when you know what you are, that is, what your body is, and what your soul is, and what your intellect is, and what the powers of each one of them are, and how all these are put together, and of what quality they are, then strive to reach the knowledge of their end; and then you will make your ways succeed, and then you will have understanding.
 
-This is the language of Scripture about one who speaks the Torah day and night: “for then you will make your way succeed, and then you will have understanding” (Joshua 1:8). Success comes here after three things are known: what the body is, what the soul is and what the intellect is.
+This is the language of Scripture about one who speaks the Torah day and night: “for then you will make your way succeed, and then you will have understanding” (Joshua 1:8).
 
 @| והנה אמת נכון הדבר
 And in all these ways of grasping you need to set for yourself instruments that grasp the things that are grasped; and they will be clear witnesses for you in everything, who will testify to you on what you inquire about, with inquiry and with search and with asking: “and you shall search, and inquire, and ask well, and see, it is true, the thing is certain” (Deuteronomy 13:15).
@@ -252,7 +236,7 @@ And then judge by their word whatever you judge. For if you do not do so, and yo
 @| תיגע ותמצא בלא ספק בע"ה
 But you will always, in every question, be doubtful and perplexed and mixed up and alarmed and stunned, and you will gain nothing by your inquiries; you will labor and not find. And when you believe your witnesses, you will labor and find, without doubt, with God’s help.
 
-The verse was said to a court, which must examine the witnesses before it rules. In wisdom the man is the judge, and the witnesses are the instruments by which he grasps.
+The verse was said to a court, which must examine the witnesses before it rules.
 
 @| מה שאפשר למצוא מהם
 And if you look into the book of Ecclesiastes with a clear eye, you will know what Solomon said there on this matter, that is, the matter of inquiring into things, and what it is possible to find of them.
@@ -265,15 +249,13 @@ And because there are things which the nature of the human intellect is held bac
 @| המרגיש והמשכיל שהם שני כוחותיך
 And his words “I and my heart” are as if he said, my sense and my intellect, which are his two witnesses; as I told you, that your first witnesses are two, and they are what senses and what understands, which are your two powers.
 
-“I” is what senses, and “my heart” is what understands. Ecclesiastes examined the world with the two witnesses that every man has.
-
 @| עניין הטבע לא עניין תוריי
 And he did not mention the third witness, which is the power of the Torah, because the words of Ecclesiastes are built on the matter of nature and not on a matter of the Torah.
 
 @| הדעת התוריי שהוא הג'
 And for grasping the truth of nature two witnesses are enough, for “by the word of two witnesses … shall a matter stand” (Deuteronomy 19:15). But its words “or by the word of three witnesses” (Deuteronomy 19:15) are about the knowledge that is of the Torah, which is the third.
 
-Scripture says of the witnesses of the court, “by the word of two witnesses or by the word of three witnesses shall a matter stand” (Deuteronomy 19:15). Of nature there are two, and of the Torah three.
+Scripture says of the witnesses of the court, “by the word of two witnesses or by the word of three witnesses shall a matter stand” (Deuteronomy 19:15).
 
 @| יאמינו דבריו ואם לאו לאו
 But imagination is not always a faithful witness in these things, for most of the time it is a false witness, and that is why we did [not] mention it among the faithful witnesses. And if it testifies to a thing, and the intellect or the sense affirms it, then its words are believed; and if not, not.
@@ -284,7 +266,7 @@ And if it testifies together with the intellect, it will be in the place of the 
 @| ואפילו בשבעים שמות
 And do not read “seven” (שבע) but “seventy,” which is to say, it swears (נשבע) falsely by the Name, and even by seventy names.
 
-Imagination is the power that remembers what was sensed, joins it and puts new things together from it, and imitates {{moreh 2.36.2}}. That is how it can set before a man a thing that he did not see and did not understand, as if he had seen and understood it. The verse in Proverbs is said of an enemy who makes his voice pleasant (Proverbs 26:24-25), and so it is with imagination: it sounds trustworthy. The word “seven” is read here as the word for an oath; and so even a very strong imagining, which swears to a man that this is how it is, is no proof. But there is no need always to push it away. When the sense or the intellect testifies with it, it joins them as a second witness.
+Imagination is the power that remembers what was sensed, joins it and puts new things together from it, and imitates {{moreh 2.36.2}}. The verse in Proverbs is said of an enemy who makes his voice pleasant (Proverbs 26:24-25), and so it is with imagination: it sounds trustworthy. The word “seven” is read here as the word for an oath; and so even a very strong imagining, which swears to a man that this is how it is, is no proof.
 
 @| והמה בקשו חשבנות רבים
 And Ecclesiastes said: “See, this I found, said Ecclesiastes, one to one, to find a reckoning; which my soul still sought, and I did not find: one man out of a thousand I found, and a woman among all these I did not find. Only see, this I found: that God made man straight, and they sought many reckonings” (Ecclesiastes 7:27-29).
@@ -295,7 +277,7 @@ And he said further on, “When I gave my heart to know wisdom, and to see the m
 @| כפי מה שידוע מספרו
 And he said, “And I saw all the work of God, that man cannot find out the work that is done under the sun; for though a man labors to seek it, he will not find it; and even if the wise man says that he knows, he cannot find it” (Ecclesiastes 8:17). And he carried the whole matter on, as is known from his book.
 
-“One to one”: Ecclesiastes joined thing to thing until he found a reckoning. And further on in his book he testifies to the limit: there is a work which a man will labor to seek and not find, “and even if the wise man says that he knows” (Ecclesiastes 8:17).
+“One to one”: Ecclesiastes joined thing to thing until he found a reckoning.
 
 ## What Is Asked and What Is Left
 
@@ -313,8 +295,6 @@ And there are other matters, of which you have no need, and which you are not ob
 
 @| והוא הש"י לבדו
 Because of this I told you to set witnesses for all that you grasp. And whatever it is possible for you to grasp by their testimony, that keep, to speak of it; and the rest leave to the One whom it befits to know it, and He is God, blessed be He, alone.
-
-The limit does not close the inquiry. It tells a man what to inquire into:
 
 > … “What is too wondrous for you, do not seek, and what is covered from you, do not search out; seek in what you were permitted, and you have no business with wonders.” They meant to say that you should send out your intellect only to what it is possible for a man to grasp … {{moreh 1.32.5}}
 
@@ -334,22 +314,16 @@ And the senses are the instruments of the body that sense. They are sight, which
 @| יעיד על המשוש בלא ספק
 And whatever you grasp with one of these is a faithful witness in what it testifies to you, each power as it goes out to act. The eye testifies to what is seen, and the ear to what is heard, and the nose to what is smelled, and the palate to what is tasted, and the body as a whole, with most of its limbs, each in particular, will testify to what is touched, without doubt.
 
-Each witness is faithful in its own matter only: the eye does not testify to taste. So the building that is built on its testimony is also “of its kind” {{nefesh 10.7}}, among things that are seen.
-
 ## A Lamp and Its Light
 
 @nefesh 10.8 עד: כולן בכללן ובפרטן
 And from these you will know that whoever grasps by them is alive in every way, and that there is, over and above his whole body, something added, which does all these acts, all of them together and each by itself.
-
-Here a proof of the soul begins, one that is sensed. The body of a dead man lies before us with its eyes and its ears, and it does not see and does not hear. So there was in the living body something added to the body, which saw through the eye and heard through the ear.
 
 @| נפש נשמה רוח יחידה חיה
 And so, on account of that power, the living being is called living and sensing; and when it parts, the body, which as a whole was alive because of it, is called dead, not sensing, and not moving of itself. And so that life, which the body had on account of that power, has many names, such as soul (נפש), breath of life (נשמה), spirit (רוח), the single one (יחידה), the living one (חיה).
 
 @| אחד אחד מעט זה אחר זה
 And from this you will know that the body was put together of many joinings, and that power kept its joinings in being. For when its power parts from it, its parts will come apart, one by one, little by little, one after another.
-
-A man’s body is joined of many parts, and one power binds them to one another and leads them {{moreh 1.72.12}}.
 
 @| והשנאה והקנאה והדומים להם
 And if you say: if so, they ought to have come apart at once, just as the rest of the powers parted at once, such as the senses and the motions and thought and craving and speech and understanding and anger and will and love and hatred and envy and what is like them;
@@ -388,7 +362,7 @@ And the instrument that understands is itself also somewhat hidden, and it is th
 @| דברים בכח נראין בפועל
 And it makes things that are understood in potential be understood in act for them, just as light makes things that are seen in potential be seen in act for the eye.
 
-The Active Intellect is the last of the separate intellects, the beings that have no body, and it is what brings the intellect of man from potential to act {{moreh 2.4.3}}. A healthy eye does not see in the dark, though the things stand before it; when light comes, they are seen. So it is with the brain and the heart. They are the instrument, and understanding comes to them from outside, like light. This is “in Your light we see light” (Psalms 36:10).
+The Active Intellect is the last of the separate intellects, the beings that have no body, and it is what brings the intellect of man from potential to act {{moreh 2.4.3}}.
 
 @| ראשונים ומורגשים אצלו בקלות
 Now the instrument that receives what is of the Torah is shared with sense and intellect and learning, and it is put together of the three of them. It is that a man reads the received letters, whose secrets are known [to those who read] in potential; and he sees them with his eyes, and hears from his teachers a tradition about them, and understands and comprehends them and their matters; and he learns and receives, of the knowledge of God and of the secrets of the Torah, matters that become with him, easily, like first things of the intellect and like things that are sensed.
@@ -399,7 +373,7 @@ And they are called received, and of the Torah, because they hang on the letters
 @| תוריים מקובלים ברצון
 And because they are matters that are very hidden, in potential, from most of the sages, and when one receives them they are understood and accepted easily, and go out to act at once, and become understood and sensed, they were called by this name, that is, proofs of the Torah, received, and received willingly.
 
-The first things of the intellect are what is plain to it of itself, without a proof {{moreh 1.51.1}}. The reader sees the letter with his eye, hears its secret from his teacher, and understands it with his intellect. So it was with the example of “the man” (האדם) in paragraph 3. Everyone sees the ה, and only one who has learned sees a proof in it; and once he has learned, it is plain to him.
+The first things of the intellect are what is plain to it of itself, without a proof {{moreh 1.51.1}}.
 
 ## Even a Faithful Witness Must Be Examined
 
@@ -420,8 +394,6 @@ And so it happens to the intellect: at times one who thinks at night will think 
 @| צריך חקירה רבה יותר מההרגש
 And therefore one should not believe of that thought that it is of the intellect, but that it is of the imagination. And this, then, needs much inquiry, more than sense does.
 
-The man who thought at night that he was being struck supposed that his intellect was telling him so. The imagination spoke, and he took it for the intellect. That is why the intellect needs more inquiry than the senses: imagination can come in its name.
-
 @| החקירה בכל חכמה ודעת
 And so it happens with letters: at times a man will think that the tradition on some matter is such and such, as with “and the tree of life in the midst of the garden, and the tree of the knowledge of good and evil” (Genesis 2:9), and he will think that such and such a tradition about them is thus. And therefore it needs to be tested, it and those like it, with an excellent test and with much wisdom and with a sweet tradition, until a man has no doubt about the thing, out of much inquiry in every wisdom and knowledge.
 
@@ -429,8 +401,6 @@ And so it happens with letters: at times a man will think that the tradition on 
 
 @nefesh 10.9-10.10
 But “the lazy man does not plow because of the winter; he asks at harvest, and there is nothing” (Proverbs 20:4). But “if you seek it like silver, and search for it like hidden treasures, then you will understand the fear of the LORD, and find the knowledge of God” (Proverbs 2:4-5).
-
-The lazy man did not plow in the winter, and at harvest he asks and there is nothing. One who dug like a man looking for treasure finds, and the treasure is “the knowledge of God” (Proverbs 2:5).
 
 ## Seek Me and Live
 
@@ -449,15 +419,11 @@ As it is written, “The LORD is good to those who hope in Him” (Lamentations 
 @| אין ספק באמתתם
 “And from there you will seek the LORD your God, and you will find, when you seek Him with all your heart and with all your soul” (Deuteronomy 4:29). And there are many like these in the words of Scripture, and there is no doubt of their truth.
 
-“Seek Me and live” (Amos 5:4): seeking is written here beside life, and it is the way to it.
-
 @| ואותי לא ידעו נאם יהוה
 And so too the prophets cry out over the lack of the knowledge of God, as it is written, “And they bend their tongue, their bow is falsehood; and not for faith have they grown strong in the land; for they go out from evil to evil, and Me they did not know, says the LORD” (Jeremiah 9:2).
 
 @| לא ידעוני וגו' (ירמיה ב' ח') וכאלה רבים
 “You sit in the midst of deceit; in deceit they refused to know Me, says the LORD” (Jeremiah 9:5). “The ox knows its owner, and the donkey its master’s trough; Israel does not know” (Isaiah 1:3) and so on. “The priests did not say, Where is the LORD? and those who hold the Torah did not know Me” (Jeremiah 2:8) and so on. And there are many like these.
-
-Even “those who hold the Torah did not know Me” (Jeremiah 2:8): a man can hold the Torah, and not know the One who gave it.
 
 @| ואם תעזבנו יזניחך לעד
 And so they are the ones who testify, further, that the highest degree and the good reward is the knowledge of God, as it is written, “And you, Solomon my son, know the God of your father, and serve Him with a whole heart and with a willing soul; for the LORD seeks out all hearts, and understands every inclination of thoughts. If you seek Him, He will be found by you, and if you leave Him, He will cast you off forever” (1 Chronicles 28:9).
@@ -465,14 +431,10 @@ And so they are the ones who testify, further, that the highest degree and the g
 @| כהם רבו מספור
 And this is its saying, “In all your ways know Him, and He will make your paths straight” (Proverbs 3:6). And it is written, “to understand and to know Me” (Jeremiah 9:23); “for all of them will know Me” (Jeremiah 31:34). And those like them are too many to count.
 
-The verses came in three orders: that He is to be sought, that the lack of the knowledge of Him is the evil over which the prophets cried out, and that the knowledge of Him is the reward.
-
 ## The Life of the Soul and Its Death
 
 @| ובלעדיו אין כלי לחכמתנו
 And by this it has become clear to you that much inquiry into wisdom is the root of wisdom; and that the excellent instrument of the intellect is the intellect itself, and by it the one who senses senses, and by it the one who understands understands, and by it the one who receives receives, and without it there is no instrument for our wisdom.
-
-The eye sees shape and color, and the intellect says that this is a man riding on a horse. The ear hears a tradition, and the intellect tests it. The three witnesses testify before the intellect, and it is the judge.
 
 @| וספר התורה בעיון שלם
 And it grows stronger always by much study of the books of prophecy, with searching, and of the books of wisdom, with inquiry, and of the book of the Torah, with a whole attention.
@@ -482,8 +444,6 @@ And after I have explained to you what the instruments are, and their truth, by 
 
 @| גם בלא דעת נפש לא טוב
 And it is good that each thing be inquired into in its place and at its time: “and a word in its time, how good it is” (Proverbs 15:23). “Also, without knowledge the soul is not good” (Proverbs 19:2).
-
-He did not answer the questions at the head of the secret one by one. He gave the instruments with which the reader will bring the answers to act. And to one question, what the life of the soul is, he gives the answer himself:
 
 @| והאכזריות והרשע והדומים להם
 But the life of the soul, in truth, is intellect and knowledge and kindness and righteousness; and its death is folly and madness and cruelty and wickedness, and what is like them.
@@ -505,8 +465,6 @@ And of this it is said in the words of the Sages, of blessed memory: “The righ
 
 > … And in keeping with this, true opinions were called “life,” and false opinions “death” … {{moreh 1.42.4}}
 
-Righteousness is the life, and the life is the reward; wickedness is the death, and the death is the punishment. So reward and punishment are already found in this world. A man can walk and speak, and his soul be dead in him.
-
 @| בא הרשע ר"ל החומר
 And the living body is [the dead one], the wicked one, for from it wickedness comes, that is, from matter.
 
@@ -517,4 +475,4 @@ The living body is called dead, for it [“does not live at all, as your clothes
 
 > … And all of a man’s transgressions and sins follow only from his matter, which perishes, and not from his form; and all his virtues follow only from his form … {{moreh 3.8.3}}
 
-“The form” is the soul that understands. To the question of what remains there is an answer here as well: the soul that understands and is righteous “stands and is everlasting in its being alive” {{nefesh 10.11}}. Its life is intellect, knowledge, kindness and righteousness, and these do not depart with the body.
+“The form” is the soul that understands.
