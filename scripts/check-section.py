@@ -10,7 +10,9 @@
 - a sentence that leans on a source, a language, a year or on what "is known", and gives no address, is handed back:
   it was written from memory or its address is missing;
 - every pointer leads to a place that is in the library ({{moreh 1.99.2}}: there is no such chapter);
-- every reckoning holds (scripts/check-reckonings.py).
+- every reckoning holds (scripts/check-reckonings.py);
+- where the explanation stands in `::: {.biur}` blocks: its bold words are the text's, no gloss repeats the text, and no piece of the
+  text is left with nothing under it (scripts/check-explained.py).
 Exits 1 on any of these. Run by the guard hook (.claude/hooks/guard.py) after each change of a chapter.
 """
 from __future__ import annotations
@@ -133,6 +135,8 @@ def check(path: Path) -> list[str]:
         for sent in re.split(r"(?<=[.:;])\s", line):
             if LEANS.search(sent) and "{{" not in sent and not re.search(r"פסק(?:ה|אות) \d", sent):
                 out.append(f"{path.name}: leans on something with no address: {sent.strip()[:90]}")
+    if "::: {.biur}" in path.read_text(encoding="utf-8"):       # an explanation held to the text's words (Ronnie, 2026-12-30)
+        out += module("check-explained").check(path)
     return out + r.check(path, None)[2]
 
 

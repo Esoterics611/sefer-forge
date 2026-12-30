@@ -110,6 +110,10 @@ these rules to protect me from you in the future." Read at the start of every se
 | (same) A reckoning of a writer's own (הדשן = שטן) set on the page where Abulafia says only "בגימטריא" | Claude, on the writer's report | 3: a sum is his when he says it or marks it; another is kept in the notes |
 | (same) Told Ronnie "63 paragraphs" when the count was 56 | Claude, a minute later | 12 |
 | (same, 2026-12-26) The check of quoted words had been dead below the first Guide quotation of every chapter (one regular expression ran to the end of the file), and it printed "every quotation holds". 59 places (55 in this book, 4 in חיי העולם הבא) had never been looked at; 4 needed correcting, one of them a question of Abulafia's quoted with a word missing, and the book was already on the site | Claude, on planting errors to see what the checks catch | 11: a check is believed only after it has been seen to fail; `python scripts/plant-errors.py` plants known errors and is run after any change to a check |
+| (סודות מורה הנבוכים, 2026-12-30) Published 443 pages with "עם ביאור" on the title page, of which 1.3% of the words explain anything; "cut to the chase" had been taken as "explain nothing" | Ronnie, who asked how much was explained | 28 is on prefaces and apparatus, never on the hard word: every wording a student would stop at is opened; the share of explanation is counted before a book is called explained |
+| (same) A table in secret א put "true and false" under the tree of life where Abulafia says they come from both trees | the critic of 012, and Claude in the review | 1: a table is read against the sentence it was made from, cell by cell |
+| (same) Told him a check for repeated words covers these chapters; none did | Claude, on looking | 7: a check is named only after it was seen to run on that file. `scripts/check-explained.py` now does it, inside `check-section.py` |
+| (same) The new check passed a passage with nothing explained in it when another passage shared its block; four trials of five were caught | Claude, by planting errors | 11: a new check is tried on planted errors before it is believed |
 
 ## What holds them
 

@@ -1,0 +1,53 @@
+/* סודות מורה הנבוכים, one secret to a pamphlet (discourses/011-sodot-hamoreh/kuntresim): over course-he.css. A5, folded, black and white.
+   Three voices, told apart at a glance (Ronnie, 2026-12-30: "keep your explanation/narration visually distinct from the others"):
+   the Rambam in a frame with his name on it; Abulafia in heavy type beside a heavy rule; the explanation set in, in another face, lighter. */
+@page { size: A5; margin: 15mm 14mm 16mm; }
+body { font-size: 11.6pt; line-height: 1.55; }
+.cover { height: 172mm; min-height: 0; padding-top: 0; }
+.cover .t { font-size: 30pt; margin-top: 34mm; }
+.cover .s { font-size: 13.5pt; max-width: 100mm; margin-bottom: 12mm; }
+.cover .w { font-size: 19pt; }
+.chapter .chno { font-size: 11pt; }
+h1 { font-size: 23pt; margin-bottom: 5mm; }
+.volume h3 { font-size: 14.5pt; margin: 6mm 0 2.4mm; padding: 0; border: 0; break-after: avoid; }
+/* the Rambam */
+.volume .src { background: none; border: 0.9pt solid var(--ink); padding: 2.6mm 4mm 2.4mm; margin: 0 0 3mm; font-size: 11.8pt; line-height: 1.51; display: flex; flex-direction: column; break-inside: avoid; }
+.volume .src p { margin: 0; text-align: justify; }
+.volume .src p:not(:last-child) + p:not(:last-child) { margin-top: 1.2mm; }
+.volume .src p:last-child { order: -1; margin: 0 0 1mm; text-align: right; font-size: 9pt; line-height: 1.3; }
+.volume .src .cite { display: inline; font-size: 9pt; color: var(--ink); font-weight: bold; }
+.volume .src > p:last-child > .cite::before { content: "הרמב״ם, "; }
+/* Abulafia */
+.volume .nusach:not(.cols) { margin: 0 0 3mm; font-size: 12.2pt; line-height: 1.51; font-weight: bold; }
+.volume .nusach:not(.cols):not(.shir) p { border-right: 2.6pt solid var(--ink); padding: 0.3mm 4mm 0.6mm 0; }
+.volume .nusach .paren { font-weight: normal; }
+.volume .nusach p.work, .volume .nusach:not(.cols):not(.shir) p.work { display: none; }
+.volume .nusach::before { display: block; font-family: "Frank Ruhl Libre", serif; font-size: 9pt; font-weight: bold; line-height: 1.3; border-right: 2.6pt solid var(--ink); padding: 0 4mm 0.8mm 0; break-after: avoid; }
+.volume .nusach[data-work=nefesh]::before { content: "אבולעפיה, חיי הנפש"; }
+.volume .nusach[data-work=sitrei]::before { content: "אבולעפיה, סתרי תורה"; }
+/* the explanation */
+.biur { margin: 0 6.5mm 4.4mm 0; font-family: "David Libre", serif; font-size: 11.4pt; line-height: 1.46; }
+.biur p { margin: 0; padding: 0 3.5mm 0.7mm 0; border-right: 1.6pt dotted #777; text-align: start; break-inside: avoid; }
+.biur p:last-child { padding-bottom: 0; }
+.biur strong { font-family: "Frank Ruhl Libre", serif; font-weight: bold; font-size: 11pt; }
+.biur ul { margin: 0; padding: 0 8mm 1.1mm 0; border-right: 1.6pt dotted #777; list-style: square; }
+.biur li { margin: 0 0 0.6mm; text-align: start; }
+.biur .cite { font-size: 8.6pt; color: #333; }
+.heshbon { font-size: 11.4pt; padding: 2mm 4mm 1mm; margin: 2mm 0 5mm; }
+.heshbon::before { font-size: 11pt; }
+table { font-size: 11pt; }
+.volume td, .volume th { border-color: var(--rule); padding-top: 0.9mm; padding-bottom: 0.9mm; }
+figure { margin: 2mm auto 5mm; }
+figcaption { font-size: 9.5pt; }
+figure img { display: block; margin: 0 auto; }
+p:has(> img:only-child) { text-align: center; margin: 2mm 0 5mm; break-inside: avoid; }
+/* the outside */
+.back { height: 172mm; }
+.back .lead p { font-size: 14.5pt; }
+.back .bhead p { font-size: 22pt; line-height: 1.3; }
+.back .bq p { font-size: 14pt; }
+.back div p.qs { font-size: 9pt; }
+.back .foot { gap: 4mm; padding-top: 3mm; }
+.back .qr { width: 20mm; }
+.back .bn { font-size: 13pt; }
+.back .tg { font-size: 10pt; }

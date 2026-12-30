@@ -1221,6 +1221,76 @@ works:
     fetched: 2026-12-24
     numbering:
       - "Address = tractate.daf.side.segment: 'Shabbat.49.1.7' = שבת מט ע\"א. In a volume: {{shabbat 49.1.7}}."
+  efodi-moreh:
+    title: "אפודי על מורה נבוכים"
+    en_title: "Efodi on the Guide"
+    file: sources/rambam/efodi-moreh.he.json
+    md: one-file
+    cite_as: ["אפודי"]
+    gates: named
+    from: "https://www.sefaria.org/api/v3/texts/Efodi on Guide for the Perplexed, <part>.<chapter>?version=hebrew"
+    version: "R. Profiat Duran on Ibn Tibbon's Hebrew of the Guide, word by word; Warsaw 1872 (Public Domain), by Sefaria"
+    fetched: 2026-12-30
+    numbering:
+      - "Address = part.chapter.comment: 'Part 1.1.6' = חלק א' פרק א', his sixth comment. In a volume: {{efodi 1.1.6}}."
+  shem-tov-moreh:
+    title: "שם טוב על מורה נבוכים"
+    en_title: "Shem Tov on the Guide"
+    file: sources/rambam/shem-tov-moreh.he.json
+    md: one-file
+    cite_as: ["שם טוב"]
+    gates: named
+    from: "https://www.sefaria.org/api/v3/texts/Shem Tov on Guide for the Perplexed, <part>.<chapter>?version=hebrew"
+    version: "R. Shem Tov ibn Shem Tov on the Guide; Warsaw 1872 (Public Domain), by Sefaria"
+    fetched: 2026-12-30
+    numbering:
+      - "As efodi-moreh. In a volume: {{shemtov 1.1.3}}."
+  crescas-moreh:
+    title: "קרשקש על מורה נבוכים"
+    en_title: "Crescas (Asher) on the Guide"
+    file: sources/rambam/crescas-moreh.he.json
+    md: one-file
+    cite_as: ["קרשקש"]
+    gates: named
+    from: "https://www.sefaria.org/api/v3/texts/Crescas on Guide for the Perplexed, <part>.<chapter>?version=hebrew"
+    version: "R. Asher ben Avraham Crescas on the Guide; Warsaw 1872 (Public Domain), by Sefaria. Some chapters have no comment."
+    fetched: 2026-12-30
+    numbering:
+      - "As efodi-moreh. In a volume: {{crescas 1.1.4}}."
+  shmona-perakim:
+    title: "שמונה פרקים"
+    en_title: "Eight Chapters"
+    file: sources/rambam/shmona-perakim.he.json
+    md: one-file
+    cite_as: ["שמונה פרקים"]
+    from: "https://www.sefaria.org/api/v3/texts/Eight Chapters.<chapter>?version=hebrew"
+    version: "The Rambam's introduction to Avot in R. Shmuel Ibn Tibbon's Hebrew, ed. Gorfinkle, New York 1912 (Public Domain), by Sefaria"
+    fetched: 2026-12-30
+    numbering:
+      - "Address = chapter.paragraph. In a volume: {{prakim 1.9}}."
+  milot-hahigayon:
+    title: "מלות ההגיון"
+    en_title: "Treatise on Logic"
+    file: sources/rambam/milot-hahigayon.he.json
+    md: one-file
+    cite_as: ["מלות ההגיון"]
+    from: "https://www.sefaria.org/api/v3/texts/Treatise on Logic.<chapter>?version=hebrew"
+    version: "The Rambam's definitions of the terms of logic, in Hebrew; Warsaw 1928, from Hebrew Wikisource (CC-BY-SA), by Sefaria"
+    fetched: 2026-12-30
+    numbering:
+      - "Address = chapter.paragraph. In a volume: {{higayon 9.2}}."
+  rashi:
+    title: "רש\"י"
+    en_title: "Rashi, the glosses cited"
+    file: sources/chazal/rashi.he.json
+    md: one-file
+    cite_as: ["רש\"י"]
+    gates: named
+    from: "https://www.sefaria.org/api/v3/texts/Rashi on <page or verse>?version=hebrew"
+    version: "Vilna Edition; on the Torah, Rosenbaum and Silbermann (Public Domain), by Sefaria. Only the glosses a work in hand cites."
+    fetched: 2026-12-30
+    numbering:
+      - "On the Talmud: tractate.daf.side.n ('Shabbat.55.2.1'); on the Torah: book.chapter.verse.n. In a volume: {{rashi_shabbat 55.2.1}}, {{rashi_shemot 18.1.1}}."
   moreh-nevuchim:
     title: "מורה נבוכים"
     en_title: "Guide of the Perplexed"

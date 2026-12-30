@@ -118,6 +118,11 @@ PROFILES = {
                       "numerals": "decimal", "running_header": False, "cover": True, "back_cover": True,
                       "margin_slack": 3.0, "heading": 14.0, "text_blocks": True, "half_empty": "error",
                       "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"}},
+    # One secret of the Guide as an A5 pamphlet, its wording explained (discourses/011-sodot-hamoreh/kuntresim)
+    "moreh-pamphlet": {"css": "templates/moreh-pamphlet.css", "script": "scripts/build-course-he.py", "page": "A5",
+                       "margins_mm": (15, 14, 16, 14), "numerals": "decimal", "running_header": False, "cover": True, "back_cover": True,
+                       "margin_slack": 3.0, "heading": 14.0, "text_blocks": True, "half_empty": "error",
+                       "fonts": {"FrankRuhlLibre-Regular", "FrankRuhlLibre-Bold", "DavidLibre-Regular", "DavidLibre-Bold"}},
     # The English edition of a volume (scripts/build-course-en.py): EB Garamond, its Hebrew words in Frank Ruhl Libre. One
     # chapter, and the whole with its back page.
     "course-en": {"css": "templates/course-en.css", "script": "scripts/build-course-en.py", "page": "A4", "rtl": False,
@@ -602,6 +607,7 @@ def main(argv: list[str]) -> int:
                           "references" if "references" in pdf.parts else
                           ("handout-latin" if pdf.stem.endswith(("-en", "-fr")) else "handout") if "handouts" in pdf.parts else
                           "biur" if "biur" in pdf.parts else
+                          "moreh-pamphlet" if pdf.stem.startswith("sod-hamoreh-") else
                           ("course-volume" if pdf.stem in ("chayei-haolam-haba", "chayei-hanefesh") else "course-volume-en" if pdf.stem == "chayei-hanefesh-en" else
                            "course-en" if re.fullmatch(r"chayei-hanefesh-en-\d\d", pdf.stem) else "course-he" if re.fullmatch(r"chayei-hanefesh-\d\d", pdf.stem) else "course-he" if pdf.stem == "009-chochmat-hatzeruf" or "-edition" in pdf.stem else "course-doc") if "course" in pdf.parts else
                           "booklet-latin" if "booklets" in pdf.parts and pdf.parent.name in ("en", "fr") else

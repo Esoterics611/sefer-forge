@@ -45,8 +45,8 @@ parts:
       - name: ההזכרה
         terms: [rashei-perakim-abulafia, neshimot-hazkarah, tesha-nekudot-guf, emesh-guf, chotam-yhv, teli-galgal-lev]
       - name: השכל והדמיון
-        terms: [sechel-hapoel, metatron-sar-hapanim, sandalfon, malach-abulafia, satan-abulafia, koach-hamedameh, tzelem-udmut-abulafia,
-                mefursam-muskal, mofet-abulafia, arba-sheelot-abulafia, tziyur-dibur-maase-abulafia, dibur-abulafia, emuna-tziyur-abulafia, dimyon-ed-abulafia]
+        terms: [sechel-hapoel, metatron-sar-hapanim, sandalfon, malach-abulafia, satan-abulafia, koach-hamedameh, shalosh-hasagot-abulafia, tzura-tivit-moreh, tzelem-udmut-abulafia,
+                mefursam-muskal, sechel-iyuni-maasi, mofet-abulafia, arba-sheelot-abulafia, tziyur-dibur-maase-abulafia, dibur-abulafia, emuna-tziyur-abulafia, dimyon-ed-abulafia]
       - name: הנפש
         terms: [chayei-hanefesh-abulafia, shalosh-darkei-hanefesh-abulafia, ahava-kirvat-min, nisayon-abulafia, kayin-hevel-shet-abulafia,
                 lilit-abulafia, yaakov-esav-abulafia, laasot-nefashot, techiyat-hametim-abulafia, haolam-haba-abulafia, shalosh-kitot-abulafia, koach-mitorer-abulafia]

@@ -1,0 +1,29 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: צורה טבעית (המורה ואבולעפיה)
+forms:
+- הצורה הטבעית
+- צורה טבעית
+- הצורה המינית
+category: השכל והדמיון
+senses:
+- meaning: מה שקובע לאיזה מין הדבר שייך; אילו סולק ממנו, לא היה עוד מן המין ההוא. אין זה מראה הדבר, שנקרא תואר.
+    צורת האדם היא הכוח המדבר, והיא הנקראת צלם.
+  rests_on:
+  - work: milot-hahigayon
+    ref: '9.2'
+    quote: נקרא בעניינים הטבעיים צורה את העניין המעמיד להמין המיוחד בו
+  - work: milot-hahigayon
+    ref: '9.2'
+    quote: לא יהיה הדבר ההוא מאישי המין ההוא
+  - work: moreh-nevuchim
+    ref: Part 1.1.5
+    quote: אמנם ׳צלם׳ הוא נופל על הצורה הטבעית
+  - work: otzar-eden-haganuz-pdf
+    ref: '4.21'
+    quote: והכח הדברי הוא הצורה הטבעית האנושית שבה נבדל האדם משאר בעלי חיים
+related:
+- tzelem-udmut-abulafia
+- chomer-vetzura-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh/kuntresim

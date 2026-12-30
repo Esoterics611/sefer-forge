@@ -1,0 +1,27 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שכל עיוני ושכל מעשי
+forms:
+- השכל העיוני
+- השכל המעשי
+category: השכל והדמיון
+senses:
+- meaning: העיוני יודע את הנמצאות שאינן משתנות, כמות שהן. במעשי האדם לומד מלאכות, ושוקל אם לעשות דבר ואיך. לפי אבולעפיה
+    המושכל נולד מן העיוני, והמפורסם מן המעשי המשותף עם הדמיון.
+  rests_on:
+  - work: shmona-perakim
+    ref: '1.9'
+    quote: והעיוני הוא אשר בו ידע האדם הנמצאות שאינן משתנות על מה שהן עליו
+  - work: shmona-perakim
+    ref: '1.9'
+    quote: והמחשבי הוא הכח אשר בו ישתכל בדבר אשר ירצה לעשותו
+  - work: chayei-hanefesh-pdf
+    ref: '3.4'
+    quote: העניין המפורסם כולו נולד מן השכל המעשי המשותף עם הדמיון
+  - work: chayei-hanefesh-pdf
+    ref: '3.4'
+    quote: והמושכל כולו נולד מן השכל העיוני
+related:
+- mefursam-muskal
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh/kuntresim

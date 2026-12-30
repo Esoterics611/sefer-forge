@@ -1,0 +1,28 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: הרגש, דמיון ושכל (שלוש ההשגות)
+forms:
+- ההשגות האנושיות
+- הרגש ודמיון ושכל
+category: השכל והדמיון
+senses:
+- meaning: שלוש הדרכים שבהן אדם תופס דבר. ההרגש תלוי בחמשת החושים ומשיג מה שבחוץ; הדמיון בא אחריו ומשיג בפנים; והשכל
+    דק ועמוק מן הדמיון, ודן עליו.
+  rests_on:
+  - work: mafteach-hashemot-pdf
+    ref: '2.3'
+    quote: המין האחד תלוי בחמשת החושים ונקרא הרגש בכלל והוא עניין השגה חיצונית
+  - work: mafteach-hashemot-pdf
+    ref: '2.3'
+    quote: ונקרא דמיון בכלל והוא עניין השגה פנימית
+  - work: mafteach-hashemot-pdf
+    ref: '2.3'
+    quote: והוא עניין השגה דקה ועמוקה מן הדמיון והוא דיין עליו
+  - work: chayei-hanefesh-pdf
+    ref: '3.3'
+    quote: 'וזה כי ההשגות האנושיות שלש והם: הרגש ודמיון ושכל'
+related:
+- koach-hamedameh
+- tzelem-udmut-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh/kuntresim

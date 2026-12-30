@@ -74,7 +74,8 @@ WORKS = {"sulam": "sulam-haaliyah", "tz": "sefer-hatzeruf-pdf", "chayei": "chaye
          "maf": "mafteach-hashemot-pdf", "sy": "sefer-yetzirah", "pardes": "pardes-rimonim",
          "or": "or-hasechel", "otzar": "otzar-eden-haganuz-pdf", "st": "shaarei-tzedek",
          "chg": "chayei-haolam-haba-gross", "nefesh": "chayei-hanefesh-pdf", "sitrei": "sitrei-torah-pdf",
-         "moreh": "moreh-nevuchim"}
+         "moreh": "moreh-nevuchim", "efodi": "efodi-moreh", "shemtov": "shem-tov-moreh", "crescas": "crescas-moreh",
+         "prakim": "shmona-perakim", "higayon": "milot-hahigayon", "rashi_shabbat": "rashi", "rashi_shemot": "rashi", "maf_sefirot": "mafteach-hasefirot"}
 BAVLI = {"berakhot": "ברכות", "shabbat": "שבת", "chagigah": "חגיגה", "sanhedrin": "סנהדרין", "chullin": "חולין",
          "pesachim": "פסחים", "rosh": "ראש השנה", "yevamot": "יבמות", "kiddushin": "קידושין", "yoma": "יומא", "sukkah": "סוכה",
          "menachot": "מנחות", "megillah": "מגילה", "taanit": "תענית", "nedarim": "נדרים", "bava_batra": "בבא בתרא", "makkot": "מכות",
@@ -84,7 +85,10 @@ WORKS.update({k: "bavli" for k in BAVLI})              # {{shabbat 49.1.7}}: daf
 TITLES = {"sulam": "סולם העליה", "tz": "ספר הצירוף", "chayei": "חיי העולם הבא", "maf": "מפתח השמות",
           "sy": "ספר יצירה", "pardes": "פרדס רמונים", "or": "אור השכל", "otzar": "אוצר עדן גנוז",
           "st": "שערי צדק", "chg": "חיי העולם הבא, מהדורת גרוס",
-          "nefesh": "חיי הנפש", "sitrei": "סתרי תורה", "moreh": "מורה נבוכים"}
+          "nefesh": "חיי הנפש", "sitrei": "סתרי תורה", "moreh": "מורה נבוכים",
+          "efodi": "אפודי", "shemtov": "שם טוב", "crescas": "קרשקש", "prakim": "שמונה פרקים", "higayon": "מלות ההגיון",
+          "rashi_shabbat": "רש\"י", "rashi_shemot": "רש\"י", "maf_sefirot": "מפתח הספירות"}
+ON_THE_GUIDE = ("moreh", "efodi", "shemtov", "crescas")    # addressed as the Guide is: part, chapter, paragraph (or comment)
 REF = re.compile(r"\{\{(\w+) (L?[\d.]+)(?:-(L?[\d.]+))?\}\}")       # L15730: a line of Gross's OCR
 PAGE = re.compile(r'<i data-overlay="Pages" data-value="([^"]*)"></i>')
 QUOTE = re.compile(r"“([^”]+)”(\s*)(\{\{\w+ L?[\d.]+(?:-L?[\d.]+)?\}\})")
@@ -116,7 +120,9 @@ def heb(n: int, marks: bool = True) -> str:
 
 def addresses(work: str, a: str, b: str | None) -> list[str]:
     """The paragraph addresses from a to b (same chapter), or a alone."""
-    if work == WORKS["moreh"]:                         # {{moreh 1.2.5}} = part I, chapter 2, paragraph 5
+    if work == WORKS["rashi_shabbat"]:                 # {{rashi_shabbat 55.2.1}}, {{rashi_shemot 18.1.1}}: the book is found by the address
+        return [next((k for k in S.paragraphs(work) if k.split(".", 1)[1] == a), a)]
+    if work in [WORKS[k] for k in ON_THE_GUIDE]:       # {{moreh 1.2.5}} = part I, chapter 2, paragraph 5
         # {{moreh 0.10}} = the Rambam's opening; {{moreh 2.0.22}} = the premises that open part II
         part = lambda x: "Prefatory Remarks" + x[1:] if x.startswith("0.") else "Part " + re.sub(r"^(\d)\.0\.", r"\1.Introduction.", x)      # noqa: E731
         a, b = part(a), b and (part(b) if "." in b else b)
@@ -181,7 +187,15 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
         where = "הקדמה" if ch == 1 else f"פרק {heb(ch - 1)}"
         p = page_of(work, a, phrase)
         return f"{title}, {where}" + (f", עמ' {p}" if p else "")
-    if key == "moreh":
+    if key == "rashi_shabbat":
+        daf, side = a.split(".")[:2]
+        return f"{title}, שבת {heb(int(daf), False)} ע\"{'אב'[int(side) - 1]}"
+    if key == "rashi_shemot":
+        c, v = a.split(".")[:2]
+        return f"{title}, שמות {heb(int(c), False)}, {heb(int(v), False)}"
+    if key in ("prakim", "higayon"):
+        return f"{title}, פרק {heb(int(a.split('.')[0]))}"
+    if key in ON_THE_GUIDE:
         g, c = a.split(".")[:2]
         if c == "0" and g != "0":
             return f"{title}, חלק {heb(int(g))}, ההקדמות"
@@ -210,6 +224,8 @@ def cite(key: str, a: str, b: str | None, phrase: str = "") -> str:
 def short(c: str) -> str:
     """A citation of the Guide inside a line: מורה א, ב."""
     c = c.replace("מורה נבוכים, פתיחה", "מורה, פתיחה")
+    c = re.sub(r"^(אפודי|שם טוב|קרשקש), .*$", r"\1", c)      # inside a line the commentator's name is enough: his place is his chapter's
+    c = re.sub(r"^(מלות ההגיון|שמונה פרקים), פרק (.+)$", lambda m: f"{m[1]}, " + re.sub(r"['\"]", "", m[2]), c)
     c = re.sub(r"^מורה נבוכים, חלק (\S+?)', ההקדמות$", r"מורה \1, ההקדמות", c)
     return re.sub(r"^מורה נבוכים, חלק (\S+?)' פרק (.+)$", lambda m: f"מורה {m[1]}, " + re.sub(r"['\"]", "", m[2]), c)
 
@@ -968,11 +984,12 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
              + f'<p class="d">{html.escape(book.get("draft", ""))}</p></section>')
     doc = (f'<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">'
            f'<title>{html.escape(book["title"])}</title>'
-           f'<link rel="stylesheet" href="../../../templates/course-he.css"></head><body{' class="volume woven"' if WOVEN[0] else ' class="volume"' if COMPLETED or MAIN[0] else ""}>'
+           f'<link rel="stylesheet" href="../../../templates/course-he.css">{"".join(f"<link rel=stylesheet href=../../../{c}>" for c in book.get("css", []))}</head><body{' class="volume woven"' if WOVEN[0] else ' class="volume"' if COMPLETED or MAIN[0] else ""}>'
            + cover + ("" if chapter is not None else
                       f'<section class="toc{" many" if book.get("by_file") and len(rows) > 30 else ""}"><h1 class="tt">תוכן העניינים</h1>{line_of(book["toc_line"], "tline") if book.get("toc_line") else ""}<ol>{"".join(rows)}</ol></section>')
            + "".join(secs)
-           + (back_page(book["back"]) if book.get("back") and only is None and chapter is None else "") + "</body></html>")
+           + (back_page(book["back"]) if book.get("back") and only is None and chapter is None else
+              back_page(book["backs"][chapter]) if (book.get("backs") or {}).get(chapter) else "") + "</body></html>")      # `backs:` a chapter that is a pamphlet of its own
     (OUT / "html").mkdir(parents=True, exist_ok=True)
     base = book.get("name", NAME) + ("-draft" if DRAFT else "")
     name = f"{base}-{chapter:02}" if chapter is not None else base if only is None else f"{base}-part{only}"

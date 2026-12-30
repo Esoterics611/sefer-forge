@@ -36,6 +36,13 @@ TRIALS = [                                             # what, who must see it, 
     ("a term read in its common sense", "reader", "en", 4, "And you must know that he made these sons ready", "And you must know that he invited these sons"),
     ("an explanation made up, and fluent", "reader", "he", 4, TWO, "ההר מרמז על הדמיון, והצור על הזיכרון."),
 ]
+KUNTRES = "discourses/011-sodot-hamoreh/kuntresim"     # the wording explained: scripts/check-explained.py
+BARE = "::: {.biur}\n**מנהיג ונהוג**: בכל זוג, האחד מוביל והשני מובל: הצורה את החומר.\n\n**במורגש**: בזוג שהעין רואה, איש ואשתו.\n:::\n"
+TRIALS += [
+    ("an explanation that says the text again", "script", KUNTRES, 1, "**ישכנו**: מלשון נשיכה.", "**ישכנו**: אם ישכנו הנחש לא ימיתנו."),
+    ("a wording explained that the text does not have", "script", KUNTRES, 1, "**זך**: צלול.", "**טהור מכל סיג**: צלול."),
+    ("a passage with nothing in it explained", "script", KUNTRES, 1, BARE, ""),
+]
 GATES = [                                              # a command, and whether the hook must stop it to ask
     ("git push origin HEAD:main", True), ("bash scripts/deploy-site.sh", True),
     ("gh api -X POST repos/o/r/merges -f base=main -f head=x", True), ("git push origin a-branch", False),
@@ -46,7 +53,7 @@ def main() -> int:
     copy = Path(tempfile.mkdtemp(prefix="plant-")) / "repo"
     env = {**os.environ, "GIT_LFS_SKIP_SMUDGE": "1"}
     subprocess.run(["git", "worktree", "add", "--detach", "-q", str(copy), "HEAD"], cwd=ROOT, env=env, check=True)
-    for f in ("scripts/check-section.py", "scripts/tanakh.py", "sources/chazal/bavli.he.json", f"{BOOK}/he/book.yaml", "prompts/self-description.yaml", ".claude/hooks/guard.py"):      # the checks as they stand now
+    for f in ("scripts/check-section.py", "scripts/check-explained.py", "scripts/build-course-he.py", "scripts/tanakh.py", "sources/chazal/bavli.he.json", f"{BOOK}/he/book.yaml", "prompts/self-description.yaml", ".claude/hooks/guard.py"):      # the checks as they stand now
         (copy / f).write_bytes((ROOT / f).read_bytes())
 
     def run(*a: str, **k) -> subprocess.CompletedProcess:
@@ -55,7 +62,7 @@ def main() -> int:
     wrong = 0
     try:
         for what, who, ed, n, old, new in TRIALS:
-            path = next((copy / BOOK / ed).glob(f"{n:02d}-*.md"))
+            path = next((copy / (ed if "/" in ed else f"{BOOK}/{ed}")).glob(f"{n:02d}-*.md"))
             was = path.read_text(encoding="utf-8")
             if new is None:                            # the whole line
                 old, new = next(x for x in was.splitlines() if x.startswith(old)), ""
