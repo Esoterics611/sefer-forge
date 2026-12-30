@@ -86,7 +86,9 @@ script had marked, more than half of them thoughts of his own; in חיי הנפ�
    ones the writer liked. Then: is it softer than he is? does it say the sentence above again? is there an author at an address who says it, to put his words in place of mine?
 5. **As a student**: what have I still not understood? A step he leaves unsaid is looked for in the sources (his proof that אדם's sin was idolatry stood on two
    chapters of the Guide he does not name), and said.
-6. **The scripts** after each change: quotations, proofs, repetition, bare passages, sums, pieces over 60 words, every letter of the source there.
+   **Then as a reader, and this one takes out** (Ronnie, 2026-12-30): the text read alone, with nothing of ours on the page; a line of ours stays only where he stops. What a careful learner
+   understands by himself is not explained, and a plain passage stands with nothing under it.
+6. **The scripts** after each change: quotations, proofs, repetition, too much explanation, sums, pieces over 60 words, every letter of the source there.
 7. **A reader who did not write it** reads all of it once, with the sources open, and writes his findings (`prompts/critic-reading.md`, with the kinds of error found so far).
    Each finding is answered: done, or why not. The writer does not mark his own work.
 8. **Print, proof, and every page looked at** at reading size, after the last change; what was found is written by page.
@@ -158,6 +160,7 @@ where a script can see it, a check and a planted error, the same day.
 | (same) Wrote lexicon entries from the shell, where the lexicon's hook does not look, and saved and pushed them with an error the check had printed on the line above | Claude, on reading that line after the push | 35; a commit is now refused while the lexicon has errors |
 | (same) The first secret was handed over read by its writer alone, though the repo's way of working asks for a reader who did not write it | Claude, on listing for Ronnie what is really done | the review, step 7; the hook now refuses a pamphlet without it |
 | (same) The hook looked only at PDFs in `output/`: the copy of the same print kept in a work's `pdf/` could be sent with no check at all | Claude, reading the hook before describing it to Ronnie | what a check does is told from its code, not from memory; the copy is now held to the same |
+| (the first three kuntresim, 2026-12-30) 600 explanations where a reader needed about 150: a script refused a passage with nothing under it, so plain words were explained to satisfy it, and every check was green. Ronnie: "how come I read your results and it's so much overexplaining ... you need to actually read as a reader" | **A check that asks for more is as dangerous as one that is missing.** The check for bare passages is gone; `check-explained.py` now refuses too much. The last pass on any work is the reader's, and it only takes out |
 
 ## What holds them
 

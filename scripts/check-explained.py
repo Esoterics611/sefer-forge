@@ -123,6 +123,9 @@ def check(path: Path, show: bool = False) -> list[str]:
                 if len(cw) >= 3 and share >= 0.5:
                     bad.append(f"repeats the text ({share:.0%} of its words stand in it): {bold} → {gloss.strip(' :.')[:90]}")
                 rows.append(f"  {share:4.0%}  {bold} → {gloss.strip(' :.')[:110]}")
+    ours = sum(len(R.words(t)) for kind, t in pieces(path) if kind == "biur")
+    if said > 300 and ours > 0.4 * said:               # the pamphlets he sent back stood at 0.9; cut to what a reader needs they stand at 0.2 to 0.3
+        bad.append(f"too much explanation: {ours} words of ours on {said} of the text; read the text alone, and keep only what a reader stops at")
     if show:
         print("\n".join(rows))
         print(f"{len(rows)} wordings explained; {taken} of the text's {said} words taken up ({taken / max(said, 1):.0%})")

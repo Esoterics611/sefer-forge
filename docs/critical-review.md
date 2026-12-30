@@ -11,9 +11,10 @@ A language model writes a smooth explanation of a sentence it has misread, and s
 
 | Layer | Catches | Measured on סוד ב of the Guide (276 explanations; סוד א in brackets) |
 |---|---|---|
-| Scripts, on every change | words that are not in the source, dead addresses, wrong sums, a passage left bare, an explanation that repeats | every planted error of these kinds |
+| Scripts, on every change | words that are not in the source, dead addresses, wrong sums, an explanation that repeats, more explanation than text can bear | every planted error of these kinds |
 | The writer, reading back as an accuser | his own thoughts, claims too wide, his slips | about 20 lines, before any outside reader |
 | A reader who did not write it | meanings turned round, words of one author put on another, hard words left silent | 58 findings, 18 of them errors of meaning, all with green scripts (62 and 25) |
+| The writer again, as a plain reader, last | explanation nobody needs: what every layer above adds and none takes away | 600 explanations to about 150 in three pamphlets, at Ronnie's word (2026-12-30) |
 
 ## The pipeline
 

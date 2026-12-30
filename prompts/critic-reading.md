@@ -68,3 +68,7 @@ One agent, one chapter, no part in the writing. The words that were used, to be 
 > repeated, nothing softened. 1. Read `prompts/critic-reading.md`. 2. Run `python3 scripts/check-explained.py --sheet <chapter.md>` into a file and read it whole, slowly, once; run `--doubts`
 > and open every place it names. 3. Read `<work>/notes/milim-NN.md`. 4. For any doubt open the source with `scripts/review-desk.py`. 5. Look for what is wrong, not for what is fine. 6. Write
 > only `<work>/notes/critic-NN.md`, as the prompt says, the "done" column empty. No git, no builds, no other file. Report: how many findings of each kind, and the five most serious.
+
+## And what can go (Ronnie, 2026-12-30)
+Mark also every explanation a careful reader could do without: a plain word said again, a sentence that tells what the text beside it tells, a proof nobody asked for. A finding of yours is an error of meaning, a place where
+a reader is really stopped, or a line to take out. "A hard word left silent" is a finding only if he would stop there. The answer to a finding is the shortest line that settles it, or a cut; never a quotation added to show that it was looked up.

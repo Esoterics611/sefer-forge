@@ -38,11 +38,10 @@ TRIALS = [                                             # what, who must see it, 
     ("an explanation made up, and fluent", "reader", "he", 4, TWO, "ההר מרמז על הדמיון, והצור על הזיכרון."),
 ]
 KUNTRES = "discourses/011-sodot-hamoreh/kuntresim"     # the wording explained: scripts/check-explained.py
-BARE = "::: {.biur}\n**מנהיג ונהוג**: בכל זוג, האחד מוביל והשני מובל: הצורה את החומר.\n\n**במורגש**: בזוג שהעין רואה, איש ואשתו.\n:::\n"
 TRIALS += [
-    ("an explanation that says the text again", "script", KUNTRES, 1, "**ישכנו**: מלשון נשיכה.", "**ישכנו**: אם ישכנו הנחש לא ימיתנו."),
-    ("a wording explained that the text does not have", "script", KUNTRES, 1, "**זך**: צלול.", "**טהור מכל סיג**: צלול."),
-    ("a passage with nothing in it explained", "script", KUNTRES, 1, BARE, ""),
+    ("an explanation that says the text again", "script", KUNTRES, 1, "**מעץ החיים**: זו ידיעת האמת.", "**מעץ החיים**: אם יעמוד אדם על הר סיני תפסק הזוהמא של נחש, כי לקח ואכל ממנו."),
+    ("a wording explained that the text does not have", "script", KUNTRES, 1, "**חקוק**: חריתה.", "**טהור מכל סיג**: חריתה."),
+    ("explanation past what a reader needs", "script", KUNTRES, 1, "**חקוק**: חריתה.", "**חקוק**: חריתה. " + "כלומר דבר שכל קורא כבר הבין מעצמו. " * 60),
 ]
 HINTS = [                                              # what --doubts must name: a place to open, not an error (2026-12-30)
     ("a conclusion of the writer's own", "**ישכנו**: מלשון נשיכה.", "**ישכנו**: מלשון נשיכה, ולכן אין לו רפואה.", "leap"),

@@ -11,8 +11,8 @@
   it was written from memory or its address is missing;
 - every pointer leads to a place that is in the library ({{moreh 1.99.2}}: there is no such chapter);
 - every reckoning holds (scripts/check-reckonings.py);
-- where the explanation stands in `::: {.biur}` blocks: its bold words are the text's, no gloss repeats the text, and no piece of the
-  text is left with nothing under it (scripts/check-explained.py).
+- where the explanation stands in `::: {.biur}` blocks: its bold words are the text's, no gloss repeats the text, and what is
+  explained is not more than a reader needs (scripts/check-explained.py; a plain passage may stand with nothing under it).
 Exits 1 on any of these. Run by the guard hook (.claude/hooks/guard.py) after each change of a chapter.
 """
 from __future__ import annotations
