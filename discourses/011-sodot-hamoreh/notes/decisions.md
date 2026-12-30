@@ -51,6 +51,6 @@ reviewed, put in order (`knowledge/lexicon-order.yaml`) and printed (`scripts/bu
 Asked by Ronnie: how much of this is Claude's ideas and how much the text arranged; and to explain the wording of Abulafia and of the Rambam, the
 first secret first, "and see how it comes up"; "print them as individual pamphlets, one per section, leaving the original alone for now".
 The review: `kuntresim/notes/review.md` (1.3% of the words explain anything). The pamphlet: `kuntresim/`, how it is written `kuntresim/notes/way.md`.
-The three volumes and the one book are untouched, on the site as they were. Not asked, and not done: the site, `main`. Chosen by Claude, his to
+The three volumes and the one book are untouched, on the site as they were. Merged into `main` the same day at his word ("Merge into main"); not asked, and not done: the site. Chosen by Claude, his to
 change: the look of the three voices, the picture on the front (he asked for "a nice front page image": the word אדם over water, from "דומה לו אבל אינו
 הוא", חיי הנפש 3.3), the lines of the outside page, bringing back four sentences of סתרי תורה 3.5 the published secret passed over.
