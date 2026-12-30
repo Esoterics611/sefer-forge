@@ -50,6 +50,11 @@ senses:
   - work: otzar-eden-haganuz
     ref: '29.13'
     quote: ושם בן מ"ב הוא במספר שני שמות הקדש שהם החות"ם יה"ו יה"ו עולים מ"ב
+- meaning: כל אות משם מ"ב יוצאת בחילוף מן האות שכנגדה בפסוקי בראשית; כך "בראשית" נעשית "אבגיתץ".
+  rests_on:
+  - work: pardes-rimonim
+    ref: '21.13.1'
+    quote: נבאר עתה בפרק זה לכתוב אופן מוצאו מהפסוקים
 related:
 - shem-dalet
 - shem-ayin-bet

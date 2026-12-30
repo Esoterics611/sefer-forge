@@ -1,0 +1,17 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: פרדיסו (אבולעפיה)
+forms:
+- פרידיז"ו
+- פרדיסו
+category: מעשה בראשית
+senses:
+- meaning: שמו של גן עדן בלשון הגוים; פרוזדור, הכניסה אל הטרקלין, נדרש ממנו.
+  rests_on:
+  - work: otzar-eden-haganuz-pdf
+    ref: '20.23'
+    quote: וכך קראו הגוים לגן עדן "פרדיסו"
+related:
+- gan-eden-abulafia
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

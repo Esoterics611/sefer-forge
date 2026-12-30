@@ -20,6 +20,14 @@ senses:
   - work: sitrei-torah-pdf
     ref: '21.6'
     quote: ואמנם ההוה אינו מורה על זמן כלל כי אין ההוה בעל תנועות
+- meaning: הזמן עצמו נברא, והוא החומר של כל נברא. הזמן והמקום יחד הם החומר בכח.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '21.7'
+    quote: וכלל זמן מלא הוא החמר וסודו נברא
+  - work: chayei-haolam-haba
+    ref: '1.160'
+    quote: ושניהם בצירופם החמ"ר בכ"ח
 related:
 - chidush-haolam-abulafia
 status: draft

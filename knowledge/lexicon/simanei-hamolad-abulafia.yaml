@@ -1,0 +1,18 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: סימני המולד, אי"ב תשצ"ג ובי"ו תקצ"ה (אבולעפיה)
+forms:
+- אי"ב תשצ"ג
+- בי"ו תקצ"ה
+category: מעשה בראשית
+senses:
+- meaning: אי"ב תשצ"ג, יום, י"ב שעות ותשצ"ג חלקים, הוא מה שנשאר מחדש הלבנה אחרי ארבעה שבועות; ואותיותיו אותיות אב"ג ית"ץ ועוד ש'. בי"ו תקצ"ה הוא מה שנשאר ממחזור של י"ט שנה.
+  rests_on:
+  - work: otzar-eden-haganuz-pdf
+    ref: '12.35'
+    quote: ותשצ"ג חלקים וזהו אי"בתשצ"ג
+  - work: otzar-eden-haganuz-pdf
+    ref: '13.51'
+    quote: ומי"ט שנה של הירח שהם פשוטות וז' מעוברות עשה מחזור אחד וישאר בידך סימן בי"ו תקצ"ה
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

@@ -1,0 +1,15 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: להט החרב המתהפכת (אבולעפיה)
+forms:
+- להט החרב
+- החרב המתהפכת
+category: האותיות ודרכי הצירוף
+senses:
+- meaning: החרב היא היפוך האותיות עצמו. המהפך במהירות אינו נותן למחשבות הבטלות להיכנס.
+  rests_on:
+  - work: mafteach-hashemot-pdf
+    ref: '2.92'
+    quote: כי על כן קראו זאת הדרך להט החרב המתהפכת
+status: draft
+learned_from:
+- discourses/009-chochmat-hatzeruf

@@ -20,6 +20,11 @@ senses:
   - work: sitrei-torah-pdf
     ref: '27.4'
     quote: ואמנם העץ האחד מוסיף חכמה והאחד מוסיף תאוה
+- meaning: הגן הוא הגוף והעדן היא הנפש, והגוף נטוע בנפש. גן עדן הוא גם עד נגן, כי הנבואה שורה על פי נגן.
+  rests_on:
+  - work: chayei-haolam-haba
+    ref: '1.31'
+    quote: והנפש עדן שהיא בעלת התענוגים והגוף נטוע בה
 related:
 - avnei-shayish-abulafia
 status: draft

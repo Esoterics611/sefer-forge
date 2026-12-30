@@ -182,6 +182,6 @@ State: ☐ to write · ◐ written · ☑ checked.
 | 302.1 | opening, 1-5 | read by one who did not write it | `critic-1.md` | ☑ |
 | 302.2 | 6-7 | the same | `critic-2.md` | ☑ |
 | 302.3 | 8-10 | the same | `critic-3.md` | ☑ |
-| 303.1 | all | every finding looked up and answered, lean | 212 rows: 13 left in the notes to keep the page lean; 613 phrases and 72 sums hold | ☑ |
+| 303.1 | all | every finding looked up and answered, lean | 212 rows: 12 left in the notes to keep the page lean; 613 phrases and 72 sums hold | ☑ |
 | 304.1 | all | print, proof, every page looked at | 150 pages, 0 errors, 0 warnings | ☑ |
 | 305.1 | all | the site: pages, captions, PDF | 17 pages, captions matched to them | ☑ |
