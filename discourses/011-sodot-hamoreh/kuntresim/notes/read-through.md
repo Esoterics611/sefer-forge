@@ -38,3 +38,7 @@ then every page looked at in the final layout, at reading size.
 | 5 | "ועליהם בנה חדרי בינה" stands with nothing under it | not found, searched again; Ronnie is told |
 | 7-8 | an address of a verse, "(ה, א)", turns with the page | left |
 | 10-11 | the small table of whole and part stands over the page from its passage | left |
+
+**סוד א trimmed, 24 pages, 2026-12-30** (Ronnie: "Trim secret 1"): the explanation from 2,009 words and 78 addresses to 1,707 and 36; before the critic it was 1,668 and 44. A quotation that only backed a plain
+sentence went out; the proofs stay in `milim-01.md`. Each of the critic's 25 errors of meaning was held against the trimmed text: every correction still stands. The sheet read whole; every page looked at in the
+final layout: nothing cut, no heading left alone, no table parted. Page 6 opens with the drawing of the letters, its passage on page 5: left.
