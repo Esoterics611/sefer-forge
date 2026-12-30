@@ -66,7 +66,7 @@ parts:
                 mida-kneged-mida-abulafia, shevach-amiti-abulafia, taamei-hamitzvot-abulafia, mitzva-guf-nefesh-abulafia, chok-hashabbat-abulafia,
                 moed-abulafia, tefillin-abulafia, mezuza-abulafia, tekiat-shofar-abulafia, teshuva-tekufa-abulafia, shalosh-mitot-abulafia, brit-yediat-hashem-abulafia, schar-mada-abulafia]
       - name: האומה והגאולה
-        terms: [avraham-avinu-abulafia, uma-abulafia, bilbul-hadatot-abulafia, arba-geulot-hashbaot-abulafia, et-ketz-abulafia]
+        terms: [avraham-avinu-abulafia, uma-abulafia, bilbul-hadatot-abulafia, arba-geulot-hashbaot-abulafia, shichecha-abulafia, et-ketz-abulafia]
 # The abbreviations of the printed words, opened as these texts mean them (read at their places, 2026-12-25); the printed lexicon lists
 # those it uses. A prefix letter is set aside.
 abbreviations:

@@ -52,3 +52,9 @@ final layout.
 | 23-24 | an address of verses, "(יחזקאל א, י; י, יד)", turns with the page | left |
 | 29 | a line of the Rambam opens with a dash | left: his punctuation |
 | 6, 30, 33, 42 | "והנה מגן", "הו"א הו"א", "סוד ההפוך הידוע" stand with nothing under them | not found; Ronnie is told |
+
+## סוד ד (sod-hamoreh-04.pdf, 52 pages), 2026-12-30, twice, every page at reading size
+First print, 50 pages, before the outside reader: "כח שנות מחזורו" (34) would be read "power": opened. A table of the two ה and a box of two sums said what the text says (10, 14): out. Two reckonings stood as loose lines (10, 11): made notes.
+After the corrections, 52 pages: the pieces that were moved run on as he wrote them (12, 26, 42, 48). Page 4 ends a section two thirds down, 44 before the picture of the year: left. Nothing repeats; no page is a block of text; the back page's lines each stand
+alone. The one warning of the proof (35) is a line that begins with the drawing of a long note of the shofar, as the text has it.
+ב (24 pages) and ג (32) were printed again the same day after three pieces were moved; the pages that changed were looked at.

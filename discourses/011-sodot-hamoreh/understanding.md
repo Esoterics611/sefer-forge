@@ -130,14 +130,16 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - The wisdom was forgotten, and wisdom is now called Greek (6.4; mn 1.71.1). The open is מצוה, the hidden תורה (6.6); the act is the body, its
   understanding the soul (6.14; mn 3.26.1).
 - The book one is blotted from: a figure in mn 2.47.5; here opened: "משמי החקוק על לבו" (6.15).
+- **What is to be remembered and what forgotten** (6.15; found 2026-12-30 by reading him in his own order): "לזכור את נשכח ולשכח את הנזכר. ועם זה תמחה את זכר עמלק": the forgotten wisdom of 6.4 is to be remembered, the memory of עמלק forgotten.
+- "הנה זאת עדות ברורה על השגחת ה'" (6.10) is said of ירמיה's "רגע אדבר" (end of 6.9), not of "היום".
 - **Reckonings, all computed**: 207, 620, 812 (three orders of היום הרת עולם), 751, 640, 1131 (four orders), 411, 512, 462 = 2 × 231, 1180; 1572, 586,
   976; תריעו 686 less 10 = 26 × 26 = 676, and eight phrases of 676; חרות על הלוחת and עלול תחת הרוח, the same letters; 1080 = תשרי ניסן, 540 twice.
 - Differences in the lists: cn has I 23 and II 45 where st has I 53 (our 54) and II 47. The passages fit st's II 47 ("ימחו מספר חיים"); what of II 45 he
   meant is not found.
 - Slips of the print, left as printed: "וכן אמר יתרו למשה" (cn 6.13), the verse has the Name (an opened ית'?); "עשרה פעמים לרעה" (cn 6.18), his own
   verses have six, and he halves ו' for the three.
-- Not settled: ("ז' שנות העיבור ד"ד", cn 6.14, settled 2026-12-25: the seven leap years of the sun's 28, one in every four, cn 21.2); "סוד מ"ן הפ"ט ... די"ן המשפ"ט" (st 6.12), hidden by him on purpose; "כ"ל המצו"ת רו"ח הקד"ש" (st 6.8): not
-  equal in number (591, 623).
+- Not settled: ("ז' שנות העיבור ד"ד", cn 6.14, settled 2026-12-25: the seven leap years of the sun's 28, one in every four, cn 21.2); "סוד מ"ן הפ"ט ... די"ן המשפ"ט" (st 6.12), hidden by him on purpose; "כ"ל המצו"ת רו"ח הקד"ש" (st 6.8), settled 2026-12-30: together 1214 =
+  צירוף האותיות = שבעים לשונות.
 
 ## א, סוד ה: התחלה וסבה (cn 7, st 7)
 - Short in both, and he says why: the Rambam opened it himself (st 7.3). So the Guide's chapters carry this secret.

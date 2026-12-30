@@ -46,6 +46,16 @@ And in סוד א (the same day; 62 findings, 25 of them errors of meaning, in a 
 | The example teaches the mistake | form explained by the carpenter's chair, where the form is its shape; the Rambam has just said that shape is not what he calls form |
 | The right words of a commentator, said of someone else | "נטה לדברים השכליים": שם טוב on the father, printed on the son |
 | Half of a definition | השכל המעשי, by a sentence the Rambam says of one of its two parts |
+
+And in סוד ד (2026-12-30; 30 findings, 10 of them errors of meaning, on 68 short explanations):
+
+| The kind | The case |
+|---|---|
+| **A "this" that points at the wrong passage**, where several texts are woven | "הנה זאת עדות ברורה" is said of a verse in ירמיה; it stood after the matter of "היום", eighteen pages on. Read every piece that opens with זה, על כן, ועם זה, והוא against the one before it in its own book |
+| Cause and effect turned round | the red cow "is called mother because she atones"; רש"י: she atones because she is the mother |
+| The reading the Gemara rejects | "חזקיהו added the month when ניסן had come"; it goes on: on the thirtieth of אדר |
+| The print drops a vowel point the edition gives on purpose | "יותר לך" (יוּתַּר, will be untied) read "more" |
+| "He does not say", and he says it in the next sentence | what is to be forgotten: the memory of עמלק; the sentence had been printed forty pages later |
 | The praise of one reading set on another | "נצחי וקיים", said of the acquired intellect only, put on any understanding |
 
 ## What he gives

@@ -1,0 +1,29 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: שכחה (אבולעפיה)
+forms:
+- השכחה
+- שכחה ארוכה
+category: האומה והגאולה
+senses:
+- meaning: שכחת חכמת הנסתר בישראל. היא שהאריכה את הגלות, והיא שהביאה את השומעים לחשוב שכל חכמה היא יוונית.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '6.4'
+    quote: ואין ספק כי זאת השכחה הארוכה אשר מצאתנו, היא האריכה לזמן גלותנו
+  - work: sitrei-torah-pdf
+    ref: '6.4'
+    quote: חושבים כי החכמה היא חכמה יוונית
+- meaning: הפך הזכירה, שהיא התעוררות. כוונת תפילות הזיכרון היא לזכור את הנשכח ולשכח את הנזכר, זכר עמלק.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '6.15'
+    quote: והיא לזכור את נשכח ולשכח את הנזכר
+  - work: sitrei-torah-pdf
+    ref: '6.15'
+    quote: לשכוח זכרו אבל זכור תזכור מה שראוי לזכור
+related:
+- pekida-zechira-abulafia
+- et-ketz-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh
