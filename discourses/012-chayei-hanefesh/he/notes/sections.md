@@ -411,3 +411,14 @@
 | 40.8 | ומזה תדע כי החשק יביא לידי … | 258 | ☑ |
 | 40.9 | סוף דבר כי הם בציורים הדמיוניים … | 111 | ☑ |
 | 40.10 | וזהו מה שראה לבי לגלותו לך … | 73 | ☑ |
+
+## Second outside reading (Ronnie, 2026-12-30: "same for chayei hanefesh"), Hebrew and English together
+
+| # | Chapters | What | Findings | State |
+|---|---|---|---|---|
+| 501.1 | 1-9 | does he explain the same words himself elsewhere? | `../notes/critic-1.md`: 41 rows, 20 errors of meaning, answered | ☑ |
+| 501.2 | 10-18 | the same | `../notes/critic-2.md` | ◐ |
+| 501.3 | 19-32 | the same | `../notes/critic-3.md` | ☐ |
+| 501.4 | 33-40 | the same | `../notes/critic-4.md` | ☐ |
+| 502.1 | all | print, proof, every page looked at |  | ☐ |
+| 503.1 | all | the site: pages, captions, PDF |  | ☐ |
