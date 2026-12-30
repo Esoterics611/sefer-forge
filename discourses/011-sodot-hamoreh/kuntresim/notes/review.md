@@ -30,4 +30,4 @@ built HTML of the three volumes (443 pages, all 36 secrets and the openings), ev
 |---|---|---|
 | The Rambam | | 572 words |
 | Abulafia | | 1,096 words |
-| Explanation | one sentence | 1,790 words, 161 wordings opened |
+| Explanation | one sentence | 1,800 words, 162 wordings opened |

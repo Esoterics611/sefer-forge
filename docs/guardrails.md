@@ -113,7 +113,7 @@ these rules to protect me from you in the future." Read at the start of every se
 | (סודות מורה הנבוכים, 2026-12-30) Published 443 pages with "עם ביאור" on the title page, of which 1.3% of the words explain anything; "cut to the chase" had been taken as "explain nothing" | Ronnie, who asked how much was explained | 28 is on prefaces and apparatus, never on the hard word: every wording a student would stop at is opened; the share of explanation is counted before a book is called explained |
 | (same) A table in secret א put "true and false" under the tree of life where Abulafia says they come from both trees | the critic of 012, and Claude in the review | 1: a table is read against the sentence it was made from, cell by cell |
 | (same) Told him a check for repeated words covers these chapters; none did | Claude, on looking | 7: a check is named only after it was seen to run on that file. `scripts/check-explained.py` now does it, inside `check-section.py` |
-| (same) The new check passed a passage with nothing explained in it when another passage shared its block; four trials of five were caught | Claude, by planting errors | 11: a new check is tried on planted errors before it is believed |
+| (same) The new check passed a passage with nothing explained in it when another passage shared its block; told as closed, and not run again: it was still open, and hid a hard phrase of the Rambam with nothing under it | Claude, by planting errors, twice | 11: a new check is tried on planted errors before it is believed, and again after it is mended |
 
 ## What holds them
 

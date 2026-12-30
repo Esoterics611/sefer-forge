@@ -28,6 +28,7 @@ everyday Hebrew. What was not found is at the end.
 | החומר, הצורה | in a chair the wood, and what the carpenter made of it | “בכסא, דרך משל, חמרו – העץ, ופועלו – הנגר, הצורה – הרבוע” {{higayon 9.1}} |
 | קורא החומר הנקבה | said in hints, not openly | “ומדברים בחידות מצד קראם הצורה זכר והחומר נקבה” {{crescas 1.17.1}} |
 | ושת לעד | in his image because his father taught him | “אמנם ׳שת׳ כאשר לימדהו והבינהו ונמצא שלם השלמות האנושי” {{moreh 1.7.3}} |
+| השכל האלהי המדובק בו | what a man acquires by understanding, and it lasts (שם טוב gives three readings and says this is the one the Rambam meant) | “השכל הנקנה באדם” {{shemtov 1.1.12}}; “כי זה השכל נצחי וקיים” {{shemtov 1.1.12}} |
 | ונמצא שלם השלמות האנושי | his intellect went out from possible to actual | “לדברים השכליים והוציא שכלו מן הכח אל הפועל” {{shemtov 1.7.1}} |
 | הטיל בה זוהמה | the pull after bodily desire | “בה זוהמא להמשך אחר תאות הגופניות” {{efodi 2.30.22}} |
 | אמר בהם דמות | like them, and not themselves | “כל מקום שיאמר דמות אינה השגה מוחלטת” {{efodi 3.7.3}}; “דומה לו אבל אינו הוא” {{nefesh 3.3}} |

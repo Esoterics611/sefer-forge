@@ -72,7 +72,8 @@ def pieces(path: Path) -> list[tuple[str, str]]:
         elif "src" in cl or "nusach" in cl:
             for x in e.xpath('.//*[@class="cite" or @class="work"]'):
                 x.text = ""
-            out.append(("text", " ".join(e.text_content().split())))
+            ps = [t for t in (" ".join(p.text_content().split()) for p in e.iter("p")) if letters(t)]
+            out.extend(("text", t) for t in ps or [" ".join(e.text_content().split())])      # two passages running on print as one block: each paragraph is asked about
         elif "biur" in cl:
             for p in e.iter("p", "li"):
                 s = "".join(f"**{x.text_content()}**{x.tail or ''}" if x.tag in ("strong", "b") else x.text_content() + (x.tail or "") for x in p)
