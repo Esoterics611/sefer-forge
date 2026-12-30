@@ -30,6 +30,7 @@ maybe you are touching it too much"). They had 600 explanations, most of them a 
 nothing under it and the writer obeyed the script. Now: the two texts are read with nothing of ours on the page. A line is written only at a word he would not know, a sentence he would read
 wrongly, a step the author leaves out, or a meaning that would not open; one short sentence. **A plain passage stands with nothing under it.** The three kept about 150, and lost a third of their pages.
 Before the print, the same reading once more, and whatever he could do without is taken out.
+What stays however short the page is: a word he thinks he knows (זר, ואם, מקריו, היקש): `check-explained.py --doubts`, the lines `today`. Nine such went out in the cut and were put back the same day.
 
 **From secret ב on** (Ronnie, 2026-12-30): "do it for the entire discourse, carefully, break it up into parts if you want ... the exact same treatment"; one at a time, each sent to
 him when it is done, the next begun without waiting. **The wordings run on in one paragraph, a bullet before each** ("instead of the meanings of the words being

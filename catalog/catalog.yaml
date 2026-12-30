@@ -217,7 +217,7 @@ works:
       en: 'The Secrets of the Guide, secret 1: image and likeness'
     dir: samples/sodot-hamoreh-kuntresim/
     prefix: sod-01
-    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-01.pdf?v=16
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-01.pdf?v=16b
     pages:
     - he: ['השער (עמ׳ 1)', '״אדם״ ובבואתו במים: ״דומה לו אבל אינו הוא״.']
       en: ['Front page (p. 1)', 'אדם, “man”, and its reflection in water: “like him, but not he.”']
@@ -254,7 +254,7 @@ works:
       en: 'The Secrets of the Guide, secret 2: the word “son”'
     dir: samples/sodot-hamoreh-kuntresim/
     prefix: sod-02
-    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-02.pdf?v=24
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-02.pdf?v=24b
     pages:
     - he: ['השער (עמ׳ 1)', '״בן״ נבנה מאבני ״שם״: ״בנין השמם וקיום החרב״.']
       en: ['Front page (p. 1)', 'בן, “son”, built above the broken stones of שם, “name”: “the building of what is desolate.”']
@@ -289,7 +289,7 @@ works:
       en: 'The Secrets of the Guide, secret 3: the throne'
     dir: samples/sodot-hamoreh-kuntresim/
     prefix: sod-03
-    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-03.pdf?v=32
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-03.pdf?v=32b
     pages:
     - he: ['השער (עמ׳ 1)', '״כסא״ באותיות מוחלפות הוא ״לחת״: ״סוד הכסא וסוד הלוחות״.']
       en: ['Front page (p. 1)', 'כסא, “throne”, with its letters exchanged is לחת, “tablets”: “the secret of the throne and the secret of the tablets.”']

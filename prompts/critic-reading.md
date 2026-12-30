@@ -72,3 +72,4 @@ One agent, one chapter, no part in the writing. The words that were used, to be 
 ## And what can go (Ronnie, 2026-12-30)
 Mark also every explanation a careful reader could do without: a plain word said again, a sentence that tells what the text beside it tells, a proof nobody asked for. A finding of yours is an error of meaning, a place where
 a reader is really stopped, or a line to take out. "A hard word left silent" is a finding only if he would stop there. The answer to a finding is the shortest line that settles it, or a cut; never a quotation added to show that it was looked up.
+One kind stays however short the page is: a word he thinks he knows and that means something else here (`glossary/false-friends.yaml`; `check-explained.py --doubts`, the lines `today`). He does not stop at it; he misunderstands.

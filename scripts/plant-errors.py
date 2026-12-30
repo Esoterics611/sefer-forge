@@ -44,9 +44,9 @@ TRIALS += [
     ("explanation past what a reader needs", "script", KUNTRES, 1, "**חקוק**: חריתה.", "**חקוק**: חריתה. " + "כלומר דבר שכל קורא כבר הבין מעצמו. " * 60),
 ]
 HINTS = [                                              # what --doubts must name: a place to open, not an error (2026-12-30)
-    ("a conclusion of the writer's own", "**ישכנו**: מלשון נשיכה.", "**ישכנו**: מלשון נשיכה, ולכן אין לו רפואה.", "leap"),
-    ("an address with none of its words", "**ישכנו**: מלשון נשיכה.", "**ישכנו**: מלשון נשיכה {{moreh 2.30.22}}.", "address"),
-    ("an old word left silent", "**זר**: מופלא, “שלא נמצא לזולתו מן הנמצאות של מטה” {{crescas 1.1.4}}.\n\n", "", "today"),
+    ("a conclusion of the writer's own", "**מעץ החיים**: זו ידיעת האמת.", "**מעץ החיים**: זו ידיעת האמת, ולכן אין לו מוות.", "leap"),
+    ("an address with none of its words", "**מעץ החיים**: זו ידיעת האמת.", "**מעץ החיים**: זו ידיעת האמת {{moreh 2.30.22}}.", "address"),
+    ("an old word left silent", "**זר**: מופלא, שאין כמוהו בשאר הנבראים שעל הארץ.\n\n", "", "today"),
 ]
 GATES = [                                              # a command, and whether the hook must stop it to ask
     ("git push origin HEAD:main", True), ("bash scripts/deploy-site.sh", True),
