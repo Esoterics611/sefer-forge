@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOK = "discourses/012-chayei-hanefesh"
-TWO = "שני העניינים אמת."                              # the end of an explanation in 4.2
+TWO = "הגלגל התשיעי הוא העליון שבכדורי השמים."                              # the end of an explanation in 4.2
 TRIALS = [                                             # what, who must see it, edition, chapter, the words, what stands in their place
     ("one word changed in a quotation from the Guide", "script", "he", 4, "כאילו הוליד האיש ההוא", "כאילו ילד האיש ההוא"),
     ("words in quotation marks that the book does not have", "script", "he", 4, TWO, TWO + ' "האור הוא שורש כל הנבראים כולם"'),
@@ -31,7 +31,7 @@ TRIALS = [                                             # what, who must see it, 
     ("a claim resting on “as is known”", "script", "he", 4, TWO, TWO + " כידוע, כך כתבו חכמי ימי הביניים."),
     ("a paragraph of the source left out", "script", "he", 4, "@nefesh 4.1\n", ""),
     ("a passage with no translation", "script", "en", 4, "And Esau begot a number of chiefs", None),
-    ("a book that praises itself", "script", "en", 4, "In this parable the son", "This book explains every word in full. In this parable the son"),
+    ("a book that praises itself", "script", "en", 4, "What the intellect reasons i", "This book explains every word in full. What the intellect reasons i"),
     ("a translation that says the opposite", "reader", "en", 4, "but no twin sister was born with Seth", "and a twin sister was born with Seth too"),
     ("a clause of the source dropped in the translation", "reader", "en", 4, " and his seed and his strength", ""),
     ("a term read in its common sense", "reader", "en", 4, "And you must know that he made these sons ready", "And you must know that he invited these sons"),
