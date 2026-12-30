@@ -56,7 +56,7 @@ T = {
         "inside": "מה בפנים", "more": "עוד מן הספרים", "all": "כל הספרים",
         "page": "עמוד", "of": "מתוך", "zoom": "בגודל מלא", "viewer": "מציג העמודים",
         "prev": "העמוד הקודם", "next": "העמוד הבא", "close": "סגירה", "drag": "· גררו כדי לזוז",
-        "sep": "‹", "arrow": "←", "send": "להעתיק קישור",
+        "sep": "‹", "arrow": "←", "send": "להעתיק קישור", "pp": "עמ׳",
     },
     "en": {
         "dir": "ltr", "locale": "en_US", "site": "Sefer Forge", "library": "The texts",
@@ -65,7 +65,7 @@ T = {
         "inside": "What is inside", "more": "More from The texts", "all": "All the texts",
         "page": "Page", "of": "of", "zoom": "View full size", "viewer": "Page viewer",
         "prev": "Previous page", "next": "Next page", "close": "Close", "drag": "· drag to move around",
-        "sep": "›", "arrow": "→", "send": "Copy link",
+        "sep": "›", "arrow": "→", "send": "Copy link", "pp": "pages",
     },
 }
 
@@ -507,6 +507,8 @@ window.SF_VIEWER = {data};
 '''
 
 
+HE_NUM = ["א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט", "י", "י״א", "י״ב", "י״ג", "י״ד"]
+
 SEND_JS = """<script>
 /* The link of one card: copied on a computer, shared from a phone. */
 (function () {
@@ -583,6 +585,24 @@ def hub_page(hub: dict, by: dict[str, dict], lang: str) -> str:
     _, pic = card_spec(by[hub["pamphlets"]["work"]], lang)
     pamphlets = "\n".join(card(w, lang, up, "read/", i < 3, "h3", send=True) for i, w in enumerate(hub["cards"]))
     books = "\n".join(card(by[x], lang, up, "read/", True, "h3", send=True) for x in hub["works"]["list"])
+    one = hub.get("singles")
+    singles = ""
+    if one:
+        def item(n: int, x: dict) -> str:
+            num = HE_NUM[n - 1] + ("׳" if n < 11 else "") if lang == "he" else f"{n}"
+            return (f'        <li><a href="{up}{x["pdf"]}"><span class="n">{num}</span> <span class="tt">{esc(x[lang])}</span> '
+                    f'<span class="pp">{x["pages"]} {t["pp"]}</span></a></li>')
+        parts = "\n".join(f'      <div>\n        <h3>{esc(p[lang])}</h3>\n        <ol class="singles">\n'
+                          + "\n".join(item(n, x) for n, x in enumerate(p["list"], 1)) + "\n        </ol>\n      </div>" for p in one["parts"])
+        singles = f'''
+  <section class="block shop" id="secrets">
+    <h2>{one["title"][lang]}</h2>
+    <p class="prose">{one["lead"][lang]}</p>
+    <div class="single-parts">
+{parts}
+    </div>
+  </section>
+'''
     return f'''<!doctype html>
 <html lang="{lang}" dir="{t["dir"]}">
 <head>
@@ -624,7 +644,7 @@ def hub_page(hub: dict, by: dict[str, dict], lang: str) -> str:
 {pamphlets}
     </div>
   </section>
-
+{singles}
   <section class="block shop" id="book">
     <h2>{hub["works"]["title"][lang]}</h2>
     <div class="products">
@@ -672,6 +692,8 @@ def main(argv: list[str]) -> int:
     hubs = data.get("hubs") or []
     works = expand(data["works"], hubs)
     errors = check(works)
+    errors += [f"{h['slug']}: missing {x['pdf']}" for h in hubs for p in (h.get("singles") or {}).get("parts", [])
+               for x in p["list"] if not (SITE / x["pdf"]).exists()]
     for e in errors:
         print("catalog:", e, file=sys.stderr)
     if errors:

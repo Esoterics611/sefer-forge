@@ -54,6 +54,59 @@ hubs:
     about:
       he: 'דברי הרמב"ם במורה במסגרת, תחתיהם מה שר'' אברהם אבולעפיה מלמד עליהם בשני ספריו, חיי הנפש וסתרי תורה, ופירוש קצר במקום שהקורא צריך לו.'
       en: 'The Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them in his two books, Chayei Ha-Nefesh and Sitrei Torah, and a short explanation where the reader needs one. In Hebrew.'
+  singles:                 # every secret as it stands in the book, each its own PDF (scripts/site-samples.py, ALSO)
+    title:
+      he: כל שלושים ושישה הסודות, כל אחד לעצמו
+      en: All thirty-six secrets, each by itself
+    lead:
+      he: 'כל סוד כפי שהוא בספר, בקובץ PDF משלו, A4.'
+      en: 'Each secret as it stands in the book, in a PDF of its own, A4. In Hebrew.'
+    parts:
+    - he: חלק ראשון
+      en: Part one
+      list:
+      - {he: 'צלם ודמות', en: 'Image and Likeness', pages: 10, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-01.pdf}
+      - {he: 'שיתוף שם בן', en: 'The Shared Name “Son”', pages: 17, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-02.pdf}
+      - {he: 'הכסא', en: 'The Throne', pages: 20, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-03.pdf}
+      - {he: 'פקידה וזכירה', en: 'Visiting and Remembering', pages: 37, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-04.pdf}
+      - {he: 'התחלה וסבה', en: 'Beginning and Cause', pages: 8, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-05.pdf}
+      - {he: 'מלאך ושכל', en: 'Angel and Intellect', pages: 9, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-06.pdf}
+      - {he: 'פנים ואחור', en: 'Face and Back', pages: 10, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-07.pdf}
+      - {he: 'חיי הנפש', en: 'The Life of the Soul', pages: 21, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-08.pdf}
+      - {he: 'כנפיים', en: 'Wings', pages: 13, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-09.pdf}
+      - {he: 'שם התואר', en: 'The Name That Describes', pages: 16, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-10.pdf}
+      - {he: 'שם העצם', en: 'The Name of the Essence', pages: 33, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-11.pdf}
+      - {he: 'דיבור', en: 'Speech and Its Fellows', pages: 8, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-12.pdf}
+      - {he: 'ממשלת הרוכב', en: 'The Rider’s Rule', pages: 5, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-13.pdf}
+      - {he: 'בלבול הדתות', en: 'The Confusion of the Faiths', pages: 15, pdf: samples/sodot-hamoreh/sodot-hamoreh-1-14.pdf}
+    - he: חלק שני
+      en: Part two
+      list:
+      - {he: 'כח ופועל', en: 'Potential and Act', pages: 20, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-01.pdf}
+      - {he: 'השבח האמיתי', en: 'The True Praise', pages: 6, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-02.pdf}
+      - {he: 'שפע', en: 'The Overflow', pages: 6, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-03.pdf}
+      - {he: 'חידוש העולם', en: 'The World Made New', pages: 12, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-04.pdf}
+      - {he: 'מעשה בראשית', en: 'The Work of Creation', pages: 7, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-05.pdf}
+      - {he: 'שמים וארץ', en: 'Heaven and Earth', pages: 5, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-06.pdf}
+      - {he: 'קריאת שם', en: 'The Giving of Names', pages: 4, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-07.pdf}
+      - {he: 'אבני שיש טהור', en: 'Stones of Pure Marble', pages: 6, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-08.pdf}
+      - {he: 'מים העליונים', en: 'The Upper Waters', pages: 5, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-09.pdf}
+      - {he: 'גן עדן ועציו', en: 'The Garden of Eden and Its Trees', pages: 5, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-10.pdf}
+      - {he: 'מועד, שבת וכיפור', en: 'Festival, Shabbat and Atonement', pages: 12, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-11.pdf}
+      - {he: 'הנבואה', en: 'Prophecy', pages: 28, pdf: samples/sodot-hamoreh/sodot-hamoreh-2-12.pdf}
+    - he: חלק שלישי
+      en: Part three
+      list:
+      - {he: 'סתרי תורה', en: 'The Secrets of the Torah', pages: 12, pdf: samples/sodot-hamoreh/sodot-hamoreh-3-01.pdf}
+      - {he: 'מעשה מרכבה', en: 'The Work of the Chariot', pages: 27, pdf: samples/sodot-hamoreh/sodot-hamoreh-3-02.pdf}
+      - {he: 'החומר והצורה', en: 'Matter and Form', pages: 5, pdf: samples/sodot-hamoreh/sodot-hamoreh-3-03.pdf}
+      - {he: 'הרעות והטובות', en: 'Evils and Goods', pages: 4, pdf: samples/sodot-hamoreh/sodot-hamoreh-3-04.pdf}
+      - {he: 'תכלית היצירה', en: 'The Purpose of Creation', pages: 4, pdf: samples/sodot-hamoreh/sodot-hamoreh-3-05.pdf}
+      - {he: 'ידיעת השם והשגחתו', en: 'God’s Knowledge and His Providence', pages: 11, pdf: samples/sodot-hamoreh/sodot-hamoreh-3-06.pdf}
+      - {he: 'הניסיון', en: 'The Trial', pages: 10, pdf: samples/sodot-hamoreh/sodot-hamoreh-3-07.pdf}
+      - {he: 'טעמי המצוות', en: 'The Reasons of the Commandments', pages: 6, pdf: samples/sodot-hamoreh/sodot-hamoreh-3-08.pdf}
+      - {he: 'סיפורי התורה', en: 'The Stories of the Torah', pages: 5, pdf: samples/sodot-hamoreh/sodot-hamoreh-3-09.pdf}
+      - {he: 'עבודת השם מאהבה', en: 'Serving God from Love', pages: 24, pdf: samples/sodot-hamoreh/sodot-hamoreh-3-10.pdf}
   works:
     title:
       he: הספר כולו
@@ -396,11 +449,11 @@ works:
     he: קבלה, חסידות וחכמת הצירוף
     en: המילון · Kabbalah, Chassidus and the wisdom of the letters
   kicker:
-    he: מילון · 226 מונחים · 124 עמודים · A5
-    en: Lexicon · 226 terms · A5 · 124 pages · Hebrew
+    he: מילון · 256 מונחים · 136 עמודים · A5
+    en: Lexicon · 256 terms · A5 · 136 pages · Hebrew
   about:
-    he: '226 מונחים של קבלה, חסידות וחכמת הצירוף, מן הצמצום והספירות ועד השמות והנבואה אצל ר'' אברהם אבולעפיה ובמורה הנבוכים. לכל מונח פירושו, ותחתיו הלשון שהוא נשען עליה: 773 מובאות, כל אחת עם מקומה, מעץ חיים, פרי עץ חיים, תניא, תורה אור, שער היחוד, חיי הנפש, סתרי תורה ועוד. בסופו ראשי התיבות והמונחים לפי האל״ף־בי״ת.'
-    en: '226 terms of Kabbalah, Chassidus and the wisdom of the letters, from the tzimtzum and the sefirot to the Names and prophecy in R. Avraham Abulafia and the Guide. Each term has its meaning, and under it the words it rests on: 773 quotations, each with its place, from Etz Chaim, Pri Etz Chaim, Tanya, Torah Or, Shaar HaYichud, Chayei Ha-Nefesh, Sitrei Torah and more. At the end, the abbreviations and every term by the alphabet. In Hebrew.'
+    he: '256 מונחים של קבלה, חסידות וחכמת הצירוף, מן הצמצום והספירות ועד השמות והנבואה אצל ר'' אברהם אבולעפיה ובמורה הנבוכים. לכל מונח פירושו, ותחתיו הלשון שהוא נשען עליה: 856 מובאות, כל אחת עם מקומה, מעץ חיים, פרי עץ חיים, תניא, תורה אור, שער היחוד, חיי הנפש, סתרי תורה ועוד. בסופו ראשי התיבות והמונחים לפי האל״ף־בי״ת.'
+    en: '256 terms of Kabbalah, Chassidus and the wisdom of the letters, from the tzimtzum and the sefirot to the Names and prophecy in R. Avraham Abulafia and the Guide. Each term has its meaning, and under it the words it rests on: 856 quotations, each with its place, from Etz Chaim, Pri Etz Chaim, Tanya, Torah Or, Shaar HaYichud, Chayei Ha-Nefesh, Sitrei Torah and more. At the end, the abbreviations and every term by the alphabet. In Hebrew.'
   card: [lexicon/1, lexicon/3]
   links:
   - he: הערכים ב־GitHub
@@ -412,14 +465,14 @@ works:
       he: המילון
       en: The lexicon
     note:
-      he: 13 מתוך 124 עמודים · A5
-      en: A5 · 13 of 124 pages
+      he: 13 מתוך 136 עמודים · A5
+      en: A5 · 13 of 136 pages
     name:
       he: המילון
       en: The lexicon
     dir: samples/lexicon/
     prefix: lexicon
-    pdf: samples/lexicon/lexicon.pdf
+    pdf: samples/lexicon/lexicon.pdf?v=136
     pages:
     - he: ['השער (עמ׳ 1)', 'הגלגל שלו: עשרים ושתים האותיות, ומאתיים שלושים ואחד הקווים שביניהן, הם רל״א השערים.']
       en: ['Front page (p. 1)', 'The wheel: the twenty-two letters, and the 231 lines between them, the 231 gates.']
@@ -437,16 +490,16 @@ works:
       en: ['Service of God (p. 44)', 'Contemplation, and the depth, length and breadth of anything understood.']
     - he: ['האותיות ודרכי הצירוף (עמ׳ 69)', 'שלש ההתחלות, חקיקת האותיות בנפש, אבן ובית.']
       en: ['The letters and the ways of combining them (p. 69)', 'The three beginnings, the engraving of the letters in the soul, stone and house.']
-    - he: ['השמות הקדושים (עמ׳ 74)', 'שם העצם, שם התואר, ו״שם בן״, לשון בינה ובניין.']
-      en: ['The holy Names (p. 74)', 'The proper Name, the names of attribute, and what “a name of so many letters” means.']
-    - he: ['השכל והדמיון (עמ׳ 83)', 'השכל הפועל, ומטטרון שר הפנים שהוא שמו.']
-      en: ['Mind and imagination (p. 83)', 'The active intellect, and Metatron, the prince of the presence, which is its name.']
-    - he: ['הנבואה והשפע (עמ׳ 93)', '״הנבואה היא עניין שכולו אהבה״, והשפע הנובע לכל הצדדים כעין מים.']
-      en: ['Prophecy and the overflow (p. 93)', '“Prophecy is a thing that is all love,” and the overflow that runs to every side like a spring.']
-    - he: ['המונחים לפי האל״ף־בי״ת (עמ׳ 119)', 'כל מונח והעמוד שלו.']
-      en: ['The terms by the alphabet (p. 119)', 'Every term and its page.']
-    - he: ['הכריכה האחורית (עמ׳ 124)', '״והאמת חיים, והחיים אמת״.']
-      en: ['Back cover (p. 124)', '“And truth is life, and life is truth.”']
+    - he: ['השמות הקדושים (עמ׳ 74)', 'שם העצם, שם התואר, ומחויב המציאות.']
+      en: ['The holy Names (p. 74)', 'The proper Name, the names of attribute, and what it is to exist of necessity.']
+    - he: ['השכל והדמיון (עמ׳ 85)', 'השכל הפועל, ומטטרון שר הפנים שהוא שמו.']
+      en: ['Mind and imagination (p. 85)', 'The active intellect, and Metatron, the prince of the presence, which is its name.']
+    - he: ['הנבואה והשפע (עמ׳ 98)', '״הנבואה היא עניין שכולו אהבה״, והשפע הנובע לכל הצדדים כעין מים.']
+      en: ['Prophecy and the overflow (p. 98)', '“Prophecy is a thing that is all love,” and the overflow that runs to every side like a spring.']
+    - he: ['המונחים לפי האל״ף־בי״ת (עמ׳ 131)', 'כל מונח והעמוד שלו.']
+      en: ['The terms by the alphabet (p. 131)', 'Every term and its page.']
+    - he: ['הכריכה האחורית (עמ׳ 136)', '״והאמת חיים, והחיים אמת״.']
+      en: ['Back cover (p. 136)', '“And truth is life, and life is truth.”']
 - slug: ko-tevarchu
   title:
     he: כה תברכו

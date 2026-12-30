@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מושכל ראשון
+forms:
+- מושכל ראשון
+- מושכלים ראשונים
+category: השכל והדמיון
+senses:
+- meaning: מה שגלוי לשכל מעצמו ואינו צריך ראיה, כגון שדבר מורכב אינו אחד.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '5.6'
+    quote: אין צריך להביא עליו ראיה
+  - work: chayei-hanefesh-pdf
+    ref: '5.4'
+    quote: שכל מורכב אינו אחד וגם הרבים אינם אחד וזה מושכל ראשון
+  - work: moreh-nevuchim
+    ref: Part 1.51.1
+    quote: במציאה ענינים רבים מבוארים גלויים מהם – מושכלים ראשונים ומורגשים
+related:
+- mefursam-muskal
+- mofet-abulafia
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

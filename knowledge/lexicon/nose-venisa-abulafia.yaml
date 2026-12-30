@@ -1,0 +1,23 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: נושא ונישא (אבולעפיה)
+forms:
+- נושא ונשוא
+- נושא ונישא
+category: מעשה בראשית
+senses:
+- meaning: הנושא הוא מה שדבר אחר עומד עליו, כחומר לצורה; הנישא הוא מה שעומד עליו. שניהם יחד דבר מורכב, ולכן השם
+    אינו נישא על דבר.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '5.2'
+    quote: שהם מרכבים מחמר וצורה, או אמור מנושא ונשוא
+  - work: chayei-hanefesh-pdf
+    ref: '5.4'
+    quote: כי לא יינשא לזולתו בשום פנים
+related:
+- kise-abulafia
+- chomer-vetzura-abulafia
+- etzem-mikre-abulafia
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

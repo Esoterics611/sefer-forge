@@ -628,6 +628,15 @@ header nav a[aria-current="page"] { font-weight: 700; color: var(--text); }
   margin: 10px 0 16px; font-size: 15px; line-height: 1.55; color: var(--muted);
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
 }
+.single-parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 8px 28px; align-items: start; }
+.single-parts h3 { margin: 10px 0 6px; font-size: 17px; }
+.singles { list-style: none; margin: 0; padding: 0; }
+.singles a { display: flex; align-items: baseline; gap: 10px; padding: 8px 4px; border-bottom: 1px solid var(--border); color: var(--text); text-decoration: none; }
+.singles a:hover { background: var(--surface); }
+.singles a:hover .tt { text-decoration: underline; }
+.singles .n { min-width: 26px; color: var(--gold); font-weight: 600; }
+.singles .tt { flex: 1; }
+.singles .pp { font-size: 13px; color: var(--muted); white-space: nowrap; }
 .he-title.fit { width: fit-content; max-width: 100%; margin: 0 0 14px; font-family: "Frank Ruhl Libre", serif; font-size: 19px; color: var(--gold); }
 .product-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: auto; }
 .product-actions a, .product-actions .send { position: relative; z-index: 2; }

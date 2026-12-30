@@ -1,0 +1,27 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: עצם ומקרה (אבולעפיה)
+forms:
+- מקרה
+- מקרים
+- עצם ומקרה
+category: מעשה בראשית
+senses:
+- meaning: עצם הוא מה שהדבר הוא. מקרה הוא מה שבא על הדבר ונישא בו, ואינו עומד לבדו.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '5.2'
+    quote: ועל זה נקראו מקרים כי אינם עצמיים
+  - work: chayei-hanefesh-pdf
+    ref: '5.2'
+    quote: והמקרה הוא תואר שהוא נשוא ואינו נושא
+- meaning: על השם אין אומרים מקרה, שאם כן היה הוא נושא אותו.
+  rests_on:
+  - work: moreh-nevuchim
+    ref: Part 1.52.4
+    quote: ואם היה נמצא לו ית׳ תואר מזה החלק היה הוא ית׳ נושא המקרים
+related:
+- nose-venisa-abulafia
+- shem-hatoar-abulafia
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

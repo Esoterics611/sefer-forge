@@ -1,0 +1,21 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: זיו השכינה (אבולעפיה)
+forms:
+- זיו השכינה
+category: הנפש
+senses:
+- meaning: אור השכל הנשפע מן הבורא. בו הנשמה מתענגת בחיי העולם הבא, והוא דבקותה.
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '18.3'
+    quote: כלומר בזיו השכינה, אשר הוא אור השכל הנשפע מן הבורא
+  - work: chayei-hanefesh-pdf
+    ref: '18.3'
+    quote: ותענוג הנשמה בהדבקה לשם
+related:
+- haolam-haba-abulafia
+- shefa-abulafia
+- sechel-hapoel
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh

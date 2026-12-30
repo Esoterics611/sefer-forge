@@ -182,7 +182,7 @@ SAMPLES = {
                     f"sod-{n:02d}", pages, 1240, f"sod-hamoreh-{n:02d}.pdf")
        for n, pages in ((1, [1, 2, 4, 7, 9, 11, 13, 16]), (2, [1, 2, 4, 8, 14, 16, 24]), (3, [1, 3, 9, 15, 17, 23, 25, 31, 32]))},
     "lexicon": (ROOT / "knowledge/lexicon-print/lexicon.pdf", "lexicon", "lexicon",
-                [1, 2, 4, 9, 24, 35, 44, 69, 74, 83, 93, 119, 124], 1240, "lexicon.pdf"),
+                [1, 2, 4, 9, 24, 35, 44, 69, 74, 85, 98, 131, 136], 1240, "lexicon.pdf"),
     # Published at Ronnie's word, 2026-12-25 ("publish the three volumes to the site"): סודות מורה הנבוכים (011), whole:
     # chosen pages of each volume (the opening pages, the figures and findings, the back page) and the three PDFs.
     **{f"sodot-{v}": (ROOT / f"discourses/011-sodot-hamoreh/volume-{v}/pdf/sodot-hamoreh-{v}.pdf", "sodot-hamoreh",
@@ -206,8 +206,8 @@ SAMPLES = {
 ALSO = {
     "nefesh-he": [(ROOT / "discourses/012-chayei-hanefesh/he/pdf/chayei-hanefesh.pdf", "chayei-hanefesh-draft.pdf")],
     "nefesh-en": [(ROOT / "discourses/012-chayei-hanefesh/en/pdf/chayei-hanefesh-en.pdf", "chayei-hanefesh-draft-en.pdf")],
-    "sodot-1": [(ROOT / f"discourses/011-sodot-hamoreh/volume-1/pdf/sodot-hamoreh-1-{n:02d}.pdf", f"sodot-hamoreh-1-{n:02d}.pdf")
-                for n in range(1, 7)],
+    **{f"sodot-{v}": [(ROOT / f"discourses/011-sodot-hamoreh/volume-{v}/pdf/sodot-hamoreh-{v}-{n:02d}.pdf", f"sodot-hamoreh-{v}-{n:02d}.pdf")
+                     for n in range(1, last + 1)] for v, last in ((1, 14), (2, 12), (3, 10))},      # each secret by itself, on the Guide's page
 }
 
 

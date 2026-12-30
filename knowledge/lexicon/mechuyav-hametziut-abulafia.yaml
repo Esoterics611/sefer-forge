@@ -1,0 +1,25 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: מחויב המציאות
+forms:
+- מחויב המציאות
+- מחוייב המציאות
+- מחויב המציאה
+category: השמות הקדושים
+senses:
+- meaning: 'מי שאין סיבה למציאותו, ולכן אינו יכול שלא להיות, ומציאותו היא הוא עצמו: השם לבדו.'
+  rests_on:
+  - work: moreh-nevuchim
+    ref: Part 1.57.2
+    quote: אמנם מי שאין סיבה למציאותו – והוא האלוה ית׳ וית׳ לבדו
+  - work: moreh-nevuchim
+    ref: Part 1.57.2
+    quote: תהיה מציאותו עצמו ואמתתו
+  - work: chayei-hanefesh-pdf
+    ref: '13.7'
+    quote: והוא הנמצא הראשון מחוייב המציאות
+related:
+- shem-haetzem-abulafia
+- sibah-hatchala-abulafia
+status: draft
+learned_from:
+- discourses/012-chayei-hanefesh
