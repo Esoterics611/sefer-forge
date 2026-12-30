@@ -17,7 +17,7 @@
 | 2026-12-24 | The branch into `main` | "Merge into main" | Ronnie |
 
 ## Waiting for him
-- An independent reader for it, who did not write it: does he want one?
+- (Answered 2026-12-30: read by outside readers, below.)
 - Two of the fifteen planned teachings were left out (the preceding reckoning; the rests of סולם העליה): no passage here needs them. To be put back if he wants them.
 
 ## 2026-12-23: the text is Gross's
@@ -31,3 +31,8 @@ we always do". The front page carries the four Names (`cover_figure: rings`); th
 
 Published the same day at his word ("publish to the site and that's it"): this print, and the booklet on the four Names in place of the older Hebrew
 booklet; the older English booklet stays, and the English of the new one was stopped.
+
+## 2026-12-30: reviewed again, by the checks kept in the repo since
+Ronnie: "go back to chayei haolam haba after this with these hooks and update, fix and publish a new pdf to the site", and "merge all into main when you're done". So: the מבוא and סיכום of each chapter are out
+(they had stayed by his answer of 2026-12-23; his rule of the next day, for the whole repo, takes both off the page: "cut to the chase"), and he is told; the whole read by outside readers (`critic-1.md`,
+`critic-2.md`, `critic-3.md`), which also answers the question waiting above. The opening chapter on how he is read stays: it was his to ask for.

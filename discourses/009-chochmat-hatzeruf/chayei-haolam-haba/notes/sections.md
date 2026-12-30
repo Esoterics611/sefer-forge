@@ -173,3 +173,15 @@ State: ☐ to write · ◐ written · ☑ checked.
 | 209.1 | 9 | no piece over 60 words; the lines between explain or connect |  | ☑ |
 | 210.1 | 10 | no piece over 60 words; the lines between explain or connect |  | ☑ |
 | 220.1 | all | read page by page at reading size (notes/read-through.md) | 156 pages, twice; findings in read-through.md | ☑ |
+
+## Third pass (Ronnie, 2026-12-30): held to the checks kept in the repo since, and republished
+
+| # | Chapter | What | Findings | State |
+|---|---|---|---|---|
+| 301.1 | 1-10 | the מבוא and סיכום of each chapter out | 20 paragraphs; every reckoning still holds (551 phrases, 71 sums) | ☑ |
+| 302.1 | opening, 1-5 | read by one who did not write it | `critic-1.md` | ◐ |
+| 302.2 | 6-7 | the same | `critic-2.md` | ◐ |
+| 302.3 | 8-10 | the same | `critic-3.md` | ◐ |
+| 303.1 | all | every finding looked up and answered, lean |  | ☐ |
+| 304.1 | all | print, proof, every page looked at |  | ☐ |
+| 305.1 | all | the site: pages, captions, PDF |  | ☐ |
