@@ -15,8 +15,6 @@ The root of the secret of the stories of the Torah. From what the Rav, the Ramba
 @| הפירוש האמיתי שלה
 And you already know that the Torah has no other purpose than to make known to those who believe in it what is revealed in it, that is, the plain sense; and to make known to those who believe in it and know it and are wise in it, who have striven to know its secrets and its hidden foundations, [what is hidden], that is to say, its true explanation.
 
-The same words were given to two. One who believes receives the story in its plain sense. One who believes, and has labored to know, receives what is within it. Even the one who knows the secret is here called, first of all, a believer.
-
 ## The Whole Torah Is His Names
 
 @| שמותיו של הקב"ה"
@@ -25,7 +23,7 @@ And the great Rav, our master Moses son of Rabbi Nahman [the Ramban], who gave l
 @| כי אם לפי הנסתר שבהם
 And since this is so, everything that our fathers told us as plain stories is holy of holies to the LORD. And whoever knows the Name of seventy-two knows that their purpose is only according to what is hidden in them.
 
-The Rav said that every story comes to establish a belief or to set right an act. Here more than that is said: the story is made of names, and its purpose is what is hidden in it. “The Name of seventy-two” (שם בן ע״ב) is seventy-two names of three letters each. It comes out of three verses in the story of the splitting of the sea, which begin “and he journeyed” (ויסע), “and he came” (ויבא) and “and he stretched out” (ויט) {{chayei 1.34}}. From the first verse and the third the letters are taken in their order, and from the middle one from its end to its beginning, a letter from each verse for each name. One who reads the verses reads what happened at the sea, and in those very letters the Name is written.
+“The Name of seventy-two” (שם בן ע״ב) is seventy-two names of three letters each. It comes out of three verses in the story of the splitting of the sea, which begin “and he journeyed” (ויסע), “and he came” (ויבא) and “and he stretched out” (ויט) {{chayei 1.34}}. From the first verse and the third the letters are taken in their order, and from the middle one from its end to its beginning, a letter from each verse for each name.
 
 @| מעל"ה ט"ל
 And it is that the first joining is like this: והו ילי סיט עלם מהש ללה. Its explanation is שס״ה יום ולילה מעלה ט״ל (three hundred sixty-five days and nights, raising dew).
@@ -37,14 +35,10 @@ There are eighteen letters in the six Names. From them are joined the words שס
 @| לילה לפני העם" (שמות יג' כב')
 And as for this matter, although its secret is hinted at in the plain sense of Scripture, none will understand its truth but those who know the Name. And the hint of it is, “The pillar of cloud by day and the pillar of fire by night did not depart from before the people” (Exodus 13:22).
 
-The joined letters say “day and night,” and the verse says by day and by night. From here he opens the story of the two pillars, the cloud and the fire, that went before Israel in the wilderness.
-
 ## A Place Where the Sun and the Moon Always Shine
 
 @| הוא סוד גדול
 And may God, blessed be He, forgive me for what I shall reveal of this secret. It is that when Israel came out of Egypt they walked in a southern wilderness, and there the secret of that place was revealed to them; and it is a place in which the sun and the moon always shine. And understand this well, for it is a great secret.
-
-At the end he will call all this a parable. What the sun, the moon, the day and the night are, he explains now, one by one.
 
 @| והאש וביום
 And cold is born of the moon and of water, and in the night; and heat is born of the sun and of fire, and in the day.
@@ -55,14 +49,12 @@ And they were always walking and learning Torah in the wilderness. Of this it is
 @| היתה לכך
 And they were turning in the sphere of the intellect, and were striving to prophesy; for the purpose of the One who brought them out from slavery to freedom was for this.
 
-In the plain sense this is a story of walking from place to place. In the secret, their walking is the motion of the intellect: they learn, and the pillar lights the way for them. The end of the way is prophecy, and for its sake they went out of slavery.
-
 ## Those Who Eat the Manna
 
 @| ונופת צופים" (תהלים יט' יא')
 And therefore the Sages, of blessed memory, hinted, “The Torah was given only to those who eat the manna.” And the secret of eating the manna is “sweeter than honey and the honeycomb” (Psalms 19:11).
 
-Of the manna it is written, “and its taste was like a wafer in honey” (Exodus 16:31). And in Psalms “sweeter than honey” is said of “the judgments of the LORD” (Psalms 19:10). So those who eat the manna are those whose food is the words of God, and the sweetness of those words is the taste of the manna.
+Of the manna it is written, “and its taste was like a wafer in honey” (Exodus 16:31). And in Psalms “sweeter than honey” is said of “the judgments of the LORD” (Psalms 19:10).
 
 ## The Cloud in the Heart and the Fire in the Brain
 
@@ -90,9 +82,7 @@ And the brain was created from the sun, and the heart from the moon. And because
 | Its time | the night | the day |
 | Its place in man | the heart | the brain |
 
-It is the blood of the heart that keeps a man from picturing the truth {{nefesh 37.3}}, and it is the night within him. In the verse the pillar of fire is given at night: the wisdom in the brain gives light to the heart. So for one who learns always, his night too is lit, and he is the place where the sun and the moon always shine.
+It is the blood of the heart that keeps a man from picturing the truth {{nefesh 37.3}}, and it is the night within him. In the verse the pillar of fire is given at night: the wisdom in the brain gives light to the heart.
 
 @.
 And God gave them light by day and by night in the wilderness: “and the night shines like the day; darkness is as light” (Psalms 139:12), “and you shall meditate on it day and night” (Joshua 1:8), until the night turned to day, and the darkness to light, and the evening to morning. And they did so and succeeded. And understand this parable.
-
-So the story of the wilderness is also a commandment to every man: “and you shall meditate on it day and night.” One who learns so does what they did.

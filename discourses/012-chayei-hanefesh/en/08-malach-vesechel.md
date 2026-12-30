@@ -38,7 +38,7 @@ A demon, for him, is whatever has [“this low matter”]{he="זה החמר הש
 
 > … And in this way every act in existence is ascribed to God, even if it was done by whichever of the nearer agents did it … {{moreh 1.69.4}}
 
-So the messenger is not to be put in the place of the One who sent him. In chapter 45, one of the chapters named at the head of the secret, this is the reason for the two cherubim upon the Ark:
+The messenger is not to be put in the place of the One who sent him. In chapter 45, one of the chapters named at the head of the secret, this is the reason for the two cherubim upon the Ark:
 
 > … And when He made two cherubim, with the declaration “the LORD our God, the LORD is one,” it was established that there are angels and that they are many; and there was no danger that people would go wrong about them and think that they are God, since God is one, and He created these many. {{moreh 3.45.3}}
 

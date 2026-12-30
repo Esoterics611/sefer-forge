@@ -95,7 +95,7 @@ And with all of these, which awaken a man, and many like them in the two true To
 @| וכל שכן המת
 Now our eyes see that bodies are buried under the dust, and we know from what we have received that things which served a commandment are thrown away, and things which served what is holy are hidden away. How then shall we think that this body, which has been hidden away, receives recompense or punishment? For the living matter does not receive recompense or punishment, like the beasts, and all the more a dead one.
 
-When their use is over, things which served a commandment are thrown away and things which served what is holy are hidden away, and they have no reward. The body is hidden away in the grave like a vessel that served something holy. “The living matter” is the body: it has no mind, and so it has no reward and punishment, like the beasts {{nefesh 40.2}}.
+When their use is over, things which served a commandment are thrown away and things which served what is holy are hidden away, and they have no reward. “The living matter” is the body: it has no mind, and so it has no reward and punishment, like the beasts {{nefesh 40.2}}.
 
 @| סם המות ובעדם מת
 And how can anyone think that he will eat of the apples of the Garden of Eden after his death? For it is said in what we have received that because the first man ate of them while he was alive they were a drug of death to him, and on their account he died.
