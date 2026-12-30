@@ -10,7 +10,8 @@ What each event does (.claude/settings.json):
 - PostToolUse (all)  silence: after QUIET tool calls with no word to him, says to stop and tell him where the work
                      stands. Invention: a chapter of a tracked work (a folder with notes/sections.md) that changed, by
                      any tool, the shell too, is checked at once (scripts/check-section.py) and its errors handed back.
-- PreToolUse (Bash)  decisions that are his: publishing the site, pushing to or merging into main, a price or a payment
+- PreToolUse (Bash)  a commit while the lexicon has errors is refused (its entries may be written from the shell, unseen by check-lexicon.py).
+                     Decisions that are his: publishing the site, pushing to or merging into main, a price or a payment
                      link: he is asked each time.
                      Track: every LONG tool calls since his last message, his own last words are set before Claude again.
                      Too much at once: more than BIG characters added to a chapter since its tracker was last touched.
@@ -49,7 +50,8 @@ RULES = ("Guard (Ronnie, 2026-12-23; CLAUDE.md, Guard against yourself): 1. Noth
          "7. 'Checked', 'read', 'looked at' are said only of what was really done; before he gets it, every page is read at "
          "reading size. 8. Cut to the chase (2026-12-24): the teaching comes first, directly under the words it explains; no preface, "
          "no summary, no chapter lists, no notes on editions or parallels, nothing academic on the page; a line of ours only where it opens "
-         "the meaning. All of it, with the mistakes that made it: docs/guardrails.md.")
+         "the meaning. 9. Before he gets a work that explains a text, one who did not write it reads it with the sources open, and each finding is "
+         "answered (prompts/critic-reading.md). All of it, with the mistakes that made it: docs/guardrails.md; how it is built: docs/critical-review.md.")
 HIS = re.compile(r"deploy-site\.sh|git\s+push\b[^\n;|&]*\b(?:main|master)\b|git\s+merge\b|/pulls/\d+/merge|/merges\b|dedications\.yaml")
 
 
@@ -151,7 +153,7 @@ def explained(work: Path, stem: str) -> list[str]:
         if r.returncode:
             out.append("a proof of its words is not at its address: " + (r.stdout or r.stderr).strip()[-300:])
     if not critic.exists():
-        out.append(f"no reading by one who did not write it (notes/{critic.name}; how: notes/critic.md)")
+        out.append(f"no reading by one who did not write it (notes/{critic.name}; how: prompts/critic-reading.md)")
     else:
         rows = [x for x in critic.read_text(encoding="utf-8").splitlines() if x.startswith("|") and not re.match(r"\|\s*(?:piece|-+)", x)]
         left = [x for x in rows if not x.rstrip().rstrip("|").split("|")[-1].strip()]
@@ -224,6 +226,13 @@ def main() -> int:
         return 0
     if name == "PreToolUse":
         cmd = (ev.get("tool_input") or {}).get("command", "")
+        if re.search(r"\bgit\s+commit\b", cmd) and subprocess.run(["git", "status", "--porcelain", "--", "knowledge"], cwd=ROOT, capture_output=True, text=True).stdout:
+            r = subprocess.run([sys.executable, str(ROOT / "scripts" / "lexicon.py"), "--check"], cwd=ROOT, capture_output=True, text=True, timeout=60)
+            wrong = [x for x in r.stdout.splitlines() if x.startswith("ERROR")]
+            if wrong:                                  # entries written from the shell are not seen by check-lexicon.py (2026-12-30: committed with an error)
+                print(json.dumps({"hookSpecificOutput": {"hookEventName": name, "permissionDecision": "deny",
+                      "permissionDecisionReason": "The lexicon has errors; correct them, then save: " + "; ".join(wrong)[:900]}}, ensure_ascii=False))
+                return 0
         m = HIS.search(cmd)
         if m and not (m.group(0) == "dedications.yaml" and not re.search(r"sed -i|>|write", cmd)):
             print(json.dumps({"hookSpecificOutput": {

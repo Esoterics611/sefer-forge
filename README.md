@@ -8,6 +8,11 @@ speaker's explanation of it below. One repo, many books.
 ## Start here
 
 - [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md): prerequisites and the daily workflow.
+- [docs/critical-review.md](docs/critical-review.md): how an explanation of a text
+  is written, checked, read by a second reader and released; files, commands,
+  hooks, and how to add a check (developer reference).
+- [docs/guardrails.md](docs/guardrails.md): the mistakes made, and the rule each
+  one gave.
 - [docs/agentic-development.md](docs/agentic-development.md): how the AI agent
   does the work, what keeps it trustworthy, and the next steps toward running
   it autonomously.

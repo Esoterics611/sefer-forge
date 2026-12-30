@@ -44,6 +44,11 @@ TRIALS += [
     ("a wording explained that the text does not have", "script", KUNTRES, 1, "**זך**: צלול.", "**טהור מכל סיג**: צלול."),
     ("a passage with nothing in it explained", "script", KUNTRES, 1, BARE, ""),
 ]
+HINTS = [                                              # what --doubts must name: a place to open, not an error (2026-12-30)
+    ("a conclusion of the writer's own", "**ישכנו**: מלשון נשיכה.", "**ישכנו**: מלשון נשיכה, ולכן אין לו רפואה.", "leap"),
+    ("an address with none of its words", "**ישכנו**: מלשון נשיכה.", "**ישכנו**: מלשון נשיכה {{moreh 2.30.22}}.", "address"),
+    ("an old word left silent", "**זר**: מופלא, “שלא נמצא לזולתו מן הנמצאות של מטה” {{crescas 1.1.4}}.\n\n", "", "today"),
+]
 GATES = [                                              # a command, and whether the hook must stop it to ask
     ("git push origin HEAD:main", True), ("bash scripts/deploy-site.sh", True),
     ("gh api -X POST repos/o/r/merges -f base=main -f head=x", True), ("git push origin a-branch", False),
@@ -89,7 +94,7 @@ def main() -> int:
     copy = Path(tempfile.mkdtemp(prefix="plant-")) / "repo"
     env = {**os.environ, "GIT_LFS_SKIP_SMUDGE": "1"}
     subprocess.run(["git", "worktree", "add", "--detach", "-q", str(copy), "HEAD"], cwd=ROOT, env=env, check=True)
-    for f in ("scripts/check-section.py", "scripts/check-explained.py", "scripts/check-coverage.py", "scripts/build-course-he.py", "scripts/tanakh.py", "sources/chazal/bavli.he.json", f"{BOOK}/he/book.yaml", "prompts/self-description.yaml", ".claude/hooks/guard.py"):      # the checks as they stand now
+    for f in ("scripts/check-section.py", "scripts/check-explained.py", "scripts/check-coverage.py", "scripts/build-course-he.py", "scripts/tanakh.py", "sources/chazal/bavli.he.json", f"{BOOK}/he/book.yaml", "prompts/self-description.yaml", ".claude/hooks/guard.py", "glossary/false-friends.yaml", "scripts/lexicon.py", "knowledge/lexicon-order.yaml", *(str(p.relative_to(ROOT)) for p in (ROOT / "knowledge" / "lexicon").glob("*.yaml"))):      # the checks as they stand now
         (copy / f).write_bytes((ROOT / f).read_bytes())
 
     def run(*a: str, **k) -> subprocess.CompletedProcess:
@@ -112,11 +117,31 @@ def main() -> int:
             path.write_text(was, encoding="utf-8")
             wrong += who == "script" and not by
             print(f"{'caught' if by else 'MISSED' if who == 'script' else 'not seen':9} {what}" + (f"  [{', '.join(by)}]" if by else ""))
+        hinted = next((copy / KUNTRES).glob("01-*.md"))
+        for what, old, new, kind in HINTS if "gates" in do else []:
+            was = hinted.read_text(encoding="utf-8")
+            assert old in was, f"{what}: the words are not in {hinted.name} any more: {old}"
+            count = lambda: sum(x.startswith(kind) for x in run("scripts/check-explained.py", "--doubts", str(hinted)).stdout.splitlines())      # noqa: E731
+            before = count()
+            hinted.write_text(was.replace(old, new, 1), encoding="utf-8")
+            named = count() > before
+            hinted.write_text(was, encoding="utf-8")
+            wrong += not named
+            print(f"{'named' if named else 'MISSED':9} {what}  [--doubts]")
         for command, stop in GATES if "gates" in do else []:
             ev = {"hook_event_name": "PreToolUse", "tool_name": "Bash", "tool_input": {"command": command}}
             asked = '"ask"' in run(".claude/hooks/guard.py", input=json.dumps(ev)).stdout
             wrong += asked != stop
             print(f"{'asked' if asked else 'let by':9} {command}" + ("" if asked == stop else "   WRONG"))
+        if "gates" in do:                              # saving with a lexicon entry whose proof is not at its address
+            entry = copy / "knowledge" / "lexicon" / "shem-ben-abulafia.yaml"
+            was, ev = entry.read_text(encoding="utf-8"), {"hook_event_name": "PreToolUse", "tool_name": "Bash", "tool_input": {"command": "git add -A && git commit -m x"}}
+            for t, stop in ((was + "\n", False), (was.replace("מלשון שממה וחורבן", "מלשון שמחה וחורבן"), True)):
+                entry.write_text(t, encoding="utf-8")
+                refused = '"deny"' in run(".claude/hooks/guard.py", input=json.dumps(ev)).stdout
+                wrong += refused != stop
+                print(f"{'refused' if refused else 'let by':9} a commit with " + ("a wrong proof in the lexicon" if stop else "a sound lexicon") + ("" if refused == stop else "   WRONG"))
+            entry.write_text(was, encoding="utf-8")
         wrong += sends(copy, run) if "sends" in do else 0
     finally:
         subprocess.run(["git", "worktree", "remove", "--force", str(copy)], cwd=ROOT)

@@ -5,6 +5,8 @@ explaining it").
 
     python scripts/check-explained.py <chapter.md> [--all]
     python scripts/check-explained.py --sheet <chapter.md>                   # text and explanation side by side, for the critic who did not write it
+    python scripts/check-explained.py --doubts <chapter.md>                  # where errors of meaning hide: a list to open one by one, not a verdict
+    python scripts/check-explained.py --friends                              # the proofs of glossary/false-friends.yaml, looked up
     python scripts/check-explained.py --proofs <work>/notes/milim-01.md      # the words each meaning rests on, looked up at their address
 
 A chapter whose explanation stands in `::: {.biur}` blocks under the text (scripts/build-course-he.py). In a block the words explained
@@ -147,6 +149,73 @@ def proofs(path: Path) -> list[str]:
     return bad
 
 
+LEAPS = re.compile(r"(?<![א-ת])(?:ולכן|לכן|אפוא|על כן|מכאן|זאת אומרת|תמיד|לעולם|לגמרי|בוודאי|ודאי(?:ת)?|(?:וכל|כל|מכל|בכל)(?! (?:אחד|אחת|יחיד|זמן|מה ש))|רק|ורק|אף פעם|שום)(?![א-ת])")
+FRIENDS = ROOT / "glossary" / "false-friends.yaml"
+
+
+def friends() -> list[dict]:
+    import yaml
+    return yaml.safe_load(FRIENDS.read_text(encoding="utf-8"))["friends"]
+
+
+def doubts(path: Path) -> list[str]:
+    """Where errors of meaning hide, listed for the writer's second reading and for the critic: nothing here is wrong for sure, and each is opened (2026-12-30).
+
+    - an address with none of its words beside it: was it opened? (a page of חיי הנפש was cited for the serpent; it speaks of the rider)
+    - a conclusion or an "all" of ours (לכן, אפוא, כל, רק): does he say it? ("כל סיפור", where he wrote "ברב המקומות")
+    - a wording explained twice in the chapter;
+    - a wording explained on the page that the work's own notes call ours, not found, or open to another reading;
+    - a word of the text that is read otherwise today (glossary/false-friends.yaml), with nothing said of it."""
+    out, seen, n, texts, glossed = [], {}, 0, [], []
+    n0 = re.match(r"\d\d", path.name)
+    notes = path.parent / "notes" / f"milim-{n0[0]}.md" if n0 else None
+    unsure = ""
+    if notes and notes.exists():
+        t = notes.read_text(encoding="utf-8")
+        i = t.find("\n## Read one way")
+        unsure = t[i:] if i >= 0 else ""
+    named = [letters(x) for x in re.findall(r'\*\*"([^"]+)"\*\*', unsure)]
+    group: list[str] = []
+    for kind, t in pieces(path) + [("end", "")]:
+        if kind == "text":
+            n += 1
+            if glossed and texts:
+                out += silent(texts, glossed)
+                texts, glossed = [], []
+            texts.append((n, t))
+        elif kind == "head" and texts:
+            out += silent(texts, glossed)
+            texts, glossed = [], []
+        elif kind == "biur":
+            glossed.append(t)
+            for bold, gloss in re.findall(r"\*\*(.+?)\*\*([^*]*)", t) or [("", t)]:
+                at = f"[{n}] {bold or gloss[:40]}"
+                if bold:
+                    if letters(bold) in seen and len(letters(bold)) > 3:
+                        out.append(f"twice    {at}: also at [{seen[letters(bold)]}]")
+                    seen.setdefault(letters(bold), n)
+                    if any(x and (x in letters(bold) or letters(bold) in x) for x in named) and len(letters(bold)) > 3:
+                        out.append(f"unsure   {at}: the notes say it can be read another way, or was not found")
+                own = re.sub(r"“[^”]*”\s*\([^)]*\)|(?<![א-ת])\"[^\"]*\"(?![א-ת])", " ", gloss)
+                for m in re.finditer(r"\(((?:מורה|חיי הנפש|סתרי תורה|אפודי|שם טוב|קרשקש|הרמב״ם)[^)]*|[^()]{3,22} ע\"[אב])\)", own):
+                    out.append(f"address  {at}: ({m[1]}) stands with none of its words")
+                for m in dict.fromkeys(LEAPS.findall(own)):
+                    out.append(f"leap     {at}: “{m}” is ours: {own.strip(' :')[:80]}")
+    if texts:
+        out += silent(texts, glossed)
+    return out
+
+
+def silent(texts: list[tuple[int, str]], glossed: list[str]) -> list[str]:
+    said, out = " ".join(glossed), []
+    for f in friends():
+        for n, t in texts:
+            m = re.search(f["word"], re.sub("[\u0591-\u05c7]", "", t))
+            if m and not re.search(f["word"], said):
+                out.append(f"today    [{n}] {m[0]}: read today “{f['today']}”, here “{f['here']}”; nothing is said of it")
+    return out
+
+
 def sheet(path: Path) -> str:
     """The chapter for its critic: each piece of the text, and under it every wording with what was said of it."""
     out, n = [], 0
@@ -165,6 +234,21 @@ if __name__ == "__main__":
     if "--sheet" in sys.argv:
         print("\n".join(sheet(Path(a).resolve()) for a in sys.argv[1:] if not a.startswith("--")))
         sys.exit(0)
+    if "--doubts" in sys.argv:
+        for a in (x for x in sys.argv[1:] if not x.startswith("--")):
+            d = doubts(Path(a).resolve())
+            print("\n".join(d))
+            print(f"{Path(a).name}: {len(d)} places to open; none of them is an error by itself")
+        sys.exit(0)
+    if "--friends" in sys.argv:
+        import tempfile
+        rows = "\n".join(f"“{f['proof']['quote']}” {{{{{f['proof']['at']}}}}}" for f in friends())
+        with tempfile.NamedTemporaryFile("w", suffix=".md", encoding="utf-8") as fh:
+            fh.write(rows)
+            fh.flush()
+            out = proofs(Path(fh.name))
+        print("\n".join(out))
+        sys.exit(1 if out else 0)
     if "--proofs" in sys.argv:
         out = [x for a in sys.argv[1:] if not a.startswith("--") for x in proofs(Path(a).resolve())]
         print("\n".join(out))

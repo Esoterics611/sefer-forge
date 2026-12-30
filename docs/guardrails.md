@@ -60,6 +60,15 @@ these rules to protect me from you in the future." Read at the start of every se
     source whole and then its explanation whole. No preface, no summary, no list of chapters, no note on editions, numbering or parallels, no
     line that only shows thoroughness. A line of ours is there only if the meaning would not open without it. The apparatus lives in `notes/`.
 
+**What a gloss rests on** (from the critic of סוד ב, 2026-12-30)
+29. An address is opened when it is cited, and its words stand beside it. An address with no words is where one author's thought was put on another.
+30. A conclusion or an "all" (לכן, אפוא, כל, רק) stands only where he says it. Where he says "most", it is most.
+31. What the notes call ours, unsure or not found does not stand on the page as his.
+32. Before "not found": search for the words **beside** the hard one, in all his works. He often explains himself in another book.
+33. A word of the old translators is first asked: does it mean this today? (`glossary/false-friends.yaml`.) Silence over such a word misleads more than silence over a strange one.
+34. After corrections the whole is read again, not only what was corrected.
+35. A check's result is read **before** the work is saved or sent, not after.
+
 ## The critical review: what every piece of writing goes through
 
 Ronnie, 2026-12-30: "how you should critically review everything you write - this is part of the repo and I want this for all the future sessions ... make sure we
@@ -72,15 +81,17 @@ script had marked, more than half of them thoughts of his own; in חיי הנפ�
 2. **Words and proofs, before a line is written.** Every hard word, its meaning, and the exact words it rests on at their address; each looked up by script. Two lists at the
    end: what can be read another way, and what was not found (nothing is printed on it).
 3. **Write a few sections**, and stop.
-4. **Read them back as an accuser**, line by line, before the next: *where does he say this?* A line with no answer is cut, also when it is beautiful; most cut lines are the
+4. **Read them back as an accuser**, line by line, before the next (`check-explained.py --doubts` names where to look first): *where does he say this?* A line with no answer is cut, also when it is beautiful; most cut lines are the
    ones the writer liked. Then: is it softer than he is? does it say the sentence above again? is there an author at an address who says it, to put his words in place of mine?
 5. **As a student**: what have I still not understood? A step he leaves unsaid is looked for in the sources (his proof that אדם's sin was idolatry stood on two
    chapters of the Guide he does not name), and said.
 6. **The scripts** after each change: quotations, proofs, repetition, bare passages, sums, pieces over 60 words, every letter of the source there.
-7. **A reader who did not write it** reads all of it once, with the sources open, and writes his findings (`discourses/011-sodot-hamoreh/kuntresim/notes/critic.md` says how, for any work).
+7. **A reader who did not write it** reads all of it once, with the sources open, and writes his findings (`prompts/critic-reading.md`, with the kinds of error found so far).
    Each finding is answered: done, or why not. The writer does not mark his own work.
 8. **Print, proof, and every page looked at** at reading size, after the last change; what was found is written by page.
 9. **Then to Ronnie**, told plainly: what was found and corrected, what is open, what was not checked.
+
+The whole process, its files, commands, checks and limits, for whoever builds on it: `docs/critical-review.md`.
 
 A check is believed only after it was seen to fail (`scripts/plant-errors.py`, run after any change to a check). A new kind of mistake gets a rule here and,
 where a script can see it, a check and a planted error, the same day.
@@ -142,6 +153,7 @@ where a script can see it, a check and a planted error, the same day.
 
 | (same, 2026-12-30, secret ב) In the first writing: a reason invented for why the curse of אדם is read on קין; "no second power in the world" where he says only "he sent him"; the two letters of "בן" said to open the word בינה, which they do not | Claude, reading back as a critic before the next section | 3, and the review above, step 4 |
 | (same) After the writer's own critical reading, green checks and 71 proofs found, a reader who had not written it found 58 things to correct in secret ב, 18 of them errors of meaning: one gloss said the reverse of his words, one put on Abulafia what שם טוב says, a matching of ours stood as his conclusion | the critic, before it was sent | the review, step 7: a writer does not see his own errors, and the pamphlet waits for its reader |
+| (same) Wrote lexicon entries from the shell, where the lexicon's hook does not look, and saved and pushed them with an error the check had printed on the line above | Claude, on reading that line after the push | 35; a commit is now refused while the lexicon has errors |
 | (same) The first secret was handed over read by its writer alone, though the repo's way of working asks for a reader who did not write it | Claude, on listing for Ronnie what is really done | the review, step 7; the hook now refuses a pamphlet without it |
 | (same) The hook looked only at PDFs in `output/`: the copy of the same print kept in a work's `pdf/` could be sent with no check at all | Claude, reading the hook before describing it to Ronnie | what a check does is told from its code, not from memory; the copy is now held to the same |
 

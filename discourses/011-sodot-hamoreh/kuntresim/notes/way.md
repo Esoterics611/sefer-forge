@@ -18,7 +18,7 @@ dotted line. No preface: the first line of the pamphlet is the Rambam's.
 3. **Proof pass**: at each line, where does it say this? What has no answer goes.
 4. **Student pass**: what in this piece have I still not understood? A step the author leaves unsaid is said.
 5. **Critic pass**: does it repeat? does it say more than the words? could the words be read another way (written down in `milim-NN.md`)?
-6. **A reader who did not write it** (`critic.md`): his findings in `critic-NN.md`, each answered.
+6. **A reader who did not write it** (`prompts/critic-reading.md`): his findings in `critic-NN.md`, each answered.
 7. **Print, proof, every page read** (`read-through.md`), then to him.
 
 **From secret ב on** (Ronnie, 2026-12-30): "do it for the entire discourse, carefully, break it up into parts if you want ... the exact same treatment"; one at a time, each sent to

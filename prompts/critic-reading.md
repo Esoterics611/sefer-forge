@@ -1,0 +1,59 @@
+# The critic's reading: by one who did not write it
+
+Ronnie, 2026-12-30: "critically review everything you write - this is part of the repo and I want this for all the future sessions ... these are what makes the
+repo special". In every work that explains a text, after the writer's own passes and before the print, one who did not write it reads all of it once, slowly, with the
+sources open. The writer does not mark his own work: on סוד ב of the Guide his own critical reading had been done, every script was green and 71 proofs were
+found, and the critic then found 58 things, 18 of them errors of meaning.
+
+## What the critic is given
+- **The sheet**, text and explanation side by side: `python scripts/check-explained.py --sheet <chapter.md>`.
+- **The doubts**: `python scripts/check-explained.py --doubts <chapter.md>`: addresses with none of their words, conclusions and "all" of the writer's, wordings the
+  notes call unsure, words read otherwise today. A list to open one by one. It named 12 of those 18 errors of meaning, and missed 6: it does not replace the reading.
+- **The words and their proofs** (`notes/milim-NN.md`), with what could be read another way and what was not found.
+- **The sources**: `python scripts/review-desk.py show | find | verse | sum`. Nothing from memory: a finding rests on words that were opened.
+
+## What he asks of each line, in this order
+1. **Is it what these words mean, here?** The old Hebrew is hard and the explanation smooth: where the two part, look twice.
+2. **Where does it say this?** The text, an author at an address, a verse, plain Hebrew. A thought that only the writer has goes, however fitting.
+3. **Does it say more than he says, or softer?** He is not improved and not made comfortable.
+4. **Does it say the sentence again** in other words?
+5. **What would a student who never opened these books still not understand?** Silence over a hard word is a finding too.
+6. **Is it plain?** No line for effect.
+
+## Where errors were found, and how each looked (סוד ב, 2026-12-30)
+| The kind | The case |
+|---|---|
+| The reverse of his words | "עניין כולל שמות הרבה" explained as one name for many things; he says many names, one thing, and the sentence before said so |
+| Who does what to whom | "השגת השכל הפועל" explained as understanding that comes *from* it; it is man's grasping *of* it |
+| One author's words put on another | "the serpent is the imagination (חיי הנפש)": that page says it of the rider; of the serpent it is שם טוב. The address stood with none of its words |
+| Our matching as his conclusion | "שלושת האחים הם **אפוא** שלושת הכוחות שבנפש": the notes said "ours", the page did not |
+| "All" where he says "most" | "**כל** סיפור נכתב ..."; he: "ברב המקומות" |
+| A quotation cut before its point | "הוא המשכיל", where he goes on "או הנביא" |
+| A commentator on another wording | "שנמחל" (forgiven) explained by קרשקש, who reads "שהאריך" (gave him time) |
+| Softened | "נמשכה אחר המפתה" for "זנתה"; "in every man and woman" added for comfort |
+| Two words written alike | "ובעלה" (and lay with her) beside "בעלה" (her husband), passed over in silence |
+| A word that means something else today | "הרמוז אליו" pointed at, not hinted; "נמשך ל" that follows from; "משתומם" laid waste; "התבודדות" being alone. Each new one goes into `glossary/false-friends.yaml` |
+| "Not found", and it was there | "כ' הוויות": he explains the words beside it in חיי העולם הבא. Search also for the neighbours of the hard word, in all his works |
+| The step before | "אלא אם תרצה" explained, and not what it is an exception to: that sentence had been passed over |
+| The verse is of someone else | "עשה את האדם" is of the generation of the flood; he reads it of אדם. Say so |
+
+## What he gives
+`notes/critic-NN.md`: a table, errors of meaning first, then hard words left silent, then the writer's own thoughts and repetitions:
+
+`| piece | what is wrong | the words that show it | what to put | done |`
+
+Then "## Could not settle". What is good is not listed. The "done" column stays empty: the writer fills it. The critic changes nothing else.
+
+## What the writer does with it
+1. Looks each finding up himself before taking it: the critic errs too. What rests on no source he leaves out, and says so in the last column.
+2. Corrects, errors of meaning first; answers every row (`done`, or why not). An open point goes to the notes ("could be read another way", "not found").
+3. Runs the checks, then **reads the whole sheet again**: corrections bring errors of their own (three, that day).
+4. New kinds of error: a line in the table above; a script check with a planted error, if a script can see it (`docs/critical-review.md`).
+
+## To hand it to an agent
+One agent, one chapter, no part in the writing. The words that were used, to be filled in:
+
+> You are the critic of a pamphlet you did not write: `<chapter.md>`, in `<work>`. The owner's rule: explain the hard wording literally, nothing invented, nothing from memory, nothing
+> repeated, nothing softened. 1. Read `prompts/critic-reading.md`. 2. Run `python3 scripts/check-explained.py --sheet <chapter.md>` into a file and read it whole, slowly, once; run `--doubts`
+> and open every place it names. 3. Read `<work>/notes/milim-NN.md`. 4. For any doubt open the source with `scripts/review-desk.py`. 5. Look for what is wrong, not for what is fine. 6. Write
+> only `<work>/notes/critic-NN.md`, as the prompt says, the "done" column empty. No git, no builds, no other file. Report: how many findings of each kind, and the five most serious.
