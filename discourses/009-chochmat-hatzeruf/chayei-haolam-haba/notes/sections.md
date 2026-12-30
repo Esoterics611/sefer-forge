@@ -185,3 +185,5 @@ State: ☐ to write · ◐ written · ☑ checked.
 | 303.1 | all | every finding looked up and answered, lean | 212 rows: 12 left in the notes to keep the page lean; 613 phrases and 72 sums hold | ☑ |
 | 304.1 | all | print, proof, every page looked at | 150 pages, 0 errors, 0 warnings | ☑ |
 | 305.1 | all | the site: pages, captions, PDF | 17 pages, captions matched to them | ☑ |
+| 306.1 | 1-10 | read as a reader, and every line he can do without taken out (Ronnie, 2026-12-30: "so much overexplaining") | 79 lines out, 56 shortened; 612 phrases and 72 sums hold | ☑ |
+| 307.1 | all | print, proof, every page looked at; the site | 140 pages, 0 errors, 0 warnings; 17 pages on the site, captions matched | ☑ |

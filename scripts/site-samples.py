@@ -45,7 +45,7 @@ The samples (2026-11-17):
   (and the page numbers in site/index.html, site/tzeruf.html and their Hebrew pages). The pages link
   the PDF as chochmat-hatzeruf.pdf?v=442: a browser that kept the textbook under that name showed
   its 243 pages (2026-12-13), so when the PDF changes, change the mark in every link with it.
-- chayei-volume: חיי העולם הבא as its own volume (009), 158 A4 pages: seventeen chosen pages and the PDF
+- chayei-volume: חיי העולם הבא as its own volume (009), 140 A4 pages: seventeen chosen pages and the PDF
   (Ronnie, 2026-12-23):
   python scripts/build-course-he.py --book discourses/009-chochmat-hatzeruf/chayei-haolam-haba
   python scripts/proof-pdf.py output/course/chayei-haolam-haba.pdf --profile course-volume
@@ -150,7 +150,7 @@ SAMPLES = {
     # Published at Ronnie's word, 2026-12-24 ("yes update the website, replace the old one"): חיי העולם הבא as a volume of its own (009),
     # chosen pages and the whole PDF; read again by outside readers and published anew at his word, 2026-12-30.
     "chayei-volume": (ROOT / "output/course/chayei-haolam-haba.pdf", "chayei-haolam-haba-full", "volume",
-                      [1, 2, 3, 4, 8, 25, 30, 36, 51, 69, 83, 93, 98, 115, 137, 148, 150], 1240,
+                      [1, 2, 3, 4, 8, 23, 27, 32, 46, 63, 77, 86, 90, 108, 129, 138, 140], 1240,
                       "chayei-haolam-haba-full.pdf"),
     # Published at Ronnie's word, 2026-12-14: the condensed חיי העולם הבא, 16 pages in Hebrew and in
     # English, every page and both PDFs, each page pointing to its pages in the edition above.
@@ -171,9 +171,9 @@ SAMPLES = {
     #   python scripts/build-course-en.py --book discourses/012-chayei-hanefesh/en
     # When a page moves: the numbers here and in the catalog's captions, and the ?v= marks in the catalog with them.
     "nefesh-he": (ROOT / "discourses/012-chayei-hanefesh/he/pdf/chayei-hanefesh.pdf", "chayei-hanefesh", "he",
-                  [1, 2, 3, 19, 22, 77, 99, 107, 114, 125, 141, 189, 262, 271, 286, 306, 321, 334, 355, 368, 372], 1240, "chayei-hanefesh.pdf"),
+                  [1, 2, 3, 17, 19, 67, 87, 94, 100, 110, 124, 164, 224, 232, 244, 261, 275, 285, 303, 314, 317], 1240, "chayei-hanefesh.pdf"),
     "nefesh-en": (ROOT / "discourses/012-chayei-hanefesh/en/pdf/chayei-hanefesh-en.pdf", "chayei-hanefesh", "en",
-                  [1, 2, 3, 22, 25, 96, 126, 137, 146, 162, 181, 243, 333, 345, 363, 391, 408, 423, 449, 466, 471], 1240, "chayei-hanefesh-en.pdf"),
+                  [1, 2, 3, 20, 23, 87, 112, 121, 130, 143, 160, 213, 289, 298, 314, 337, 352, 365, 389, 403, 407], 1240, "chayei-hanefesh-en.pdf"),
     # Published at Ronnie's word, 2026-12-30 ("publish the 2 existing moreh kuntresim"; "keep these as individual kuntresim, not a single book"; the third, and the
     # shorter print of all three, at "let's publish everything we have", "fix them all and republish"):
     # the secrets of the Guide explained, each its own pamphlet and PDF: chosen pages. Build and proof first:

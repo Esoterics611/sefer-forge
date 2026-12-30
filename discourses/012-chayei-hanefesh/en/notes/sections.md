@@ -417,8 +417,9 @@
 | # | Chapters | What | Findings | State |
 |---|---|---|---|---|
 | 501.1 | 1-9 | does he explain the same words himself elsewhere? | `../notes/critic-1.md`: 41 rows, 20 errors of meaning, answered | ☑ |
-| 501.2 | 10-18 | the same | `../notes/critic-2.md` | ◐ |
-| 501.3 | 19-32 | the same | `../notes/critic-3.md` | ☐ |
-| 501.4 | 33-40 | the same | `../notes/critic-4.md` | ☐ |
-| 502.1 | all | print, proof, every page looked at |  | ☐ |
-| 503.1 | all | the site: pages, captions, PDF |  | ☐ |
+| 501.2 | 10-18 | the same | `../notes/critic-2.md`: the errors of meaning answered, the added lines not taken | ☑ |
+| 501.3 | 1-40 | read as a reader, and every line he can do without taken out (Ronnie, 2026-12-30: "so much overexplaining") | our Hebrew words 32,674 → 13,937, the English with it; every chapter's checks hold | ☑ |
+| 502.1 | all | print, proof, every page looked at | 407 pages, 0 errors; page by page for the look, a few at reading size | ☑ |
+| 503.1 | all | the site: pages, captions, PDF | 21 pages, captions matched to them | ☑ |
+
+The outside reader read chapters 1-18; 19-40 were not read by him: the work was turned to the cut at Ronnie's word.
