@@ -49,11 +49,11 @@ hubs:
       he: הקונטרסים
       en: The pamphlets
     lead:
-      he: 'כל סוד עומד לעצמו, בעברית ובאנגלית. מדפיסים אותו כחוברת, מקפלים ומחלקים, או שולחים את הקישור שלו. הסודות הבאים יתווספו כאן, אחד אחד.'
-      en: 'Each secret stands by itself, in English and in Hebrew. Print it as a booklet, fold it and give it out, or send its link. The next secrets will be added here, one at a time.'
+      he: 'כל סוד עומד לעצמו, וארבעת הראשונים גם באנגלית. מדפיסים אותו כחוברת, מקפלים ומחלקים, או שולחים את הקישור שלו. הסודות הבאים יתווספו כאן, אחד אחד.'
+      en: 'Each secret stands by itself, in Hebrew, and the first four in English too. Print it as a booklet, fold it and give it out, or send its link. The next secrets will be added here, one at a time.'
     about:
       he: 'דברי הרמב"ם במורה במסגרת, תחתיהם מה שר'' אברהם אבולעפיה מלמד עליהם בשני ספריו, חיי הנפש וסתרי תורה, ופירוש קצר במקום שהקורא צריך לו.'
-      en: 'The Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them in his two books, Chayei Ha-Nefesh and Sitrei Torah, and a short explanation where the reader needs one. In English and in Hebrew.'
+      en: 'The Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them in his two books, Chayei Ha-Nefesh and Sitrei Torah, and a short explanation where the reader needs one.'
   singles:                 # every secret as it stands in the book, each its own PDF (scripts/site-samples.py, ALSO)
     title:
       he: כל שלושים ושישה הסודות, כל אחד לעצמו
@@ -191,11 +191,11 @@ works:
     he: 'דברי הרמב"ם ודברי רבי אברהם אבולעפיה, מבוארים'
     en: 'סודות מורה הנבוכים · מבוארים, סוד אחר סוד'
   kicker:
-    he: 'קונטרסים · A5 · סוד א׳ עד ד׳'
-    en: 'Pamphlets · A5 · secrets 1 to 4 · English and Hebrew'
+    he: 'קונטרסים · A5 · סוד א׳ עד ה׳'
+    en: 'Pamphlets · A5 · secrets 1 to 5 in Hebrew, 1 to 4 in English'
   about:
-    he: 'כל סוד בקונטרס משלו: דברי הרמב"ם במורה במסגרת, תחתיהם מה שר'' אברהם אבולעפיה מלמד עליהם, ופירוש קצר במקום שהקורא צריך לו. הסוד הראשון, צלם ודמות: מה עושה את האדם לאדם. השני, שיתוף שם בן: מי נקרא בן, ומה נשאר ממנו. השלישי, הכסא: מה נושא את מה. הרביעי, פקידה וזכירה: מה זוכרים, ומה שוכחים.'
-    en: 'Each secret is a pamphlet of its own: the Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them, and a short explanation where the reader needs one. The first, image and likeness: what makes a man a man. The second, the word “son”: who is called a son, and what remains of him. The third, the throne: what carries what. The fourth, visiting and remembering: what to remember, and what to forget. In English and in Hebrew.'
+    he: 'כל סוד בקונטרס משלו: דברי הרמב"ם במורה במסגרת, תחתיהם מה שר'' אברהם אבולעפיה מלמד עליהם, ופירוש קצר במקום שהקורא צריך לו. הסוד הראשון, צלם ודמות: מה עושה את האדם לאדם. השני, שיתוף שם בן: מי נקרא בן, ומה נשאר ממנו. השלישי, הכסא: מה נושא את מה. הרביעי, פקידה וזכירה: מה זוכרים, ומה שוכחים. החמישי, התחלה וסבה: מה מקיים את מה שנשאר.'
+    en: 'Each secret is a pamphlet of its own: the Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them, and a short explanation where the reader needs one. The first, image and likeness: what makes a man a man. The second, the word “son”: who is called a son, and what remains of him. The third, the throne: what carries what. The fourth, visiting and remembering: what to remember, and what to forget. The fifth, beginning and cause: what upholds that which remains. The first four in English and in Hebrew.'
   card: [sod-1/1, sod-3/1]
   docs:
   - key: sod-1
@@ -350,6 +350,43 @@ works:
       en: ['The year as one day (p. 45)', 'From Nisan to Tishrei it is day, and from Tishrei to Nisan it is night.']
     - he: ['הכריכה האחורית (עמ׳ 52)', 'בלשון הסוד עצמו: ״כי כל אוהב ירא, ולא כל ירא אוהב״.']
       en: ['Back cover (p. 52)', 'In the secret’s own words: “everyone who loves fears, and not everyone who fears loves.”']
+  - key: sod-5
+    about:
+      he: 'מה מקיים את מה שנשאר.'
+      en: 'What upholds that which remains.'
+    kicker:
+      he: 'קונטרס · A5 · 16 עמודים'
+      en: 'A5 · 16 pages · Hebrew'
+    back: 4
+    tab:
+      he: 'סוד ה׳: התחלה וסבה'
+      en: '5. Beginning and Cause'
+    note:
+      he: 8 מתוך 16 עמודים · A5
+      en: A5 · 8 of 16 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד ה׳: התחלה וסבה'
+      en: 'The Secrets of the Guide, secret 5: beginning and cause'
+    dir: samples/sodot-hamoreh-kuntresim/
+    prefix: sod-05
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-05.pdf?v=16a
+    pages:
+    - he: ['השער (עמ׳ 1)', 'ה״א גדולה ועומדת, וכל אות שהיא מניעה קטנה ובהירה מחברתה, עד האל״ף: ״בקש וחקור סבותיו והתחלותיו הקרובות והרחוקות״.']
+      en: ['Front page (p. 1)', 'A great ה stands, and each letter it moves is smaller and lighter, down to א: “seek and search out its causes and its beginnings, the near and the far.”']
+    - he: ['שמור רגלך (עמ׳ 2)', '״רגלך״ היא סיבתך: מה שאדם מכין בדעתו לפני שהוא בא אל בית האלהים.']
+      en: ['Guard your foot (p. 2)', '“Your foot” is your cause: what a man prepares in his mind before he comes to the house of God.']
+    - he: ['ארבע סיבות (עמ׳ 5)', 'החומר, הצורה, הפועל והתכלית: בכיסא, ובאדם.']
+      en: ['Four causes (p. 5)', 'Matter, form, maker and purpose: in a chair, and in a man.']
+    - he: ['הסיבה הקרובה והסיבה הרחוקה (עמ׳ 6)', 'משל האותיות של הרמב״ם: בתנועת האל״ף ״שהה״א עשאה״.']
+      en: ['The near cause and the far cause (p. 6)', 'The Rambam’s parable of the letters: of the motion of א it is said in truth that ה made it.']
+    - he: ['כח החיבור (עמ׳ 9)', 'הכוח שמחבר את היסודות: ״חבור״ במניין ״גבורה״, וכאותיות ע״ב השמות, 216.']
+      en: ['The power of joining (p. 9)', 'The power that joins the elements: חבור, “joining,” in number גבורה, “might,” and the letters of the seventy-two Names, 216.']
+    - he: ['כל מתקיים יש לו מקיים (עמ׳ 13)', 'מה נשאר מן האדם אחר המוות, ומה מקיים אותו.']
+      en: ['Whatever lasts has something that makes it last (p. 13)', 'What remains of a man after death, and what upholds it.']
+    - he: ['הפועל, הצורה והתכלית (עמ׳ 14)', 'מה שהרמב״ם אומר על הבורא והעולם, אומר אבולעפיה על השכל הפועל והאדם.']
+      en: ['Maker, form and purpose (p. 14)', 'What the Rambam says of God and the world, Abulafia says of the Active Intellect and man.']
+    - he: ['הכריכה האחורית (עמ׳ 16)', 'בלשון הסוד עצמו: ״כל מתקיים יש לו מקיים״.']
+      en: ['Back cover (p. 16)', 'In the secret’s own words: “whatever lasts has something that makes it last.”']
   - key: sod-1-en
     english_of: sod-1
     kicker:

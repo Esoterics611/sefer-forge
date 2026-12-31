@@ -181,7 +181,7 @@ SAMPLES = {
     **{f"sod-{n}": (ROOT / f"discourses/011-sodot-hamoreh/kuntresim/pdf/sod-hamoreh-{n:02d}.pdf", "sodot-hamoreh-kuntresim",
                     f"sod-{n:02d}", pages, 1240, f"sod-hamoreh-{n:02d}.pdf")
        for n, pages in ((1, [1, 2, 4, 7, 9, 11, 13, 16]), (2, [1, 2, 4, 8, 15, 16, 24]), (3, [1, 3, 9, 15, 17, 23, 25, 30, 32]),
-                        (4, [1, 2, 5, 22, 26, 36, 38, 42, 45, 52]))},
+                        (4, [1, 2, 5, 22, 26, 36, 38, 42, 45, 52]), (5, [1, 2, 5, 6, 9, 13, 14, 16]))},
     # The same four in English, at Ronnie's word, 2026-12-31 ("let's do a careful English translation for the 4 pamphlets we have"; "deploy everything when
     # done, then keep going to the next secret"): scripts/build-course-en.py --book discourses/011-sodot-hamoreh/kuntresim-en --chapter N
     **{f"sod-{n}-en": (ROOT / f"discourses/011-sodot-hamoreh/kuntresim-en/pdf/sod-hamoreh-en-{n:02d}.pdf", "sodot-hamoreh-kuntresim",
