@@ -83,3 +83,7 @@ entered: he is asked.
 
 ## 2026-12-31: סוד ה, published
 His message was "Publish secret 5", word for word a button Claude had made (rule 26). Everything is ready on the branch: its card, its page and PDF, built into `site/`; not deployed, and not merged into `main`. **His answer, the same day, in his words:** "just do it". Published then, and merged into `main` (the question had named both).
+
+## 2026-12-31: סוד ו, published
+Asked in plain words, with no button: "Should I put סוד ו on the Moreh page of the site and merge everything into `main`?" **His answer: "yes& yes".** Published and merged the same day. In it, chosen by Claude and told to him: the passage on his joy
+(סתרי תורה 8.4), which the volume passes over, is printed, because the next sentence rests on it.

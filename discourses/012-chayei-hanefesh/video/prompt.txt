@@ -1,9 +1,6 @@
 Make a 42-minute YouTube video in English from the first part of חיי הנפש, "The Life of the Soul" by Rabbi Abraham Abulafia.
 
-First, get the work it stands on (it is on a branch, not in main yet):
-git fetch origin claude/sleepy-wozniak-2j61ls && git merge --no-edit FETCH_HEAD
-
-Then read, before anything else: CLAUDE.md, docs/guardrails.md, the skill hold-the-listener, and discourses/012-chayei-hanefesh/video/brief.md. The brief is the plan: what fits, the proposed way through minute by minute, the pictures, and the ten steps in order. Follow it, with every step on the task list.
+Read, before anything else: CLAUDE.md, docs/guardrails.md, the skill hold-the-listener, and discourses/012-chayei-hanefesh/video/brief.md. The brief is the plan: what fits, the proposed way through minute by minute, the pictures, and the ten steps in order. Follow it, with every step on the task list.
 
 What I want above all:
 - It gets to the point and holds the listener from the first second. Not a complete academic explanation read aloud. The author's own strongest words carry it; a line of ours is there only if the listener would be lost without it.

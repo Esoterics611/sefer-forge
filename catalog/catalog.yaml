@@ -191,11 +191,11 @@ works:
     he: 'דברי הרמב"ם ודברי רבי אברהם אבולעפיה, מבוארים'
     en: 'סודות מורה הנבוכים · מבוארים, סוד אחר סוד'
   kicker:
-    he: 'קונטרסים · A5 · סוד א׳ עד ה׳'
-    en: 'Pamphlets · A5 · secrets 1 to 5 in Hebrew, 1 to 4 in English'
+    he: 'קונטרסים · A5 · סוד א׳ עד ו׳'
+    en: 'Pamphlets · A5 · secrets 1 to 6 in Hebrew, 1 to 4 in English'
   about:
-    he: 'כל סוד בקונטרס משלו: דברי הרמב"ם במורה במסגרת, תחתיהם מה שר'' אברהם אבולעפיה מלמד עליהם, ופירוש קצר במקום שהקורא צריך לו. הסוד הראשון, צלם ודמות: מה עושה את האדם לאדם. השני, שיתוף שם בן: מי נקרא בן, ומה נשאר ממנו. השלישי, הכסא: מה נושא את מה. הרביעי, פקידה וזכירה: מה זוכרים, ומה שוכחים. החמישי, התחלה וסבה: מה מקיים את מה שנשאר.'
-    en: 'Each secret is a pamphlet of its own: the Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them, and a short explanation where the reader needs one. The first, image and likeness: what makes a man a man. The second, the word “son”: who is called a son, and what remains of him. The third, the throne: what carries what. The fourth, visiting and remembering: what to remember, and what to forget. The fifth, beginning and cause: what upholds that which remains. The first four in English and in Hebrew.'
+    he: 'כל סוד בקונטרס משלו: דברי הרמב"ם במורה במסגרת, תחתיהם מה שר'' אברהם אבולעפיה מלמד עליהם, ופירוש קצר במקום שהקורא צריך לו. הסוד הראשון, צלם ודמות: מה עושה את האדם לאדם. השני, שיתוף שם בן: מי נקרא בן, ומה נשאר ממנו. השלישי, הכסא: מה נושא את מה. הרביעי, פקידה וזכירה: מה זוכרים, ומה שוכחים. החמישי, התחלה וסבה: מה מקיים את מה שנשאר. השישי, מלאך ושכל: מי השליח, ומי השולח.'
+    en: 'Each secret is a pamphlet of its own: the Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them, and a short explanation where the reader needs one. The first, image and likeness: what makes a man a man. The second, the word “son”: who is called a son, and what remains of him. The third, the throne: what carries what. The fourth, visiting and remembering: what to remember, and what to forget. The fifth, beginning and cause: what upholds that which remains. The sixth, angel and intellect: who is the messenger, and who sends him. The first four in English and in Hebrew.'
   card: [sod-1/1, sod-3/1]
   docs:
   - key: sod-1
@@ -387,6 +387,43 @@ works:
       en: ['Maker, form and purpose (p. 14)', 'What the Rambam says of God and the world, Abulafia says of the Active Intellect and man.']
     - he: ['הכריכה האחורית (עמ׳ 16)', 'בלשון הסוד עצמו: ״כל מתקיים יש לו מקיים״.']
       en: ['Back cover (p. 16)', 'In the secret’s own words: “whatever lasts has something that makes it last.”']
+  - key: sod-6
+    about:
+      he: 'מי השליח, ומי השולח.'
+      en: 'Who is the messenger, and who sends him.'
+    kicker:
+      he: 'קונטרס · A5 · 16 עמודים'
+      en: 'A5 · 16 pages · Hebrew'
+    back: 4
+    tab:
+      he: 'סוד ו׳: מלאך ושכל'
+      en: '6. Angel and Intellect'
+    note:
+      he: 8 מתוך 16 עמודים · A5
+      en: A5 · 8 of 16 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד ו׳: מלאך ושכל'
+      en: 'The Secrets of the Guide, secret 6: angel and intellect'
+    dir: samples/sodot-hamoreh-kuntresim/
+    prefix: sod-06
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-06.pdf?v=16a
+    pages:
+    - he: ['השער (עמ׳ 1)', 'מלאך, ובתוכו ״שמי״: ״כי שמי בקרבו״.']
+      en: ['Front page (p. 1)', 'The word מלאך, angel, and within it שמי, “My name”: “for My name is within him.”']
+    - he: ['כל כח הוא מלאך (עמ׳ 2)', '״מלאך״ הוא שליח, וכל כוח הפועל בעולם נקרא כך.']
+      en: ['Every power is an angel (p. 2)', '“Angel” means messenger, and every power that acts in the world is called so.']
+    - he: ['שלוש פעמים ״מלאכתו״ (עמ׳ 3)', '״הכל מאתו יתברך והכל שלוחיו ומלאכיו ועבדיו״, והעדות מסוף מעשה בראשית.']
+      en: ['Three times “His work” (p. 3)', '“All is from Him, and all are His messengers and His angels and His servants,” and the witness for it at the close of the creation.']
+    - he: ['ויכולו (עמ׳ 5)', 'הכוסף הוא תכלית המציאות: העליונים והתחתונים נכספים אל יוצרם.']
+      en: ['Longing (p. 5)', 'Longing is the purpose of existence: those above and those below long for their Maker.']
+    - he: ['המוציא שכלנו לפועל (עמ׳ 8)', 'אבולעפיה מספר על שמחתו כשיצא שכלו מן הכוח אל הפועל, ורוצה שכל קורא ישמח עמו.']
+      en: ['What brings our intellect into act (p. 8)', 'Abulafia tells of his joy when his intellect came into act, and wants every reader to share it.']
+    - he: ['שמות רבים וכוונה אחת (עמ׳ 9)', 'שמותיו של השכל הפועל, והמספרים שמאחוריהם.']
+      en: ['Many names, one meaning (p. 9)', 'The names of the Active Intellect, and the numbers behind them.']
+    - he: ['אל תמר בו (עמ׳ 12)', 'אותן אותיות, בסדר אחר: ״אל תמירני בו״, ״יאמתני רב לו״.']
+      en: ['Do not exchange Me for him (p. 12)', 'The same letters in another order: “do not exchange Me for him,” “he will confirm that I am his Master.”']
+    - he: ['הכריכה האחורית (עמ׳ 16)', 'בלשון הסוד עצמו: ״הכוסף תכלית המציאות״.']
+      en: ['Back cover (p. 16)', 'In the secret’s own words: “longing is the purpose of existence.”']
   - key: sod-1-en
     english_of: sod-1
     kicker:
