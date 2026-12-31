@@ -106,7 +106,7 @@ def main(path: str) -> None:
             pace = size / (len(wav) / RATE)                            # letters a second: a reading that wandered off is far from it
             low = min(sure)
             still = max([b[0] - a[1] for a, b in zip(spans, spans[1:])] + [0])
-            score = low - (.5 if not 8 < pace < 21 else 0) - (.3 if still > 1.6 else 0)
+            score = low - (.5 if not 4.5 < pace < 21 else 0) - (.3 if still > 1.6 else 0)
             if best is None or score > best[0]:
                 best = (score, wav, spans, sure, pace, still)
             if score >= SURE:
