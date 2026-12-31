@@ -768,7 +768,31 @@ def zachor():
     return svg(640, 640, body)
 
 
+def tenuah():
+    """The five letters of the Rambam's parable (מורה א, סט): ה moves ד, ד moves ג, to א. The first mover stands, great and dark; each one it moves leans on the next, smaller and lighter."""
+    c, r, line, wide = 320, 300, 438, 520
+    half = math.sqrt(r * r - (line - c) ** 2)
+    d = lambda ps: "".join("M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in p) + "Z" for p in ps)      # noqa: E731
+    placed, x = [], 0.0
+    for ch, size, angle, shade, gap in (("ה", 400, 0, INK, 16), ("ד", 285, 9, "#3c3c3c", -6), ("ג", 215, 14, "#666", 2), ("ב", 160, 19, "#8c8c8c", 2), ("א", 122, 24, "#adadad", 0)):
+        ps = outline(ch, size, 0, 0)
+        xs, ys = [q[0] for p in ps for q in p], [q[1] for p in ps for q in p]
+        px, py, a = max(xs), max(ys), math.radians(angle)                       # turned about its lower right corner: it falls toward א
+        ps = [[((u - px) * math.cos(a) - (v - py) * math.sin(a), (u - px) * math.sin(a) + (v - py) * math.cos(a)) for u, v in p] for p in ps]
+        lo, base = min(q[0] for p in ps for q in p), max(q[1] for p in ps for q in p)
+        ps = [[(u - lo + x, v - base) for u, v in p] for p in ps]
+        placed.append((ps, shade))
+        x = max(q[0] for p in ps for q in p) + gap
+    k = wide / max(q[0] for ps, _ in placed for p in ps for q in p)
+    body = [f'<path d="{d([[(c - wide / 2 + u * k, line + v * k) for u, v in p] for p in ps])}" fill="{shade}" fill-rule="nonzero"/>' for ps, shade in placed]
+    body += [f'<path d="M{c - half:.1f} {line + 1}H{c + half:.1f}" stroke="{INK}" stroke-width="1.6"/>',
+             f'<circle cx="{c}" cy="{c}" r="{r}" fill="none" stroke="{INK}" stroke-width="1.6"/>',
+             f'<circle cx="{c}" cy="{c}" r="{r + 8}" fill="none" stroke="{SOFT}" stroke-width="0.7"/>']
+    return svg(640, 640, body)
+
+
 if __name__ == "__main__":
+    (OUT / "kuntresim" / "figures" / "shaar-05.svg").write_text(tenuah(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-04.svg").write_text(zachor(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-03.svg").write_text(kise(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-01.svg").write_text(mayim(), encoding="utf-8")

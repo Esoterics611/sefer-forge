@@ -29,6 +29,9 @@ covers:                            # the front of each pamphlet: a picture from 
   4:
     figure: figures/shaar-04.svg
     line: {at: sitrei 6.15, text: "לזכור את נשכח"}
+  5:
+    figure: figures/shaar-05.svg
+    line: {at: sitrei 7.3, text: "בקש וחקור סבותיו והתחלותיו הקרובות והרחוקות"}
 backs:                             # the outside of each pamphlet: lines of the secret itself, each printed inside (CLAUDE.md, "back page"); chosen by Claude
   1:
     lines:
@@ -105,6 +108,26 @@ backs:                             # the outside of each pamphlet: lines of the 
     qr: "qr-sefer-forge-he.svg"
     brand: "ספר פורג׳"
     tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"
+  5:
+    lines:
+      - as: lead
+        at: nefesh 7.2
+        text: "הצורך הגדול שיש למשכיל להקדים ולסבב סבות רבות בלימודו"
+        breaks: ["להקדים"]
+      - as: bhead
+        at: sitrei 7.6
+        text: "כל מתקיים יש לו מקיים"
+        breaks: ["יש לו"]
+      - at: sitrei 7.6
+        text: "והוא לבדו אשר הוא שכלינו אמצעי בינינו ובין השם"
+        breaks: ["אמצעי"]
+      - at: sitrei 7.7
+        text: "שכל בפועל. כי הוא לבדו הקניין אשר אין לו הפסד לעולם"
+        breaks: ["כי הוא"]
+    qr: "qr-sefer-forge-he.svg"
+    brand: "ספר פורג׳"
+    tagline: "פנימיות התורה, מבוארת בדיוק ונלמדת בחיות"
+
 parts:
   - files: [01-tzelem-udmut.md, 02-shituf-shem-ben.md, 03-hakise.md, 04-pekida-uzechira.md, 05-hatchala-vesiba.md,
             06-malach-vesechel.md, 07-panim-veachor.md, 08-chayei-hanefesh.md, 09-kenafayim.md, 10-shem-hatoar.md,
