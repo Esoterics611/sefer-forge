@@ -83,7 +83,7 @@ class SeventyTwo(Names):
         t = self.t
         self.n216 = t("Two hundred and sixteen letters") - .1
         self.five, self.k = t("Abulafia takes them five") - .1, t("a thousand and eighty") - .2
-        self.al, self.ei, self.i = t("Alef is one") - .1, t("Eighty is three") - .1, t("Together they are the first") - .1
+        self.al, self.ei, self.i = t("Alef is one") - .1, t("Eighty is three") - .1, t("Together they are Anochi") - .1
         assert 3 * 72 == 216 and 5 * 216 == 1080 == 1000 + num("נכי")
         self.g = soft(C, 430, 1000, 400, 2)
 
@@ -114,7 +114,7 @@ class Sides(Names):
     """Kindness from the right, Might from the left and against it, Beauty between (פרדס 21:5)."""
     def setup(self):
         t = self.t
-        self.s = [t("The first is the secret") - .2, t("The second reversed") - .2, t("And the third forward") - .2]
+        self.s = [t("The first in its hidden") - .2, t("The second reversed") - .2, t("And the third forward") - .2]
         self.j = t("So there is no name") + .4
         self.nk = t("So there is no name") - .2
         self.x = [C + 560, C - 560, C]

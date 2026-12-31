@@ -163,7 +163,7 @@ Now count the words: three, and five, and seven. Fifteen again. And fifteen is t
 
 [picture: ten times in the Temple | the Name of twelve lights ten times, one after another, over one day]
 
-But in the Temple it was said aloud. On the Day of Atonement the High Priest said it ten times.
+We do not pronounce the Name. In the Temple it was said aloud. On the Day of Atonement the High Priest said it ten times.
 
 Ten, for the ten sefirot, the ten lights through which God acts; and for the ten sayings by which He made the world.
 
@@ -211,7 +211,7 @@ P 21.13.2: This is the first name.
 
 [picture: seven words of six | the letters of the verse turn over, six by six, and seven words of six letters stand in their place; the last two, where the tradition is in doubt, only fade across]
 
-So it goes, letter after letter. Only at the very end is the tradition in doubt: the table that has come down skips one letter, and takes the next. Out of the opening of the Torah come seven words, of six letters each.
+So it goes, letter after letter. Only at the very end is the tradition in doubt: the list of exchanges that has come down skips one letter, and takes the next. Out of the opening of the Torah come seven words, of six letters each.
 
 They are not words of ordinary speech. In prayer, each letter is opened.
 
@@ -287,7 +287,7 @@ After seventy-two steps, the three verses are finished together. No letter is mi
 
 Seventy-two names, of three letters each. Two hundred and sixteen letters.
 
-Abulafia takes them five times, for the letter Hey, which is five. That is a thousand and eighty. Alef is one, and its name means a thousand. Eighty is three letters more. Together they are the first word spoken at Sinai: I.
+Abulafia takes them five times, for the letter Hey, which is five. That is a thousand and eighty. Alef is one, and its name means a thousand. Eighty is three letters more. Together they are Anochi, the first word spoken at Sinai. It means: I.
 
 [dark]
 
@@ -297,7 +297,7 @@ Abulafia takes them five times, for the letter Hey, which is five. That is a tho
 
 Why should the middle verse go backward? The three verses are three ways in which God acts with the world.
 
-P 21.5.4: The first is the secret of Kindness, forward. The second, reversed, is the secret of Might. And the third, forward, is Beauty.
+P 21.5.4: The first, in its hidden meaning, is Kindness, forward. The second, reversed, is Might. And the third, forward, is Beauty.
 
 Kindness gives; Might holds back and judges; Beauty joins the two. Kindness goes by a straight road, and its letters stand in their order. Might reveals judgment, and it comes from the left side. So its letters come from the end to the beginning.
 
@@ -367,7 +367,7 @@ For all the vowels together Abulafia gives one sign.
 
 A 1.180: In the hand of the Lord.
 
-Count it: forty-two. It leads back to the third ring. And forty-two is also the word: my heart.
+Count it: forty-two, the same number as the third ring. And forty-two is also the word: my heart.
 
 A 1.162: And the first intention is to say the Name, in order to receive from it a flow of wisdom and knowledge.
 
@@ -389,7 +389,7 @@ So the whole outer ring was inside the four letters from the first. And so are t
 
 A 29.13: For they all come out of this one. The Name of twelve is three names in themselves. And the Name of forty-two is, in number, two holy names.
 
-These are its first three letters, twice. Ten, five and six are twenty-one. And twice twenty-one is forty-two.
+That is, the first three letters of the Name of four, twice. Ten, five and six are twenty-one. And twice twenty-one is forty-two.
 
 A 7.27: For all came out of one place, and all goes to one place.
 
