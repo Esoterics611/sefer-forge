@@ -14,7 +14,7 @@
 # days: units spent and videos put up, per Pacific day (the quota's day).
 
 settings:
-  privacy: private
+  privacy: public
   made_for_kids: false
   per_day: 2
   daily_units: 10000
@@ -152,140 +152,152 @@ uploaded:
     id: dNmZPXKALk4
     date: '2026-11-01'
     playlist: true
-    public: true
     length: '14:30'
+    public: true
   the-locked-gate:
     id: OOPQ_lxY5zg
     date: '2026-11-01'
     playlist: true
+    public: true
+    length: '10:38'
   the-frog-in-the-wilderness:
     id: IzUOMXp3q1k
     date: '2026-11-01'
     playlist: true
+    public: true
+    length: '7:25'
   the-speech-of-the-birds:
     id: 9XDAhmKB7G8
     date: '2026-11-01'
     playlist: true
-    public: true
     length: '10:09'
+    public: true
   le-garcon-qui-n-avait-pas-peur:
     id: LN-_wQ3XcAw
     date: '2026-11-01'
     playlist: true
-    public: true
     length: '12:58'
+    public: true
   la-porte-verrouillee:
     id: QYZccSf1GE8
     date: '2026-11-02'
     playlist: true
-    public: true
     length: '9:34'
+    public: true
   the-passing-of-the-baal-shem-tov:
     id: KECS3M-2Jcw
     date: '2026-11-02'
     playlist: true
+    public: true
+    length: '10:28'
   the-authors-introduction:
     id: anXirPFyZk4
     date: '2026-11-02'
     playlist: true
-    public: true
     length: '6:28'
+    public: true
   the-hidden-years-and-the-revelation:
     id: -RINsUucRN4
     date: '2026-11-02'
     playlist: true
-    public: true
     length: '12:18'
+    public: true
   la-grenouille-dans-le-desert:
     id: SuNP547qCzg
     date: '2026-11-02'
     playlist: true
-    public: true
     length: '6:38'
+    public: true
   rabbi-gershon-of-kitov:
     id: Evf7J6669dc
     date: '2026-11-03'
     playlist: true
-    public: true
     length: '12:12'
+    public: true
   le-langage-des-oiseaux:
     id: j_cSaktpNmw
     date: '2026-11-03'
     playlist: true
-    public: true
     length: '9:08'
+    public: true
   the-gate-of-unity-part-one:
     id: gqACBh9UdL4
     date: '2026-11-03'
     playlist: true
-    public: true
     length: '39:30'
+    public: true
   the-gate-of-unity-part-two:
     id: J5qLragaWmg
     date: '2026-11-03'
     playlist: true
-    public: true
     length: '41:58'
+    public: true
   the-land-of-israel-and-the-way-there:
     id: c7GvzxqKIzc
     date: '2026-11-04'
     playlist: true
-    public: true
     length: '17:12'
+    public: true
   la-mort-du-baal-chem-tov:
     id: 88gDdsBJ_K0
     date: '2026-11-04'
     playlist: true
-    public: true
     length: '9:12'
+    public: true
   in-prayer:
     id: dO6lLZPxatk
     date: '2026-11-05'
     playlist: true
-    public: true
     length: '12:02'
+    public: true
   l-introduction-de-l-auteur:
     id: YYi24qkSFyU
     date: '2026-11-05'
     playlist: true
-    public: true
     length: '5:36'
+    public: true
   his-ways-and-customs:
     id: ZwkEGZO45Bo
     date: '2026-11-06'
     playlist: true
+    public: true
+    length: '7:34'
   les-annees-cachees-et-la-revelation:
     id: jxU9Ie4FP34
     date: '2026-11-06'
     playlist: true
+    public: true
+    length: '11:00'
   the-rabbi-of-polonne:
     id: m0mQgj_yqoU
     date: '2026-11-07'
     playlist: true
+    public: true
+    length: '17:05'
   rabbi-guershon-de-kitov:
     id: fehD8ouCV3o
     date: '2026-11-07'
     playlist: true
-    public: true
     length: '11:03'
+    public: true
   the-mokhiach-of-polonne-part-one:
     id: SyiinYHGgks
     date: '2026-11-08'
     playlist: true
-    public: true
     length: '14:48'
+    public: true
   la-terre-d-israel-et-le-chemin-qui-y-mene:
     id: UVooBZxfzSQ
     date: '2026-11-08'
     playlist: true
-    public: true
     length: '15:14'
+    public: true
   the-life-of-the-soul:
     id: p8-htfEvkNU
     date: '2026-12-31'
     playlist: true
-    public: true
     length: '37:41'
+    public: true
 days:
   '2026-11-01':
     units: 8752
@@ -312,5 +324,5 @@ days:
     units: 3400
     uploads: 2
   '2026-12-31':
-    units: 1858
+    units: 2165
     uploads: 1

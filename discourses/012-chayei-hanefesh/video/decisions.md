@@ -24,3 +24,5 @@ playlist of its own ("Rabbi Abraham Abulafia", private too). Drawn again from th
 Ronnie's to do: make it public in YouTube Studio, and add the captions (`narration.srt`) by hand.
 
 - **Prophecy goes up public** (Ronnie, 2026-12-31, asked whether it should be public once checked and uploaded: "Prophecy public"). For this video alone: `privacy: public` in its plan; part two waits for its own word.
+
+- **All the episodes public** (Ronnie, 2026-12-31: "make all videos public"): the six of ours still private were made public the same day, and `privacy: public` is now the setting, for part two as well. Ronnie’s older private videos on the channel (family, drafts) were not touched. The same message: speed before three doubtful words of the voice in Prophecy (to, tekel, peres): not checked further.
