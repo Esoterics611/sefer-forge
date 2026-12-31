@@ -1,6 +1,8 @@
 # Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
 term: חושק, חשק, חשוק (אבולעפיה)
 forms:
+- כוסף
+- ויכולו
 - חושק חשק חשוק
 - החושק
 - חשוקו
@@ -14,6 +16,15 @@ senses:
   - work: chayei-hanefesh-pdf
     ref: '40.8'
     quote: וישוב הדבור הנפשי השגה שכלית וציור אלהי, חושק חשק חשוק
+- meaning: 'הכוסף הוא תכלית המציאות: "ויכולו" לשון כיליון, שהעליונים והתחתונים נכספים אל יוצרם.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '8.2'
+    quote: 'היות הכוסף תכלית המציאות'
+  - work: chayei-hanefesh-pdf
+    ref: '40.7'
+    quote: 'והנה כלה מלשון חשק ואהבה'
 status: draft
 learned_from:
 - discourses/012-chayei-hanefesh
+- discourses/011-sodot-hamoreh

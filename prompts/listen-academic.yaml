@@ -1,0 +1,27 @@
+# What stops a listener, as regular expressions (case-blind), matched only against OUR lines of a narration (scripts/check-listen.py), never against the text's own words.
+# Ronnie, 2026-12-31: "make sure the narration gets to the point and captures attention ... not optimized for AI academic completeness, but for quick, to the point, attention grabbing and holding".
+# Each form comes from a line that stood in the printed explanation of חיי הנפש, where a reader can use it and a listener cannot. Add each new form he flags.
+where it is written, for a man who cannot turn the page:
+  - '\b(?:is|are|was|were) (?:said|written|told|found|asked) (?:also )?(?:in|of|there|to)\b'
+  - '\b(?:is|are) (?:from|the (?:language|words?) of)\b'
+  - '\b(?:by|in) the (?:words|language) of the (?:Sages|verse|prophet|Rambam)\b'
+  - '\b(?:the )?(?:verse|word|phrase|expression|language) (?:for|comes? from|is taken from|means here)\b'
+  - '\bcomes? from (?:Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Isaiah|Jeremiah|Ezekiel|Psalms|Proverbs|Job|Ecclesiastes|Samuel|Kings)\b'
+  - '\bin Hebrew,? (?:the|both|these|this|it)\b'
+pointing about in the book:
+  - '\bparagraph \d|\bchapter \d|\bsecret \d+\b'
+  - '\b(?:as|which) (?:was|were|is|are|will be|we|he) (?:mentioned|said|explained|noted|seen|explain|saw)\b'
+  - '\b(?:above|below|earlier|later on|further on|elsewhere)\b'
+  - '\b(?:will|shall) (?:explain|be explained|return to|see)\b'
+the lecture:
+  - '\b(?:it (?:is|should be) (?:noted|important|worth)|note that|notice that|recall|remember that|keep in mind)\b'
+  - '\b(?:in other words|that is to say|to put it (?:simply|differently)|in this context|in this sense|refers? to|denotes?|signif(?:y|ies))\b'
+  - '\b(?:let us|let[’'']s|we will|we[’'']ll|we now|we turn|now that we)\b'
+  - '\b(?:first(?:ly)?, .{0,80}second(?:ly)?,|in (?:summary|conclusion|short)|to sum up|overall|finally,)\b'
+  - '\bnot (?:only|just|merely|simply)\b'
+  - '\b(?:commentators?|scholars?|manuscripts?|edition|translat(?:ed|ion)|literally|etymolog\w*|gematria)\b'
+the pitch, which loses him as fast as the lecture:
+  - '\b(?:profound|timeless|fascinating|incredible|amazing|mind-blowing|powerful|stunning|journey|unlock|delve|explore|dive|tapestry|testament)\b'
+  - '\b(?:what if I told you|imagine this|here[’'']s the (?:thing|secret)|stay (?:tuned|with me|until)|you won[’'']t believe|the answer (?:may|might|will) surprise)\b'
+  - '\b(?:in this (?:video|episode|reading)|welcome|subscribe|like and share|today we)\b'
+  - '—|\?\s*(?:Yes|No|Because|The answer)\b'

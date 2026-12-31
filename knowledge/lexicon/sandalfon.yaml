@@ -17,6 +17,15 @@ senses:
   - work: chayei-haolam-haba
     ref: '1.133'
     quote: סנדלפו"ן בגימ' גו"ף ול"א יפס"ד
+- meaning: 'מטטרון וסנדלפון, שני מלאכי השרת, אחד טוב ואחד רע; סודם דם רע, 314.'
+  rests_on:
+  - work: chayei-hanefesh-pdf
+    ref: '31.5'
+    quote: 'מטטרון וסנדלפון שהם שני מלאכי השרת אחד טוב ואחד רע'
+  - work: otzar-eden-haganuz-pdf
+    ref: '2.70'
+    quote: 'ושמם מטטרון וסנדלפון וסודם ד"ם ר"ע'
 status: draft
 learned_from:
 - discourses/009-chochmat-hatzeruf
+- discourses/011-sodot-hamoreh

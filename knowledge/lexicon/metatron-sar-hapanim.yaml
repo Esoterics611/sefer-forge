@@ -34,6 +34,14 @@ senses:
   - work: sitrei-torah-pdf
     ref: '8.5'
     quote: שם הראשון של מטטרו"ן משבעים שמותיו הוא יהוא"ל
+- meaning: 'בעל פנים מתחלפים, לפי השכר והעונש; ולכן פחד משה מפניו.'
+  rests_on:
+  - work: mafteach-hashemot-pdf
+    ref: '2.117'
+    quote: 'בעל פנים מתחלפים לפי המשפט של הגמול והענש'
+  - work: sitrei-torah-pdf
+    ref: '9.4'
+    quote: 'פירוש שר הפנים, שר המציאות'
 related:
 - sechel-hapoel
 - malach-abulafia

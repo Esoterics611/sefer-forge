@@ -17,6 +17,8 @@ What each event does (.claude/settings.json):
                      Too much at once: more than BIG characters added to a chapter since its tracker was last touched.
                      "Done": a task marked completed must name the check that proved it. Knowledge: SECTIONS sections
                      checked and nothing given to the lexicon. Works that are not to change (KEEP): any change is reported.
+- PreToolUse (Bash)  a narration written for the ear (`script:` in its plan) is not recorded while scripts/check-listen.py has an error in it or its listener was not
+                     answered; PostToolUse: a narration under discourses/*/video/ is measured the moment it changes (Ronnie, 2026-12-31).
 - PreToolUse (files) a file under KEEP is not edited without asking him.
 - PreToolUse (send)  a PDF of output/ goes to him only with a proof (scripts/proof-pdf.py) made after it, at 0 errors; a volume
                      of a work also with no block of the source over 60 words, whole (scripts/check-coverage.py), and with the
@@ -236,6 +238,14 @@ def main() -> int:
                 print(json.dumps({"hookSpecificOutput": {"hookEventName": name, "permissionDecision": "deny",
                       "permissionDecisionReason": "The lexicon has errors; correct them, then save: " + "; ".join(wrong)[:900]}}, ensure_ascii=False))
                 return 0
+        rec = re.search(r"build-narration\.py[^;&|]*?(\S+\.yaml)", cmd)
+        if rec and not re.search(r"--(?:script|names|frame|thumbnail|preview|sample|say)\b", cmd):     # a recording: of a narration written for the ear, only one a listener stays with (2026-12-31)
+            m = re.search(r"^script:\s*(\S+)", (ROOT / rec[1]).read_text(encoding="utf-8"), re.M) if (ROOT / rec[1]).is_file() else None
+            r = m and subprocess.run([sys.executable, str(ROOT / "scripts" / "check-listen.py"), str(ROOT / m[1]), "--listener"], cwd=ROOT, capture_output=True, text=True, timeout=50)
+            if r and r.returncode:
+                print(json.dumps({"hookSpecificOutput": {"hookEventName": name, "permissionDecision": "deny", "permissionDecisionReason":
+                      "Not recorded yet: a listener would leave (skill hold-the-listener). " + " · ".join(x for x in (r.stdout or r.stderr).splitlines() if "ERROR" in x or "Error" in x)[:1200]}}, ensure_ascii=False))
+                return 0
         m = HIS.search(cmd)
         if m and not (m.group(0) == "dedications.yaml" and not re.search(r"sed -i|>|write", cmd)):
             print(json.dumps({"hookSpecificOutput": {
@@ -256,6 +266,13 @@ def main() -> int:
                 if r.returncode:
                     out.append(f"{key}: words or numbers that do not hold; correct them from the source, not by "
                                f"dropping the check:\n{(r.stdout or r.stderr)[-3000:]}")
+        for c in ROOT.glob("discourses/*/video/*.md"):               # a narration written for the ear: measured the moment it changes
+            if not c.read_text(encoding="utf-8").startswith("---") or c.name.count(".") > 1 or seen.get(str(c.relative_to(ROOT))) == c.stat().st_mtime:
+                continue
+            seen[str(c.relative_to(ROOT))] = c.stat().st_mtime
+            r = subprocess.run([sys.executable, str(ROOT / "scripts" / "check-listen.py"), str(c)], capture_output=True, text=True, timeout=50)
+            if r.returncode:
+                out.append(f"{c.relative_to(ROOT)}: a listener would leave here (skill hold-the-listener); cut or turn the line, never the author's meaning:\n{(r.stdout or r.stderr)[-2500:]}")
         size, done = st.setdefault("size", {}), 0
         for w in works():
             tr = w / "notes" / "sections.md"

@@ -35,6 +35,17 @@ senses:
   - work: otzar-eden-haganuz-pdf
     ref: '20.15'
     quote: ודע כי כחותינו קשורות למעלה ופעם יכוונו בזנבות ופעם בראשים
+- meaning: 'התלי הוא קשרי הגלגלים, כקשרי האיברים בגוף; שלושת העדים הם כשלושה מלאכים.'
+  rests_on:
+  - work: otzar-eden-haganuz-pdf
+    ref: '4.7'
+    quote: 'ואין התלי כי אם קשרי הגלגלים'
+  - work: chayei-haolam-haba
+    ref: '1.184'
+    quote: 'והם כדמות שלשה מלאכים'
+  - work: chayei-hanefesh-pdf
+    ref: '8.3'
+    quote: "הנה לך ג' מיני מלאכים"
 status: draft
 learned_from:
 - discourses/009-chochmat-hatzeruf

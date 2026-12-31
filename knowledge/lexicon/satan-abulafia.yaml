@@ -1,6 +1,7 @@
 # Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
 term: שטן (שכל, טבע, נפש)
 forms:
+- שד
 - שט"ן
 - משטין
 - סמאל
@@ -32,6 +33,14 @@ senses:
   - work: moreh-nevuchim
     ref: Part 3.22.7
     quote: שענין אחד בעצמו יכונה בשלושת השמות האלה
+- meaning: 'שד: כל דבר שיש לו החומר השפל נקרא כך, ומזיק ושטן ויצר הרע ומלאך המות, מפני שסופו לכלות. וגם הוא שליח.'
+  rests_on:
+  - work: mafteach-hashemot-pdf
+    ref: '2.12'
+    quote: 'שכל דבר נמצא לו זה החמר השפל ראוי להקרא מזיק ושד ושטן'
+  - work: chayei-hanefesh-pdf
+    ref: '8.2'
+    quote: "וכן כל נמצא זולתו ית' יקרא מלאך ואפילו השד"
 related:
 - nisayon
 status: draft

@@ -18,6 +18,9 @@ episodes follow the themed booklets (`booklets/booklets.yaml`), in order:
   Unfit, 5 minutes).
 - **Coverage:** the table at the end shows which booklets are done.
 
+**Since 2026-12-31 every new narration goes through the skill `hold-the-listener` before it is recorded** (Ronnie: "gets to the point and captures attention ... not academic, complete"). The booklet stories
+are read as they stand in the booklet and hold a listener by themselves; what is written or cut for the ear is not left as it was written for the page.
+
 ## An episode
 
 - Two to four stories that belong together: a stretch of his life (birth and

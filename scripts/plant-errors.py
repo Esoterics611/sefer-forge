@@ -71,6 +71,53 @@ SENDS = [                                              # a pamphlet about to be 
 ]
 
 
+HEARD = """---
+title: a narration for the trial
+---
+# The man in the water
+
+A 3.3: The man engraved in a mirror is like a man, and without doubt is not a man; and so the one engraved in water.
+
+A face is in the water, and no man is there.
+
+[picture: man-in-water | the letters stand still while the ones in the water break at the first ripple]
+
+A 3.3: And when you see by the intellect what it is, that is the true engraving.
+"""
+LISTEN = [                                             # a narration written for the ear, and whether the hook must refuse to record it (2026-12-31)
+    ("a narration that holds", False, "", ""),
+    ("a word of ours before the text's own", True, "# The man in the water\n", "# The man in the water\n\nHe wrote it in Italy, and it begins here.\n"),
+    ("where it is written, told to a man who cannot turn the page", True, "A face is in the water, and no man is there.", "The mirror is written of in the Guide as well, and in the prophet."),
+    ("the lecture", True, "A face is in the water, and no man is there.", "It should be noted that a mirror refers to the imagination."),
+    ("the pitch", True, "A face is in the water, and no man is there.", "What he says next is truly profound."),
+    ("the text said again", True, "A face is in the water, and no man is there.", "A man engraved in a mirror is like a man, and is not a man."),
+    ("a sentence nobody can carry", True, "A face is in the water, and no man is there.", "A face is in the water and " + "a hand is in the water and " * 6 + "no man is there."),
+    ("a diagram", True, "[picture: man-in-water | the letters stand still", "[picture: man-in-water | a table of the letters that stand still"),
+    ("a picture with no reason", True, " | the letters stand still while the ones in the water break at the first ripple", ""),
+    ("an address read aloud", True, "A face is in the water, and no man is there.", "A face is in the water (Proverbs 27:19), and no man is there."),
+    ("no one else has heard it", True, None, None),
+]
+
+
+def listens(copy: Path, run) -> int:
+    """The hook at the moment of recording."""
+    d, wrong = copy / "discourses" / "012-chayei-hanefesh" / "video", 0
+    d.mkdir(exist_ok=True)
+    plan = copy / "booklets" / "narration" / "trial.yaml"
+    plan.write_text("title: trial\nscript: discourses/012-chayei-hanefesh/video/trial.md\n", encoding="utf-8")
+    for what, stop, old, new in LISTEN:
+        assert not old or old in HEARD, what
+        (d / "trial.md").write_text(HEARD.replace(old, new, 1) if old else HEARD, encoding="utf-8")
+        (d / "trial.listener.md").write_text("| minute | why he left | done |\n|---|---|---|\n| 0:20 | lost him | cut |\n", encoding="utf-8")
+        if old is None:
+            (d / "trial.listener.md").unlink()
+        ev = {"hook_event_name": "PreToolUse", "tool_name": "Bash", "tool_input": {"command": "python scripts/build-narration.py booklets/narration/trial.yaml"}}
+        said = run(".claude/hooks/guard.py", input=json.dumps(ev)).stdout
+        wrong += ('"deny"' in said) != stop
+        print(f"{'refused' if '"deny"' in said else 'recorded':9} {what}" + ("" if ('"deny"' in said) == stop else "   WRONG " + said[-300:]))
+    return wrong
+
+
 def sends(copy: Path, run) -> int:
     """The hook at the moment of sending: a pamphlet built, proofed and read, then one thing missing at a time."""
     work, out, wrong = copy / KUNTRES, copy / "output" / "course", 0
@@ -96,11 +143,11 @@ def sends(copy: Path, run) -> int:
 
 def main() -> int:
     part = next((a for a in sys.argv[1:] if "/" in a), "")
-    do = [a for a in sys.argv[1:] if a in ("trials", "gates", "sends")] or ["trials", "gates", "sends"]
+    do = [a for a in sys.argv[1:] if a in ("trials", "gates", "sends", "listens")] or ["trials", "gates", "sends", "listens"]
     copy = Path(tempfile.mkdtemp(prefix="plant-")) / "repo"
     env = {**os.environ, "GIT_LFS_SKIP_SMUDGE": "1"}
     subprocess.run(["git", "worktree", "add", "--detach", "-q", str(copy), "HEAD"], cwd=ROOT, env=env, check=True)
-    for f in ("scripts/check-section.py", "scripts/check-explained.py", "scripts/check-coverage.py", "scripts/build-course-he.py", "scripts/tanakh.py", "sources/chazal/bavli.he.json", f"{BOOK}/he/book.yaml", "prompts/self-description.yaml", ".claude/hooks/guard.py", "glossary/false-friends.yaml", "scripts/lexicon.py", "knowledge/lexicon-order.yaml", *(str(p.relative_to(ROOT)) for p in (ROOT / "knowledge" / "lexicon").glob("*.yaml"))):      # the checks as they stand now
+    for f in ("scripts/check-section.py", "scripts/check-explained.py", "scripts/check-coverage.py", "scripts/build-course-he.py", "scripts/tanakh.py", "sources/chazal/bavli.he.json", f"{BOOK}/he/book.yaml", "prompts/self-description.yaml", "scripts/check-listen.py", "prompts/listen-academic.yaml", ".claude/hooks/guard.py", "glossary/false-friends.yaml", "scripts/lexicon.py", "knowledge/lexicon-order.yaml", *(str(p.relative_to(ROOT)) for p in (ROOT / "knowledge" / "lexicon").glob("*.yaml"))):      # the checks as they stand now
         (copy / f).write_bytes((ROOT / f).read_bytes())
 
     def run(*a: str, **k) -> subprocess.CompletedProcess:
@@ -149,6 +196,7 @@ def main() -> int:
                 print(f"{'refused' if refused else 'let by':9} a commit with " + ("a wrong proof in the lexicon" if stop else "a sound lexicon") + ("" if refused == stop else "   WRONG"))
             entry.write_text(was, encoding="utf-8")
         wrong += sends(copy, run) if "sends" in do else 0
+        wrong += listens(copy, run) if "listens" in do else 0
     finally:
         subprocess.run(["git", "worktree", "remove", "--force", str(copy)], cwd=ROOT)
     return 1 if wrong else 0

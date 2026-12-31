@@ -17,6 +17,22 @@ senses:
   - work: moreh-nevuchim
     ref: Part 2.6.4
     quote: כי הכוחות כולם מלאכים
+- meaning: 'שם מלאך נגזר ממלאכה: כל הנמצאים הם מלאכת השם, ככלי שעשה אומן.'
+  rests_on:
+  - work: otzar-eden-haganuz-pdf
+    ref: '10.2'
+    quote: 'או בשם מלאכים שהוא כשם נגזר מן מלאכה'
+  - work: chayei-hanefesh-pdf
+    ref: '8.2'
+    quote: 'ודע ששם מלאך נגזר ממלאכה'
+- meaning: 'אל תמר בו: אין לשים את השליח במקום שולחו.'
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '8.5'
+    quote: 'אל תמירו בו אבל תאמין רבו'
+  - work: mafteach-hashemot-pdf
+    ref: '2.117'
+    quote: 'כי לא ישא לפשעכם כך מדתו'
 related:
 - metatron-sar-hapanim
 - sibah-hatchala-abulafia
