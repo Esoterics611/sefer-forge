@@ -128,3 +128,8 @@ source in the library says letter by letter; page 8 says so.
 Student read, 2026-12-24 (by the writer): page 13 seemed to say twelve breaths for 72 names, against page 14's eighteen for
 six; it now says the equality is of number. "נקודות" opened as תנועות (9). The four boundary names that overlapped on the
 house, moved (6).
+
+## 2026-12-31: in English, and corrected
+
+Ronnie: "publish an English translation of the Hebrew booklet to the website". `arbaah-shemot-en.md` (`base:` the Hebrew), the figures labelled in English, letters always right to left. Read by one who did not write it (`arbaah-shemot-en.critic.md`, 35 findings, all entered).
+Changed in the Hebrew too: page 8 said the way from the verse to the Name of 42 is not given; פרדס רימונים 21.13.2 gives it letter by letter, and the page now does. And three lines of the editor that no source says (pages 3, 4, 8), and the order of the pupils and the handing over (page 10).

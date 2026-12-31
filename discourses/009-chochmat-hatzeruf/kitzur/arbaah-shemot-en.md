@@ -24,7 +24,7 @@ cover:
   figure: rings
   quote:
     at: "1.19"
-    text: "which is the root and the essence, and all of them are explanations of it, to make known the secret of His unity"
+    text: "[The Name of 4] is the root and the essence, and all of them are explanations of it, to make known the secret of His unity"
     source: "The Life of the World to Come, §19"
   footer: "Please preserve the sanctity of this booklet."
 back:
@@ -35,8 +35,8 @@ back:
     source: "The Life of the World to Come, §148"
   list:
     at: "1.19"
-    title: "Whoever knows it, is careful with it and keeps it in purity"
-    items: ["is loved above", "and cherished below", "and the awe of him is upon all creatures", "and his learning endures in his hand", "and he inherits two worlds, this world and the world to come"]
+    title: "Whoever knows the Name, is careful with it and keeps it in purity"
+    items: ["is loved above", "and cherished below", "and the awe of him is upon people", "and his learning endures in his hand", "and he inherits two worlds, this world and the world to come"]
     source: "The Life of the World to Come, §19"
   headline:
     at: "1.148"
@@ -67,12 +67,12 @@ seventy-two names. These are not four separate names. Each ring explains the rin
 
 The long names are its branches:
 
-> It alone is the Name that is His own, and the other names are all its boughs, and all are explained by it. And each one of these names is
+> It alone is the Name that is His own, and the other names are all its boughs, and all are expounded upon it. And each one of these names is
 > holy and sanctified {1.19}
 
 The branches draw from the root, and so does the whole Torah:
 
-> The Name of 4, which is **the source and the spring** of all the other names and descriptions, and of the whole Torah {sulam 10.21}
+> The Name of 4, which is **the source and the spring** of all the other names and by-names, and of the whole Torah {sulam 10.21}
 
 And the count begins with four and ends with seventy-two:
 
@@ -97,17 +97,19 @@ number of the three words together is the Name, three times:
 
 > The secret of הי"ה והו"ה ויהי"ה is **יהו"ה יהו"ה יהו"ה** {1.164}
 
+In Hebrew each letter is also a number: י is 10, ה is 5, ו is 6; so יהוה is 26.
+
 ::: {.calc}
 ⟨היה + והוה + ויהיה = 20 + 22 + 36 = 78 = 3 × 26⟩
 :::
 
-Over against each of the three times stands the whole Name, one and unchanged.
+Over against each of the three times stands the whole Name.
 
 ### As it is written, and as it is read
 
-> The honored Name, which is written with 4 holy letters (יהו"ה) and is read, by its substitute, with 4 holy letters (אדנ"י) {1.118}
+> The honored Name, which is written with 4 holy letters (יהו"ה) and is read, by its by-name, with 4 holy letters (אדנ"י, Lord) {1.118}
 
-With the third name, אלהים, the number of the three is גן עדן, the Garden of Eden:
+With the third name, אלהים (God), the number of the three is גן עדן, the Garden of Eden:
 
 ::: {.calc}
 ⟨יהוה + אדני + אלהים = 26 + 65 + 86 = 177 = גן עדן⟩
@@ -119,7 +121,7 @@ With the third name, אלהים, the number of the three is גן עדן, the Gar
 
 > The Name is He Himself, and He Himself is His Name {1.160}
 
-The Name and the Being are one, and so the names are near to Him:
+The Name and the Being are one. And of all His names he says:
 
 > For His names, may He be exalted, are the things very near to Him, and they are the truth of His Torah {1.148}
 
@@ -129,8 +131,7 @@ In the squared reckoning each letter is multiplied by its own number. The four l
 
 @fig squares
 
-> And it is a general secret, called מקו"ם … and this comes out of יהו"ה in the squared reckoning … and י' in the squared reckoning is שכינה,
-> with every number that is before it {1.160}
+> And it is a general secret, called מקו"ם … and this comes out of יהו"ה in the squared reckoning … and י', squared together with every number that is before it, is שכינה {1.160}
 
 ### Looking into the four letters
 
@@ -146,7 +147,7 @@ In the squared reckoning each letter is multiplied by its own number. The four l
 The first explanation of the Name is the Name itself, as each letter comes in its turn to stand at the head. Four different letters can be set in
 twenty-four orders. In the Name there are two letters ה, and to exchange one for the other changes nothing. Half are left:
 
-> Every word of four letters, if its letters are not like one another, builds 24 houses; and if two are alike it builds **12
+> Every word of four letters, if its letters are not like one another, builds 24 houses [orders]; and if two are alike it builds **12
 > houses** {sitrei L92856}
 
 @fig ring12 w=88
@@ -154,7 +155,7 @@ twenty-four orders. In the Name there are two letters ה, and to exchange one fo
 
 The first letters of the words, read around the ring, are the Name three times. Twelve letters and twelve words are therefore one Name:
 
-> And the first letters of the 12 combinations of the Name of 4 … are יי"י הה"ה וו"ו הה"ה, **which are 3 names** {pardes 21.9.4}
+> And the first letters of the 12 combinations of the Name of 4 … are יי"י הה"ה וו"ו הה"ה [gathered by kind], **which are 3 names** {pardes 21.9.4}
 
 ## 12: Time and Place
 
@@ -167,13 +168,13 @@ Each letter has three combinations, and each season three months:
 
 > The first letters of the first 3 combinations are י', and they are **the season of Nisan** {pardes 21.16.1}
 
-> And they are 12 names in each circle, leading 12 constellations in each turning {1.213}
+> And they are 12 names in each circle, leading the 12 signs of the zodiac in each turning {1.213}
 
 ### The house
 
 A house has six faces, and wherever two of them meet there is an edge, as many as the combinations:
 
-> It follows that there are 12 edges on the slant, **which are the 12 forms of the Name** {pardes 21.7.2}
+> It follows that there are 12 edges on the diagonal [each facing its opposite across the house], **which are the 12 forms of the Name** {pardes 21.7.2}
 
 @fig cube w=57
 ^ The house, seen from the south
@@ -212,15 +213,15 @@ Six things that the blessing counts, and one root to them:
 @ed 23
 
 > And this is the Name of 42 letters. This Name is holy and sanctified, and it is known by its combination, and comes out of the first verse of the
-> Torah; and it is from the ב of בראשית to the ב of ובהו; and it is known that **the whole Torah is the names of the Holy One, blessed be He** {1.33}
+> Torah; and it is from the ב of בראשית (In the beginning) to the ב of ובהו (and void); and it is known that **the whole Torah is the names of the Holy One, blessed be He** {1.33}
 
 @fig name42
 
-The twelve combinations were the Name alone. In the Name of 42 it enters into speech: the letters with which the Torah opens the work of creation. Each
-letter of the Name comes by exchange out of the letter facing it in the verse. So בראשית becomes אבגיתץ: ב is exchanged for א; ר for ט, and ט for ב; א for
-י, and י for ג; ש for י; י for א, and א for ת; ת for כ, and כ for צ. “This is the first name”{pardes 21.13.2}.
+The Name of 42 comes out of the letters with which the Torah opens the work of creation. Each letter of the Name comes out of the letter in the same place
+in the verse, by fixed tables in which the letters are paired. So בראשית becomes אבגיתץ: ב is exchanged for א; ר for ט, and ט for ב; א for
+י, and י for ג; ש for י; י for א, and א for ת; ת for כ, and כ for צ. “This is the first name”{pardes 21.13.2}, of seven.
 
-In prayer the Name is said by first letters, seven lines of six words:
+In the prayer Ana BeKoach the Name is said by the first letters of the words, seven lines of six, read from the right:
 
 @fig ana w=92
 
@@ -252,7 +253,7 @@ The five vowels with which the letters of the Name are said make it King over th
 
 By ten sayings and thirty-two paths of wisdom the world was created:
 
-> In them are contained 42 letters, which are **10 sayings and 32 paths**, and each letter has one power, of the sayings or of the
+> In them [the seven words of the Name] are contained 42 letters, which are **10 sayings and 32 paths**, and each letter has one power, of the sayings or of the
 > paths {pardes 21.12.4}
 
 ::: {.calc}
@@ -262,22 +263,20 @@ By ten sayings and thirty-two paths of wisdom the world was created:
 In these letters are the powers by which the world was created, and they are not handed to every man. What is asked is not his
 wisdom but his character:
 
-> And it is handed over only to one who is modest, and stands in the middle of his days, and does not grow angry, and does not get drunk, and does not
-> insist on his own way, and whose speech with people is gentle {1.19}
+> And it is handed over only to one who is modest, and has reached the middle of his life, and does not grow angry, and does not get drunk, and does not stand on his rights, and whose speech with people is gentle {1.19}
 
 And one who receives it so has five gifts:
 
-> And whoever knows it, and is careful with it and keeps it in purity, **is loved above and cherished below, and the awe of him is upon all creatures, and his
-> learning endures in his hand, and he inherits two worlds**, this world and the world to come {1.19}
+> And whoever knows it, and is careful with it and keeps it in purity, **is loved above and cherished below, and the awe of him is upon people, and his learning endures in his hand, and he inherits two worlds**, this world and the world to come {1.19}
 
 One who knows and one who does not are like a physician and a stranger before one chest of medicines; only he who recognizes them is healed:
 
 > So **all these wondrous names are the medicines of life to those who know them and recognize them**, and they are vain names in the eyes of one who never
 > heard of them {1.148}
 
-And those who received it would look into it:
+And before it was handed to them, the pupils would look into it:
 
-> And the pupils would seclude themselves and look into ב"ו [the 42], until he whispered to them {gan 1.222}
+> And the pupils would seclude themselves and look into ב"ו [the 42], until he [the master] whispered it to them {gan 1.222}
 
 ## 72: Three Verses in One Name
 
@@ -285,20 +284,20 @@ And those who received it would look into it:
 
 > And this is a Name of 72 words, and it comes out of the verse ויסע forward, and of the verse ויבא reversed, and of the verse ויט forward {1.34}
 
-At the splitting of the Sea of Reeds three verses stand one after another, and in each of them are seventy-two letters. Each name takes one letter from each verse:
+At the splitting of the Sea of Reeds three verses stand one after another (Exodus 14:19–21): ויסע, “and he moved”;
+ויבא, “and he came”; ויט, “and he stretched out”. In each of them are seventy-two letters. Each name takes one letter from each verse:
 
 > Take the ו of ויסע, the ה of הלילה, which is the end of the verse ויבא, and the ו of ויט, and make of the three a name, **וה"ו**; and so all of
 > them {1.107}
 
 @fig weave
 
-The first verse is read from its beginning, the second from its end, and the third from its beginning. After seventy-two steps the three are finished
-together, and no letter is left:
+After seventy-two steps the three verses are finished together, and no letter is left:
 
 ::: {.calc}
-⟨3 × 72 = 216 = ירו⟩
+⟨3 × 72 = 216 = ירו⟩ (10 + 200 + 6)
 
-⟨5 × 216 = 1080⟩, and it is אנכי, “I am”: a thousand (א'), and eighty (נכ"י)
+⟨5 × 216 = 1080⟩, and it is אנכי, “I”: אלף (א, or a thousand), and נכ"י, eighty
 :::
 
 > They all come together to 216 letters … and the whole is 5 times יר"ו, complete {1.101}
@@ -311,9 +310,9 @@ together, and no letter is left:
 
 The Zohar (quoted there) explains the order. Kindness goes by a straight way, and so its letters stand in their order. In Might judgment is revealed, and so
 its letters go backward. Beauty is crowned from both sides, the one and the other, and its letters again stand in order. In every one of the seventy-two
-names there is therefore a letter from each measure:
+names there is therefore a letter from each of the three, the measures by which He acts:
 
-> Each one of the 3 letters is a hint of **Kindness, Might and Beauty**, for so the verses hint {pardes 21.9.4}
+> Each of the 3 letters is a hint: to **Kindness, to Might, to Beauty**, for so the verses hint {pardes 21.9.4}
 
 The whole Name is Kindness: this is its number, ⟨חסד = 72⟩, and this its work:
 
@@ -331,7 +330,7 @@ The whole Name is Kindness: this is its number, ⟨חסד = 72⟩, and this its 
 
 The outer ring returns to the ring of twelve. The names of the tribes were engraved on the stones, and in the Bahir the seventy-two names too are set in them:
 
-> This teaches that the Holy One, blessed be He, has 72 names, and all of them are set in the tribes … And why did he begin with 12? To teach you that the Holy
+> This teaches that the Holy One, blessed be He, has 72 names, and all of them are set in the tribes … And why did it [the verse] begin with 12? To teach you that the Holy
 > One, blessed be He, has 12 leaders, and in each one **six powers**. And what are they? 72 names {bahir 21.6.1}
 
 So the names are also said, six at a time. And the words themselves are equal in number:
@@ -346,15 +345,15 @@ So the names are also said, six at a time. And the words themselves are equal in
 
 @ed 100-109
 
-> And begin to say it with whole intention, with a melody straight and pleasant and sweet, with the true (the natural) vowel of each and every letter … six
+> And begin to say it with whole intention, with a melody even and pleasant and sweet, with the true (the natural) vowel of each and every letter … six
 > names of the holy names in eighteen breaths {1.169}
 
-Each letter is said alone, in one breath, with the vowel at the head of the letter’s own name: ו is said with a kamatz, as in וָו, and ה with a tzere, as in הֵא.
+Each letter is said alone, in one breath, with the vowel at the head of the letter’s own name: ו with a kamatz (ah), as in וָו, and ה with a tzere (eh), as in הֵא.
 
 @fig voweled w=100 big=1
 ^ The first six names: each letter with its vowel, and under it the movement of the head
 
-> And move your head in the drawing of the vowel that is in the letter you say {1.170}
+> And move your head in the shape of the vowel that is in the letter you say {1.170}
 
 @fig headbig w=86
 ^ The one who says it faces east, and is seen from behind
@@ -373,8 +372,7 @@ The Name of 72 is the ring farthest from the center. When the four letters are w
 
 And so all the names:
 
-> For they all come out of the one we have named. For the Name of 12 is **three names in themselves**, and the Name of 42 is, in number, two holy names, which are the
-> seals **יה"ו יה"ו** … and the Name of 72, in number, is **יו"ד ה"י וי"ו ה"י** {otzar 29.13}
+> For they all come out of the one we have named. For the Name of 12 is **three names in themselves**, and the Name of 42 is, in number, two holy names, which are the seal **יה"ו יה"ו** … and the Name of 72, in number, is **יו"ד ה"י וי"ו ה"י** {otzar 29.13}
 
 ::: {.calc}
 ⟨יהו + יהו = 21 + 21 = 42⟩
@@ -386,5 +384,5 @@ And so all the names:
 
 And what a man seeks in the names is this alone:
 
-> If you seek the Lord your God in truth and wholeheartedly, do not think in yourself that there is anything in the Name but **the knowledge of the Name, blessed
+> If you seek the Lord your God in truth and wholeheartedly, do not suppose that there is anything in the Name but **the knowledge of the Name, blessed
 > be He, and the grasp of His acts** {1.243}

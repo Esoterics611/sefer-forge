@@ -41,6 +41,11 @@ def _module(name: str, path: Path):
 
 # ---------------------------------------------------------------- the script
 
+def talks(p: dict) -> bool:
+    """Said aloud: ours, or a speaker's (one capital letter: A Abulafia, R the Rambam, and any other the plan's `speakers:` names)."""
+    return p["kind"] == "ours" or (len(p["kind"]) == 1 and p["kind"].isupper())
+
+
 def read(script: Path) -> list[dict]:
     """The pieces in order: {kind: A | R | ours | chapter | picture | dark, text, chapter: its number}."""
     head, pieces = _module("check_listen", ROOT / "scripts" / "check-listen.py").read(script)
@@ -217,7 +222,7 @@ def voice(pieces: list[dict], v: Voice, gap: dict, lead: float, out: Path):
     store = out / "sentences"
     store.mkdir(parents=True, exist_ok=True)
     audio, t = [np.zeros(int(lead * RATE), np.float32)], lead
-    spoken = [p for p in pieces if p["kind"] in ("A", "R", "ours")]
+    spoken = [p for p in pieces if talks(p)]
     if isinstance(v, Whole):
         v.read(spoken, store)
     for i, p in enumerate(pieces):
@@ -249,7 +254,7 @@ def voice(pieces: list[dict], v: Voice, gap: dict, lead: float, out: Path):
             audio.append(np.asarray(wav, np.float32))
             t += len(wav) / RATE
             p["end"] = t
-            nxt = next((q for q in pieces[i + 1:] if q["kind"] in ("A", "R", "ours", "chapter")), None)
+            nxt = next((q for q in pieces[i + 1:] if talks(q) or q["kind"] == "chapter"), None)
             quiet = gap["end"] if nxt is None or nxt["kind"] == "chapter" else gap["piece"]
             audio.append(np.zeros(int(quiet * RATE), np.float32))
             t += quiet
@@ -274,7 +279,7 @@ def voice(pieces: list[dict], v: Voice, gap: dict, lead: float, out: Path):
             t += len(wav) / RATE
             p["end"] = t
             last = j == len(parts) - 1
-            nxt = next((q for q in pieces[i + 1:] if q["kind"] in ("A", "R", "ours", "chapter")), None)
+            nxt = next((q for q in pieces[i + 1:] if talks(q) or q["kind"] == "chapter"), None)
             quiet = gap["sentence"] if not last else gap["end"] if nxt is None or nxt["kind"] == "chapter" else gap["piece"]
             if not last and s[-1] in ":;,":
                 quiet *= .7
@@ -301,7 +306,7 @@ def heard(wav: Path, pieces: list[dict], until: float) -> list[tuple[float, str,
 
 W, H, FPS = 1920, 1080, 30
 GROUND = (26, 23, 20)                                     # the read-along's warm near-black
-INK = {"A": (230, 198, 134), "R": (158, 190, 212), "ours": (228, 221, 207)}      # the text gold, the Rambam a pale blue, ours ivory
+INK = {"A": (230, 198, 134), "R": (158, 190, 212), "ours": (228, 221, 207), "P": (170, 198, 160), "B": (170, 198, 160), "G": (170, 198, 160)}      # the text gold, the Rambam a pale blue, ours ivory
 BRONZE = (150, 128, 96)
 DIM = 0.24                                                # a word before it is said
 FONT = ROOT / "templates" / "fonts"
@@ -392,7 +397,7 @@ def screens(pieces: list[dict], end: float) -> list[dict]:
             up = p
         elif p["kind"] in ("dark", "chapter"):
             up = None
-        if p["kind"] not in ("A", "R", "ours"):
+        if not talks(p):
             continue
         cuts = [0, *p["breaths"]]
         runs = [p["words"][a:b] for a, b in zip(cuts, cuts[1:])]
@@ -713,7 +718,7 @@ def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
     if only:
         pieces = [p for p in pieces if p["chapter"] + 1 in only]
     lines_ = [f"# {p['text']}" if p["kind"] == "chapter" else f"({(plan.get('speakers') or {}).get(p['kind'], '')}) {p['text']}".replace("() ", "")
-              for p in pieces if p["kind"] in ("chapter", "A", "R", "ours")]
+              for p in pieces if talks(p) or p["kind"] == "chapter"]
     (out / "script.txt").write_text("\n\n".join(lines_) + "\n", encoding="utf-8")
     print(f"  {out / 'script.txt'}  ({sum(len(x.split()) for x in lines_)} words, {len(names) if not only else len(only)} chapters)")
     if "--script" in argv:
@@ -721,7 +726,7 @@ def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
     v = Whole(plan["reader"]) if plan.get("reader") and "--names" not in argv else Voice(plan["voice"], plan.get("speed", 1.0), say, bn.spoken)
     v.whole = bool(plan.get("whole"))                       # Kokoro too reads a passage in one breath
     if "--names" in argv:
-        text = " ".join(p["text"] for p in pieces if p["kind"] in ("A", "R", "ours"))
+        text = " ".join(p["text"] for p in pieces if talks(p))
         for w in sorted({*re.findall(r"(?<![\w’])[A-Z][\w’-]*", text), *[k for k in say if k in text]}):
             print(f"  {w:22} {bn.spoken(w, say, v.lang):22} {v.sounds(bn.spoken(w, say, v.lang))}")
         return

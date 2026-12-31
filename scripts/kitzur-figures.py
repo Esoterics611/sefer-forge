@@ -156,7 +156,7 @@ def chain(lang: str) -> str:
     f = Fig(lang, 600, 210)
     boxes = [("ד'", f.L("אותיות", "letters"), "יהוה", f.L("השורש והעיקר", "the root")),
              ('י"ב', f.L("תיבות", "words"), "יהוה יההו יוהה …", f.L("כל סדרי ארבע האותיות", "every order of its letters")),
-             ('מ"ב', f.L("אותיות", "letters"), "אבגיתץ קרעשטן …", f.L("מן ב' של בראשית עד ב' של בהו", "the Torah’s first 42 letters")),
+             ('מ"ב', f.L("אותיות", "letters"), "אבגיתץ קרעשטן …", f.L("מן ב' של בראשית עד ב' של בהו", "from the Torah’s first 42 letters")),
              ('ע"ב', f.L("שמות", "names"), "והו ילי סיט …", f.L("שלשה פסוקים ארוגים", "three verses woven"))]
     nums = ["4", "12", "42", "72"]
     bw, gap, top = 124, 26, 20
@@ -558,6 +558,7 @@ def squares(lang: str) -> str:
 
 VOWEL_CLASS = {"חולם": "יק", "קמץ": "אדוזכלסעצת", "צירי": "בהחטמפר", "חיריק": "ש", "שורק": "נ"}
 MARKS = {"חולם": "ֹ", "קמץ": "ָ", "צירי": "ֵ", "חיריק": "ִ", "שורק": "ֻ"}
+VSO = {"חולם": "o", "קמץ": "ah", "צירי": "eh", "חיריק": "ee", "שורק": "oo"}
 VEN = {"חולם": "holam", "קמץ": "kamatz", "צירי": "tzere", "חיריק": "hirik", "שורק": "shuruk"}
 HEAD = {"חולם": ("up", "למעלה", "up"), "חיריק": ("down", "למטה", "down"), "קמץ": ("lr", "משמאל לימין", "left to right"),
         "צירי": ("rl", "מימין לשמאל", "right to left"), "שורק": ("fwd", "קדימה", "forward")}
@@ -618,7 +619,7 @@ def headbig(lang: str) -> str:
     spots = {"חולם": (cx, 22), "חיריק": (cx, 274), "קמץ": (cx - 190, cy + 72), "צירי": (cx + 190, cy - 88),
              "שורק": (cx - 200, cy - 92)}
     for v, (x, y) in spots.items():
-        f.label(x, y, f"{v}: {HEAD[v][1]}" if lang == "he" else f"{VEN[v]}: {HEAD[v][2]}", 21 if lang == "he" else 18.5, weight="bold")
+        f.label(x, y, f"{v}: {HEAD[v][1]}" if lang == "he" else f"{VEN[v]} ({VSO[v]}): {HEAD[v][2]}", 21 if lang == "he" else 18.5, weight="bold")
         f.letters(x, y + 25, " ".join(VOWEL_CLASS[v]), 20, weight="normal", fill=MID)
     return f.svg()
 
@@ -877,7 +878,7 @@ def hands(lang: str) -> str:
                 x = 596 - (k + 1) * cw
                 f.rect(x, y, cw, 33, fill=PALE if r % 2 == 0 else "white", stroke=MARK, sw=0.6)
                 f.letters(x + cw / 2, y + 24, word[r * 14 + k], 21, weight="normal")
-            en = (("the great hand", "the raised hand", "the strong hand"), ("the first hand", "the second hand", "the third hand"))[t][r]
+            en = (("the right hand", "the raised hand", "the strong hand"), ("the first hand", "the second hand", "the third hand"))[t][r]
             f.label(64, y + 22, f.L(name if t == 0 else ("יד אחת", "יד שנייה", "יד שלישית")[r], en), 16)
     return f.svg()
 

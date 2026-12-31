@@ -51,7 +51,7 @@ def read(path: Path) -> tuple[dict, list[dict]]:
     for para in re.split(r"(\n\s*\n)", body):
         p = " ".join(re.sub(r"<!--.*?-->", "", para, flags=re.S).split())
         if p:
-            m = re.match(r"([AR]) ([\d.]+): (.*)", p)
+            m = re.match(r"([A-Z]) ([\d.]+): (.*)", p)      # A Abulafia, R the Rambam; other letters are named in the plan's `speakers:`
             kind, at, text = (m[1], m[2], m[3]) if m else ("ours", "", p)
             if p.startswith("#"):
                 kind, text = "chapter", p.lstrip("# ")
@@ -59,19 +59,25 @@ def read(path: Path) -> tuple[dict, list[dict]]:
                 kind, text = "picture", p[9:].rstrip("]").strip()
             elif p == "[dark]":
                 kind, text = "dark", ""
-            elif not m and re.match(r"[AR]\b[^a-z]{0,8}:", p):
+            elif not m and re.match(r"[A-Z]\b[^a-z]{0,8}:", p):
                 kind = "bad"
             out.append({"kind": kind, "at": at, "text": text, "line": line})
         line += para.count("\n")
     return head, out
 
 
+def talks(p: dict) -> bool:
+    """Is it said aloud? ours, or a speaker's: one capital letter."""
+    return p["kind"] == "ours" or (len(p["kind"]) == 1 and p["kind"].isupper())
+
+
 def check(path: Path) -> tuple[list[str], list[str]]:
     head, pieces = read(path)
+    explain = head.get("mode") == "explain"      # an explanation of what is on the screen (Ronnie, 2026-12-31: "a clear detailed English explanation ... matching the visual"): ours carries it; the lengths and the forms still hold
     forms = yaml.safe_load((ROOT / "prompts" / "listen-academic.yaml").read_text(encoding="utf-8"))
     err, note = [], []
     e = lambda p, s: err.append(f"line {p['line']}: {s}")      # noqa: E731
-    spoken = [p for p in pieces if p["kind"] in ("A", "R", "ours")]
+    spoken = [p for p in pieces if talks(p)]
     if not spoken:
         return ["nothing is said in it"], []
     first = spoken[0]
@@ -91,7 +97,7 @@ def check(path: Path) -> tuple[list[str], list[str]]:
                 e(p, "a picture with no reason: what does it show that the words cannot? if nothing, it goes")
             if re.search(r"\b(?:background|decorat\w+|stock|scene of)\b", t, re.I):         # the book's diagrams are welcome (Ronnie, 2026-12-31)
                 e(p, "a decoration: it shows nothing; a picture shows the thing itself")
-        if k not in ("A", "R", "ours"):
+        if not talks(p):
             continue
         n = len(words(t))
         said += n
@@ -107,9 +113,11 @@ def check(path: Path) -> tuple[list[str], list[str]]:
         if k == "ours":
             if n > OURS:
                 e(p, f"{n} words of ours in one piece (at most {OURS})")
-            if last and last["kind"] == "ours":
+            if last and last["kind"] == "ours" and not explain:
                 e(p, "ours after ours: the text is waiting")
             for why, regs in forms.items():
+                if explain and why.startswith("where it is written"):
+                    continue
                 for r in regs:
                     m = re.search(r, t, re.I)
                     if m:
@@ -120,7 +128,7 @@ def check(path: Path) -> tuple[list[str], list[str]]:
                     e(p, "says again what was just said")
         last = p
     ours = sum(len(words(p["text"])) for p in spoken if p["kind"] == "ours")
-    if ours / said > SHARE:
+    if ours / said > SHARE and not explain:
         err.append(f"ours is {ours / said:.0%} of what is said (at most {SHARE:.0%})")
     for c, n in chapter_words.items():
         note.append(f"{n / head.get('wpm', WPM):5.1f} min  {n:5} words  {c}")
@@ -135,7 +143,7 @@ def check(path: Path) -> tuple[list[str], list[str]]:
             if run / head.get("wpm", WPM) > BARE:
                 note.append(f"{run / head.get('wpm', WPM):5.1f} min  with no picture, from “{since}”: is there a figure of the book for it?")
             run, since = 0, None
-        elif p["kind"] in ("A", "R", "ours"):
+        elif talks(p):
             since = since or name
             run += len(words(p["text"]))
     pace = head.get("wpm", WPM)          # a reading with longer silences is slower: `wpm:` in the front matter, measured on its own recording (narration_ear.py prints it)

@@ -944,30 +944,34 @@ works:
     he: השם בן ד', י"ב, מ"ב, ע"ב
     en: השם המפורש · השם בן ד', ופירושיו, י"ב, מ"ב, ע"ב
   kicker:
-    he: חוברת · 16 עמודים · A5
-    en: Booklet · A5 · 16 pages · Hebrew
+    he: חוברת · 16 עמודים · A5 · בעברית ובאנגלית
+    en: Booklet · A5 · 16 pages · English and Hebrew
   about:
     he: 'השם בן ארבע אותיות, ושלשת השמות שמפרשים אותו: שנים עשר צירופיו, השם בן מ"ב והשם בן ע"ב. איך כל שם יוצא מן
       השם שבתוכו, מה הוא מגלה, ולמי הוא נמסר, מספרי ר'' אברהם אבולעפיה, מספר הבהיר ומפרדס רימונים.'
     en: 'The Name of four letters and the three Names that explain it: its twelve combinations, the Name of forty-two
       and the Name of seventy-two. How each comes out of the one inside it, what it shows, and to whom it is given
-      over, from the books of R. Avraham Abulafia, Sefer Ha-Bahir and Pardes Rimonim. In Hebrew.'
-  card: [names/1, names/5]
+      over, from the books of R. Avraham Abulafia, Sefer Ha-Bahir and Pardes Rimonim.'
+  badge:
+    he: עברית · English
+    en: English · עברית
+  card: {he: [names/1, names/5], en: [en/1, en/5]}
+  en_order: [en, names]
   docs:
   - key: names
     tab:
-      he: השם המפורש
-      en: השם המפורש
+      he: עברית
+      en: Hebrew
     note:
       he: 16 עמודים · A5
-      en: A5 · 16 pages
+      en: Hebrew · A5 · 16 pages
     name:
       he: החוברת השם המפורש ופירושיו
       en: The Explicit Name and its explanations, in Hebrew
     dir: samples/arbaah-shemot/
     prefix: names
-    pdf: samples/arbaah-shemot/arbaah-shemot.pdf
-    pages:
+    pdf: samples/arbaah-shemot/arbaah-shemot.pdf?v=2
+    pages: &four_names
     - he: ['עמוד השער (עמ׳ 1)', 'השם בן ד׳, וסביבו שלשת פירושיו: י״ב, מ״ב וע״ב.']
       en: ['Cover (p. 1)', 'The Name of four letters, and around it its three explanations: 12, 42 and 72.']
     - he: ['השורש ופירושיו (עמ׳ 2)', 'כל שם מפרש את השם שבתוכו, והשם בן ד׳ ״המקור והמעיין״ לכולם.']
@@ -1000,6 +1004,21 @@ works:
       en: ['4: all goes to one place (p. 15)', 'The seventy-two inside the four letters: י, יה, יהו, יהוה.']
     - he: ['הכריכה האחורית (עמ׳ 16)', '״כל אלו השמות הנפלאים הם סמי החיים ליודעיהם ומכירהם״.']
       en: ['Back cover (p. 16)', '“All these wondrous names are the medicines of life to those who know them and recognize them.”']
+  - key: en
+    tab:
+      he: אנגלית
+      en: English
+    note:
+      he: 16 עמודים · A5 · באנגלית
+      en: English · A5 · 16 pages
+    name:
+      he: החוברת השם המפורש ופירושיו, באנגלית
+      en: The Explicit Name and its explanations
+    dir: samples/arbaah-shemot/
+    prefix: en
+    pdf: samples/arbaah-shemot/arbaah-shemot-en.pdf
+    ltr: true
+    pages: *four_names
 - slug: tzeruf
   title:
     he: חכמת הצירוף

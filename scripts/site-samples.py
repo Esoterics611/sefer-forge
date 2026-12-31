@@ -157,6 +157,9 @@ SAMPLES = {
     # The Hebrew one gave its place to the booklet on the four Names, at Ronnie's word, 2026-12-24 ("publish to the site").
     "arbaah-shemot": (ROOT / "output/kitzur/009-arbaah-shemot.pdf", "arbaah-shemot", "names",
                       None, 1240, "arbaah-shemot.pdf"),
+    # In English, 2026-12-31 (Ronnie: "publish an English translation of the Hebrew booklet to the website").
+    "arbaah-shemot-en": (ROOT / "output/kitzur/009-arbaah-shemot-en.pdf", "arbaah-shemot", "en",
+                         None, 1240, "arbaah-shemot-en.pdf"),
     "kitzur-en": (ROOT / "output/kitzur/009-chayei-haolam-haba-en.pdf", "chayei-haolam-haba", "kitzur-en",
                   None, 1240, "chayei-haolam-haba-en.pdf"),
     # Published at Ronnie's word, 2026-12-25 ("one single work ... 1 book that includes all of them"; "publish a new lexicon"): the 36 secrets
