@@ -9,7 +9,7 @@
 | 2026-12-31 | “The One Who Weighs as Much as All” is no chapter; its two best lines end “Man, in Truth” | both listeners | Claude, he read the narration: "looks good" |
 | 2026-12-31 | The length: 37½ minutes, not 42 | asked "record and finish the whole as it stands, at 37½ minutes?": "looks good … continue the entire recording" | Ronnie |
 | 2026-12-31 | A title before the first line | "it should have the title", "nothing fancy" | Ronnie |
-| 2026-12-31 | Where it is published | his new Sefer Forge Google account; he sets it up | Ronnie |
+| 2026-12-31 | Where it is published | the existing channel ("let's publish to this channel, less hassle"), once he has watched it whole and says so | Ronnie |
 | 2026-12-31 | The voice a little slower (0.92 for 0.95) and more silence between the lines | he heard the sample: "looks good" | |
 
 Nothing goes to YouTube without his own words.

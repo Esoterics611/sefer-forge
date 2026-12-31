@@ -99,10 +99,6 @@ def post(url: str, fields: dict) -> dict:
 
 
 def main(argv: list[str]) -> None:
-    channel = ""
-    if "--channel" in argv:                                      # another channel than the first: its token gets its own name
-        k = argv.index("--channel")
-        channel, argv = "_" + argv[k + 1].upper(), argv[:k] + argv[k + 2:]
     files = [a for a in argv if not a.startswith("--")]
     if len(files) != 1:
         sys.exit(__doc__)
@@ -157,9 +153,7 @@ def main(argv: list[str]) -> None:
     print("YOUTUBE_CLIENT_SECRET there. Never paste them into a chat. A new session picks them up.\n")
     print(f"YOUTUBE_CLIENT_ID={cid}")
     print(f"YOUTUBE_CLIENT_SECRET={secret}")
-    print(f"YOUTUBE_REFRESH_TOKEN{channel}={refresh}\n")
-    if channel:
-        print("(The first two may be there already, from the other channel: leave them. The third is the new one.)\n")
+    print(f"YOUTUBE_REFRESH_TOKEN={refresh}\n")
 
 
 if __name__ == "__main__":

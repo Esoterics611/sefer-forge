@@ -10,7 +10,6 @@ Usage:
     python scripts/youtube-publish.py publish --extra <name> # ... beyond the day's count (the quota still holds)
     python scripts/youtube-publish.py publish --dry-run     # print the titles and descriptions, upload nothing
     python scripts/youtube-publish.py update [<name> ...]   # put the current description and thumbnail on videos up
-    python scripts/youtube-publish.py --channel seferforge publish --extra <name>    # a plan with `channel: seferforge`, on that channel, with its own keys and record
     python scripts/youtube-publish.py sync                  # rebuild the record from the channel itself
     python scripts/youtube-publish.py drive [--build] <name> ...   # copy episodes to Google Drive
 
@@ -89,20 +88,6 @@ COST = {"upload": 1600, "playlist": 50, "entry": 50, "list": 1, "thumbnail": 50,
 PACIFIC = ZoneInfo("America/Los_Angeles")
 CHUNK = 16 * 1024 * 1024            # a multiple of 256 KiB, as resumable uploads require
 RECORD_SETTINGS: dict = {}
-KEYS = {"id": "YOUTUBE_CLIENT_ID", "secret": "YOUTUBE_CLIENT_SECRET", "refresh": "YOUTUBE_REFRESH_TOKEN"}   # the first channel's; another's end in its name
-CHANNEL = ""                        # --channel seferforge: another channel, with its own keys and its own record (youtube-seferforge.yaml)
-
-
-def use_channel(name: str) -> None:
-    """Everything after this is of that channel: its record, its sign-in, its keys. Nothing of the first channel's is touched."""
-    global CHANNEL, RECORD, TOKEN
-    if not re.fullmatch(r"[a-z0-9]+", name):
-        sys.exit("--channel takes a short name in small letters, such as seferforge")
-    CHANNEL, RECORD, TOKEN = name, PLANS / f"youtube-{name}.yaml", TOKEN.with_name(f"youtube-token-{name}.json")
-    KEYS["refresh"] = f"YOUTUBE_REFRESH_TOKEN_{name.upper()}"
-    if os.environ.get(f"YOUTUBE_CLIENT_ID_{name.upper()}"):          # a Google Cloud project of its own; else the first one's serves both
-        KEYS["id"], KEYS["secret"] = f"YOUTUBE_CLIENT_ID_{name.upper()}", f"YOUTUBE_CLIENT_SECRET_{name.upper()}"
-
 YT_LANG = {"he": "iw"}              # YouTube's code for Hebrew          # the record's settings, read by main()
 
 TEXT = {
@@ -262,9 +247,9 @@ def built(name: str) -> bool:
 # ---------- sign-in
 
 def client() -> tuple[str, str]:
-    cid, secret = os.environ.get(KEYS["id"]), os.environ.get(KEYS["secret"])
+    cid, secret = os.environ.get("YOUTUBE_CLIENT_ID"), os.environ.get("YOUTUBE_CLIENT_SECRET")
     if not cid or not secret:
-        sys.exit(f"{KEYS['id']} and {KEYS['secret']} are not set: add them to the environment's "
+        sys.exit("YOUTUBE_CLIENT_ID and YOUTUBE_CLIENT_SECRET are not set: add them to the environment's "
                  "secrets (docs/youtube-publishing.md, setup) and start a new session.")
     return cid, secret
 
@@ -309,11 +294,11 @@ def access_token(renew: bool = False) -> str:
     if _access.get("token") and not renew and time.time() < _access["until"]:
         return _access["token"]
     cid, secret = client()
-    refresh = os.environ.get(KEYS["refresh"])
+    refresh = os.environ.get("YOUTUBE_REFRESH_TOKEN")
     if not refresh and TOKEN.exists():
         refresh = json.loads(TOKEN.read_text(encoding="utf-8"))["refresh_token"]
     if not refresh:
-        sys.exit(f"Not signed in: set {KEYS['refresh']} (scripts/youtube-signin-local.py on your computer), "
+        sys.exit("Not signed in: set YOUTUBE_REFRESH_TOKEN (scripts/youtube-signin-local.py on your computer), "
                  "or run  python scripts/youtube-publish.py auth")
     r = requests.post(TOKEN_URL, data={"client_id": cid, "client_secret": secret, "refresh_token": refresh,
                                        "grant_type": "refresh_token"}, timeout=30)
@@ -604,17 +589,8 @@ def sync(rec: dict) -> None:
 
 
 def main(argv: list[str]) -> None:
-    if "--channel" in argv:
-        k = argv.index("--channel")
-        use_channel(argv[k + 1])
-        argv = argv[:k] + argv[k + 2:]
     if not argv or argv[0] not in ("queue", "auth", "publish", "update", "sync", "drive"):
         sys.exit(__doc__)
-    if argv[0] in ("publish", "update"):                               # a video of one channel never goes up on another
-        for n in (a for a in argv[1:] if not a.startswith("--")):
-            own = (yaml.safe_load((PLANS / f"{n}.yaml").read_text(encoding="utf-8")).get("channel") or "") if (PLANS / f"{n}.yaml").exists() else ""
-            if own != CHANNEL:
-                sys.exit(f"{n} belongs to {'the channel ' + own if own else 'the first channel'}: " + (f"add --channel {own}" if own else "leave --channel out"))
     rec = load()
     RECORD_SETTINGS.update(rec["settings"])
     cmd, rest = argv[0], argv[1:]
