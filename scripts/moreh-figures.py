@@ -791,7 +791,42 @@ def tenuah():
     return svg(640, 640, body)
 
 
+def shmi():
+    """ "כי שמי בקרבו" (שמות כג, כא; סתרי תורה 8.5): the word מלאך, and in the midst of it, between its two halves, a small bright round with שמי."""
+    c, r, base, size, small, gap = 320, 300, 374, 206, 62, 8
+    d = lambda ps: "".join("M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in p) + "Z" for p in ps)      # noqa: E731
+
+    def word(letters, size, space):
+        """The letters from right to left, their right edge at 0: polygons, and the width."""
+        ps, x = [], 0.0
+        for ch in letters:
+            o = outline(ch, size, 0, 0)
+            xs = [q[0] for p in o for q in p]
+            ps += [[(u - max(xs) - x, v) for u, v in p] for p in o]
+            x += max(xs) - min(xs) + space
+        return ps, x - space
+    mal, wm = word("מל", size, gap)
+    ach, wa = word("אך", size, gap)
+    shem, ws = word("שמי", small, 4)
+    disc = ws / 2 + 24
+    total = wm + wa + 2 * disc + 2 * 16
+    right = c + total / 2
+    cx = right - wm - 16 - disc
+    top, low = min(q[1] for p in mal[:1] for q in p), max(q[1] for p in mal[:1] for q in p)
+    cy = base + (top + low) / 2                                                     # the middle of the letters' height
+    h = [q[1] for p in shem for q in p]
+    at = lambda ps, x, y: [[(u + x, v + y) for u, v in p] for p in ps]                # noqa: E731
+    body = [f'<circle cx="{c}" cy="{c}" r="{r}" fill="{INK}"/>',
+            f'<path d="{d(at(mal, right, base))}{d(at(ach, cx - disc - 16, base))}" fill="#fff" fill-rule="nonzero"/>',
+            f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{disc:.1f}" fill="#fff"/>',
+            f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{disc + 7:.1f}" fill="none" stroke="#fff" stroke-width="1.4"/>',
+            f'<path d="{d(at(shem, cx + ws / 2, cy - (min(h) + max(h)) / 2))}" fill="{INK}" fill-rule="nonzero"/>',
+            f'<circle cx="{c}" cy="{c}" r="{r + 8}" fill="none" stroke="{SOFT}" stroke-width="0.7"/>']
+    return svg(640, 640, body)
+
+
 if __name__ == "__main__":
+    (OUT / "kuntresim" / "figures" / "shaar-06.svg").write_text(shmi(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-05.svg").write_text(tenuah(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-04.svg").write_text(zachor(), encoding="utf-8")
     (OUT / "kuntresim" / "figures" / "shaar-03.svg").write_text(kise(), encoding="utf-8")
