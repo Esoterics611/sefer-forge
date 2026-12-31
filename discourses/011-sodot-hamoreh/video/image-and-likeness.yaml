@@ -1,0 +1,34 @@
+# The first pamphlet, read word for word: scripts/pamphlet-narration.py. The plan of the video: booklets/narration/image-and-likeness.yaml.
+title: 'Image and Likeness'
+of: discourses/011-sodot-hamoreh/kuntresim-en/01-tzelem-udmut.md
+as:
+  - ["א is 1, י is 10, ק is 100", "⟦א|Alef: 1⟧Alef is one, ⟦י|Yud: 10⟧Yud is ten, ⟦ק|Kuf: 100⟧Kuf is a hundred"]
+  - ["in Hebrew one word, אדם, is both", "in Hebrew ⟦אדם|Adam, man⟧one word is both"]
+gloss:
+  צלם ודמות: image and likeness
+  השכל והדמיון ידועים: the intellect and the imagination are known
+  הצלם והדמות: the image and the likeness
+  צלם בצלמו: an image in its image
+  חי שמל: a living being that has circumcised
+  חי שממלל: a living being that speaks
+  חש ומל: swift, and he halts
+  דמיון דעת: the imagining of knowledge
+  הרכבה: putting together
+  דעתן: their mind
+pictures:
+  - {at: used of the thing that remains, name: what remains of a man, shows: "a garment that moved with the one who wore it is left behind and sinks, and he is a light that goes up", again: [discourses/012-chayei-hanefesh/video-part-3/pictures/world.py, Garment, {For if it were alive of itself: remains of a man}]}
+  - {at: understood the form of this tree, to: which is in his intellect, name: the form of the tree, shows: "a tree stands in its wood; its form alone is lifted from it, a tree of light, and comes to stand in the mind, and the tree outside is where it was", class: FormOfTree}
+  - {at: The intellect the one who understands and what is understood are always, to: not the tree outside, name: the three are one, shows: "three lights go round one another, and nearer, until there is one", again: [discourses/012-chayei-hanefesh/video-part-3/pictures/world.py, ThreeOne, {And here they become one: The intellect the one who, what is understood in act: always one and the same}]}
+  - {at: No tree in the garden of God, to: compares to a cedar, name: no tree was like it, shows: "among the trees of a garden one rises over all, and the light is on it", class: Cedar}
+  - {at: Now the word create comes for the whole, to: male and female He created them, name: the whole and the part, shows: "a whole world of lights in one ring; one light in it is lit, and then another: the same word is said of each", class: WholePart}
+  - {at: And as the body which is a part, to: from all its powers, name: a part holds to a whole, shows: "the body holds to the soul; the soul goes on to the intellect, a greater light, and the body is left", class: Nested}
+  - {at: the serpent never came near Adam, to: Eve is matter, name: the serpent comes to Eve, shows: "two lights stand side by side; the serpent winds toward the nearer one, and does not touch the other, and both go dim", class: Serpent}
+  - {at: But if a man stands at Mount Sinai, to: the knowledge of the truth, name: the tree of life, shows: "a tree grows, and when he has taken of it every end of it is a light", class: TreeOfLife}
+  - {at: The joining that is sensed, to: never comes apart, name: three joinings, shows: "three pairs come together one after another; two of them part again, and the third is one light and stays", class: Joinings}
+  - {at: For the man engraved in your heart, to: though it is in its likeness, name: the man in the water, shows: "the letters of the word man stand, and only their reflection breaks", again: [discourses/012-chayei-hanefesh/video/pictures/the_man_in_the_water.py, Picture, {in the water: engraved in water, It is not he: which is not it, and yet it is: though it is in}]}
+  - {at: His degrees are below the throne, to: One who has wakened in his intellect, name: below the throne and above it, shows: "four living beings, a firmament bent over them, and a light upon the throne; one light is among those below, and it is the one above", class: Living}
+  - {at: And this word chashmal, to: at times they speak, name: swift and still, shows: "the word chashmal comes apart into its two halves, and the one half runs while the other half stands", again: [discourses/012-chayei-hanefesh/video/pictures/swift_and_still.py, Picture, {He is swift: speech and silence, He runs: [speech and silence, 1.2], stopping: the stop that, he halts: At times they are silent, lightning: at times they speak, on a dark night: 900}]}
+  - {at: at times the truth flashes, to: time after time, name: the lightning, shows: "a whole country lies in the dark, and for a blink all of it is seen, bright as day, and then it is not", again: [discourses/012-chayei-hanefesh/video/pictures/the_lightning.py, Picture, {is day: it day, "flashes #3": 900, and again: 900, so little: 900, constant light: 900, for him is: 900}]}
+  - {at: By the intellect man tells the true, to: the other false, name: true and false, shows: "a globe turns, and beside it a flat plate: of these it is said true and false, and not fine and ugly", class: TrueFine}
+  - {at: As regards the kind and the many, to: among the hosts, name: the hosts and the one, shows: "ranks of small lights below and above, all alike; and one light in the middle of them that is like none of them", class: Hosts}
+  - {at: Therefore if Israel are the hosts, to: weighs as much as all that is, name: Moses weighs as much as all Israel, shows: "one light and many hang from one beam, and it stands level", again: [discourses/012-chayei-hanefesh/video-part-3/pictures/world.py, Loves, {And now the two powers: Therefore if Israel, I will say to you it is true: weighs as much as all Israel}, {the love of God: Moses, the love of his son: all Israel}]}

@@ -5,6 +5,8 @@
         ROWS = [("העפר", "the dust", "The dust three hundred"), ("השכל", "the intellect", "The intellect the same")]
 """
 from .data import *  # noqa: F401,F403
+import re
+
 from .engine import *  # noqa: F401,F403
 from .engine import (ASH, C, FADE, FIRE, GOLD, GROUND, IVORY, PLAIN, VAL, W, WHITE, YX, Engine, ease, fin, flames, mix, noise, np, num, pair, rolled, round_, same, soft)  # noqa: F401
 
@@ -125,22 +127,23 @@ def glyphs(eng, word, cx, y, S, n, seed=1):
 # ------------------------------------------------------------------ whole pictures that are only their data
 
 class Sums(Scene):
-    """Two or three phrases of one number: each is said, its letters are counted, and the same sum stands beside every one.
-    ROWS = [(Hebrew, English, the words at which it comes)]; TOTAL = the words at which the number is shown (or None: with each row). The sums are asserted."""
+    """Phrases of one number, up to six: each is said, its letters are counted, and the same sum stands beside every one.
+    ROWS = [(Hebrew, English, the words at which it comes[, which time they are said])]; TOTAL = the words at which the number is shown (or None: with each row); N: the number the text gives. The sums are asserted."""
     ROWS: list = []
     TOTAL = None
+    N = None
 
     def setup(self):
-        ns = {num(h) for h, *_ in self.ROWS}
-        assert len(ns) == 1, {h: num(h) for h, *_ in self.ROWS}
+        ns = {num(re.sub(r"[^א-ת]", "", r[0])) for r in self.ROWS}
+        assert len(ns) == 1 and (self.N is None or ns == {self.N}), (self.N, {r[0]: num(re.sub(r"[^א-ת]", "", r[0])) for r in self.ROWS})
         self.n = ns.pop()
-        self.s = [self.t(c) - .25 for *_, c in self.ROWS]
+        self.s = [self.t(r[2], n=r[3] if len(r) > 3 else 1) - .25 for r in self.ROWS]
         self.tot = self.t(self.TOTAL) - .15 if self.TOTAL else None
         m = len(self.ROWS)
-        self.S = {1: 250, 2: 200, 3: 140}[m]
-        while max(self.font(self.S).measureText(h) for h, *_ in self.ROWS) > 1060:
-            self.S -= 6
-        self.y = {1: [430], 2: [290, 610], 3: [180, 430, 680]}[m]
+        self.S = {1: 250, 2: 200, 3: 140, 4: 112, 5: 92, 6: 78}[m]
+        while max(self.font(self.S).measureText(r[0]) for r in self.ROWS) > 1060:
+            self.S -= 4
+        self.y = {1: [430], 2: [290, 610], 3: [180, 430, 680]}.get(m) or [130 + 700 * i / (m - .35) for i in range(m)]
         self.g = soft(C, 430, 1000, 380, 2)
 
     def fade(self, t):
@@ -151,18 +154,212 @@ class Sums(Scene):
         a = self.whole(t, 1.0) * self.fade(t)
         done = float(ease((t - (self.tot if self.tot is not None else self.s[-1] + 1.4)) / .8))
         self.glow(t, a, (self.g, .5 + .7 * done))
-        for (h, e, _), s, y in zip(self.ROWS, self.s, self.y):
+        many = len(self.ROWS) > 3
+        for (h, e, *_), s, y in zip(self.ROWS, self.s, self.y):
             v = float(ease((t - s) / .7))
             cx = C + 230
             self.word(cv, h, cx, y, self.S, a * v, mix(GOLD, WHITE, .55 * done), .3 + .25 * done)
             i = 0
             for c, x in zip(h, self.row(h, cx, self.S)):
-                if c != " ":
-                    self.en(cv, str(VAL[c.translate(PLAIN)]), x, y + .27 * self.S + 14, 32, a * .7 * ease((t - s - .5 - .06 * i) / .3))
+                if c.translate(PLAIN) in VAL:
+                    self.en(cv, str(VAL[c.translate(PLAIN)]), x, y + .27 * self.S + (8 if many else 14), 26 if many else 32, a * .7 * ease((t - s - .5 - .06 * i) / .3))
                     i += 1
-            self.en(cv, e, cx, y + .27 * self.S + (72 if len(self.ROWS) < 3 else 62), 48, a * v)
+            size = 48
+            while self.font(size, True).measureText(e) > 1250:
+                size -= 2
+            self.en(cv, e, cx, y + .27 * self.S + (72 if len(self.ROWS) < 3 else 62 if not many else 50), min(size, 40) if many else size, a * v)
             q = float(ease((t - (self.tot if self.tot is not None else s + 1.3)) / .5))
-            self.en(cv, f"{self.n:,}".replace(",", ""), C - 690, y - .08 * self.S, 118, a * q, GOLD)
+            self.en(cv, f"{self.n}", C - 690, y - .08 * self.S + (14 if many else 0), 84 if many else 118, a * q, GOLD)
+
+
+class Words(Scene):
+    """The Hebrew words of a passage, each standing as its English is said. ROWS = [(Hebrew, English, words at which it comes, which time they are said)].
+    Up to four stand together; then the next ones take their places. A word made of the very letters of one that stands is made of them before our eyes; the letters a word shares with the one before it, in their order, are lit."""
+    ROWS: list = []
+
+    def setup(self):
+        rows = []
+        for r in self.ROWS:                                                     # a word named twice in a breath stands once
+            if not any(r[0] == q[0] for q in rows[-4:]):
+                rows.append(r)
+        self.s = [(self.t(r[2], n=r[3]) if r[2] not in (None, "?") else None) for r in rows]
+        for i, s in enumerate(self.s):
+            if s is None:
+                self.s[i] = (self.s[i - 1] + .6) if i else .5
+        self.s = [max(.3, s - .25) for s in self.s]
+        self.pages = [list(range(i, min(i + 4, len(rows)))) for i in range(0, len(rows), 4)]
+        if len(self.pages) > 1 and len(self.pages[-1]) == 1 and len(self.pages[-2]) == 4:
+            self.pages[-1].insert(0, self.pages[-2].pop())
+        self.rows, self.place = rows, {}
+        for pg in self.pages:
+            m = len(pg)
+            grid = {1: [(C, 400)], 2: [(C + 430, 400), (C - 430, 400)], 3: [(C + 570, 400), (C, 400), (C - 570, 400)], 4: [(C + 430, 215), (C - 430, 215), (C + 430, 595), (C - 430, 595)]}[m]
+            wide = {1: 1500, 2: 760, 3: 510, 4: 760}[m]
+            S = {1: 300, 2: 230, 3: 190, 4: 170}[m]
+            while S > 60 and max(self.font(S).measureText(rows[i][0]) for i in pg) > wide:
+                S -= 4
+            for i, (x, y) in zip(pg, grid):
+                e = 54
+                while e > 30 and self.font(e, True).measureText(rows[i][1]) > wide + 60:
+                    e -= 2
+                self.place[i] = (x, y + .3 * S, S, e)
+        self.page = {i: k for k, pg in enumerate(self.pages) for i in pg}
+        self.kin = {}
+        for i, r in enumerate(rows):
+            here = [j for j in self.pages[self.page[i]] if j < i]
+            same_ = next((j for j in reversed(here) if sorted(self.flat(rows[j][0])) == sorted(self.flat(r[0])) and self.flat(rows[j][0]) != self.flat(r[0])), None)
+            self.kin[i] = (same_, self.shared(rows[here[-1]][0], r[0]) if here else set())
+        self.g = soft(C, 430, 1000, 400, 2)
+
+    @staticmethod
+    def flat(w):
+        return re.sub("[^א-ת]", "", w).translate(PLAIN)
+
+    @staticmethod
+    def shared(a, b):
+        """The places in b of the letters it has from a, in their order: two at the least, and the most of a."""
+        x, y = a.translate(PLAIN), b.translate(PLAIN)
+        L = [[0] * (len(y) + 1) for _ in range(len(x) + 1)]
+        for i in range(len(x) - 1, -1, -1):
+            for j in range(len(y) - 1, -1, -1):
+                L[i][j] = L[i + 1][j + 1] + 1 if x[i] == y[j] and x[i] in VAL else max(L[i + 1][j], L[i][j + 1])
+        n = sum(c in VAL for c in x)
+        if L[0][0] < 2 or L[0][0] < .6 * min(n, sum(c in VAL for c in y)):
+            return set()
+        out, i, j = set(), 0, 0
+        while i < len(x) and j < len(y):
+            if x[i] == y[j] and x[i] in VAL:
+                out.add(j)
+                i, j = i + 1, j + 1
+            elif L[i + 1][j] >= L[i][j + 1]:
+                i += 1
+            else:
+                j += 1
+        return out
+
+    def draw(self, cv, t):
+        a = self.whole(t, .9)
+        self.glow(t, a, (self.g, .5 + .4 * ease((t - self.s[0]) / 2)))
+        for k, pg in enumerate(self.pages):
+            out = 1 - float(ease((t - self.s[self.pages[k + 1][0]] + .55) / .5)) if k + 1 < len(self.pages) else 1.0
+            if out <= 0 or t < self.s[pg[0]] - .1:
+                continue
+            for i in pg:
+                x, y, S, e = self.place[i]
+                v = float(ease((t - self.s[i]) / .7))
+                if v <= 0:
+                    continue
+                w, (src, lit) = self.rows[i][0], self.kin[i]
+                f, xs = self.font(S), self.row(w, x, S)
+                if src is not None:                                             # the same letters, gone to new places
+                    x0, y0, S0, _ = self.place[src]
+                    from_, left = self.row(self.rows[src][0], x0, S0), list(range(len(self.rows[src][0])))
+                    q = float(ease((t - self.s[i]) / 1.6))
+                    for n, (c, xx) in enumerate(zip(w, xs)):
+                        if c.translate(PLAIN) not in VAL:
+                            self.ch(cv, c, xx, y, S, a * out * q)
+                            continue
+                        j = next(j for j in left if self.rows[src][0][j].translate(PLAIN) == c.translate(PLAIN))
+                        left.remove(j)
+                        arc = np.sin(np.pi * q) * -60
+                        self.ch(cv, c, from_[j] + (xx - from_[j]) * q, y0 + (y - y0) * q + arc, S0 + (S - S0) * q, a * out * min(1, 3 * v), mix(GOLD, WHITE, .6))
+                else:
+                    for n, (c, xx) in enumerate(zip(w, xs)):
+                        self.ch(cv, c, xx, y, S, a * out * v, mix(GOLD, WHITE, .85) if n in lit else GOLD, .5 if n in lit else .3)
+                self.en(cv, self.rows[i][1], x, y + .27 * S + 62, e, a * out * float(ease((t - self.s[i] - .15) / .7)))
+
+
+class Table(Scene):
+    """A table of two or three columns, each line as it is said. ROWS = [heads, line, ...]; CUES = [[(words, which time they are said) of each place] of each line]."""
+    ROWS: list = []
+    CUES: list = []
+
+    def setup(self):
+        self.s = [[self.t(c[0], n=c[1]) - .2 if c else 1e9 for c in line] for line in self.CUES]
+        n, m = len(self.ROWS[0]), len(self.ROWS)
+        self.w = 1720 / n
+        self.x = [C - 860 + self.w * (i + .5) for i in range(n)]
+        self.size = min(54, 640 / m * .62)
+        self.lines = [[self.wrap(c, self.size) for c in r] for r in self.ROWS]
+        high = [max(len(c) for c in r) * self.size * 1.18 + self.size * .75 for r in self.lines]
+        k = min(1, 800 / sum(high))
+        self.size *= k
+        self.lines = [[self.wrap(c, self.size) for c in r] for r in self.ROWS]
+        high = [max(len(c) for c in r) * self.size * 1.18 + self.size * .75 for r in self.lines]
+        top = 430 - sum(high) / 2
+        self.y = [top + sum(high[:i]) for i in range(m)]
+        self.bottom = top + sum(high)
+        self.g = soft(C, 430, 1000, 400, 2)
+
+    def wrap(self, s, size):
+        f, out = self.font(size, True), [""]
+        for w in s.split():
+            if out[-1] and f.measureText(out[-1] + " " + w) > self.w - 70:
+                out.append("")
+            out[-1] = (out[-1] + " " + w).strip()
+        return out
+
+    def draw(self, cv, t):
+        a = self.whole(t, .9)
+        self.glow(t, a, (self.g, .7))
+        first = min(min(r) for r in self.s)
+        for x, c in zip(self.x, self.lines[0]):
+            for n, l in enumerate(c):
+                self.en(cv, l, x, self.y[0] + self.size * (.9 + 1.18 * n), self.size, a, GOLD)
+        for i in range(1, len(self.ROWS)):                                      # a line is drawn under a line; none goes upright through it
+            y = self.y[i] - self.size * .02
+            v = float(ease((t - min(first, .6)) / 1.2))
+            self.line(cv, C - 860 * v, y, C + 860 * v, y, a * .35, 2)
+        for r, cells, ss in zip(range(1, 99), self.lines[1:], self.s):
+            for x, c, s in zip(self.x, cells, ss):
+                for n, l in enumerate(c):
+                    self.en(cv, l, x, self.y[r] + self.size * (.95 + 1.18 * n), self.size, a * float(ease((t - s) / .7)))
+
+
+def again(path, cls, cues=None, labels=None):
+    """A picture of another video, told over other words: its file (from the repo's root), its class, {the words it waited for: the words here, or [words, seconds after], or a second}, {a label: another}.
+    A cue that is not given is looked for as it was; 900 is never."""
+    import importlib.util
+    import sys
+    from pathlib import Path
+    root = Path(__file__).resolve().parent.parent
+    f = root / path
+    mine = {k: sys.modules.pop(k) for k in ("lib", "kit", "base") if k in sys.modules}
+    sys.path.insert(0, str(f.parent))
+    try:
+        spec = importlib.util.spec_from_file_location(f"again_{f.parent.parent.name}_{f.stem}".replace("-", "_"), f)
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+    finally:
+        sys.path.remove(str(f.parent))
+        for k in ("lib", "kit", "base"):
+            sys.modules.pop(k, None)
+        sys.modules.update(mine)
+    old, cues, labels = getattr(m, cls), cues or {}, labels or {}
+
+    class Told:
+        def __init__(self, said):
+            self.said, self.words = said, getattr(said, "words", [])
+
+        def at(self, phrase, n=1, end=False):
+            c = cues.get(f"{phrase} #{n}", cues.get(phrase))
+            if c is None:
+                return self.said.at(phrase, n, end)
+            if isinstance(c, (int, float)):
+                return float(c)
+            if isinstance(c, str):
+                return self.said.at(c, 1 if f"{phrase} #{n}" in cues else n, end)
+            return self.said.at(c[0], 1, end) + c[1]
+
+    class Again(old):
+        def __init__(self, film, said, length):
+            super().__init__(film, Told(said), length)
+
+        def en(self, cv, s, *a, **k):
+            return super().en(cv, labels.get(s, s), *a, **k)
+
+    Again.__name__ = cls
+    return Again
 
 
 class Steps(Scene):

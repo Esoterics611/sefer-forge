@@ -16,7 +16,7 @@ sys.path[:0] = [str(ROOT / "scripts"), str(ROOT)]
 LIB, OUT = ROOT / "animation", ROOT / "output" / "animation"
 PARTS = {"morph": "letters change places", "turn": "letters change places", "weigh": "a sum of letters", "Sums": "a sum of letters", "Steps": "a ladder of lights", "steps": "a ladder of lights",
          "flame": "a flame", "flames": "fire", "stars": "stars", "gather": "points gather", "glyphs": "points become letters", "beam": "a stream of light", "ground": "ground",
-         "ring": "a ring", "orb": "lights", "mark": "vowel points", "noise": "cloud, water or earth"}
+         "ring": "a ring", "orb": "lights", "mark": "vowel points", "Words": "Hebrew words with their English", "Table": "a table", "noise": "cloud, water or earth"}
 
 
 def slug(name):
@@ -46,8 +46,11 @@ def pictures():
             p = dict(plan=f.stem, title=plan["title"], name=name, shows=shows, slug=slug(name), file=d / f"{slug(name)}.py", cls="Picture", line=1, parts=[])
             if p["file"].exists():
                 s = re.search(r"^from (\w+) import (\w+) as Picture", p["file"].read_text(), re.M)
+                g = re.search(r"^Picture = again\('([^']+)', '(\w+)'", p["file"].read_text(), re.M)
                 if s:
-                    p["file"], p["cls"] = d / f"{s[1]}.py", s[2]
+                    p["file"], p["cls"] = next(x for x in (d / f"{s[1]}.py", d.parent / f"{s[1]}.py") if x.exists()), s[2]
+                elif g:
+                    p["file"], p["cls"] = ROOT / g[1], g[2]
                 c = classes(p["file"]).get(p["cls"])
                 p["ok"] = bool(c)
                 if c:
@@ -68,7 +71,7 @@ def draw(plan_name, want=None, n=12):
     buf = np.zeros((1080, 1920, 4), np.uint8)
     surf = skia.Surface(buf, colorType=skia.ColorType.kBGRA_8888_ColorType)
     film = types.SimpleNamespace(skia=skia, buf=buf)
-    for x in ("base", "lib", "kit", "a", "b", "c", "letters", "world"):       # another video's helpers of the same name
+    for x in ("base", "lib", "kit", "a", "b", "c", "letters", "world", "hand"):       # another video's helpers of the same name
         sys.modules.pop(x, None)
     sys.path[:] = [x for x in sys.path if not x.endswith("/pictures")]
     for i, p in enumerate(pieces):

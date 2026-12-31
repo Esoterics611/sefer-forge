@@ -255,7 +255,7 @@ SITE = "https://esoterics611.github.io/"
 
 def work_line(plan: dict) -> str:
     """`read: {work: <slug in catalog/catalog.yaml>, line: "..."}`: the page of the work on the site. A page that is not there stops the upload."""
-    slug = plan["read"]["work"]
+    slug = plan["read"].get("page") or plan["read"]["work"]         # `page:` where one document of a work has a page of its own
     if not (ROOT / "site" / "read" / f"{slug}.html").exists():
         sys.exit(f"read: the site has no page read/{slug}.html")
     return f"{plan['read']['line'].strip()} {SITE}read/{slug}.html"

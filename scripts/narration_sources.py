@@ -47,6 +47,9 @@ def place(n: int, short: bool = False) -> str:
 
 def sources(plan: dict) -> str:
     """In full; and when that is too long to stand beside the chapters in 5000 bytes, short, with a key."""
+    if plan.get("sources_file"):                            # a pamphlet read word for word: its own addresses, gathered by scripts/pamphlet-narration.py
+        import yaml
+        plan = {**plan, "sources": {c: r or ["the pamphlet"] for c, r in yaml.safe_load((ROOT / plan["sources_file"]).read_text(encoding="utf-8")).items()}}
     if plan.get("sources"):                                 # a narration from a booklet of several works: the plan names them itself, chapter by chapter
         import narration_ear as N
         chapters = [p["text"] for p in N.read(ROOT / plan["script"]) if p["kind"] == "chapter"]

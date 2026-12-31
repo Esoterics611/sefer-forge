@@ -1,0 +1,46 @@
+# The first English pamphlet of the secrets of the Guide, read word for word (Ronnie, 2026-12-31: "1 video per each of the English pamphlets on the Guide of the Perplexed ... word for word, same high standards").
+# The words and the letter pictures are made from the pamphlet by scripts/pamphlet-narration.py discourses/011-sodot-hamoreh/video/image-and-likeness.yaml.
+script: discourses/011-sodot-hamoreh/video/image-and-likeness.md
+pictures: discourses/011-sodot-hamoreh/video/image-and-likeness
+title: "Image and Likeness"
+subtitle: "The Secrets of the Guide, 1"
+series: "Maimonides and Rabbi Abraham Abulafia"
+lang: en
+about: >
+  “The soul is a whole and not a part.”
+
+
+  What makes a man a man? The first secret of the Guide for the Perplexed, word for word: the Rambam (Maimonides) on “in the image of God He created him,” what Rabbi Abraham Abulafia teaches on it, and a short
+  explanation where the reader needs one.
+tags: ["Guide for the Perplexed", "Maimonides", "Rambam", "Abraham Abulafia", "Abulafia", "image of God", "Kabbalah", "Genesis", "tree of knowledge", "Hebrew letters", "gematria", "soul", "Jewish philosophy"]
+hashtags: "#Maimonides #Kabbalah #Abulafia"
+search: "Guide for the Perplexed explained"
+thumb: {picture: the form of the tree, at: 17}
+read:
+  work: sodot-hamoreh-kuntresim
+  page: moreh-sod-1
+  line: "This pamphlet, free to read in English and Hebrew:"
+voice: am_michael
+speed: 0.92
+whole: true
+gaps: {sentence: 0.40, piece: 0.9, chapter: 2.8, end: 1.6}
+speakers: {A: "Abulafia, The Life of the Soul", S: "Abulafia, Secrets of the Torah", R: "The Rambam", K: "Abulafia, Key of the Sefirot", C: "Abulafia, The Life of the World to Come"}
+sources_file: discourses/011-sodot-hamoreh/video/image-and-likeness.sources.yaml
+sources_note: "The pamphlet, with every quotation at its place, is at the link above. The English here is made from the Hebrew."
+say:
+  Abulafia: Ahboo-lahfia
+  Rambam: Rahmbahm
+  Maimonides: My-monideez
+  Rav: Rahv
+  chashmal: khahshmahl
+  Chashmal: Khahshmahl
+  chash: khahsh
+  Chash: Khahsh
+  mal: mahl
+  Mal: Mahl
+  Yud: Yood
+  Kuf: Koof
+  Alef: Ah-lef
+  Yomit: Yo-meet
+  Lilith: Lillith
+  Metatron: Meta-tron

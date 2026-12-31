@@ -73,6 +73,11 @@ def talks(p: dict) -> bool:
 
 def check(path: Path) -> tuple[list[str], list[str]]:
     head, pieces = read(path)
+    if head.get("mode") == "pamphlet":           # read word for word (Ronnie, 2026-12-31): nothing in it is ours to turn; what is asked is that it is the pamphlet, exactly
+        import subprocess
+        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "pamphlet-narration.py"), str(path.with_suffix(".yaml")), "--check"], capture_output=True, text=True)
+        lines = (r.stdout + r.stderr).strip().splitlines()
+        return ([x.removeprefix("ERROR ") for x in lines] or ["the pamphlet was not compared"]) if r.returncode else [], [] if r.returncode else lines
     explain = head.get("mode") == "explain"      # an explanation of what is on the screen (Ronnie, 2026-12-31: "a clear detailed English explanation ... matching the visual"): ours carries it; the lengths and the forms still hold
     forms = yaml.safe_load((ROOT / "prompts" / "listen-academic.yaml").read_text(encoding="utf-8"))
     err, note = [], []
@@ -168,7 +173,7 @@ def listener(path: Path) -> list[str]:
 def main(argv: list[str]) -> int:
     path = Path(next(a for a in argv if not a.startswith("--")))
     err, note = check(path)
-    err += listener(path) if "--listener" in argv else []
+    err += listener(path) if "--listener" in argv and read(path)[0].get("mode") != "pamphlet" else []
     print("\n".join(note + [f"ERROR {x}" for x in err]))
     print(f"{path.name}: {len(err)} error(s)")
     return bool(err)
