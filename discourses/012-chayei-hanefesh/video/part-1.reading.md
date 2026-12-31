@@ -125,7 +125,7 @@ All these are wondrous things. This is the first peg on which the Torah hangs, a
 
 And you have clear testimony that you did not make yourself: others made you. And when you know this, ask also why you were created in the world.
 
-The question Why asks for the purpose, and to grasp that secret is the purpose of all purposes. When you know these four, with their proofs, you will come to what a man can come to of wholeness, and of the last joy.
+The question Why asks for the purpose, and to grasp the secret of the purpose is the purpose of all purposes. When you know these four, with their proofs, you will come to what a man can come to of wholeness, and of the last joy.
 
 There are matters of which you have no need, and even if you seek them, you will not find them. But what there is between you and God, you will seek, and you will find it, when you seek Him with all your heart and with all your soul.
 
@@ -339,7 +339,7 @@ This is like saying that a certain man rebelled, and went very far in wrong, and
 
 *And the Rambam answered him.*
 
-You think that you will understand a book which guides the first and the last, and you go over it in some hour left free from drinking and from the pleasures of the bed. So one goes over a book of chronicles, or a song. Settle your mind, and look. It is not as you thought.
+You think that you will understand a book which guides the first and the last, and you go over it in some hour left free from drinking and from the pleasures of the bed. That is how one goes over a book of chronicles, or a song. Settle your mind, and look. It is not as you thought.
 
 By the intellect a man tells the true from the false. And this Adam had, whole and complete, before he rebelled.
 
