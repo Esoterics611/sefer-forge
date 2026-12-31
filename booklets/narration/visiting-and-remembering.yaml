@@ -1,0 +1,105 @@
+# The fourth English pamphlet of the secrets of the Guide, read word for word (Ronnie, 2026-12-31: "1 video per each of the English pamphlets on the Guide of the Perplexed ... word for word, same high standards").
+# The words and the letter pictures are made from the pamphlet by scripts/pamphlet-narration.py discourses/011-sodot-hamoreh/video/visiting-and-remembering.yaml.
+script: discourses/011-sodot-hamoreh/video/visiting-and-remembering.md
+pictures: discourses/011-sodot-hamoreh/video/visiting-and-remembering
+title: "Visiting and Remembering"
+subtitle: "The Secrets of the Guide, 4"
+series: "Maimonides and Rabbi Abraham Abulafia"
+lang: en
+about: >
+  “To remember the forgotten, and to forget the remembered.”
+
+
+  What does God remember, and what must a man remember? The fourth secret of the Guide for the Perplexed, word for word: the Rambam (Maimonides) on Shabbat, Rosh Hashanah and providence, and what Rabbi Abraham
+  Abulafia teaches on them: the wisdom that was forgotten, Tishrei and Nisan, “today the world was conceived,” and the shofar that wakes the sleeper.
+tags: ["Guide for the Perplexed", "Maimonides", "Rambam", "Abraham Abulafia", "Abulafia", "Rosh Hashanah", "shofar", "Shabbat", "Kabbalah", "231 gates", "Sefer Yetzirah", "gematria", "Hebrew calendar"]
+hashtags: ["Guide for the Perplexed", "Maimonides", "Rambam", "Abraham Abulafia", "Abulafia", "Rosh Hashanah", "shofar", "Shabbat", "Kabbalah", "231 gates", "Sefer Yetzirah", "gematria", "Hebrew calendar"]
+search: "Guide for the Perplexed explained"
+thumb: {picture: the gates of the letters, at: 6}
+read:
+  work: sodot-hamoreh-kuntresim
+  page: moreh-sod-4
+  line: "This pamphlet, free to read in English and Hebrew:"
+voice: am_michael
+speed: 0.92
+whole: true
+gaps: {sentence: 0.40, piece: 0.9, chapter: 2.8, end: 1.6}
+speakers: {A: "Abulafia, The Life of the Soul", S: "Abulafia, Secrets of the Torah", R: "The Rambam", K: "Abulafia, Key of the Sefirot", C: "Abulafia, The Life of the World to Come"}
+sources_file: discourses/011-sodot-hamoreh/video/visiting-and-remembering.sources.yaml
+sources_note: "The pamphlet, with every quotation at its place, is at the link above. The English here is made from the Hebrew."
+say:
+  Abulafia: Ahboo-lahfia
+  Rambam: Rahmbahm
+  Maimonides: My-monideez
+  Rav: Rahv
+  chashmal: khahshmahl
+  Chashmal: Khahshmahl
+  chash: khahsh
+  Chash: Khahsh
+  mal: mahl
+  Mal: Mahl
+  Yud: Yood
+  Kuf: Koof
+  Alef: Ah-lef
+  Yomit: Yo-meet
+  Lilith: Lillith
+  Metatron: Meta-tron
+  Samael: Sah-mah-el
+  Keturah: Keh-toorah
+  Zimran: Zim-rahn
+  Jokshan: Yok-shahn
+  Lakish: Lah-keesh
+  Shimon: Shim-own
+  Tav: Tahv
+  Shin: Sheen
+  Chet: Khet
+  Dalet: Dah-let
+  Kaf: Kahf
+  Vav: Vahv
+  Hey: Hay
+  Bet: Bait
+  Shechinah: Sheh-kheena
+  tefillin: tefill-in
+  Shaddai: Shah-dye
+  Onkelos: Onkelos
+  Aravot: Ah-rah-vote
+  Tanchuma: Tahn-khooma
+  Farabi: Fah-rahbee
+  Tishrei: Teeshray
+  Nisan: Nee-sahn
+  Marcheshvan: Mar-khesh-vahn
+  Elul: Eh-lool
+  Yetzirah: Yeh-tsee-rah
+  Midrashim: Mid-rah-sheem
+  Ephraim: Ef-rah-yim
+  shofar: show-far
+  Rosh Hashanah: Rohsh Hah-shah-nah
+  Kiddush: Kid-doosh
+  Havdalah: Hahv-dah-lah
+  Yaaleh VeYavo: Yah-aleh Veh-yah-voh
+  sefirot: seffi-rote
+  tekiah: teh-kee-ah
+  shevarim: sheh-vah-reem
+  teruah: teh-roo-ah
+  Tammuz: Tah-mooz
+  Tevet: Teh-vet
+  Adars: Ah-dars
+  Adar: Ah-dar
+  imera: ee-meh-rah
+  simero: see-meh-roh
+  oggi: oh-jee
+  jorno: jor-no
+  Resh: Raysh
+  Mem: Mem
+  Pei: Pay
+  Am: Ahm
+  lak: lahk
+  kal: kahl
+  af: ahf
+  pikudaya: pee-koo-dah-yah
+  Yotzer: Yoh-tzer
+  Marah: Mah-rah
+  Azazel: Ah-zah-zel
+  Targum: Tar-goom
+  Heys: Hays
+  Yuds: Yoods

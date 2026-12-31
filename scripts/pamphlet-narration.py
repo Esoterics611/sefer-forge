@@ -162,11 +162,11 @@ class Pamphlet:
             elif k == "sums":
                 rows = []
                 for y in raw:
-                    m = re.match(rf"({H})\s*\((.+)\)$", y)
+                    m = re.match(rf"({H})\s*\((.+)\)(: the same letters)?$", y)
                     if not m:
                         self.left.append(f"sum: {y}")
                         continue
-                    rows.append((m[1], (self.c.get("gloss") or {}).get(m[1], m[2])))
+                    rows.append((m[1], (self.c.get("gloss") or {}).get(m[1], m[2]) + (", the same letters" if m[3] else "")))
                 n = int(at.replace(",", ""))
                 out.append(("sums", n, rows))
             elif k == "table":
@@ -213,6 +213,13 @@ def build(conf: Path):
     p = Pamphlet(conf)
     ps = p.pieces()
     hand = list(p.c.get("pictures") or [])
+    said = p.c.get("tables") or {}                                              # {its first words: how the table is said}: one of letters and hours
+    for i, (k, at, t) in enumerate(ps):
+        if k == "table":
+            for a, b in said.items():
+                if a in str(t):
+                    ps[i] = ("ours", "", p.clean(b))
+                    p.left[:] = [x for x in p.left if x not in [y for r in t for y in r]]
     # one list of sentences, each with its piece
     S = []
     for i, (k, at, t) in enumerate(ps):

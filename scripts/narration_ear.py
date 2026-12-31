@@ -440,6 +440,7 @@ def screens(pieces: list[dict], end: float) -> list[dict]:
             nxt = n["words"][0][1]
             s["end"], s["out"] = max(last + .05, nxt - .20, min(nxt + .06, s["words"][-1][1] + .30)), .10
             n["start"], n["in"] = s["end"], .10
+            s["out"] = min(.10, max(.02, s["end"] - s["words"][-1][1] - .151))      # in quick speech the last word has its moment before the line goes
     return out
 
 

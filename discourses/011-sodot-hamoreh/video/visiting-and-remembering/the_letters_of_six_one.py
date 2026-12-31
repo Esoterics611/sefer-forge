@@ -6,4 +6,4 @@ from animation.parts import Words
 
 
 class Picture(Words):
-    ROWS = [('שש אחד', 'six, one', 'six one', 1), ('גזרתי', 'My decree', 'my decree', 1)]
+    ROWS = [('שש אחד', 'six, one', 'six one and', 1), ('גזרתי', 'My decree', 'my decree', 1)]

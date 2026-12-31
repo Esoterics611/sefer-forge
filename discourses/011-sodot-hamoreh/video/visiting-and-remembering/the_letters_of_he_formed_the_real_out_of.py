@@ -6,4 +6,4 @@ from animation.parts import Words
 
 
 class Picture(Words):
-    ROWS = [('יצר מתהו ממש', 'He formed the real out of chaos', 'he formed the', 1), ('מצורת השמים', 'from the form of the heavens', 'from the form', 1), ('מהשמות יצרם', 'them', 'them since they', 1), ('הם צורת שמים', 'heavens', 'heavens', 2)]
+    ROWS = [('יצר מתהו ממש', 'He formed the real out of chaos', 'he formed the', 1), ('מצורת השמים', 'from the form of the heavens', 'from the form', 1), ('מהשמות יצרם', 'from the Names He formed them', 'them since they', 1), ('הם צורת שמים', 'they are the form of the heavens', 'heavens', 2)]

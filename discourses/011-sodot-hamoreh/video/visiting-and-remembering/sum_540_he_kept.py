@@ -7,4 +7,4 @@ from animation.parts import Sums
 
 class Picture(Sums):
     N = 540
-    ROWS = [('שמר', 'he kept', 'he kept', 1), ('תקם', 'the letters of 540', 'the letters of 540', 1)]
+    ROWS = [('שמר', 'he kept', 'he kept', 1), ('תקם', 'the letters of five hundred and forty', 'the letters of five hundred and forty', 1)]

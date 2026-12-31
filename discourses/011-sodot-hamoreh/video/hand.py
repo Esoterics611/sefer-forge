@@ -782,3 +782,247 @@ class Atbash(Scene):
             self.ch(cv, d, a1[i] + (b1[i] - a1[i]) * q, 660 - 60 * np.sin(np.pi * q), S, a * q, mix(GOLD, WHITE, .7), .5)
         self.en(cv, "throne", C + 420, 790, 54, a * ease((t - self.s - .8) / .8))
         self.en(cv, "tablets", C - 420, 790, 54, a * w)
+
+
+class LampLight(Scene):
+    """6.6: the commandment is a lamp, and the Torah is light."""
+    def setup(self):
+        t = self.t
+        self.a, self.b = t("the commandment is a lamp") - .2, t("the Torah is light") - .2
+        self.g1, self.g2 = soft(C + 430, 520, 300, 260, 1.8), soft(C - 260, 760, 1500, 900, 1.2)
+
+    def draw(self, cv, t):
+        a, l, d = self.whole(t, 1.1, 1.6), float(ease((t - self.a) / 1.0)), float(ease((t - self.b) / 2.6))
+        self.light((self.g1[:, :, None] * np.array([14, 36, 62], np.float32) * l * (1 - .5 * d) + self.g2[:, :, None] * np.array([40, 92, 142], np.float32) * d) * a, t)
+        x = C + 430
+        p = self.sk.Path()
+        p.moveTo(x - 130, 640)
+        p.quadTo(x - 100, 720, x, 720)
+        p.quadTo(x + 100, 720, x + 130, 640)
+        p.close()
+        cv.drawPath(p, self.paint((112, 78, 50), a))
+        self.flame(cv, x + 96, 640, 140, t, a * l)
+        self.orb(cv, C - 260, 800 - 260 * d, 74, a * d, WHITE, 5)
+        self.en(cv, "a lamp", x, 800, 56, a * l)
+
+
+class Within(Scene):
+    """6.8: as the form is in matter, so the soul is in the form, and the intellect in the soul."""
+    def setup(self):
+        t = self.t
+        self.s = [t("the nature of the form is in matter") - .2, t("the soul was in the form") - .2, t("the intellect is in the soul") - .2]
+        self.g = soft(C, 420, 620, 380, 1.7)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        m, s, i = [float(ease((t - x) / 1.2)) for x in self.s]
+        self.glow(t, a, (self.g, .3 + 1.6 * i))
+        for v, r, l, c in ((1.0, 380, "matter", WOOD), (m, 285, "form", mix(WOOD, GOLD, .6)), (s, 190, "soul", GOLD), (i, 92, "intellect", WHITE)):
+            for bl, q in ((16, .3), (0, .9)):
+                cv.drawCircle(float(C), 430.0, float(r * (.8 + .2 * v)), self.paint(c, a * v * q, bl, 6))
+            self.en(cv, l, C, 430 - r + 58, 44, a * v)
+        self.orb(cv, C, 455, 30, a * i, WHITE, 6)
+
+
+class SevenDays(Scene):
+    """6.3: the weekdays have only a number, and of each it is said, there was evening and there was morning; the seventh is set apart as far as can be."""
+    def setup(self):
+        t = self.t
+        self.s = [t(c) - .15 for c in ("day one", "day two", "day three", "day four", "day five", "the sixth day")]
+        self.z = t("But the seventh") - .2
+        self.g = soft(C - 640, 400, 460, 360, 1.7)
+
+    def draw(self, cv, t):
+        a, z = self.whole(t, 1.1), float(ease((t - self.z) / 2.0))
+        self.glow(t, a, (self.g, 2.1 * z))
+        for i, s in enumerate(self.s):
+            x, v = C + 780 - 205 * i, float(ease((t - s) / .7))
+            r = 74
+            rc = self.sk.Rect.MakeLTRB(float(x - r), float(400 - r), float(x + r), float(400 + r))
+            cv.drawArc(rc, 90, 180, True, self.paint((206, 160, 82), a * v * (.9 - .3 * z)))         # the day at its left, the evening first at its right
+            cv.drawArc(rc, -90, 180, True, self.paint((44, 54, 86), a * v * (.9 - .3 * z)))
+            self.en(cv, ("one", "two", "three", "four", "five", "the sixth")[i], x, 552, 48, a * v)
+        self.orb(cv, C - 640, 400, 100, a * z, WHITE, 4)
+        self.en(cv, "the seventh", C - 640, 640, 60, a * z, GOLD)
+
+
+class DayNight(Scene):
+    """6.7: from Nisan the day grows strong and the night weak, to Tammuz; then the matter turns, until Tishrei, in which they are equal."""
+    def setup(self):
+        t = self.t
+        self.s, self.m, self.z = t("From Nisan the day") - .2, t("the turning of Tammuz") - .1, t("until Tishrei") + .4
+        self.g = soft(C, 430, 1000, 380, 2)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        self.glow(t, a, (self.g, .5))
+        k = .5 * float(np.clip((t - self.s) / (self.m - self.s), 0, 1)) + .5 * float(np.clip((t - self.m) / (self.z - self.m), 0, 1))
+        w = 1560
+        n = 96
+        for i in range(n):
+            u = i / (n - 1)
+            if u > k + .004:
+                break
+            x = C + w / 2 - w * u                                              # the months go from the right
+            d = 300 + 110 * np.sin(np.pi * u)
+            cv.drawRect(self.sk.Rect.MakeLTRB(float(x - w / n), 90, float(x + 1), float(90 + d)), self.paint((206, 160, 82), a * .85))
+            cv.drawRect(self.sk.Rect.MakeLTRB(float(x - w / n), float(90 + d), float(x + 1), 690), self.paint((44, 54, 86), a * .95))
+        self.en(cv, "the day", C + w / 2 - 150, 230, 56, a * ease((t - self.s) / 1), (58, 40, 20))
+        self.en(cv, "the night", C + w / 2 - 170, 600, 56, a * ease((t - self.s) / 1))
+        for l, u in (("Nisan", 0), ("Tammuz", .5), ("Tishrei", 1)):
+            self.en(cv, l, C + w / 2 - w * u - (0 if u == .5 else 70 if u == 0 else -70), 770, 54, a * ease((k - u + .03) / .03 if u else (t - self.s) / .8), GOLD)
+
+
+class Rainbow(Scene):
+    """6.2: and I will see it, to remember the everlasting covenant."""
+    def setup(self):
+        self.s = self.t("The secret of the rainbow") - .2
+        self.gr = ground(730, 41, bright=40)
+        self.g = soft(C, 900, 1300, 700, 1.4)
+        y, x = YX
+        r = np.sqrt(((x - C) / 1.45) ** 2 + (y - 860) ** 2)
+        u = (r - 470) / 130                                                     # from the inside out: violet to red
+        self.b = np.zeros((880, 1920, 3), np.float32)
+        for c, m, k, w in ((0, .20, .95, .22), (1, .52, .82, .25), (2, .84, 1.1, .30)):            # blue, green, red
+            self.b[:, :, c] = np.exp(-((u - m) / w) ** 2) * k * 112
+        self.b[:, :, 2] += 42 * np.exp(-((u - .02) / .12) ** 2)                  # a little violet at the inner edge
+        self.b *= np.clip((760 - y) / 160, 0, 1)[:, :, None]
+        self.x = np.broadcast_to(x, (880, 1920))
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.2, 1.8)
+        k = float(np.clip((t - self.s) / 4.0, 0, 1))
+        cut = np.clip((self.x - (C + 1000 - 2300 * k)) / 300, 0, 1)[:, :, None]
+        self.light((spread(self.gr, (.42, .56, .52)) + self.g[:, :, None] * np.array([26, 24, 22], np.float32) + self.b * cut * (.85 + .1 * np.sin(t * .8))) * a, t)
+
+
+class Blasts(Scene):
+    """6.13: the sounds in their forms, as he draws them: long; three broken; the trembling one; and the six joined."""
+    CUES = (("They are the blast in this", 0), ("three broken blasts in this", 1), ("And next a blast like this", 0), ("the form of a trembling blast", 2))
+
+    def setup(self):
+        self.s = [self.t(c) - .1 for c, _ in self.CUES]
+        self.last = self.t("comes to six blasts") - .4
+        self.g = soft(C, 420, 1000, 360, 2)
+
+    def shape(self, cv, kind, x, y, w, al, k, hot):
+        c = mix(GOLD, WHITE, .7 * hot)
+        for bl, q, th in ((14, .4, 26), (0, 1, 14)):
+            pt = self.paint(c, al * q, bl, th)
+            if kind == 0:
+                cv.drawLine(float(x + w / 2), float(y), float(x + w / 2 - w * k), float(y), pt)
+            elif kind == 1:
+                for i in range(3):
+                    v = float(ease(k * 3 - i))
+                    x0 = x + w / 2 - i * w / 3
+                    if v > 0:
+                        cv.drawLine(float(x0), float(y), float(x0 - w / 3 * .7 * v), float(y), pt)
+            else:
+                p = self.sk.Path()
+                n = 90
+                for i in range(int(n * k) + 1):
+                    u = i / n
+                    q0 = (float(x + w / 2 - w * u), float(y - 24 * abs(np.sin(u * np.pi * 9))))
+                    p.moveTo(*q0) if i == 0 else p.lineTo(*q0)
+                cv.drawPath(p, pt)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.0)
+        z = float(ease((t - self.last) / 1.0))
+        self.glow(t, a, (self.g, .6 + .5 * z))
+        names = ("the blast", "three broken blasts", "the blast", "the trembling blast")
+        for i, ((_, kind), s) in enumerate(zip(self.CUES, self.s)):
+            y = 130 + 195 * i
+            v = float(ease((t - s) / .5))
+            k = float(np.clip((t - s) / (1.6 if kind == 0 else 1.8), 0, 1))
+            hot = float(np.clip(1.6 - (t - s) / 2.5, 0, 1)) if t > s else 0
+            self.shape(cv, kind, C + 330, y, 900, a * v, k, max(hot, z))
+            self.en(cv, names[i], C - 560, y + 16, 52, a * v)
+
+
+class Wakes(Scene):
+    """6.15: every man is as one asleep to the secrets of the Torah, and the shofar's voice wakes him: once, and again, and many times in haste."""
+    def setup(self):
+        t = self.t
+        first = t("in one long voice") - .1
+        self.c = [first, t("a second time") - .1, t("Simeon Simeon Simeon") - .1, t("many times in haste") - .1]
+        self.w = self.t("force him to wake", end=True) - .6
+        self.g = soft(C - 420, 440, 430, 340, 1.6)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        w = float(ease((t - self.w) / 1.4))
+        stir = sum(float(ease((t - s) / .8)) for s in self.c) / 4
+        self.glow(t, a, (self.g, .12 + .35 * stir + 1.8 * w))
+        hits = [self.c[0]] + [self.c[1]] + [self.c[2] + .5 * i for i in range(3)] + [self.c[3] + .28 * i for i in range(10)]
+        for s in hits:
+            k = (t - s) / 2.0
+            if 0 < k < 1:
+                r = 80 + 860 * k
+                p = self.sk.Path()
+                rc = self.sk.Rect.MakeLTRB(float(C + 700 - r), float(440 - r * .6), float(C + 700 + r), float(440 + r * .6))
+                p.addArc(rc, 142, 76)
+                cv.drawPath(p, self.paint(GOLD, a * (1 - k) * .8, 0, 5))
+        x, y = C + 700, 440                                                     # a horn, its mouth to the sleeper
+        p = self.sk.Path()
+        p.moveTo(float(x - 70), float(y - 74))
+        p.cubicTo(float(x + 40), float(y - 60), float(x + 130), float(y - 10), float(x + 170), float(y + 110))
+        p.lineTo(float(x + 146), float(y + 118))
+        p.cubicTo(float(x + 100), float(y + 50), float(x + 20), float(y + 30), float(x - 60), float(y + 42))
+        p.close()
+        cv.drawPath(p, self.paint((132, 104, 72), a))
+        cv.drawPath(p, self.paint((196, 164, 116), a * .8, 0, 3))
+        self.orb(cv, C - 420, 440, 30 + 22 * w, a * (.16 + .3 * stir + .54 * w), mix(ASH, WHITE, .3 * stir + .7 * w), 4)
+
+
+class Moon(Scene):
+    """6.15: if his moon is lacking it goes on and is lacking more; and if it grows strong it fills, until the utmost wholeness."""
+    def setup(self):
+        t = self.t
+        self.a, self.b, self.z = t("grows weak and is lacking") - .2, t("if his moon grows strong") - .2, t("utmost wholeness is complete") + .6
+        self.g = soft(C, 420, 560, 420, 1.6)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1, 1.8)
+        f = 1 - .93 * float(ease((t - self.a) / max(1, self.b - self.a - .5))) if t < self.b else .07 + .93 * float(ease((t - self.b) / (self.z - self.b)))
+        self.glow(t, a, (self.g, .15 + 1.2 * f))
+        self.stars(cv, t, a * .5)
+        R = 210
+        cv.drawCircle(float(C), 420.0, float(R), self.paint((48, 46, 48), a))
+        p = self.sk.Path()                                                      # the lit part: a half round, and the edge of the shadow as half an ellipse
+        ys = np.linspace(-1, 1, 80)
+        edge = np.sqrt(1 - ys ** 2)
+        for i, yy in enumerate(ys):
+            q = (float(C + R * edge[i]), float(420 + R * yy))
+            p.moveTo(*q) if i == 0 else p.lineTo(*q)
+        for yy, e in zip(ys[::-1], edge[::-1]):
+            p.lineTo(float(C + R * e * (1 - 2 * f)), float(420 + R * yy))
+        p.close()
+        for bl, q in ((34, .35), (0, 1)):
+            cv.drawPath(p, self.paint((240, 230, 204), a * q, bl))
+
+
+class Gates(Scene):
+    """Sefer Yetzirah's 231 gates: the twenty-two letters in a wheel, and a line from every letter to every other; forward and back, twice 231."""
+    def setup(self):
+        self.s = self.t("all the pairs of the letters") - .3
+        self.b = self.t("forward and back") - .1
+        self.L = "אבגדהוזחטיכלמנסעפצקרשת"
+        self.pairs = [(i, j) for i in range(22) for j in range(i + 1, 22)]
+        assert len(self.pairs) == 231
+        self.g = soft(C, 430, 640, 400, 1.7)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.0, 1.6)
+        k, b = float(np.clip((t - self.s) / 4.0, 0, 1)), float(ease((t - self.b) / 1.2))
+        self.glow(t, a, (self.g, .5 + .8 * k))
+        R = 345
+        P = [(C + 1.0 * R * np.cos(-np.pi / 2 - 2 * np.pi * i / 22), 430 + R * np.sin(-np.pi / 2 - 2 * np.pi * i / 22)) for i in range(22)]
+        n = int(231 * ease(k))
+        for i, j in self.pairs[:n]:
+            self.line(cv, *P[i], *P[j], a * (.26 + .20 * b), 1.6, mix(GOLD, WHITE, .5 * b))
+        for i, c in enumerate(self.L):
+            th = -np.pi / 2 - 2 * np.pi * i / 22
+            self.ch(cv, c, C + (R + 48) * np.cos(th), 430 + (R + 48) * np.sin(th) + 20, 62, a * ease((t - .05 * i) / .6), mix(GOLD, WHITE, .4))
+        self.en(cv, "231", C - 720, 420, 120, a * ease((k - .9) / .1), GOLD)
+        self.en(cv, "2 × 231 = 462", C - 720, 510, 56, a * b)

@@ -6,4 +6,4 @@ from animation.parts import Words
 
 
 class Picture(Words):
-    ROWS = [('פקוד', 'Count', 'count every firstborn', 1)]
+    ROWS = [('פקוד', 'count', 'count every firstborn', 1)]
