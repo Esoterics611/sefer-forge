@@ -144,6 +144,7 @@ def films() -> int:
     wrong = 0
     for what, stop, how in (("a film that holds", False, None),
                             ("a screen gone before its last word", True, lambda f, p: f.screens[0].update(end=2.0)),
+                            ("a line that goes as its last word comes", True, lambda f, p: f.screens[0].update(end=f.screens[0]["words"][-1][2] + .05, out=.35)),
                             ("a screen that comes after its first word", True, lambda f, p: f.screens[1].update(start=6.9)),
                             ("one screen over another", True, lambda f, p: f.screens[0].update(end=7.5)),
                             ("a word said and not shown", True, lambda f, p: f.screens[0].update(words=f.screens[0]["words"][:-1])),

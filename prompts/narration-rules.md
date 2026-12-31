@@ -225,7 +225,8 @@ lit as it is said, and moving pictures where they show what words cannot. The mo
 - **A picture** is a module with `Picture(film, said, length)` and `draw(canvas, t)`; `said.at("the words")` is when they are spoken, so each movement stands on
   its word, and a word that is changed in the text stops the build. Light on the dark ground; Hebrew letters first; nothing lights up more than twice in a second.
 - **What the builder refuses** (`faults()`; planted errors: `python scripts/plant-errors.py films`): a word said and not on the screen, screens over one another,
-  words in the middle of a picture, a picture that is missing, ends too soon or stands on words nobody says.
+  words in the middle of a picture, a picture that is missing, ends too soon or stands on words nobody says, a line that goes before its last word has stood. (That last was in the first whole drawing in
+  85 places, unseen in every clip looked at: the line went as its last word ended, with half a second of silence after it. **One frame of every screen, taken as its last word ends, shows it at once.**)
 - **The way it was written**: words from the Hebrew at their address; two listeners who did not write it, one after the other (the second hears the rewritten
   text); a critic with the Hebrew open, who reads again only what changed. On חיי הנפש: 37 and 25 places where a listener left, 64 findings of the critic, 26 of them of meaning, most in
   the lines that had been rewritten to please the ear. **After a change for the ear, the critic; after a change for the critic, the ear.**

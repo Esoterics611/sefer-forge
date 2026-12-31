@@ -353,9 +353,10 @@ def screens(pieces: list[dict], end: float) -> list[dict]:
             s["end"] = min(end, last + 9)
         elif n["words"][0][1] - last > .62:                              # a breath between them: the one goes, then the other comes
             s["end"] = min(n["words"][0][1] - .26, last + 1.9)
-        else:                                                            # one sentence over two screens: they change between two words, quickly, and no word is lost
-            s["end"], s["out"] = last + .05, .10
-            n["start"], n["in"] = last + .05, .10
+        else:                                                            # one sentence over two screens, or a short breath: they change just before the next word, quickly; the last word stands through the silence
+            nxt = n["words"][0][1]
+            s["end"], s["out"] = max(last + .05, nxt - .20, min(nxt + .06, s["words"][-1][1] + .30)), .10
+            n["start"], n["in"] = s["end"], .10
     return out
 
 
@@ -536,6 +537,8 @@ def faults(film: "Film", pieces: list[dict]) -> list[str]:
         first, last = s["words"][0], s["words"][-1]
         if first[1] < s["start"] - .13 or last[2] > s["end"] - .04:
             bad.append(f"{near(first[1])}: “{first[0]} … {last[0]}” is said while it is not on the screen")
+        elif s["end"] - s["out"] < last[1] + .15:
+            bad.append(f"{near(last[1])}: the line goes before its last word, “{last[0]}”, has stood")
         if n and s["end"] > n["start"] + .02:
             bad.append(f"{near(n['start'])}: one screen stands over the one before it")
         if s["n"] > (2 if s["low"] else MOST):
