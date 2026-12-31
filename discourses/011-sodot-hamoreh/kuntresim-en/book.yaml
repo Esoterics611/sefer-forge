@@ -1,0 +1,40 @@
+# The Secrets of the Guide in English, one secret to a pamphlet (Ronnie, 2026-12-31: "let's do a careful English translation for the 4 pamphlets
+# we have, be so careful reading it as a new student"): block for block the Hebrew of ../kuntresim, the wording of the Rambam and of Abulafia
+# translated whole. What stands of חיי הנפש uses our English edition (discourse 012), read again against the Hebrew.
+#   python scripts/build-course-en.py --book discourses/011-sodot-hamoreh/kuntresim-en --chapter 1 [--check]
+# -> output/course/sod-hamoreh-en-01.pdf, kept in pdf/. Terms: ../../012-chayei-hanefesh/notes/terms.md and notes/terms.md. How: notes/way.md.
+name: "sod-hamoreh-en"
+lang: en
+base: ../kuntresim
+english_of: ../../012-chayei-hanefesh/en
+css: [templates/moreh-pamphlet-en.css]
+keep_pdf: true
+title: "The Secrets of the Guide"
+hebrew_title: "סודות מורה הנבוכים"
+subtitle: "The words of the Rambam and of Rabbi Abraham Abulafia, explained"
+covers:
+  1:
+    figure: figures/shaar-01.svg
+    line: {at: nefesh 3.3, text: "Something like it, which is not it"}
+backs:
+  1:
+    lines:
+      - as: lead
+        at: moreh 0.10
+        text: "At times the truth flashes to us until we think it day"
+        breaks: ["until we"]
+      - as: bhead
+        at: nefesh 3.2
+        text: "The soul is a whole and not a part"
+        breaks: ["and not"]
+      - at: sitrei 3.4
+        text: "Man is man inasmuch as he was created in the image of God and in His likeness"
+        breaks: ["inasmuch as", "and in His"]
+      - at: nefesh 3.4
+        text: "The matter of image (צלם) is the form of the intellect, and the matter of likeness (דמות) is the imagining of knowledge"
+        breaks: ["and the matter"]
+    qr: "qr-sefer-forge.svg"
+    brand: "Sefer Forge"
+    tagline: "The inner Torah, explained with precision and studied with life"
+parts:
+  - files: [01-tzelem-udmut.md, 02-shituf-shem-ben.md, 03-hakise.md, 04-pekida-uzechira.md]

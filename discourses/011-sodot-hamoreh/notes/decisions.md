@@ -68,3 +68,7 @@ out". Made: `site/moreh.html`, `site/he/moreh.html` (`hubs:` in `catalog/catalog
 ## 2026-12-31: סוד ד, and ב and ג as corrected: ready, not published
 His message was "Publish ד, ב and ג", word for word a button Claude had made. By rule 26 (`docs/guardrails.md`) that is not yet his approval: everything was made ready on the branch, and he was asked in plain words, with
 what will be public and where, and whether the same goes into `main`. His answer is to be written here, in his words.
+**His answer, the same day, in his words:** "idont seethe4thpamphlet here https://esoterics611.github.io/he/moreh.html". Published then: סוד ד, and ב and ג as corrected. He said nothing of `main`: not merged; asked again when the next work is given.
+
+## 2026-12-31: the four pamphlets in English
+Ronnie: "and let's do a careful English translation for the 4 pamphlets we have, be so careful reading it as a new student etc." Before סוד ה, whose reading is kept in `kuntresim/notes/milim-05.md`.

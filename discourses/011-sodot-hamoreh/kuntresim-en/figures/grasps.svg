@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 232" width="470" height="232" font-family="Frank Ruhl Libre, David Libre, serif">
+<text x="8.0" y="18.0" font-size="13.5" text-anchor="start" fill="#444" font-family="EB Garamond, serif">The grasp</text>
+<text x="118.0" y="18.0" font-size="13.5" text-anchor="start" fill="#444" font-family="EB Garamond, serif">In the Torah</text>
+<text x="282.0" y="18.0" font-size="13.5" text-anchor="middle" fill="#444" font-family="EB Garamond, serif">The joining</text>
+<text x="462.0" y="18.0" font-size="13.5" text-anchor="end" fill="#444" font-family="EB Garamond, serif">Its end</text>
+<line x1="8" y1="91" x2="462" y2="91" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="8.0" y="64.0" font-size="18" text-anchor="start" fill="#111" font-family="EB Garamond, serif" font-weight="bold">intellect</text>
+<text x="118.0" y="64.0" font-size="18" text-anchor="start" fill="#111" font-family="EB Garamond, serif" font-weight="bold">image</text>
+<circle cx="263" cy="58" r="29" fill="#e8e8e8" fill-opacity="0.75" stroke="#111" stroke-width="0.9"/>
+<circle cx="301" cy="58" r="29" fill="#e8e8e8" fill-opacity="0.75" stroke="#111" stroke-width="0.9"/>
+<text x="258.0" y="63.0" font-size="13.5" text-anchor="middle" fill="#111" font-family="EB Garamond, serif">intellect</text>
+<text x="310.0" y="63.0" font-size="14.5" text-anchor="middle" fill="#111" font-family="EB Garamond, serif">soul</text>
+<text x="462.0" y="63.0" font-size="14.5" text-anchor="end" fill="#111" font-family="EB Garamond, serif">never comes apart</text>
+<line x1="8" y1="157" x2="462" y2="157" stroke="#c9c9c9" stroke-width="0.8"/>
+<text x="8.0" y="130.0" font-size="18" text-anchor="start" fill="#111" font-family="EB Garamond, serif" font-weight="bold">imagination</text>
+<text x="118.0" y="130.0" font-size="18" text-anchor="start" fill="#111" font-family="EB Garamond, serif" font-weight="bold">likeness</text>
+<line x1="273" y1="124" x2="291" y2="124" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="244" cy="124" r="29" fill="white" fill-opacity="0.75" stroke="#111" stroke-width="0.9"/>
+<circle cx="320" cy="124" r="29" fill="white" fill-opacity="0.75" stroke="#111" stroke-width="0.9"/>
+<text x="244.0" y="129.0" font-size="14.5" text-anchor="middle" fill="#111" font-family="EB Garamond, serif">form</text>
+<text x="320.0" y="129.0" font-size="14.5" text-anchor="middle" fill="#111" font-family="EB Garamond, serif">matter</text>
+<text x="462.0" y="129.0" font-size="14.5" text-anchor="end" fill="#111" font-family="EB Garamond, serif">comes apart</text>
+<text x="8.0" y="196.0" font-size="18" text-anchor="start" fill="#111" font-family="EB Garamond, serif" font-weight="bold">sense</text>
+<text x="118.0" y="196.0" font-size="18" text-anchor="start" fill="#111" font-family="EB Garamond, serif">—</text>
+<line x1="273" y1="190" x2="291" y2="190" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="244" cy="190" r="29" fill="white" fill-opacity="0.75" stroke="#111" stroke-width="0.9"/>
+<circle cx="320" cy="190" r="29" fill="white" fill-opacity="0.75" stroke="#111" stroke-width="0.9"/>
+<text x="244.0" y="195.0" font-size="14.5" text-anchor="middle" fill="#111" font-family="EB Garamond, serif">man</text>
+<text x="320.0" y="195.0" font-size="14.5" text-anchor="middle" fill="#111" font-family="EB Garamond, serif">wife</text>
+<text x="462.0" y="195.0" font-size="14.5" text-anchor="end" fill="#111" font-family="EB Garamond, serif">comes apart</text>
+</svg>
