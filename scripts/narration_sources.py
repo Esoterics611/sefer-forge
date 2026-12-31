@@ -35,17 +35,23 @@ def pages() -> dict:
     return out
 
 
-def place(n: int) -> str:
+def place(n: int, short: bool = False) -> str:
     """A section of חיי הנפש as its book counts it."""
     head = next((ROOT / "discourses/012-chayei-hanefesh/en").glob(f"{n:02}-*.md")).read_text(encoding="utf-8")
     title = re.search(r"^# (.+)$", head, re.M)[1]
     if n in (1, 2, 17, 30):
-        return title
+        return {1: "introduction", 2: "1, opening", 17: "2, opening", 30: "3, opening"}[n] if short else title
     part, secret = (1, n - 2) if n < 17 else (2, n - 17) if n < 30 else (3, n - 30)
-    return f"part {part}, secret {secret} ({title})"
+    return f"{part}:{secret}" if short else f"part {part}, secret {secret} ({title})"
 
 
 def sources(plan: dict) -> str:
+    """In full; and when that is too long to stand beside the chapters in 5000 bytes, short, with a key."""
+    full = written(plan, False)
+    return full if len(full.encode()) < 3700 else written(plan, True)
+
+
+def written(plan: dict, short: bool) -> str:
     import narration_ear as N
     order, by = [], {}
     for p in N.read(ROOT / plan["script"]):
@@ -63,7 +69,8 @@ def sources(plan: dict) -> str:
         for s, ks in secs.items():
             pp = [pages()[f"{s}.{k}"] for k in ks]
             a, z = min(x[0] for x in pp), max(x[1] for x in pp)
-            out.append(f"Chayei HaNefesh, {place(s)}, p. {a}" + (f"-{z}" if z > a else "") + ", § " + ", ".join(map(str, sorted(ks))))
+            pg = f"p. {a}" + (f"-{z}" if z > a else "")
+            out.append(f"CH {place(s, True)}, {pg}" if short else f"Chayei HaNefesh, {place(s)}, {pg}, § " + ", ".join(map(str, sorted(ks))))
         chs = []
         for at in by[c]["R"]:
             g, k = at.split(".")[:2]
@@ -72,6 +79,9 @@ def sources(plan: dict) -> str:
                 chs.append(t)
         out += chs + ((plan.get("verses") or {}).get(c) or [])
         lines.append(f"• {c}: " + "; ".join(out) + ".")
+    if short:
+        return "\n".join(lines + ["", "CH: Chayei HaNefesh by Rabbi Abraham Abulafia, part:secret, by the pages of Amnon Gross’s Hebrew edition (Jerusalem, 2001). Guide: the Guide for the Perplexed by the Rambam, part:chapter, "
+                                   "in the Hebrew of Rabbi Shmuel Ibn Tibbon. The English here is made from the Hebrew."])
     lines += ["", "Chayei HaNefesh by Rabbi Abraham Abulafia: the Hebrew edition of Amnon Gross (Jerusalem, 2001), by its pages; § is the paragraph. "
               "The Guide for the Perplexed by the Rambam: the Hebrew of Rabbi Shmuel Ibn Tibbon, by part and chapter. The English here is made from the Hebrew."]
     return "\n".join(lines)

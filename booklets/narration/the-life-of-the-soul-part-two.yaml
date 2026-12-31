@@ -1,0 +1,99 @@
+# The Life of the Soul, part two (Ronnie, 2026-12-31: "50-80 min as needed. Continue through the Life of the Soul, make many illustrations, particularly for letter manipulations").
+# חיי הנפש, secrets 3-14 of the first part and 1-11 of the second: from where the first video stopped to where Prophecy begins. The narration, its readers and its pictures: discourses/012-chayei-hanefesh/video-part-2/.
+script: discourses/012-chayei-hanefesh/video-part-2/part-2.md
+pictures: discourses/012-chayei-hanefesh/video-part-2/pictures
+title: "The Life of the Soul: Part Two"
+subtitle: "Read in English"
+series: "Rabbi Abraham Abulafia"
+lang: en
+about: >
+  “Whether he will die on the day of his death, and now he is alive; or whether he will live on the day of his death, and now he is dead?”
+
+
+  From Chayei HaNefesh, The Life of the Soul, by Rabbi Abraham Abulafia, with the words of the Rambam (Maimonides) in the Guide for the Perplexed: angels, the throne, today, the letters of the Name,
+  and who goes out of the prison house.
+tags: ["Abraham Abulafia", "Abulafia", "Chayei HaNefesh", "The Life of the Soul", "Maimonides", "Rambam", "Guide for the Perplexed", "Kabbalah", "Hebrew letters", "gematria", "soul", "Jewish wisdom", "read along"]
+hashtags: "#Abulafia #Kabbalah #Rambam"
+voice: am_michael         # only if there is no reader:
+speed: 0.92
+reader:                   # docs/narration-voice.md
+  speaker: Ryan
+  instruct: "A calm, deep, warm narrator. Smooth and connected, with steady flow and only short pauses, serious and intimate."
+  seed: 7
+  say: {}
+gaps: {sentence: 0.55, piece: 1.1, chapter: 3.0, end: 1.6}
+holds:                    # seconds a picture stands before the words, and alone after them
+  "a passing shadow": [1.2, 2.4]
+  "the angel in his work": [1.2, 2.4]
+  "three worlds": [1.2, 2.4]
+  "completed, pining, bride": [1.2, 2.4]
+  "the rider": [1.2, 2.4]
+  "two ladders": [1.2, 2.4]
+  "the camp": [1.2, 2.4]
+  "injure and loathe": [1.2, 2.4]
+  "today the world was conceived": [1.0, 3.5]
+  "in the beginning, in two heads": [1.0, 3.0]
+  "the year is one day": [1.2, 2.4]
+  "the calendar writes the seal": [1.2, 2.5]
+  "the dust and the spirit": [1.2, 2.4]
+  "ten fingers": [1.2, 2.4]
+  "Amalek and the depth": [1.2, 2.4]
+  "the scales": [1.2, 2.4]
+  "the word that strikes and heals": [1.2, 2.4]
+  "one light becomes many": [1.2, 2.4]
+  "three witnesses and a fourth": [1.2, 2.4]
+  "I will be what I will be": [1.2, 2.4]
+  "one fire, six works": [1.2, 2.4]
+  "no face and no back": [1.2, 2.4]
+  "the two denials": [1.2, 2.4]
+  "one and one": [1.2, 2.4]
+  "was, is, will be": [1.2, 2.4]
+  "half the Name is the whole Name": [1.0, 3.5]
+  "the Name in full": [1.2, 2.4]
+  "the flame of Yah": [1.2, 2.4]
+  "throne and covering": [1.2, 2.4]
+  "the word what": [1.2, 2.4]
+  "nature and the throne": [1.2, 2.4]
+  "the alef before the lamed": [1.2, 2.4]
+  "the measure of a soul": [1.2, 2.4]
+  "the turning sword": [1.2, 2.4]
+  "black fire upon white fire": [1.2, 2.4]
+  "the word I": [1.2, 2.4]
+  "engraved and freedom": [1.6, 3.5]
+  "light is sown": [1.2, 2.4]
+  "one face, many lights": [0.8, 3.0]
+  "two lights, one giver": [1.2, 2.4]
+  "two stones build two houses": [1.2, 2.4]
+  "water, water": [1.2, 2.4]
+  "a locked garden": [1.2, 2.4]
+  "out of the prison house": [1.8, 3.0]
+  "near to all who call": [1.2, 4.5]
+verses:                   # for the details of the video
+  All Are His Messengers: ["Psalms 104:4", "Genesis 2:2-3", "Bereshit Rabbah (an angel is a third of the world)"]
+  The Bride: ["Genesis 2:1", "Psalms 84:3"]
+  Two Ladders: ["Isaiah 6:1", "Ezekiel 1:26"]
+  Four Faces: ["Ezekiel 1:10", "Genesis 49:9, 49:16", "Deuteronomy 33:17", "Numbers 2"]
+  The Letters of Another Name: ["Guide 2:43", "Zechariah 11"]
+  Today: ["Rosh Hashanah 10b-11a", "the prayer of Rosh Hashanah"]
+  In Two Heads: ["Genesis 1:1"]
+  Two Lights: ["Genesis 1:16"]
+  Turning and Return: ["Ezekiel 1:14", "Psalms 19:8", "Ecclesiastes 12:7"]
+  Hands of Faith: ["Exodus 17:8-13", "Proverbs 25:3"]
+  The Tongue of the Scales: ["Sefer Yetzirah", "Proverbs 18:21", "Leviticus 26"]
+  The False Witness: ["Proverbs 26:25"]
+  Through the Name: ["Psalms 91:14", "Exodus 3:13-14"]
+  No Face and No Back: ["Exodus 33:18-23"]
+  One: ["Zechariah 14:9"]
+  The Flame in the Bush: ["Exodus 3:2", "Song of Songs 8:6-7"]
+  The Covering: ["Isaiah 66:1", "Exodus 3:6, 3:13"]
+  The One Before All: ["Deuteronomy 32:21", "Hosea 2:1"]
+  The Two Who Walk with You: ["Genesis 3:24"]
+  The Finger of God: ["Exodus 31:18, 32:16, 20:2", "Eruvin 54a (engraved, freedom)"]
+  The Hidden Light: ["Genesis 1:5", "Psalms 97:11", "Proverbs 4:18"]
+  To Understand Is to Praise: ["Psalms 4:5"]
+  Stones of Pure Marble: ["Chagigah 14b", "Sefer Yetzirah (two stones build two houses)", "Ezekiel 36:26"]
+  A Locked Garden: ["Song of Songs 4:12", "Genesis 2:15"]
+  To All Who Call: ["Psalms 145:18"]
+speakers: {A: "Abulafia", R: "The Rambam"}
+say:
+  Abulafia: Ahboo-lahfia

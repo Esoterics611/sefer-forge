@@ -84,7 +84,7 @@ class AlefLamed(Kit):
         self.ch(cv, "ל", xl + (xa - xl) * k, y + lift, S, a * th, col)
         for i in range(3):                                        # three tens, that become the thirty
             v = ease((t - self.three - .45 * i) / .6)
-            xx = xl + 40 - i * 170
+            xx = xl - 25 - i * 165
             self.ch(cv, "י", xx + (xl - xx) * th, 520 - 30 * np.sin(np.pi * th), 200, a * v * (1 - th), GOLD)
             self.en(cv, "10", xx, 610, 46, a * v * (1 - ease(th / .4)))
         self.en(cv, "1", xa, 660, 54, a * f * (1 - ease((t - self.rev) / .4)))
@@ -99,9 +99,8 @@ class InFull(Kit):
 
     def setup(self):
         t = self.t
-        self.full = t("when it is spoken in full") - .3
+        self.full = t("when each of its letters") - .2
         self.blood = t("in number to blood") - .2
-        self.write = t("Write the Name of God") - .1
         self.g, self.lo = soft(C, 330, 760, 260), soft(C, 700, 330, 180)
         self.x0, self.x1 = self.row("יהוה", C, 260), self.row(self.FULL, C, 210)
 
@@ -348,12 +347,15 @@ class Times(Kit):
     def draw(self, cv, t):
         a, k = self.whole(t, 1.0), ease((t - self.come) / max(2.5, self.no - self.come + 1))
         self.glow(t, a, (self.g, .3 + 1.7 * k))
+        self.line(cv, C + 800, 690, C + 800 - 1600 * ease((t - self.come) / max(2.5, self.no - self.come + 1)), 690, a * .8, 4, GOLD)
+        x0 = C + 800 - 1600 * float(np.clip((t - self.come) / max(2.5, self.no - self.come + 1), 0, 1))     # one light goes by all three, and is the same
         for i, (w, e, t0) in enumerate(self.w):
             v = ease((t - t0) / .7)
-            x = C + (1 - i) * 560 * (1 - k)
-            hot = np.exp(-max(0, t - t0 - .6) / 1.2)
-            self.word(cv, w, x, 500 + 30 * k, 230 + 100 * k, a * v * (1 - .42 * k), mix(GOLD, WHITE, max(.7 * hot, .5 * k)), .35 + .3 * k)
-            self.en(cv, e, x, 610, 58, a * v * (1 - ease(k / .5)))
+            x = C + (1 - i) * 560
+            hot = max(np.exp(-max(0, t - t0 - .6) / 1.2), float(np.exp(-((x0 - x) / 190) ** 2)) * (t > self.come), ease((t - self.no) / 1.2))
+            self.word(cv, w, x, 500, 240, a * v, mix(GOLD, WHITE, .7 * hot), .3 + .3 * hot)
+            self.en(cv, e, x, 610, 58, a * v)
+        self.orb(cv, x0, 690, 17, a * ease((t - self.come + .6) / .6), GOLD, 4)
 
 
 class Measure(Kit):
@@ -460,7 +462,7 @@ class Many(Kit):
     """16.3 (the book's figure n16_minhag): one nation becomes two, and more; each with a colour of its own."""
     def setup(self):
         t = self.t
-                self.sp = [t("they receive its opposite"), t("to be divided into two nations"), t("whose opinions are opposites") + .4, t("Until the nations hate") - .3, t("had become two kinds") - .2]
+        self.sp = [t("they receive its opposite"), t("to be divided into two nations"), t("whose opinions are opposites") + .4, t("Until the nations hate") - .3, t("had become two kinds") - .2]
         self.col = [(230, 198, 134), (150, 184, 208), (214, 120, 92), (166, 190, 120), (190, 150, 200), (226, 170, 90), (120, 180, 176), (206, 140, 150)]
         self.g = soft(C, 440, 560, 320)
 
@@ -486,7 +488,7 @@ class Many(Kit):
             r = 46 - 24 * k[3] - 8 * k[2]
             self.orb(cv, x, y, r / (1 + 1.6 * (1 - max(k[1], .0)) * 0), a / (1 if k[1] > .2 else 8 ** (1 - k[1] * 5) if k[1] < .2 else 1), c, 3)
         if k[1] < .2:
-            self.orb(cv, C, 440, 48, a * (1 - k[1] * 5), GOLD, 4)
+            self.orb(cv, C, 440, 44, a * (1 - k[1] * 5), GOLD, 1.9)
         if k[4] > 0:                                              # and between them it is dark
             for i in range(8):
                 for j in range(i):

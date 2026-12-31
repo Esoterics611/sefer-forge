@@ -178,7 +178,7 @@ class Camp(Kit):
         t = self.t
         self.w = [("אריה", "Judah", "lion", C + 610, 470, t("The lion is Judah")), ("שור", "Joseph", "ox", C - 610, 470, t("The ox is Joseph")),
                   ("נשר", "Reuben", "eagle", C, 760, t("The eagle")), ("אדם", "Dan", "man", C, 190, t("And the form of man") if self.has("And the form of man") else t("form of man"))]
-        self.names = t("Now Dan is in the north") - .2
+        self.names = t("Dan is in the north") - .2
         self.dirs = [t("Judah is in the east"), t("Joseph’s banner"), t("Reuben is in the south"), t("Dan is in the north")]
         self.holy, self.all = t("is holy") - .5, t("were gathered into") - .2
         self.gc, self.gt = soft(C, 460, 260, 170, 1.8), soft(C, 150, 300, 160, 1.8)

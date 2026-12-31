@@ -23,7 +23,7 @@ A 17.3: And how can anyone think that he will eat of the apples of the Garden of
 
 A 17.3: In the World to Come there is no eating, and no drinking. But the righteous sit with their crowns on their heads, and take delight in the splendor of the Shechinah.
 
-What is it, then, that lives? To answer, he begins far from it, with everything there is.
+What is it, then, that lives? To answer, we begin far from it, with everything there is.
 
 # All Are His Messengers
 
@@ -103,7 +103,7 @@ R 1.46.2: You will say to him: Yes, without doubt. And what is the proof? This m
 
 R 1.46.2: And he does not give it, but scolds him, and drives him off with words. And if it were not for the fear of the king, the poor man would be quick to kill him, or to push him away, and take the money that is in his hand. And this is a proof that this land has a king.
 
-So it is with the world. There is order in it; and He who is the cause of the order is not seen.
+Nobody has shown you the king. But there is order in the land, and the fear of him is its cause.
 
 # Two Ladders
 
@@ -131,7 +131,9 @@ A 5.7: Beneath the throne is a firmament; and beneath the firmament are four liv
 
 A 5.7: The lion is Judah: Judah is a lion’s cub. The ox is Joseph: His firstborn ox, majesty is his. The eagle, that flies in the air, is like Reuben, who goes upward. And the form of man is the form of judgment: Dan shall judge his people.
 
-A 5.8: These are the four camps of Israel in the desert. Dan is in the north, and Reuben is in the south. Judah is in the east, and Joseph’s banner is in the west. But the camp of the Levites is holy; and it is within the camps.
+These are the four camps of Israel in the desert.
+
+A 5.8: Dan is in the north, and Reuben is in the south. Judah is in the east, and Joseph’s banner is in the west. But the camp of the Levites is holy; and it is within the camps.
 
 A 5.7: And the forms of all the living beings were gathered into the form of man.
 
@@ -173,7 +175,7 @@ A 6.5: There is no doubt, then, that when we say, Today the world was conceived,
 
 A 6.9: Today the world was conceived: it points to the world of swiftness.
 
-The letters are the same, every one of them. The world is not a thing that was made once, and stands.
+The letters are the same, every one of them.
 
 [dark]
 
@@ -305,7 +307,7 @@ A 6.18: And with one short word God frightened His people: I too will do this to
 
 [picture: the word that strikes and heals | the one short word is struck dark ten times, and then the same word, not another, is lit]
 
-The word is: too. And in the holy tongue it is also the word for anger.
+The word is: too. And in the holy tongue the same word means anger.
 
 A 6.18: He mentioned it ten times for evil. And He came back, and taught that as He strikes with this word, so He heals with it.
 
@@ -341,7 +343,7 @@ A 10.9: What is sensed, and what is understood, and what is received: these thre
 
 A 10.6: But imagination is, most of the time, a false witness. If it testifies to a thing, and the intellect or the sense affirms it, then its words are believed; and if not, not.
 
-A 10.6: And if it testifies alone, Solomon said of it: When it makes its voice gracious, do not believe it, for seven abominations are in its heart.
+A 10.6: And if it testifies alone, hold to what Solomon said of a hater: When he makes his voice gracious, do not believe him, for seven abominations are in his heart.
 
 [dark]
 
@@ -399,7 +401,7 @@ R 1.37.3: My face shall not be seen, means: the truth of My existence, as it is,
 
 R 1.38.2: You shall see My back, means: you will grasp what follows after Me, and is likened to Me, and comes of necessity from My will; that is, all that I have created.
 
-And Abulafia finds the same in the Name itself.
+He is not a body, and not a power in a body. And this Abulafia finds in the Name itself.
 
 [picture: the two denials | the twelve orders of the Name are counted, and the sum parts into two equal halves, and each half is a sentence]
 
@@ -421,7 +423,7 @@ A 13.5: Eight for heaven, and four for earth; and One leads them all.
 
 [dark]
 
-[picture: was, is, will be | the three words for the three times come one over another, and they do not hide each other]
+[picture: was, is, will be | three words for three times stand apart, and one light goes by all of them and is the same]
 
 A 13.7: He was, and is, and will be. He was before man, and is with man, and will be after man. He was before the world, and is with the world, and will be after the world.
 
@@ -451,7 +453,7 @@ The two are four and one. They make five; and five is the letter that was missin
 
 A 13.4: Matter is not found without form, and form is not found without matter. Each of them is half of existence. And if one half is found, the other half is found with it, by necessity.
 
-What is seen is half. And where it is, the hidden half is there.
+A 13.4: And therefore half of it is as all of it.
 
 # The Flame in the Bush
 
@@ -459,9 +461,9 @@ A 12.6: At the bush was the beginning of Moses’ prophesying, and it came to hi
 
 [picture: the Name in full | each letter of the Name is written out by its own name, and what they come to is the word for blood]
 
-A 12.6: And so the Name, when it is spoken in full, comes in number to blood: the blood of the redemption.
+A 12.6: And so the Name, when each of its letters is said in full, comes in number to blood: the blood of the redemption.
 
-Every letter has a name of its own. Write the Name of God by the names of its letters, and add them all.
+Every letter has a name of its own. By the names of its four letters, the Name is forty four; and so is blood.
 
 [dark]
 
@@ -505,7 +507,7 @@ Elohim is the name that is read as God. The word what, by the names of its two l
 
 A 12.8: Nature is Elohim. And the throne is nature; upon it dwells the glory.
 
-Elohim, nature, the throne: one number, eighty six. So Elohim is not His own Name, but the name of His throne. And we have heard that the throne does not carry Him, and that its word is also a covering.
+Elohim, nature, the throne: one number, eighty six. By this name, he says, the throne is meant. And we have heard that the throne does not carry Him, and that its word is also a covering.
 
 [dark]
 
@@ -547,7 +549,7 @@ A 13.7: And perhaps the soul is worthy, and will be found guilty by her deeds. A
 
 A 18.2: Man is one who has opposites in him. And his two powers are his two inclinations. And they are called angels who accompany a man, a good one and an evil one; and each forces the other.
 
-[picture: the turning sword | one blade of fire turns, and shows now a bright side and now a dark one, and never the two together]
+[picture: the turning sword | one blade of flame turns, and shows now a bright side and now a dark one, and never the two together]
 
 A 18.2: They are called cherubs, that turn about in the flame of the turning sword, looking face to face; and the intellect decides between them.
 
@@ -613,7 +615,7 @@ A 18.4: And another sees it by the light of the sun, on a day of cloud and mist;
 
 [dark]
 
-A 18.4: All these are ranks of those who fear God. But the rest of the people, who keep the commandments not for their own sake, are like one who sees the form of a man’s face in his dream. And that form has no being at all, but in the thought of the imagination alone.
+A 18.4: All these are ranks of those who fear God. But the rest, like most of the wise of our generation, who keep the commandments not for their own sake, are like one who sees the form of a man’s face in his dream. And that form has no being at all, but in the thought of the imagination alone.
 
 # To Understand Is to Praise
 
@@ -653,7 +655,9 @@ A 25.2: What God created, He created so, face and back. The heavens are the face
 
 A 26.2: But water, as it is pronounced, is: Water, water; for it is doubled.
 
-Write the word water by the names of its letters, and it has the number of water two times. There is an upper water, and a lower; and he is warned not to say that they are one.
+Write the word water by the names of its letters, and it has the number of water two times.
+
+A 25.4: Do not say of these stones that their waters are equal: the lower in the upper, and the upper in the lower.
 
 [dark]
 
@@ -671,13 +675,13 @@ A 27.2: And in the garden they sow and plant many kinds of growing things. And t
 
 [dark]
 
-And how does a man come into the garden? The Sages said of Adam, that God lifted him up. And the Rambam explains:
+And of Adam, who was set in the garden, the Sages said that God lifted him up. The Rambam explains:
 
 R 2.30.26: This is not to say that He lifted him from one place, and set him down in another; but that He lifted the rank of his being.
 
 # Out of the Prison House
 
-And so he comes back to what he asked: who is alive.
+And so we come back to what was asked: who is alive. Abulafia says:
 
 A 18.5: Whatever is understood has a share in the World to Come, but only in potential. If from being understood it has become one who understands, it rises.
 
