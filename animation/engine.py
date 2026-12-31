@@ -231,6 +231,12 @@ class Kit(Base):
         cv.drawOval(self.sk.Rect.MakeLTRB(float(x - rx), float(y - ry), float(x + rx), float(y + ry)), self.paint(col, al, blur, w))
 
 
+def rolled(n, off, h=880):
+    """h rows of a tall field of noise, moved by `off` rows and turned back at its ends, so that no seam is ever seen."""
+    m = len(n)
+    return n[np.abs((np.arange(h) + int(off)) % (2 * m - 2) - (m - 1))]
+
+
 def flames(n1, n2, t, tall, h=880):
     """Fire along the foot of the picture, `tall` rows high at the most."""
     y = np.arange(h)
@@ -287,6 +293,12 @@ class Engine(Kit):
         elif kind == "kamatz":
             self.line(cv, x - 42 * k, y + 56 * k, x + 42 * k, y + 56 * k, al, 15 * k, col)
             self.line(cv, x, y + 60 * k, x, y + 84 * k, al, 13 * k, col)
+        elif kind == "segol":
+            d(x - 30 * k, y + 56 * k, 12)
+            d(x + 30 * k, y + 56 * k, 12)
+            d(x, y + 88 * k, 12)
+        elif kind == "patah":
+            self.line(cv, x - 42 * k, y + 60 * k, x + 42 * k, y + 60 * k, al, 15 * k, col)
         elif kind == "shuruk":
             for i in (-1, 0, 1):
                 d(x - 34 * k * i, y + (66 + 20 * -i) * k, 11)

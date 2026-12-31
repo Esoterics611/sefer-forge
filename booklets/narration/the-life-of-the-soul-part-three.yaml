@@ -1,0 +1,122 @@
+# The Life of the Soul, part three: the third part of חיי הנפש whole (chapters 30-40), from where Prophecy ends to the end of the book (Ronnie, 2026-12-31: "about an hour, a little more ... the chosen narration ... reusing components").
+# The narration, its two readers and its pictures: discourses/012-chayei-hanefesh/video-part-3/. The pictures stand on animation/.
+script: discourses/012-chayei-hanefesh/video-part-3/part-3.md
+pictures: discourses/012-chayei-hanefesh/video-part-3/pictures
+title: "The Life of the Soul: Part Three"
+subtitle: "Read in English"
+series: "Rabbi Abraham Abulafia"
+lang: en
+about: >
+  “Awake, and do not, I pray, love slumber. Is there not much sleep beneath the earth?”
+
+
+  The last part of Chayei HaNefesh, The Life of the Soul, by Rabbi Abraham Abulafia, with the words of the Rambam (Maimonides) in the Guide for the Perplexed: the light that comes down and the soul that goes back up,
+  Jacob and Esau in one man, the trial of Abraham, and what it is to serve from love.
+tags: ["Abraham Abulafia", "Abulafia", "Chayei HaNefesh", "The Life of the Soul", "Maimonides", "Rambam", "Guide for the Perplexed", "Kabbalah", "Binding of Isaac", "Jacob and Esau", "Hebrew letters", "soul", "Jewish wisdom"]
+hashtags: "#Abulafia #Kabbalah #Rambam"
+search: "Kabbalah in English"
+thumb: {picture: six wings, at: 36}      # the moment of the video on its thumbnail, the title under it
+read:                     # the work on the site, in the first lines of the details (docs/youtube-publishing.md)
+  work: chayei-hanefesh
+  line: "Rabbi Abraham Abulafia’s Life of the Soul, the whole book in English and Hebrew, free to read:"
+voice: am_michael         # the original narrator, whole passages (docs/narration-voice.md)
+speed: 0.92
+whole: true
+gaps: {sentence: 0.40, piece: 1.0, chapter: 3.0, end: 1.6}
+holds:                    # seconds a picture stands before the words, and alone after them
+  "the light comes down": [1.2, 3.5]
+  "she goes up": [1.2, 3.5]
+  "the yoke is a chain of gold": [1.2, 2.6]
+  "the eye of the bat": [1.2, 2.6]
+  "the crucible": [1.2, 2.6]
+  "the joining of the letters is seventy tongues": [1.2, 2.6]
+  "measure for measure": [1.2, 2.6]
+  "an elder has acquired": [1.2, 2.6]
+  "two lights in one womb": [1.2, 2.6]
+  "smooth, and a portion": [1.2, 2.6]
+  "the house of Jacob in one man": [1.2, 2.6]
+  "the dew that does not come down": [1.2, 2.6]
+  "one root, two words": [1.2, 2.6]
+  "golden apples in silver": [1.8, 3]
+  "the lamp in the chambers": [1.2, 2.6]
+  "the wood becomes a chair": [1.2, 2.6]
+  "a grain of wheat": [1.4, 3.5]
+  "the key of thought": [1.2, 2.6]
+  "the eagle drops": [1.2, 2.6]
+  "six wings": [1.6, 3.5]
+  "the point moves the letter": [1.2, 2.6]
+  "this from this": [1.2, 2.6]
+  "Shaddai is written on the head and the hand": [1.2, 2.6]
+  "head and hand are prayer": [1.2, 2.6]
+  "the dust is the intellect": [1.2, 3.5]
+  "a son of the earth": [1.2, 2.6]
+  "the asking comes to rest": [1.4, 4]
+  "one ladder, two ends": [1.2, 2.6]
+  "the spring waters every side": [1.2, 2.6]
+  "three things that endure": [1.2, 2.6]
+  "found with the one who finds": [1.2, 2.6]
+  "the child and the world": [1.4, 3.5]
+  "the cloud before the sun": [1.2, 2.6]
+  "three springs of speech": [1.2, 2.6]
+  "inclinations, formed things, pictures": [1.2, 2.6]
+  "the angel and the Satan": [1.2, 2.6]
+  "the names open": [1.2, 2.6]
+  "the soul tells the angel": [1.2, 2.6]
+  "a trial is a banner": [1.2, 2.6]
+  "two loves on the scales": [1.4, 3.5]
+  "from the strait to the open": [1.2, 2.6]
+  "their inclination under their Maker": [1.2, 2.6]
+  "the heart is a king at war": [1.2, 2.6]
+  "six names say day and night": [1.2, 2.6]
+  "the pillar of cloud and the pillar of fire": [1.6, 3]
+  "a garment with no one in it": [1.4, 4]
+  "three in one seeing": [1.2, 2.6]
+  "one road between you and God": [1.4, 3.5]
+  "it goes down to the hand": [1.2, 2.6]
+  "completed, and pines": [1.2, 2.6]
+  "three become one": [1.4, 3.5]
+  "she is in the light she was hewn from": [1.4, 6]
+verses:                   # for the details of the video
+  "I Will Hide My Face": ["Deuteronomy 31:16-18"]
+  "He Has Acquired": ["Deuteronomy 32:7"]
+  "Two Brothers in One Womb": ["Genesis 25:22-26"]
+  "The Hand on the Heel": ["Genesis 25:26-32", "Deuteronomy 32:9"]
+  "Dew from Over Him": ["Genesis 27:27-39"]
+  "What God Asks For": ["Exodus 20:2-3"]
+  "Golden Apples": ["Proverbs 25:11"]
+  "She Who Searches": ["Proverbs 20:27"]
+  "What Is Put Together": ["Ezekiel 1"]
+  "Lion, Ox, Eagle, Man": ["Ezekiel 1:10"]
+  "With Two It Covers Its Face": ["Isaiah 6:2"]
+  "The Dust Is the Intellect": ["Genesis 3:19"]
+  "Whose Son Is He?": ["Berakhot 7a", "Genesis 47:9"]
+  "In Whose Hand": ["Berakhot 33b", "Exodus 3:14"]
+  "If You Think It Is Chance": ["Leviticus 26:21-28", "Jeremiah 5:3"]
+  "Camel, Serpent and Rider": ["Pirkei de-Rabbi Eliezer, by the Guide 2:30"]
+  "What the Soul Tells the Angel": ["Kohelet Rabbah, by the Guide 2:6"]
+  "A Banner": ["Genesis 22:1", "Exodus 20:17"]
+  "The Imagination Speaks in Verses": ["Genesis 9:6, 22:2", "Exodus 20:13"]
+  "A King at War": ["Leviticus 16:8", "Deuteronomy 30:19"]
+  "No Story for Nothing": ["Exodus 14:19-21", "the Ramban, introduction to the Torah"]
+  "Cloud and Fire": ["Exodus 13:21", "Psalms 139:12"]
+  "She Pines": ["Exodus 31:17-18", "Psalms 84:3"]
+  "Life Is the Truth": ["Deuteronomy 30:15, 30:19", "Proverbs 23:23"]
+speakers: {A: "Abulafia", R: "The Rambam"}
+say:
+  Abulafia: Ahboo-lahfia
+  Rambam: Rahmbahm
+  Maimonides: My-monideez
+  Rav: Rahv
+  Shechinah: Sheh-kheena
+  Samael: Sah-mah-el
+  Adonai: Ahdo-nye
+  Shaddai: Shah-dye
+  Dalet: Dah-let
+  Yud: Yood
+  Nahman: Nahkh-mahn
+  tefillin: tefill-in
+  mezuzah: mezzoo-zah
+  Isaiah: Eye-zay-ah
+  Onkelos: Onkelos
+  Azazel: Ah-zah-zel
+  as one who lives: as one who livz

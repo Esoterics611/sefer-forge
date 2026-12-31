@@ -108,7 +108,7 @@ class Voice:
         ids = [0, *(self.k.tokenizer.vocab[c] for c in ph), 0]
         wav, dur = self.sess.run(None, {"input_ids": np.array([ids], np.int64), "style": self.style[len(ids) - 2].reshape(1, 256).astype(np.float32),
                                         "speed": np.array([self.speed], np.float32)})
-        wav, dur = wav[0], dur[0]
+        wav, dur = wav[0], np.maximum(1, np.round(dur[0]))            # it speaks each sound for a whole number of steps: counted unrounded, the last words of a long passage came .4 s late (2026-12-31)
         edge = np.concatenate([[0], np.cumsum(dur)]) * HOP / RATE
         # the silence the model leaves before and after: cut to a breath
         loud = np.flatnonzero(np.abs(wav) > 0.01)

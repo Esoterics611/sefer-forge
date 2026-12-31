@@ -128,8 +128,9 @@ def check(path: Path) -> tuple[list[str], list[str]]:
                     e(p, "says again what was just said")
         last = p
     ours = sum(len(words(p["text"])) for p in spoken if p["kind"] == "ours")
-    if ours / said > SHARE and not explain:
-        err.append(f"ours is {ours / said:.0%} of what is said (at most {SHARE:.0%})")
+    share = head.get("ours", SHARE * 100) / 100                # `ours: 35` in the front matter, with its reason: a listener asked for words to be explained
+    if ours / said > share + .005 and not explain:
+        err.append(f"ours is {ours / said:.0%} of what is said (at most {share:.0%})")
     for c, n in chapter_words.items():
         note.append(f"{n / head.get('wpm', WPM):5.1f} min  {n:5} words  {c}")
         if n / head.get('wpm', WPM) > CHAPTER:

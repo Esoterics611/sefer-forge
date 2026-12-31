@@ -183,8 +183,8 @@ class Bridges(Names):
         a = self.whole(t, 1.1, 1.8)
         s = float(ease((t - self.sea) / 2.0))
         wl = float(ease((t - self.walls) / 1.5))
-        y = np.arange(880)
-        n = self.n1[(y + int(t * 34)) % 1760] * .6 + self.n2[(y + int(t * 60)) % 1760] * .4
+        turn = lambda n, v: n[np.abs((np.arange(880) + int(t * v)) % 3518 - 1759)]       # turned back at its ends: no seam      # noqa: E731
+        n = turn(self.n1, 34) * .6 + turn(self.n2, 60) * .4
         img = (self.wall * self.top * (.35 + 1.1 * n))[:, :, None] * np.array([118, 84, 40], np.float32) * s * (1 + .35 * wl)
         img += (self.ground * (.35 + .65 * self.dep))[:, :, None] * np.array([18, 30, 42], np.float32) * s
         img += self.g[:, :, None] * np.array([40, 84, 128], np.float32) * s
