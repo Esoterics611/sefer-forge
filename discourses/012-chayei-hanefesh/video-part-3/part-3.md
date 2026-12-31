@@ -699,7 +699,7 @@ A 37.7: To one who understands: the imagining power too will be called an angel,
 
 # With Two It Covers Its Face
 
-Isaiah saw angels of fire over the throne, the seraphim, each with six wings.
+But there are angels too that are no power in man, and have no body. Isaiah saw them over the throne: the seraphim, each with six wings.
 
 [picture: six wings | wings of light, two folded over a brightness at the top, two folded over a brightness at the foot, and two open wide between them, that beat]
 
@@ -945,7 +945,7 @@ A 40.7: And He is not grasped by us except out of His works. And His works are n
 
 So how can a man love what he cannot see? He looks at what was made, and he understands. And as much as he understands, he loves.
 
-R 3.51.10: Love is by the measure of the grasp, and after love will come that service.
+R 3.51.10: Love is by the measure of the grasp, and after love will come the service that is in the heart.
 
 # She Pines
 
@@ -971,7 +971,7 @@ A 40.8: Desire brings a man to the longing to learn, and learning to speech, and
 
 The first step is not learning. It is desire. And the last?
 
-A 40.8: And intellect to prophecy, and prophecy to finding favor, and finding favor to life eternal, which is the end of man and the end of existence.
+A 40.8: And intellect to prophecy, and prophecy to finding favor, and finding favor to life eternal, which is the purpose of man, and the purpose of existence.
 
 And how much desire does such a road ask?
 

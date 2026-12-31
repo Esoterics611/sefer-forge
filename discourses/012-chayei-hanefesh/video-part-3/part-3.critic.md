@@ -80,3 +80,13 @@ Of the rebuilt narration (1034 lines), 2026-12-31: only what changed, and what n
 | 286, "To teach the true intention in them." | wording (hangs on nothing) | After the dark it is half a sentence. It belongs to: "**בא מלת סתרי משותפת לשני העניינים**, להורות אמיתת הכוונה בהם". | "The one word is shared by the two senses, to teach the true intention in them." | entered |
 
 Checked again and standing: "return to the mind from which he was taken" (500); "the powers in Abraham tried him" (760); "one word is to complete, and to pine" (992); matter and form, potential and act as explained (336, 340); the Name and its flow (304); the tie of the two inclinations, angels and powers (222); the six names and the pillars (870-890).
+
+## Third reading
+
+Of the eight places the second hearing changed, 2026-12-31. Three faults, entered the same day; the rest stands.
+
+| line | what was wrong | done |
+|---|---|---|
+| "Isaiah saw angels of fire" | after "the imagining power will be called an angel", the seraphim were heard as powers in man (Guide 1.43.5, 1.49) | entered |
+| "the end of man and the end of existence" | heard as man and the world ceasing; תכלית | entered: the purpose |
+| "that service" | nothing before it says which; "זו עבודה שבלב" | entered |
