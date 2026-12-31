@@ -62,3 +62,4 @@ p:has(> img:only-child) { text-align: center; margin: 2mm 0 5mm; break-inside: a
 .back .qr { width: 20mm; }
 .back .bn { font-size: 13pt; }
 .back .tg { font-size: 10pt; }
+/* the grays of the front picture of secret 5, letter after letter lighter (scripts/moreh-figures.py, tenuah): #3c3c3c #666666 #8c8c8c #adadad */
