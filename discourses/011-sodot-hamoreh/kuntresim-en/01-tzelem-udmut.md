@@ -1,5 +1,7 @@
 # Image and Likeness
 
+<style>.nusach p { line-height: 1.37 !important; } .src { line-height: 1.35 !important; } .biur { line-height: 1.32 !important; margin-bottom: 2.5mm !important; } .nusach { margin-bottom: 2mm !important; } .src { margin-bottom: 2.4mm !important; } h3 { margin: 4.4mm 0 1.8mm !important; }</style>
+
 ### Shape and Image
 
 > I say that the form as most people know it, which is the figure of a thing and its shape, has a name of its own in Hebrew: תואר, “shape.” Scripture says, “beautiful of shape and beautiful to look at” (Genesis 39:6) … And this is a name that is never used of God, blessed be He … {{moreh 1.1.4}}
@@ -75,7 +77,7 @@ And the secret of צלם ודמות (image and likeness) is in number דורות
 - **616** = צלם ודמות (image and likeness) · דורות (generations) · למוד מצות (the study of the commandments)
 :::
 
-![](figures/lamud.svg){height=39mm}
+![](figures/lamud.svg){height=35mm}
 
 ### Likeness
 
@@ -100,7 +102,7 @@ For the Rambam both words, image and likeness, are said of one thing, of the int
 @- nefesh 3.1
 
 @nefesh 3.2 עד: שנברא בצלם אלהים
-This is the root of the secret of image and likeness, with a study of the matter they share in the Torah. It said, “Let us make man in our image, after our likeness” (Genesis 1:26). It said “in the image of God” (Genesis 1:27) and “in the likeness of God” (Genesis 5:1), and it said “He made him” and “He created him.” And it said, “Whoever sheds the blood of man, by man shall his blood be shed” (Genesis 9:6), and gave the reason: that he was created in the image of God.
+This is the root of the secret of image and likeness, with a study of what they share in the Torah. It said, “Let us make man in our image, after our likeness” (Genesis 1:26). It said “in the image of God” (Genesis 1:27) and “in the likeness of God” (Genesis 5:1), and it said “He made him” and “He created him.” And it said, “Whoever sheds the blood of man, by man shall his blood be shed” (Genesis 9:6), and gave the reason: that he was created in the image of God.
 
 @nefesh 3.2 עד: הנה הבריאה נזכרת על הכל ועל החלק
 Now the word “create” comes for the whole. First it said, “God created the heavens and the earth” (Genesis 1:1). And the word “create” comes for one part among the living creatures: “And God created the great sea monsters” (Genesis 1:21). So creation is mentioned for the whole and for the part.
@@ -214,7 +216,7 @@ And these two joinings alone are the act of God, but the third joining is an act
 **the third joining**: here it is the one he named first, a man and his wife.
 :::
 
-![](figures/grasps.svg){height=46mm}
+![](figures/grasps.svg){height=41mm}
 
 ### Man in the Eye, in the Water, and in the Intellect
 

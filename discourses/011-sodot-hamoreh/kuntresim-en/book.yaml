@@ -41,7 +41,7 @@ backs:
         breaks: ["inasmuch as", "and in His"]
       - at: nefesh 3.4
         text: "The meaning of “image” (צלם) is the form of the intellect, and the meaning of “likeness” (דמות) is the imagining of knowledge"
-        breaks: ["and the meaning"]
+        breaks: ["and the meaning", "is the imagining"]
     qr: "qr-sefer-forge.svg"
     brand: "Sefer Forge"
     tagline: "The inner Torah, explained with precision and studied with life"

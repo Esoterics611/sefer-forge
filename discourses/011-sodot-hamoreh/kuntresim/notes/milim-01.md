@@ -86,7 +86,7 @@ everyday Hebrew. What was not found is at the end.
 - **"צבאות מעלה ומטה"** (חיי הנפש 3.4): "all that are in heaven and on earth", by Genesis 2:1. Elsewhere he calls the powers in bodies צבאות (חיי הנפש 29.8).
 
 ## Not found, and left with nothing under it on the page
-- **"ועליהם בנה חדרי בינה"** (סתרי תורה 3.4): who built, and what the chambers are. Searched in all of his works in the library, twice; the phrase stands only here.
+- **"חדרי בינה"** (סתרי תורה 3.4): what the chambers are. "בנה" is a call to the reader, as he closes elsewhere: “ובנה לך היכל וארמון” {{sitrei 29.21}}, “ובנה עליו כל בניין” {{nefesh 10.7}}, “ועל זה תבנה השאר” {{sitrei 3.3}} (settled 2026-12-31 by the critic of the English).
 - **"והמציאות"** (סתרי תורה 3.4), one of four likenesses to the Creator, beside "הנצחות": no words of his on what it is here.
 
 ## For whoever goes on (the critic, 2026-12-30)

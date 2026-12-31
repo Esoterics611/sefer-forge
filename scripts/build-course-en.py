@@ -517,6 +517,14 @@ def main(argv: list[str]) -> int:
             print("no page found for: " + "; ".join(t for (_, t), p in zip(toc, want) if not p))
         pdf, _ = build(folder, None, want, False)
     print(f"→ {pdf.relative_to(ROOT)}")
+    if chapter is not None:                            # nothing of the cover runs over, and nothing of it is cut off
+        import pymupdf
+        with pymupdf.open(pdf) as d:
+            first, second = d[0].get_text().split(), d[1].get_text().split()
+        own = (yaml.safe_load((folder / "book.yaml").read_text(encoding="utf-8")).get("covers") or {}).get(chapter, {}).get("line")
+        if second[:1] not in (["Secret"], ["The"]) and WOVEN[0] or own and cite(*own["at"].split()).split()[-1] not in first:
+            print(f"  the cover runs over its page: page 2 opens “{' '.join(second[:6])}”")
+            return 1
     if yaml.safe_load((folder / "book.yaml").read_text(encoding="utf-8")).get("keep_pdf") and (chapter is None or WOVEN[0]) and not B.DRAFT:
         (folder / "pdf").mkdir(exist_ok=True)
         shutil.copyfile(pdf, folder / "pdf" / pdf.name)
