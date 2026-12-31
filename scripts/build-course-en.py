@@ -246,6 +246,8 @@ def check(path: Path, theirs: dict[str, str] | None = None) -> list[str]:
             continue
         out += [f"{path.name}: {b['at']}: {x}" for x in tanakh.wrong_places(b["body"], src[start:end])]
         n, m = len(re.findall("[א-ת\"']+", re.sub(r"\([^)]*\)", " ", src[start:end]))), len(b["body"].split())
+        if re.search(r"(?m)^(?:[=~#>|]|@@)|(?: |^)=\d+\.\d+:|\{\{", b["body"]):
+            out.append(f"{path.name}: {b['at']}: a working mark left in the English: “{b['body'][:60]}”")
         if not b["body"].strip():
             out.append(f"{path.name}: {b['at']} … {b['upto'] or 'end'}: no English under it")
         elif n >= 12 and not RATIO[0] <= m / n <= RATIO[1]:
@@ -369,6 +371,7 @@ def chapter_html(md: Path, over: str | None, pictures: bool = True) -> tuple[str
     text = "\n\n".join(out)
     text = re.sub(r"(?<=[א-ת])\"(?=[א-ת])", "״", re.sub(r"(?<=[א-ת])'(?![a-z])", "׳", text))      # gershayim and geresh inside Hebrew words, never curled
     text = in_order(text)
+    text = text.replace("سسس", B.WAVE)                 # the trembling blast of the shofar, as he draws it
     text = B.REF.sub(lambda r: f"[({small(cite(r[1], r[2], r[3]))})]{{.cite}}", text)
     text = re.sub(r'\[(“[^”]*”)\]\{he="[^"]*" at="(\w+) ([\d.]+)(?:-[\d.]+)?"\}', lambda m: f"{m[1]} [({small(cite(m[2], m[3]))})]{{.cite}}", text)
     body = subprocess.run(["pandoc", "-f", "markdown", "-t", "html5", "--wrap=none"], input=text, capture_output=True, text=True, check=True).stdout
@@ -378,7 +381,7 @@ def chapter_html(md: Path, over: str | None, pictures: bool = True) -> tuple[str
     body = re.sub(r'<table style="[^"]*"', "<table", body)
     body = re.sub(r'(<p>(?:(?!</p>).)*:</p>)\s*(<div class="(?:src|heshbon)">.*?</div>|<figure>.*?</figure>|<table.*?</table>)',
                   r'<div class="keep">\1\2</div>', body, flags=re.S)
-    body = re.sub(r'<div class="biur(?: en)?">.*?</div>', lambda k: B.run_on(k[0]), body, flags=re.S)
+    body = re.sub(r'<div class="biur(?: en)?">.*?</div>', lambda k: B.run_on(re.sub(r"(<p><strong>)(?=[א-ת])", "\\1\u2060<i></i>", k[0])), body, flags=re.S)      # (a wording that opens in Hebrew keeps its words in one run)
     body = hebrew_spans(body)
 
     def src(m):

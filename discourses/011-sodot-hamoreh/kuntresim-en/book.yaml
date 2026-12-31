@@ -19,6 +19,12 @@ covers:
   2:
     figure: figures/shaar-02.svg
     line: {at: nefesh 4.6, text: "The building (בנין) of the desolate, and the lasting of the ruined", breaks: ["and the lasting"]}
+  3:
+    figure: figures/shaar-03.svg
+    line: {at: sitrei 5.10, text: "The secret of the throne and the secret of the tablets"}
+  4:
+    figure: figures/shaar-04.svg
+    line: {at: sitrei 6.15, text: "To remember the forgotten"}
 backs:
   1:
     lines:
@@ -55,6 +61,46 @@ backs:
       - at: nefesh 4.6
         text: "All the days that the cause lasts, the effect lasts by its lasting, and it will not be parted from it"
         breaks: ["the effect lasts", "and it will not"]
+    qr: "qr-sefer-forge.svg"
+    brand: "Sefer Forge"
+    tagline: "The inner Torah, explained with precision and studied with life"
+  3:
+    lines:
+      - as: lead
+        at: sitrei 5.6
+        text: "From the revealed we come to know the hidden"
+        breaks: ["we come"]
+      - as: bhead
+        at: sitrei 5.4
+        text: "The world is a great man, and man is a small world"
+        breaks: ["and man"]
+      - at: sitrei 5.10
+        text: "In the Torah the heavens and the earth were finished, and all their host, and in it all of them endure for ever"
+        breaks: ["and all their host", "and in it"]
+      - at: sitrei 5.10
+        text: "They will reveal to you the secret of the throne and the secret of the tablets"
+        breaks: ["the secret of the throne"]
+    qr: "qr-sefer-forge.svg"
+    brand: "Sefer Forge"
+    tagline: "The inner Torah, explained with precision and studied with life"
+  4:
+    lines:
+      - as: lead
+        at: sitrei 6.15
+        text: "Every man is as one asleep to the secrets of the Torah; and the one who wakes him comes with the voice of the shofar"
+        breaks: ["and the one", "with the voice"]
+      - as: bhead
+        at: sitrei 6.13
+        text: "As we know Him, so He too knows us"
+        breaks: ["so He"]
+      - at: sitrei 6.14
+        text: "The commandment is like a body, and the understanding of it is like a soul"
+        breaks: ["and the understanding"]
+      - at: sitrei 6.13
+        text: "Everyone who loves fears, and not everyone who fears loves"
+        breaks: ["and not"]
+      - at: nefesh 6.18
+        text: "As He strikes with אף, so He heals with אף"
     qr: "qr-sefer-forge.svg"
     brand: "Sefer Forge"
     tagline: "The inner Torah, explained with precision and studied with life"

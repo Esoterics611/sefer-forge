@@ -632,7 +632,7 @@ For א"ב and מ"ע (the Lion and the Virgin, the Scales and the Scorpion), whic
 **ד"ד … ט"ש … ק"ג … ת"ס**: each letter is the first letter of a constellation’s name.
 :::
 
-![The twelve constellations. The shades are the four elements. Each line joins two constellations, of which the day of the one is as the night of the other.](figures/mazalot.svg){height=74mm}
+![The twelve constellations. The shades are the four elements. Each line joins two constellations, of which the day of the one is as the night of the other.](figures/mazalot.svg){height=64mm}
 
 @sitrei 5.7
 And in their works too the lower beings are turned about, as these go on their course, with the powers that come from them. And therefore all the lower generals endure, which are the genera and the species that are of the essence, together with their accidents of genus and of position.
@@ -659,17 +659,17 @@ And so it is with all that are like them among the natural things, and those tha
 And so it is with the matter of their works: that the bee should not make houses, and no honey should be born of it; or that the hen should not bear eggs, or that the donkey should not beget foals. For this has not changed, and nothing of it will change, nor of what is like it.
 
 @sitrei 5.8 עד: אין זה בשום פנים
-But the particular essences, and the accidents that cleave to them and follow after them one by one, it is these that will take on ceasing to be, as they took on coming to be after they had not been. For coming to be is the cause of ceasing to be, and ceasing to be is the cause of coming to be; and if the one is not, the other is not, in any way.
+But the particular essences, and the accidents that cleave to them and follow after them one by one, it is these that will take on passing away, as they took on coming to be after they had not been. For coming to be is the cause of passing away, and passing away is the cause of coming to be; and if the one is not, the other is not, in any way.
 
 ::: {.biur}
-**coming to be is the cause of ceasing to be**: what is born will die in the end, and out of what has perished something new is made.
+**coming to be is the cause of passing away**: what is born will die in the end, and out of what has perished something new is made.
 :::
 
 @sitrei 5.8 עד: אחרת בהעדר זאת
-For from where would the forms come to be, which bring other forms into being in matters, if this form stood and lasted in its matter? But because this form ceases from the matter, the matter was made ready, while this one form had its being, to receive another form when this one is absent.
+For from where would the forms come to be, which bring other forms into being in matters, if this form stood and lasted in its matter? But because this form passes away from the matter, the matter was made ready, while this one form had its being, to receive another form when this one is absent.
 
 @sitrei 5.8 עד: והחומר הוא כלי לצורה
-For the beginnings of what comes to be and ceases to be are three, and they are matter, and form, and absence. And form is the truth of the coming to be, and it is fit to be called by the name “nature” more than matter is; and matter is a tool for form.
+For the beginnings of what comes to be and passes away are three, and they are matter, and form, and absence. And form is the truth of the coming to be, and it is fit to be called by the name “nature” more than matter is; and matter is a tool for form.
 
 ::: {.biur}
 **absence**: that the form which is to come is not yet there. Without this it would have no place to come to {{moreh 1.17.2}}.

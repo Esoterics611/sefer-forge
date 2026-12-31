@@ -61,3 +61,6 @@ p:has(> img:only-child) { text-align: center; margin: 1.5mm 0 4mm; break-inside:
 .grid table { margin: 1mm auto 3mm; }
 .grid th, .grid td { border: 0.7pt solid var(--rule); font-size: 13pt; font-weight: bold; text-align: center; padding: 1.2mm 3.4mm; background: none; }
 em { hyphens: none; }
+.grid table { direction: rtl; }
+/* there is no bold italic: a word in italics inside the heavy type is set in the regular one */
+.nusach em, strong em { font-weight: normal; }
