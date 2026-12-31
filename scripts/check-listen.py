@@ -26,6 +26,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+BARE = 4           # minutes with no picture, from where the check says so
 WPM = 163          # am_michael at 0.95, pauses in: 167 and 170 on two passages of this book (2026-12-31), 156 on the 2:25 of פדה בשלום with its notes
 OPEN, OURS, LONG_OURS, LONG, SHARE, CHAPTER, START = 45, 45, 26, 40, 0.30, 5.5, 45       # the numbers: skill, "What the script holds"
 SMALL = set("the a an and or of to in on at is are was were be been it its he his him she her they them their this that these those with as by for from not no who whom which what when".split())
@@ -88,8 +89,8 @@ def check(path: Path) -> tuple[list[str], list[str]]:
             shows = t.partition("|")[2].strip()
             if len(words(shows)) < 6:
                 e(p, "a picture with no reason: what does it show that the words cannot? if nothing, it goes")
-            if re.search(r"\b(?:diagram|chart|table|boxes|arrows?|flowchart|background|illustrat\w+|decorat\w+|stock|scene of)\b", t, re.I):
-                e(p, "a diagram or a decoration: not for a video; make the thing itself, or leave the words alone on the dark")
+            if re.search(r"\b(?:background|decorat\w+|stock|scene of)\b", t, re.I):         # the book's diagrams are welcome (Ronnie, 2026-12-31)
+                e(p, "a decoration: it shows nothing; a picture shows the thing itself")
         if k not in ("A", "R", "ours"):
             continue
         n = len(words(t))
@@ -126,6 +127,17 @@ def check(path: Path) -> tuple[list[str], list[str]]:
         if n / head.get('wpm', WPM) > CHAPTER:
             err.append(f"“{c}” runs {n / head.get('wpm', WPM):.1f} minutes; past {CHAPTER} it is two")
     note.append(f"{said / head.get('wpm', WPM):5.1f} min  {said:5} words in all, ours {ours / said:.0%}, {sum(p['kind'] == 'picture' for p in pieces)} pictures")
+    run, since = 0, None                 # the stretches with no picture: told, not refused (Ronnie, 2026-12-31: "I don't see so many illustrations")
+    for p in [*pieces, {"kind": "picture", "text": ""}]:
+        if p["kind"] == "chapter":
+            name = p["text"]
+        elif p["kind"] == "picture":
+            if run / head.get("wpm", WPM) > BARE:
+                note.append(f"{run / head.get('wpm', WPM):5.1f} min  with no picture, from “{since}”: is there a figure of the book for it?")
+            run, since = 0, None
+        elif p["kind"] in ("A", "R", "ours"):
+            since = since or name
+            run += len(words(p["text"]))
     pace = head.get("wpm", WPM)          # a reading with longer silences is slower: `wpm:` in the front matter, measured on its own recording (narration_ear.py prints it)
     if head.get("minutes") and abs(said / pace - head["minutes"] + 1) > 1.5:      # a minute for the title, the end and the pictures left alone
         err.append(f"{said / pace:.1f} minutes of speech for a video of {head['minutes']}: aim at {round((head['minutes'] - 1) * pace, -1):.0f} words")

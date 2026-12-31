@@ -33,7 +33,7 @@ Left out, for him to confirm: the list of the 36 secrets; how the book is divide
 page to be understood rightly, and a video has none); most lines of ours that say where a verse stands. The addresses in the table are to be checked again on the sheet.
 
 ## Pictures: these, and only if each passes the mute test of the skill
-The printed figures (the tree of fruits, the three columns of boxes, the wheel of the secrets) are diagrams for a page and are not used. New ones, drawn by code, moving, light lines on the dark ground:
+The printed figures (the tree of fruits, the three columns of boxes, the wheel of the secrets) are diagrams for a page and are not used (Claude's choice, not Ronnie's; corrected by him the same day: the next video uses the book's diagrams, all but the lame ones). New ones, drawn by code, moving, light lines on the dark ground:
 1. **The man in the water** (3.3): the letters אדם stand; under them their reflection; a ripple, and the reflection breaks, and the letters have not moved. (The front picture of the English pamphlet of secret 1 is its seed.)
 2. **The lightning** (Guide 0.10): the screen goes quite dark; for a blink all is seen, bright as day; and dark again, "until we are back in a dark night". Twice, unevenly.
 3. **חש · מל** (3.3; Guide 3.7.7): the word חשמל comes apart: חש runs, מל stops. An Englishman cannot hear this; he can see it.

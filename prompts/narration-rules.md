@@ -209,7 +209,7 @@ it was made.
 ## A narration written for the ear
 
 Asked for 2026-12-31 (חיי הנפש in English): not a book read aloud but a text cut and put for a listener (skill `hold-the-listener`), every word
-lit as it is said, and moving pictures where they show what words cannot. The model: `booklets/narration/the-life-of-the-soul.yaml`, its folder
+lit as it is said, and many moving pictures, the book's own diagrams among them (the skill, "Pictures"). The model: `booklets/narration/the-life-of-the-soul.yaml`, its folder
 `discourses/012-chayei-hanefesh/video/`.
 - **The plan** has `script:` (the narration, in the form `scripts/check-listen.py` reads), `pictures:` (a folder), `speakers:`, `gaps:` (the silences),
   `holds:` (how long a picture stands before the words and alone after them), `say:`. Built by `scripts/narration_ear.py`, called by `build-narration.py`.

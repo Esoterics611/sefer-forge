@@ -12,6 +12,8 @@
 | 2026-12-31 | Where it is published | the existing channel ("let's publish to this channel, less hassle"), once he has watched it whole and says so | Ronnie |
 | 2026-12-31 | The voice a little slower (0.92 for 0.95) and more silence between the lines | he heard the sample: "looks good" | |
 | 2026-12-31 | The finished video (37:40) goes on his existing channel, as it is | "post it to my channel as is now go" | Ronnie |
+| 2026-12-31 | More pictures, and the book's diagrams | this video stays as it is; the next one has them, all but the lame ones, and he is not stopped to be shown them | Ronnie |
+| 2026-12-31 | Everything into `main` | "merge everything into main" | Ronnie |
 
 Nothing goes to YouTube without his own words. Given for this video on 2026-12-31 (above): it need not be asked again. **Up since 2026-12-31**: https://youtu.be/p8-htfEvkNU, on "Kabbalah Redemption", private, with its title picture, in a
 playlist of its own ("Rabbi Abraham Abulafia", private too). Drawn again from the same files in a new session: 37:40, 16 chapters, no faults, the same loudness; 24 frames looked at, the sound not listened to again.

@@ -26,6 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MODELS = Path(os.environ.get("KOKORO_DIR", Path.home() / ".cache" / "sefer-forge" / "kokoro"))
 TIMED = ("kokoro-v1.0-timed.onnx", "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX-timestamped/resolve/main/onnx/model.onnx")
+VOICES = ("voices-v1.0.bin", "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin")
 RATE, HOP = 24000, 600          # one unit of the model's durations is 600 samples
 # Silence, in seconds: after a sentence, after a piece, before a chapter's first words, after a piece that ends a chapter
 GAP = {"sentence": 0.5, "piece": 1.35, "chapter": 3.2, "end": 1.6}
@@ -71,7 +72,7 @@ class Voice:
         import numpy as np
         from kokoro_onnx import Kokoro
         import onnxruntime as ort
-        for name, url in (TIMED,):
+        for name, url in (TIMED, VOICES):
             if not (MODELS / name).exists():
                 MODELS.mkdir(parents=True, exist_ok=True)
                 print(f"  downloading {name} into {MODELS} ...")

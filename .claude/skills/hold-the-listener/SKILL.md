@@ -1,6 +1,6 @@
 ---
 name: hold-the-listener
-description: Make a narration get to the point and hold the listener - the pass every text written for the ear goes through before it is recorded (a video, an episode, a read-along), so that it is not a complete academic explanation read aloud but one the listener stays with. The opening, one thing to a chapter, what goes, the author's words carrying it, pictures only where they show what words cannot, measured by scripts/check-listen.py, heard by one who did not write it, and enforced by the hook at the recording. Set by Ronnie on 2026-12-31 for the video of חיי הנפש. Use when writing or revising a narration or a video script, or when he says "capture attention", "get to the point", "hook", "hold the audience", "boring", "too academic", "the illustrations are lame". Argument - the narration file.
+description: Make a narration get to the point and hold the listener - the pass every text written for the ear goes through before it is recorded (a video, an episode, a read-along), so that it is not a complete academic explanation read aloud but one the listener stays with. The opening, one thing to a chapter, what goes, the author's words carrying it, many pictures, the book's own diagrams among them and none of them lame, measured by scripts/check-listen.py, heard by one who did not write it, and enforced by the hook at the recording. Set by Ronnie on 2026-12-31 for the video of חיי הנפש. Use when writing or revising a narration or a video script, or when he says "capture attention", "get to the point", "hook", "hold the audience", "boring", "too academic", "the illustrations are lame". Argument - the narration file.
 ---
 
 Ronnie, 2026-12-31: "make sure the narration gets to the point and captures attention ... make sure it is not optimized for AI, academic, complete etc., but for quick, to the point, attention grabbing and
@@ -27,18 +27,21 @@ nothing softened, no line for effect.
 6. **Read it aloud by the voice**, two chapters, before all of it is recorded; the ear finds what the eye passed.
 7. `python scripts/check-listen.py <file> --listener`, 0 errors. The hook refuses the recording otherwise.
 
-## Pictures: meaningful, or none
-The words alone on a quiet dark screen are the ground, and they are enough. **A picture comes only if it shows what the words cannot**; with no such picture the passage has none. There is no quota.
-- **The mute test**: with the sound off, does it say the thing itself? If it needs its caption, it goes.
-- **The thing happening, not a chart of it.** Boxes, arrows, tables, trees with labels, wheels of small print are for a page (the figures of the printed books are not used here as they are). A few seconds of one plain movement: letters that
-  part, a reflection that breaks, a light that goes out.
-- **The Hebrew letters are the best of them**: where the meaning is in the letters themselves, an English listener cannot hear it and can see it.
-- Never decoration, stock, a mood, a man's face, or anything that shows the Name or a likeness of what is above.
-- It appears on the word it belongs to and leaves when that is done. In the file: `[picture: name | what it shows that the words cannot]` … `[dark]`. No reason, no picture; a weak reason, no picture.
-- Each is shown to Ronnie, moving or as three stills, before the video is made.
+## Pictures: many, and none of them lame
+Ronnie, 2026-12-31, after the first video (six pictures, 2½ minutes of 37:40, and once more than ten minutes with none): he liked it, "but I don't see so many illustrations"; and of the book's diagrams: he had only said not to use the
+ones that are stupid; "use them"; "don't stop to show me, we are making too many mistakes this way". So, from the next video on:
+- **The book's own diagrams are the first place to look** (`discourses/<NNN>/en/figures/`, `figures/fNN.py`, `sources/figures.yaml`). Each figure of the chapters being read is gone through and its line written in `way.md`: used, or left out and why.
+  "It is a diagram" is not a reason. A lame one is: it only repeats the words, or it decorates.
+- **Made for the screen, not pasted from the page**: light on the dark ground, large, few words, each part coming in on the word that speaks of it. Letters move to their places, a wheel turns, a stair is climbed step by step.
+- **Beside them, new ones**: the thing happening (a reflection that breaks, a light that goes out). The Hebrew letters are the best of them: where the meaning is in the letters, an English listener cannot hear it and can see it.
+- **No long stretch without one**: every chapter is asked for its picture, and the check names each stretch of more than four minutes with none. It is a notice, not a quota to fill with lame ones.
+- Still never: stock, mood, decoration, a man's face, a likeness of what is above.
+- The four-letter Name on the screen (the book's wheel of its joinings, 29.4): Claude's first rule kept it off; Ronnie was asked on 2026-12-31. Until he answers, off.
+- It comes on the word it belongs to and leaves when that is done. In the file: `[picture: name | what it shows]` … `[dark]`.
+- **Ronnie is not stopped to be shown them.** Claude looks at every picture itself, moving, and mends what is lame; he sees them in the finished video.
 
 ## What the script holds (`scripts/check-listen.py`)
 Opening on the text's own words, 45 at most; our sentences up to 26 words, any sentence up to 40; our pieces up to 45 words, never two together, and at most 30% of what is said; a chapter's first piece up to 45 words, a chapter up to 5½ minutes; no
 address, bracket or Hebrew letter in what is spoken (letters are for the screen); none of the forms in `prompts/listen-academic.yaml` (where it is written, pointing about in the book, the lecture, the pitch); nothing said again; every picture with
-its reason, no diagrams; the length asked for. חיי הנפש as printed fails it in 93 places. **It cannot hear whether a thing grips: 0 errors is the floor, step 5 is the test.** Trials: `python scripts/plant-errors.py listens`.
+its reason, no decoration, and a notice of each stretch over four minutes with no picture; the length asked for. חיי הנפש as printed fails it in 93 places. **It cannot hear whether a thing grips: 0 errors is the floor, step 5 is the test.** Trials: `python scripts/plant-errors.py listens`.
 A new way of losing him that Ronnie names goes into the yaml the same day.
