@@ -6,7 +6,7 @@ The third secret is known from chapters 9, 45 and 69 in the first part, and also
 ## Nothing Carries God
 
 @nefesh 5.2 עד: חומר לו שישאהו
-The root of the secret of the throne. In the third part too it is hinted at, in the Chariot. And it is this: when “throne” is said of One who is not a body and not a power in a body, it cannot be said that it is matter for Him, that would carry Him.
+The root of the secret of the throne. In the third part too it is hinted at, in the Chariot. And [the root of the secret of the throne] is this: when “throne” is said of One who is not a body and not a power in a body, it cannot be said that it is matter for Him, that would carry Him.
 
 > … not that there is a body upon which God is lifted (may He be exalted far above this!); for it will be made clear to you by proofs that He, blessed be He, is not a body, and how could He have a place, or a dwelling upon a body? … {{moreh 1.9.2}}
 
@@ -29,7 +29,7 @@ Matter is what a thing is made of, and form is what makes it the thing it is. Th
 ## Death Shows That the Living Body Was Two
 
 @| ולא מתנועע מעצמו
-And the proof of this is the living body, when it dies. For at the time when the soul parts from it, which is the thing that was composed with it and shared with it and gave it life, all its powers cease at once, that is, its senses and its motions and all that belongs to them; and it remains dead, like the body of a stone, which does not sense and does not move of itself.
+And the proof of this is the living body, when it dies. For at the time when the soul parts from it, which is the thing that was composed with it and in partnership with it, and gave it life, all its powers cease at once, that is, its senses and its motions and all that belongs to them; and it remains dead, like the body of a stone, which does not sense and does not move of itself.
 
 @| ההרכבה האחת באמת
 And this is a witness to the intellect, by sense as well, that this body had been composed with something that parted from it, whether that is one or many. And if it is one, then it and the body that carried it are two; and this is the one composition in truth.
@@ -40,7 +40,7 @@ Wherever there is a carrier and a thing carried there are two, and what is made 
 And if it is more than one, then that existing thing will be all the more composed; for the true compositions of bodies are of three kinds.
 
 @| ורוח ומים ועפר
-And they are: the composition of a particular matter with a particular form; and this is the first composition. It is the composition of the matter of each one of the elements, regarded in its own truth, and they are fire, air, water and earth.
+And [the three compositions of bodies] are: [first,] the composition of a particular matter with a particular form; and this is the first composition. [The other two he explains further on.] It is the composition of the matter of each one of the elements, regarded in its own truth, and they are fire, air, water and earth.
 
 @| נושא כח הגלגלים יקרא חמר
 And so the spheres are composed by this very composition, or by one that is like it, that is, they are composed of matter and form; or say, of a carrier and a thing carried, except that this carrier is not an accident in any way, for an accident has no being without a carrier. And so the carrier of the power of the spheres is called matter.
@@ -77,22 +77,22 @@ And this is about the soul of man alone. Or whether it has no being at all after
 And so we will say further about the thing that the matter of the sphere carries, which is of necessity its form, and is not an accident either: it is impossible that matter should be found without form, and how then could it be called the carrier of an accident? So when it is composed with the form, then it will be a body, and then it will carry the accidents.
 
 @| יהיו מקריהם מעטים
-And more than this: it is impossible for it to be found composed in this first composition without accidents befalling it, from the side of the matter and from the side of the form; and their accidents are according to their composition. Therefore the sphere is composed of matter and form, as we said; and the elements too, their accidents will be few.
+And more than this: it is impossible for it to be found composed in this first composition without accidents befalling it, from the side of the matter and from the side of the form; and their accidents are according to their composition. Therefore the sphere, which is composed of matter and form, as we said, and the elements too: their accidents will be few.
 
 @.
-And although this matter, of which the elements are composed, and these forms, are not one matter with the matter of the sphere, nor are the forms equal to one another, even so they are called by one shared name, I mean, matters, or carriers; and forms, or powers of the essence. And these and those are also called natural.
+And although this matter, of which the elements are composed, is not one matter with the matter of the sphere, nor are these forms equal to those, even so they are called by one shared name: I mean, “matters,” or “carriers”; and “forms,” or “powers of the essence.” And these and those are also called natural.
 
 The more a thing is composed, the more are its accidents. To God, who is not composed at all, no accident belongs: if there were an accident in Him, He would be its carrier {{moreh 1.52.4}}.
 
 ## He Who Is One Is Not Carried
 
 @nefesh 5.4 עד: כי לא יינשא לזולתו בשום פנים
-And so it has become clear to you from our words that since we believe that God, blessed be He, is one, I mean, that He is not composed, and also is not many, for nothing composed is one, and the many too are not one, and this is a first thing known to the intellect, you are bound to believe as well that He, blessed be He, is not carried upon matter; for He is not carried by anything other than Himself, in any way.
+And so it has become clear to you from our words: we believe that God, blessed be He, is one; I mean, that He is not composed, and also is not many. For nothing composed is one, and the many too are not one, and this is a first thing known to the intellect. And since we believe this, you are bound to believe as well that He, blessed be He, is not carried upon matter; for He is not carried by anything other than Himself, in any way.
 
 “A first thing known to the intellect” is what the intellect knows at once, without a proof. A carrier and what it carries are two, and so whoever believes that He is one believes also that nothing carries Him.
 
 @| מעשה מרכבה ומעשה בראשית
-But matter, for Him, blessed be He, is like clay in the hand of the potter, by way of a likeness; I mean, that He makes of it according to His will and the power of His desire, and by the decree of His wisdom; and He created it out of nothing, and made it a created thing. And therefore it is like a tool for Him, for every act and for every work, whether of the upper beings or of the lower, that is, the Work of the Chariot and the Work of Creation.
+But matter, for Him, blessed be He, is like clay in the hand of the potter, by way of a parable; I mean, that He makes of it according to His will and the power of His desire, and by the decree of His wisdom; and He created it out of nothing, and made it a created thing. And therefore it is like a tool for Him, for every act and for every work, whether of the upper beings or of the lower, that is, the Work of the Chariot and the Work of Creation.
 
 > … and the rider too is the one who moves the beast and leads it as he wishes, and it is a tool for him, which he uses as he wills; and he is clear of it, not attached to it, but outside it … {{moreh 1.70.3}}
 
@@ -109,7 +109,7 @@ One who sits upon a throne needs the throne. Here it is the opposite: God needs 
 Therefore it is right that you believe, since He, blessed be He, is not composed in the first composition that was mentioned, that all the more will no composition be found in Him of the two kinds of composition that remain. These are the composition of the blend, that is, the mixing of the elements with one another, and the composition of dwelling together, which is still farther from Him, blessed be He.
 
 @| דומם וצומח וחי ומדבר
-And the composition of the blend is the one found in things composed first of matters and forms: the four elements, which share with one another after being composed in their first composition, receive a second composition. And these two compositions are grasped by the intellect and not by the senses; and they are found in the four kinds of composed things, which are the mineral, the plant, the animal and the one who speaks.
+And the composition of the blend is the one found in things composed first of matters and forms: the four elements, which became partners after being composed in their first composition, receive a second composition. And these two compositions are grasped by the intellect and not by the senses; and they are found in the four kinds of composed things, which are the mineral, the plant, the animal and the one who speaks.
 
 The blend and the dwelling together are built upon the first composition.
 
@@ -151,23 +151,23 @@ And know that the more a thing was composed out of the first matter and out of t
 And these ranks in composed things are five, and they are from the elements to man, in whom all the elements and the compositions were made whole. And from the elements began the three in the middle, and they are the minerals, the plants, and the animals that do not speak.
 
 @| אחריהם אל ה' ית'
-But those that were stripped of the compositions, and became more one, from the matter of the sphere and its form and upward, were refined and rose the more, until the last stripping and oneness and rank and perfection were reached, after which there is no stripping and oneness and rank and perfection, nor any of the names like these that fall upon this matter: up to God, blessed be He.
+But those that were stripped of the compositions, and became more of a unity, from the matter of the sphere and its form and upward, were refined and rose the more, until the final stripping and oneness and rank and perfection were reached, after which there is no stripping and oneness and rank and perfection, nor any of the names like these that are used here: up to God, blessed be He.
 
 ![Among the lower beings rank grows with composition, and among the upper with stripping](figures/n05_sulam.svg)
 
 @| ושוליו מלאים את ההיכל
-And so, because of this, He is at the height of rank among the upper beings, and man is at the height of rank among the lower. And all this is what is meant when it is said that God, blessed be He, sits upon a throne high and lifted up, and His hem fills the temple.
+And so, because of this, He is at the height of rank among the upper beings, and man is at the height of rank among the lower. And all this is what is meant when it is said that God, blessed be He, sits “upon a throne high and lifted up, and His hem fills the temple” (Isaiah 6:1).
 
 @| כמראה אדם עליו מלמעלה
-And it said too, for this reason, that man also is in His likeness, blessed be He, in this matter; and therefore it is said, “And upon the likeness of the throne, like the look of a man upon it above” (Ezekiel 1:26).
+And [Scripture] said too, for this reason, that man also is in His likeness, blessed be He, in this respect; and therefore it is said, “And upon the likeness of the throne, like the appearance of a man upon it above” (Ezekiel 1:26).
 
 ## Solomon on the Throne of the LORD
 
 @| שתי מעלותיו בכתוב
-And if one of the sons of man was made whole in the two highest ranks that there are in mankind, which are wisdom and riches, and both of them were gathered in him together, I mean, these perfections, as they were gathered in King Solomon, it is only just that his two ranks should be made known in Scripture.
+Suppose that one of the sons of man was made whole in the two highest ranks that there are in mankind, which are wisdom and riches, and both of them were gathered in him together, I mean, these perfections, as they were gathered in King Solomon. Then it is only just that his two ranks should be made known in Scripture.
 
 @| שלא בא כאן לזולתו
-And therefore it was said of him that by his name is called God, the whole One (השלם), blessed be He, and He is the King to whom peace (שלום) belongs. And therefore too it is written, “And Solomon sat upon the throne of the LORD as king” (1 Chronicles 29:23), which did not come there of anyone else.
+And therefore it was said of him that by his name is called God, the whole One (השלם), blessed be He, and He is the King to whom peace (שלום) belongs. And therefore too it is written, “And Solomon sat upon the throne of the LORD as king” (1 Chronicles 29:23), and this is not said there of anyone else.
 
 The Sages said that the name Solomon (שלמה) in the Song of Songs means “the One to whom peace belongs” (Shevuot 35b), and that is the Holy One, blessed be He.
 
@@ -175,7 +175,7 @@ The Sages said that the name Solomon (שלמה) in the Song of Songs means “th
 And of the two ranks that were mentioned, one is a human rank, and it is great riches; and the second is a divine rank, and it is in great intellect.
 
 @.
-And although there are two more ranks for man as well, which are perfections for him, one of them is human only, and it is the beauty of the body and its strength; and the second is shared between the human and the divine, and it is the wisdom of the balanced traits, as this was explained in the third part, in chapter 54, which is the last. And we will speak of it, with God’s help, in the secret of the service of God out of love, which is the seal of this work.
+And although there are two more ranks for man as well, which are perfections for him, one of them is human only, and it is the beauty of the body and its strength; and the second is shared between the human and the divine, and it is the wisdom of the balanced traits, as this was explained in the third part [of the *Guide*], in chapter 54, which is the last. And we will speak of it, with God’s help, in the secret of the service of God out of love, which is the seal of this work.
 
 Riches, which are called here one of the two highest ranks, are for the Rav the lowest of the four.
 
@@ -189,22 +189,22 @@ Riches, which are called here one of the two highest ranks, are for the Rav the 
 ## The Man upon the Throne
 
 @nefesh 5.7 עד: יושב על הכסא" (שמואל א' א' ט') וכיוצא בו
-And after I have made all this clear to you, together with what you will understand of it from the words of the Rav, it is right for you not to believe that “throne,” in any place where it comes about God, blessed be He, or about man, is anything but rank and perfection; apart from what its plain sense points to in a man, where the intellect does not prevent it from being as its plain sense has it, such as “And Eli [the priest] was sitting upon the throne” (1 Samuel 1:9), and the like.
+And after I have made all this clear to you, together with what you will understand of it from the words of the Rav, it is right for you not to believe that “throne,” in any place where it is said of God, blessed be He, or of man, is anything but rank and perfection; apart from what its plain sense points to in a man, where the intellect does not prevent it from being as its plain sense has it, such as “And Eli [the priest] was sitting upon the throne” (1 Samuel 1:9), and the like.
 
 > … and by this he means by “throne,” here and in all that is like it, His greatness and His might, which are not a thing that is outside of Himself … {{moreh 1.9.3}}
 
 @| שתאמין עליו עניין נסתר
-But when it says that the man, or his likeness, is above the throne, beneath which is a firmament, and beneath the firmament are four living beings, and they too in the likeness of a man, where the intellect teaches that this is not as its plain sense has it, it is your duty to believe a hidden matter about it.
+But when [Scripture] says that the man, or his likeness, is above the throne, beneath which is a firmament, and beneath the firmament are four living beings, and they too in the likeness of a man, where the intellect teaches that this is not as its plain sense has it, it is your duty to believe a hidden matter about it.
 
 @| אדם, אריה, שור, נשר
-And it is the being of a rank, in this, that that man is set apart, in the rank of his being, from all the ranks that the throne points to; and all the more is he set apart from the rank of being of the firmament, which is below the throne and above the four living beings that are seen in the vision of prophecy, in four likenesses, and they have four names: man, lion, ox, eagle.
+And [this hidden matter] is the being of a rank: that this man [upon the throne] is set apart, in the rank of his being, from all the ranks that the throne points to; and all the more is he set apart from the rank of being of the firmament, which is below the throne and above the four living beings that are seen in the vision of prophecy, in four likenesses, and they have four names: man, lion, ox, eagle.
 
 The man upon the throne is [“the one who is whole among men”]{he="השלם בבני האדם" at="otzar 3.120"}, who rose from trait to trait until he became the middle of them all.
 
 ## Four Kinds of Man
 
 @| הם ד' מיני אדם
-And the likeness of their faces is the face of a man; and if so, they are four kinds of man.
+“And the likeness of their faces: the face of a man” (Ezekiel 1:10); and if so, they are four kinds of man.
 
 Not in the look of the face {{nefesh 32.2}}: the ox is one who rules by wealth, the lion by might, the eagle by office, and the man is king over them all {{otzar 3.120}}.
 
@@ -222,7 +222,7 @@ And he is the first power, “my strength and the first of my vigor” (Genesis 
 The eagle is Reuben, the firstborn, the light one, who goes upward.
 
 @.
-But the form of man is the form of judgment and of law, “Dan shall judge his people, as one of the tribes of Israel” (Genesis 49:16), and he is the root of the carrying of the throne. And therefore all the forms of the living beings were included in his form, over which the watching is stronger than over all of them; and so it is said, “And this was their look: they had the likeness of a man” (Ezekiel 1:5). And I have already explained to you the matter of likeness.
+But the form of man is the form of judgment and of law, “Dan shall judge his people, as one of the tribes of Israel” (Genesis 49:16), and it [the form of man] is the root of the carrying of the throne. And therefore all the forms of the living beings were included in his form, over which the watching is stronger than over all of them; and so it is said, “And this was their appearance: they had the likeness of a man” (Ezekiel 1:5). And I have already explained to you the matter of likeness.
 
 “The watching” is God’s watching over man, and it follows the intellect {{moreh 3.17.13}}; that is why it is stronger over the form of man than over all the others.
 
@@ -236,10 +236,10 @@ This is how Israel camped in the wilderness, four banners around the Tent of Mee
 ![The four banners, the faces of the living beings, and the camp of the Levites](figures/n05_degalim.svg)
 
 @| צדק ומשפט מכון כסאך
-And the beginning of the Chariot is in the north: “And I looked, and see, a storm wind was coming from the north” (Ezekiel 1:4). And so is judgment, as it is written of judgment in the matter of the throne, “Righteousness and judgment are the foundation of Your throne” (Psalms 89:15).
+And the beginning of the Chariot is in the north: “And I looked, and see, a storm wind was coming from the north” (Ezekiel 1:4). And so is judgment, as it is written of judgment where it speaks of the throne, “Righteousness and judgment are the foundation of Your throne” (Psalms 89:15).
 
 @| מפני ששכינה במערב
-And the end of the Chariot, which goes around, is the west, that is, the form of the ox. And therefore his look was changed from an ox to a cherub, because the Shechinah is in the west.
+And the end of the Chariot, which goes around, is the west, that is, the form of the ox. And therefore its appearance was changed from an ox to a cherub, because the Shechinah is in the west.
 
 In Ezekiel’s first vision there is the face of an ox, and in the second the face of a cherub comes in its place (Ezekiel 1:10; 10:14). Two cherubs stood upon the Ark, and the Holy of Holies was in the west {{moreh 3.45.2}}.
 
@@ -265,10 +265,10 @@ What God is in Himself no man grasps. All that can be known of Him is known from
 ## The Torah Spoke in the Language of Men
 
 @nefesh 5.9 עד: לציור השכל בטבע ובזמן
-Now I have explained the matter of the plain sense of the verses, and there are too many of them to count, in what comes in them about bodily things. And you already know that the necessity of speech required this, because speech comes before the picturing of the intellect, in nature and in time.
+Now I have explained the plain sense of the verses, in what comes in them about bodily things, and they are too many to count. And you already know that the necessity of speech required this, because speech comes before the picturing of the intellect, in nature and in time.
 
 @| להשכיל בלי דמיון
-And [this is so] even if the picturing comes before speech in rank. As they said, “The Torah spoke in the language of men”; for how should the Torah speak about a matter, when there is no way in the world to grasp it but this one, just as man has no way to understand without imagination?
+And [this is so] even if the picturing comes before speech in rank. As they said, “The Torah spoke in the language of men”; for how should the Torah speak about a thing, when there is no way in the world to grasp it but this one, just as man has no way to understand without imagination?
 
 @| בטבע הוא נמנע ההשתנות
 And even to prophesy is impossible without imagination, and all the more without speech, or without sense, which come before imagination and before the intellect; for what is in nature cannot be changed.
@@ -281,15 +281,15 @@ A man begins with the senses and with speech, from them he comes to imagination,
 And since it is so, I do not need to remark on those words that point to a body, such as the word “place,” or sitting on a place, or rising from it, or standing in it, or taking a stand upon it, or drawing near, or passing through it, or coming to it, or going out of it, or walking in it, or dwelling upon it, and all that are like them.
 
 @| בשאילת מתי
-For all these are of necessity shared names, and they are ones that point only to motion from place to place, or to rest in a place, which are accidents outside the essence of the thing that moves; I mean, that they are not qualities that cleave to it, but they are qualities, that is, the accident of “where,” or of posture, from the accident of “position”; and they teach the relation of time, by the question “when.”
+For all these are of necessity shared names, and they are ones that point only to motion from place to place, or to rest in a place, which are accidents outside the essence of the thing that moves; I mean, that they are qualities, but not such as cleave to it; that is, they are the accident of “where,” or of posture, from the accident of “position”; and they teach the relation of time, by the question “when.”
 
 @| ושינה ויקיצה וכיוצא בהם
-As when you say: When did so-and-so come to this place from such a place? or, When will so-and-so go to such a place? And what is like these, together with the others that we mentioned, are not matters that it is permitted to picture about God, blessed be He; and all the more the others, of the imagined things, which are lower, such as eating and drinking and putting on clothes and sleep and waking, and the like.
+As when you say: When did so-and-so come to this place from such a place? or, When will so-and-so go to such a place? And what is like these, together with the others that we mentioned, are not things that it is permitted to picture about God, blessed be He; and all the more the others, of the imagined things, which are lower, such as eating and drinking and putting on clothes and sleep and waking, and the like.
 
 “Where” is the place in which a thing is found, “position” is how it is set, sitting or standing, and “when” is time. All three are accidents, and they are said only of a body.
 
 @| וכועס וכיוצא בהם, אשר מהם מורים שלמותו, חלילה מזה שיהיה זולתו משלימו
-But there are the other attributes, of which it seems to the crowd that if God, blessed be He, were no longer described by them, there would be lacks in Him, far be it from what they imagine; for they imagine that these are perfection and rank, as they are with us: such as living, wise, able, willing, and loving, and glad, and angry, and the like. Of these, some point to His perfection; and far be it that something other than Himself should make Him perfect.
+But there are the other attributes, of which it seems to the crowd that if God, blessed be He, were no longer described by them, there would be lacks in Him, far be it from what they imagine; for they imagine that these are wholeness and rank, as they are with us: such as living, wise, able, willing, and loving, and glad, and angry, and the like. Of these, some point to His wholeness; and far be it that something other than Himself should make Him whole.
 
 @| בעזרת יוצר הכל
 And some of them point to His sharing with us His watching and His love and His gladness, and to His choosing us from the rest of the nations when we serve Him, and to His anger at our enemies and His hatred of them when they transgress His will. All these are matters for which one must bring true proofs, of the intellect and of the Torah, as you will hear from our words when we come to the secret of the attributes and of the names, with the help of Him who formed all.

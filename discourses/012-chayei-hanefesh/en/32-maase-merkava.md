@@ -46,10 +46,10 @@ Ezekiel saw the glory of the LORD go out from over the threshold of the House an
 ## The Four Living Beings in a Single Man
 
 @| והם ג"כ באיש האדם
-And know that the four living beings of the Chariot are, without doubt, in the heavens; and they are also on the earth; and they are also in the human kind; and they are also in the single man.
+And know that the four living beings of the Chariot are, without doubt, in the heavens; and they are also on the earth; and they are also in the human kind; and they are also in each man.
 
 @| והיא התשלום והתכלית והחתימה
-Those that are in the heavens are understood as shared names are, and those that are on the earth are understood by parables, and those that are in the kind are understood by borrowed names, and those that are in the body are understood by the joining of the body with the soul and its powers, and by grasping the likeness of the man who is above them, higher than the throne that is upon the firmament. And if you grasp what is in the single man, you will grasp all of them, for the last putting together is the one that is in a man, and it is the completion and the end and the seal.
+Those that are in the heavens are understood as shared names are, and those that are on the earth are understood by parables, and those that are in the kind are understood by borrowed names, and those that are in the body are understood by the joining of the body with the soul and its powers, and by grasping the likeness of the man who is above them, higher than the throne that is upon the firmament. And if you grasp what is in one man, you will grasp all of them, for the last putting together is the one that is in a man, and it is the completion and the end and the seal.
 
 A shared name is one word for two things that are not alike; a parable is one thing told so that another will be understood from it; a borrowed name is one taken from thing to thing, as when a fierce man is called a lion.
 
@@ -84,7 +84,7 @@ One who keeps the commandment “with his intellect” {{nefesh 32.3}}, who know
 ## Four Letters That Bear the Throne
 
 @| באמצעות הצורה הטבעית האנושית
-And after I have made this known to you in the kind, I will make known to you further what is in the single man, who is one of the kind. It is known that the body of man is put together of four elements, and from them, of necessity, there came powers and spirits, by means of the natural human form.
+And after I have made this known to you in the kind, I will make known to you further what is in each man, who is one of the kind. It is known that the body of man is put together of four elements, and from them, of necessity, there came powers and spirits, by means of the natural human form.
 
 @| ומהם נשפעו כל הבריות
 And the powers that picture are four first ones, by the number of the letters אהו"י, which are first in rank among all the letters. And they are revealed and hidden in the powers of the living beings, and from them flowed all the creatures.

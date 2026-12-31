@@ -6,15 +6,15 @@ The fourth secret is known from chapter 10, chapter 35 and chapter 23 of the fir
 ## Two Names for One Watching
 
 @nefesh 6.2 עד: ואין עניין זכירה כן
-The root of the secret of visiting. Know that visiting (פקידה) and remembering (זכירה) point to one matter from one side, and part from each other from another side. For the word פקידה is said of a thing that is counted, that is, of number, as when He said, “Count (פקוד) every firstborn male” (Numbers 3:40), which means: take their number. Remembering has no such sense.
+This is the root of the secret of visiting. Know that visiting (פקידה) and remembering (זכירה) point to one thing from one side, and part from each other from another side. For the word פקידה is said of a thing that is counted, that is, of number, as when He said, “Count (פקוד) every firstborn male” (Numbers 3:40), which means: take their number. Remembering has no such sense.
 
 @| ובן אדם כי תפקדנו
-But that they point to another matter, you will understand from the words, “What is man that You remember him, and the son of man that You visit him?” (Psalms 8:5).
+But that they point to one thing, you will understand from the words, “What is man that You remember him, and the son of man that You visit him?” (Psalms 8:5).
 
 > … because man is too low and too slight for his deeds to be visited and for him to be punished for them, were it not for [God's] will. And this has already been made plain in the books of prophecy, where it is said, “What is man that You remember him, and the son of man that You visit him?” … {{moreh 1.10.6}}
 
 @| ופקידין בתלי וגלגל לב
-Visiting is also for good and for evil. From the same word come a deposit (פקדון) and an appointing (הפקדה): “And let the king appoint (ויפקד) officers (פקידים)” (Esther 2:3). Of this kind is what stands in Sefer Yetzirah: “and officers in the dragon (תלי), the sphere and the heart.”
+Visiting is also for good and for evil. From the same word come a deposit (פקדון) and an appointing (הפקדה): “And let the king appoint (ויפקד) officers (פקידים)” (Esther 2:3). Of this kind is what stands in *Sefer Yetzirah* (the Book of Formation): “and officers in the dragon (תלי), the sphere and the heart.”
 
 Sefer Yetzirah divides all that was created into three, world, year and soul, and each has its officer: in the world the dragon, which is the great sea monster; in the year the sphere; and in the soul the heart {{sy 6.2}}.
 
@@ -27,7 +27,7 @@ Remembering too is said of a thing that was forgotten and is remembered again; a
 Of what was forgotten, it says, “And the chief cupbearer did not remember Joseph, but forgot him” (Genesis 40:23); and afterward he remembered him before Pharaoh, as he said, “And there was with us there a young Hebrew” (Genesis 41:12). Of what remains, “Remember the day of Shabbat” (Exodus 20:8); and that is why it is written, “Keep the day of Shabbat” (Deuteronomy 5:12).
 
 @| כלומר דבר חדוש העולם
-You will understand this from chapter 31 of the second part. It is that there are two ways of remembering that we are bound to mention at all times. One follows the going out from slavery to freedom, when we say “a memorial of the going out of Egypt” in the Kiddush of Shabbat and of the festivals, and in *Yaaleh VeYavo*. One follows the going out from the weekday to the holy, when we also say “a memorial of the Work of Creation,” that is, of the world's having been made new (חדוש העולם).
+You will understand this from chapter 31 of the second part [of the *Guide*]. It is that there are two ways of remembering that we are bound to mention at all times. One is of the going out from slavery to freedom, when we say “a memorial of the going out of Egypt” in the Kiddush of Shabbat and of the festivals, and in *Yaaleh VeYavo*. And one is of the going out from the weekday to the holy, when we also say “a memorial of the Work of Creation,” that is, of the world's having been made new (חדוש העולם).
 
 That the world was made new means that it was not always there; the Creator brought it about anew, by His will.
 
@@ -41,9 +41,9 @@ The first verse is said of Israel in Egypt (Exodus 2:24); of Noah it is said, �
 ## Two Remembrances on One Day
 
 @| ואע"פ שנתנה תורה תחילה לראשי דורות
-The matter of the remembrance of Rosh Hashanah, when we say “this Day of Remembrance,” is for the completing of the two matters I have mentioned. It is a thing received among us, in our nation, that in Tishrei the world was created and in Nisan they were redeemed from Egypt, and that after twenty-six generations the Torah was given, although it had been given first to the heads of the generations.
+Now the remembrance of Rosh Hashanah, when we say “this Day of Remembrance,” is for the completing of the two that I have mentioned [the going out from Egypt, and the world’s being made new]. It is a thing received among us, in our nation, that in Tishrei the world was created and in Nisan they were redeemed from Egypt, and that after twenty-six generations [the Torah] was given, although it had been given first to the heads of the generations.
 
-The twenty-six generations are those from Adam to Moses: ten to Noah, ten to Abraham, and six from Isaac to Moses, ⟨10 + 10 + 6 = 26⟩.
+Rosh Hashanah is the first day of Tishrei, the seventh month, in autumn; Nisan, the first month, is in spring. The twenty-six generations are those from Adam to Moses: ten to Noah, ten to Abraham, and six from Isaac to Moses, ⟨10 + 10 + 6 = 26⟩.
 
 @| והתקופה היא חדוש החמה
 We count the births of the moon (מולדות) from Tishrei, and the turnings of the sun (תקופות) from Nisan. The birth is the making new of the moon; and therefore this New Moon comes on a holy day, which is not so at the other times, in all the months of the year. The turning is the making new of the sun.
@@ -110,7 +110,7 @@ The matter is that the fingers are the ends of the body, and it is fitting to lo
 Of this it says in Sefer Yetzirah, “Ten *sefirot* without what (בלימה), in number like ten fingers, five facing five,” to point out that they are the ends of all that is, as the fingers are the ends of the body; and they are ten, facing the separate intellects.
 
 @| אלו פועלים ואלו מתנועעים
-And there are ten spheres. Intellects and spheres are like hands and feet: these act, and those are moved.
+And there are ten spheres [of the heavens]. [The intellects and the spheres] are like hands and feet: the first act, and the second are moved.
 
 The separate intellects are intellects that have no body. The spheres are the great globes in which the stars are set, and they are always turning:
 
@@ -120,7 +120,7 @@ The separate intellects are intellects that have no body. The spheres are the gr
 So too we bless over a good scent. We smell it with the breath of our nostrils, to point to “and He breathed into his nostrils the breath of life” (Genesis 2:7),
 
 @| שבנו חול כבתחילה
-and to “He rested and was refreshed” (Exodus 31:17): that an added soul was given to us when Shabbat came in, and it goes out when Shabbat goes out, and parts from us. For its sake we were holy, and when it goes out we are weekday again as at first.
+and to “He rested and was refreshed” (Exodus 31:17): that an added soul was given to us when Shabbat came in, and it goes out when Shabbat goes out, and parts from us. Because of it we were holy, and when it goes out we are weekday again as at first.
 
 “Was refreshed” (וינפש) is from the word soul (נפש). At Havdalah he smells spices, and the breath he draws reminds him where his soul came from.
 
@@ -141,7 +141,7 @@ The witness to what I hinted, that weekday and holy share, as the two ה's point
 ## “Today” Is the Day a Person Stands In
 
 @nefesh 6.5 עד: וגם כן יום זכרון
-Now the secret of Tishrei and of Nisan, at which the two Sages of Israel, of blessed memory, hinted. It is that the first of Tishrei has as its name the day of Rosh Hashanah; and it is the day of the New Moon; and it is also a Day of Remembrance.
+Now the secret of Tishrei and of Nisan, at which the two Sages of Israel, of blessed memory, hinted, is this: the first of Tishrei has as its name the day of Rosh Hashanah; and it is the day of the New Moon; and it is also a Day of Remembrance.
 
 @| אם כבנים ואם כעבדים" וכו
 Know that the tradition testifies and says, and cries out in a great, mighty and lofty voice on that very day, in truth: “Today the world was conceived (היום הרת עולם), and today He sets in judgment all that was formed in the world, whether as sons or as slaves.”
@@ -159,7 +159,7 @@ But “today” alone points only to the day on which a person is standing, toda
 I will tell it to you in two more tongues, so that you may know it from them. In the Greek tongue they set the two matters apart. For they call the day a person is in *simero* (שמרו); and any other day, of the days that have passed or that are to come, they never call so, but call it *imera* (אימרא).
 
 @| או "דיאה" בלע"ז
-In the vernacular they call the day a person is in *oggi* (אוגי); and the others, past or to come, they never call so, but call them *jorno* (יורינו), or *dia* (דיאה) in the vernacular.
+In the tongue of the Latins (לע"ז) they call the day a person is in *oggi* (אוגי); and the others, past or to come, they never call so, but call them *jorno* (יורינו), or *dia* (דיאה) in that tongue.
 
 @| וכן עשה בכולם
 I have seen that the Targum too explains “Today you are going out” as “this day” (יומא דין), and so also “for as you have seen Egypt today” (Exodus 14:13) as “this day,” and so it did with them all.
@@ -175,10 +175,10 @@ In the verses of the two lights “the day” is day as against night.
 ## Three Witnesses, Ten and Twenty-Two
 
 @nefesh 6.6 עד: והיובלות והשמיטין
-This is a wondrous proof from the Torah, and a great, honored and most awesome secret, by which to establish the truth that the world was made new, as it is in the secret of the sevens and the jubilees and the years of release (שמיטין).
+This is a wondrous proof from the Torah, and a great, honored and most awesome secret, by which to establish the truth that the world was made new, as it is in the secret of the sevens [of years] and the jubilees and the years of release (שמיטין).
 
 @| והוא שביעי לחדשים
-The Torah is for a witness that this day we have mentioned is the day of Rosh Hashanah, the day of the New Moon, and it is the seventh of the months.
+The Torah is for a witness that this day we have mentioned is the day of Rosh Hashanah, the day of the New Moon, and [its month] is the seventh of the months.
 
 A world that was always there would have no day of which one could say “today the world was conceived.” And the Torah counts time by seven, like the days of creation: Shabbat, the seventh month, the year of release, and seven times seven years to the jubilee.
 
@@ -215,7 +215,7 @@ The four turnings divide the year of the sun, three hundred and sixty-five days 
 But the hidden sense is the one that we are in, of which the many know nothing: I mean their hidden powers, and what their greatness is and what their smallness.
 
 @| עד תשרי, שבו משתוים
-From Nisan the day grows strong and the night grows weak, until they reach its utmost measure, and that is the turning of Tammuz. Then the matter turns about, until Tishrei, in which they are equal.
+From Nisan the day grows strong and the night grows weak, until they reach the utmost measure, and that is the turning of Tammuz. Then the matter turns about, until Tishrei, in which they are equal.
 
 | The turning | Day and night |
 |---|---|
@@ -276,7 +276,7 @@ That the power of the moon and of the sun are together in Tishrei shows that the
 Nisan is a head of the year too, for the months, as it says, “in the first month” (Leviticus 23:5), that is, a head to the heads of the months. For Rosh Hashanah is not in the first month, but in the seventh month.
 
 @| כלומר יום הלידה והקפת הפכה
-So there are two heads. The head of the year for the months is Nisan, and this is the reverse of the birth of the moon and of the turning of the sun. For the day of the birth and of the turning that we have mentioned is to visit the day of death, that is, the day of birth and the circling round to its opposite.
+So there are two heads. The head of the year for the months is Nisan, and this is the reverse of the birth [of the moon] and of the turning [of the sun]. For the day of the birth and of the turning that we have mentioned is for visiting the day of death, that is, [the birth and the turning are] the day of birth and the circling round to its opposite.
 
 | | The head | The count |
 |---|---|---|
@@ -292,19 +292,19 @@ So there are two heads. The head of the year for the months is Nisan, and this i
 For so we have said, “the world was conceived”; and there is no doubt that it is said of the secret of exchange (תמורה), because of what we have mentioned.
 
 @.
-Therefore there was given in exchange for Isaac, for a burnt offering, a certain ram that was created from the six days of creation. It is the day of the exchanging of the burnt offering, a burnt offering in place of a burnt offering, “a lamb in its first year for a burnt offering” (Leviticus 12:6), in the secret of the truth of sacrifice.
+Therefore there was given in exchange for Isaac, for a burnt offering, a certain ram that had been created since the six days of creation. It is the day of the exchanging of the burnt offering, a burnt offering in place of a burnt offering, “a lamb in its first year for a burnt offering” (Leviticus 12:6), in the secret of the truth of sacrifice.
 
 Exchange is one thing coming in place of another. The letters of הרת עולם, “the world was conceived,” are the letters of עולה תמר {{sitrei 6.11}}, the burnt offering that was exchanged. This is the truth of sacrifice, a living thing that comes in place of a man's life.
 
 ## The Turning Is a Return
 
 @nefesh 6.9 עד: וחדשי אותה שנה י"ג
-Therefore we say “today the world was conceived.” So it is the day of the birth, and the day of the conceiving, equal from one side. But when it is a leap year (שנת העיבור), this conceiving is in Tishrei, the carrying (עיבור) is in the two Adars and the birth is in Nisan; and the months of that year are thirteen.
+Therefore we say “today the world was conceived.” So it is the day of the birth [of the moon], and the day of the conceiving [of the world], equal from one side. But when it is a leap year (שנת העיבור), this conceiving is in Tishrei, the carrying (עיבור) is in the two Adars and the birth is in Nisan; and the months of that year are thirteen.
 
 @| שגם השם המיוחד מעיד זה
 Hear, then, its secret. This is why the Sages did not agree with the one who added the leap month in Nisan itself. For so the law requires: the conceiving, when we say “today the world was conceived,” which points to the world of swiftness (עולם המהירות), takes up seven months and no more, until the equal day of the birth; and the Name that is His alone testifies to this too.
 
-In Hebrew carrying a child and adding a month to the year are one word, עיבור. In a leap year there are two months of Adar, and from Tishrei to the end of the second there are seven months. King Hezekiah added the month when Nisan had already come, and the Sages did not agree with him (Berakhot 10b): the month of the birth had arrived, and the carrying is not made longer.
+In Hebrew carrying a child and adding a month to the year are one word, עיבור. In a leap year there are two months of Adar, and from Tishrei to the end of the second there are seven months. King Hezekiah added the month on the thirtieth of Adar, and the Sages did not agree with him: the month is not added on that day, “since it is fit to be fixed as Nisan” (Berakhot 10b). Nisan is the month of the birth, and the carrying is not made longer.
 
 ::: {.heshbon}
 - **812** = היום הרת עולם (today the world was conceived) · עולם המהירות (the world of swiftness): the same letters
@@ -314,7 +314,7 @@ In Hebrew carrying a child and adding a month to the year are one word, עיבו
 There is no difference between your saying *turning* (תקופה), by the truth of what it points to, and your saying *return* (תשובה). For the turning points to circling and going round and rolling, and so does the return itself, as it says, “And the living beings ran and returned like the look of lightning” (Ezekiel 1:14).
 
 @| וישוב העפר אל הארץ כשהיה
-It is the soul's returning from one thing to another, and its changing and turning about from thought to thought, in the year, from season to season, until it returns in the last return, on which is the end of the whole intention; and in its bodily matter too, as it is written, “And the dust returns to the earth as it was” (Ecclesiastes 12:7),
+It is the soul's returning from one thing to another, and its changing and turning about from thought to thought, in the year, from season to season, until it returns in the final return, toward which the end of the whole intention is directed; and in its bodily matter too, as it is written, “And the dust returns to the earth as it was” (Ecclesiastes 12:7),
 
 @| והרוח תשוב אל האלהים אשר נתנה
 as God said to Adam, “until you return to the ground, for from it you were taken” (Genesis 3:19). This is by act and potential in the soul, in the return too, as it says, “and the spirit returns to God who gave it” (Ecclesiastes 12:7).
@@ -346,9 +346,9 @@ Man (אדם) is named after the ground (אדמה), and the commandment to bring 
 “For you are dust” (Genesis 3:19): for it points to the fineness of a thing and to the joining of small parts, as he said, “until it was fine as dust,” after he said, “and I burned it in the fire and crushed it, ground well” (Deuteronomy 9:21).
 
 @| מעפר שרפת החטאת
-For in that matter too, I mean the matter of the calf, there was a burning until it returned to dust. So with its mother, which is the red heifer, there was a burning: “from the dust of the burning of the sin offering” (Numbers 19:17).
+For there too, I mean with the golden calf, there was a burning until it returned to dust. So with its mother, which is the red heifer, there was a burning: “from the dust of the burning of the sin offering” (Numbers 19:17).
 
-The red heifer is called the mother of the calf because it comes to atone for it: “let the heifer come and atone for the calf” (Rashi on Numbers 19:22).
+The red heifer is the mother of the calf, and so it is she who comes to atone for it: “let the heifer come and atone for the calf” (Rashi on Numbers 19:22).
 
 @| הבריה פחותה מכשעורה
 So too the fine creature, I mean the louse: its creation is from the dust of the earth, like man. Therefore it was said, “And the magicians said to Pharaoh: It is the finger of God” (Exodus 8:15), which does not come so in the other plagues. The teaching is known, that a demon cannot create a creature smaller than a barleycorn.
@@ -359,7 +359,7 @@ The saying about the demon is learned from this very verse {{sanhedrin 67.2.15}}
 Indeed, that man is the end of the fruits born from the earth is known to all, by tradition and by the intellect; for after man there is no fruit, but only the keeping of his kind always.
 
 @| בחלק ב' בפרק מ"ח
-As for single men, there are fixed times for each one of them: by the law of the world, which is natural; and by the law of the tongue, which is of the will, that is, according to his deeds; and also by a matter shared between nature and will, that is, the law of chance, as the Rav, the Rambam, mentioned of it in the second part, in chapter 48.
+As for the single ones of the kind, there are fixed times for each one of them: by the law of the world, which is natural; and by the law of the tongue, which is of the will, that is, according to his deeds; and also by a matter shared between nature and will, that is, the law of chance, as the Rav, the Rambam, mentioned of it in the second part [of the *Guide*], in chapter 48.
 
 The law that hangs on a man's will he calls the law of the tongue, and the reason is in the verse he will bring in paragraph 17: “death and life are in the hand of the tongue” (Proverbs 18:21).
 
@@ -374,7 +374,7 @@ Were it not that what was formed returns to its dust, the kinds would not be kep
 Every man is formed by the sharing of these three things, that is, nature, will and chance; and so is his passing away, by a natural death, a death of will and a death of chance. The death of will alone is the one on which there are justice and judgment; for the natural one is like the death of old age and what resembles it.
 
 @| שהוא חי בעדה-מת
-It is when the elements are spoiled by pure nature, so that the soul no longer bears their company, and parts from them and goes its way; and then the body, which lives on its account, becomes dead again.
+It is when the elements are spoiled by pure nature, so that the soul no longer bears their company, and parts from them and goes its way; and then the body, which lives on its account, becomes dead.
 
 @| בסוד כל תורה וחוקה
 Every death too goes this way in itself. But there are times when the spoiling of the elements comes by the will of God, as a punishment to a man, because the man sinned against Him by his will. The divine will punished for this the one who has a human will, in the secret of all Torah and statute.
@@ -391,7 +391,7 @@ It was already said, “Fathers shall not be put to death for sons, and sons sha
 ## A Visiting Whose End Is Return
 
 @nefesh 6.13 עד: מוחל, וסולח, ומכפר
-Know that God punishes only one who has sinned very much. Therefore His measure is “slow to anger, and great in kindness and truth” (Exodus 34:6), and He is “bearing sin and transgression and error” (Exodus 34:7); and facing these are three kinds of atonement: He pardons, He forgives, and He atones.
+Know that God punishes only one who has sinned very much. Therefore His attribute is “slow to anger, and great in kindness and truth” (Exodus 34:6), and He is “bearing sin and transgression and error” (Exodus 34:7); and facing these are three kinds of atonement: He pardons, He forgives, and He atones.
 
 Among the thirteen attributes that were told to Moses there is one visiting for punishment, and all the rest are kindness:
 
@@ -407,7 +407,7 @@ As He said, “I am visiting them; the young men shall die by the sword” (Jere
 Sometimes it is for evil and not for death, as He said, “Only you have I known of all the families of the earth; therefore I will visit upon you all your sins” (Amos 3:2).
 
 @| בנו ה' אלהיך מיסרך
-That is, I will bring upon you many evil troubles until you turn back in return. It is like what he said, “As a man disciplines his son, the LORD your God disciplines you” (Deuteronomy 8:5).
+That is, I will bring upon you many evil troubles until you return [to God]. It is like what he said, “As a man disciplines his son, the LORD your God disciplines you” (Deuteronomy 8:5).
 
 The verse in Amos says “therefore”: because I have known you, I will visit you. [“As we know Him, so He too knows us”]{he="כפי דעתנו אותו ידע גם הוא אותנו" at="sitrei 6.13"}, and trouble comes as from a father to a son, to bring him back.
 
@@ -443,7 +443,7 @@ So too [He] said to Moses that He Himself would wipe out his remembrance, as it 
 The one who says this to Moses is God, as the verse has it, and not Jethro (יתרו), whose name stands here in the Hebrew.
 
 @| ואת עמו לפי חרב
-It is written, “The LORD's war is with Amalek from generation to generation” (Exodus 17:16); and from “heaven for height and the earth for depth (לעמק)” (Proverbs 25:3) comes the number of the secret of Amalek (עמלק). For his way is crooked (מעוקל) and spoiled (מקולקל), and he is עמ לק and קל (light). Therefore it was said, “And Joshua weakened Amalek and his people by the edge of the sword” (Exodus 17:13).
+It is written, “The LORD's war is with Amalek from generation to generation” (Exodus 17:16); and from “heaven for height and the earth for depth (לעמק)” (Proverbs 25:3) comes the number of the secret of Amalek (עמלק). For his way is crooked (מעוקל) and spoiled (מקולקל), and he is עמ לק and קל (of no weight). Therefore it was said, “And Joshua weakened Amalek and his people by the edge of the sword” (Exodus 17:13).
 
 ::: {.heshbon}
 - **240** = עמלק (Amalek) · לעמק (for depth): the same letters
@@ -455,17 +455,17 @@ In his name stand the letters of his way: the ל and ק at its end are the lette
 The secret was, “When Moses raised his hand, Israel prevailed, and when he let his hand down, Amalek prevailed” (Exodus 17:11).
 
 @| תירגם "פרישן בצלו"
-Therefore “his hands were faith (אמונה) until the sun went down” (Exodus 17:12). And Onkelos translated, “spread out in prayer.”
+Therefore “his hands were faith (אמונה) until the sun went down” (Exodus 17:12). And Onkelos translated [in the Targum], “spread out in prayer.”
 
 @.
-Its matter is the passing away of Amalek's power: Moses would lift his palms upward to annul him by his known prayer, which is called faith. For faith is not the matter that is said with the mouth, but the matter that is pictured in the soul, as the Rav mentioned in chapter 49 of the first part.
+It tells of the passing away of Amalek's power: Moses would lift his palms upward to annul him by his known prayer, which is called faith. For faith is not the thing that is said with the mouth, but the thing that is pictured in the soul, as the Rav mentioned in chapter 49 of the first part [of the *Guide*].
 
 > Know, you who study this treatise of mine, that belief is not the thing said with the mouth, but the thing pictured in the soul, when one believes of it that it is so, as it was pictured. {{moreh 1.50.1}}
 
 ## The Shofar on the Day of Judgment
 
 @nefesh 6.14 עד: ועניינו בעבור בני האלהים לפני רוב עם
-So the secret of the matter of visiting and remembering has already been explained to you: that its root is in Rosh Hashanah, when all who come into the world pass before Him like a flock (כבני מרון). Its matter is in the passing of the sons of God before a multitude of people.
+So the secret of visiting and remembering has already been explained to you: that its root is in Rosh Hashanah, when all who come into the world pass before Him like a flock (כבני מרון). And this is when the sons of God pass before a multitude of people.
 
 “Like a flock,” *bnei maron*, is “like *bnei imrana*,” sheep {{rosh 18.1.13}}: every person passes before God like sheep that are being counted, and here visiting is counting once more. And “the sons of God” are those who come to stand before Him, “and the Satan also came among them” (Job 1:6).
 
@@ -475,12 +475,12 @@ The Targum of ram (איל) is *imera* (אימרא): “And behold, a ram, behind
 @| ולהבריח את עזזאל ממנו
 For this we blow the shofar on Rosh Hashanah, on that very day, and it is the horn, to accuse the Satan and to drive Azazel away from us.
 
-*Imera* is a sheep, as in *bnei imrana*, those who pass in judgment: the people who are judged and the ram that came in place of Isaac are called by one name. The same letters are, in paragraph 5, the Greek word for a day.
+Azazel is named in the casting of lots on the Day of Atonement, “one lot for the LORD and one lot for Azazel” (Leviticus 16:8). *Imera* is a sheep, as in *bnei imrana*, those who pass in judgment: the people who are judged and the ram that came in place of Isaac are called by one name. The same letters are, in paragraph 5, the Greek word for a day.
 
 [“every person is as if asleep to the secrets of the Torah, and the one who wakes comes with the voice of a shofar”]{he="כל אדם כמו ישן מן סתרי תורה, ובא המעורר בקול שופר" at="sitrei 6.15"}. And “ram” (איל) is strength: it is in the hearer’s own hand, if he wishes to hear {{sitrei 6.15}}.
 
 @| על קרנותיו אחת בשנה
-The secret of ram (איל) is strength: “my strength (אילותי), hurry to help me” (Psalms 22:20). The secret of horn (קרן) is the side of the horns of the altar: “And Aaron shall make atonement on its horns once a year” (Exodus 30:10).
+The secret of ram (איל) is strength: “my strength (אילותי), hurry to help me” (Psalms 22:20). The secret of horn (קרן) is the side (רוח) of the horns of the altar: “And Aaron shall make atonement on its horns once a year” (Exodus 30:10).
 
 ## Four Years of the Sun, Four Kingdoms in Judgment
 
@@ -490,10 +490,10 @@ In four years there is an added day for the sun, by the power (כח) of the year
 The power (כח) of the years is their number, twenty-eight (כ"ח): at their end the sun comes back to the same day of the week and the same hour. The year is three hundred and sixty-five days and a quarter; in four years the quarters make a day, and in twenty-eight years there are seven such days, ⟨28 ÷ 4 = 7⟩ {{nefesh 21.2}}. Each sign tells a year, night or day, a day of the week and an hour {{otzar 13.41}}: אלד"א is year one, the night of the fourth day, hour one; בלה"ו is year two, the night of the fifth day, hour six.
 
 @| "וירם קרן למשיחו"
-Ram (איל) too is from the language of kingship: “the rams (אילי) of Moab” (Exodus 15:15). Horn (קרן) too is a word for kingship: “and He will raise the horn of His anointed” (1 Samuel 2:10).
+Ram (איל) is also from the language of kingship: “the rams (אילי) of Moab” (Exodus 15:15). Horn (קרן) too is a word for kingship: “and He will raise the horn of His anointed” (1 Samuel 2:10).
 
 @| הבא מזרע יצחק היחיד
-If so, when it says “the one with the horns” (Daniel 8:20), it points to four kingdoms, which hang and stand in judgment until the passing of the seed of Abraham that comes from the seed of Isaac, the only one.
+If so, when it says “the one with the horns” (Daniel 8:20), it points to four kingdoms, which hang and stand in judgment until the seed of Abraham that comes from the seed of Isaac, the only one, passes over.
 
 @| "כל הגויים כאין נגדו"
 Then “the LORD stands to plead, and He rises to judge peoples” (Isaiah 3:13). If you are the seed of Israel, “all the nations are as nothing before Him” (Isaiah 40:17).
@@ -507,16 +507,16 @@ If it has merited, it is a seed before whom these nations are as nothing. If not
 ## The First and the Seventh
 
 @| והוא חדש ניסן
-There is no doubt that this will be on Rosh Hashanah, which is the New Moon of the seventh, the head of the month of Tishrei; or in the first, which is the head of the months, and it is the month of Nisan.
+There is no doubt that this [gathering] will be on Rosh Hashanah, which is the New Moon of the seventh, the head of the month of Tishrei; or in the first, which is the head of the months, and it is the month of Nisan.
 
 @| ובזה ראש החדשים
 The proof from the Torah, in the giving of a sign for this wondrous secret that was received, is that we say “head” of them both, that is, of the one the head of the year and of the other the head of the months.
 
 @| ואז ירצו את עוונם" (ויקרא כו' מא')
-This one was first and that one seventh. It is hinted at in what is written of the return, when it says, “or then (או אז) their uncircumcised heart will be humbled, and then (אז) they will make good their sin” (Leviticus 26:41),
+The one [Nisan] is first and the other [Tishrei] seventh. It is hinted at in what is written of the return, when it says, “or then (או אז) their uncircumcised heart will be humbled, and then (אז) they will make good their sin” (Leviticus 26:41),
 
 @| שבת שבתון יהיה לארץ
-after it said, “then (אז) the land will make good its Shabbats” (Leviticus 26:34), which are “seven Shabbats of years, seven years seven times” (Leviticus 25:8). Every seventh is a Shabbat too: “And in the seventh year there shall be a Shabbat of rest for the land” (Leviticus 25:4).
+This is after it said, “then (אז) the land will make good its Shabbats” (Leviticus 26:34), which are “seven Shabbats of years, seven years seven times” (Leviticus 25:8). Every seventh is a Shabbat too: “And in the seventh year there shall be a Shabbat of rest for the land” (Leviticus 25:4).
 
 The word “then” (אז) is written with the letters א and ז, the first and the seventh, Nisan and Tishrei.
 
@@ -546,7 +546,7 @@ Nisan and Tammuz are “or then” (או אז), from the verse of the return. Ti
 ## The Year Is One Day
 
 @nefesh 6.15 עד: חצי היום וחצי הלילה
-The matter of these signs being bound up with Nisan is that the turnings of א"ו and א"ז are divided into four parts: the head of the day and the head of the night, the middle of the day and the middle of the night.
+These signs are bound up with Nisan because the turnings of א"ו and א"ז are divided into four parts: the head of the day and the head of the night, the middle of the day and the middle of the night.
 
 @| וטבת חצי השנה שהוא חצי הלילה
 In this very secret is the whole year, as I revealed to you in the secret of the two lights. For Nisan is a head of the year, which is the head of the day, and Tishrei is a head of the year, which is the head of the night. And Tammuz is the middle of the year, which is the middle of the day, and Tevet is the middle of the year, which is the middle of the night.
@@ -562,7 +562,7 @@ The two Sages spoke, then, of one day, the one from its evening and the other fr
 For of this it was said, “One day of the year is counted as a year” (tractate Rosh Hashanah 2b). This is the secret of His saying, “a day for a year, a day for a year, you shall bear your sins,” and He had already said, “by the number of the days in which you spied out the land” (Numbers 14:34).
 
 @| מדה מרובעת מדה כנגד מדה
-It is a divine measure, which is called among us a squared measure, measure for measure.
+It is a divine measure, which is called among us a squared measure (מדה מרובעת), measure for measure.
 
 “Squared” is a measure whose two sides are equal, like the square number {{otzar 2.92}}.
 
@@ -570,7 +570,7 @@ It is a divine measure, which is called among us a squared measure, measure for 
 So too the attribute of justice is seven for one, as it says, “and I will discipline you seven times more for your sins” (Leviticus 26:18).
 
 @| הארץ את שבתותיה" (שם לד')
-This wording comes four times in the matter of the curses, as I revealed in the secret of the fourfold. The sin is for the annulling of the [seventh] in the law of the land; and therefore at the end, “then the land will make good its Shabbats” (Leviticus 26:34).
+This wording comes four times in the matter of the curses, as I revealed in the secret of the square (הרבוע). The sin is for the annulling of the [seventh] in the law of the land; and therefore at the end, “then the land will make good its Shabbats” (Leviticus 26:34).
 
 @| ואת חוקותי געלה נפשם
 He said of this further, “because, indeed because, they despised My judgments and their soul loathed My statutes” (Leviticus 26:43).
@@ -587,7 +587,7 @@ The secret of statute and judgment (חוק ומשפט) is the root of the whole 
 Marah was the first halt after the sea, before Sinai.
 
 @| וחוקים ומשפטים צדיקים
-Statute (חוק) is a word for a thing, the engraving (חקיקה) of faith in the soul; for this is the statute of the soul. Therefore He began by saying, “If you walk in My statutes” (Leviticus 26:3). The commandments in their truth are “righteous statutes and judgments” (Deuteronomy 4:8).
+Statute (חוק) is a word for a thing engraved: the engraving (חקיקה) of faith in the soul; for this is the statute of the soul. Therefore He began by saying, “If you walk in My statutes” (Leviticus 26:3). The commandments in their truth are “righteous statutes and judgments” (Deuteronomy 4:8).
 
 ## In the Curses Visiting, in the Return Remembering
 
@@ -605,10 +605,10 @@ Because the secret is in Rosh Hashanah, which is a day of remembrance of the goi
 In the verse remembering is said with Jacob, with Abraham and with the land, and with Isaac it is not said. [“Because his secret is the measure of fear”]{he="מפני שסודו מדת הפחד" at="maf 4.6"}, and his strength is in the hands of his children, who blow the ram's horn on Rosh Hashanah.
 
 @| כי ששת ימים עשה יהוה" וגו
-Between Him and the children of Israel alone, and not between Him and the other nations. They are an everlasting covenant between us and Him, in the secret of the Shabbats of the seventh, as it comes in the matter of Shabbat: “Between Me and the children of Israel it is a sign forever, for in six days the LORD made” (Exodus 31:17).
+Between Him and the children of Israel alone, and not between Him and the other nations. They are an everlasting covenant between us and Him, in the secret of the Shabbats of the seventh, as it comes of Shabbat: “Between Me and the children of Israel it is a sign forever, for in six days the LORD made” (Exodus 31:17).
 
 @| ככל בשר אשר על הארץ
-Already before it He had said that it is an everlasting covenant: “And the children of Israel shall keep the Shabbat, to make the Shabbat through their generations, an everlasting covenant” (Exodus 31:16). But the covenant of the rainbow is between God and every living soul, and it is as all flesh that is on the earth.
+Already before it He had said that it is an everlasting covenant: “And the children of Israel shall keep the Shabbat, to make the Shabbat through their generations, an everlasting covenant” (Exodus 31:16). But the covenant of the rainbow is between God and every living soul, with all flesh that is on the earth (Genesis 9:16).
 
 @| וסתרי השנה וסתרי הנפש
 For the nations are seventy, and Israel are facing them all, for they are sixty myriads; and ten of them are holy: so, seventy. Therefore they are as the number of the seventy elders, in the being of the secrets of the world and the secrets of the year and the secrets of the soul.
@@ -649,7 +649,7 @@ Of this I hinted to you the secret of אוא"ז: Tishrei with Nisan are in numbe
 An hour has a thousand and eighty parts. The letter א is called *alef*, which is also “a thousand,” and פ is eighty: so אף is a thousand and eighty, ⟨1000 + 80 = 1080⟩. And אף means “too,” and it means “anger,” and the word comes back all through the passage of the curses:
 
 @| "אף אני אלך עמם בקרי" (שם)
-It is that by which God frightened His people: “I too (אף) will do this to you” (Leviticus 26:16). “And I too (אף) will walk with you by chance” (Leviticus 26:24), “and I too (אף) will discipline you” (Leviticus 26:28). “And also (ואף) for the sins of their fathers they will waste away” (Leviticus 26:39). “And also (ואף) that they walked with Me by chance” (Leviticus 26:40). “I too (אף) will walk with them by chance” (Leviticus 26:41).
+And [אף] is that by which God frightened His people: “I too (אף) will do this to you” (Leviticus 26:16). “And I too (אף) will walk with you by chance” (Leviticus 26:24), “and I too (אף) will discipline you” (Leviticus 26:28). “And also (ואף) for the sins of their fathers they will waste away” (Leviticus 26:39). “And also (ואף) that they walked with Me by chance” (Leviticus 26:40). “I too (אף) will walk with them by chance” (Leviticus 26:41).
 
 “By chance” (בקרי) is said of what merely happens (מקרה), with no one who sent it. A man who says that his trouble is chance does not return, and the trouble goes on:
 
@@ -661,7 +661,7 @@ So He mentioned it ten times for evil; and He came back and taught that as He st
 He counts ten times for evil, and in the verses that he brought there are six. It is of these six that he says “half of six times”: three for good.
 
 @| וזכרתי לכם ברית ראשונים
-Although they despised My statutes and their soul loathed My judgments, and they also despised My judgments and their soul loathed My statutes, “I have not despised them and I have not loathed them, to make an end of them, to break My covenant with them” (Leviticus 26:44), whether they sin or not. But He disciplines them with hard sufferings, as he said, “As a man disciplines his son” (Deuteronomy 8:5). After all this He said, “And I will remember for you the covenant of the first ones” (Leviticus 26:45).
+Although they despised My statutes and their soul loathed My judgments, and they also despised My judgments and their soul loathed My statutes, “I have not despised them and I have not loathed them, to make an end of them, to break My covenant with them” (Leviticus 26:44). [And this is so] whether they sin or not. But He disciplines them with hard sufferings, as he said, “As a man disciplines his son” (Deuteronomy 8:5). After all this He said, “And I will remember for you the covenant of the first ones” (Leviticus 26:45).
 
 @.
 Know that commandments, in the tongue of the Targum, are *pikudaya* (פקודייא), and so too in the Hebrew tongue: “The precepts (פקודי) of the LORD are upright” (Psalms 19:9). Understand all of it in this way.

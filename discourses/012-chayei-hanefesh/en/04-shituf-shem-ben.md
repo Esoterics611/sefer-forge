@@ -15,7 +15,7 @@ A shared name is one word that has several meanings. A “son” (בן) is one w
 “Son” comes in the language of the Sages also about the Name of the Holy One, blessed be He, יהוה. They call it שם בן ארבע אותיות {{moreh 1.61.6}}. This is how Hebrew says “a name of four letters,” and word for word it says “a name, a son of four letters.”
 
 @| אל מאמרים אשר לא אזכירם
-Know that you must always let yourself be stirred, by the few sayings that I mention to you, toward sayings that I do not mention.
+Know that you must always let yourself be stirred, by some sayings that I mention to you, toward sayings that I do not mention.
 
 @| כמה בנים ובנות
 For when a man begets one son, he does not beget him so that this son should beget only one son in his turn. He begets him, and makes him ready, so that he too should beget a number of sons and daughters.
@@ -69,7 +69,7 @@ And he strengthened this again in chapter 10, on the shared name “going up,”
 These two high matters, “place” and “going up,” are witnesses to all the matters that are like them. For since both of them were said about a man, nothing at all prevents us from saying that Moses went up the mountain and that he also went up in the divine rank.
 
 @| הוא מעלת הנבואה
-So the going up will be joined of a revealed matter and of a hidden matter: the revealed is the climbing of the mountain, and the hidden is the rank of prophecy.
+So the going up will be a revealed matter and a hidden matter joined together: the revealed is the climbing of the mountain, and the hidden is the rank of prophecy.
 
 Man is a body and an intellect, and so going up is said of him in both senses together.
 
@@ -92,23 +92,23 @@ The root to which he says to hold fast is written there at once after this:
 The ninth sphere is the highest of the globes of the heavens.
 
 @| זולתו טפל כנגדו
-And you already see from this explanation that he calls the matter understood from the hidden “the root.” So what is other than it is left secondary beside it.
+And you already see from this explanation that [the Rambam] calls the matter understood from the hidden “the root.” So what is other than it is left secondary beside it.
 
 @.
-And he has taught us that, in most places, the purpose of the last intention is not what is understood from the plain words of the verse, which are its revealed side. The purpose of the last intention in it is what is understood from its explanations, which are its hidden side.
+And he has taught us that, in most places, the purpose of the final intention is not what is understood from the plain words of the verse, which are its revealed side. The purpose of the final intention in it is what is understood from its explanations, which are its hidden side.
 
 ## What Is Against Nature, and What the Torah Calls a Wonder
 
 @nefesh 4.4 עד: הראשונים והאחרונים בתחילת המחשבה
-Now the Rav, of blessed memory, hung the understanding of the plain sense on the will of the one who studies it, when he said “if you wish.” And by saying “hold fast to the root” he taught that it is not fitting that you should wish this; what is fitting is that you understand what is nobler and higher than this. And this is so although the verse bears both matters together, and perhaps bears the revealed better than the hidden, when its earlier words and its later words are tied to one another at the first thought.
+Now the Rav, the Rambam, of blessed memory, hung the understanding of the plain sense on the will of the one who studies it, when he said “if you wish.” And by saying “hold fast to the root” he taught that it is not fitting that you should wish this; what is fitting is that you understand what is nobler and higher than this. And this is so although the verse bears both matters together, and perhaps bears the revealed better than the hidden, when its earlier words and its later words are tied to one another at the first thought.
 
 @| מהמון חכמי הפשט
-But once the hidden matter is understood by a whole intellect, by proof or by what was received from the Torah, there is no need to be troubled by the ties that are tied in its revealed side. For they came in order to deepen the hiding that is born of it, and to cover its concealment from the crowd of those who are wise in the plain sense.
+But once the hidden matter is understood by a whole intellect, by proof or by what was received from the Torah, there is no need to be troubled by the ties that are tied in its revealed side. For they came in order to deepen the hiding that is born of it, and to cover, from the crowd of those who are wise in the plain sense, that anything is concealed.
 
 Two ways lead to the hidden: proof, which is a demonstration of the intellect, and what was received, which is a tradition of the Torah.
 
 @| ומה הכוונה אליו
-And from this remark you will understand that if the matter of the story that comes in the verse is very strange, outside of what reason allows and against nature, and the verse did not mention of it that it is a wonder, then you must in any case know its hidden side, since its revealed side has no being, neither in what is sensed nor in what is understood. And it is right that you cast off from it what is imagined, and that you understand its matter and what is meant by it.
+And from this remark you will understand that if the matter of the story that comes in the verse is very strange, outside of what the intellect reasons and against nature, and the verse did not mention of it that it is a wonder, then you must in any case know its hidden side, since its revealed side has no being, neither in what is sensed nor in what is understood. And it is right that you cast off from it what is imagined, and that you understand its matter and what is meant by it.
 
 @| ומפיו של אדם כמאה עדים
 But whatever the Torah itself testifies to be a wonder, there is no need to deny anything of it. For when the party to the dispute admits the matter himself, we need no witnesses, and a man’s own mouth is like a hundred witnesses.
@@ -132,12 +132,12 @@ The Aramaic explains “too wondrous”: is anything covered from before God?
 @.
 And of this it was said, “The hidden things belong to the LORD our God, and the revealed things,” and so on (Deuteronomy 29:28). That is, the hidden things are divine matters, and the revealed things are human; and therefore the revealed things came joined with the deeds, which belong to the kind, as it says, “to us and to our sons” (לנו ולבנינו), with the shared name “son.”
 
-The deeds belong to the kind, that is, to mankind as a whole: they were given to everyone, and they pass from father to son.
+The verse goes on, “belong to us and to our sons forever, to do all the words of this Torah.” The deeds belong to the kind, that is, to mankind as a whole: they were given to everyone, and they pass from father to son.
 
 ## Cain, Abel and Seth
 
 @nefesh 4.5 עד: והוא מלשון יסוד
-And after this high explanation has become clear to you, you must know the secret of Adam and Eve, and of Cain and Abel, who were born of the two of them, and of Seth, in whom existence was kept, because he was born in the image of God and in His likeness, as it says, “And he fathered in his likeness, in his image, and he called his name Seth” (Genesis 5:3); and the name is from the word for foundation.
+And after this high explanation has become clear to you, you must know the secret of Adam and Eve, and of Cain and Abel, who were born of the two of them, and of Seth, in whom existence was kept, because he was born in the image of God and in His likeness, as it says, “And he fathered in his likeness, in his image, and he called his name Seth (שת)” (Genesis 5:3); and the name is from the word for foundation.
 
 > … and all the sons who came before him did not attain the human form in truth … but Seth, when he had taught him and given him understanding, and he was found whole with the wholeness of man, it was said of him, “and he fathered in his likeness, after his image” … {{moreh 1.7.3}}
 
@@ -164,14 +164,14 @@ At the birth of Cain it is written, “and she bore Cain,” and at the birth of
 Now of these two brothers, who were born one after the other, the one is a king and the other is a shepherd of flocks. And his powers are his flock, for he leads them like a flock; and he is alive, and all his powers are alive with him.
 
 @| אך הם בעלי צמיחה
-And he is the younger in time and the greater in rank. And his brother is a living servant, and he serves a dead thing, and all his powers are dead during his life, but they are powers that grow.
+And [Abel] is the younger in time and the greater in rank. And his brother [Cain] is a living servant, and he serves a dead thing, and all his powers are dead during his life, but they are powers that grow.
 
-In man there are three souls {{nefesh 32.5}}: nature, life and speech. Nature, the growing power, feeds and makes bigger, as in a plant, without any sense; these are the powers of Cain, and that is why they are “dead during his life.” The living power senses and moves, and it can be led like a flock; these are the powers of Abel, and he is greater in rank than his older brother.
+The dead thing is the ground: in Hebrew “a worker of the ground” (Genesis 4:2) is also “one who serves the ground.” In man there are three souls {{nefesh 32.5}}: nature, life and speech. Nature, the growing power, feeds and makes bigger, as in a plant, without any sense; these are the powers of Cain, and that is why they are “dead during his life.” The living power senses and moves, and it can be led like a flock; these are the powers of Abel, and he is greater in rank than his older brother.
 
 ![Three were born of Eve, and only one of them is called a son](figures/n04_achim.svg)
 
 @| אל הבל אחיו ויהרגהו
-And his food is the grass of the field in which his brother was killed, as it says, “And when they were in the field, Cain rose up against his brother Abel and killed him” (Genesis 4:8).
+And [Cain’s] food is the grass of the field in which his brother was killed, as it says, “And when they were in the field, Cain rose up against his brother Abel and killed him” (Genesis 4:8).
 
 @| ואכלת את עשב השדה
 And the curse of Cain is “Thorns and thistles it shall grow for you, and you shall eat the grass of the field” (Genesis 3:18).
@@ -206,7 +206,7 @@ And he is a very large body, and his movements are quiet, like the movements of 
 And the name of his rider is Samael; he is the one called the Satan, and he is the angel of death, and he is the evil inclination. And his Maker laughs and is glad at his work, for it is He who sent him, without doubt.
 
 @| ועיון היוצר בגמל ורוכבו
-As they said, “He takes leave and takes the soul.” And the gaze of the Maker is upon the camel and its rider.
+As they said [of the angel of death], “He gets permission, and takes the soul.” And the gaze of the Maker is upon the camel and its rider.
 
 > … “Rabbi Shimon ben Lakish said: He is the Satan, he is the evil inclination, he is the angel of death” … And the early Sages of the Mishnah said as well: “It was taught: he goes down and leads astray, goes up and accuses, takes leave and takes the soul” … {{moreh 3.22.7}}
 
@@ -215,7 +215,7 @@ Of the laughter the Midrash said: [“Samael was riding upon it, and the Holy On
 ## The Serpent Does Not Speak to Adam
 
 @| עם חוה לבד
-And the serpent has no nearness to Adam, and there is no speech between them; its nearness and its speech are with Eve alone.
+And the serpent has no nearness to Adam, and there is no speech between them; his nearness and his speech are with Eve alone.
 
 @| ובין תולדותיהן לנצח
 And Eve kills her husband by the cunning of the adulterous serpent. And the natural hatred is between the serpent and Eve, that is, between the adulterer and the adulteress, and between their offspring, forever.
@@ -238,14 +238,14 @@ And so God said to Adam, “Have you eaten from the tree of which I commanded yo
 “Because of it” is because of the intellect. One commands whoever has an intellect in him, and so the command was said to Adam.
 
 @.
-And the secret of the commanding you will know from the end of chapter 48, and the secret of the eating you will know from chapter 29 in the first part. And the serpent’s sin is only for the seduction to adultery.
+And the secret of the commanding you will know from the end of chapter 48, and the secret of the eating you will know from chapter 29 in the first part. And the serpent’s sin is only the seduction to adultery.
 
 “Eating” (אכילה) is said in the verses of loss and destruction, and it is said also of learning wisdom, by which man lasts {{moreh 1.30.2-1.30.3}}.
 
 ## Three Transgressions in One Story
 
 @nefesh 4.6 עד: קשור זה בזה נכללו בזה הסוד
-And these matters the Rav hinted at in chapter 30 of the second part: the woman defeats the serpent at first, and he defeats her in the end. And because the matters of Adam and Eve and the serpent, and of Cain and Abel and Seth, are bound up with one another, they were included together in this secret.
+And these matters the Rav hinted at in chapter 30 of the second part [of the *Guide*]: the woman defeats the serpent at first, and he defeats her in the end. And because the matters of Adam and Eve and the serpent, and of Cain and Abel and Seth, are bound up with one another, they were included together in this secret.
 
 > And more wondrous than this is the bond of the serpent with Eve, I mean, of his offspring with her offspring, “head and heel”: that she defeats him at the head, and he defeats her at the heel … {{moreh 2.30.22}}
 
@@ -268,10 +268,10 @@ In the Torah, “for he has despised the word of the LORD” comes after the one
 ## Nature Keeps the Kind, and God Keeps the Single Man
 
 @| בריאת המין וקיומו לעד
-So at the beginning of the formation of the world three kinds of transgressions were contained: the worship of idols, forbidden relations, and the shedding of blood. And so in the secret of circumcision are these three, because from that place is the beginning of the making of the kind, and its lasting forever.
+So at the beginning of the formation of the world three kinds of transgressions were contained: the worship of idols, forbidden relations, and the shedding of blood. And so in the secret of circumcision are these three, because from there [the place of circumcision] is the beginning of the making of the kind, and its lasting forever.
 
 @| הכוונה הטבעית הראשונה
-And this is in order to turn over what was formed opposite the last, divine intention; and that is the first, natural intention.
+And this [circumcision] is in order to reverse what was formed opposite the final, divine intention; and that is the first, natural intention.
 
 @| באמצעות גלוי עריות
 For the natural intention, which is the Work of Creation, is to keep the kind always, and to keep its single ones for one measure of time, by means of the uncovering of nakedness.
@@ -288,13 +288,13 @@ The Work of Creation is the wisdom of nature, and the Work of the Chariot is the
 | By means of | the uncovering of nakedness | the uncovering of hidden things |
 
 @| כי ערווה היא להם
-And that no hidden thing in them should be revealed to them, for it is nakedness to them.
+And no hidden thing in them is to be revealed to them, for it is nakedness to them.
 
 @| ולעזוב את הנגלה לפסלת
-And the few are obliged to believe the opposite of them: to uncover the nakedness of the revealed for themselves, and to cover it from others; and to take the hidden as the fine flour, and to leave the revealed as the waste.
+And the few are obliged to believe the opposite of what these believe: to uncover the nakedness of the revealed for themselves, and to cover it from others; and to take the hidden as the fine flour, and to leave the revealed as the waste.
 
 @| מעידים על שני יצרים
-And of what is like this Solomon, peace be upon him, said, “Stolen waters are sweet, and bread of secrets is pleasant” (Proverbs 9:17). That is, the secrets of the Torah are secrets that are said in a whisper, and they become known to the intellect by much thought; and they are stolen, and covered from all the many; and all of them are hidden things that testify to two inclinations.
+And of what is like this Solomon, peace be upon him, said, “Stolen waters are sweet, and bread of secrets is pleasant” (Proverbs 9:17). That is, the secrets of the Torah are secrets that are said in a whisper, and they become known to the intellect by much thought; and they are stolen, and covered from all the many; and all of them are hidden things that testify to two inclinations [the good and the evil].
 
 In Proverbs this verse is spoken by the woman of folly, who sits at the door of her house and calls to those who pass by (Proverbs 9:13-17). The two inclinations are the two opposite powers of man {{nefesh 18.2}}.
 
@@ -302,7 +302,7 @@ In Proverbs this verse is spoken by the woman of folly, who sits at the door of 
 And [when] in their revealed side they are one of the commandments, which are for the mending of the body or for the mending of the soul, the necessary ones or the useful ones, then that revealed side is a key with which to open the gates of the hidden; and it is counted with the hidden in genus, and not in species.
 
 @| והיא השגת השם
-For the mending of the body is a preparation for the mending of the soul, and the mending of the soul is a preparation for its last wholeness, toward which the end of the last, divine intention is directed; and that is the grasp of God.
+For the mending of the body is a preparation for the mending of the soul, and the mending of the soul is a preparation for its final wholeness, toward which the end of the final, divine intention is directed; and that is the grasp of God.
 
 > The intention of the whole Torah is two things, and they are the mending of the soul and the mending of the body. {{moreh 3.27.1}}
 
@@ -386,4 +386,4 @@ And all the days that the cause lasts, the effect lasts by its lasting, and it w
 And this is the matter that is called cleaving: “And you who cleave to the LORD are alive, all of you, today” (Deuteronomy 4:4).
 
 @.
-And in this matter, “son” (בן) is from the word for understanding (בינה) and for being made to understand (הבנה); and understand (הבן) this.
+And as for “son” (בן), it is from the words for understanding (בינה, הבנה); and understand (הבן) this.

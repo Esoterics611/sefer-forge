@@ -50,9 +50,9 @@ The sickness of one man happened to him, and it passes with him. Sickness itself
 ## The Question of the Single Man
 
 @nefesh 36.3 עד: ולא בכל איש ואיש ממנו
-But the question, as the scholars of inquiry spoke of God’s knowledge and His providence, was not on the side of the kinds but on the side of single men. And most of them gave heed only to the human kind, to know what providence is in it, and what God’s knowledge is, and not in each and every man of it.
+But the question, as the scholars of inquiry spoke of God’s knowledge and His providence, was not on the side of the kinds but on the side of the single ones of each. And most of them gave heed only to the human kind, to know what providence is in it, and what God’s knowledge is, and not in each and every man of it.
 
-The question is about the single man: great evils come upon the pious and the good, and from this the scholars of inquiry concluded that God does not watch over each and every man {{moreh 3.51.18}}.
+The question is about each man by himself: great evils come upon the pious and the good, and from this the scholars of inquiry concluded that God does not watch over each and every man {{moreh 3.51.18}}.
 
 @| ובין ממנו אל השם
 And the Rav was very hard pressed in this, under great pressure to find its truth. And in the end he taught us that it is knowledge that decides providence, both from God to us and from us to God.
@@ -84,7 +84,7 @@ For “just as he came, so shall he go” (Ecclesiastes 5:15); “for in vapor i
 ## Three Things That Endure Forever
 
 @| ר"ל הנפשות בעולם הבא
-And let him know that creation is meant only for three things, and the three of them endure forever. They are: the keeping of the kind always, the keeping of its single men for a time, and the keeping of the one who succeeds among its men always, that is, the souls in the World to Come.
+And let him know that creation is meant only for three things, and the three of them endure forever. They are: the keeping of the kind always, the keeping of its single ones for a time, and the keeping of the one who succeeds among them always, that is, the souls in the World to Come.
 
 ![The kind is kept always, each man for a time, and the soul of the one who succeeds always](figures/n36_shlosha_kayamim.svg)
 

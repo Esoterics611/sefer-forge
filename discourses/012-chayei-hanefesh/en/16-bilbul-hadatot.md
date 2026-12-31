@@ -14,7 +14,7 @@ Because all that came in this part, on the matters of God and His hidden things 
 ## One Thing Equal for All
 
 @| ולא סכלים גם כן
-Now there is the leading of mankind, for which there is a great need, so that the kind may be upheld always, by keeping the faith, and the single man upheld all the days of his life; because it is not possible that the whole kind should be people of understanding, with no fools among them.
+Now there is the leading of mankind, for which there is a great need, so that the kind may be upheld always, by keeping the faith, and each man upheld all the days of his life; because it is not possible that the whole kind should be people of understanding, with no fools among them.
 
 @| וכיוצא בהם הרבה
 But by its nature it is necessary for the kind that there be found in it, in every generation, fools and people of understanding, rich and poor, mighty and weak, wicked and righteous, healthy and sick, beautiful and ugly, living and dead, near and far, young and old, and many like these.
@@ -53,7 +53,7 @@ And because of this, wisdom decreed that God’s holy Torah should complete the 
 Now the near nations, who heard of the great good that God, blessed be He, did with us and with our fathers, tried with all their might to copy the book of the Torah from script to script and from tongue to tongue; until there were found among them translators who translated it according to their own opinion, and did not look to whether it was the word of the LORD or not.
 
 @| יהיה בלעדם
-And you know that the confusion of faiths and opinions and beliefs follows after matters and forms and times and places and the accidents that come newly about; for it is not possible that any single man be without these things.
+And you know that the confusion of faiths and opinions and beliefs follows after matters and forms and times and places and the accidents that come newly about; for it is not possible that any one man be without these things.
 
 @| והתערבו זה בזה
 And as mixing was made necessary in the elements, and they were put together and became gold and also silver and copper and iron and lead, and were confused and mixed together so as to make passing away necessary, and so in plants and so in living things and so in those that speak, by the way nature forms them, so this was made necessary also in the faiths, which were confused and mixed one with another.
