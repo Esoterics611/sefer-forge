@@ -180,7 +180,8 @@ SAMPLES = {
     #   python scripts/build-course-he.py --book discourses/011-sodot-hamoreh/kuntresim --chapter N
     **{f"sod-{n}": (ROOT / f"discourses/011-sodot-hamoreh/kuntresim/pdf/sod-hamoreh-{n:02d}.pdf", "sodot-hamoreh-kuntresim",
                     f"sod-{n:02d}", pages, 1240, f"sod-hamoreh-{n:02d}.pdf")
-       for n, pages in ((1, [1, 2, 4, 7, 9, 11, 13, 16]), (2, [1, 2, 4, 8, 14, 16, 24]), (3, [1, 3, 9, 15, 17, 23, 25, 31, 32]))},
+       for n, pages in ((1, [1, 2, 4, 7, 9, 11, 13, 16]), (2, [1, 2, 4, 8, 15, 16, 24]), (3, [1, 3, 9, 15, 17, 23, 25, 30, 32]),
+                        (4, [1, 2, 5, 22, 26, 36, 38, 42, 45, 52]))},
     "lexicon": (ROOT / "knowledge/lexicon-print/lexicon.pdf", "lexicon", "lexicon",
                 [1, 2, 4, 9, 24, 35, 44, 69, 74, 85, 98, 131, 136], 1240, "lexicon.pdf"),
     # Published at Ronnie's word, 2026-12-25 ("publish the three volumes to the site"): סודות מורה הנבוכים (011), whole:
