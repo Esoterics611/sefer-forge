@@ -260,8 +260,7 @@ By ten sayings and thirty-two paths of wisdom the world was created:
 ⟨10 + 32 = 42⟩
 :::
 
-In these letters are the powers by which the world was created, and they are not handed to every man. What is asked is not his
-wisdom but his character:
+In these letters are the powers by which the world was created, and they are not handed to every man. All that is asked of him is character:
 
 > And it is handed over only to one who is modest, and has reached the middle of his life, and does not grow angry, and does not get drunk, and does not stand on his rights, and whose speech with people is gentle {1.19}
 

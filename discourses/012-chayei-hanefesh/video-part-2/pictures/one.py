@@ -357,7 +357,7 @@ class Fingers(Kit):
     """6.4: the two letters ה of the Name, five and five, "like ten fingers"; and they are seen only by a light that shines on them from outside."""
     def setup(self):
         t = self.t
-        self.five, self.like, self.see = t("to point to five") - .2, t("like ten fingers") - .2, t("we look at our fingernails") - .2
+        self.five, self.like, self.see = t("to point to ten") - .2, t("like ten fingers") - .2, t("we look at our fingernails") - .2
         self.lamp = t("without a light") - .4
         self.xs = self.row("יהוה", C, 260)
         self.g, self.gl = soft(C, 330, 620, 280), soft(C, 860, 560, 330, 1.5)
@@ -514,7 +514,7 @@ class Witnesses(Kit):
     def setup(self):
         t = self.t
         self.imag, self.aff, self.alone = t("imagination is") - .3, t("the intellect or the sense affirms") - .2, t("if it testifies alone") - .1
-        self.fall = t("do not believe it") - .2
+        self.fall = t("do not believe him") - .2
         self.X = [C + 560, C, C - 560]
         self.c = [(238, 190, 110), (196, 214, 232), (214, 226, 170)]
         self.g = [soft(x, 330, 260, 240) for x in self.X]

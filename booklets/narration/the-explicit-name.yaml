@@ -1,0 +1,85 @@
+# The Explicit Name: the booklet השם המפורש ופירושיו explained in English, page by page (Ronnie, 2026-12-31: "a clear detailed English explanation ... displaying the names and letter manipulation clearly and going through the
+# whole pamphlet, narrating an explanation matching the visual"). The narration, its reader and its pictures: discourses/009-chochmat-hatzeruf/video-names/.
+script: discourses/009-chochmat-hatzeruf/video-names/the-explicit-name.md
+pictures: discourses/009-chochmat-hatzeruf/video-names/pictures
+title: "The Explicit Name"
+subtitle: "4, 12, 42, 72"
+series: "Rabbi Abraham Abulafia"
+lang: en
+about: >
+  “All these wondrous names are the medicines of life, to those who know them and recognize them.”
+
+
+  The Name of four letters, and the three Names that open it: twelve, forty-two and seventy-two. How each one comes out of the one inside it, letter by letter, from the books of Rabbi Abraham Abulafia, the Bahir and Pardes Rimonim.
+tags: ["Name of God", "72 Names of God", "42 letter Name", "Ana Bekoach", "Tetragrammaton", "Abraham Abulafia", "Abulafia", "Kabbalah", "Hebrew letters", "gematria", "Bahir", "Pardes Rimonim", "Jewish wisdom"]
+hashtags: "#Kabbalah #72Names #Abulafia"
+search: "the 4, 12, 42 and 72 Letter Names of God"
+thumb: {picture: read the heads, at: 24}      # the moment of the video on its thumbnail, the title under it
+read:                     # the work on the site, in the first lines of the details (docs/youtube-publishing.md)
+  work: arbaah-shemot
+  line: "The four Names of God, 4, 12, 42 and 72, explained in a booklet, free to read in English and Hebrew:"
+voice: am_michael         # the original narrator, whole passages (docs/narration-voice.md)
+speed: 0.92
+whole: true
+gaps: {sentence: 0.40, piece: 0.9, chapter: 2.6, end: 1.6}
+holds:                    # seconds a picture stands before the words, and alone after them
+  the rings open: [2.0, 2.0]
+  as it is written, as it is read: [1.0, 4.0]
+  the trunk of the tree: [1.0, 2.5]
+  three times, one Name: [1.0, 2.5]
+  the four squares: [1.0, 3.0]
+  ten squares: [.8, 3.0]
+  twenty-four become twelve: [1.0, 2.0]
+  read the heads: [1.5, 2.5]
+  the year of the Name: [1.0, 2.5]
+  the twelve edges of a house: [1.2, 3.0]
+  fifteen, twenty, twenty-five: [1.2, 3.0]
+  how a letter is exchanged: [1.0, 2.5]
+  the letters become a prayer: [.8, 3.0]
+  three verses are woven: [1.2, 3.0]
+  seventy-two names: [1.0, 3.0]
+  seventy-two bridges: [1.0, 4.0]
+  the head draws the vowel: [1.2, 3.0]
+  in the hand of the Lord: [1.0, 2.5]
+  the Name written one letter at a time: [1.0, 2.5]
+  the rings close: [1.0, 5.0]
+speakers: {A: "Abulafia", P: "Pardes Rimonim", B: "The Bahir", G: "Gates of Light"}
+sources:                  # for the details of the video: each chapter by the pages of the booklet, and where its words are
+  One Name: ["booklet p. 2", "The Life of the World to Come 19, 148"]
+  Four Letters: ["p. 3", "The Life of the World to Come 32, 118, 120", "Gates of Light, gate 1"]
+  "Was, Is, Will Be": ["p. 3", "The Life of the World to Come 164"]
+  Place: ["p. 4", "The Life of the World to Come 160"]
+  The Wheel: ["pp. 4-5", "The Life of the Soul 2:12", "Secrets of the Torah", "Pardes Rimonim 21:9"]
+  "Twelve Months, Twelve Edges": ["p. 6", "Pardes Rimonim 21:16, 21:7", "The Life of the World to Come 213"]
+  The Blessing: ["p. 7", "Numbers 6:24-26", "the Bahir, in Pardes Rimonim 21:9", "Light of the Intellect", "Treasure of the Hidden Eden"]
+  The First Letters of the Torah: ["p. 8", "Genesis 1:1-2", "The Life of the World to Come 33", "Pardes Rimonim 21:12-13"]
+  Three Hands: ["p. 9", "Deuteronomy 34:12", "Pardes Rimonim 21:12"]
+  To Whom It Is Given: ["p. 10", "Pardes Rimonim 21:12", "The Life of the World to Come 19, 148"]
+  Three Verses at the Sea: ["p. 11", "Exodus 14:19-21", "The Life of the World to Come 34, 101, 107"]
+  Why the Middle Verse Is Reversed: ["p. 12", "Pardes Rimonim 21:5, 21:9, with the Zohar on Beshalach", "Gates of Light, gate 5"]
+  Twelve Stones: ["p. 13", "the Bahir, in Pardes Rimonim 21:6", "The Life of the World to Come 169, 172"]
+  How It Was Said: ["pp. 9, 14", "The Life of the World to Come 150, 162, 169-180"]
+  All Goes to One Place: ["p. 15", "The Life of the World to Come 165, 243", "Treasure of the Hidden Eden", "Light of the Intellect"]
+sources_note: "The booklet, with every quotation in its place, is at the link above. The English here is made from the Hebrew."
+say:
+  Abulafia: Ahboo-lahfia
+  Gikatilla: Jikka-tilla
+  Cordovero: Kordo-vairo
+  Bahir: Bah-heer
+  Pardes: Pardess
+  Shechinah: Sheh-kheena
+  sefirot: seffi-rote
+  Yud: Yood
+  Hey: Hay
+  Vav: Vahv
+  Bet: Bait
+  Resh: Raysh
+  Tet: Tate
+  Tav: Tahv
+  Kaf: Kahf
+  Tsadi: Tsah-dee
+  Bekoach: Beko-ahkh
+  read in its place: red in its place
+  as it is read: as it is red
+  and is read: and is red
+  are read from: are red from

@@ -957,6 +957,7 @@ works:
     en: English · עברית
   card: {he: [names/1, names/5], en: [en/1, en/5]}
   en_order: [en, names]
+  videos: [the-explicit-name]
   docs:
   - key: names
     tab:
@@ -970,7 +971,7 @@ works:
       en: The Explicit Name and its explanations, in Hebrew
     dir: samples/arbaah-shemot/
     prefix: names
-    pdf: samples/arbaah-shemot/arbaah-shemot.pdf?v=2
+    pdf: samples/arbaah-shemot/arbaah-shemot.pdf?v=3
     pages: &four_names
     - he: ['עמוד השער (עמ׳ 1)', 'השם בן ד׳, וסביבו שלשת פירושיו: י״ב, מ״ב וע״ב.']
       en: ['Cover (p. 1)', 'The Name of four letters, and around it its three explanations: 12, 42 and 72.']
@@ -1016,7 +1017,7 @@ works:
       en: The Explicit Name and its explanations
     dir: samples/arbaah-shemot/
     prefix: en
-    pdf: samples/arbaah-shemot/arbaah-shemot-en.pdf
+    pdf: samples/arbaah-shemot/arbaah-shemot-en.pdf?v=2
     ltr: true
     pages: *four_names
 - slug: tzeruf

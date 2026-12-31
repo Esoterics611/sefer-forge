@@ -47,6 +47,12 @@ def place(n: int, short: bool = False) -> str:
 
 def sources(plan: dict) -> str:
     """In full; and when that is too long to stand beside the chapters in 5000 bytes, short, with a key."""
+    if plan.get("sources"):                                 # a narration from a booklet of several works: the plan names them itself, chapter by chapter
+        import narration_ear as N
+        chapters = [p["text"] for p in N.read(ROOT / plan["script"]) if p["kind"] == "chapter"]
+        if list(plan["sources"]) != chapters:
+            sys.exit(f"sources: the chapters are {chapters}")
+        return "\n".join(["Sources, chapter by chapter:"] + [f"• {c}: " + "; ".join(r) + "." for c, r in plan["sources"].items()] + ([plan["sources_note"]] if plan.get("sources_note") else []))
     full = written(plan, False)
     return full if len(full.encode()) < 3700 else written(plan, True)
 
