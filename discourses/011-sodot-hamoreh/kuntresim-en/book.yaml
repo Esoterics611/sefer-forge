@@ -11,11 +11,14 @@ css: [templates/moreh-pamphlet-en.css]
 keep_pdf: true
 title: "The Secrets of the Guide"
 hebrew_title: "סודות מורה הנבוכים"
-subtitle: "The words of the Rambam and of Rabbi Abraham Abulafia, explained"
+subtitle: "The words of the Rambam (Maimonides) in the Guide for the Perplexed, and of Rabbi Abraham Abulafia, explained"
 covers:
   1:
     figure: figures/shaar-01.svg
     line: {at: nefesh 3.3, text: "Something like it, which is not it"}
+  2:
+    figure: figures/shaar-02.svg
+    line: {at: nefesh 4.6, text: "The building (בנין) of the desolate, and the lasting of the ruined", breaks: ["and the lasting"]}
 backs:
   1:
     lines:
@@ -31,8 +34,27 @@ backs:
         text: "Man is man inasmuch as he was created in the image of God and in His likeness"
         breaks: ["inasmuch as", "and in His"]
       - at: nefesh 3.4
-        text: "The matter of image (צלם) is the form of the intellect, and the matter of likeness (דמות) is the imagining of knowledge"
-        breaks: ["and the matter"]
+        text: "The meaning of “image” (צלם) is the form of the intellect, and the meaning of “likeness” (דמות) is the imagining of knowledge"
+        breaks: ["and the meaning"]
+    qr: "qr-sefer-forge.svg"
+    brand: "Sefer Forge"
+    tagline: "The inner Torah, explained with precision and studied with life"
+  2:
+    lines:
+      - as: lead
+        at: nefesh 4.2
+        text: "You must always let yourself be stirred, by some sayings that I mention to you, toward sayings that I do not mention"
+        breaks: ["by some sayings", "toward sayings"]
+      - as: bhead
+        at: nefesh 4.6
+        text: "As long as the Name lasts, the son lasts"
+        breaks: ["the son lasts"]
+      - at: sitrei 4.3
+        text: "שם (name) is from the word for desolation (שממה) and ruin, and בן (son) is from the words for understanding (בינה) and building (בניין)"
+        breaks: ["and בן", "and building"]
+      - at: nefesh 4.6
+        text: "All the days that the cause lasts, the effect lasts by its lasting, and it will not be parted from it"
+        breaks: ["the effect lasts", "and it will not"]
     qr: "qr-sefer-forge.svg"
     brand: "Sefer Forge"
     tagline: "The inner Torah, explained with precision and studied with life"

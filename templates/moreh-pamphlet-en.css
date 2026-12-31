@@ -55,3 +55,9 @@ p:has(> img:only-child) { text-align: center; margin: 1.5mm 0 4mm; break-inside:
 .back .qr { width: 20mm; }
 .back .bn { font-size: 13pt; }
 .back .tg { font-size: 10pt; }
+/* the first time a book is named, its name is opened */
+.nusach[data-work=nefesh][data-first]::before { content: "Abulafia, Chayei HaNefesh (The Life of the Soul)"; }
+.nusach[data-work=sitrei][data-first]::before { content: "Abulafia, Sitrei Torah (Secrets of the Torah)"; }
+.grid table { margin: 1mm auto 3mm; }
+.grid th, .grid td { border: 0.7pt solid var(--rule); font-size: 13pt; font-weight: bold; text-align: center; padding: 1.2mm 3.4mm; background: none; }
+em { hyphens: none; }

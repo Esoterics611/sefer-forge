@@ -48,17 +48,97 @@ def grasps():
         if i < 2:
             body.append(f'<line x1="8" y1="{y + 33}" x2="{w - 8}" y2="{y + 33}" stroke="#c9c9c9" stroke-width="0.8"/>')
         body += [en(8, y + 6, g, 18, True, anchor="start"), en(118, y + 6, name or "—", 18, bool(name), anchor="start")]
-        r = 29
-        xs = (263, 301) if one else (244, 320)
+        r = 32 if one else 29
+        xs = (256, 307) if one else (244, 320)
         if not one:
             body.append(f'<line x1="{xs[0] + r}" y1="{y}" x2="{xs[1] - r}" y2="{y}" stroke="{INK}" stroke-width="1" stroke-dasharray="3 3"/>')
         for x in xs:
             body.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{PALE if one else "white"}" fill-opacity="0.75" stroke="{INK}" stroke-width="0.9"/>')
-        body += [en(xs[0] - (5 if one else 0), y + 5, p, 13.5 if one else 14.5), en(xs[1] + (9 if one else 0), y + 5, q, 14.5), en(462, y + 5, end, 14.5, anchor="end")]
+        body += [en(xs[0] - (8 if one else 0), y + 5, p, 13 if one else 14.5), en(xs[1] + (8 if one else 0), y + 5, q, 14.5), en(462, y + 5, end, 14.5, anchor="end")]
     return F.svg(w, 232, body)
 
 
+def brothers():
+    """Cain, Abel and Seth by the words of חיי הנפש 4.5, left to right in the order of their birth."""
+    w, body = 500, []
+    cols = [(88, "Cain", "קין", ["a worker of the ground", "his powers are dead,", "but they grow"], "what grows"),
+            (250, "Abel", "הבל", ["a shepherd of flocks", "his powers are alive", "with him"], "what lives"),
+            (412, "Seth", "שת", ["born in the image", "in him existence", "was kept"], "the image")]
+    body += [f'<rect x="184" y="6" width="132" height="30" fill="white" stroke="{INK}" stroke-width="0.9"/>', en(250, 27, "Adam and Eve", 17, True)]
+    for x, name, heb, says, under in cols:
+        body.append(f'<path d="M250 36 V52 H{x} V68" fill="none" stroke="{INK}" stroke-width="0.9"/>')
+        body.append(f'<rect x="{x - 76}" y="68" width="152" height="98" fill="{PALE if name == "Seth" else "white"}" stroke="{INK}" stroke-width="0.9"/>')
+        body += [en(x - 4, 92, name, 19, True, anchor="end"), F.text(x + 6, 92, heb, 18, True, anchor="end")]
+        body += [en(x, 114 + i * 18, s, 14.5) for i, s in enumerate(says)]
+        body += [f'<line x1="{x}" y1="166" x2="{x}" y2="184" stroke="{SOFT}" stroke-width="0.9" stroke-dasharray="3 3"/>', en(x, 203, under, 16, True)]
+    return F.svg(w, 214, body)
+
+
+FACES = {"אדם": "man", "אריה": "lion", "נשר": "eagle", "שור": "ox"}
+SIGN = {"טלה": "Ram", "שור": "Bull", "תאומים": "Twins", "סרטן": "Crab", "אריה": "Lion", "בתולה": "Virgin", "מאזנים": "Scales", "עקרב": "Scorpion", "קשת": "Archer",
+        "גדי": "Goat", "דלי": "Water Bearer", "דגים": "Fish"}
+
+
+def english(svg: str, words: dict[str, str], keep: tuple = ()) -> str:
+    """The same drawing with its words in English: every word must be in the list."""
+    def one(m):
+        s = m[4]
+        if s in keep or re.fullmatch(r"[\d\s]+", s):
+            return m[0]
+        size = float(m[2])
+        return f'<text x="{m[1]}" y="{m[3]}" font-size="{size + 0.6:g}" text-anchor="middle" font-family="EB Garamond, serif"{m[5]}>{words[s]}</text>'
+    return re.sub(r'<text x="([\d.]+)" y="(?P<y>[\d.]+)" font-size="([\d.]+)" text-anchor="middle" direction="rtl"([^>]*)>([^<]*)</text>',
+                  lambda m: one({1: m[1], 2: m[3], 3: m["y"], 4: m[5], 5: m[4], 0: m[0]}), svg)
+
+
+def camps():
+    w = {"מחנה הלויים": "the Levites", "תוך המחנות": "within the camps", "צפון": "north", "דרום": "south", "מזרח": "east", "מערב": "west",
+         "דגל דן": "banner of Dan", "דגל יהודה": "banner of Judah", "דגל ראובן": "banner of Reuben", "דגל אפרים": "banner of Ephraim"}
+    return english(F.camps(), {**w, **{"פני " + k: "face of " + ("an " if v in ("eagle", "ox") else "a ") + v for k, v in FACES.items()}})
+
+
+def mazalot():
+    drawn = english(F.mazalot(), {**SIGN, "אש": "fire", "עפר": "earth", "רוח": "air", "מים": "water"})
+    drawn = re.sub(r'(<text x="[\d.]+" y=")([\d.]+)(" font-size=")[\d.]+("[^>]*>)Water Bearer</text>',
+                   lambda m: f"{m[1]}{float(m[2]) - 8:.1f}{m[3]}12{m[4]}Water</text>\n{m[1]}{float(m[2]) + 3:.1f}{m[3]}12{m[4]}Bearer</text>", drawn)
+    return re.sub(r'font-size="[\d.]+"([^>]*>Scorpion<)', r'font-size="12.6"\1', drawn)
+
+
+def tekufot():
+    return english(F.tekufot(), {"יום": "day", "לילה": "night", "ניסן": "Nisan", "ראש היום": "start of the day", "תמוז": "Tammuz", "חצי היום": "midday",
+                                 "תשרי": "Tishrei", "ראש הלילה": "start of the night", "טבת": "Tevet", "חצי הלילה": "midnight"})
+
+
+def tekiot():
+    """The sounds as he draws them, left to right."""
+    w, rows = 470, (("תש" + '"' + "ת", "תשת"), ("תשר" + '"' + "ת", "תשרת"), ("תר" + '"' + "ת", "תרת"))
+    body, y = [], 34
+    for name, order in rows:
+        body.append(F.text(40, y + 5, name, 17, True))
+        x = 85
+        for s in order:
+            if s == "ת":
+                body.append(f'<line x1="{x}" y1="{y}" x2="{x + 72}" y2="{y}" stroke="{INK}" stroke-width="2.6"/>')
+            elif s == "ש":
+                body += [f'<line x1="{x + 26 * k}" y1="{y}" x2="{x + 26 * k + 20}" y2="{y}" stroke="{INK}" stroke-width="2.6"/>' for k in range(3)]
+            else:
+                body.append(f'<path d="M {x} {y}' + "".join(f" q 4 {-9 if k % 2 == 0 else 9} 8 0" for k in range(9)) + f'" fill="none" stroke="{INK}" stroke-width="2.2"/>')
+            body.append(en(x + 36, y + 23, {"ת": "tekiah", "ש": "shevarim", "ר": "teruah"}[s], 13, fill="#333"))
+            x += 94
+        y += 62
+    return F.svg(w, 190, body)
+
+
 FIGURES = {
+    "camps": camps,
+    "mazalot": mazalot,
+    "tekufot": tekufot,
+    "tekiot": tekiot,
+    "shaar-03": F.kise,
+    "shaar-04": F.zachor,
+    "brothers": brothers,
+    "mitnabim": lambda: turned(F.mitnabim(), "you are sons", "prophesying"),
+    "shaar-02": F.migdal,
     "lamud": lambda: turned(F.lamud(), "image and likeness", "the study of the commandments"),
     "grasps": grasps,
     "shaar-01": F.mayim,

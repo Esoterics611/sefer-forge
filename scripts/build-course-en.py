@@ -344,14 +344,15 @@ body {{ margin: 0; background: #fff }} svg {{ display: block }}</style></head><b
 
 def chapter_html(md: Path, over: str | None, pictures: bool = True) -> tuple[str, str]:
     """One chapter's page: the pieces along their rule, the rest through pandoc."""
-    out, begun = [], set()
+    out, begun, named = [], set(), set()             # named: the first time a work stands in a pamphlet its name is opened
     B.HERE[0] = int(md.name[:2])
     for b in blocks(md.read_text(encoding="utf-8")):
         if b["k"] == "piece":
             num = "" if WOVEN[0] or b["at"] in begun else f"[{b['at'].split('.')[-1]}]{{.pn}} "
             begun.add(b["at"])
-            head = f"::: {{.nusach{' .shir' if b['mode'] == 'שיר' else ''}{" data-work=" + b["key"] if WOVEN[0] else ""}}}\n"
-            if out and out[-1].startswith(head):         # pieces with nothing between them stand along one rule
+            head = f"::: {{.nusach{' .shir' if b['mode'] == 'שיר' else ''}{" data-work=" + b["key"] if WOVEN[0] else ""}{" data-first=y" if WOVEN[0] and b["key"] not in named else ""}}}\n"
+            named.add(b["key"])
+            if out and out[-1].startswith((head, head.replace("}\n", " data-first=y}\n"))):         # pieces with nothing between them stand along one rule
                 out[-1] = out[-1][:-4] + f"\n\n{num}{b['body']}\n:::"
             else:
                 out.append(f"{head}{num}{b['body']}\n:::")
@@ -361,8 +362,10 @@ def chapter_html(md: Path, over: str | None, pictures: bool = True) -> tuple[str
             r = B.REF.search(b["raw"])
             body = B.REF.sub("", "\n".join(x[1:].lstrip() for x in b["raw"].split("\n"))).rstrip()
             out.append(f"::: {{.src}}\n{body}\n\n[{cite(*r.groups())}]{{.cite}}\n:::" if r else b["raw"])
+        elif b["k"] == "box" and b["cls"].startswith("biur") and out and out[-1].startswith("::: {.biur}"):      # two notes in a row stand along one rule
+            out[-1] = out[-1][:-4] + "\n\n" + "\n".join(b["raw"].split("\n")[1:])
         else:
-            out.append(b["raw"])
+            out.append(re.sub(r"^::: \{\.biur \.en\}", "::: {.biur}", b["raw"]))
     text = "\n\n".join(out)
     text = re.sub(r"(?<=[א-ת])\"(?=[א-ת])", "״", re.sub(r"(?<=[א-ת])'(?![a-z])", "׳", text))      # gershayim and geresh inside Hebrew words, never curled
     text = in_order(text)
