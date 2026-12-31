@@ -58,6 +58,15 @@ And in סוד ד (2026-12-30; 30 findings, 10 of them errors of meaning, on 68 s
 | "He does not say", and he says it in the next sentence | what is to be forgotten: the memory of עמלק; the sentence had been printed forty pages later |
 | The praise of one reading set on another | "נצחי וקיים", said of the acquired intellect only, put on any understanding |
 
+And in סוד ה (2026-12-31; 29 findings, 14 of them errors of meaning, on 40 short explanations):
+
+| The kind | The case |
+|---|---|
+| **A frame of the Guide set inside his sentence** turns it round | "every necessary being has no cause" stood before "חוץ מן הסבה הראשונה": as if the First Cause did have one. A frame goes after his sentence is whole |
+| "Them" that changes its people | "ישוב אליהם" of his four powers, read of the four elements after a frame that speaks of the elements |
+| A definition that is right, of another thing | "קניין", from the page on the qualities of the soul: it contradicted his next words |
+| A word of his spelled like another | "עצמותינו", what we are, read "our bones", on what is left after death |
+
 And in the English of these pamphlets (2026-12-31; 98 findings on the first two, 41 of them errors of meaning, every script green):
 
 | The kind | The case |

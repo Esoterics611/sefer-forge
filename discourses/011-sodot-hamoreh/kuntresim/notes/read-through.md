@@ -58,3 +58,7 @@ First print, 50 pages, before the outside reader: "כח שנות מחזורו" (
 After the corrections, 52 pages: the pieces that were moved run on as he wrote them (12, 26, 42, 48). Page 4 ends a section two thirds down, 44 before the picture of the year: left. Nothing repeats; no page is a block of text; the back page's lines each stand
 alone. The one warning of the proof (35) is a line that begins with the drawing of a long note of the shofar, as the text has it.
 ב (24 pages) and ג (32) were printed again the same day after three pieces were moved; the pages that changed were looked at.
+
+## סוד ה, התחלה וסבה (sod-hamoreh-05.pdf, 16 pages), 2026-12-31
+Read whole on the page twice: before the critic, and again after his 29 findings. First reading: "הכח המקבל" stopped the reader; the first front picture was small and its outlines crossed: drawn again, ה great and dark, each letter it moves
+smaller and lighter. Second reading: the frames of the Guide stand after his sentences and not inside them; every "this" and "them" falls where it should. Pages 9 and 15 end early: a heading, and the end of the text.
