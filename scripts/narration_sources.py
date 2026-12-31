@@ -55,7 +55,15 @@ def sources(plan: dict) -> str:
         chapters = [p["text"] for p in N.read(ROOT / plan["script"]) if p["kind"] == "chapter"]
         if list(plan["sources"]) != chapters:
             sys.exit(f"sources: the chapters are {chapters}")
-        return "\n".join(["Sources, chapter by chapter:"] + [f"• {c}: " + "; ".join(r) + "." for c, r in plan["sources"].items()] + ([plan["sources_note"]] if plan.get("sources_note") else []))
+        out = lambda src: "\n".join(["Sources, chapter by chapter:"] + [f"• {c}: " + "; ".join(r) + "." for c, r in src.items()] + ([plan["sources_note"]] if plan.get("sources_note") else []))      # noqa: E731
+        whole = out(plan["sources"])
+        if plan.get("sources_file") and len(whole.encode()) > 2600:      # too long to stand in the details: the works alone; every verse is at its place in the pamphlet
+            works = {c: [x for x in r if x.startswith(("Guide", "Life of", "Secrets of", "introduction"))] for c, r in plan["sources"].items()}
+            whole = out({c: r or ["the pamphlet"] for c, r in works.items()})
+        if plan.get("sources_file") and len(whole.encode()) > 2600:
+            used = list(dict.fromkeys(x for r in plan["sources"].values() for x in r if x.startswith(("Guide", "Life of", "Secrets of", "introduction"))))
+            whole = "Sources: " + "; ".join(used) + ".\n" + plan.get("sources_note", "")
+        return whole
     full = written(plan, False)
     if len(full.encode()) < 3700:
         return full

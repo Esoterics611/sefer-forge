@@ -199,6 +199,7 @@ works:
   card: [sod-1/1, sod-3/1]
   docs:
   - key: sod-1
+    videos: [image-and-likeness]
     about:
       he: 'מה עושה את האדם לאדם.'
       en: 'What makes a man a man.'
@@ -236,6 +237,7 @@ works:
     - he: ['הכריכה האחורית (עמ׳ 16)', 'בלשון הסוד עצמו: ״הנפש כל ואינה חלק״.']
       en: ['Back cover (p. 16)', 'In the secret’s own words: “the soul is a whole, not a part.”']
   - key: sod-2
+    videos: [the-shared-name-son]
     about:
       he: 'מי נקרא בן, ומה נשאר ממנו.'
       en: 'Who is called a son, and what remains of him.'
@@ -271,6 +273,7 @@ works:
     - he: ['הכריכה האחורית (עמ׳ 24)', 'בלשון הסוד עצמו: ״כל עוד שהשם קיים הבן קיים״.']
       en: ['Back cover (p. 24)', 'In the secret’s own words: “as long as the name stands, the son stands.”']
   - key: sod-3
+    videos: [the-throne]
     about:
       he: 'מה נושא את מה.'
       en: 'What carries what.'
@@ -310,6 +313,7 @@ works:
     - he: ['הכריכה האחורית (עמ׳ 32)', 'בלשון הסוד עצמו: ״כי העולם אדם גדול והאדם עולם קטן״.']
       en: ['Back cover (p. 32)', 'In the secret’s own words: “the world is a great man, and man is a small world.”']
   - key: sod-4
+    videos: [visiting-and-remembering]
     about:
       he: 'מה זוכרים, ומה שוכחים.'
       en: 'What to remember, and what to forget.'

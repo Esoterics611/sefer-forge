@@ -586,7 +586,7 @@ def expand(works: list[dict], hubs: list[dict]) -> list[dict]:
             if d.get("english_of"):
                 continue
             one = {"slug": f"{hub['slug']}-{d['key']}", "hub": hub, "docs": [d], "card": [f"{d['key']}/1", f"{d['key']}/{d['back']}"],
-                   "title": d["tab"], "line": d["about"], "kicker": d["kicker"], "subtitle": hub["subtitle"],
+                   "title": d["tab"], "line": d["about"], "kicker": d["kicker"], "subtitle": hub["subtitle"], "videos": d.get("videos"),
                    "about": {lang: f"{d['about'][lang]} {hub['pamphlets']['about'][lang]}" for lang in LANGS}}
             if d["key"] in twins:                        # the same pamphlet in English: one card, one address, two documents; each language opens on its own
                 e = twins[d["key"]]

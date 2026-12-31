@@ -20,6 +20,15 @@ The way the five videos of Rabbi Abraham Abulafia were made, in the order that w
 
 **How long it takes** (4 processors, nothing else running): the voice about a third of the film's length; the drawing about two thirds of it. A film of an hour: an hour of machine time, and two if anything else runs beside it. While one is drawn, only writing is done.
 
+## A pamphlet read word for word
+Ronnie, 2026-12-31: "1 video per each of the English pamphlets on the Guide of the Perplexed ... word for word, same high standards, no getting stuck, no approvals". Steps 1 to 4 are replaced by a script; the words are the pamphlet's, read by its critics before it was printed.
+
+1. `discourses/011-sodot-hamoreh/video/<name>.yaml`: `of:` the pamphlet. `python scripts/pamphlet-narration.py <that yaml>` writes the narration, the sources, and by themselves the pictures of its Hebrew words, sums and tables (`Words`, `Sums`, `Table` in `animation/parts.py`).
+2. `LEFT` lines are places where Hebrew stands with no English beside it: `as:` pairs say them (`⟦Hebrew|caption⟧` before the word at which it comes). `gloss:` mends a caption.
+3. The hand pictures: `pictures:` with `at:` / `to:` (words of the pamphlet), a `class:` of `video/hand.py`, or `again: [file, class, {old cue: new cue}, {label: label}]` for one of another video. 900 is a cue that never comes.
+4. `check-listen.py` asks one thing of it: that it is the pamphlet, word for word (`mode: pamphlet`). Then from step 5 of the table above. `videos:` stands on the pamphlet's own doc in the catalog.
+5. The next pamphlets (secrets 5 and 6 are in Hebrew only as yet) go the same way as soon as their English is there.
+
 ## What went wrong on 2026-12-31, and what holds it now
 
 | what happened | what it cost | from now on |
