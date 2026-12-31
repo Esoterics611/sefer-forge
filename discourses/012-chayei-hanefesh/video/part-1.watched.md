@@ -14,3 +14,6 @@ model (Whisper small.en) and compared with the text; the silences, the loudness 
 | whole | 5,502 of 5,540 words heard as written; the rest are spellings of names (Rambam, Abulafia, chashmal, Shechinah) and small sounds (“heir”, “four”) | stands |
 | whole | silences over 2 s: only between chapters (3.1 s) and around the pictures (up to 8.1 s, at 7:42, the fruit alone) | stands |
 | whole | loudness −18.0 dB mean, −1.4 dB at the loudest | stands |
+
+**After the second drawing** (the file handed over, 37:40): a frame of every screen again, all 288 read: every line whole, with its last word; the opening, the six pictures and the close looked at in 32
+frames; loudness the same; the builder's check: no faults. The voice is the first recording but for the one sentence with “Samael”, heard again by itself; the rest of the sound was not listened to a second time.
