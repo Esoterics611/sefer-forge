@@ -142,6 +142,7 @@ queue:
 - he-redeemed-my-soul-in-peace
 - the-life-of-the-soul    # up 2026-12-31
 - prophecy    # up 2026-12-31
+- the-explicit-name    # up 2026-12-31
 playlists:
   en: PLHmoqTnaBo-E
   fr: PLC9BzDyQnm5U
@@ -302,6 +303,12 @@ uploaded:
     id: ds-KFBJY9lk
     date: '2026-12-31'
     playlist: true
+    length: '23:46'
+    public: true
+  the-explicit-name:
+    id: j2mdPpnSPjk
+    date: '2026-12-31'
+    playlist: true
     public: true
     length: '23:46'
 days:
@@ -330,5 +337,5 @@ days:
     units: 3400
     uploads: 2
   '2026-12-31':
-    units: 4172
-    uploads: 2
+    units: 5879
+    uploads: 3
