@@ -34,7 +34,7 @@ covers:                            # the front of each pamphlet: a picture from 
     line: {at: sitrei 7.3, text: "בקש וחקור סבותיו והתחלותיו הקרובות והרחוקות"}
   6:
     figure: figures/shaar-06.svg
-    line: {at: sitrei 8.5, text: "כל שכל מלאך ולא כל מלאך שכל"}
+    line: {at: sitrei 8.5, text: "כי שמי בקרבו"}
 backs:                             # the outside of each pamphlet: lines of the secret itself, each printed inside (CLAUDE.md, "back page"); chosen by Claude
   1:
     lines:
@@ -141,9 +141,10 @@ backs:                             # the outside of each pamphlet: lines of the 
         text: "האמת שהכל מאתו יתברך והכל שלוחיו ומלאכיו ועבדיו"
         breaks: ["והכל"]
       - at: nefesh 8.2
-        text: "היות הכוסף תכלית המציאות"
+        text: "הכוסף תכלית המציאות"
       - at: sitrei 8.5
-        text: "אל תמירו בו אבל תאמין רבו"
+        text: "כל שכל מלאך ולא כל מלאך שכל"
+        breaks: ["ולא כל"]
       - at: nefesh 8.3
         text: "לב בנפש כמלך במלחמה"
     qr: "qr-sefer-forge-he.svg"

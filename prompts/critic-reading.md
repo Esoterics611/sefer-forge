@@ -67,6 +67,18 @@ And in סוד ה (2026-12-31; 29 findings, 14 of them errors of meaning, on 40 s
 | A definition that is right, of another thing | "קניין", from the page on the qualities of the soul: it contradicted his next words |
 | A word of his spelled like another | "עצמותינו", what we are, read "our bones", on what is left after death |
 
+סוד ו (2026-12-31), 34 findings, 11 of them errors of meaning; every script green, and his own works searched first:
+
+| The kind | The case |
+|---|---|
+| The right guess on the wrong word | "הידוע" explained as the evil inclination; it is "שיתוף הידוע", the known sharing of a name, and the guess belongs to the "הוא" after it |
+| His reason in another book put for the reason he gives here | "והפחד משום מאמר ...": the reason is the verse, and its end, "וכליתיך", was not printed |
+| A quotation about two others | "אחד טוב ואחד רע", said of יעקב and עשו, set on the two inclinations; he speaks of those plainly elsewhere |
+| A gloss that drops the word the next sentence is built on | "fish and fowl" for his "תנינים": and the next line is why the dragon was blessed |
+| A gloss that empties the sentence | "even the demon": explained as everything that has matter, so "even" says nothing |
+| Dots in the bold that hide the hard word | "בראתיו … יאמתני": the word between them is the one nobody understands |
+| One word, two uses, side by side | "שיתוף": one name for two things, and, three lines on, something in common |
+
 And in the English of these pamphlets (2026-12-31; 98 findings on the first two, 41 of them errors of meaning, every script green):
 
 | The kind | The case |

@@ -174,7 +174,8 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
 - cn names "חלק ב' פרק עשירי" for words that stand in ch. 6; st "פרק פ"ט" for words of our 70 (his ס"ט).
 - **He explains "השמר מפניו" himself, word by word, in מפתח השמות 2.117**: the angel has many faces, by reward and punishment; he does not forgive, being jealous for the honour of the Name; so Moses feared him. The Guide on Job (3.22.8),
   which he lists for this secret, opens the end of st 8.5, "שגם הוא מלאך באמת": the evil inclination too is an angel; and cn 31.5, מטטרון and סנדלפון, "אחד טוב ואחד רע".
-- Taken as our reading, not proved: "הידוע" is the evil inclination; "ואחר שכלל אמר ויכולו" by the order of the verses (`kuntresim/notes/milim-06.md`).
+- "שיתוף הידוע" is the known sharing of the name "angel" (mn 2.7.1; st 8.6). Of the two inclinations, cn 37.4: "שניהם מלאכים, ואע"פ שזה מלאך טוב וזה מלאך הפכו". לעשות is the form with no time in it (או"ש 6.20).
+- Taken as our reading, not proved: "שגם הוא מלאך באמת" is the evil inclination; "ואחר שכלל אמר ויכולו" by the order of the verses (`kuntresim/notes/milim-06.md`).
 
 ## א, סוד ז: פנים ואחור (cn 9, st 9)
 - **cn: how the Guide is to be read** (9.2): two aims, shared names (mn 0.4) and parables (mn 0.6). In both the one thing needed is that body be taken

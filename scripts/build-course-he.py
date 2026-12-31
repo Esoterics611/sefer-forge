@@ -1011,6 +1011,9 @@ def build(pages: list[int | None] | None = None, only: int | None = None, chapte
     (OUT / "html").mkdir(parents=True, exist_ok=True)
     base = book.get("name", NAME) + ("-draft" if DRAFT else "")
     name = f"{base}-{chapter:02}" if chapter is not None else base if only is None else f"{base}-part{only}"
+    left = re.findall(r"\{\{[^{}]*\}\}", re.sub(r"<(style|script)\b.*?</\1>|<!--.*?-->", "", doc, flags=re.S))
+    if left:                                       # an address the works above do not know went into print as it was written (סוד ו, 2026-12-31)
+        sys.exit(f"{name}: a working mark in what would be printed: " + " · ".join(sorted(set(left))[:6]))
     h = OUT / "html" / f"{name}.html"
     h.write_text(doc, encoding="utf-8")
     pdf = OUT / f"{name}.pdf"

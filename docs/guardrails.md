@@ -167,6 +167,7 @@ where a script can see it, a check and a planted error, the same day.
 | (the same) Four lines printed with a working mark before them ("=6.8:"), and a cover whose last line fell on page 2: the proof said 0 errors | Claude, looking at the pages | Both are now refused by the builder. The pages are looked at even when the proof is clean: what no one thought of, no check has |
 | (the same) His "I don't see the 4th pamphlet here", after two askings: he had answered with the button and was asked again | Ronnie | The rule stays (26); but the second asking is one short line at the top of the answer, not at its end after a report |
 | (the same day, סוד ה) Made him a button "Publish secret 5", and when he pressed it asked him again, by rule 26 | Ronnie ("just do it") | **No button is made for publishing, `main` or a price.** The question is asked in the text, naming what goes public and where, and he answers in his own words, once |
+| (סוד ו) A working mark of an address was printed on a page, with every check green | Claude, reading the page | The builder refuses to print one (`build-course-he.py`); the pages are read after the last change, for just this |
 | (the same day) Was about to give him a printed explanation as a video, complete, with the page's diagrams | Ronnie ("not optimized for AI academic complete ... some of the illustrations are lame") | A text for the ear is another work: skill `hold-the-listener`; a picture shows what words cannot, or there is none |
 
 ## What holds them

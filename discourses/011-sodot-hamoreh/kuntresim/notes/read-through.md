@@ -62,3 +62,7 @@ alone. The one warning of the proof (35) is a line that begins with the drawing 
 ## סוד ה, התחלה וסבה (sod-hamoreh-05.pdf, 16 pages), 2026-12-31
 Read whole on the page twice: before the critic, and again after his 29 findings. First reading: "הכח המקבל" stopped the reader; the first front picture was small and its outlines crossed: drawn again, ה great and dark, each letter it moves
 smaller and lighter. Second reading: the frames of the Guide stand after his sentences and not inside them; every "this" and "them" falls where it should. Pages 9 and 15 end early: a heading, and the end of the text.
+
+## סוד ו, מלאך ושכל (sod-hamoreh-06.pdf, 16 pages), 2026-12-31
+Read whole on the page twice: before the critic, and again after his 34 findings. First reading: the word of the front picture was cut by its circle: smaller. Second reading: a working mark of ours stood in print on page 13 (corrected; the
+builder now refuses one); the proof that all is His messengers follows that sentence at once (3); the frames stand after his sentences. The lines are set a hair closer than in סוד ה, to fold in sixteen. Page 15 ends early: the end of the text.
