@@ -1,4 +1,6 @@
-# The way through (2026-12-31; proposed to Ronnie after the reading, waiting for his word)
+# The way through (2026-12-31)
+
+Ronnie, 2026-12-31, on this way through, these cuts and these six pictures: "Write it this way."
 
 What the listener has at the end that he did not have (for us, never on the screen): there is something in him that no one will bury; it lives from what he truly knows of God and not from what is only like it; and whoever
 receives that knowledge from his teacher is a son, alive today.
