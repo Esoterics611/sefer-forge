@@ -6,4 +6,4 @@ from animation.parts import Words
 
 
 class Picture(Words):
-    ROWS = [('משתומם', 'waste', 'waste and is', 1), ('מובן', 'understood', 'understood and is', 1), ('נבנה', 'built', 'built to stand', 1)]
+    ROWS = [('שת', 'Seth, He has set', 'seth for god', 1), ('שת', 'Seth, He has set', 'set for me', 1), ('בצלם ודמות', 'in image and likeness', 'likeness', 1)]

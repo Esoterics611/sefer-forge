@@ -1,6 +1,7 @@
 # The first pamphlet, read word for word: scripts/pamphlet-narration.py. The plan of the video: booklets/narration/image-and-likeness.yaml.
 title: 'Image and Likeness'
 of: discourses/011-sodot-hamoreh/kuntresim-en/01-tzelem-udmut.md
+semicolons: true      # a picture may come at a semicolon too (the first one was read so)
 as:
   - ["א is 1, י is 10, ק is 100", "⟦א|Alef: 1⟧Alef is one, ⟦י|Yud: 10⟧Yud is ten, ⟦ק|Kuf: 100⟧Kuf is a hundred"]
   - ["in Hebrew one word, אדם, is both", "in Hebrew ⟦אדם|Adam, man⟧one word is both"]

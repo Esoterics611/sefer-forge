@@ -268,3 +268,218 @@ class Hosts(Scene):
                     v = float(ease((t - .4 - .03 * abs(i - 11) - .2 * row) / 1.0)) * (1 if not up else h)
                     cv.drawCircle(float(x), float(y + 5 * np.sin(t * 1.2 + i * .4 + row)), 7.5, self.paint(mix(GOLD, IVORY, .4 if up else 0), a * v * (.8 - .3 * o)))
         self.orb(cv, C, 440, 12 + 46 * o, a * o, WHITE, 5.5)
+
+
+class Lights(Scene):
+    """Guide 1.7.2: whoever teaches a man, it is as if he had begotten him: a flame gives of itself and is not less."""
+    CUES = ("whoever teaches", "gives him knowledge", "the students of the prophets")
+
+    def setup(self):
+        self.s = [self.t(c) - .2 for c in self.CUES]
+        self.g = soft(C, 520, 900, 300, 1.8)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        k, m = float(ease((t - self.s[1]) / 1.2)), float(np.clip((t - self.s[2]) / 3.0, 0, 1))
+        self.glow(t, a, (self.g, .3 + .5 * k + 1.0 * m))
+        xs = [C + 640 - 160 * i for i in range(9)]
+        for i, x in enumerate(xs):
+            v = 1.0 if i == 0 else k if i == 1 else float(ease(m * 7 - (i - 2)))
+            self.line(cv, x, 640, x, 760, a * (.35 + .5 * v), 16, mix(ASH, IVORY, .3 + .5 * v))
+            self.flame(cv, x, 632, (150 if i == 0 else 120) * (.3 + .7 * v), t, a * v, i)
+
+
+class Family(Scene):
+    """4.2: whom Abraham begot, and whom his sons begot: each name comes with its light, under the one it came from."""
+    TREE = (("Abraham", 0, 90, None, "Abraham begot Isaac"), ("Isaac", 430, 290, 0, "Isaac from Sarah"), ("Ishmael", -160, 290, 0, "begot Ishmael from Hagar"), ("the sons of Keturah", -640, 290, 0, "begot many sons from another"),
+            ("Jacob", 640, 500, 1, "begot Jacob and Esau"), ("Esau", 230, 500, 1, "Esau from Rebecca"))
+
+    def setup(self):
+        self.s = [self.t(x[4]) - .1 for x in self.TREE]
+        self.many = {5: self.t("Esau begot a number of chiefs"), 2: self.t("Ishmael too begot twelve"), 4: self.t("Jacob too begot twelve")}
+        self.g = soft(C, 90, 800, 420, 1.8)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        self.glow(t, a, (self.g, .9))
+        for (l, dx, y, up, _), s in zip(self.TREE, self.s):
+            v = float(ease((t - s) / .9))
+            if up is not None and v > 0:
+                x0, y0 = C + self.TREE[up][1], self.TREE[up][2]
+                self.beam(cv, x0, y0 + 26, C + dx, y - 26, float(ease((t - s + .4) / .8)), a, t, GOLD, 5, 8)
+        for i, s in self.many.items():
+            _, dx, y, *_ = self.TREE[i]
+            n = 7 if i == 5 else 12
+            for j in range(n):
+                q = float(ease((t - s - .12 * j) / .7))
+                x = C + dx + (j - (n - 1) / 2) * (34 if n == 12 else 40)
+                self.line(cv, C + dx, y + 74, x, y + 176, a * q * .3, 2, GOLD)
+                self.orb(cv, x, y + 184, 9, a * q, mix(GOLD, IVORY, .5), 2.8)
+        for (l, dx, y, up, _), s in zip(self.TREE, self.s):
+            v = float(ease((t - s) / .9))
+            self.orb(cv, C + dx, y, 26 if up is None else 20, a * v, mix(GOLD, WHITE, .5), 3.6)
+            self.en(cv, l, C + dx, y + 66, 44, a * v)
+
+
+class Mountain(Scene):
+    """4.3 with Guide 1.8, 1.10: Moses went up the mountain, and he went up in the divine rank: one going up, revealed and hidden."""
+    def setup(self):
+        t = self.t
+        self.s = t("Moses went up the mountain") - .2
+        self.h = t("he also went up in the") - .2
+        self.r = t("the hidden is the rank") - .2
+        x = np.linspace(0, 1, 241)
+        r = np.random.default_rng(6)
+        self.m = [(C - 860 + 1720 * u, 800 - 470 * (1 - abs(2 * u - 1)) ** 1.35 + r.uniform(-9, 9) * (0 < u < 1)) for u in x]
+        self.g = soft(C, 250, 560, 330, 1.6)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.2, 1.7)
+        k, h, r = float(ease((t - self.s) / 4.2)), float(ease((t - self.h) / 3.5)), float(ease((t - self.r) / 1.6))
+        self.glow(t, a, (self.g, .25 + 1.0 * h + 1.0 * r))
+        p = self.sk.Path()
+        p.moveTo(*self.m[0])
+        for q in self.m[1:]:
+            p.lineTo(float(q[0]), float(q[1]))
+        p.close()
+        cv.drawPath(p, self.paint((34, 30, 28), a))
+        cv.drawPath(p, self.paint((98, 86, 72), a * .8, 0, 3))
+        j = int(k * 120)
+        for i in range(0, j, 6):
+            cv.drawCircle(float(self.m[i][0]), float(self.m[i][1] - 6), 3, self.paint(GOLD, a * .5))
+        x, y = self.m[j]
+        self.orb(cv, x, y - 20, 14 + 6 * r, a, mix(GOLD, WHITE, .3 + .7 * h), 4)
+        for i in range(5):                                                      # and over it, what the climb does not reach by its feet
+            v = float(ease(h * 5 - i)) if i < 4 else r
+            self.ring(cv, C, 300 - 62 * i, 250 - 38 * i, 26 - 3 * i, a * v * .75, 3, mix(GOLD, WHITE, .2 * i))
+        self.en(cv, "revealed: the climbing of the mountain", C, 846, 46, a * ease((t - self.t("the revealed is the climbing")) / .8))
+        self.en(cv, "hidden: the rank of prophecy", C + 560, 130, 46, a * r)
+
+
+class NineSpheres(Scene):
+    """Guide 1.18.5: at the center of the earth or at the top of the ninth sphere, he is not farther from God and not nearer."""
+    def setup(self):
+        t = self.t
+        self.c, self.o, self.n = t("at the center of the earth") - .3, t("at the top of the ninth") - .3, t("Nearness to Him") - .2
+        self.g = soft(C, 430, 1100, 520, 1.4)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.2, 1.6)
+        n = float(ease((t - self.n) / 2.0))
+        self.light(self.g[:, :, None] * np.array([18, 40, 62], np.float32) * (.55 + .5 * n) * a, t)      # the light is everywhere the same, and stays so
+        for i in range(9):
+            v = float(ease((t - .15 * i) / 1.0))
+            self.ring(cv, C, 430, 82 + 84 * i, 42 + 43 * i, a * v * .5, 2.5, mix(ASH, GOLD, .5))
+        k = float(ease((t - self.o) / 2.0))
+        th = -np.pi / 2 + .35
+        x, y = C + (82 + 84 * 8) * np.cos(th) * k, 430 + (42 + 43 * 8) * np.sin(th) * k
+        self.orb(cv, x, y, 16 + 8 * n, a * ease((t - self.c) / .8), WHITE, 4.5)
+
+
+class Brothers(Scene):
+    """4.5, the book's figure: Cain, Abel and Seth: a murderer who wanders, one murdered who is breath, and the one in whom existence was kept."""
+    def setup(self):
+        t = self.t
+        self.k = t("neither of them is called") - .2
+        self.s = t("Seth alone is called so") - .3
+        self.g = soft(C - 560, 380, 460, 340, 1.7)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        k, s = float(ease((t - self.k) / 1.6)), float(ease((t - self.s) / 1.4))
+        self.glow(t, a, (self.g, .1 + 1.9 * s))
+        for l, x, c, r in (("Cain", C + 560, mix(FIRE, ASH, .3), 40), ("Abel", C, IVORY, 34)):
+            wx = 70 * np.sin(t * .9) * k if l == "Cain" else 0
+            up = 200 * k if l == "Abel" else 0
+            self.orb(cv, x + wx, 400 - up, r * (1 + .8 * k * (l == "Abel")), a * (1 - (.55 if l == "Cain" else .85) * k), c, 3.6 + 3 * k * (l == "Abel"))
+            self.en(cv, l, x, 600, 60, a * (1 - .45 * k))
+        self.orb(cv, C - 560, 400, 26 + 26 * s, a * (.35 + .65 * s), WHITE, 5)
+        self.en(cv, "Seth", C - 560, 600, 60, a * (.4 + .6 * s), mix(IVORY, GOLD, s))
+        self.en(cv, "“and she bore a son”", C - 560, 690, 46, a * ease((t - self.t("and she bore a son", back=900)) / .8))
+
+
+class Flock(Scene):
+    """4.5: his powers are his flock, for he leads them; and he is alive, and all his powers are alive with him."""
+    def setup(self):
+        self.s = self.t("his powers are his flock") - .3
+        r = np.random.default_rng(12)
+        self.p = np.stack([r.normal(0, 1, 46), r.normal(0, 1, 46), r.uniform(0, 6, 46), r.uniform(6, 11, 46)], 1)
+        self.gr = ground(620, 21, bright=36)
+        self.g = soft(C, 420, 760, 330, 1.7)
+
+    def draw(self, cv, t):
+        a, k = self.whole(t, 1.1), float(ease((t - self.s) / 2.2))
+        self.light((spread(self.gr, (.42, .62, .50)) + self.g[:, :, None] * np.array([9, 21, 32], np.float32)) * a, t)
+        hx, hy = C + 420 - 62 * t, 470 + 22 * np.sin(t * .7)
+        for dx, dy, ph, r in self.p:
+            x = hx + 230 + (240 - 90 * k) * dx + 10 * np.sin(t * 2 + ph)
+            y = 560 + (80 - 30 * k) * dy + 5 * np.sin(t * 5 + ph)
+            self.orb(cv, x, y, r, a * (.35 + .65 * k), mix(IVORY, GOLD, .3), 2 + k)
+        self.orb(cv, hx, hy, 26, a, WHITE, 4.5)
+
+
+class Camel(Scene):
+    """4.5: the serpent is of the size of a camel, a body that carries a heavy load; his cunning rides upon him; and the gaze of the Maker is upon the camel and its rider."""
+    def setup(self):
+        t = self.t
+        self.r, self.m = t("the name of his rider") - .2, t("the gaze of the Maker") - .3
+        self.gr = ground(720, 31, bright=48)
+        self.g = soft(C, 60, 620, 430, 1.5)
+
+    def draw(self, cv, t):
+        a, r, m = self.whole(t, 1.1), float(ease((t - self.r) / 1.2)), float(ease((t - self.m) / 2.2))
+        self.light((spread(self.gr, (.38, .52, .68)) + self.g[:, :, None] * np.array([12, 28, 42], np.float32) * (.1 + 2.1 * m)) * a, t)
+        x, y = C + 230 - 30 * t, 722
+        st = np.sin(t * 2.0)
+        p = self.sk.Path()                                                      # a camel, as a shape against the ground
+        p.moveTo(float(x + 230), float(y - 215))
+        p.cubicTo(float(x + 170), float(y - 250), float(x + 120), float(y - 262), float(x + 70), float(y - 340))
+        p.cubicTo(float(x + 40), float(y - 385), float(x + 5), float(y - 385), float(x - 25), float(y - 335))
+        p.cubicTo(float(x - 60), float(y - 262), float(x - 130), float(y - 250), float(x - 170), float(y - 225))
+        p.cubicTo(float(x - 215), float(y - 190), float(x - 250), float(y - 200), float(x - 285), float(y - 330))
+        p.cubicTo(float(x - 300), float(y - 372), float(x - 350), float(y - 372), float(x - 402), float(y - 340))
+        p.lineTo(float(x - 396), float(y - 318))
+        p.cubicTo(float(x - 350), float(y - 322), float(x - 330), float(y - 318), float(x - 318), float(y - 290))
+        p.cubicTo(float(x - 300), float(y - 170), float(x - 250), float(y - 120), float(x - 180), float(y - 130))
+        p.lineTo(float(x + 190), float(y - 130))
+        p.cubicTo(float(x + 226), float(y - 140), float(x + 240), float(y - 180), float(x + 230), float(y - 215))
+        p.close()
+        col = (74, 58, 44)
+        for dx, ph in ((-170, 0), (-128, 1), (158, 1), (200, 0)):
+            q = 26 * (st if ph else -st)
+            self.line(cv, x + dx, y - 150, x + dx + q * .4, y - 74, a, 22, col)
+            self.line(cv, x + dx + q * .4, y - 74, x + dx + q, y, a, 16, col)
+        cv.drawPath(p, self.paint(col, a))
+        cv.drawPath(p, self.paint((128, 102, 76), a * .7, 0, 3))
+        self.orb(cv, x + 22, y - 425 + 4 * st, 24, a * r, FIRE, 3.6)
+        self.en(cv, "Samael", x + 190, y - 420, 50, a * r)
+        self.orb(cv, C, 36, 34, a * m, WHITE, 5.5)
+
+
+class Tower(Scene):
+    """4.6: by the lasting of what he understood he is built, a building for all time: stones out of a ruin go up."""
+    def setup(self):
+        self.s, self.z = self.t("he too will last") - .3, self.t("a building for all time", end=True)
+        r = np.random.default_rng(9)
+        self.b = []
+        for row in range(9):
+            n = 5 - row // 3
+            for i in range(n):
+                self.b.append((C + (i - (n - 1) / 2) * 104, 740 - 66 * row, C + r.uniform(-820, 820), 770 + r.uniform(-14, 14), r.uniform(-50, 50), row))
+        self.gr = ground(760, 17, bright=40)
+        self.g = soft(C, 250, 420, 400, 1.6)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1, 1.8)
+        k = float(np.clip((t - self.s) / max(1.5, self.z - self.s), 0, 1))
+        self.light((spread(self.gr, (.4, .55, .7)) + self.g[:, :, None] * np.array([13, 30, 46], np.float32) * (.15 + 1.5 * k)) * a, t)
+        for x1, y1, x0, y0, th, row in self.b:
+            q = float(ease(k * 10.5 - row))
+            x, y = x0 + (x1 - x0) * q, y0 + (y1 - y0) * q - 70 * np.sin(np.pi * q)
+            cv.save()
+            cv.translate(float(x), float(y))
+            cv.rotate(float(th * (1 - q)))
+            rc = self.sk.Rect.MakeLTRB(-49, -30, 49, 30)
+            cv.drawRect(rc, self.paint(mix((62, 54, 47), (150, 122, 84), q), a))
+            cv.drawRect(rc, self.paint(mix((96, 84, 70), mix(GOLD, WHITE, .3), q), a * .9, 0, 2.5))
+            cv.restore()

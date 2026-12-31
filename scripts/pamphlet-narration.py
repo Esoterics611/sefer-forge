@@ -94,7 +94,7 @@ def blocks(path: Path):
     for i in range(len(out) - 1, -1, -1):
         k, a, t = out[i]
         if k == "quote":
-            m = re.findall(r"\{\{(\w+) ([\d.]+)\}\}", t)
+            m = re.findall(r"\{\{(\w+) ([\d.]+)(?:-[\d.]+)?\}\}", t)
             at = m[-1] if m else at
             out[i] = ("R" if at and at[0] == "moreh" else {"moreh": "R", **KIND}.get(at[0], "Q") if at else "Q", at[1] if at else "", t)
         else:
@@ -115,7 +115,7 @@ class Pamphlet:
                 t = t.replace(a, b)
         t = re.sub(r"\]\{he=\"[^\"]*(?:\"[^\"}]*)*?\"(?: at=\"[^\"]*\")?\}", "", t)
         t = re.sub(r"\[(?=“)", "", t)
-        for w, a in re.findall(r"\{\{(\w+) ([\d.]+)\}\}", t):
+        for w, a in re.findall(r"\{\{(\w+) ([\d.]+)(?:-[\d.]+)?\}\}", t):
             self.ref(w, a)
         t = re.sub(r"\s*\{\{[^}]*\}\}", "", t)
         def paren(m):
@@ -138,7 +138,7 @@ class Pamphlet:
         t = re.sub(r"^…\s*|\s*…$", "", t.strip())
         t = re.sub(r"\s+([,.;:?!])", r"\1", re.sub(r"\s+", " ", t)).replace(" …", "…")
         t = re.sub(r"\(([^()]*)\)", r"\1", t)
-        return t[:1].upper() + t[1:] if t[:1].islower() else t
+        return re.sub(r"^(“?)([a-z])", lambda m: m[1] + m[2].upper(), t)
 
     def ref(self, w, a):
         r = self.refs.setdefault(self.chapter, [])
@@ -181,10 +181,10 @@ class Pamphlet:
 SENT = re.compile(r"(?<=[.?!])(?=[”’]?\s)[”’]?\s+|(?<=[;:])\s+(?=⟦|\S)")
 
 
-def sents(t):
+def sents(t, semis=False):
     """Sentences, a mark staying with what it stands before."""
     parts, last = [], 0
-    for m in re.finditer(r"[.?!][”’]*\s+|;\s+", t):
+    for m in re.finditer(r"[.?!][”’]*\s+|;\s+" if semis else r"[.?!][”’]*\s+", t):
         parts.append(t[last:m.end()].strip())
         last = m.end()
     parts.append(t[last:].strip())
@@ -212,7 +212,7 @@ def build(conf: Path):
         if k in ("chapter", "sums", "table"):
             S.append(dict(k=k, at=at, t=t, i=i, pic=None))
         else:
-            S += [dict(k=k, at=at, t=s, i=i, pic=None) for s in sents(t)]
+            S += [dict(k=k, at=at, t=s, i=i, pic=None) for s in sents(t, p.c.get("semicolons", False))]
     start = 0
     for h in hand:
         a = next((n for n in range(start, len(S)) if isinstance(S[n]["t"], str) and S[n]["k"] != "chapter" and " ".join(norm(h["at"])) in " ".join(norm(S[n]["t"]))), None)
@@ -243,7 +243,7 @@ def build(conf: Path):
             s["k2"] = "ours"
         elif s["k"] == "table":
             head, rows = s["t"][0], s["t"][1:]
-            s["text"] = " ".join("; ".join(f"{h}: {c}" for h, c in zip(head, r) if c) + "." for r in rows)
+            s["text"] = " ".join("; ".join(f"{h}: {c}" if h else c for h, c in zip(head, r) if c) + "." for r in rows)
             s["k2"] = "ours"
             name = "table " + " ".join(norm(" ".join(head))[:7])
             s["pic"], auto[name] = ("auto", name, "the table of the pamphlet, each line as it is said"), ("table", s)
@@ -312,7 +312,7 @@ def module(kind, data):
                 if not c:
                     line.append(None)
                     continue
-                cue = f"{h} {c}"
+                cue = f"{h} {c}".strip()
                 line.append((cue, count_before(seen, cue) + 1))
                 seen += " " + cue
             cues.append(line)

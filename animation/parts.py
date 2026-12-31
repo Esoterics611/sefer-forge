@@ -127,7 +127,7 @@ def glyphs(eng, word, cx, y, S, n, seed=1):
 # ------------------------------------------------------------------ whole pictures that are only their data
 
 class Sums(Scene):
-    """Phrases of one number, up to six: each is said, its letters are counted, and the same sum stands beside every one.
+    """Phrases of one number, up to seven: each is said, its letters are counted, and the same sum stands beside every one.
     ROWS = [(Hebrew, English, the words at which it comes[, which time they are said])]; TOTAL = the words at which the number is shown (or None: with each row); N: the number the text gives. The sums are asserted."""
     ROWS: list = []
     TOTAL = None
@@ -140,11 +140,34 @@ class Sums(Scene):
         self.s = [self.t(r[2], n=r[3] if len(r) > 3 else 1) - .25 for r in self.ROWS]
         self.tot = self.t(self.TOTAL) - .15 if self.TOTAL else None
         m = len(self.ROWS)
-        self.S = {1: 250, 2: 200, 3: 140, 4: 112, 5: 92, 6: 78}[m]
+        self.S = {1: 250, 2: 200, 3: 140, 4: 112, 5: 92, 6: 78, 7: 66}[m]
         while max(self.font(self.S).measureText(r[0]) for r in self.ROWS) > 1060:
             self.S -= 4
         self.y = {1: [430], 2: [290, 610], 3: [180, 430, 680]}.get(m) or [130 + 700 * i / (m - .35) for i in range(m)]
         self.g = soft(C, 430, 1000, 380, 2)
+        if m > 3:                                                               # many: two columns from the right, and the number once
+            half = -(-m // 2)
+            self.at_ = [(C + 520 if i < half else C - 210, 150 + 740 / half * (i % half)) for i in range(m)]
+            self.S = min(118, 0.52 * 740 / half)
+            while max(self.font(self.S).measureText(r[0]) for r in self.ROWS) > 660:
+                self.S -= 2
+
+    def many(self, cv, t, a):
+        lit = 0
+        for (h, e, *_), s, (cx, y) in zip(self.ROWS, self.s, self.at_):
+            v, d = float(ease((t - s) / .7)), float(ease((t - s - .9) / .7))
+            lit = max(lit, d)
+            self.word(cv, h, cx, y, self.S, a * v, mix(GOLD, WHITE, .75 * d), .3 + .25 * d)
+            i = 0
+            for c, x in zip(h, self.row(h, cx, self.S)):
+                if c.translate(PLAIN) in VAL:
+                    self.en(cv, str(VAL[c.translate(PLAIN)]), x, y + .27 * self.S + 12, 26, a * .7 * ease((t - s - .4 - .05 * i) / .3))
+                    i += 1
+            size = 44
+            while self.font(size, True).measureText(e) > 690:
+                size -= 2
+            self.en(cv, e, cx, y + .27 * self.S + 58, size, a * v)
+        self.en(cv, f"{self.n}", C - 760, 470, 150, a * lit, GOLD)
 
     def fade(self, t):
         """How much of it stands: less than 1 when something else comes over it."""
@@ -154,7 +177,9 @@ class Sums(Scene):
         a = self.whole(t, 1.0) * self.fade(t)
         done = float(ease((t - (self.tot if self.tot is not None else self.s[-1] + 1.4)) / .8))
         self.glow(t, a, (self.g, .5 + .7 * done))
-        many = len(self.ROWS) > 3
+        if len(self.ROWS) > 3:
+            return self.many(cv, t, a)
+        many = False
         for (h, e, *_), s, y in zip(self.ROWS, self.s, self.y):
             v = float(ease((t - s) / .7))
             cx = C + 230

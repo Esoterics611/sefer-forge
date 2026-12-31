@@ -5,17 +5,21 @@ mode: pamphlet      # word for word from discourses/011-sodot-hamoreh/kuntresim-
 
 # Who Teaches, Begets
 
-Q : [The word “to give birth”] was borrowed also for new thoughts, and for the opinions and views to which they give rise, as it said, “and he gave birth to falsehood”
+R 1.7.1: [The word “to give birth”] was borrowed also for new thoughts, and for the opinions and views to which they give rise, as it said, “and he gave birth to falsehood”
 
-Q : And in this sense, whoever teaches a man some matter, and gives him knowledge by it, it is as if he had begotten that man, inasmuch as he is one who has that knowledge; and in this sense the students of the prophets were called “the sons of the prophets,” as I will explain on the shared name “son.”
+[picture: who teaches begets | one candle lights another, and that one others, and the first is not less for it]
+
+R 1.7.1: And in this sense, whoever teaches a man some matter, and gives him knowledge by it, it is as if he had begotten that man, inasmuch as he is one who has that knowledge; and in this sense the students of the prophets were called “the sons of the prophets,” as I will explain on the shared name “son.”
+
+[dark]
 
 A 4.2: The root of the secret of the shared name “son,” and the root of the matter of birth and of the things that are born, those that come by will and those that come by nature. This secret is built upon the knowledge of the Name, and it is the greatest of the secrets of the first part.
 
 The shared name: one word that is used for several things.
 
-[picture: the letters of name | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of name | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-Built upon the knowledge of the Name: God’s Name is called by the Sages שם בן ארבע אותיות.
+Built upon the knowledge of the Name: God’s Name is called by the Sages in these words.
 
 [dark]
 
@@ -23,13 +27,21 @@ This is how Hebrew says “a name of four letters.” Word for word it says “a
 
 A 4.2: Know that you must always let yourself be stirred, by some sayings that I mention to you, toward sayings that I do not mention. For when a man begets one son, he does not beget him so that this son should beget only one son in his turn. He begets him, and makes him ready, so that he too should beget a number of sons and daughters.
 
-A 4.2: And this may be from his one wife or from his two wives, from his one maidservant or from his two maidservants, or from more than these. For you know that Abraham begot Isaac from Sarah his wife, and begot Ishmael from Hagar his maidservant, and also begot many sons from another woman, as it says, “And Abraham took another wife, and her name was Keturah”, and it says, “And she bore him Zimran and Jokshan,” and so on.
+A 4.2: And this may be from his one wife or from his two wives, from his one maidservant or from his two maidservants, or from more than these.
+
+[picture: whom Abraham begot | each name comes with its light under the one it came from, until the two rows of twelve]
+
+A 4.2: For you know that Abraham begot Isaac from Sarah his wife, and begot Ishmael from Hagar his maidservant, and also begot many sons from another woman, as it says, “And Abraham took another wife, and her name was Keturah”, and it says, “And she bore him Zimran and Jokshan,” and so on.
 
 A 4.2: And you must know that he made these sons ready so that they too should beget many sons, each one of them according to the capacity of his fruit and his seed and his strength. There is in a son also the strength to beget twins from one woman, [even] if they are opposites; for see, Isaac begot Jacob and Esau from Rebecca his wife.
 
 Even if they are opposites: so too from one saying two opposite matters can come.
 
-A 4.2: And Esau begot a number of chiefs of their kind, and Ishmael too begot twelve princes for their nations, and Jacob too begot twelve tribes from his two wives and his two maidservants, and with them one daughter, whose name was Dinah, from his first wife. And according to what was received, twin sisters were born with each and every one of the tribes; and so too twin sisters were born with Cain and Abel, but no twin sister was born with Seth.
+A 4.2: And Esau begot a number of chiefs of their kind, and Ishmael too begot twelve princes for their nations, and Jacob too begot twelve tribes from his two wives and his two maidservants, and with them one daughter, whose name was Dinah, from his first wife.
+
+[dark]
+
+A 4.2: And according to what was received, twin sisters were born with each and every one of the tribes; and so too twin sisters were born with Cain and Abel, but no twin sister was born with Seth.
 
 # The Story in the Torah, Revealed and Hidden
 
@@ -49,13 +61,23 @@ The third sense: “going up” is said of a body, of honor, and of one who has 
 
 The created light: a light that God makes, and sets upon a place to honor it.
 
-A 4.3: These two high matters, “place” and “going up,” are witnesses to all the matters that are like them. For since both of them were said about a man, nothing at all prevents us from saying that Moses went up the mountain and that he also went up in the divine rank. So the going up will be a revealed matter and a hidden matter joined together: the revealed is the climbing of the mountain, and the hidden is the rank of prophecy.
+A 4.3: These two high matters, “place” and “going up,” are witnesses to all the matters that are like them.
+
+[picture: the going up | a small light climbs a mountain, and over the mountain it goes on up by steps that are not of the mountain]
+
+A 4.3: For since both of them were said about a man, nothing at all prevents us from saying that Moses went up the mountain and that he also went up in the divine rank. So the going up will be a revealed matter and a hidden matter joined together: the revealed is the climbing of the mountain, and the hidden is the rank of prophecy.
+
+[dark]
 
 Were said about a man: a man has a body and an intellect too, and so both senses hold of him together.
 
 R 1.18.5: Except that, if you wish to take what is said of Moses, “he shall come near”, to mean that he would draw near to the place on the mountain where the light rested, that is, “the glory of the LORD,” this you may do.
 
+[picture: the center and the ninth sphere | a man is at the center and then at the edge of nine circles, and the light is the same in both places]
+
 R 1.18.5: But hold fast to the root, that there is no difference whether a man is at the center of the earth or at the top of the ninth sphere, if that were possible: he is not farther from God here, and he will not be nearer to Him there. Nearness to Him, blessed be He, is in grasping Him, and distance from Him is for one who does not know Him
+
+[dark]
 
 At the top of the ninth sphere: at the edge of the heavens.
 
@@ -85,11 +107,11 @@ A 4.4: But you must know that the word “wonder” means a matter that is cover
 
 A 4.4: And so our Sages, of blessed memory, said, “You have no business with wonders,” which are the hidden things. And so the secrets of the Torah are wonders. And so too what is written, “it will be wondrous in My eyes too”, and all that are like these, are all of one kind; for who can grasp the wonders of Him who is perfect in knowledge?
 
-A 4.4: And of this it was said, “The hidden things belong to the LORD our God, and the revealed things,” and so on. That is, the hidden things are divine matters, and the revealed things are human;
+A 4.4: And of this it was said, “The hidden things belong to the LORD our God, and the revealed things,” and so on.
 
 [picture: the letters of to us and to our sons | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-A 4.4: and therefore the revealed things came joined with the deeds, which belong to the kind, as it says, “to us and to our sons”, with the shared name “son.”
+A 4.4: That is, the hidden things are divine matters, and the revealed things are human; and therefore the revealed things came joined with the deeds, which belong to the kind, as it says, “to us and to our sons”, with the shared name “son.”
 
 [dark]
 
@@ -103,27 +125,27 @@ R 1.7.3: And such [men without the human form] were the sons of Adam who came be
 
 Spirits… demons: children whose body was human, and who had not the wholeness of man.
 
-[picture: the letters of seth | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of seth he has set | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-A 4.5: And after this high explanation has become clear to you, you must know the secret of Adam and Eve, and of Cain and Abel, who were born of the two of them, and of Seth, in whom existence was kept, because he was born in the image of God and in His likeness, as it says, “And he fathered in his likeness, in his image, and he called his name Seth”;
+A 4.5: And after this high explanation has become clear to you, you must know the secret of Adam and Eve, and of Cain and Abel, who were born of the two of them, and of Seth, in whom existence was kept, because he was born in the image of God and in His likeness, as it says, “And he fathered in his likeness, in his image, and he called his name Seth”; and the name is from the word for foundation.
 
-[dark]
-
-A 4.5: and the name is from the word for foundation.
-
-[picture: the letters of foundations | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of the foundations | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
 The word for foundation: “For the foundations are torn down”: these are what a building stands on.
 
 [picture: the letters of abel | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-A 4.5: And Abel is as his name is;
+A 4.5: And Abel is as his name is; and although his offering was accepted, his end was to be killed in the field, outside the settled land, by the hand of his brother Cain, the murderer.
 
 [dark]
 
-A 4.5: and although his offering was accepted, his end was to be killed in the field, outside the settled land, by the hand of his brother Cain, the murderer. And Cain’s sin will be forgiven him, even though it is too great to bear.
+A 4.5: And Cain’s sin will be forgiven him, even though it is too great to bear.
 
-As his name is: הבל is the word for breath.
+[picture: the letters of abel breath | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+
+As his name is: Abel is the word for breath.
+
+[dark]
 
 Outside the settled land: “in a place where there is no man”: within man himself, where the intellect is not present in him.
 
@@ -137,7 +159,15 @@ A 4.5: This one murders and that one is murdered, and both of them are equal bro
 
 The building of the woman: “And the LORD God built the rib that He had taken from the man into a woman”.
 
-A 4.5: And neither of them is called “son”; Seth alone is called so. And he too was born of Eve, in the image of his father and in his likeness. Now of these two brothers, who were born one after the other, the one is a king and the other is a shepherd of flocks. And his powers are his flock, for he leads them like a flock; and he is alive, and all his powers are alive with him.
+[picture: Cain Abel and Seth | one light wanders and darkens, one goes up like breath, and the third stays and grows]
+
+A 4.5: And neither of them is called “son”; Seth alone is called so. And he too was born of Eve, in the image of his father and in his likeness.
+
+[picture: the shepherd and his flock | many small lights are scattered, and they gather and go after the one that leads them]
+
+A 4.5: Now of these two brothers, who were born one after the other, the one is a king and the other is a shepherd of flocks. And his powers are his flock, for he leads them like a flock; and he is alive, and all his powers are alive with him.
+
+[dark]
 
 Seth alone is called so: at his birth it says, “and she bore a son”. At the birth of his brothers this word is not written.
 
@@ -181,17 +211,23 @@ A 4.5: And he is of the size of a camel, that is, a living thing that carries a 
 
 A living thing that carries a heavy load: the camel is “a lump and matter”, the body.
 
-[dark]
+[picture: the camel and its rider | a great slow body goes over the ground, and what is red upon it rides it; and a light above looks at both]
 
 A 4.5: And the name of his rider is Samael; he is the one called the Satan, and he is the angel of death, and he is the evil inclination. And his Maker laughs and is glad at his work, for it is He who sent him, without doubt. As they said [of the angel of death], “He gets permission, and takes the soul.” And the gaze of the Maker is upon the camel and its rider.
 
+[dark]
+
 # The Serpent and Eve
+
+[picture: the serpent comes to Eve | two lights stand side by side; the serpent winds toward the nearer one, and does not touch the other, and both go dim]
 
 R 2.30.22: That the serpent never came near Adam and never spoke with him. His effort was directed at Eve, and it was Eve he approached; through Eve Adam was harmed, and the serpent put him to death
 
+[dark]
+
 R 2.30.22: And more wondrous than this is the bond of the serpent with Eve, I mean, of his offspring with her offspring, “head and heel,” and that she defeats him at the head, and he defeats her at the heel; and this too is clear.
 
-“head and heel”: God said to the serpent, “And I will put enmity between you and the woman, and between your offspring and her offspring. He will strike you at the head, and you will strike him at the heel”.
+“Head and heel”: God said to the serpent, “And I will put enmity between you and the woman, and between your offspring and her offspring. He will strike you at the head, and you will strike him at the heel”.
 
 Never came near Adam: “Adam” is “a byname for the intellect”, and the woman is “matter”. The intellect is busy only with knowing, and seduction finds nothing in it to take hold of.
 
@@ -201,7 +237,11 @@ A 4.5: The adulterer hates her, because on her account he was cursed; and the ad
 
 A 4.5: As it is said, “And the LORD God commanded the man”: the man, and not the woman. And so God said to Adam, “Have you eaten from the tree of which I commanded you not to eat?”, and He did not say this to the woman.
 
-The man: in Hebrew one word, אדם, is both the name Adam and the word “man.”
+[picture: the letters of adam man | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+
+The man: in Hebrew one word is both the name Adam and the word “man.”
+
+[dark]
 
 The man, and not the woman: “man was not commanded on account of his being, but on account of his mind”.
 
@@ -225,7 +265,13 @@ In the secret of circumcision: “blood is shed from it, and the nakedness of th
 
 # Keeping the Kind, and Keeping the Man Who Is Singled Out
 
-A 4.6: And this [circumcision] is in order to reverse what was formed opposite the final, divine intention; and that is the first, natural intention. For the natural intention, which is the Work of Creation, is to keep the kind always, and to keep its single ones for one measure of time, by means of the uncovering of nakedness.
+A 4.6: And this [circumcision] is in order to reverse what was formed opposite the final, divine intention; and that is the first, natural intention.
+
+[picture: the kind and its single ones | a row of small flames: each is lit from the one before it and goes out in its time, and the fire goes on]
+
+A 4.6: For the natural intention, which is the Work of Creation, is to keep the kind always, and to keep its single ones for one measure of time, by means of the uncovering of nakedness.
+
+[dark]
 
 To reverse: circumcision takes away a covering. In place of the uncovering of nakedness, which keeps the kind, comes the uncovering of hidden things, which keeps the man who is singled out.
 
@@ -241,7 +287,11 @@ A 4.6: And no hidden thing in them is to be revealed to them, for it is nakednes
 
 A 4.6: And of what is like this Solomon, peace be upon him, said, “Stolen waters are sweet, and bread of secrets is pleasant”. That is, the secrets of the Torah are secrets that are said in a whisper, and they become known to the intellect by much thought; and they are stolen, and covered from all the many; and all of them are hidden things that testify to two inclinations [the good and the evil].
 
+[picture: the key to the hidden | a closed gate and before it a key; the key turns, and gate within gate stands open and light comes through]
+
 A 4.6: And [when] in their revealed side they are one of the commandments, which are for the mending of the body or for the mending of the soul, the necessary ones or the useful ones, then that revealed side is a key with which to open the gates of the hidden; and it is counted with the hidden in genus, and not in species.
+
+[dark]
 
 They are one of the commandments: there is a hidden matter whose revealed side is a commandment, and this revealed side is not waste.
 
@@ -251,7 +301,7 @@ A 4.6: For the mending of the body is a preparation for the mending of the soul,
 
 [picture: table the natural intention the divine intention | the table of the pamphlet, each line as it is said]
 
-: The work; The natural intention: The Work of Creation; The divine intention: The Work of the Chariot. : What lasts always; The natural intention: The kind; The divine intention: The man who is singled out. : By means of; The natural intention: The uncovering of nakedness; The divine intention: The uncovering of hidden things.
+The work; The natural intention: The Work of Creation; The divine intention: The Work of the Chariot. What lasts always; The natural intention: The kind; The divine intention: The man who is singled out. By means of; The natural intention: The uncovering of nakedness; The divine intention: The uncovering of hidden things.
 
 [picture: the letters of a name a son | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
@@ -293,7 +343,7 @@ S 4.3: And what is meant by all of them is to teach one thing: that the sons of 
 
 S 4.3: And they called every one of the Names “a name, a son of so many letters”, for a great secret. And it is that name is from the word for desolation and ruin, and son is from the words for understanding and building.
 
-[picture: the letters of waste | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of laid waste | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
 S 4.3: And because man is put together of a thing that is laid waste, and is a ruin in its end, and of a thing that is understood and is built to stand whole for ever, and because he knows this, to the full, from the matter of the knowledge of the Name, they fixed for him a matter that points to desolation and to building.
 
@@ -307,11 +357,11 @@ R 1.54.6: As it is said, “As a father has mercy on his sons”, and it said, �
 
 A 4.6: And the mercy of a father on his son is very strong: “As a father has mercy on his sons, the LORD has mercy on those who fear Him”; and they alone are truly His sons.
 
-R 1.63.3: And the whole secret [of “I will be what I will be” אהיה אשר אהיה, Exodus 3:14] is in His repeating the very word that tells of being, as the description.
+R 1.63.3: And the whole secret [of “I will be what I will be” ] is in His repeating the very word that tells of being, as the description.
 
 [picture: the letters of what | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-R 1.63.3: For “what” demands that the description joined to it be said, since it is a word that lacks, and needs to be joined to another, like אלדי and אלתי in Arabic. And the first name, which is the thing described, was made “I will be,” and the second name, by which it was described, was made “I will be,” and it is the very same.
+R 1.63.3: For “what” demands that the description joined to it be said, since it is a word that lacks, and needs to be joined to another, like two such words in Arabic. And the first name, which is the thing described, was made “I will be” and the second name, by which it was described, was made “I will be” and it is the very same.
 
 [dark]
 
@@ -321,23 +371,21 @@ The description… the thing described: a description is what is said of someone
 
 It is the very same: Reuben can be without his wisdom. Here the description is the very One who is described.
 
-A 4.6: “You are sons of the LORD your God”, when you prophesy, that is, when you seek prophecy;
-
 [picture: the letters of you are sons | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-A 4.6: for you are sons, the two words joined together, are the letters of prophesying, and in number they are I will be what I will be.
+A 4.6: “You are sons of the LORD your God”, when you prophesy, that is, when you seek prophecy; for you are sons, the two words joined together, are the letters of prophesying, and in number they are I will be what I will be.
+
+[picture: the letters of alef 1 | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+
+In number: each Hebrew letter is also a number: Alef is one, Yud is ten, Kuf is a hundred.
 
 [dark]
 
-In number: each Hebrew letter is also a number: א is 1, י is 10, ק is 100. The letters of these words come to the same sum.
+The letters of these words come to the same sum.
 
 [picture: the letters of i was and i will be | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-A 4.6: But I was and I will be is in the secret of twenty beings. And they are “in Israel, statute and judgment”, “and the LORD at their head”;
-
-[dark]
-
-A 4.6: they too are a beginning for every name.
+A 4.6: But I was and I will be is in the secret of twenty beings. And they are “in Israel, statute and judgment”, “and the LORD at their head”; they too are a beginning for every name.
 
 [picture: the letters of i | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
@@ -349,11 +397,9 @@ Five hundred and forty-three: you are sons; prophesying; I will be what I will b
 
 [picture: the letters of the daughter of a voice | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-A 4.6: And daughters too are offspring, weaker ones, as the heavenly voice “the daughter of a voice” is weak beside prophecy, and as Dinah was weak beside Simeon and Levi, her brothers;
+A 4.6: And daughters too are offspring, weaker ones, as the heavenly voice “the daughter of a voice” is weak beside prophecy, and as Dinah was weak beside Simeon and Levi, her brothers; and therefore the joining between them is strong.
 
 [dark]
-
-A 4.6: and therefore the joining between them is strong.
 
 A 4.6: “And the sons of God saw that the daughters of man were good, and they took wives for themselves from all whom they chose”. And so, “And the sons of God came to stand before the LORD”, “and all the sons of God shouted for joy”; and Job had “seven sons and three daughters”.
 
@@ -365,17 +411,21 @@ From potential to act: from what can be to what is.
 
 Of the kind of what is brought out: a carpenter makes a chest because its form is already in his intellect.
 
-S 4.4: Know that every thing that is an effect, or an overflow, or a power, and whatever is like them, is called a son. And when it is a low power it is called a daughter, or a female, or a woman, and names like these;
+S 4.4: Know that every thing that is an effect, or an overflow, or a power, and whatever is like them, is called a son.
 
 [picture: the letters of the daughter of a voice again | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-S 4.4: and the secret of the heavenly voice “the daughter of a voice” is part of this matter.
+S 4.4: And when it is a low power it is called a daughter, or a female, or a woman, and names like these; and the secret of the heavenly voice “the daughter of a voice” is part of this matter.
 
 [dark]
 
 S 4.4: And when it is a strong power it is called a son, a male, or a man, and the like. And of this kind it is written, “And the day came, and the sons of God came to stand before the LORD”.
 
+[picture: the spring | water rises in the middle of a dry field and goes out to every side at once]
+
 An overflow: what comes from an intellect that has no body; it is likened to a spring, which waters on every side.
+
+[dark]
 
 S 4.4: And [Scripture] put the two of them together, the son and the daughter, as it said, “And the sons of God saw the daughters of man”. And like these there are many, without end; they will not be hidden from the eye of your heart, whenever you look into them closely and search them out.
 
@@ -391,7 +441,13 @@ A 4.6: And therefore the lasting thing that truly makes the soul last, which is 
 
 A 4.6: That is, by grasping what is taught by those letters, which are called a name, every student who is the true son will learn the lasting truth of the matters of his own being, and the root of the matters of the being of the world, and all their matters as they are.
 
-A 4.6: And by this he too will last, by the lasting of the thing that he understood, from which he was born and founded and built, a building for all time. And for this the Sages would hand it on to their sons and to their students once in seven years.
+[picture: a building for all time | the stones of a ruin rise one row upon another and stand as a tower]
+
+A 4.6: And by this he too will last, by the lasting of the thing that he understood, from which he was born and founded and built, a building for all time.
+
+[dark]
+
+A 4.6: And for this the Sages would hand it on to their sons and to their students once in seven years.
 
 A 4.6: For a man is envious of everyone except his son and his student. And this is the student or the son when he is bound to his father or to his teacher with the bond of an effect to its cause, and not a student who is not worthy, nor a son who is not fitting.
 
@@ -415,11 +471,9 @@ S 4.4: And of what is like the first kind they said, of blessed memory, “No ve
 
 [picture: the letters of son again again | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-S 4.4: And this matter has three separate ways, and they are these: a “son” whose plain sense tells firmly of matters that are just as they sound;
+S 4.4: And this matter has three separate ways, and they are these: a “son” whose plain sense tells firmly of matters that are just as they sound; a “son” whose plain sense tells that it could not be; and a “son” that can be understood in both ways, and neither of the two is ruled out when it is weighed in the mind.
 
 [dark]
-
-S 4.4: a “son” whose plain sense tells that it could not be; and a “son” that can be understood in both ways, and neither of the two is ruled out when it is weighed in the mind.
 
 S 4.4: And the first, we are bound by the bond of the truth of the Torah and of prophecy to believe as its plain sense has it, and not to think of it, by any thought, that the matter that the plain sense of that name tells of never was.
 
@@ -449,7 +503,7 @@ S 4.5: And it is written, “And man has nothing over the beast, for all is brea
 
 S 4.5: Yet with all this, the world stands upon the breath of the mouths of schoolchildren. And by the secret, Abel is mourning, for he died without offspring, and that is a strange death.
 
-[picture: the letters of seth again | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of seth he has set again | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
 S 4.5: And Seth, “for God has set for me another seed in place of Abel, for Cain killed him”. See, the three of them were mentioned, and existence was kept by the third son, who is the last, and who was created in image and likeness.
 
@@ -467,15 +521,11 @@ S 4.6: And see, the name of [Adam’s] first wife, who fled from him: she had be
 
 S 4.6: And this is a matter received by tradition, but she has no being by the plain sense of the Torah.
 
-S 4.6: For we have no plain verse that teaches of her. And perhaps it is for a secret;
+S 4.6: For we have no plain verse that teaches of her.
 
 [picture: the letters of wailing | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-S 4.6: and it is a name taken from wailing and from night. And if it is for a secret, its number is the soul of man;
-
-[dark]
-
-S 4.6: and understand it.
+S 4.6: And perhaps it is for a secret; and it is a name taken from wailing and from night. And if it is for a secret, its number is the soul of man; and understand it.
 
 [picture: sum 480 lilith | the letters of 2 phrases are counted, and each comes to 480]
 
@@ -507,21 +557,23 @@ S 4.7: And we will make its matter known, and say: As the firstborn son, by the 
 
 S 4.7: For since the first man was father to every man, and he himself had no natural father, God, blessed be He, was his first father.
 
-[picture: the letters of man | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of a first man | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
 S 4.7: And it is as if you said that if Adam is first to every man, then God, who begot him in His image and in His likeness, is to him a first father and a first man.
 
-[dark]
+[picture: the likeness upon the throne | four living beings, a firmament bent over them, and over it, upon the throne, one light]
 
 S 4.7: And by this secret we called the One who rides upon the Chariot by a shared name, and it is “man,” as it said in Ezekiel, “and upon the likeness of the throne, a likeness like the appearance of a man upon it above”.
 
 By a shared name: a body is not meant, “not that God, blessed be He, is a body that has a figure”.
 
+[dark]
+
 S 4.7: And of this kind of “son” many came: “I will be a father to him, and he will be a son to Me”; “You are sons of the LORD your God”. And so “father”: “for You are our Father”, and many like them.
 
 # A Son That Can Bear Two Senses
 
-[picture: the letters of man again | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of the sons of man | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
 S 4.7: But the third kind of the name “son” is such as “Who knows the spirit of the sons of man, whether it goes upward?”.
 

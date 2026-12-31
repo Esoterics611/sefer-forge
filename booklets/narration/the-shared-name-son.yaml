@@ -1,0 +1,52 @@
+# The second English pamphlet of the secrets of the Guide, read word for word (Ronnie, 2026-12-31: "1 video per each of the English pamphlets on the Guide of the Perplexed ... word for word, same high standards").
+# The words and the letter pictures are made from the pamphlet by scripts/pamphlet-narration.py discourses/011-sodot-hamoreh/video/the-shared-name-son.yaml.
+script: discourses/011-sodot-hamoreh/video/the-shared-name-son.md
+pictures: discourses/011-sodot-hamoreh/video/the-shared-name-son
+title: "The Shared Name “Son”"
+subtitle: "The Secrets of the Guide, 2"
+series: "Maimonides and Rabbi Abraham Abulafia"
+lang: en
+about: >
+  “As long as the Name lasts, the son lasts.”
+
+
+  Who is called a son, and what remains of him? The second secret of the Guide for the Perplexed, word for word: the Rambam (Maimonides) on teacher and student, Cain, Abel and Seth, and the serpent; and what
+  Rabbi Abraham Abulafia teaches on them, on the Name, and on “You are sons of the LORD your God.”
+tags: ["Guide for the Perplexed", "Maimonides", "Rambam", "Abraham Abulafia", "Abulafia", "Name of God", "Kabbalah", "Genesis", "Cain and Abel", "Adam and Eve", "Hebrew letters", "gematria", "Jewish philosophy"]
+hashtags: ["Guide for the Perplexed", "Maimonides", "Rambam", "Abraham Abulafia", "Abulafia", "Name of God", "Kabbalah", "Genesis", "Cain and Abel", "Adam and Eve", "Hebrew letters", "gematria", "Jewish philosophy"]
+search: "Guide for the Perplexed explained"
+thumb: {picture: the going up, at: 14}
+read:
+  work: sodot-hamoreh-kuntresim
+  page: moreh-sod-2
+  line: "This pamphlet, free to read in English and Hebrew:"
+voice: am_michael
+speed: 0.92
+whole: true
+gaps: {sentence: 0.40, piece: 0.9, chapter: 2.8, end: 1.6}
+speakers: {A: "Abulafia, The Life of the Soul", S: "Abulafia, Secrets of the Torah", R: "The Rambam", K: "Abulafia, Key of the Sefirot", C: "Abulafia, The Life of the World to Come"}
+sources_file: discourses/011-sodot-hamoreh/video/the-shared-name-son.sources.yaml
+sources_note: "The pamphlet, with every quotation at its place, is at the link above. The English here is made from the Hebrew."
+say:
+  Abulafia: Ahboo-lahfia
+  Rambam: Rahmbahm
+  Maimonides: My-monideez
+  Rav: Rahv
+  chashmal: khahshmahl
+  Chashmal: Khahshmahl
+  chash: khahsh
+  Chash: Khahsh
+  mal: mahl
+  Mal: Mahl
+  Yud: Yood
+  Kuf: Koof
+  Alef: Ah-lef
+  Yomit: Yo-meet
+  Lilith: Lillith
+  Metatron: Meta-tron
+  Samael: Sah-mah-el
+  Keturah: Keh-toorah
+  Zimran: Zim-rahn
+  Jokshan: Yok-shahn
+  Lakish: Lah-keesh
+  Shimon: Shim-own

@@ -1,2 +1,43 @@
+# The second pamphlet, read word for word: scripts/pamphlet-narration.py. The plan of the video: booklets/narration/the-shared-name-son.yaml.
 title: 'The Shared Name “Son”'
 of: discourses/011-sodot-hamoreh/kuntresim-en/02-shituf-shem-ben.md
+as:
+  - ["God’s Name (יהוה) is called by the Sages שם בן ארבע אותיות", "God’s Name (יהוה) is called by the Sages ⟦שם בן ארבע אותיות|a name, a son of four letters⟧in these words"]
+  - ["הבל is the word for breath", "⟦הבל|Abel, breath⟧Abel is the word for breath"]
+  - ["in Hebrew one word, אדם, is both", "in Hebrew ⟦אדם|Adam, man⟧one word is both"]
+  - ["(אהיה אשר אהיה, Exodus 3:14)", ""]
+  - ["like אלדי and אלתי in Arabic", "like two such words in Arabic"]
+  - ["א is 1, י is 10, ק is 100", "⟦א|Alef: 1⟧Alef is one, ⟦י|Yud: 10⟧Yud is ten, ⟦ק|Kuf: 100⟧Kuf is a hundred"]
+gloss:
+  ינחמנו: he will comfort us
+  אב המון: father of a multitude
+  אדם ראשון: a first man
+  בני האדם: the sons of man
+  משתומם: laid waste
+  חי: all that lives
+  בצלם ודמות: in image and likeness
+  קניתי: I have acquired
+  השתות: the foundations
+  שרית: you have striven
+  ראה: He has seen
+  שמע: He heard
+  ילוה: he will be joined
+  יודוך: they shall praise you
+  הוויות: beings
+  צחוק: laughter
+  האדמה: the ground
+  שת: Seth, He has set
+pictures:
+  - {at: And in this sense whoever teaches, name: who teaches begets, shows: "one candle lights another, and that one others, and the first is not less for it", class: Lights}
+  - {at: For you know that Abraham begot, to: from his first wife, name: whom Abraham begot, shows: "each name comes with its light under the one it came from, until the two rows of twelve", class: Family}
+  - {at: For since both of them were said about a man, to: the hidden is the rank of prophecy, name: the going up, shows: "a small light climbs a mountain, and over the mountain it goes on up by steps that are not of the mountain", class: Mountain}
+  - {at: that there is no difference whether a man, to: for one who does not know Him, name: the center and the ninth sphere, shows: "a man is at the center and then at the edge of nine circles, and the light is the same in both places", class: NineSpheres}
+  - {at: And neither of them is called, to: in the image of his father, name: Cain Abel and Seth, shows: "one light wanders and darkens, one goes up like breath, and the third stays and grows", class: Brothers}
+  - {at: Now of these two brothers, to: alive with him, name: the shepherd and his flock, shows: "many small lights are scattered, and they gather and go after the one that leads them", class: Flock}
+  - {at: And the name of his rider is Samael, to: upon the camel and its rider, name: the camel and its rider, shows: "a great slow body goes over the ground, and what is red upon it rides it; and a light above looks at both", class: Camel}
+  - {at: That the serpent never came near Adam, to: put him to death, name: the serpent comes to Eve, shows: "two lights stand side by side; the serpent winds toward the nearer one, and does not touch the other, and both go dim", again: [discourses/011-sodot-hamoreh/video/hand.py, Serpent, {Its effort was directed: His effort was directed}]}
+  - {at: to keep the kind always, to: one measure of time, name: the kind and its single ones, shows: "a row of small flames: each is lit from the one before it and goes out in its time, and the fire goes on", again: [discourses/012-chayei-hanefesh/video-part-3/pictures/world.py, Flames, {the keeping of its single ones: to keep its single ones, the one who succeeds: 900}]}
+  - {at: that revealed side is a key, name: the key to the hidden, shows: "a closed gate and before it a key; the key turns, and gate within gate stands open and light comes through", again: [discourses/012-chayei-hanefesh/video-part-3/pictures/world.py, Key, {until the Rav arose: revealed side is a key, the key of thought: to open the gates}]}
+  - {at: An overflow what comes from an intellect, name: the spring, shows: "water rises in the middle of a dry field and goes out to every side at once", again: [discourses/012-chayei-hanefesh/video-part-3/pictures/world.py, Spring, {which flows out on every side: likened to a spring, those near to it: which waters on}]}
+  - {at: And by this he too will last, name: a building for all time, shows: "the stones of a ruin rise one row upon another and stand as a tower", class: Tower}
+  - {at: And by this secret we called the One, to: body that has a figure, name: the likeness upon the throne, shows: "four living beings, a firmament bent over them, and over it, upon the throne, one light", again: [discourses/011-sodot-hamoreh/video/hand.py, Living, {among the living beings that: 900, among those who sit: a likeness like the}]}
