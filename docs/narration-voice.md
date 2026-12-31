@@ -2,6 +2,9 @@
 
 Ronnie, 2026-12-31, on the first video (Kokoro): "can we use a better narration model? it is a bit choppy ... pick the best voice and smooth narration ... I'm afraid some won't listen because of the narration quality".
 
+**Then** (the same evening, after Prophecy in the voice below): "I don't like the narrator doing different voices ... I actually like the original narration the best, just feed it full paragraphs and fix our issues with it". So: **the voice is the original one, Kokoro `am_michael`, with `whole: true` in the plan**: a passage goes in whole (up to 440 sounds; a longer one in even parts at a full stop), and the melody runs on. It is steady from first to last, and much faster. Its respellings (`say:`) are needed: live / lives after a man, prophesy, the names.
+What follows is the other voice, kept for a time when it holds one tone from passage to passage.
+
 **What was choppy**: Kokoro was given one sentence at a time (cut also at `:` and `;`), and the pieces were set together with half a second of silence, so the melody began anew at every one.
 **Now**: Qwen3-TTS 1.7B CustomVoice (Apache-2.0), speaker Ryan, each passage read whole. In the plan: `reader: {speaker, instruct, seed, say}`; without it the plan is read by Kokoro (`voice:`), as before.
 `scripts/narration_voice.py` reads, lays a listening model (wav2vec2) over the sound for the time of every word, and reads a passage again when a word is not surely there. What it has read is kept, passage by passage.

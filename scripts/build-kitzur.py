@@ -137,6 +137,8 @@ def cite(addr: str, lang: str) -> str:
         w = WORKS[key]
         if w.get("chapters"):
             a, b = ref.split(".")[:2]
+            if lang == "en":
+                return f"{w['cite']} {a}:{b}"
             return f"{w['cite']} {hebnum(int(a))}, {hebnum(int(b))}"
         return w["cite"]
     n = "-".join(a.split(".")[1] for a in addr.split("-"))
@@ -196,9 +198,9 @@ def prepare(body: str, lang: str, meta: dict, where: str) -> tuple[str, dict[str
             out.append(ln)
         elif ln.startswith("@ed "):
             pages = ln[4:].strip().replace("-", "–")
-            label = ("בהרחבה", meta.get("edition", "חכמת הצירוף, עמ' ")) if lang == "he" else ("Full edition", "pp. ")
+            label = ("בהרחבה", meta.get("edition", "חכמת הצירוף, עמ' ")) if lang == "he" else ("Full edition", meta.get("edition", "pp. "))
             if "–" not in pages and "," not in pages and lang == "en":
-                label = (label[0], "p. ")
+                label = (label[0], re.sub(r"pp\. $", "p. ", label[1]))
             out.append(slot(f'<p class="ed"><span class="edk">{label[0]}</span> {label[1]}'
                             f'<span dir="ltr">{pages}</span></p>'))
         elif ln.startswith("@fig "):

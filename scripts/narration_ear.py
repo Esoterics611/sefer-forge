@@ -191,6 +191,25 @@ def align(a: str, b: str) -> list[tuple[int, int]]:
     return out[::-1]
 
 
+LONG = 440                                                   # sounds in one breath of Kokoro: it takes 510, and hurries near the end of what it can take
+
+
+def breaths(v: Voice, parts: list[str]) -> list[list[str]]:
+    """The sentences of a passage in as few readings as they go into, so that the melody runs on from one to the next (Ronnie, 2026-12-31: "I actually like the original narration the best, just feed it full paragraphs")."""
+    size = [len(v.sounds(v.spoken(s, v.say, v.lang))) + 1 for s in parts]
+    if sum(size) <= LONG:
+        return [parts]
+    n = -(-sum(size) // LONG)                                 # about even, so that none is left with a few words alone
+    out, now, room = [[]], 0, sum(size) / n
+    for s, k in zip(parts, size):
+        if out[-1] and (now + k > LONG or now + k / 2 > room) :
+            out.append([])
+            now = 0
+        out[-1].append(s)
+        now += k
+    return out
+
+
 def voice(pieces: list[dict], v: Voice, gap: dict, lead: float, out: Path):
     """The whole reading: samples, and in every piece `start`, `end` and `words` [(word, start, end)]. A sentence already read with this voice is taken from the cache."""
     import numpy as np
@@ -235,6 +254,8 @@ def voice(pieces: list[dict], v: Voice, gap: dict, lead: float, out: Path):
             audio.append(np.zeros(int(quiet * RATE), np.float32))
             t += quiet
             continue
+        runs = breaths(v, parts) if getattr(v, "whole", False) else [[s] for s in parts]
+        parts = [" ".join(r) for r in runs]
         for j, s in enumerate(parts):
             f = store / (hashlib.sha1(f"{v.key} {v.spoken(s, v.say, v.lang)}".encode()).hexdigest()[:20] + ".npz")
             if f.exists():
@@ -245,7 +266,10 @@ def voice(pieces: list[dict], v: Voice, gap: dict, lead: float, out: Path):
                 np.savez(f, wav=wav, spans=np.array(spans))
             for w, (a, b) in zip(s.split(), spans):
                 p["words"].append((w, round(t + float(a), 3), round(t + min(float(b), len(wav) / RATE), 3)))       # the silence after a full stop is not the word's
-            p["breaths"].append(len(p["words"]))
+            n = len(p["words"]) - len(s.split())
+            for one in runs[j]:
+                n += len(one.split())
+                p["breaths"].append(n)
             audio.append(np.asarray(wav, np.float32))
             t += len(wav) / RATE
             p["end"] = t
@@ -695,6 +719,7 @@ def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
     if "--script" in argv:
         return
     v = Whole(plan["reader"]) if plan.get("reader") and "--names" not in argv else Voice(plan["voice"], plan.get("speed", 1.0), say, bn.spoken)
+    v.whole = bool(plan.get("whole"))                       # Kokoro too reads a passage in one breath
     if "--names" in argv:
         text = " ".join(p["text"] for p in pieces if p["kind"] in ("A", "R", "ours"))
         for w in sorted({*re.findall(r"(?<![\w’])[A-Z][\w’-]*", text), *[k for k in say if k in text]}):

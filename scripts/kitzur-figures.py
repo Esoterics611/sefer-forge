@@ -156,7 +156,7 @@ def chain(lang: str) -> str:
     f = Fig(lang, 600, 210)
     boxes = [("ד'", f.L("אותיות", "letters"), "יהוה", f.L("השורש והעיקר", "the root")),
              ('י"ב', f.L("תיבות", "words"), "יהוה יההו יוהה …", f.L("כל סדרי ארבע האותיות", "every order of its letters")),
-             ('מ"ב', f.L("אותיות", "letters"), "אבגיתץ קרעשטן …", f.L("מן ב' של בראשית עד ב' של בהו", "the first 42 letters of the Torah")),
+             ('מ"ב', f.L("אותיות", "letters"), "אבגיתץ קרעשטן …", f.L("מן ב' של בראשית עד ב' של בהו", "the Torah’s first 42 letters")),
              ('ע"ב', f.L("שמות", "names"), "והו ילי סיט …", f.L("שלשה פסוקים ארוגים", "three verses woven"))]
     nums = ["4", "12", "42", "72"]
     bw, gap, top = 124, 26, 20
@@ -223,14 +223,14 @@ def name42(lang: str) -> str:
     for r in range(3):
         y = 14 + r * 36
         for k in range(14):
-            x = f.rx(600 - 34 - (k + 1) * cw) if lang == "he" else 34 + k * cw
+            x = 600 - 34 - (k + 1) * cw
             f.rect(x, y, cw, 32, stroke=MARK, sw=0.6)
             f.letters(x + cw / 2, y + 23, VERSE42[r * 14 + k], 19, weight="normal")
     f.label(300, 136, f.L("בראשית ברא אלהים את השמים ואת הארץ והארץ היתה תהו וב…: 42 אותיות",
                           "בראשית ברא אלהים את השמים ואת הארץ והארץ היתה תהו וב…: 42 letters"), 12.5, fill=MID)
     xs = [600 - 50 - i * 83 for i in range(7)]
     for i, w in enumerate(NAME42):
-        x = xs[i] if lang == "he" else 600 - xs[i]
+        x = xs[i]
         f.rect(x - 38, 152, 76, 40, fill=PALE, stroke=INK, sw=0.8, rx=5)
         f.letters(x, 180, w, 18)
     f.label(300, 210, f.L("השם בן מ\"ב: שבע תיבות של שש", "the Name of 42: seven words of six"), 12.5, fill=MID)
@@ -246,14 +246,12 @@ def weave(lang: str) -> str:
     a, b, c = unweave(N)
     k, cw = 8, 58
     f = Fig(lang, 600, 290)
-    rows = [(f.L("ויסע ישר", "ויסע forward"), a[:k], 1), (f.L("ויבא הפוך", "ויבא reversed"), b[::-1][:k], -1),
-            (f.L("ויט ישר", "ויט forward"), c[:k], 1)]
+    rows = [(f.L("ויסע ישר", "forward"), a[:k], 1), (f.L("ויבא הפוך", "reversed"), b[::-1][:k], -1),
+            (f.L("ויט ישר", "forward"), c[:k], 1)]
     xs = [600 - 120 - j * cw for j in range(k)]
-    if lang == "en":
-        xs = [600 - x for x in xs]
     for i, (lab, letters, way) in enumerate(rows):
         y = 34 + i * 58
-        f.label(f.rx(540), y + 6, lab, 15, weight="bold")
+        f.label(540, y + 6, lab, 15, weight="bold")
         for j, ch in enumerate(letters):
             f.rect(xs[j] - cw / 2 + 6, y - 20, cw - 12, 34, stroke=MID, sw=0.6)
             f.letters(xs[j], y + 6, ch, 20, weight="normal")
@@ -267,7 +265,7 @@ def weave(lang: str) -> str:
         f.line(xs[j], 34 + 2 * 58 + 26, xs[j], y - 24, sw=0.6, stroke=MID, dash="3 3")
         f.rect(xs[j] - cw / 2 + 3, y - 22, cw - 6, 38, fill=PALE, stroke=INK, sw=1)
         f.letters(xs[j], y + 6, N[j], 21)
-    f.label(f.rx(540), y + 6, f.L("השמות", "the names"), 15, weight="bold")
+    f.label(540, y + 6, f.L("השמות", "the names"), 15, weight="bold")
     f.label(300, 282, f.L("השם הראשון: ו מראש ויסע, ה מסוף ויבא, ו מראש ויט",
                           "the first name: ו from the head of ויסע, ה from the end of ויבא, ו from the head of ויט"),
             12.5, fill=MID)
@@ -533,26 +531,26 @@ def squares(lang: str) -> str:
     f = Fig(lang, 600, 268)
     base = 96
     seq = [("י", 10), ("ה", 5), ("ו", 6), ("ה", 5)]
-    x = 600 - 30 if lang == "he" else 30                 # the first letter where the reader begins
+    x = 600 - 30
     for ch, v in seq:
         sd = v * k
-        xl = x - sd if lang == "he" else x
+        xl = x - sd
         f.rect(xl, base - sd, sd, sd, fill=PALE, stroke=INK, sw=0.9)
         f.letters(xl + sd / 2, base - sd / 2, ch, 20, central=True)
         f.label(xl + sd / 2, base + 16, f"{v}²", 12, fill=MID, eq=True)
-        x = x - sd - 10 if lang == "he" else x + sd + 10
-    f.label(f.rx(170), 44, "10² + 5² + 6² + 5²", 15, weight="bold", eq=True)
-    f.label(f.rx(170), 70, "= 186 = מקום", 18, weight="bold", eq=True)
+        x = x - sd - 10
+    f.label(170, 44, "10² + 5² + 6² + 5²", 15, weight="bold", eq=True)
+    f.label(170, 70, f.L("= 186 = מקום", "= 186 = מקום, place"), 18, weight="bold", eq=True)
     base2 = 238
-    x = 600 - 30 if lang == "he" else 30
+    x = 600 - 30
     for v in range(1, 11):
         sd = v * k * 0.66
-        xl = x - sd if lang == "he" else x
+        xl = x - sd
         f.rect(xl, base2 - sd, sd, sd, fill=PALE if v % 2 else "white", stroke=INK, sw=0.7)
         f.label(xl + sd / 2, base2 + 15, str(v), 11, fill=MID, eq=True)
-        x = x - sd - 5 if lang == "he" else x + sd + 5
-    f.label(f.rx(105), 176, "1² + 2² + … + 10²", 15, weight="bold", eq=True)
-    f.label(f.rx(105), 202, "= 385 = שכינה", 18, weight="bold", eq=True)
+        x = x - sd - 5
+    f.label(105, 176, "1² + 2² + … + 10²", 15, weight="bold", eq=True)
+    f.label(105, 202, f.L("= 385 = שכינה", "= 385 = שכינה, Shechinah"), 18, weight="bold", eq=True)
     return f.svg()
 
 
@@ -560,6 +558,7 @@ def squares(lang: str) -> str:
 
 VOWEL_CLASS = {"חולם": "יק", "קמץ": "אדוזכלסעצת", "צירי": "בהחטמפר", "חיריק": "ש", "שורק": "נ"}
 MARKS = {"חולם": "ֹ", "קמץ": "ָ", "צירי": "ֵ", "חיריק": "ִ", "שורק": "ֻ"}
+VEN = {"חולם": "holam", "קמץ": "kamatz", "צירי": "tzere", "חיריק": "hirik", "שורק": "shuruk"}
 HEAD = {"חולם": ("up", "למעלה", "up"), "חיריק": ("down", "למטה", "down"), "קמץ": ("lr", "משמאל לימין", "left to right"),
         "צירי": ("rl", "מימין לשמאל", "right to left"), "שורק": ("fwd", "קדימה", "forward")}
 
@@ -607,19 +606,19 @@ def headbig(lang: str) -> str:
     f = Fig(lang, 600, 312)
     cx, cy = 300, 156
     f.circle(cx, cy, 42, fill=PALE, stroke=INK, sw=1.3)
-    f.label(cx, cy + 6, "הראש", 19, fill=MID)
+    f.label(cx, cy + 6, f.L("הראש", "the head"), 19, fill=MID)
     f.line(cx, cy - 47, cx, cy - 92, sw=2.2, arrow=True)
     f.line(cx, cy + 47, cx, cy + 92, sw=2.2, arrow=True)
     f.line(cx - 112, cy + 21, cx + 112, cy + 21, sw=2.2, arrow=True)      # kamatz: from left to right
     f.line(cx + 112, cy - 21, cx - 112, cy - 21, sw=2.2, arrow=True)      # tzere: from right to left
     f.circle(cx - 90, cy - 88, 14, stroke=INK, sw=1.7)                    # shuruk: forward, into the page
     f.circle(cx - 90, cy - 88, 3.5, fill=INK)
-    f.label(cx + 150, cy + 6, "ימין", 18, fill=MID)
-    f.label(cx - 150, cy + 6, "שמאל", 18, fill=MID)
+    f.label(cx + 150, cy + 6, f.L("ימין", "right"), 18, fill=MID)
+    f.label(cx - 150, cy + 6, f.L("שמאל", "left"), 18, fill=MID)
     spots = {"חולם": (cx, 22), "חיריק": (cx, 274), "קמץ": (cx - 190, cy + 72), "צירי": (cx + 190, cy - 88),
              "שורק": (cx - 200, cy - 92)}
     for v, (x, y) in spots.items():
-        f.label(x, y, f"{v}: {HEAD[v][1]}", 21, weight="bold")
+        f.label(x, y, f"{v}: {HEAD[v][1]}" if lang == "he" else f"{VEN[v]}: {HEAD[v][2]}", 21 if lang == "he" else 18.5, weight="bold")
         f.letters(x, y + 25, " ".join(VOWEL_CLASS[v]), 20, weight="normal", fill=MID)
     return f.svg()
 
@@ -630,7 +629,7 @@ def voweled(lang: str, big: int = 0) -> str:
     f = Fig(lang, 600, 150)
     cw = 96
     for i, n in enumerate(N):
-        x = f.rx(600 - 10 - (i + 0.5) * cw)
+        x = 600 - 10 - (i + 0.5) * cw
         f.rect(x - 44, 8, 88, 132, stroke=MARK, sw=0.7, rx=5)
         f.letters(x, 54, "".join(ch + MARKS[vowel_of(ch)] for ch in n), 30)
         for k, ch in enumerate(n):
@@ -754,7 +753,6 @@ def readings() -> list[str]:
 
 
 # --- the four Names (kitzur/arbaah-shemot.md) -------------------------------------------------------------
-# Hebrew labels only, until there is an English edition.
 
 HOUSES12 = registry("chayei-haolam-haba-12")["rows"]
 
@@ -782,6 +780,9 @@ def seasons(lang: str) -> str:
     season and months פרדס רימונים gives that letter (21.16.1, 21.16.9)."""
     months = [("תקופת ניסן", "ניסן · אייר · סיון"), ("תקופת תמוז", "תמוז · אב · אלול"),
               ("תקופת תשרי", "תשרי · מרחשון · כסלו"), ("תקופת טבת", "טבת · שבט · אדר")]
+    if lang == "en":
+        months = [("season of Nisan", "Nisan · Iyar · Sivan"), ("season of Tammuz", "Tammuz · Av · Elul"),
+                  ("season of Tishrei", "Tishrei · Marcheshvan · Kislev"), ("season of Tevet", "Tevet · Shevat · Adar")]
     assert [{w[0] for w in r} for r in HOUSES12] == [{c} for c in "יהוה"]
     f = Fig(lang, 600, 4 * 50 + 8)
     for i, (row, (t, m)) in enumerate(zip(HOUSES12, months)):
@@ -821,8 +822,10 @@ def cube(lang: str) -> str:
             mx -= 62
         elif (p, q) == (d, c):
             mx += 58
-        f.rect(mx - 47, my - 11, 94, 22, fill="white", stroke="none", sw=0)
-        f.label(mx, my + 5, name, 15.5)
+        hw = 47 if lang == "he" else 60
+        f.rect(mx - hw, my - 13, 2 * hw, 26, fill="white", stroke="none", sw=0)
+        en = dict(zip("דרומית צפונית מזרחית מערבית רומית תחתית".split(), "south north east west top bottom".split()))
+        f.label(mx, my + 5, f.L(name, " ".join(en[x] for x in name.split())), 15.5 if lang == "he" else 21)
     return f.svg()
 
 
@@ -838,8 +841,8 @@ def blessing(lang: str) -> str:
         width = 50 + 380 * k / 25
         f.rect(592 - width, y, width, 50, fill=PALE, stroke=INK, sw=0.8, rx=5)
         f.letters(592 - width / 2, y + 34, v, 25)
-        f.label(82, y + 24, f"{k} אותיות", 17, weight="bold")
-        f.label(82, y + 43, f"{sign} · {len(v.split())} תיבות", 14.5, fill=MID)
+        f.label(82, y + 24, f.L(f"{k} אותיות", f"{k} letters"), 17, weight="bold")
+        f.label(82, y + 43, f.L(f"{sign} · {len(v.split())} תיבות", f"{sign} · {len(v.split())} words"), 14.5, fill=MID)
     return f.svg()
 
 
@@ -865,16 +868,17 @@ def hands(lang: str) -> str:
     assert len(end) == len(VERSE42) == 42 == 3 * gematria("יד")
     f = Fig(lang, 600, 304)
     cw = 33
-    for t, (word, title) in enumerate(((VERSE42, "ראש התורה"), (end, "סוף התורה"))):
+    for t, (word, title) in enumerate(((VERSE42, f.L("ראש התורה", "the beginning of the Torah")), (end, f.L("סוף התורה", "the end of the Torah")))):
         y0 = 6 + t * 154
-        f.label(596, y0 + 14, title, 18, weight="bold", anchor="start")
+        f.label(596, y0 + 14, title, 18, weight="bold", anchor="start" if lang == "he" else "end")
         for r, name in enumerate(("יד הגדולה", "יד רמה", "יד החזקה")):
             y = y0 + 24 + r * 38
             for k in range(14):
                 x = 596 - (k + 1) * cw
                 f.rect(x, y, cw, 33, fill=PALE if r % 2 == 0 else "white", stroke=MARK, sw=0.6)
                 f.letters(x + cw / 2, y + 24, word[r * 14 + k], 21, weight="normal")
-            f.label(64, y + 22, name if t == 0 else ("יד אחת", "יד שנייה", "יד שלישית")[r], 16)
+            en = (("the great hand", "the raised hand", "the strong hand"), ("the first hand", "the second hand", "the third hand"))[t][r]
+            f.label(64, y + 22, f.L(name if t == 0 else ("יד אחת", "יד שנייה", "יד שלישית")[r], en), 16)
     return f.svg()
 
 
@@ -900,8 +904,12 @@ def verses3(lang: str) -> str:
         f.letters(586, y + 49, " ".join(ws[half:]), 17.5, weight="normal", anchor="start")
         x0, x1 = (586, 150) if way == "ביושר" else (150, 586)
         f.line(x0, y + 62, x1, y + 62, sw=1.5, arrow=True)
-        f.letters(74, y + 35, meas, 24)
-        f.label(74, y + 58, way, 15.5, fill=MID)
+        if lang == "he":
+            f.letters(74, y + 35, meas, 24)
+            f.label(74, y + 58, way, 15.5, fill=MID)
+        else:
+            f.label(74, y + 34, {"חסד": "Kindness", "גבורה": "Might", "תפארת": "Beauty"}[meas], 21, weight="bold")
+            f.label(74, y + 57, "forward" if way == "ביושר" else "reversed", 15.5, fill=MID)
     return f.svg()
 
 

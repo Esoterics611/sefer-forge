@@ -19,14 +19,10 @@ search: "Kabbalah in English"          # after the title and the series, in the 
 read:                     # the work on the site, in the first lines of the details (docs/youtube-publishing.md)
   work: chayei-hanefesh
   line: "Rabbi Abraham Abulafia’s Life of the Soul, the whole book in English and Hebrew, free to read:"
-voice: am_michael         # only if there is no reader:
+voice: am_michael         # the original narrator, whole passages at a time (Ronnie, 2026-12-31: "I actually like the original narration the best, just feed it full paragraphs")
 speed: 0.92
-reader:                   # docs/narration-voice.md
-  speaker: Ryan
-  instruct: "A calm, deep, warm narrator. Smooth and connected, with steady flow and only short pauses, serious and intimate."
-  seed: 7
-  say: {}
-gaps: {sentence: 0.55, piece: 1.1, chapter: 3.0, end: 1.6}
+whole: true
+gaps: {sentence: 0.40, piece: 1.0, chapter: 3.0, end: 1.6}
 holds:                    # seconds a picture stands before the words, and alone after them
   "a passing shadow": [1.2, 2.4]
   "the angel in his work": [1.2, 2.4]
@@ -102,3 +98,13 @@ verses:                   # for the details of the video
 speakers: {A: "Abulafia", R: "The Rambam"}
 say:
   Abulafia: Ahboo-lahfia
+  Rambam: Rahmbahm
+  Maimonides: My-monideez
+  Solomon: Sollaminn
+  we shall live: we shall liv
+  to prophesy: to proffa-sigh
+  man lives: man livz
+  Zechariah: Zekka-rye-ah
+  Shechinah: Sheh-kheena
+  Sukkot: Soo-coat
+  Shabbat: Shah-baht
