@@ -35,8 +35,8 @@ hubs:
     he: 'רבי אברהם אבולעפיה על מורה הנבוכים לרמב"ם'
     en: 'סודות מורה הנבוכים · רבי אברהם אבולעפיה על מורה הנבוכים לרמב"ם'
   kicker:
-    he: קונטרסים לחלוקה · הספר כולו
-    en: Pamphlets to give out · the whole book · Hebrew
+    he: קונטרסים לחלוקה, בעברית ובאנגלית · הספר כולו
+    en: Pamphlets to give out, in English and in Hebrew · the whole book, in Hebrew
   about:
     he: 'שלושים ושישה הסודות שר'' אברהם אבולעפיה מצא במורה הנבוכים לרמב"ם: דברי הרמב"ם, ומיד תחתיהם מה שאבולעפיה מלמד עליהם. כל סוד בקונטרס משלו, וגם הספר כולו.'
     en: 'The thirty-six secrets R. Avraham Abulafia found in the Rambam''s Guide of the Perplexed: the Rambam''s words, and right under them what Abulafia teaches on them. Each secret as a pamphlet of its own, and the whole book.'
@@ -49,11 +49,11 @@ hubs:
       he: הקונטרסים
       en: The pamphlets
     lead:
-      he: 'כל סוד עומד לעצמו. מדפיסים אותו כחוברת, מקפלים ומחלקים, או שולחים את הקישור שלו. הסודות הבאים יתווספו כאן, אחד אחד.'
-      en: 'Each secret stands by itself. Print it as a booklet, fold it and give it out, or send its link. The next secrets will be added here, one at a time.'
+      he: 'כל סוד עומד לעצמו, בעברית ובאנגלית. מדפיסים אותו כחוברת, מקפלים ומחלקים, או שולחים את הקישור שלו. הסודות הבאים יתווספו כאן, אחד אחד.'
+      en: 'Each secret stands by itself, in English and in Hebrew. Print it as a booklet, fold it and give it out, or send its link. The next secrets will be added here, one at a time.'
     about:
       he: 'דברי הרמב"ם במורה במסגרת, תחתיהם מה שר'' אברהם אבולעפיה מלמד עליהם בשני ספריו, חיי הנפש וסתרי תורה, ופירוש קצר במקום שהקורא צריך לו.'
-      en: 'The Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them in his two books, Chayei Ha-Nefesh and Sitrei Torah, and a short explanation where the reader needs one. In Hebrew.'
+      en: 'The Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them in his two books, Chayei Ha-Nefesh and Sitrei Torah, and a short explanation where the reader needs one. In English and in Hebrew.'
   singles:                 # every secret as it stands in the book, each its own PDF (scripts/site-samples.py, ALSO)
     title:
       he: כל שלושים ושישה הסודות, כל אחד לעצמו
@@ -192,10 +192,10 @@ works:
     en: 'סודות מורה הנבוכים · מבוארים, סוד אחר סוד'
   kicker:
     he: 'קונטרסים · A5 · סוד א׳ עד ד׳'
-    en: 'Pamphlets · A5 · secrets 1 to 4 · Hebrew'
+    en: 'Pamphlets · A5 · secrets 1 to 4 · English and Hebrew'
   about:
     he: 'כל סוד בקונטרס משלו: דברי הרמב"ם במורה במסגרת, תחתיהם מה שר'' אברהם אבולעפיה מלמד עליהם, ופירוש קצר במקום שהקורא צריך לו. הסוד הראשון, צלם ודמות: מה עושה את האדם לאדם. השני, שיתוף שם בן: מי נקרא בן, ומה נשאר ממנו. השלישי, הכסא: מה נושא את מה. הרביעי, פקידה וזכירה: מה זוכרים, ומה שוכחים.'
-    en: 'Each secret is a pamphlet of its own: the Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them, and a short explanation where the reader needs one. The first, image and likeness: what makes a man a man. The second, the word “son”: who is called a son, and what remains of him. The third, the throne: what carries what. The fourth, visiting and remembering: what to remember, and what to forget. In Hebrew.'
+    en: 'Each secret is a pamphlet of its own: the Rambam''s words from the Guide in a frame, under them what R. Avraham Abulafia teaches on them, and a short explanation where the reader needs one. The first, image and likeness: what makes a man a man. The second, the word “son”: who is called a son, and what remains of him. The third, the throne: what carries what. The fourth, visiting and remembering: what to remember, and what to forget. In English and in Hebrew.'
   card: [sod-1/1, sod-3/1]
   docs:
   - key: sod-1
@@ -208,7 +208,7 @@ works:
     back: 5
     tab:
       he: 'סוד א׳: צלם ודמות'
-      en: '1. Image and likeness'
+      en: '1. Image and Likeness'
     note:
       he: 8 מתוך 16 עמודים · A5
       en: A5 · 8 of 16 pages
@@ -217,7 +217,7 @@ works:
       en: 'The Secrets of the Guide, secret 1: image and likeness'
     dir: samples/sodot-hamoreh-kuntresim/
     prefix: sod-01
-    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-01.pdf?v=16b
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-01.pdf?v=16c
     pages:
     - he: ['השער (עמ׳ 1)', '״אדם״ ובבואתו במים: ״דומה לו אבל אינו הוא״.']
       en: ['Front page (p. 1)', 'אדם, “man”, and its reflection in water: “like him, but not he.”']
@@ -245,7 +245,7 @@ works:
     back: 4
     tab:
       he: 'סוד ב׳: שיתוף שם בן'
-      en: '2. The word “son”'
+      en: '2. The Shared Name “Son”'
     note:
       he: 7 מתוך 24 עמודים · A5
       en: A5 · 7 of 24 pages
@@ -254,7 +254,7 @@ works:
       en: 'The Secrets of the Guide, secret 2: the word “son”'
     dir: samples/sodot-hamoreh-kuntresim/
     prefix: sod-02
-    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-02.pdf?v=24c
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-02.pdf?v=24d
     pages:
     - he: ['השער (עמ׳ 1)', '״בן״ נבנה מאבני ״שם״: ״בנין השמם וקיום החרב״.']
       en: ['Front page (p. 1)', 'בן, “son”, built above the broken stones of שם, “name”: “the building of what is desolate.”']
@@ -280,7 +280,7 @@ works:
     back: 4
     tab:
       he: 'סוד ג׳: הכסא'
-      en: '3. The throne'
+      en: '3. The Throne'
     note:
       he: 9 מתוך 32 עמודים · A5
       en: A5 · 9 of 32 pages
@@ -289,7 +289,7 @@ works:
       en: 'The Secrets of the Guide, secret 3: the throne'
     dir: samples/sodot-hamoreh-kuntresim/
     prefix: sod-03
-    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-03.pdf?v=32c
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-03.pdf?v=32d
     pages:
     - he: ['השער (עמ׳ 1)', '״כסא״ באותיות מוחלפות הוא ״לחת״: ״סוד הכסא וסוד הלוחות״.']
       en: ['Front page (p. 1)', 'כסא, “throne”, with its letters exchanged is לחת, “tablets”: “the secret of the throne and the secret of the tablets.”']
@@ -319,7 +319,7 @@ works:
     back: 9
     tab:
       he: 'סוד ד׳: פקידה וזכירה'
-      en: '4. Visiting and remembering'
+      en: '4. Visiting and Remembering'
     note:
       he: 10 מתוך 52 עמודים · A5
       en: A5 · 10 of 52 pages
@@ -328,7 +328,7 @@ works:
       en: 'The Secrets of the Guide, secret 4: visiting and remembering'
     dir: samples/sodot-hamoreh-kuntresim/
     prefix: sod-04
-    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-04.pdf?v=52a
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-04.pdf?v=52b
     pages:
     - he: ['השער (עמ׳ 1)', '״זכור״ כתוב כהה, ו״נשכח״ הולך ונמוג תחתיו: ״לזכור את נשכח״.']
       en: ['Front page (p. 1)', 'זכור, “remember”, stands dark, and under it נשכח, “forgotten”, fades: “to remember the forgotten.”']
@@ -350,6 +350,156 @@ works:
       en: ['The year as one day (p. 45)', 'From Nisan to Tishrei it is day, and from Tishrei to Nisan it is night.']
     - he: ['הכריכה האחורית (עמ׳ 52)', 'בלשון הסוד עצמו: ״כי כל אוהב ירא, ולא כל ירא אוהב״.']
       en: ['Back cover (p. 52)', 'In the secret’s own words: “everyone who loves fears, and not everyone who fears loves.”']
+  - key: sod-1-en
+    english_of: sod-1
+    kicker:
+      he: 'קונטרס · A5 · 16 עמודים · גם באנגלית'
+      en: 'A5 · 20 pages · English and Hebrew'
+    back: 8
+    tab:
+      he: English
+      en: English
+    note:
+      he: 8 מתוך 20 עמודים · A5
+      en: A5 · 8 of 20 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד א׳, צלם ודמות, באנגלית'
+      en: 'The Secrets of the Guide, secret 1: Image and Likeness'
+    dir: samples/sodot-hamoreh-kuntresim/
+    prefix: sod-01-en
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-en-01.pdf?v=20a
+    pages:
+    - he: ['השער (עמ׳ 1)', '״אדם״ ובבואתו במים: ״דומה לו אבל אינו הוא״.']
+      en: ['Front page (p. 1)', '“Man” (אדם) and its reflection in water: “something like it, which is not it.”']
+    - he: ['תואר וצלם (עמ׳ 2)', 'צורת הגוף נקראת ״תואר״. ״צלם״ הוא מה שעושה את האדם לאדם.']
+      en: ['Shape and image (p. 2)', 'The shape of a thing is called תואר. צלם, “image,” is that by which man has human grasp.']
+    - he: ['למוד מצות (עמ׳ 4)', '״צלם ודמות״ באותיות ״למוד מצות״.']
+      en: ['The study of the commandments (p. 4)', 'צלם ודמות, “image and likeness,” has the letters of למוד מצות, “the study of the commandments.”']
+    - he: ['הנפש כל ואינה חלק (עמ׳ 8)', 'מה שקורה בין הגוף לנפש חוזר מדרגה אחת למעלה, בין הנפש לשכל.']
+      en: ['The soul is a whole (p. 8)', '“The soul is a whole and not a part”: what happens between body and soul happens again between the soul and the intellect.']
+    - he: ['שלושה חיבורים (עמ׳ 11)', 'איש ואשתו, צורה וחומר, שכל ונפש: השלישי, כשחובר, ״לא ייפרד מעולם״.']
+      en: ['Three joinings (p. 11)', 'Man and wife, form and matter, intellect and soul: the third, “once it is joined, never comes apart.”']
+    - he: ['חשמל (עמ׳ 14)', 'האדם שרץ ושב ״כמראה הבזק״, והמילה.']
+      en: ['Chashmal (p. 14)', '“He runs and returns like the look of lightning on a dark night.”']
+    - he: ['עץ החיים ועץ הדעת (עמ׳ 17)', 'מה שהשכל יודע, ומה שבני אדם הסכימו עליו: שני העצים זה מול זה.']
+      en: ['The tree of life and the tree of knowledge (p. 17)', 'What the intellect knows, and what people have agreed upon: the two trees side by side.']
+    - he: ['הכריכה האחורית (עמ׳ 20)', 'בלשון הסוד עצמו: ״הנפש כל ואינה חלק״.']
+      en: ['Back cover (p. 20)', 'In the secret’s own words: “The soul is a whole and not a part.”']
+  - key: sod-2-en
+    english_of: sod-2
+    kicker:
+      he: 'קונטרס · A5 · 24 עמודים · גם באנגלית'
+      en: 'A5 · 32 pages · English and Hebrew'
+    back: 9
+    tab:
+      he: English
+      en: English
+    note:
+      he: 9 מתוך 32 עמודים · A5
+      en: A5 · 9 of 32 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד ב׳, שיתוף שם בן, באנגלית'
+      en: 'The Secrets of the Guide, secret 2: The Shared Name “Son”'
+    dir: samples/sodot-hamoreh-kuntresim/
+    prefix: sod-02-en
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-en-02.pdf?v=32a
+    pages:
+    - he: ['השער (עמ׳ 1)', '״בן״ בנוי לבנים, ותחתיו ״שם״ שבור: ״בניין השומם וקיום החרב״.']
+      en: ['Front page (p. 1)', '“Son” (בן) built of bricks, and under it “name” (שם), broken: “the building of the desolate, and the lasting of the ruined.”']
+    - he: ['המלמד מוליד (עמ׳ 2)', '״מי שלימד איש עניין אחד … כאילו הוליד האיש ההוא״.']
+      en: ['Who teaches, begets (p. 2)', '“Whoever teaches a man some matter … it is as if he had begotten that man.”']
+    - he: ['הסיפור, נגלה ונסתר (עמ׳ 4)', 'לסיפור שבתורה יש פשט ויש נסתר: מתי אוחזים באחד, ומתי בשניהם.']
+      en: ['The story, revealed and hidden (p. 4)', 'A story in the Torah has a plain sense and a hidden one: when to hold to the one, and when to both.']
+    - he: ['קין, הבל ושת (עמ׳ 11)', 'עובד אדמה, רועה צאן, ומי שנולד בצלם.']
+      en: ['Cain, Abel and Seth (p. 11)', 'A worker of the ground, a shepherd of flocks, and the one born in the image.']
+    - he: ['הנחש וחוה (עמ׳ 13)', 'הגמל הוא הגוף, רוכבו סמאל, והנחש לא קרב אל אדם.']
+      en: ['The serpent and Eve (p. 13)', 'The camel is the body, its rider is Samael, and the serpent never came near Adam.']
+    - he: ['שם הוא שממה, ובן הוא בניין (עמ׳ 19)', '״שם״ מלשון שממה, ״בן״ מלשון בניין.']
+      en: ['A name is desolation, and a son is a building (p. 19)', 'שם, “name,” from שממה, “desolation”; בן, “son,” from בניין, “building.”']
+    - he: ['בנים אתם (עמ׳ 22)', '״בנים אתם״ באותיות ״מתנבאים״.']
+      en: ['You are sons (p. 22)', 'בנים אתם, “you are sons,” has the letters of מתנבאים, “prophesying.”']
+    - he: ['הבן האמיתי (עמ׳ 24)', 'מהי הידיעה שאינה נשכחת, ושעושה את הנפש קיימת.']
+      en: ['The true son (p. 24)', 'What is the knowledge that is not forgotten, and that makes the soul last.']
+    - he: ['הכריכה האחורית (עמ׳ 32)', 'בלשון הסוד עצמו.']
+      en: ['Back cover (p. 32)', 'In the secret’s own words: “As long as the Name lasts, the son lasts.”']
+  - key: sod-3-en
+    english_of: sod-3
+    kicker:
+      he: 'קונטרס · A5 · 32 עמודים · גם באנגלית'
+      en: 'A5 · 44 pages · English and Hebrew'
+    back: 10
+    tab:
+      he: English
+      en: English
+    note:
+      he: 10 מתוך 44 עמודים · A5
+      en: A5 · 10 of 44 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד ג׳, הכסא, באנגלית'
+      en: 'The Secrets of the Guide, secret 3: The Throne'
+    dir: samples/sodot-hamoreh-kuntresim/
+    prefix: sod-03-en
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-en-03.pdf?v=44a
+    pages:
+    - he: ['השער (עמ׳ 1)', '״כסא״, ותחתיו ״לחת״: כל אות מתחלפת בחברתה.']
+      en: ['Front page (p. 1)', 'כסא, “throne,” and under it לחת, “tablets”: each letter exchanged for its opposite in the alphabet.']
+    - he: ['מקיף ואינו מוקף (עמ׳ 3)', 'כסא מלשון כיסוי: מי שמקיף ואינו מוקף.']
+      en: ['What encompasses, and is not encompassed (p. 3)', '“He encompasses and is not encompassed.”']
+    - he: ['העולם כסולם (עמ׳ 4)', 'מתכלית השפל עד תכלית הגובה: ״ויקרא הגובה כסא, והשפל הדום רגלים״.']
+      en: ['The world is like a ladder (p. 4)', 'From the utmost lowness to the utmost height: “the height is called a throne, and the lowness a footstool.”']
+    - he: ['שלוש ההרכבות (עמ׳ 14)', 'חומר וצורה, ארבעת היסודות, ודברים השוכנים יחד: במה כל אחת מושגת.']
+      en: ['The three compositions (p. 14)', 'Matter and form, the four elements, and things that dwell together: how each is grasped.']
+    - he: ['האדם שעל הכסא (עמ׳ 19)', 'הכתוב מניח אדם על הכסא: ״דין עליך שתאמין עליו עניין נסתר״.']
+      en: ['The man upon the throne (p. 19)', 'Scripture sets a man above the throne: “it is your duty to believe a hidden matter about it.”']
+    - he: ['ארבעת הדגלים (עמ׳ 22)', 'ארבע פני המרכבה וארבעת דגלי המחנה.']
+      en: ['The four banners (p. 22)', 'The four faces of the Chariot and the four banners of the camp.']
+    - he: ['ארבעה באדם (עמ׳ 29)', 'עצמות, גידים, עור ובשר: דומם, צומח, חי ומדבר.']
+      en: ['Four in man (p. 29)', 'Bones, sinews, skin and flesh: the mineral, the plant, the animal and the one who speaks.']
+    - he: ['המזלות (עמ׳ 35)', 'שנים עשר המזלות ויסודותיהם, ומי מהם יומו כלילו של חברו.']
+      en: ['The constellations (p. 35)', 'The twelve and their elements, and which one’s day is as the other’s night.']
+    - he: ['הכסא והלוחות (עמ׳ 42)', '״כסא״ בא״ת ב״ש הוא ״לחת״.']
+      en: ['The throne and the tablets (p. 42)', 'כסא is לחת: “they will reveal to you the secret of the throne and the secret of the tablets.”']
+    - he: ['הכריכה האחורית (עמ׳ 44)', 'בלשון הסוד עצמו: ״העולם אדם גדול, והאדם עולם קטן״.']
+      en: ['Back cover (p. 44)', 'In the secret’s own words: “The world is a great man, and man is a small world.”']
+  - key: sod-4-en
+    english_of: sod-4
+    kicker:
+      he: 'קונטרס · A5 · 52 עמודים · גם באנגלית'
+      en: 'A5 · 68 pages · English and Hebrew'
+    back: 10
+    tab:
+      he: English
+      en: English
+    note:
+      he: 10 מתוך 68 עמודים · A5
+      en: A5 · 10 of 68 pages
+    name:
+      he: 'סודות מורה הנבוכים, סוד ד׳, פקידה וזכירה, באנגלית'
+      en: 'The Secrets of the Guide, secret 4: Visiting and Remembering'
+    dir: samples/sodot-hamoreh-kuntresim/
+    prefix: sod-04-en
+    pdf: samples/sodot-hamoreh-kuntresim/sod-hamoreh-en-04.pdf?v=68a
+    pages:
+    - he: ['השער (עמ׳ 1)', '״זכור״ כתוב כהה, ו״נשכח״ הולך ונמוג תחתיו: ״לזכור את נשכח״.']
+      en: ['Front page (p. 1)', 'זכור, “remember,” stands dark, and under it נשכח, “forgotten,” fades: “to remember the forgotten.”']
+    - he: ['שני השמות (עמ׳ 2)', 'פקידה וזכירה הן עניין אחד מצד אחד, ושניים מצד אחר.']
+      en: ['The two words (p. 2)', 'Visiting and remembering “point to one thing from one side, and part from each other from another side.”']
+    - he: ['החכמה שנשכחה (עמ׳ 5)', 'החכמות שהיו באומתנו ואבדו, והמשכיות שהניחו לנו חכמים.']
+      en: ['The wisdom that was forgotten (p. 5)', '“The many sciences that were in our nation” were lost; and the Sages “set for us awesome filigrees.”']
+    - he: ['חידוש העולם בזמניו (עמ׳ 30)', 'א׳ לכל יום, ד׳ לתקופות השנה, נ׳ ליובל, י׳ לעשרת ימי תשובה.']
+      en: ['The world made new at its times (p. 30)', 'א for every day, ד for the four turnings of the year, נ for the jubilee, י for the ten days of return.']
+    - he: ['כפי דעתנו אותו (עמ׳ 34)', '״כפי דעתנו אותו ידע גם הוא אותנו״: ההשגחה נמשכת אחר השכל.']
+      en: ['As we know Him (p. 34)', '“As we know Him, so He too knows us”: “providence follows the intellect.”']
+    - he: ['הקולות (עמ׳ 46)', 'קו לתקיעה, קווים קצרים לשברים וגל לתרועה, כפי שהוא מצייר אותם.']
+      en: ['The sounds of the shofar (p. 46)', 'A straight line, three short ones and a wave: the blasts in the forms in which he draws them.']
+    - he: ['השופר מעיר את הישן (עמ׳ 50)', '״היות כל אדם כמו ישן מן סתרי תורה, ובא המעורר בקול שופר״.']
+      en: ['The shofar wakes the sleeper (p. 50)', '“Every man is as one asleep to the secrets of the Torah; and the one who wakes him comes with the voice of the shofar.”']
+    - he: ['לזכור את נשכח (עמ׳ 54)', '״לזכור את נשכח ולשכח את הנזכר״.']
+      en: ['To wake the remembering (p. 54)', '“To remember the forgotten and to forget the remembered.”']
+    - he: ['השנה כיום אחד (עמ׳ 58)', 'מניסן עד תשרי יום, ומתשרי עד ניסן לילה.']
+      en: ['The year as one day (p. 58)', 'From Nisan to Tishrei it is day, and from Tishrei to Nisan it is night.']
+    - he: ['הכריכה האחורית (עמ׳ 68)', 'בלשון הסוד עצמו: ״כפי דעתנו אותו ידע גם הוא אותנו״.']
+      en: ['Back cover (p. 68)', 'In the secret’s own words: “As we know Him, so He too knows us.”']
 - slug: chayei-hanefesh
   title:
     he: חיי הנפש

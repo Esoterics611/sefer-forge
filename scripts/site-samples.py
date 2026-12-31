@@ -182,6 +182,12 @@ SAMPLES = {
                     f"sod-{n:02d}", pages, 1240, f"sod-hamoreh-{n:02d}.pdf")
        for n, pages in ((1, [1, 2, 4, 7, 9, 11, 13, 16]), (2, [1, 2, 4, 8, 15, 16, 24]), (3, [1, 3, 9, 15, 17, 23, 25, 30, 32]),
                         (4, [1, 2, 5, 22, 26, 36, 38, 42, 45, 52]))},
+    # The same four in English, at Ronnie's word, 2026-12-31 ("let's do a careful English translation for the 4 pamphlets we have"; "deploy everything when
+    # done, then keep going to the next secret"): scripts/build-course-en.py --book discourses/011-sodot-hamoreh/kuntresim-en --chapter N
+    **{f"sod-{n}-en": (ROOT / f"discourses/011-sodot-hamoreh/kuntresim-en/pdf/sod-hamoreh-en-{n:02d}.pdf", "sodot-hamoreh-kuntresim",
+                       f"sod-{n:02d}-en", pages, 1240, f"sod-hamoreh-en-{n:02d}.pdf")
+       for n, pages in ((1, [1, 2, 4, 8, 11, 14, 17, 20]), (2, [1, 2, 4, 11, 13, 19, 22, 24, 32]), (3, [1, 3, 4, 14, 19, 22, 29, 35, 42, 44]),
+                        (4, [1, 2, 5, 30, 34, 46, 50, 54, 58, 68]))},
     "lexicon": (ROOT / "knowledge/lexicon-print/lexicon.pdf", "lexicon", "lexicon",
                 [1, 2, 4, 9, 24, 35, 44, 69, 74, 85, 98, 131, 136], 1240, "lexicon.pdf"),
     # Published at Ronnie's word, 2026-12-25 ("publish the three volumes to the site"): סודות מורה הנבוכים (011), whole:

@@ -18,6 +18,8 @@ Writes:
   it, from the page images of scripts/site-samples.py), and the picture a shared link
   shows (WhatsApp, Facebook), <slug>-og.jpg.
 
+A document with `english_of: <key>` is the English of that pamphlet (2026-12-31): on the hub the two
+are one card and one page, the English page opening on the English and the Hebrew on the Hebrew.
 A hub (`hubs:`, site/<slug>.html and site/he/<slug>.html) is a page for all that belongs
 to one work, one card on The texts: its pamphlets, each a card with its own page and link
 to send, then its books (Ronnie, 2026-12-30, the Guide).
@@ -349,7 +351,7 @@ def work_page(w: dict, works: list[dict], lang: str) -> str:
     tabs = ""
     if len(docs) > 1:
         def tab_lang(d: dict) -> str:
-            if lang == "he" and d.get("ltr"):
+            if lang == "he" and d.get("ltr") and not re.search("[א-ת]", d["tab"][lang]):
                 return ' lang="en"'
             if lang == "en" and re.search("[א-ת]", d["tab"][lang]):
                 return ' lang="he"'
@@ -534,13 +536,22 @@ def expand(works: list[dict], hubs: list[dict]) -> list[dict]:
     out = list(works)
     for hub in hubs:
         src = by[hub["pamphlets"]["work"]]
-        src["forward"] = {d["key"]: f"{hub['slug']}-{d['key']}" for d in src["docs"]}
+        src["forward"] = {d["key"]: f"{hub['slug']}-{d.get('english_of') or d['key']}" for d in src["docs"]}
         src["hub"] = hub
         hub["cards"] = []
+        twins = {d["english_of"]: d for d in src["docs"] if d.get("english_of")}
         for d in src["docs"]:
+            if d.get("english_of"):
+                continue
             one = {"slug": f"{hub['slug']}-{d['key']}", "hub": hub, "docs": [d], "card": [f"{d['key']}/1", f"{d['key']}/{d['back']}"],
                    "title": d["tab"], "line": d["about"], "kicker": d["kicker"], "subtitle": hub["subtitle"],
                    "about": {lang: f"{d['about'][lang]} {hub['pamphlets']['about'][lang]}" for lang in LANGS}}
+            if d["key"] in twins:                        # the same pamphlet in English: one card, one address, two documents; each language opens on its own
+                e = twins[d["key"]]
+                one["docs"] = [{**d, "tab": {"he": "עברית", "en": "Hebrew"}}, {**e, "ltr": True, "tab": {"he": "אנגלית", "en": "English"}}]
+                one["en_order"] = [e["key"], d["key"]]
+                one["card"] = {"he": one["card"], "en": [f"{e['key']}/1", f"{e['key']}/{e['back']}"]}
+                one["kicker"] = e["kicker"]
             hub["cards"].append(one)
             out.append(one)
         for s in hub["works"]["list"]:
