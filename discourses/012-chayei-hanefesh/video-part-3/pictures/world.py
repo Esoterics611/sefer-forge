@@ -957,3 +957,14 @@ class ThreeOne(Scene):
                 self.orb(cv, C + 1.5 * R * np.cos(u), 430 + .8 * R * np.sin(u), 5 * (1 - m / 15), a * .5 * (1 - m / 14) * (1 - one), c, 2)
             self.orb(cv, C + 1.5 * R * np.cos(q), 430 + .8 * R * np.sin(q), 27, a * (1 - .6 * one), c, 3.8)
         self.orb(cv, C, 430, 58, a * one, WHITE, 5)
+
+
+class SevenSteps(Steps):
+    """40.8: desire, learning, speech, intellect, prophecy, finding favor, life eternal (the book's figure n40_madregot)."""
+    STEPS = [("life eternal", "to life eternal"), ("finding favor", "prophecy to finding favor"), ("prophecy", "intellect to prophecy"), ("intellect", None),
+             ("speech", None), ("learning", None), ("desire", None)]
+    UP = True
+
+    def setup(self):
+        super().setup()
+        self.s[5], self.s[4], self.s[3], self.s[6] = 2.6, 4.0, 5.4, .9          # the three first were said before the picture came

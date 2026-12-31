@@ -1,6 +1,6 @@
 ---
 title: "The Life of the Soul: Part Three"
-minutes: 62
+minutes: 61
 ours: 35          # over the usual 30: the first listener asked that the words be explained (matter, form, potential, tefillin, mezuzah, the Active Intellect)
 wpm: 143
 ---
@@ -73,7 +73,7 @@ A 30.2: And let him put his soul in the palm of his hand at every moment, and ma
 
 A 30.2: And if things befall him, let him not be bewildered in himself because of them. And if the weight of the thing forces him, let him chastise his inclination and subdue it, and entice it with devices and with a great bribe, until it is won over, and hates falsehood and loves truth.
 
-A bribe. He knows whom he is dealing with. And the one who carries this yoke out of love is proud of it.
+His inclination: that in him which pulls the other way. And a bribe. He knows whom he is dealing with. And the one who carries this yoke out of love is proud of it.
 
 A 30.3: And know that the one who loves from love, he alone is worthy to glory in being the servant of the Lord. His love for his Creator does not hang on a thing that passes away. The lover and the beloved endure forever, and so the love between them endures.
 
@@ -235,22 +235,6 @@ And did it then never happen? He is careful to say it.
 
 A 31.6: And with all this, know that no verse leaves its plain sense, for the revealed and the hidden are both good, as one.
 
-# Dew from Over Him
-
-A 31.5: Of Jacob it is written: and he blessed him. And of Esau it is written: and he answered. That is, he gave him an answer to his words, without a blessing.
-
-Isaac gives both of them dew, and both of them the fat of the earth. Where is the difference?
-
-A 31.5: There is no name there at all, for God is not with him.
-
-[picture: the dew that does not come down | drops of light hang over dark ground and do not reach it; on the other side they fall, and where they fall it is green]
-
-Jacob heard: May God give you. Esau heard only that the dew is there.
-
-A 31.5: The dew of heaven is above him, but not upon him.
-
-[dark]
-
 # What God Asks For
 
 A 31.6: God’s intention, the thing that is sought from man, is knowledge. And the Merciful One wants the heart; and that is the intellect.
@@ -298,6 +282,8 @@ The Rambam had taken the picture from Solomon.
 R 0.21: A thing which has a revealed side and a hidden one must have its revealed side good as silver, and must have its inside better than its revealed side.
 
 [dark]
+
+And to what does he come, who sees the gold? To the name of God, the four letters that are not read as they are written.
 
 A 31.9: And the true Torah is left in the hands of the few, until the man who is singled out grasps, out of its flow, the secret of the Name, and receives from God pleasure and sweetness, and joy and gladness.
 
@@ -375,10 +361,6 @@ The Rav, his master, is the Rambam. And what is the key?
 
 A 32.2: He told us that there are in the words of the Sages, as in those of the prophets, shared names without end. And by this we opened our eyes, and saw a clear light, a shining radiance.
 
-And what will be done with an open gate?
-
-A 32.2: And you will build the Temple that is in ruins, and bring the Shechinah down to the earth, to dwell in its place, as it dwelt before the Chariot traveled away from it.
-
 [dark]
 
 # Lion, Ox, Eagle, Man
@@ -398,24 +380,6 @@ A 32.2: And after him there is one whose being is like that of an eagle: he goes
 With one small letter more, his own name tells it.
 
 A 32.3: But there is another man, whose being is like the being of a living creature that speaks, and it is man. And this one is near to being like the one who is above the throne.
-
-[dark]
-
-# With Two It Covers Its Face
-
-Isaiah saw angels of fire over the throne, the seraphim, each with six wings.
-
-[picture: six wings | wings of light, two folded over a brightness at the top, two folded over a brightness at the foot, and two open wide between them, that beat]
-
-A 32.3: With two it covers its face. It hides its being. And with two it covers its feet: its works, of which it is the cause, it hides.
-
-R 1.43.5: The cause of its being is very much hidden and concealed, and that is its face. And so too the things of which it is the cause, which are its feet: they too are concealed.
-
-Where it comes from, and what it does: neither can be seen. And between them?
-
-A 32.3: And with two it flies: at one time it hides, and at another it reveals, in the manner of a bird.
-
-So an angel is known to us: as a bird is seen, and is gone.
 
 [dark]
 
@@ -449,9 +413,7 @@ A mezuzah is the small scroll on the doorpost of a Jewish house. Open the word i
 
 A 32.3: That is, matter from form, and form from matter. And they are engraved at the gates of the house.
 
-And add up its letters. Sixty-five. That is the number of the name Adonai, the Lord.
-
-A 32.3: And the two of them are found together, put together, for the one is not found without the other.
+And add up its letters. Sixty-five. That is the number of the name Adonai, the Lord. So a name of God stands at the door.
 
 [dark]
 
@@ -583,7 +545,7 @@ A 36.2: He is the First Cause of all. It cannot be that we do not ascribe to Him
 
 A 36.3: The question was not on the side of the kinds, but on the side of the single ones of each.
 
-Nobody doubted that God keeps mankind. But does He keep this man?
+Nobody doubted that God keeps mankind. But does He watch over this one man? That watching is called providence.
 
 A 36.3: And the Rav was very hard pressed in this. And in the end he taught us that it is knowledge that decides providence, both from God to us, and from us to God.
 
@@ -623,6 +585,8 @@ A 36.4: I will be who I will be: that is, with whom I will be. And its meaning i
 
 [dark]
 
+He is found by whoever seeks Him. So a man has only to seek, and the seeking is his.
+
 A 36.4: And all the prophets and the sages knew this secret, and were glad in it, knowing that their everlasting life was in their own hand, and not in the hand of any other.
 
 # The Second Birth
@@ -642,6 +606,8 @@ A 36.4: And this remaining, which is called life, is not the body’s, but belon
 [dark]
 
 # If You Think It Is Chance
+
+In the warnings of the Torah God speaks to Israel, and Abulafia opens His words.
 
 A 36.5: When I bring these troubles upon you, if you think of them that they are chance, I will add to you of that chance, as your thoughts have it.
 
@@ -715,26 +681,6 @@ A 37.4: At times he will think that the imagination’s picture is of the intell
 
 [dark]
 
-# Camel, Serpent and Rider
-
-A 37.7: And the Rav revealed the powers and their names, and their meaning is known from their names.
-
-In the garden, the Sages said, the serpent was as large as a camel, and one rode upon it, whose name was Samael. It is the same power again. And Abulafia takes the names apart.
-
-[picture: the names open | camel turns by its own letters into a raw lump, matter turns into donkey, and the serpent parts into two words: at rest, and swift]
-
-A 37.7: The camel carries a burden always, like a raw lump; and it is matter; and it is camel and donkey.
-
-Camel, and a raw lump: the same three letters. Matter, and donkey: the same four letters.
-
-A 37.7: And the serpent: at times at rest, and at times swift.
-
-[dark]
-
-And the rider? What he carries is in his name.
-
-A 37.7: Samael is the poison of death. He is the evil inclination, who fashions evil, and forms them in the body.
-
 # What the Soul Tells the Angel
 
 A 37.3: But the imagination will picture the existence of many matters that are found in truth. And it will picture many things that have no existence at all, not in the intellect, and not outside the intellect, but only in the thought of the heart.
@@ -751,11 +697,29 @@ A 37.7: To one who understands: the imagining power too will be called an angel,
 
 [dark]
 
+# With Two It Covers Its Face
+
+Isaiah saw angels of fire over the throne, the seraphim, each with six wings.
+
+[picture: six wings | wings of light, two folded over a brightness at the top, two folded over a brightness at the foot, and two open wide between them, that beat]
+
+A 32.3: With two it covers its face. It hides its being. And with two it covers its feet: its works, of which it is the cause, it hides.
+
+R 1.43.5: The cause of its being is very much hidden and concealed, and that is its face. And so too the things of which it is the cause, which are its feet: they too are concealed.
+
+Where it comes from, and what it does: neither can be seen. And between them?
+
+A 32.3: And with two it flies: at one time it hides, and at another it reveals, in the manner of a bird.
+
+So an angel is known to us: as a bird is seen, and is gone.
+
+[dark]
+
 # A Banner
 
 A 37.4: And both of them, the intellect and the imagination, are called Elohim. And therefore it is written: And Elohim tried Abraham.
 
-So it was the powers in Abraham that tried him. And of the Lord it is also written that He tries. But that word has another word inside it.
+Elohim is a name of God; but judges are called by it, and angels. So he reads it here: the powers in Abraham tried him. And when it is the Lord Himself who tries a man? That word has another word inside it.
 
 [picture: a trial is a banner | the two letters of the word banner stand within the word trial; they are lifted out of it, high up, and wave there]
 
@@ -799,7 +763,7 @@ A 37.7: The command is a testing of the intellect, and a trial of the mind only,
 
 A 38.2: The Torah did not command anything that nature cannot bear.
 
-What are the commandments for? To overrule the inclination, where it asks for more than it needs. And he answers with one road, out of Egypt.
+What are the commandments for? He answers with one road, out of Egypt.
 
 [picture: from the strait to the open | the letters of Egypt stand pressed between two walls, and among them the word strait; the walls go back, and the letters stand wide in the open]
 
@@ -845,7 +809,7 @@ Two powers in one man want the same king. One of them knows who made it, and one
 
 A 38.3: Man was commanded to follow the mind of the servant, who knows his Maker, and to keep far from the mind of the rebel, who does not know Him.
 
-And the other side is given something too. On the Day of Atonement there was one goat for the Lord, and one for Azazel.
+And the other side is given something too. On the Day of Atonement there were two goats: one was offered to the Lord, and one was sent away, into the wilderness.
 
 A 38.3: God commanded us to give him his due and his share, in his place and at his time, so that God’s due may be reached whole.
 
@@ -959,8 +923,6 @@ A 40.6: The light of the eye is itself the light of the sun, and nothing else. A
 
 The sun is not divided when a man sees by it.
 
-R 3.52.1: And that King, who cleaves and hovers, is the intellect that flows upon us, which is the bond between us and God.
-
 # From the Mind to the Hand
 
 [picture: it goes down to the hand | five lamps stand one under another, and the light is given from each to the next; at the last a hand is lit, and it opens]
@@ -977,6 +939,14 @@ A 40.6: And anything else is vanity.
 
 [dark]
 
+# Out of His Works
+
+A 40.7: And He is not grasped by us except out of His works. And His works are not grasped except by our intellect.
+
+So how can a man love what he cannot see? He looks at what was made, and he understands. And as much as he understands, he loves.
+
+R 3.51.10: Love is by the measure of the grasp, and after love will come that service.
+
 # She Pines
 
 A 40.7: Our intellect does not act in our souls without speech. And speech is not found in us without much learning. And much learning is not found for us without teachers and companions and books.
@@ -990,6 +960,22 @@ A 40.7: And all this is not found without the love that is in the desire to serv
 In his language one word is to complete, and to pine. The world was finished with a longing in it.
 
 A 40.7: My soul longs, and even pines.
+
+[dark]
+
+# Seven Steps
+
+A 40.8: Desire brings a man to the longing to learn, and learning to speech, and speech to intellect.
+
+[picture: seven steps from desire to life | seven lights stand on steps going up; the lowest is lit first, and each is lit by the one beneath it, to the last]
+
+The first step is not learning. It is desire. And the last?
+
+A 40.8: And intellect to prophecy, and prophecy to finding favor, and finding favor to life eternal, which is the end of man and the end of existence.
+
+And how much desire does such a road ask?
+
+R 3.51.20: Love that goes so far that no thought is left for any other thing, but only for the one who is loved, that is desire.
 
 [dark]
 
@@ -1014,8 +1000,6 @@ And what becomes of it, when the garment is laid down?
 A 40.8: And all this is when the thing that holds back is parted from it, and that is the body. And in the death of the body the soul will live forever and ever.
 
 # Life Is the Truth
-
-A 40.9: And if what I hoped for from you does not come into your hand, perhaps it will come into the hand of another, and in him my purpose will be fulfilled.
 
 He has said what he had to say. And he puts the choice before whoever is there.
 
