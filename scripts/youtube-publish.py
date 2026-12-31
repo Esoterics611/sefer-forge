@@ -604,12 +604,12 @@ def sync(rec: dict) -> None:
 
 
 def main(argv: list[str]) -> None:
-    if not argv or argv[0] not in ("queue", "auth", "publish", "update", "sync", "drive"):
-        sys.exit(__doc__)
     if "--channel" in argv:
         k = argv.index("--channel")
         use_channel(argv[k + 1])
         argv = argv[:k] + argv[k + 2:]
+    if not argv or argv[0] not in ("queue", "auth", "publish", "update", "sync", "drive"):
+        sys.exit(__doc__)
     if argv[0] in ("publish", "update"):                               # a video of one channel never goes up on another
         for n in (a for a in argv[1:] if not a.startswith("--")):
             own = (yaml.safe_load((PLANS / f"{n}.yaml").read_text(encoding="utf-8")).get("channel") or "") if (PLANS / f"{n}.yaml").exists() else ""
