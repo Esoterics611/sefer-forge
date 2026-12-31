@@ -1,0 +1,39 @@
+# The Life of the Soul, part one: a video for the ear (Ronnie, 2026-12-31), 42 minutes, from the first part of חיי הנפש by R. Abraham Abulafia
+# (discourse 012). The narration, its sources and its two readers: discourses/012-chayei-hanefesh/video/ (brief.md, way.md, part-1.md).
+#
+#   python scripts/build-narration.py booklets/narration/the-life-of-the-soul.yaml
+#     --script           the narration as it is read                 --names    how the names are said
+#     --sample 1,5       only these chapters (a sample), into output/narration/the-life-of-the-soul/sample.mp4
+#     --clip             with --sample: each moving picture of these chapters by itself
+#     --preview 12.5,40  single pictures of the screen at these seconds of the reading (or of the sample)
+#     --heard            the times of the words against Whisper's ear
+script: discourses/012-chayei-hanefesh/video/part-1.md
+pictures: discourses/012-chayei-hanefesh/video/pictures
+title: "The Life of the Soul"
+subtitle: "Read in English"
+series: "Rabbi Abraham Abulafia"
+lang: en
+voice: am_michael
+speed: 0.92               # a little under the read-along's 0.95: these are lines to stand in
+gaps: {sentence: 0.55, piece: 1.45, chapter: 3.4, end: 1.8}
+holds:                    # seconds a picture stands before the words, and alone after them
+  the word that comes back: [2.0, 2.5]
+  the fruit that holds the tree: [1.5, 5.0]
+  the man in the water: [2.0, 3.0]
+  the lightning: [2.5, 2.5]
+  swift and still: [1.0, 1.5]
+  you are sons: [1.0, 3.0]
+speakers: {A: "Abulafia", R: "The Rambam"}
+say:
+  Abulafia: Ahboo-lahfia
+  Rambam: Rahmbahm
+  Maimonides: My-monideez
+  Job: Jobe
+  Samael: Samma-el
+  chashmal: hahsh-mahl
+  chash: hahsh
+  mal: mahl
+  binyan: bin-yahn
+  "Seek Me, and live": "Seek Me, and liv"
+  the body lives: the body livz
+  the soul lives by: the soul livz by

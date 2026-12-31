@@ -108,7 +108,7 @@ class Voice:
         loud = np.flatnonzero(np.abs(wav) > 0.01)
         a, z = max(0, loud[0] - int(.03 * RATE)), min(len(wav), loud[-1] + int(.12 * RATE))
         wav = wav[a:z]
-        shift = a / RATE
+        shift = a / RATE + 3 * HOP / RATE                            # the model's first unit runs three hops long (its own authors take them off): measured, 0.06 s
         words = text.split()
         owner = []                                                   # the word each sound of the words said one by one belongs to
         alone = ""
@@ -167,14 +167,15 @@ def voice(pieces: list[dict], v: Voice, gap: dict, lead: float, out: Path):
     for i, p in enumerate(pieces):
         if p["kind"] == "chapter":
             p["start"] = t
-            quiet = gap["chapter"]
+            quiet = gap["chapter"] if p["chapter"] else 0.0              # the first line of all has nothing before it
+            p["quiet"] = quiet
             audio.append(np.zeros(int(quiet * RATE), np.float32))
             t += quiet
             continue
         if p["kind"] in ("picture", "dark"):
             p["start"] = t
             hold = float(p.get("hold", 0))
-            if hold:
+            if hold > 0:
                 audio.append(np.zeros(int(hold * RATE), np.float32))
                 t += hold
             continue
@@ -189,7 +190,7 @@ def voice(pieces: list[dict], v: Voice, gap: dict, lead: float, out: Path):
                 wav, spans = v.sentence(s)
                 np.savez(f, wav=wav, spans=np.array(spans))
             for w, (a, b) in zip(s.split(), spans):
-                p["words"].append((w, round(t + float(a), 3), round(t + float(b), 3)))
+                p["words"].append((w, round(t + float(a), 3), round(t + min(float(b), len(wav) / RATE), 3)))       # the silence after a full stop is not the word's
             p["breaths"].append(len(p["words"]))
             audio.append(np.asarray(wav, np.float32))
             t += len(wav) / RATE
@@ -216,3 +217,439 @@ def heard(wav: Path, pieces: list[dict], until: float) -> list[tuple[float, str,
     w0 = [(re.sub(r"\W", "", w).lower(), a) for p in pieces for w, a, b in p.get("words", []) if a < until]
     sm = difflib.SequenceMatcher(None, [w for w, _ in w0], [w for w, _ in w1], autojunk=False)
     return [(w1[b + k][1] - w0[a + k][1], w0[a + k][0], w0[a + k][1]) for a, b, n in sm.get_matching_blocks() for k in range(n)], w0, w1
+
+
+# ---------------------------------------------------------------- the screen
+
+W, H, FPS = 1920, 1080, 30
+GROUND = (26, 23, 20)                                     # the read-along's warm near-black
+INK = {"A": (230, 198, 134), "R": (158, 190, 212), "ours": (228, 221, 207)}      # the text gold, the Rambam a pale blue, ours ivory
+BRONZE = (150, 128, 96)
+DIM = 0.24                                                # a word before it is said
+FONT = ROOT / "templates" / "fonts"
+CLOSE = 7.5                                              # seconds, after the last words
+
+
+class Type:
+    """One font at one size, shaped (kerning and ligatures) by HarfBuzz, drawn by Skia."""
+    faces: dict = {}
+
+    def __init__(self, file: str, size: float):
+        import skia
+        import uharfbuzz as hb
+        if file not in Type.faces:
+            blob = hb.Blob.from_file_path(str(FONT / file))
+            Type.faces[file] = (skia.Typeface.MakeFromFile(str(FONT / file)), hb.Face(blob))
+        tf, face = Type.faces[file]
+        self.skia, self.hb, self.size = skia, hb, size
+        self.font = skia.Font(tf, size)
+        self.font.setSubpixel(True)
+        self.font.setEdging(skia.Font.Edging.kAntiAlias)
+        self.font.setHinting(skia.FontHinting.kNone)
+        self.shaper = hb.Font(face)
+        self.unit = size / face.upem
+        self.made: dict = {}
+
+    def shape(self, s: str, space: float = 0.0):
+        """(blob, width) of a run of letters; `space` is added between them."""
+        k = (s, space)
+        if k not in self.made:
+            b = self.hb.Buffer()
+            b.add_str(s)
+            b.guess_segment_properties()
+            self.hb.shape(self.shaper, b, {"liga": space == 0, "kern": True})
+            x, ids, pos = 0.0, [], []
+            for g, q in zip(b.glyph_infos, b.glyph_positions):
+                ids.append(g.codepoint)
+                pos.append(self.skia.Point(x + q.x_offset * self.unit, -q.y_offset * self.unit))
+                x += q.x_advance * self.unit + space
+            tb = self.skia.TextBlobBuilder()
+            if ids:
+                tb.allocRunPos(self.font, ids, pos)
+            self.made[k] = (tb.make(), x - (space if ids else 0))
+        return self.made[k]
+
+
+def lines(widths: list[float], gap: float, limit: float) -> list[tuple[int, int]]:
+    """The words broken into lines as even as they can be, no line past the limit, and no word left alone on the last."""
+    n = len(widths)
+    pre = [0.0]
+    for w in widths:
+        pre.append(pre[-1] + w)
+    size = lambda i, j: pre[j] - pre[i] + gap * (j - i - 1)              # noqa: E731
+    i = least = 0
+    while i < n:                                                         # the fewest lines it takes
+        j = i + 1
+        while j < n and size(i, j + 1) <= limit:
+            j += 1
+        i, least = j, least + 1
+    target = size(0, n) / least
+    table = {(0, 0): (0.0, None)}
+    for k in range(1, least + 1):
+        for j in range(1, n + 1):
+            for i in range(j):
+                if (k - 1, i) in table and size(i, j) <= limit:
+                    c = table[k - 1, i][0] + (size(i, j) - target) ** 2 + (1e7 if j - i == 1 and least > 1 else 0)
+                    if (k, j) not in table or c < table[k, j][0]:
+                        table[k, j] = (c, i)
+    out, j = [], n
+    for k in range(least, 0, -1):
+        i = table[k, j][1]
+        out.append((i, j))
+        j = i
+    return out[::-1]
+
+
+SIZES = ((46, 108), (110, 88), (10 ** 9, 74))             # the letters of a screen, by how much stands on it
+LOW = ((60, 66), (10 ** 9, 58))                            # the same, under a picture
+WIDE, WIDE_LOW, MOST = 1500, 1560, 4
+
+
+def screens(pieces: list[dict], end: float) -> list[dict]:
+    """What stands on the screen, from when to when: {start, end, kind, words, size, rows, low}."""
+    out, up = [], None
+    for p in pieces:
+        if p["kind"] == "picture":
+            up = p
+        elif p["kind"] in ("dark", "chapter"):
+            up = None
+        if p["kind"] not in ("A", "R", "ours"):
+            continue
+        cuts = [0, *p["breaths"]]
+        runs = [p["words"][a:b] for a, b in zip(cuts, cuts[1:])]
+        low = up is not None
+        most, wide = (2, WIDE_LOW) if low else (MOST, WIDE)
+        fits = lambda ws: laid(ws, low)["n"] <= most                     # noqa: E731
+        parts = []
+        for r in runs:                                                   # a sentence too long for one screen parts at a comma near its middle
+            stack = [r]
+            while stack:
+                q = stack.pop(0)
+                if fits(q):
+                    parts.append(q)
+                    continue
+                total = sum(len(w[0]) + 1 for w in q)
+                best, at, seen = math.inf, len(q) // 2, 0
+                for i, w in enumerate(q[:-1]):
+                    seen += len(w[0]) + 1
+                    c = abs(seen - total / 2) - (0.3 * total if w[0][-1] in ",;:" else 0)
+                    if c < best and i > 1:
+                        best, at = c, i + 1
+                stack[:0] = [q[:at], q[at:]]
+        joined = [parts[0]]
+        for q in parts[1:]:                                              # short sentences stand together while they fill no more than the screen
+            if fits(joined[-1] + q) and sum(len(w[0]) + 1 for w in joined[-1] + q) <= (105 if low else 150):
+                joined[-1] = joined[-1] + q
+            else:
+                joined.append(q)
+        for q in joined:
+            out.append({"kind": p["kind"], "words": q, "start": q[0][1], "low": low, "chapter": p["chapter"], **laid(q, low)})
+    for s in out:
+        s.update({"start": s["start"] - .22, "in": .28, "out": .3})
+    for s, n in zip(out, out[1:] + [None]):
+        last = s["words"][-1][2]
+        if n is None:
+            s["end"] = min(end, last + 9)
+        elif n["words"][0][1] - last > .62:                              # a breath between them: the one goes, then the other comes
+            s["end"] = min(n["words"][0][1] - .26, last + 1.9)
+        else:                                                            # one sentence over two screens: they change between two words, quickly, and no word is lost
+            s["end"], s["out"] = last + .05, .10
+            n["start"], n["in"] = last + .05, .10
+    return out
+
+
+def laid(ws: list, low: bool) -> dict:
+    chars = sum(len(w[0]) + 1 for w in ws)
+    size = next(s for most, s in (LOW if low else SIZES) if chars <= most)
+    t = face("EBGaramond-Regular.ttf", size)
+    widths = [t.shape(w[0])[1] for w in ws]
+    gap = t.shape(" ")[1] * 1.04
+    rows = lines(widths, gap, WIDE_LOW if low else WIDE)
+    return {"size": size, "rows": rows, "widths": widths, "gap": gap, "n": len(rows)}
+
+
+_faces: dict = {}
+
+
+def face(file: str, size: float) -> Type:
+    if (file, size) not in _faces:
+        _faces[file, size] = Type(file, size)
+    return _faces[file, size]
+
+
+def ease(x: float) -> float:
+    x = min(1.0, max(0.0, x))
+    return x * x * (3 - 2 * x)
+
+
+def shown(t: float, a: float, z: float, into: float = .3, out: float = .35) -> float:
+    """How much of a thing is seen at t, that comes at a and is gone at z."""
+    return ease((t - a) / into) * ease((z - t) / out)
+
+
+class Film:
+    """The whole of it, ready to be asked for any moment."""
+
+    def __init__(self, pieces: list[dict], end: float, plan: dict, script_title: str):
+        import numpy as np
+        import skia
+        self.np, self.skia, self.plan, self.end = np, skia, plan, end
+        self.buf = np.zeros((H, W, 4), np.uint8)
+        self.surface = skia.Surface(self.buf, colorType=skia.ColorType.kBGRA_8888_ColorType)
+        self.canvas = self.surface.getCanvas()
+        self.screens = screens(pieces, end)
+        self.chapters = [p for p in pieces if p["kind"] == "chapter"]
+        for c, n in zip(self.chapters, self.chapters[1:] + [None]):
+            c["end"] = n["start"] if n else end
+        self.pictures = []
+        for i, p in enumerate(pieces):
+            if p["kind"] == "picture":
+                z = next((q for q in pieces[i + 1:] if q["kind"] in ("dark", "chapter", "picture")), None)
+                said = [w for q in pieces[i + 1:pieces.index(z) if z else None] for w in q.get("words", [])]
+                name = p["text"].partition("|")[0].strip()
+                stop = (z["start"] + float(z.get("hold", 0)) if z else end) + .9
+                self.pictures.append({"name": name, "start": p["start"] - .4, "end": min(stop, end), "said": said})
+        self.live: dict = {}
+
+    def ink(self, rgb, alpha: float):
+        return self.skia.Paint(AntiAlias=True, Color=self.skia.Color(*rgb, int(round(255 * min(1, max(0, alpha))))))
+
+    def picture(self, p: dict):
+        if p["name"] not in self.live:
+            slug = re.sub(r"\W+", "_", p["name"].lower()).strip("_")
+            m = _module(f"picture_{slug}", ROOT / self.plan["pictures"] / f"{slug}.py")
+            self.live[p["name"]] = m.Picture(self, Said(p["said"], p["start"]), p["end"] - p["start"])
+        return self.live[p["name"]]
+
+    def frame(self, t: float):
+        c, sk = self.canvas, self.skia
+        c.clear(sk.Color(*GROUND))
+        for p in self.pictures:
+            if p["start"] <= t < p["end"]:
+                c.save()
+                self.picture(p).draw(c, t - p["start"])
+                c.restore()
+        for ch in self.chapters:
+            if ch["start"] <= t < ch["end"]:
+                quiet = ch["quiet"]
+                a = shown(t, ch["start"] + .35, ch["start"] + quiet - .25, .7, .6) if quiet else 0
+                if a > 0:
+                    big = face("EBGaramond-Regular.ttf", 92)
+                    b, w = big.shape(ch["text"])
+                    c.drawTextBlob(b, (W - w) / 2, H / 2 + 26, self.ink(BRONZE, a))
+                a = shown(t, ch["start"] + quiet + .2, ch["end"] - .1, 1.2, .6) * .62
+                if a > 0:
+                    b, w = face("EBGaramond-Regular.ttf", 30).shape(ch["text"].upper(), 4)
+                    c.drawTextBlob(b, (W - w) / 2, 74, self.ink(BRONZE, a))
+        for s in self.screens:
+            if s["start"] <= t < s["end"]:
+                self.words(c, s, t)
+        self.speaker(c, t)
+        self.close(c, t)
+        self.surface.flushAndSubmit()
+        return self.buf
+
+    def close(self, c, t: float):
+        """After the last words: the name of the book and of the one who wrote it, and dark."""
+        a = shown(t, self.end + .6, self.end + CLOSE - .8, 1.4, 1.2)
+        if a > 0:
+            b, w = face("EBGaramond-Regular.ttf", 118).shape(self.plan["title"])
+            c.drawTextBlob(b, (W - w) / 2, H / 2 - 6, self.ink(INK["A"], a))
+            b, w = face("EBGaramond-Regular.ttf", 46).shape(self.plan["series"])
+            c.drawTextBlob(b, (W - w) / 2, H / 2 + 78, self.ink(BRONZE, a))
+
+    def words(self, c, s: dict, t: float):
+        ty = face("EBGaramond-Regular.ttf", s["size"])
+        lead = s["size"] * (1.3 if s["n"] > 1 else 1.2)
+        block = lead * (s["n"] - 1)
+        y = (930 if s["low"] else H / 2 + s["size"] * .30) - block / 2
+        a = shown(t, s["start"], s["end"], s["in"], s["out"])
+        for r, (i, j) in enumerate(s["rows"]):
+            x = (W - (sum(s["widths"][i:j]) + s["gap"] * (j - i - 1))) / 2
+            for k in range(i, j):
+                w, w0, w1 = s["words"][k]
+                lit = DIM + (1 - DIM) * ease((t - w0 + .05) / .2)
+                c.drawTextBlob(ty.shape(w)[0], x, y + r * lead, self.ink(INK[s["kind"]], a * lit))
+                x += s["widths"][k] + s["gap"]
+
+    def speaker(self, c, t: float):
+        """The name of the one who speaks, small, under the words: it stays through his silences and goes when another begins."""
+        now = [s for s in self.screens if s["start"] <= t]
+        if not now:
+            return
+        s = now[-1]
+        run = [s]
+        for q in now[-2::-1]:
+            if q["kind"] != s["kind"] or q["chapter"] != s["chapter"]:
+                break
+            run.append(q)
+        nxt = next((q for q in self.screens if q["start"] > t), None)
+        z = nxt["start"] - .1 if nxt and (nxt["kind"] != s["kind"] or nxt["chapter"] != s["chapter"]) else 1e9
+        if nxt is None or (nxt and nxt["chapter"] != s["chapter"]):
+            z = s["end"]
+        name = (self.plan.get("speakers") or {}).get(s["kind"])
+        if name:
+            a = shown(t, run[-1]["start"] + .1, z, .8, .4) * .5
+            b, w = face("EBGaramond-Regular.ttf", 26).shape(name.upper(), 5)
+            c.drawTextBlob(b, (W - w) / 2, 1032, self.ink(INK[s["kind"]], a))
+
+
+class Said:
+    """The words said while a picture stands: at("he is not") is the second, from the picture's beginning, at which these words begin."""
+
+    def __init__(self, words: list, start: float):
+        self.words = [(re.sub(r"[^\w’]", "", w).lower(), a - start, b - start) for w, a, b in words]
+
+    def at(self, phrase: str, n: int = 1, end: bool = False) -> float:
+        want = [re.sub(r"[^\w’]", "", w).lower() for w in phrase.split()]
+        for i in range(len(self.words) - len(want) + 1):
+            if [w[0] for w in self.words[i:i + len(want)]] == want:
+                n -= 1
+                if n == 0:
+                    return self.words[i + len(want) - 1][2] if end else self.words[i][1]
+        raise ValueError(f"these words are not said while the picture stands: {phrase!r}")
+
+
+# ---------------------------------------------------------------- what must hold before a video is drawn
+
+def faults(film: "Film", pieces: list[dict]) -> list[str]:
+    """Every word on the screen while it is said, once; no screen over another or too full; every picture there, on words that are spoken, and standing while they are."""
+    bad, S = [], film.screens
+    near = lambda t: f"{int(t) // 60}:{t % 60:04.1f}"                        # noqa: E731
+    said = [w for p in pieces for w in p.get("words", [])]
+    seen = [w for s in S for w in s["words"]]
+    if [w[0] for w in said] != [w[0] for w in seen]:
+        n = next((i for i, (x, y) in enumerate(zip(said, seen)) if x[0] != y[0]), min(len(said), len(seen)))
+        bad.append(f"the words on the screen part from the words said at {near(said[min(n, len(said) - 1)][1])}: “{' '.join(w[0] for w in said[n:n + 5])}”")
+    for s, n in zip(S, S[1:] + [None]):
+        first, last = s["words"][0], s["words"][-1]
+        if first[1] < s["start"] - .13 or last[2] > s["end"] - .04:
+            bad.append(f"{near(first[1])}: “{first[0]} … {last[0]}” is said while it is not on the screen")
+        if n and s["end"] > n["start"] + .02:
+            bad.append(f"{near(n['start'])}: one screen stands over the one before it")
+        if s["n"] > (2 if s["low"] else MOST):
+            bad.append(f"{near(first[1])}: {s['n']} lines on one screen")
+    for (w, a, b), (x, c, _) in zip(said, said[1:]):
+        if c < a or b - a > 2.6:
+            bad.append(f"{near(a)}: “{w}” has no sound time to it ({b - a:.1f} s)")
+    for p in film.pictures:
+        try:
+            film.picture(p)
+        except Exception as e:                                                # noqa: BLE001
+            bad.append(f"the picture “{p['name']}” cannot be drawn: {e}")
+        if p["said"] and p["said"][-1][2] > p["end"] - .5:
+            bad.append(f"the picture “{p['name']}” is gone before its last word")
+    return bad
+
+
+# ---------------------------------------------------------------- the video
+
+def _part(job) -> str:
+    """One stretch of the pictures, drawn and pressed by itself."""
+    data, plan, end, a, z, path, fps = job
+    film = Film(json.loads(Path(data).read_text(encoding="utf-8")), end, plan, "")
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
+                           "-an", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+                           "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-g", str(fps * 2),
+                           "-threads", "1", path], stdin=subprocess.PIPE)
+    for n in range(a, z):
+        ff.stdin.write(memoryview(film.frame(n / fps)))
+    ff.stdin.close()
+    if ff.wait():
+        raise RuntimeError(f"ffmpeg failed on {path}")
+    return path
+
+
+def video(data: Path, plan: dict, end: float, wav: Path, out: Path, loudnorm: str, fps: int = FPS, jobs: int = 0, only: tuple | None = None) -> Path:
+    """The whole, or with `only` (from, to) one stretch of it, in seconds."""
+    from concurrent.futures import ProcessPoolExecutor
+    import multiprocessing
+    first, total = (int(only[0] * fps), int(only[1] * fps)) if only else (0, int((end + CLOSE) * fps))
+    jobs = jobs or os.cpu_count() or 2
+    step = max(fps * 8, min(fps * 60, math.ceil((total - first) / jobs)))
+    tmp = out.parent / (out.stem + "-parts")
+    tmp.mkdir(exist_ok=True)
+    work = [(str(data), plan, end, a, min(total, a + step), str(tmp / f"{i:03}.mp4"), fps) for i, a in enumerate(range(first, total, step))]
+    done = []
+    with ProcessPoolExecutor(jobs, mp_context=multiprocessing.get_context("spawn")) as ex:
+        for path in ex.map(_part, work):
+            done.append(path)
+            print(f"  drawn {min(total - first, len(done) * step) / fps / 60:.1f} of {(total - first) / fps / 60:.1f} minutes", flush=True)
+    (tmp / "list.txt").write_text("".join(f"file '{Path(x).resolve()}'\n" for x in done), encoding="utf-8")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"), *(["-ss", str(first / fps), "-t", str((total - first) / fps)] if only else []), "-i", str(wav), "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-af", loudnorm + ",apad", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
+    for x in done:
+        Path(x).unlink()
+    return out
+
+
+def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
+    """scripts/build-narration.py <plan with script:> [--script | --names | --sample 1,5 [--clip] | --preview 12.5,40 | --video | --heard]"""
+    script = ROOT / plan["script"]
+    out = ROOT / bn.OUT / plan_path.stem
+    out.mkdir(parents=True, exist_ok=True)
+    pieces = read(script)
+    names = [p["text"] for p in pieces if p["kind"] == "chapter"]
+    only = [int(x) for x in argv[argv.index("--sample") + 1].split(",")] if "--sample" in argv else None
+    if only:
+        pieces = [p for p in pieces if p["chapter"] + 1 in only]
+    lines_ = [f"# {p['text']}" if p["kind"] == "chapter" else f"({(plan.get('speakers') or {}).get(p['kind'], '')}) {p['text']}".replace("() ", "")
+              for p in pieces if p["kind"] in ("chapter", "A", "R", "ours")]
+    (out / "script.txt").write_text("\n\n".join(lines_) + "\n", encoding="utf-8")
+    print(f"  {out / 'script.txt'}  ({sum(len(x.split()) for x in lines_)} words, {len(names) if not only else len(only)} chapters)")
+    if "--script" in argv:
+        return
+    v = Voice(plan["voice"], plan.get("speed", 1.0), say, bn.spoken)
+    if "--names" in argv:
+        text = " ".join(p["text"] for p in pieces if p["kind"] in ("A", "R", "ours"))
+        for w in sorted({*re.findall(r"(?<![\w’])[A-Z][\w’-]*", text), *[k for k in say if k in text]}):
+            print(f"  {w:22} {bn.spoken(w, say, v.lang):22} {v.sounds(bn.spoken(w, say, v.lang))}")
+        return
+    stem = "sample" if only else "narration"
+    data, wav = out / f"{stem}.json", out / f"{stem}.wav"
+    up = None
+    for p in pieces:                                       # a picture stands a while before the words, and alone after them
+        if p["kind"] == "picture":
+            up = (plan.get("holds") or {}).get(p["text"].partition("|")[0].strip(), [1.0, 1.5])
+            p["hold"] = up[0]
+        elif p["kind"] == "dark" and up:
+            p["hold"], up = up[1], None
+    samples, end = voice(pieces, v, plan.get("gaps") or {}, float(plan.get("lead", 1.2)), out)
+    data.write_text(json.dumps(pieces, ensure_ascii=False), encoding="utf-8")
+    bn.write_audio(samples, RATE, wav)
+    said = sum(len(p["words"]) for p in pieces if "words" in p)
+    print(f"  {wav}  ({end / 60:.1f} minutes, {said / end * 60:.0f} words a minute, voice {plan['voice']})")
+    if "--heard" in argv:
+        d, w0, w1 = heard(wav, pieces, min(end, 240))
+        x = sorted(abs(i[0]) for i in d)
+        print(f"  Whisper heard {len(w1)} words of {len(w0)}, {len(d)} the same; ours differ from its times by {x[len(x) // 2]:.2f} s (nine in ten within {x[int(.9 * len(x))]:.2f})")
+        far = [w for w, a in w0 if w not in {q for q, _ in w1}]
+        print("  not heard as written:", ", ".join(dict.fromkeys(far)))
+        return
+    if "--preview" in argv:
+        from PIL import Image
+        film = Film(pieces, end, plan, "")
+        for s in argv[argv.index("--preview") + 1].split(","):
+            f = film.frame(float(s))
+            path = out / f"still-{float(s):07.2f}.png"
+            Image.fromarray(f[:, :, [2, 1, 0]]).save(path)
+            print(f"  {path}")
+        return
+    film = Film(pieces, end, plan, "")
+    bad = faults(film, pieces)
+    if bad:
+        sys.exit("\n".join(["  not drawn:"] + [f"  - {x}" for x in bad]))
+    if "--clip" in argv:                                   # each moving picture of these chapters by itself, with its words
+        for p in film.pictures:
+            slug = re.sub(r"\W+", "-", p["name"].lower()).strip("-")
+            path = video(data, plan, end, wav, out / f"clip-{slug}.mp4", "afade=t=in:d=0.3," + bn.LOUDNORM, only=(max(0, p["start"] - .3), min(end, p["end"] + .4)))
+            print(f"  {path}")
+        return
+    if not only:
+        cues, n = [], 0
+        for s in screens(pieces, end):
+            cues.append((s["words"][0][1], s["words"][-1][2], " ".join(w[0] for w in s["words"])))
+        bn.write_srt(cues, out / "narration.srt")
+        starts = [(0.0 if i == 0 else p["start"], p["text"]) for i, p in enumerate(q for q in pieces if q["kind"] == "chapter")]
+        (out / "chapters.txt").write_text("".join(f"{bn.stamp(t, srt=False)} {c}\n" for t, c in starts), encoding="utf-8")
+    print(f"  {video(data, plan, end, wav, out / ('sample.mp4' if only else 'video.mp4'), bn.LOUDNORM)}")

@@ -122,12 +122,13 @@ def check(path: Path) -> tuple[list[str], list[str]]:
     if ours / said > SHARE:
         err.append(f"ours is {ours / said:.0%} of what is said (at most {SHARE:.0%})")
     for c, n in chapter_words.items():
-        note.append(f"{n / WPM:5.1f} min  {n:5} words  {c}")
-        if n / WPM > CHAPTER:
-            err.append(f"“{c}” runs {n / WPM:.1f} minutes; past {CHAPTER} it is two")
-    note.append(f"{said / WPM:5.1f} min  {said:5} words in all, ours {ours / said:.0%}, {sum(p['kind'] == 'picture' for p in pieces)} pictures")
-    if head.get("minutes") and abs(said / WPM - head["minutes"] + 1) > 1.5:      # a minute for the title, the end and the pictures left alone
-        err.append(f"{said / WPM:.1f} minutes of speech for a video of {head['minutes']}: aim at {round((head['minutes'] - 1) * WPM, -1):.0f} words")
+        note.append(f"{n / head.get('wpm', WPM):5.1f} min  {n:5} words  {c}")
+        if n / head.get('wpm', WPM) > CHAPTER:
+            err.append(f"“{c}” runs {n / head.get('wpm', WPM):.1f} minutes; past {CHAPTER} it is two")
+    note.append(f"{said / head.get('wpm', WPM):5.1f} min  {said:5} words in all, ours {ours / said:.0%}, {sum(p['kind'] == 'picture' for p in pieces)} pictures")
+    pace = head.get("wpm", WPM)          # a reading with longer silences is slower: `wpm:` in the front matter, measured on its own recording (narration_ear.py prints it)
+    if head.get("minutes") and abs(said / pace - head["minutes"] + 1) > 1.5:      # a minute for the title, the end and the pictures left alone
+        err.append(f"{said / pace:.1f} minutes of speech for a video of {head['minutes']}: aim at {round((head['minutes'] - 1) * pace, -1):.0f} words")
     return err, note
 
 

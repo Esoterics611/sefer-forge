@@ -29,20 +29,26 @@
 | how far the rider's power goes | mn 3.22.6 "נמנע מלשלוט על הנפש" |
 | By the soul the body lives. And this is what the soul lives by | cn 10.8 "והחיים ההם היו לגוף מצד הכח ההוא"; cn 10.11 "חיי הנפש באמת הם" |
 | So the Rambam wrote of what it is to be with God | mn 3.51.18 "כי הוא עם האלוה והאלוה עמו" |
-| The cloud can come over a man while he is praying | mn 3.51.12, 3.51.17 |
+| And this is what he says of a man who prays | mn 3.51.12 |
 | He gives a man other hours for his money and his house … | mn 3.51.14 |
 | In the hand there is one fruit. The tree … is in it, and is not yet | cn 1.17 "פרי בפועל ושרש בכח" |
 | And still he wrote them | mn 3.0.3 |
 | The Rambam shows how two can be one thing | mn 1.68.3-4 |
 | So a man is grasped by the imagination, and … by the intellect. The verse has a name for each | cn 3.3 "ועל שני החבורים האחרונים שהם דמיון ושכל זכרה התורה דמות וצלם" |
 | The Rambam says why man is called so | mn 1.1.9 "ונאמר באדם מפני זה הענין" |
-| Not every man has come to it | mn 1.7.3 "כל מי שלא הגיעה לו זאת הצורה"; cn 3.4 "האיש האחד המיוחד" |
+| Not everyone has come so far | mn 1.7.3 "כל מי שלא הגיעה לו זאת הצורה"; cn 3.4 "האיש האחד המיוחד" |
 | Ezekiel saw a fire, and lightning going out of it … | Ezekiel 1:4-5, 1:10, 1:13-14 |
-| This is man | cn 3.3 "והוא האדם באמת … ואמיתת דבר זה הנו החי המדבר" |
+| In the fire a thing shone, and he called it chashmal. Abulafia says that it is man | cn 3.3 "והוא האדם באמת … ואמיתת דבר זה הנו החי המדבר" |
 | Two trees … what comes of each | cn 3.4 |
-| Eve is like the matter of a man, and Adam is like the form | chayei 1.29 "אדם הראשון כדמיון הצורה, וחוה אשתו הברואה מצלעו כדמיון החומר" |
+| Adam and Eve are in every man. She is like his matter … | chayei 1.29 "אדם וחוה, שהם בכל אדם כדמיון החומר והצורה"; "אדם הראשון כדמיון הצורה, וחוה אשתו הברואה מצלעו כדמיון החומר" |
 | The rider has a limit | mn 3.22.6 |
-| Ben is a son, and binyan is a building | cn 4.6 "בן שהוא הפכו, כלומר בנין השמם" |
+| From those hints Abulafia gathered the secrets of this book | cn 1.17 "ופירותיו נלקטו מתוך פירות המאמר הנכבד מורה הנבוכים"; cn 1.2 "כאשר ליקטתים" |
+| There is another man, and he seeks what this one denied | cn 1.16 "אך כל איש אשר באמת ידרשם" |
+| He takes a tree. Its matter … its form … | mn 1.68.3; mn 1.1.5; lexicon חומר, צורה |
+| The First Cause is God | cn 12.4 "כי הוא סבה ועילה" |
+| Three brothers, and three ranks | cn 4.5 "בעלי צמיחה", "חיים עמו", "בצלם אביו"; `understanding.md`, סוד ב |
+| God asked the Satan where he came from … | Job 1:7 |
+| Abel is dead, and Cain wanders | cn 4.5 |
 | The same seven letters | computed: בנים אתם, מתנבאים |
 
 ## Passed over inside one of his sentences

@@ -801,6 +801,10 @@ def main(argv: list[str]) -> None:
     say = {**(yaml.safe_load(shared.read_text(encoding="utf-8")) or {} if shared.exists() else {}),
            **(plan.get("say") or {})}
 
+    if plan.get("script"):                 # written for the ear: its own voice times, screen and moving pictures
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import narration_ear
+        return narration_ear.run(plan, plan_path, argv, say, sys.modules[__name__])
     if plan.get("biur"):
         return readalong(plan, plan_path, argv, voice, say, samples_for)
     sections = [] if plan.get("parts") else load_sections(Path(SOURCES[plan["lang"]]))
