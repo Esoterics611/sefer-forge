@@ -9,7 +9,7 @@ model (Whisper small.en) and compared with the text; the silences, the loudness 
 |---|---|---|
 | 0:00 | the title card, then the first line at 0:03.8 | stands |
 | 85 places | the line went the moment its last word ended, with half a second of silence after it; at 1:46 (“me”), 4:02 (“him”), 14:44 (“then”) the last word never came up whole | the line stands through the silence; a check in the builder, with its planted error; drawn again |
-| 32:45 | “Samael” heard as “Samuel”, another name | respelled, heard as Samael; the sentence read again |
+| 32:45 | “Samael” heard as “Samuel”, another name | respelled “Sah-mah-el” and read again: three syllables, no longer Samuel (in a trial heard as “Samael”, in the recording as “Sam-Isle”); the name stands on the screen as it is said |
 | 2:57, 4:54, 29:17, 33:21, 27:30, 23:00 | “Maimonides”, “Return”, “Seth”, “She is”, “round”, “has it” misheard in the long listening | each heard by itself: all right |
 | whole | 5,502 of 5,540 words heard as written; the rest are spellings of names (Rambam, Abulafia, chashmal, Shechinah) and small sounds (“heir”, “four”) | stands |
 | whole | silences over 2 s: only between chapters (3.1 s) and around the pictures (up to 8.1 s, at 7:42, the fruit alone) | stands |
