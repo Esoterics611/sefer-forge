@@ -1,0 +1,44 @@
+# Prophecy: the second video for the ear from חיי הנפש by R. Abraham Abulafia (chapter 29; Ronnie, 2026-12-31: "Prophecy with the wheel").
+# The narration, its two readers and its pictures: discourses/012-chayei-hanefesh/video-prophecy/. Built like the-life-of-the-soul.yaml (its options are listed there).
+script: discourses/012-chayei-hanefesh/video-prophecy/prophecy.md
+pictures: discourses/012-chayei-hanefesh/video-prophecy/pictures
+title: "Prophecy"
+subtitle: "Read in English"
+series: "Rabbi Abraham Abulafia"
+lang: en
+about: >
+  “When shall I rise to this highest degree? There is so much that holds me back.”
+
+
+  From Chayei HaNefesh, The Life of the Soul, by Rabbi Abraham Abulafia, with the words of the Rambam (Maimonides) in the Guide for the Perplexed: what prophecy is, what holds a man back from it,
+  the wheel of the letters of the Name, running and returning, and the writing on the wall.
+tags: ["Abraham Abulafia", "Abulafia", "prophecy", "Chayei HaNefesh", "Maimonides", "Rambam", "Guide for the Perplexed", "Kabbalah", "Hebrew letters", "Daniel", "Jewish wisdom", "read along"]
+hashtags: "#Abulafia #Kabbalah #Rambam"
+voice: am_michael
+speed: 0.92
+gaps: {sentence: 0.55, piece: 1.45, chapter: 3.4, end: 1.8}
+holds:                    # seconds a picture stands before the words, and alone after them
+  straw and understanding: [1.6, 2.2]
+  lovers and beloved: [1.0, 2.5]
+  the fruit that fell: [2.0, 4.0]
+  a thousand in the house: [2.5, 3.0]
+  the cup that runs over: [1.2, 3.5]
+  the engraving that is not erased: [1.2, 3.0]
+  the wheel of the Name: [1.5, 3.5]
+  five words in one: [1.0, 3.0]
+  fear the fire: [1.2, 3.0]
+  running and returning: [2.0, 2.5]
+  delight and plague: [1.2, 3.0]
+  the writing on the wall: [2.0, 3.5]
+  the seven steps: [1.8, 4.0]
+speakers: {A: "Abulafia", R: "The Rambam"}
+say:
+  Abulafia: Ahboo-lahfia
+  Rambam: Rahmbahm
+  Maimonides: My-monideez
+  Mene: Mehnay
+  mene: mehnay
+  tekel: teckle
+  Tekel: Teckle
+  upharsin: oofarsin
+  peres: pehress

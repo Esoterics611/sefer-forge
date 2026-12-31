@@ -14,6 +14,7 @@
 | 2026-12-31 | The finished video (37:40) goes on his existing channel, as it is | "post it to my channel as is now go" | Ronnie |
 | 2026-12-31 | More pictures, and the book's diagrams | this video stays as it is; the next one has them, all but the lame ones, and he is not stopped to be shown them | Ronnie |
 | 2026-12-31 | Everything into `main` | "merge everything into main" | Ronnie |
+| 2026-12-31 | The next video | Prophecy (chapter 29), with the wheel of the Name on the screen: "Prophecy with the wheel" | Ronnie |
 
 Nothing goes to YouTube without his own words. Given for this video on 2026-12-31 (above): it need not be asked again. **Up since 2026-12-31**: https://youtu.be/p8-htfEvkNU, on "Kabbalah Redemption", private, with its title picture, in a
 playlist of its own ("Rabbi Abraham Abulafia", private too). Drawn again from the same files in a new session: 37:40, 16 chapters, no faults, the same loudness; 24 frames looked at, the sound not listened to again.

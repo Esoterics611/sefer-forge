@@ -36,7 +36,7 @@ ones that are stupid; "use them"; "don't stop to show me, we are making too many
 - **Beside them, new ones**: the thing happening (a reflection that breaks, a light that goes out). The Hebrew letters are the best of them: where the meaning is in the letters, an English listener cannot hear it and can see it.
 - **No long stretch without one**: every chapter is asked for its picture, and the check names each stretch of more than four minutes with none. It is a notice, not a quota to fill with lame ones.
 - Still never: stock, mood, decoration, a man's face, a likeness of what is above.
-- The four-letter Name on the screen (the book's wheel of its joinings, 29.4): Claude's first rule kept it off; Ronnie was asked on 2026-12-31. Until he answers, off.
+- The four-letter Name may stand on the screen where the text itself writes it (the wheel of its joinings, nefesh 29): Ronnie, 2026-12-31, "Prophecy with the wheel". It is shown, never read out letter by letter or said.
 - It comes on the word it belongs to and leaves when that is done. In the file: `[picture: name | what it shows]` … `[dark]`.
 - **Ronnie is not stopped to be shown them.** Claude looks at every picture itself, moving, and mends what is lame; he sees them in the finished video.
 
