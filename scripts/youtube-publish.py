@@ -242,7 +242,7 @@ def metadata(name: str) -> dict:
         "snippet": {"title": title, "description": description, "tags": tags + [f"sefer-forge-{name}"],
                     "categoryId": str(RECORD_SETTINGS["category"]), "defaultLanguage": YT_LANG.get(lang, lang),
                     "defaultAudioLanguage": YT_LANG.get(lang, lang)},
-        "status": {"privacyStatus": RECORD_SETTINGS["privacy"],
+        "status": {"privacyStatus": plan.get("privacy") or RECORD_SETTINGS["privacy"],      # a plan's own only at Ronnie's word for that video
                    "selfDeclaredMadeForKids": bool(RECORD_SETTINGS["made_for_kids"]), "embeddable": True},
         "lang": lang, "series": series,
         # The booklet stories have a playlist per language; a series of its own, its own playlist.

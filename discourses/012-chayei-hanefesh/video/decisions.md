@@ -22,3 +22,5 @@
 Nothing goes to YouTube without his own words. Given for this video on 2026-12-31 (above): it need not be asked again. **Up since 2026-12-31**: https://youtu.be/p8-htfEvkNU, on "Kabbalah Redemption", private, with its title picture, in a
 playlist of its own ("Rabbi Abraham Abulafia", private too). Drawn again from the same files in a new session: 37:40, 16 chapters, no faults, the same loudness; 24 frames looked at, the sound not listened to again.
 Ronnie's to do: make it public in YouTube Studio, and add the captions (`narration.srt`) by hand.
+
+- **Prophecy goes up public** (Ronnie, 2026-12-31, asked whether it should be public once checked and uploaded: "Prophecy public"). For this video alone: `privacy: public` in its plan; part two waits for its own word.
