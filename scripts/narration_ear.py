@@ -306,7 +306,8 @@ def heard(wav: Path, pieces: list[dict], until: float) -> list[tuple[float, str,
 
 W, H, FPS = 1920, 1080, 30
 GROUND = (26, 23, 20)                                     # the read-along's warm near-black
-INK = {"A": (230, 198, 134), "R": (158, 190, 212), "ours": (228, 221, 207), "P": (170, 198, 160), "B": (170, 198, 160), "G": (170, 198, 160)}      # the text gold, the Rambam a pale blue, ours ivory
+INK = {"A": (230, 198, 134), "R": (158, 190, 212), "ours": (228, 221, 207), "P": (170, 198, 160), "B": (170, 198, 160), "G": (170, 198, 160),
+       "S": (222, 176, 128), "K": (222, 176, 128), "C": (222, 176, 128), "Q": (170, 198, 160)}      # the text gold (another book of his a shade redder), the Rambam a pale blue, ours ivory
 BRONZE = (150, 128, 96)
 DIM = 0.24                                                # a word before it is said
 FONT = ROOT / "templates" / "fonts"
@@ -565,7 +566,7 @@ class Film:
             for k in range(i, j):
                 w, w0, w1 = s["words"][k]
                 lit = DIM + (1 - DIM) * ease((t - w0 + .05) / .2)
-                c.drawTextBlob(ty.shape(w)[0], x, y + r * lead, self.ink(INK[s["kind"]], a * lit))
+                c.drawTextBlob(ty.shape(w)[0], x, y + r * lead, self.ink(INK.get(s["kind"], INK["P"]), a * lit))
                 x += s["widths"][k] + s["gap"]
 
     def speaker(self, c, t: float):
@@ -587,7 +588,7 @@ class Film:
         if name:
             a = shown(t, run[-1]["start"] + .1, z, .8, .4) * .5
             b, w = face("EBGaramond-Regular.ttf", 26).shape(name.upper(), 5)
-            c.drawTextBlob(b, (W - w) / 2, 1032, self.ink(INK[s["kind"]], a))
+            c.drawTextBlob(b, (W - w) / 2, 1032, self.ink(INK.get(s["kind"], INK["P"]), a))
 
 
 class Said:
@@ -630,11 +631,18 @@ def faults(film: "Film", pieces: list[dict]) -> list[str]:
     for (w, a, b), (x, c, _) in zip(said, said[1:]):
         if c < a or b - a > 2.6:
             bad.append(f"{near(a)}: “{w}” has no sound time to it ({b - a:.1f} s)")
+    for k in {s["kind"]: s for s in S}.values():                              # and one line of every speaker
+        try:
+            film.frame(k["start"] + .5)
+        except Exception as e:                                                # noqa: BLE001
+            bad.append(f"{near(k['start'])}: a line of “{k['kind']}” cannot be drawn: {type(e).__name__} {e}")
     for p in film.pictures:
         try:
-            film.picture(p)
+            for u in (.12, .5, .9):                                           # three moments of it with its words, drawn in truth: an error found here costs a second, in the drawing an hour (2026-12-31)
+                film.frame(p["start"] + u * (p["end"] - p["start"]))
         except Exception as e:                                                # noqa: BLE001
-            bad.append(f"the picture “{p['name']}” cannot be drawn: {e}")
+            bad.append(f"the picture “{p['name']}” cannot be drawn: {type(e).__name__} {e}")
+        film.live.pop(p["name"], None)
         for s in S:
             if not s["low"] and s["start"] < p["end"] - .01 and s["end"] > p["start"] + .01:
                 bad.append(f"{near(s['start'])}: the words “{s['words'][0][0]} …” stand in the middle of the picture “{p['name']}”")
@@ -671,6 +679,13 @@ def _die_with_parent():
         pass
 
 
+def parts_key(data: Path, plan: dict) -> str:
+    """A part is kept under the print of all it was made from: a build that was stopped goes on where it stood."""
+    folder = ROOT / plan["pictures"] if plan.get("pictures") else None
+    made = [data, Path(__file__), *sorted((ROOT / "animation").glob("*.py")), *(sorted([*folder.glob("*.py"), *folder.parent.glob("*.py")]) if folder else [])]
+    return hashlib.sha256(b"".join(x.read_bytes() for x in made) + json.dumps(plan, sort_keys=True, default=str).encode()).hexdigest()[:12]
+
+
 def _whole_part(job):
     """A part that is there is whole: it takes its name only when it is finished."""
     to = Path(job[5])
@@ -690,9 +705,7 @@ def video(data: Path, plan: dict, end: float, wav: Path, out: Path, loudnorm: st
     step = max(fps * 8, min(fps * 60, math.ceil((total - first) / jobs)))
     tmp = out.parent / (out.stem + "-parts")
     tmp.mkdir(exist_ok=True)
-    folder = ROOT / plan["pictures"] if plan.get("pictures") else None        # a part is kept under the print of all it was made from: a build that was stopped goes on where it stood
-    made = [data, Path(__file__), *sorted((ROOT / "animation").glob("*.py")), *(sorted(folder.glob("*.py")) if folder else [])]
-    key = hashlib.sha256(b"".join(x.read_bytes() for x in made) + json.dumps(plan, sort_keys=True, default=str).encode()).hexdigest()[:12]
+    key = parts_key(data, plan)
     work = [(str(data), plan, end, a, min(total, a + step), str(tmp / f"{key}-{i:03}.mp4"), fps) for i, a in enumerate(range(first, total, step))]
     for x in tmp.glob("*.mp4"):
         if not x.name.startswith(key):

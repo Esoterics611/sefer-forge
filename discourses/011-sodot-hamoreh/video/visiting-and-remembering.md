@@ -589,7 +589,7 @@ S 6.12: And open the eye of your heart, and see and understand on what stone you
 
 S 6.12: If so, our saying today the world was conceived comes to the same as if we said today He forms something out of nothing, as at the beginning of the formation.
 
-[picture: sum 812 today the world was | the letters of 2 phrases are counted, and each comes to 812]
+[picture: sum 812 today the world was again | the letters of 2 phrases are counted, and each comes to 812]
 
 Eight hundred and twelve: today the world was conceived; today He forms something out of nothing.
 

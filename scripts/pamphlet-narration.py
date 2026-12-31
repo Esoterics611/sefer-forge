@@ -252,6 +252,8 @@ def build(conf: Path):
         if s["k"] == "sums":
             words = "; ".join(e for _, e in s["t"])
             name = "sum " + str(s["at"]) + " " + " ".join(norm(s["t"][0][1])[:4])
+            while name in auto:
+                name += " again"
             s["pic"], auto[name] = ("auto", name, f"the letters of {len(s['t'])} phrases are counted, and each comes to {s['at']}"), ("sums", s)
             s["text"] = f"{say_number(s['at']).capitalize()}: {words}."
             s["k2"] = "ours"
@@ -260,6 +262,8 @@ def build(conf: Path):
             s["text"] = " ".join("; ".join(f"{h}: {c}" if h else c for h, c in zip(head, r) if c) + "." for r in rows)
             s["k2"] = "ours"
             name = "table " + " ".join(norm(" ".join(head))[:7])
+            while name in auto:
+                name += " again"
             s["pic"], auto[name] = ("auto", name, "the table of the pamphlet, each line as it is said"), ("table", s)
         elif "⟦" in s["t"]:
             z = n

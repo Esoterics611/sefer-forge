@@ -7,4 +7,4 @@ from animation.parts import Sums
 
 class Picture(Sums):
     N = 812
-    ROWS = [('היום הרת עולם', 'today the world was conceived', 'today the world was conceived', 1), ('היום מציר יש מאין', 'today He forms something out of nothing', 'today He forms something out of nothing', 1)]
+    ROWS = [('היום הרת עולם', 'today the world was conceived', 'today the world was conceived', 1), ('הויה עלת מרום', 'being, the cause of the height', 'being, the cause of the height', 1), ('עולם המהירות', 'the world of swiftness, the same letters', 'the world of swiftness, the same letters', 1)]
