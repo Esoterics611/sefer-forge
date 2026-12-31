@@ -140,7 +140,7 @@ class Picture:
         if near is not None and light > floor:
             img = img * self.bolts[near][1]
         warm = ease((t - self.full) / 2.0) if t > self.full else 0.0
-        img = 310 * img / (1 + .30 * img) * (1 + warm * np.array([-.16, 0, .07], np.float32))
+        img = 310 * img / (1 + .30 * img) * (1 + warm * np.array([-.26, -.03, .11], np.float32))
         if stroke and stroke[1] > .01:
             img = img + self.bolts[stroke[0]][0] * stroke[1]
         lay(self.film, GROUND + img * (1 - GROUND / 255), 0, int(t * 30))

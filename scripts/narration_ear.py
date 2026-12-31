@@ -407,8 +407,11 @@ class Film:
                 z = next((q for q in pieces[i + 1:] if q["kind"] in ("dark", "chapter", "picture")), None)
                 said = [w for q in pieces[i + 1:pieces.index(z) if z else None] for w in q.get("words", [])]
                 name = p["text"].partition("|")[0].strip()
-                stop = (z["start"] + float(z.get("hold", 0)) if z else end) + .9
-                self.pictures.append({"name": name, "start": p["start"] - .4, "end": min(stop, end), "said": said})
+                stop = z["start"] + float(z.get("hold", 0)) - .3 if z else end        # and it is gone before the next words come
+                self.pictures.append({"name": name, "start": p["start"] - .1, "end": min(stop, end), "said": said})
+                for s in self.screens:
+                    if not s["low"] and s["start"] < p["start"] - .1 < s["end"]:
+                        s["end"] = p["start"] - .1
         self.live: dict = {}
 
     def ink(self, rgb, alpha: float):
@@ -438,6 +441,8 @@ class Film:
                     b, w = big.shape(ch["text"])
                     c.drawTextBlob(b, (W - w) / 2, H / 2 + 26, self.ink(BRONZE, a))
                 a = shown(t, ch["start"] + quiet + .2, ch["end"] - .1, 1.2, .6) * .62
+                for p in self.pictures:                                   # a picture has the screen to itself, but for the words
+                    a *= 1 - shown(t, p["start"] - .3, p["end"] + .5, .5, .8)
                 if a > 0:
                     b, w = face("EBGaramond-Regular.ttf", 30).shape(ch["text"].upper(), 4)
                     c.drawTextBlob(b, (W - w) / 2, 74, self.ink(BRONZE, a))
@@ -537,6 +542,9 @@ def faults(film: "Film", pieces: list[dict]) -> list[str]:
             film.picture(p)
         except Exception as e:                                                # noqa: BLE001
             bad.append(f"the picture “{p['name']}” cannot be drawn: {e}")
+        for s in S:
+            if not s["low"] and s["start"] < p["end"] - .01 and s["end"] > p["start"] + .01:
+                bad.append(f"{near(s['start'])}: the words “{s['words'][0][0]} …” stand in the middle of the picture “{p['name']}”")
         if p["said"] and p["said"][-1][2] > p["end"] - .5:
             bad.append(f"the picture “{p['name']}” is gone before its last word")
     return bad

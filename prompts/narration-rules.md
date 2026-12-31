@@ -206,6 +206,29 @@ it was made.
   screen keep with the voice.
 - `--preview <seconds>` makes one still of the screen without the video.
 
+## A narration written for the ear
+
+Asked for 2026-12-31 (חיי הנפש in English): not a book read aloud but a text cut and put for a listener (skill `hold-the-listener`), every word
+lit as it is said, and moving pictures where they show what words cannot. The model: `booklets/narration/the-life-of-the-soul.yaml`, its folder
+`discourses/012-chayei-hanefesh/video/`.
+- **The plan** has `script:` (the narration, in the form `scripts/check-listen.py` reads), `pictures:` (a folder), `speakers:`, `gaps:` (the silences),
+  `holds:` (how long a picture stands before the words and alone after them), `say:`. Built by `scripts/narration_ear.py`, called by `build-narration.py`.
+- `--sample 1,5` these chapters only → `sample.mp4`; `--sample 5 --clip` each moving picture of them by itself, with its words; `--preview 12,40` stills;
+  `--names`; `--heard` the times against Whisper. The whole is recorded only when the listening check is clean (the hook).
+- **The time of every word** comes from the voice: the timed export of the Kokoro model gives a length to each sound. The first word of a
+  sentence begins with its sound (measured on 72 sentences); Whisper opens most words about a fifth of a second sooner, in the silence before them. A word is dim before it is said and full from then on.
+- **The screen**: the ground of the read-along; the text gold, the Rambam a pale blue, ours ivory; the speaker's name small below, the chapter's above (not
+  over a picture). Up to four lines; the shorter the words, the larger. Under a picture two lines.
+- **The opening** has nothing before it: no title, no name. The title comes after the last words, so that the end is heard as the end.
+- **A picture** is a module with `Picture(film, said, length)` and `draw(canvas, t)`; `said.at("the words")` is when they are spoken, so each movement stands on
+  its word, and a word that is changed in the text stops the build. Light on the dark ground; Hebrew letters first; nothing lights up more than twice in a second.
+- **What the builder refuses** (`faults()`; planted errors: `python scripts/plant-errors.py films`): a word said and not on the screen, screens over one another,
+  words in the middle of a picture, a picture that is missing, ends too soon or stands on words nobody says.
+- **The way it was written**: words from the Hebrew at their address; two listeners who did not write it, one after the other (the second hears the rewritten
+  text); a critic with the Hebrew open, who reads again only what changed. On חיי הנפש: 37 and 25 places where a listener left, 64 findings of the critic, 26 of them of meaning, most in
+  the lines that had been rewritten to please the ear. **After a change for the ear, the critic; after a change for the critic, the ear.**
+- The pace is measured, not guessed: `wpm:` in the narration's front matter.
+
 ## The picture and the thumbnail
 
 - **One plain title card, the same for every episode**, as the picture shown

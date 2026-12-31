@@ -1,2 +1,6 @@
 # Narration for video (scripts/build-narration.py): the Kokoro voice, run on the CPU.
 kokoro-onnx>=0.6
+# A narration written for the ear (scripts/narration_ear.py): the letters shaped and drawn, the moving pictures. On a bare Linux also: apt-get install libegl1 libgl1 libgles2
+skia-python>=144
+uharfbuzz>=0.50
+faster-whisper>=1.2

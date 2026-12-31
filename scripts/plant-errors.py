@@ -118,6 +118,48 @@ def listens(copy: Path, run) -> int:
     return wrong
 
 
+def films() -> int:
+    """The film of a narration for the ear (scripts/narration_ear.py): one fault at a time, and whether its own check sees it before anything is drawn (2026-12-31)."""
+    try:
+        import skia  # noqa: F401
+        import uharfbuzz  # noqa: F401
+    except ImportError:
+        print("films: not tried (pip install -r requirements-narration.txt)")
+        return 0
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import narration_ear as N
+    home = Path(tempfile.mkdtemp(prefix="film-"))
+    (home / "a_light.py").write_text("class Picture:\n    def __init__(self, film, said, length):\n        self.t = said.at('goes out')\n    def draw(self, canvas, t):\n        pass\n", encoding="utf-8")
+    (home / "another.py").write_text("class Picture:\n    def __init__(self, film, said, length):\n        self.t = said.at('words nobody says')\n", encoding="utf-8")
+
+    def said(kind, text, at, chapter=0):
+        ws = [(w, at + i * .4, at + i * .4 + .35) for i, w in enumerate(text.split())]
+        return {"kind": kind, "text": text, "chapter": chapter, "start": at, "end": ws[-1][2], "words": ws, "breaths": [len(ws)]}
+
+    def made(picture="a light"):
+        ps = [{"kind": "chapter", "text": "A trial", "chapter": 0, "start": 0.0, "quiet": 0.0}, said("A", "The life of the soul is the true life.", 1.0), said("ours", "It is there today.", 6.2),
+              {"kind": "picture", "text": f"{picture} | the light goes out before the eye", "chapter": 0, "start": 9.5, "hold": 1.0}, said("A", "A small light stands there, and it goes out.", 10.5),
+              {"kind": "dark", "text": "", "chapter": 0, "start": 15.5, "hold": 2.0}, said("A", "And it is dark.", 17.5)]
+        return N.Film(ps, 20.0, {"pictures": str(home), "title": "A trial", "series": ""}, ""), ps
+    wrong = 0
+    for what, stop, how in (("a film that holds", False, None),
+                            ("a screen gone before its last word", True, lambda f, p: f.screens[0].update(end=2.0)),
+                            ("a screen that comes after its first word", True, lambda f, p: f.screens[1].update(start=6.9)),
+                            ("one screen over another", True, lambda f, p: f.screens[0].update(end=7.5)),
+                            ("a word said and not shown", True, lambda f, p: f.screens[0].update(words=f.screens[0]["words"][:-1])),
+                            ("the words standing in the middle of a picture", True, lambda f, p: f.screens[1].update(end=10.0)),
+                            ("a picture gone before its last word", True, lambda f, p: f.pictures[0].update(end=12.0)),
+                            ("a picture that is not there", True, "no such picture"),
+                            ("a picture on words that are not spoken", True, "another")):
+        film, ps = made(how) if isinstance(how, str) else made()
+        if callable(how):
+            how(film, ps)
+        found = N.faults(film, ps)
+        wrong += bool(found) != stop
+        print(f"{'refused' if found else 'drawn':9} {what}" + ("" if bool(found) == stop else f"   WRONG {found}"))
+    return wrong
+
+
 def sends(copy: Path, run) -> int:
     """The hook at the moment of sending: a pamphlet built, proofed and read, then one thing missing at a time."""
     work, out, wrong = copy / KUNTRES, copy / "output" / "course", 0
@@ -143,7 +185,9 @@ def sends(copy: Path, run) -> int:
 
 def main() -> int:
     part = next((a for a in sys.argv[1:] if "/" in a), "")
-    do = [a for a in sys.argv[1:] if a in ("trials", "gates", "sends", "listens")] or ["trials", "gates", "sends", "listens"]
+    do = [a for a in sys.argv[1:] if a in ("trials", "gates", "sends", "listens", "films")] or ["trials", "gates", "sends", "listens", "films"]
+    if do == ["films"]:
+        return min(1, films())
     copy = Path(tempfile.mkdtemp(prefix="plant-")) / "repo"
     env = {**os.environ, "GIT_LFS_SKIP_SMUDGE": "1"}
     subprocess.run(["git", "worktree", "add", "--detach", "-q", str(copy), "HEAD"], cwd=ROOT, env=env, check=True)
@@ -197,6 +241,7 @@ def main() -> int:
             entry.write_text(was, encoding="utf-8")
         wrong += sends(copy, run) if "sends" in do else 0
         wrong += listens(copy, run) if "listens" in do else 0
+        wrong += films() if "films" in do else 0
     finally:
         subprocess.run(["git", "worktree", "remove", "--force", str(copy)], cwd=ROOT)
     return 1 if wrong else 0

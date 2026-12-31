@@ -43,7 +43,7 @@ class Picture:
         d = np.abs(x - cx + blow)
         tall = size * (1 + .05 * np.sin(t * 7.1) + .03 * np.sin(t * 12.7))
         k = np.clip(u / max(tall, .02), 0, 1)
-        half = 34 * size ** .5 * np.sin(np.pi * np.clip(k, 0, 1) ** .50) ** .85
+        half = 34 * size ** .5 * np.clip(np.sin(np.pi * np.clip(k, 0, 1) ** .50), 0, 1) ** .85
         body = np.clip((half - d) / (4 + 13 * k), 0, 1) * (k < 1)
         core = np.clip((half * .52 - d) / (6 + 12 * k), 0, 1) * np.clip(1.15 - k * 1.25, 0, 1)
         rgb = body[:, :, None] * np.array([48, 138, 236], np.float32) + core[:, :, None] * np.array([120, 88, 18], np.float32)

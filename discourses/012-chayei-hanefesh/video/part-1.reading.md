@@ -1,6 +1,6 @@
 # The Life of the Soul
 
-*Abulafia in plain type · **The Rambam:** marked by his name · our own lines in italics · each picture where it stands*
+Our own lines are in *italics*.
 
 
 ## 1. The Main Thing Forgotten
@@ -42,13 +42,13 @@ And the fool never leaves his pain and his sighing, because he cannot have the e
 
 *And he tells of two men who have to serve the body, one free and one a slave.*
 
-**The Rambam:** A king was angry with a man, and ordered him to carry dung from place to place, to shame him. If the man is free, he tries with all his strength to hide. Perhaps he will move a little of it, to a place close by, so that his hands and his clothes will not be dirtied, and no one will see him.
+A king was angry with a man, and ordered him to carry dung from place to place, to shame him. If the man is free, he tries with all his strength to hide. Perhaps he will move a little of it, to a place close by, so that his hands and his clothes will not be dirtied, and no one will see him.
 
 But if he is a slave, he is glad of it. It seems to him that no heavy load was put on him. He throws his whole body into the dung, and dirties his face and his hands. He carries it in the open, and he laughs, and claps his hands.
 
 *Abulafia had been a slave to gold, and he was not glad of it.*
 
-And He before whom every knee will bow saw that gold was working me with crushing labor.
+**Abulafia:** And He before whom every knee will bow saw that gold was working me with crushing labor.
 
 And He taught me, and said to me: The fear of the Lord, that is wisdom, and to turn from evil is understanding.
 
@@ -181,7 +181,7 @@ And the choice is given to you. If you wish to strengthen this bond, you will do
 
 *So the Rambam wrote of what it is to be with God.*
 
-**The Rambam:** When a man’s thought is cleared, and he grasps God in the true ways, and rejoices in what he has grasped, no kind of evil can befall that man then; for he is with God, and God is with him.
+When a man’s thought is cleared, and he grasps God in the true ways, and rejoices in what he has grasped, no kind of evil can befall that man then; for he is with God, and God is with him.
 
 But when he takes his thought away from God, he is parted from God, and God is parted from him. And then he lies open to every evil that may find him.
 
@@ -191,13 +191,13 @@ And the one who knows, and is busy with other things, is like a man on a cloudy 
 
 *And this is what he says of a man who prays.*
 
-**The Rambam:** If you pray, and your lips move, and your face is to the wall, and you are thinking of your buying and your selling; if you read the Torah with your tongue, and your heart is in the building of your house; do not think that you have reached what it is for.
+If you pray, and your lips move, and your face is to the wall, and you are thinking of your buying and your selling; if you read the Torah with your tongue, and your heart is in the building of your house; do not think that you have reached what it is for.
 
 And when you do a commandment with your limbs alone, you are like one who digs a hole in the ground, or cuts wood in the forest. He does not look at what it is that he does, nor who commanded him to do it, nor for what end.
 
 *The Rambam gives a man other hours for his money and his house: when he eats, when he bathes, when he talks with his wife and his small children.*
 
-**The Rambam:** But when you are alone, with no one else, and when you wake upon your bed, take great care, in those precious hours, not to set your thought on anything but this: to draw near to God, and to stand before Him in the true way.
+But when you are alone, with no one else, and when you wake upon your bed, take great care, in those precious hours, not to set your thought on anything but this: to draw near to God, and to stand before Him in the true way.
 
 
 ## 8. Days of Delight
@@ -222,7 +222,7 @@ And afterward that intellect remains forever, in one state. What stood at times 
 
 *Abulafia says what the delight is in.*
 
-The delight of the soul is in cleaving to God: to the splendor of the Shechinah, which is the light of the intellect that overflows from the Creator.
+**Abulafia:** The delight of the soul is in cleaving to God: to the splendor of the Shechinah, which is the light of the intellect that overflows from the Creator.
 
 And this is not a cleaving of body to body, near or far, above or below, to the right or to the left. It is a cleaving of knowledge: the knowledge of the one who knows cleaves to the One who is known, the Everlasting, blessed be His name.
 
@@ -289,7 +289,7 @@ And because of the divine intellect that cleaves to him, it was said of man that
 
 *Not everyone has come so far.*
 
-The one man who is singled out is the man of understanding, or the prophet. He is the one who was created in the image of God. For he alone is a likeness of the First Cause.
+**Abulafia:** The one man who is singled out is the man of understanding, or the prophet. He is the one who was created in the image of God. For he alone is a likeness of the First Cause.
 
 *The First Cause is God.*
 
@@ -318,7 +318,7 @@ And there are those who never saw a light, not for one day. They grope in the ni
 
 *Ezekiel saw a fire, and lightning going out of it, and living beings running and returning like a flash. In the fire a thing shone, and he called it chashmal. Abulafia says that it is man.*
 
-He is the living being that speaks, who is called chashmal. He is bright, and he gives light.
+**Abulafia:** He is the living being that speaks, who is called chashmal. He is bright, and he gives light.
 
 > ▶ **picture: swift and still**
 
@@ -335,11 +335,11 @@ And this is the wonder, that his punishment for rebelling was to be given a whol
 
 *A wise man once put this to the Rambam.*
 
-**The Rambam:** This is like saying that a certain man rebelled, and went very far in wrong, and so he was changed for the better, and set as a star in the heavens.
+This is like saying that a certain man rebelled, and went very far in wrong, and so he was changed for the better, and set as a star in the heavens.
 
 *And the Rambam answered him.*
 
-**The Rambam:** You think that you will understand a book which guides the first and the last, and you go over it in some hour left free from drinking and from the pleasures of the bed. So one goes over a book of chronicles, or a song. Settle your mind, and look. It is not as you thought.
+You think that you will understand a book which guides the first and the last, and you go over it in some hour left free from drinking and from the pleasures of the bed. So one goes over a book of chronicles, or a song. Settle your mind, and look. It is not as you thought.
 
 By the intellect a man tells the true from the false. And this Adam had, whole and complete, before he rebelled.
 
@@ -353,7 +353,7 @@ He had been free to eat of what is pleasant, at rest and in safety. And when his
 
 *Two trees stood in that garden, and Abulafia says what comes of each.*
 
-Good and evil are born from the tree of knowledge, and they are grasped through accepted opinions.
+**Abulafia:** Good and evil are born from the tree of knowledge, and they are grasped through accepted opinions.
 
 But true and false are born of the two trees together. From the tree of life is the life that is true, which is grasped in what the intellect knows. And from the other is death: the false opinions, the imagined ones, which have no being at all.
 
@@ -394,7 +394,7 @@ The intellect and the thought were made ready in him for a wholeness that he did
 
 *Abel is dead, and Cain wanders. Then a third is born.*
 
-In Seth the existence of the world was kept, because he was born in the image of God, and in His likeness. And his name is from the word for foundation.
+**Abulafia:** In Seth the existence of the world was kept, because he was born in the image of God, and in His likeness. And his name is from the word for foundation.
 
 **The Rambam:** To all the sons who came before him, the human form did not come in truth. But of Seth it was said, He fathered in his likeness, after his image: when his father had taught him, and given him understanding, and he was found whole.
 

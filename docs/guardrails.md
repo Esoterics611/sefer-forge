@@ -169,6 +169,9 @@ where a script can see it, a check and a planted error, the same day.
 | (the same day, סוד ה) Made him a button "Publish secret 5", and when he pressed it asked him again, by rule 26 | Ronnie ("just do it") | **No button is made for publishing, `main` or a price.** The question is asked in the text, naming what goes public and where, and he answers in his own words, once |
 | (סוד ו) A working mark of an address was printed on a page, with every check green | Claude, reading the page | The builder refuses to print one (`build-course-he.py`); the pages are read after the last change, for just this |
 | (the same day) Was about to give him a printed explanation as a video, complete, with the page's diagrams | Ronnie ("not optimized for AI academic complete ... some of the illustrations are lame") | A text for the ear is another work: skill `hold-the-listener`; a picture shows what words cannot, or there is none |
+| (the video of חיי הנפש, the same day) A narration rewritten for the listener had 8 new errors of meaning ("the one lasts, the other lasts by it": the father living off the son) | The critic, on a second reading of the changed lines only | A line changed for the ear is a new translation: it goes back to the critic. `prompts/narration-rules.md`, "A narration written for the ear" |
+| (the same) Questions were asked in the video ("does anything of her remain?") and no answer came; the author answers them, eight chapters on | The first listener, who "leaned in" and was left | What a text asks aloud is answered, by its author's own words, or not asked |
+| (the same) "ALL DONE" printed after two builds that had refused to draw | Claude, on the missing files | 7: the last line of a chain of commands says only what the one before it returned; the files are counted |
 
 ## What holds them
 
