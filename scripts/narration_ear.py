@@ -228,6 +228,7 @@ BRONZE = (150, 128, 96)
 DIM = 0.24                                                # a word before it is said
 FONT = ROOT / "templates" / "fonts"
 CLOSE = 7.5                                              # seconds, after the last words
+OPEN = 3.4                                               # and before the first: the title card (Ronnie, 2026-12-31)
 
 
 class Type:
@@ -450,18 +451,23 @@ class Film:
             if s["start"] <= t < s["end"]:
                 self.words(c, s, t)
         self.speaker(c, t)
-        self.close(c, t)
+        self.card(c, 1.0 - ease((t - OPEN + 1.0) / .8))                   # the title stands from the first picture of all, before anyone presses play
+        self.card(c, shown(t, self.end + .6, self.end + CLOSE - .8, 1.4, 1.2))
         self.surface.flushAndSubmit()
         return self.buf
 
-    def close(self, c, t: float):
-        """After the last words: the name of the book and of the one who wrote it, and dark."""
-        a = shown(t, self.end + .6, self.end + CLOSE - .8, 1.4, 1.2)
-        if a > 0:
-            b, w = face("EBGaramond-Regular.ttf", 118).shape(self.plan["title"])
-            c.drawTextBlob(b, (W - w) / 2, H / 2 - 6, self.ink(INK["A"], a))
-            b, w = face("EBGaramond-Regular.ttf", 46).shape(self.plan["series"])
-            c.drawTextBlob(b, (W - w) / 2, H / 2 + 78, self.ink(BRONZE, a))
+    def card(self, c, a: float):
+        """The name of the book and of the one who wrote it, on the dark: at the opening, after the last words, and as the picture of the video on YouTube."""
+        if a <= 0:
+            return
+        big = face("EBGaramond-Regular.ttf", 156)
+        b, w = big.shape(self.plan["title"])
+        c.drawTextBlob(b, (W - w) / 2, H / 2 + 4, self.ink(INK["A"], a))
+        b, w = face("EBGaramond-Regular.ttf", 62).shape(self.plan["series"])
+        c.drawTextBlob(b, (W - w) / 2, H / 2 + 112, self.ink(INK["ours"], a * .82))
+        f = self.skia.Font(self.skia.Typeface.MakeFromFile(str(FONT / "FrankRuhlLibre-Regular.ttf")), 40)
+        s = "\u05d3\u05f4\u05e1\u05d1"                                  # בס״ד, its letters laid from left to right
+        c.drawString(s, W - 84 - f.measureText(s), 92, f, self.ink(BRONZE, a))
 
     def words(self, c, s: dict, t: float):
         ty = face("EBGaramond-Regular.ttf", s["size"])
@@ -622,7 +628,7 @@ def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
             p["hold"] = up[0]
         elif p["kind"] == "dark" and up:
             p["hold"], up = up[1], None
-    samples, end = voice(pieces, v, plan.get("gaps") or {}, float(plan.get("lead", 1.2)), out)
+    samples, end = voice(pieces, v, plan.get("gaps") or {}, float(plan.get("lead", OPEN + .35)), out)
     data.write_text(json.dumps(pieces, ensure_ascii=False), encoding="utf-8")
     bn.write_audio(samples, RATE, wav)
     said = sum(len(p["words"]) for p in pieces if "words" in p)
@@ -654,6 +660,13 @@ def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
             print(f"  {path}")
         return
     if not only:
+        from PIL import Image                               # the title card, as the video's picture on YouTube
+        film.canvas.clear(film.skia.Color(*GROUND))
+        film.card(film.canvas, 1.0)
+        film.surface.flushAndSubmit()
+        card = Image.fromarray(film.buf[:, :, [2, 1, 0]])
+        card.save(out / "frame.png")
+        card.resize((1280, 720), Image.LANCZOS).save(out / "thumbnail.jpg", quality=94)
         cues, n = [], 0
         for s in screens(pieces, end):
             cues.append((s["words"][0][1], s["words"][-1][2], " ".join(w[0] for w in s["words"])))

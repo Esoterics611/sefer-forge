@@ -1,7 +1,7 @@
 ---
 title: "The Life of the Soul"
 subtitle: "Rabbi Abraham Abulafia"
-minutes: 42
+minutes: 38
 wpm: 148                  # measured on its own recording, 2026-12-31
 ---
 

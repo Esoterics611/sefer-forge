@@ -219,7 +219,9 @@ lit as it is said, and moving pictures where they show what words cannot. The mo
   sentence begins with its sound (measured on 72 sentences); Whisper opens most words about a fifth of a second sooner, in the silence before them. A word is dim before it is said and full from then on.
 - **The screen**: the ground of the read-along; the text gold, the Rambam a pale blue, ours ivory; the speaker's name small below, the chapter's above (not
   over a picture). Up to four lines; the shorter the words, the larger. Under a picture two lines.
-- **The opening** has nothing before it: no title, no name. The title comes after the last words, so that the end is heard as the end.
+- **The opening**: the title card, silent, three seconds, there from the first frame of all (Ronnie, 2026-12-31: "nothing fancy but it should have the title"): the
+  title and the author's name in the colours of the text, בס״ד above. Then the strongest line, with nothing else before it. The card returns after the last words, so that the
+  end is heard as the end, and it is the thumbnail.
 - **A picture** is a module with `Picture(film, said, length)` and `draw(canvas, t)`; `said.at("the words")` is when they are spoken, so each movement stands on
   its word, and a word that is changed in the text stops the build. Light on the dark ground; Hebrew letters first; nothing lights up more than twice in a second.
 - **What the builder refuses** (`faults()`; planted errors: `python scripts/plant-errors.py films`): a word said and not on the screen, screens over one another,
