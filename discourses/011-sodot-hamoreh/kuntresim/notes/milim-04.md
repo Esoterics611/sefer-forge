@@ -25,7 +25,7 @@
 | וו' שעות ומחצה | the reckoning gives seven; so he writes elsewhere | “שאין כל תקופה ותקופה אלא צ"א ימים וז' שעות ומחצה” {{otzar 13.41}}; 30 ÷ 4 = 7.5 |
 | סוד התמורה | the letters of הרת עולם are עולה תמר, the offering exchanged | “והוא בצירוף עול"ה תמ"ר” {{sitrei 6.11}} |
 | פינה | a foundation | “שהיא פינה מפנות התורה ויסוד מיסודות הקבלה” {{nefesh 10.4}} |
-| מי שעיבר ניסן בניסן | king חזקיהו added the month on the thirtieth of אדר, a day fit to be ניסן | “אין מעברין את השנה ביום שלשים של אדר הואיל וראוי לקובעו ניסן” {{berakhot 10.2.10}} |
+| מי שעיבר ניסן בניסן | king חזקיהו added the month on the thirtieth of אדר; one may not, for the day is fit to be fixed as ניסן (the note on the page had this turned round until 2026-12-31) | “אין מעברין את השנה ביום שלשים של אדר הואיל וראוי לקובעו ניסן” {{berakhot 10.2.10}} |
 | וכן באימו | the red cow is the calf's mother, and so comes to atone for it | Rashi on Numbers 19:22, "תבא אמו ותקנח ... כך תבא פרה ותכפר על העגל" (opened at Sefaria, 2026-12-30) |
 | אישיו | each single one of the kind | “באישי מין האדם לבד” {{moreh 3.17.10}} |
 | ההויה, ההפסד | coming to be, ceasing to be | glossary/false-friends.yaml; “כי ההויה היא סבת ההפסד” {{nefesh 13.7}} |

@@ -18,3 +18,7 @@ cover is a little tighter, and the builder now refuses it. 7, 8, 20 and 28 end t
 ## Secret 4 (first print, 68 pages), 2026-12-31: to mend, with the critic's findings
 - 10: the first "In numbers" box, and nothing has said that a letter is a number.
 - 46: a space before the comma after the forms of the blasts. 57: ends with a colon, its table on 58. 67: three lines alone on a page.
+
+## Secret 3 (44 pages) and secret 4 (68 pages), after the critic, 2026-12-31
+Both read again whole at reading size. Everything on the two lists above is mended. In 3: a phrase in [brackets] that is also a heading had come out as a blue link (35): the builder no longer makes such links. In 4: closer paragraphs had cut
+the line beside the text into pieces: put back. The last page of each holds a passage of its own, not three lines. Left: 15, 16 and 40 of 3, 59 and 66 of 4 end early, before a box, a heading or the last passage.

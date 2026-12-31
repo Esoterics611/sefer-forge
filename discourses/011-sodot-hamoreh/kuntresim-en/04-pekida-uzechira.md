@@ -1,5 +1,7 @@
 # Visiting and Remembering
 
+<style>.nusach p { line-height: 1.395 !important; padding-bottom: 0.8mm !important; } .src { line-height: 1.375 !important; } .biur { line-height: 1.33 !important; margin-bottom: 2.75mm !important; } .nusach { margin-bottom: 2.2mm !important; } .nusach:has(+ .biur + .nusach):not(:has(+ .biur + .nusach ~ .nusach)) p:nth-last-child(2) { break-before: page; }</style>
+
 ### The Two Words
 
 > … because man is too low and too slight for his deeds to be visited and for him to be punished for them, were it not for [God’s] will. And this has already been made plain in the books of prophecy, where it is said, “What is man that You remember him, and the son of man that You visit him?” (Psalms 8:5). {{moreh 1.10.6}}
@@ -11,7 +13,7 @@
 @- nefesh 6.1
 
 @nefesh 6.2 עד: על עניין נפקד כלומר מספר
-The root of the secret of visiting. Know that visiting (פקידה) and remembering (זכירה) point to one thing from one side, and part from each other from another side. For the word פקידה is said of a thing that is counted, that is, of number.
+This is the root of the secret of visiting. Know that visiting (פקידה) and remembering (זכירה) point to one thing from one side, and part from each other from another side. For the word פקידה is said of a thing that is counted, that is, of number.
 
 @nefesh 6.2 עד: ואין עניין זכירה כן
 As when He said, “Count (פקוד) every firstborn male” (Numbers 3:40), which means: take their number. Remembering has no such sense.
@@ -24,17 +26,17 @@ But that they point to one thing, you will understand from the words, “What is
 :::
 
 @nefesh 6.2 עד: ופקידין בתלי וגלגל לב
-Visiting is also for good and for evil. From the same word come a deposit (פקדון) and an appointing (הפקדה): “And let the king appoint (ויפקד) officers (פקידים)” (Esther 2:3). Of this kind is what stands in Sefer Yetzirah: “and officers in the dragon (תלי), the sphere and the heart.”
+Visiting is also for good and for evil. From the same word come a deposit (פקדון) and an appointing (הפקדה): “And let the king appoint (ויפקד) officers (פקידים)” (Esther 2:3). Of this kind is what stands in *Sefer Yetzirah* (the Book of Formation): “and officers in the dragon (תלי), the sphere and the heart.”
 
 ::: {.biur}
-**the dragon (תלי), the sphere and the heart**: the dragon is [“the knots of the spheres”]{he="קשרי הגלגלים" at="otzar 4.7"}; “and the sphere is the sphere of the year; and the heart is the soul” {{nefesh 8.3}}.
+**the dragon (תלי), the sphere and the heart**: the dragon is [“the knots of the spheres”]{he="קשרי הגלגלים" at="otzar 4.7"} of the heavens; “and the sphere is the sphere of the year; and the heart is the soul” {{nefesh 8.3}}.
 :::
 
 ### “Remember” and “Keep”
 
 > And two different causes were given for this commandment [of Shabbat], because they are for two different effects.
 >
-> For when the first Ten Words gave the cause for making Shabbat great, they said, “For in six days the LORD made,” and so on (Exodus 20:11).
+> For when the first Ten Words [the Ten Commandments, as they stand in Exodus] gave the cause for making Shabbat great, they said, “For in six days the LORD made,” and so on (Exodus 20:11).
 >
 > And in Deuteronomy it said, “And you shall remember that you were a slave in Egypt,” and so on, “therefore the LORD your God commanded you to make the day of Shabbat” (Deuteronomy 5:15). {{moreh 2.31.2}}
 
@@ -53,6 +55,10 @@ Of what remains, “Remember the day of Shabbat” (Exodus 20:8); and that is wh
 
 @nefesh 6.2 עד: כלומר דבר חדוש העולם
 You will understand this from chapter 31 of the second part [of the *Guide*]. It is that there are two ways of remembering that we are bound to mention at all times. One is of the going out from slavery to freedom, when we say “a memorial of the going out of Egypt” in the Kiddush of Shabbat and of the festivals, and in *Yaaleh VeYavo*. And one is of the going out from the weekday to the holy, when we also say “a memorial of the Work of Creation,” that is, of the world's having been made new (חדוש העולם).
+
+::: {.biur .en}
+**the world’s having been made new**: it was not always there; God brought it into being.
+:::
 
 ::: {.biur}
 **Kiddush … *Yaaleh VeYavo***: the blessing with which the holy day is brought in, and a prayer that is said on the festivals.
@@ -109,7 +115,7 @@ And now that same forgetting has brought it about, of necessity, that all in our
 And this is the cause that drives away from wisdom everyone whose intellect appears fit to receive it.
 
 @sitrei 6.4 עד: שהוא בקי בשיתא סדרי
-And do not say that this great sickness befell the many of our people. It befell, more and with more force, the one who thinks himself well versed in the Six Orders [of the Mishnah].
+And do not say that this great sickness befell [only] the many of our people. It befell, more and with more force, the one who thinks himself well versed in the Six Orders [of the Mishnah].
 
 @sitrei 6.4 עד: מהעניינים שהם מורגשים
 And he thinks also that when he knows how to teach a commandment, how it is to be done, it is enough, and that he has no need to look into it at all beyond this, for a hidden and high thing that is understood from the deed. For such men did not use their intellect, and did not part from the things that are sensed.
@@ -136,20 +142,20 @@ Of that wisdom those who received the truth said, “Keep your sons from reasoni
 And Rabbi Samuel ibn Tibbon, of blessed memory, gave it explanations that are strange to the truth. For he said that this is why they said “Keep *your sons* from reasoning,” and not “yourselves,” that is, that their sons cannot receive the wisdom.
 
 @sitrei 6.5 עד: לבעלי ההגיון אבל לא לנו
-And in my opinion, by the divine wisdom, his explanation seems to me very fine, and there is no doubt that it is a good reason for the masters of logic, but not for us.
+And in my opinion, by the divine wisdom, his explanation seems to me very fine, and there is no doubt that it is a good reason for the masters of reasoning, but not for us.
 
 @sitrei 6.5 עד: בחכמות היווניות ההן
 For we already know in truth the root of that honored and prophetic saying; and it is, without doubt, that the sages of truth warned us against laboring in those Greek sciences.
 
 @sitrei 6.5 עד: לפי סברת שכלם
-For we, the holy people, the people of the LORD, have a holy Torah that teaches the truth of the two sciences before which they set the science of learning, in order to establish them by proofs, according to the opinion of their intellect.
+For we, the holy people, the people of the LORD, have a holy Torah that teaches the truth of the two sciences before which [the Greeks] set the science of learning, in order to establish them by proofs, according to the opinion of their intellect.
 
 ::: {.biur .en}
 **the two sciences**: that of nature and that of the divine, as he goes on to say.
 :::
 
 @sitrei 6.5
-For they did not grasp what is right to grasp, so that they should know the truth of these two without their books coming first. And in truth they did a great thing in what they did.
+For they did not grasp what is right to grasp, so far as to know the truth of these two without their own books coming first. And in truth they did a great thing in what they did.
 
 @sitrei 6.6 עד: לא השיגו להם עניין כלל
 And by what I myself have read of their books, I saw that they grasped many things for whose grasp the power of the human intellect is enough. But of the things that need the divine intellect to establish them, they grasped nothing at all.
@@ -161,17 +167,15 @@ And therefore they erred in most of them, as is known from their books.
 And those two sciences are the science of nature and the science of the divine, which take in the whole essence of what exists. And in our tongue they are called the Work of Creation and the Work of the Chariot.
 
 @sitrei 6.6 עד: בלתי כוונה רצונית
-And the difference between us and them is this. We called them by names that tell of the newness of works, created by intention and will. And they called them by names that tell of the everlastingness of works, found in a constant wisdom, without an intention of will.
+And the difference between us and them is this. We called them by names that tell of the newness of works, created by intention and will. And they called them by names that tell of works that have always been, that are by a constant wisdom, without an intention of will.
 
-::: {.biur}
-**the everlastingness of works**: that they always were, and had no beginning.
-:::
+@none the English says “that have always been”
 
 @sitrei 6.6 עד: יתבאר זה במקומו בע"ה
 And their opinion is the reverse of our opinion, without doubt. And this will be explained in its place, with God’s help.
 
 @sitrei 6.6 עד: כל מה שסופק להם
-But there is no doubt among us, the masters of the Torah, who received from it the divine traditions, that the whole Torah tells us all that was in doubt for them.
+But there is no doubt among us, the masters of the Torah, who received from it the divine traditions, that the Torah, which is whole, tells us all that was in doubt for them.
 
 @none the English says “in doubt”
 
@@ -181,10 +185,10 @@ But there is no doubt among us, the masters of the Torah, who received from it t
 And the way of our Torah is composed of a revealed side and a hidden side.
 
 @sitrei 6.6 עד: ולהנחילו העולם הבא
-The revealed helps everyone who knows nothing of the hidden. For he has traditions that are enough, by his own knowledge, to lead him in this world and to have him inherit the World to Come.
+The revealed helps everyone who knows nothing of the hidden. For he has traditions that are enough for his mind, to lead him in this world and to have him inherit the World to Come.
 
 @sitrei 6.6 עד: חכמת המצוה וטעמה ומהותה
-And the revealed is called “commandment” (מצוה), because it tells of a command alone, and of nothing else. And the hidden is called “teaching” (תורה), because it teaches all the wisdom of the commandment, and its reason, and what it is.
+And the revealed is called “commandment” (מצוה), because it tells of a command alone, and of nothing else. And the hidden is called “Torah” (תורה), which is “teaching,” because it teaches all the wisdom of the commandment, and its reason, and what it is.
 
 @sitrei 6.6 עד: אשר כתבתי להורותם
 And of this secret it was said, “and the Torah and the commandment, which I have written to teach them” (Exodus 24:12).
@@ -193,19 +197,23 @@ And of this secret it was said, “and the Torah and the commandment, which I ha
 And it was said, “For the commandment is a lamp, and the Torah is light, and the reproofs of discipline are the way of life” (Proverbs 6:23).
 
 @sitrei 6.6 עד: ואין עבירה מכבה אור תורה
-And they said, “A transgression puts out the lamp of a commandment, and no transgression puts out the light of the Torah.”
+And [the Sages] said, “A transgression puts out the lamp of a commandment, and no transgression puts out the light of the Torah.”
 
 @sitrei 6.6 עד: תוכל להבין כוונתם
-And when they say “the secrets of the Torah” and “the reasons of the commandments,” you can understand what they meant.
+And when [the Sages] say “the secrets of the Torah” and “the reasons of the commandments,” you can understand what they meant.
 
 @sitrei 6.6 עד: באור פני מלך חיים
-And so too the likeness of a lamp and of light. For “the lamp of God is the soul of man” (Proverbs 20:27), and “in the light of the king’s face is life” (Proverbs 16:15).
+And so too [you can understand] the likeness of a lamp and of light. For “the lamp of God is the soul of man” (Proverbs 20:27), and “in the light of the king’s face is life” (Proverbs 16:15).
 
 @sitrei 6.6 עד: לכו ונלכה באור יהוה
 And it was said, “For with You is the source of life; in Your light we will see light” (Psalms 36:10). “House of Jacob, come, and let us walk in the light of the LORD” (Isaiah 2:5).
 
 @sitrei 6.6
 And this is the truth of the formation, “‘Let there be light,’ and there was light” (Genesis 1:3), and its secret is אור העולם כלו (light, the whole world).
+
+::: {.biur .en}
+**its secret is**: each Hebrew letter is also a number: א is 1, י is 10, ק is 100. The letters of אור and of העולם כלו come to the same sum.
+:::
 
 ::: {.heshbon}
 - **207** = אור (light) · העולם כלו (the whole world)
@@ -215,10 +223,16 @@ And this is the truth of the formation, “‘Let there be light,’ and there w
 And when you search out the secrets of the Torah, by the search of tradition and of intellect, know in truth that you will grasp from it what no philosopher in the world, of all the nations, has grasped.
 
 @sitrei 6.7 עד: שני עולמים הזה והבא
-And you will not need to look at their books at all. You will understand from it all wisdom and mind, and grasp what God, blessed be He, intended in giving the Torah and the commandment; and you will succeed, and inherit two worlds, this one and the one to come.
+And you will not need to look at their books at all. You will understand from it all wisdom and knowledge, and grasp what God, blessed be He, intended in giving the Torah and the commandment; and you will succeed, and inherit two worlds, this one and the one to come.
 
 @sitrei 6.7 עד: והוא סוד אדיר
 And the knowledge of this hangs on the knowledge of the Explicit Name, which is known by way of the knowledge of joining the letters, in which seventy languages are contained; and it is a mighty secret.
+
+::: {.biur .en}
+**the Explicit Name**: the Name יהוה {{moreh 1.61.1}}.
+
+**joining the letters**: setting the letters of a word in another order, so that another word is read in them.
+:::
 
 @sitrei 6.7
 And in this way you will find that this secret is the root of all the sciences and of all the thoughts of the intellect.
@@ -228,18 +242,18 @@ And in this way you will find that this secret is the root of all the sciences a
 > … divine providence, in my opinion and by what I see, follows from the divine overflow. And the kind to which that overflow of intellect cleaved, until it came to have intellect, and all that is revealed to one who has intellect was revealed to it, that is the one to which divine providence was joined, and providence measured all its deeds, by way of recompense and punishment. {{moreh 3.17.10}}
 
 ::: {.biur}
+**overflow**: what comes from an intellect that has no body; it is likened to a spring, which waters on every side {{moreh 2.12.4}}.
+
 **the kind to which that overflow of intellect cleaved**: mankind.
 :::
 
 @sitrei 6.8 עד: אצל אמונתם השקרית
 And do not be drawn after the words of the empty of mind, who say that the joining of the letters is not a true wisdom, because they found that out of it come results that are false to their mind, and opinions that are not true to their false belief.
 
-::: {.biur}
-**results**: the conclusions that come out of the joining.
-:::
+@none the English says “out of it come results”
 
 @sitrei 6.8 עד: כל שכן בנסתריו
-For I have already warned you of this, and I remind you of it again, because of what I am going to make known to you in this fourth secret. For there is no doubt that this is the forming of man in truth, as is written clearly for all in *Sefer Yetzirah*, even in the plain sense of its words, and all the more in its hidden ones.
+For I have already warned you of this, and I remind you of it again, because of what I am going to make known to you in this fourth secret. For there is no doubt that this [joining of the letters] is the forming of man in truth, as is written clearly for all in *Sefer Yetzirah*, even in the plain sense of its words, and all the more in its hidden ones.
 
 @sitrei 6.8 עד: אנכי מצוך היום על לבבך
 And from it you will know that לב בנפש כמלך במלחמה (the heart in the soul is like a king at war), and you will come to know the being of לבבך (your heart): “And these words, which I command you today, shall be upon your heart (לבבך)” (Deuteronomy 6:6).
@@ -273,7 +287,7 @@ For this was the whole intention of the giving of the Torah, which among us is u
 ### The Decree of God
 
 @sitrei 6.9 עד: ניצלו משאול באמת
-And all this the philosophers of the intellect grasped, and they explained it by proofs known to the intellect, that it is so without doubt. And they called this rank “the remaining of the soul.” And everything hangs on His name, blessed be He. But they did not know the way of God; and if they did know it, they were saved from Sheol in truth.
+And all this the philosophers of the intellect grasped, and they explained it by proofs known to the intellect, that it is so without doubt. And they called this rank “the soul’s remaining” [after death]. And everything hangs on His name, blessed be He. But they did not know the way of the Name; and if they did know it, they were saved from Sheol in truth.
 
 ::: {.biur .en}
 **Sheol**: the world below, to which the dead go down.
@@ -325,6 +339,10 @@ See, this is a clear testimony of God’s watching over man, at times and at mom
 
 @nefesh 6.2 עד: ובניסן נגאלו ממצרים
 Now the remembrance of Rosh Hashanah, when we say “this Day of Remembrance,” is for the completing of the two that I have mentioned [the going out from Egypt, and the world’s being made new]. It is a thing received among us, in our nation, that in Tishrei the world was created and in Nisan they were redeemed from Egypt.
+
+::: {.biur .en}
+**Tishrei … Nisan**: two months. Rosh Hashanah, the head of the year, is the first day of Tishrei, the seventh month, in autumn. Nisan, the first month, is in spring.
+:::
 
 @nefesh 6.2 עד: לראשי דורות
 And after twenty-six generations [the Torah] was given, although it had been given first to the heads of the generations.
@@ -380,6 +398,10 @@ For this secret we sanctify, in Kiddush, on the night of the seventh, and we set
 @nefesh 6.3 עד: זכר ליום שכולו שבת לה
 The difference is that these six are weekday and the seventh of them is holy. It was not said of it “and there was evening and there was morning,” because the whole of it is a holy day, and it is a long day; and it is a memorial of the day that is wholly Shabbat to the LORD.
 
+::: {.biur .en}
+**weekday**: in Hebrew חול, a word for whatever is not holy. So he uses it further on of the *sefirot*, of man and of the nations.
+:::
+
 @nefesh 6.3 עד: ונתקדש מטעם ויקדש
 It is called by a name of its own, Shabbat, because of “and He rested” (וישבות); and it was blessed, because of “and He blessed”; and it was made holy, because of “and He made it holy.”
 
@@ -400,7 +422,7 @@ The two ה's came in the Name as they are, to point to five *sefirot* that are w
 ::: {.biur}
 **The two ה’s**: the two letters ה in the Name יהוה.
 
-**five *sefirot***: of the ten numbers by which, together with the twenty-two letters, the world was formed {{sy 1.2}}.
+**five *sefirot***: of the ten numbers by which, together with the twenty-two letters, world, year and soul were formed {{nefesh 6.6}}.
 :::
 
 @nefesh 6.4 עד: ועשר שמות שלה
@@ -412,20 +434,24 @@ The matter is that the fingers are the ends of the body, and it is fitting to lo
 @none the English says “the ends of the body”
 
 @nefesh 6.4 עד: כנגד השכלים הנפרדים
-Of this it says in Sefer Yetzirah, “Ten *sefirot* without what (בלימה), in number like ten fingers, five facing five,” to point out that they are the ends of all that is, as the fingers are the ends of the body; and they are ten, facing the separate intellects.
+Of this it says in *Sefer Yetzirah*, “Ten *sefirot* without what (בלימה), in number like ten fingers, five facing five,” to point out that they are the ends of all that is, as the fingers are the ends of the body; and they are ten, facing the separate intellects.
+
+::: {.biur .en}
+**without what (בלימה)**: one word made of two, בלי (without) and מה (what) {{sy 1.2}}.
+:::
 
 @nefesh 6.4 עד: אלו פועלים ואלו מתנועעים
-And there are ten spheres. Intellects and spheres are like hands and feet: these act, and those are moved.
+And there are ten spheres [of the heavens]. [The intellects and the spheres] are like hands and feet: the first act, and the second are moved.
 
 ::: {.biur}
-**the separate intellects**: intellects without a body. It is the intellects that act, and the spheres that are moved.
+**the separate intellects**: intellects without a body.
 :::
 
 @nefesh 6.4 עד: נשמת חיים
 So too we bless over a good scent. We smell it with the breath of our nostrils, to point to “and He breathed into his nostrils the breath of life” (Genesis 2:7).
 
 @nefesh 6.4 עד: שבנו חול כבתחילה
-And to “He rested and was refreshed” (Exodus 31:17): that an added soul was given to us when Shabbat came in, and it goes out when Shabbat goes out, and parts from us. For its sake we were holy, and when it goes out we are weekday again as at first.
+And to “He rested and was refreshed” (Exodus 31:17): that an added soul was given to us when Shabbat came in, and it goes out when Shabbat goes out, and parts from us. Because of it we were holy, and when it goes out we are weekday again as at first.
 
 ::: {.biur .en}
 **was refreshed**: in Hebrew וינפש, from נפש, “soul.”
@@ -440,7 +466,7 @@ The witness to what I hinted, that weekday and holy share, as the two ה's point
 ### “Today the World Was Conceived”
 
 @nefesh 6.5 עד: וגם כן יום זכרון
-Now the secret of Tishrei and of Nisan, at which the two Sages of Israel, of blessed memory, hinted. It is that the first of Tishrei has as its name the day of Rosh Hashanah; and it is the day of the New Moon; and it is also a Day of Remembrance.
+Now the secret of Tishrei and of Nisan, at which the two Sages of Israel, of blessed memory, hinted, is this: the first of Tishrei has as its name the day of Rosh Hashanah; and it is the day of the New Moon; and it is also a Day of Remembrance.
 
 @nefesh 6.5 עד: אם כבנים ואם כעבדים וכו
 Know that the tradition testifies and says, and cries out in a great, mighty and lofty voice on that very day, in truth: “Today the world was conceived (היום הרת עולם), and today He sets in judgment all that was formed in the world, whether as sons or as slaves.”
@@ -458,7 +484,7 @@ But “today” alone points only to the day on which a person is standing, toda
 I will tell it to you in two more tongues, so that you may know it from them. In the Greek tongue they set the two matters apart. For they call the day a person is in *simero* (שמרו); and any other day, of the days that have passed or that are to come, they never call so, but call it *imera* (אימרא).
 
 @nefesh 6.5 עד: או דיאה בלע"ז
-In the vernacular they call the day a person is in *oggi* (אוגי); and the others, past or to come, they never call so, but call them *jorno* (יורינו), or *dia* (דיאה) in the vernacular.
+In the tongue of the Latins (לע"ז) they call the day a person is in *oggi* (אוגי); and the others, past or to come, they never call so, but call them *jorno* (יורינו), or *dia* (דיאה) in that tongue.
 
 @nefesh 6.5 עד: וכן עשה בכולם
 I have seen that the Targum too explains “Today you are going out” as “this day” (יומא דין), and so also “for as you have seen Egypt today” (Exodus 14:13) as “this day,” and so it did with them all.
@@ -491,7 +517,7 @@ And the time that was made ready from then hangs on the return of man, so that h
 :::
 
 @sitrei 6.10 עד: כי היא קדמה לעולם
-And therefore the seven days of creation were hung upon the ten days of return, to make the world stand upon return, for it came before the world.
+And therefore the seven days of creation were hung upon the ten days of return [from Rosh Hashanah to the Day of Atonement], to make the world stand upon return, for it came before the world.
 
 @sitrei 6.10 עד: בראשית המציאות
 For if there is no return, there is no running. For by running and returning it was that ב"א א"ה ו"ה (God created the heavens and the earth), at the beginning of existence.
@@ -613,17 +639,17 @@ And when you know the secret of מ"ן הפ"ט, you will come to know the secret 
 ### The Two Lights
 
 @nefesh 6.6 עד: והיובלות והשמיטין
-This is a wondrous proof from the Torah, and a great, honored and most awesome secret, by which to establish the truth that the world was made new, as it is in the secret of the sevens and the jubilees and the years of release (שמיטין).
+This is a wondrous proof from the Torah, and a great, honored and most awesome secret, by which to establish the truth that the world was made new, as it is in the secret of the sevens [of years] and the jubilees and the years of release (שמיטין).
 
 ::: {.biur}
 **a wondrous proof**: that we say “today” of that very day.
 :::
 
 @nefesh 6.6 עד: והוא שביעי לחדשים
-The Torah is for a witness that this day we have mentioned is the day of Rosh Hashanah, the day of the New Moon, and it is the seventh of the months.
+The Torah is for a witness that this day we have mentioned is the day of Rosh Hashanah, the day of the New Moon, and [its month] is the seventh of the months.
 
 @nefesh 6.6 עד: ספירות וכ"ב אותיות
-It is known that the year is the companion of the soul, according to Sefer Yetzirah, and so too the world is a companion to them both. The three of them are faithful witnesses: world, year, soul. The three of them are in judgment ten days, for they were formed by ten *sefirot* and twenty-two letters.
+It is known that the year is the companion of the soul, according to *Sefer Yetzirah*, and so too the world is a companion to them both. The three of them are faithful witnesses: world, year, soul. The three of them are in judgment ten days, for they were formed by ten *sefirot* and twenty-two letters.
 
 @nefesh 6.6 עד: ויום הכפורים בי' ימים בו
 Therefore the day of the joy of the Torah is on the twenty-second day of the month of Tishrei, and the Day of Atonement on its tenth day.
@@ -662,7 +688,7 @@ But the hidden sense is the one that we are in, of which the many know nothing: 
 ### The World Made New at Its Times
 
 @nefesh 6.7 עד: עד תשרי שבו משתוים
-From Nisan the day grows strong and the night grows weak, until they reach its utmost measure, and that is the turning of Tammuz. Then the matter turns about, until Tishrei, in which they are equal.
+From Nisan the day grows strong and the night grows weak, until they reach the utmost measure, and that is the turning of Tammuz. Then the matter turns about, until Tishrei, in which they are equal.
 
 @nefesh 6.7 עד: גם בכל שבוע גם בכל חודש
 If so, the world is made new every day, without doubt, as we say in the *Yotzer* prayer, “who makes new every day, always, the Work of Creation,” and also every week and also every month.
@@ -736,7 +762,7 @@ So there are two heads. The head of the year for the months is Nisan, and this i
 | The sun | Tishrei, the head of the year | the turnings, from Nisan |
 
 @nefesh 6.8 עד: כלומר יום הלידה והקפת הפכה
-That is, the day of birth and the circling round to its opposite.
+That is, [the birth and the turning are] the day of birth and the circling round to its opposite.
 
 ::: {.biur}
 **the day of birth and the circling round to its opposite**: with these two he opens the words “birth” and “turning.”
@@ -753,7 +779,7 @@ For so we have said, “the world was conceived”; and there is no doubt that i
 :::
 
 @nefesh 6.8
-Therefore there was given in exchange for Isaac, for a burnt offering, a certain ram that was created from the six days of creation. It is the day of the exchanging of the burnt offering, a burnt offering in place of a burnt offering, “a lamb in its first year for a burnt offering” (Leviticus 12:6), in the secret of the truth of sacrifice.
+Therefore there was given in exchange for Isaac, for a burnt offering, a certain ram that had been created since the six days of creation. It is the day of the exchanging of the burnt offering, a burnt offering in place of a burnt offering, “a lamb in its first year for a burnt offering” (Leviticus 12:6), in the secret of the truth of sacrifice.
 
 @sitrei 6.13 עד: ותוציא לאור משפטנו
 And I say further that we say, “whether as sons or as slaves,” and we say, “If as sons, have mercy on us as a father has mercy on his sons; and if as slaves, our eyes hang upon You, until You favor us and bring out our judgment to the light.”
@@ -768,7 +794,7 @@ And God, blessed be He, has already called us sons and slaves in many places, wh
 And it was said, “My son, My firstborn, is Israel” (Exodus 4:22), and it was said, “Israel, My slave” (Isaiah 41:8).
 
 @sitrei 6.13 עד: אני איה מוראי
-And the difference between the two Malachi explained, when he said, “And if I am a father, where is My honor? And if I am a master, where is the fear of Me?” (Malachi 1:6).
+And Malachi explained the difference between the two, when he said, “And if I am a father, where is My honor? And if I am a master, where is the fear of Me?” (Malachi 1:6).
 
 @sitrei 6.13 עד: הכוללת גם יראה
 He hung honor on the father, as in “Honor your father and your mother” (Exodus 20:12). And one in whom there is no mind cannot honor; and one who has a mind honors out of a love that takes in fear as well.
@@ -799,7 +825,7 @@ And on this foundation you will find a mighty providence over the single ones, a
 
 @none the English says “on this foundation”
 
-> … for whichever single man has attained a greater share of that overflow, by the readiness of his matter and by his practice, the watching over him will be the greater, of necessity, if providence follows the intellect, as I have said. And so divine providence will not be equal over all people, but the watching over one will be greater than over another, as the human wholeness of the one is greater than that of the other. {{moreh 3.18.2}}
+> … for whichever one among men has attained a greater share of that overflow, by the readiness of his matter and by his practice, the watching over him will be the greater, of necessity, if providence follows the intellect, as I have said. And so divine providence will not be equal over all people, but the watching over one will be greater than over another, as the human wholeness of the one is greater than that of the other. {{moreh 3.18.2}}
 
 @sitrei 6.13 עד: בפועל בלי שינוי
 And know that the Creator’s knowledge of us is constant, in act, without change.
@@ -817,7 +843,7 @@ And therefore, as we know Him, so He too knows us; and as we watch over His comm
 ### The Turning and the Return
 
 @nefesh 6.9 עד: שוים מצד אחד
-Therefore we say “today the world was conceived.” So it is the day of the birth, and the day of the conceiving, equal from one side.
+Therefore we say “today the world was conceived.” So it is the day of the birth [of the moon], and the day of the conceiving [of the world], equal from one side.
 
 ::: {.biur}
 **Therefore**: because “it is a day on which the world is with child” {{nefesh 6.8}}.
@@ -832,7 +858,7 @@ Hear, then, its secret. This is why the Sages did not agree with the one who add
 ::: {.biur}
 **the carrying (עיבור)**: carrying a child and adding a month to the year are one word in Hebrew.
 
-**the one who added the leap month in Nisan itself**: King Hezekiah, who added the month to the year on the thirtieth day of Adar, [“since it was fit to be set in Nisan”]{he="הואיל וראוי לקובעו ניסן" at="berakhot 10.2.10"}.
+**the one who added the leap month in Nisan itself**: Adar is the month before Nisan; in a leap year it comes twice. King Hezekiah added the month on the thirtieth day of Adar, and the Sages do not add it on that day, [“since it is fit to be fixed as Nisan”]{he="הואיל וראוי לקובעו ניסן" at="berakhot 10.2.10"}.
 :::
 
 @nefesh 6.9 עד: וכן תשובה בעצמה
@@ -842,7 +868,7 @@ There is no difference between your saying *turning* (תקופה), by the truth 
 As it says, “And the living beings ran and returned like the look of lightning” (Ezekiel 1:14).
 
 @nefesh 6.9 עד: עליה תכלית הכוונה ובחמרה
-It is the soul's returning from one thing to another, and its changing and turning about from thought to thought, in the year, from season to season, until it returns in the last return, on which is the end of the whole intention; and in its bodily matter too.
+It is the soul's returning from one thing to another, and its changing and turning about from thought to thought, in the year, from season to season, until it returns in the final return, toward which the end of the whole intention is directed; and in its bodily matter too.
 
 @nefesh 6.9 עד: כי ממנה לקחת וגו
 As it is written, “And the dust returns to the earth as it was” (Ecclesiastes 12:7), and as God said to Adam, “until you return to the ground, for from it you were taken” (Genesis 3:19).
@@ -903,7 +929,7 @@ Therefore it was said, “And the magicians said to Pharaoh: It is the finger of
 Indeed, that man is the end of the fruits born from the earth is known to all, by tradition and by the intellect; for after man there is no fruit, but only the keeping of his kind always.
 
 @nefesh 6.11 עד: בחלק ב' בפרק מ"ח
-As for single men, there are fixed times for each one of them: by the law of the world, which is natural; and by the law of the tongue, which is of the will, that is, according to his deeds; and also by a matter shared between nature and will, that is, the law of chance, as the Rav, the Rambam, mentioned of it in the second part, in chapter 48.
+As for the single ones of the kind, there are fixed times for each one of them: by the law of the world, which is natural; and by the law of the tongue, which is of the will, that is, according to his deeds; and also by a matter shared between nature and will, that is, the law of chance, as the Rav, the Rambam, mentioned of it in the second part [of the *Guide*], in chapter 48.
 
 @none the English says “single men”
 
@@ -917,7 +943,7 @@ For as coming to be is the cause of passing away, so passing away is the cause o
 
 ### Three Deaths
 
-> Know that of all the near causes, out of which there comes new whatever comes new, there is no difference whether those causes are of the essence and natural, or by choice, or by chance. And I mean by “choice” that the cause of that new thing is the choice of a man … {{moreh 2.48.3}}
+> Know that with all the near causes, out of which whatever comes new comes to be, it makes no difference whether those causes are of the essence and natural, or by choice, or by chance. And I mean by “choice” that the cause of that new thing is the choice of a man … {{moreh 2.48.3}}
 
 > … and chance is of what is left over of nature, as has been explained, and most of it is shared between nature, will and choice. It follows from all this that of what comes of those causes it may be said that God commanded that it be done so, or that He said it should be so. {{moreh 2.48.3}}
 
@@ -932,7 +958,7 @@ Every man is formed by the sharing of these three things, that is, nature, will 
 The death of will alone is the one on which there are justice and judgment.
 
 @nefesh 6.12 עד: שהוא חי בעדה מת
-For the natural one is like the death of old age and what resembles it. It is when the elements are spoiled by pure nature, so that the soul no longer bears their company, and parts from them and goes its way; and then the body, which lives on its account, becomes dead again.
+For the natural one is like the death of old age and what resembles it. It is when the elements are spoiled by pure nature, so that the soul no longer bears their company, and parts from them and goes its way; and then the body, which lives on its account, becomes dead.
 
 ::: {.biur}
 **which lives on its account**: it is from the soul that its life came to it.
@@ -955,7 +981,7 @@ It was already said, “Fathers shall not be put to death for sons, and sons sha
 > … for these “thirteen attributes” are all “attributes of mercy” except one, and it is “visiting the sin of fathers upon sons” (Exodus 34:7) … {{moreh 1.54.9}}
 
 @nefesh 6.13 עד: מוחל וסולח ומכפר
-Know that God punishes only one who has sinned very much. Therefore His measure is “slow to anger, and great in kindness and truth” (Exodus 34:6), and He is “bearing sin and transgression and error” (Exodus 34:7); and facing these are three kinds of atonement: He pardons, He forgives, and He atones.
+Know that God punishes only one who has sinned very much. Therefore His attribute is “slow to anger, and great in kindness and truth” (Exodus 34:6), and He is “bearing sin and transgression and error” (Exodus 34:7); and facing these are three kinds of atonement: He pardons, He forgives, and He atones.
 
 @nefesh 6.13 עד: זכר לשון מיתה
 And in this first verse He mentioned visiting, and did not say plainly that He puts to death, that is, in “visiting the sin of fathers upon sons” (Exodus 34:7), while at the end it says “each man shall be put to death for his own sin” (Deuteronomy 24:16), and mentions the word death.
@@ -973,7 +999,7 @@ And at the end He said, “the year of their visiting” (Jeremiah 11:23). And a
 Sometimes it is for evil and not for death, as He said, “Only you have I known of all the families of the earth; therefore I will visit upon you all your sins” (Amos 3:2).
 
 @nefesh 6.13 עד: ה' אלהיך מיסרך
-That is, I will bring upon you many evil troubles until you turn back in return. It is like what he said, “As a man disciplines his son, the LORD your God disciplines you” (Deuteronomy 8:5).
+That is, I will bring upon you many evil troubles until you return [to God]. It is like what he said, “As a man disciplines his son, the LORD your God disciplines you” (Deuteronomy 8:5).
 
 @nefesh 6.13 עד: שהם אצלו ית' חול
 For He has already said that this is, for some, for good and for providence: He said, “Only you have I known of all the families of the earth” (Amos 3:2). This is a great secret in the difference of providence between Israel, who are holy to Him, and the other nations of the world, who are before Him, blessed be He, weekday.
@@ -1001,7 +1027,7 @@ The like of this came too with Saul and Amalek, when He said, “I have visited 
 
 ### Amalek
 
-> And Amalek, who was the first to fight with the sword, his remembrance He said to wipe out with the sword … {{moreh 3.41.22}}
+> And as for Amalek, who was the first to fight with the sword, He said to wipe out his remembrance with the sword … {{moreh 3.41.22}}
 
 @nefesh 6.13 עד: מתחת השמים לא תשכח
 God commanded us, “Remember what Amalek did to you” (Deuteronomy 25:17), and said as well, “You shall wipe out the remembrance of Amalek from under heaven; do not forget” (Deuteronomy 25:19).
@@ -1020,10 +1046,12 @@ So too [He] said to Moses that He Himself would wipe out his remembrance, as it 
 It is written, “The LORD’s war is with Amalek from generation to generation” (Exodus 17:16).
 
 @nefesh 6.13 עד: והוא עמ לק וקל
-And from “heaven for height and the earth for depth (לעמק)” (Proverbs 25:3) comes the number of the secret of Amalek (עמלק). For his way is crooked (מעוקל) and spoiled (מקולקל), and he is עמ לק and קל (light).
+And from “heaven for height and the earth for depth (לעמק)” (Proverbs 25:3) comes the number of the secret of Amalek (עמלק). For his way is crooked (מעוקל) and spoiled (מקולקל), and he is עמ לק and קל (of no weight).
 
 ::: {.biur}
 **for depth (לעמק)**: these are the letters of עמלק.
+
+**עמ לק**: the name cut in two: עם, “a people,” and לק. And לק turned about is קל.
 :::
 
 @nefesh 6.13 עד: ואת עמו לפי חרב
@@ -1033,12 +1061,12 @@ Therefore it was said, “And Joshua weakened Amalek and his people by the edge 
 The secret was, “When Moses raised his hand, Israel prevailed, and when he let his hand down, Amalek prevailed” (Exodus 17:11).
 
 @nefesh 6.13 עד: פרישן בצלו
-Therefore “his hands were faith (אמונה) until the sun went down” (Exodus 17:12). And Onkelos translated, “spread out in prayer.”
+Therefore “his hands were faith (אמונה) until the sun went down” (Exodus 17:12). And Onkelos translated [in the Targum], “spread out in prayer.”
 
 @none the English says “spread out in prayer”
 
 @nefesh 6.13
-It tells of the passing away of Amalek's power: Moses would lift his palms upward to annul him by his known prayer, which is called faith. For faith is not the thing that is said with the mouth, but the thing that is pictured in the soul, as the Rav mentioned in chapter 49 of the first part.
+It tells of the passing away of [Amalek's] power: [Moses] would lift his palms upward to annul him by his known prayer, which is called faith. For faith is not the thing that is said with the mouth, but the thing that is pictured in the soul, as the Rav mentioned in chapter 49 of the first part [of the *Guide*].
 
 ### The Shofar and the Ram
 
@@ -1054,7 +1082,7 @@ So the secret of visiting and remembering has already been explained to you: tha
 :::
 
 @nefesh 6.14 עד: לפני רוב עם
-It is in the passing of the sons of God before a multitude of people.
+And this is when the sons of God pass before a multitude of people.
 
 ::: {.biur}
 **the sons of God**: “And the sons of God came to stand before the LORD, and the Satan also came among them” (Job 1:6).
@@ -1070,8 +1098,12 @@ The Targum of ram (איל) is *imera* (אימרא): “And behold, a ram, behind
 @nefesh 6.14 עד: ולהבריח את עזזאל ממנו
 For this we blow the shofar on Rosh Hashanah, on that very day, and it is the horn, to accuse the Satan and to drive Azazel away from us.
 
+::: {.biur .en}
+**Azazel**: on the Day of Atonement lots are cast upon two goats, “one lot for the LORD and one lot for Azazel” (Leviticus 16:8).
+:::
+
 @nefesh 6.14 עד: רוח קרנות המזבח
-The secret of ram (איל) is strength: “my strength (אילותי), hurry to help me” (Psalms 22:20). The secret of horn (קרן) is the side of the horns of the altar.
+The secret of ram (איל) is strength: “my strength (אילותי), hurry to help me” (Psalms 22:20). The secret of horn (קרן) is the side (רוח) of the horns of the altar.
 
 @nefesh 6.14 עד: על קרנותיו אחת בשנה
 “And Aaron shall make atonement on its horns once a year” (Exodus 30:10).
@@ -1091,19 +1123,23 @@ In four years there is an added day for the sun, by the power (כח) of the year
 And know that on Rosh Hashanah we blow the shofar with three kinds of blast.
 
 @sitrei 6.13 עד: והיא מנקודה לנקודה
-They are the blast (תקיעה), in this form, which is long like a straight line –––– , and it goes from point to point.
+They are the blast (תקיעה), in this form, which is long like a straight line ––––, and it goes from point to point.
 
 @sitrei 6.13 עד: היא שווה לראשונה
-And next, three broken blasts (שברים), in this form, in three lines, equal and straight, and shorter than the first blast; and this is their form: – – – . And next, a blast like this –––– , and this last form is equal to the first.
+And next, three broken blasts (שברים), in this form, in three lines, equal and straight, and shorter than the first blast; and this is their form: – – –. And next, a blast like this ––––, and this last form is equal to the first.
 
 @sitrei 6.13 עד: מספר כולם ו' תקיעות
-And I make known to you further that there is the form of a blast like this –––– , and the form of three broken blasts like this – – – , and the form of a trembling blast (תרועה) سسس . And next, a blast like the first –––– . And I make known to you further that there is the form of a blast like this –––– , and the form of a trembling blast like this سسس , and next a blast like the first, like this –––– . And the number of them all comes to six blasts.
+And I make known to you further that there is the form of a blast like this ––––, and the form of three broken blasts like this – – –, and the form of a trembling blast (תרועה) سسس. And next, a blast like the first ––––. And I make known to you further that there is the form of a blast like this ––––, and the form of a trembling blast like this سسس, and next a blast like the first, like this ––––. And the number of them all comes to six blasts.
 
 @sitrei 6.13 עד: שנקראו ו' שברים
 And two kinds of blasts that are joined and equal, the one close to the other, and these are called six broken blasts.
 
 @sitrei 6.13 עד: וסימן הכל תש"ת תשר"ת תר"ת
 And two kinds of blasts that are joined more than all, and that hurry in their motion more than all, and these are called two trembling blasts. And the sign of all of them is תש"ת תשר"ת תר"ת.
+
+::: {.biur .en}
+**תש"ת תשר"ת תר"ת**: ת is *tekiah* (תקיעה), the blast; ש is *shevarim* (שברים), the broken blasts; ר is *teruah* (תרועה), the trembling blast.
+:::
 
 @sitrei 6.13
 And do not be troubled by their order, and do not be troubled either by the number of the many blasts, for all of them follow after one intention, and it is this.
@@ -1162,7 +1198,7 @@ And so too the commandment: the root of its being is in this world, and the root
 And therefore a man is bound to do the commandment, which is a first being, and he is bound also to understand its secret, because that is a second being, everlasting.
 
 @sitrei 6.14
-And then the one who keeps a commandment will uphold the root of the Torah and of the commandment, and will live the life of eternity, like the life of the One who commands the commandment. And the one who is commanded will cleave, by means of the commandment, to the everlasting commandment, and he too will become everlasting and constant.
+And then the one who keeps a commandment will uphold the root of the Torah and of the commandment, and will live life eternal, like the life of the One who commands the commandment. And the one who is commanded will cleave, by means of the commandment, to the everlasting commandment, and he too will become everlasting and constant.
 
 @none the English tells the One who commands from the one who is commanded
 
@@ -1194,7 +1230,7 @@ And this is the secret of the device that the Creator, blessed be He, made for u
 :::
 
 @sitrei 6.15 עד: נקודת ה"א באויר ה
-And that it is of a ram (איל) is to make known that it is in the hand (לאל ידו) of the hearer, if he wishes to hear. And his power hangs, whether it will go out to act or not, as in the secret of the hanging of the point of the letter ה in the air of the ה.
+And that it is of a ram (איל) is to make known that it is in the power of the hand (לאל ידו) of the hearer, if he wishes to hear. And his power hangs, whether it will come out into act or not, as in the secret of the hanging of the point of the letter ה in the air of the ה.
 
 ::: {.biur}
 **the hanging of the point of the letter ה in the air**: the left leg of the letter ה hangs, and does not touch its roof.
@@ -1245,7 +1281,7 @@ And if his moon grows weak and is lacking, it goes on and is lacking more; and i
 And from this you will understand the making holy of the month, and also the making new of the holy, and the visiting and the remembering. And you will understand their saying, of blessed memory, “Bring an atonement for Me, because I made the moon smaller” (Chullin 60b).
 
 @sitrei 6.15 עד: כל שתה תחת רגליו
-And that this is a brightness that flows from God, blessed be He, upon man, by means of the upper beings, we know from its saying, “And You made him lack but a little of God, and with glory and majesty You crown him; You make him rule over the works of Your hands; You have set all beneath his feet” (Psalms 8:6-7).
+And that this is a brightness that flows from God, blessed be He, upon man, by means of the upper beings, you will know from its saying, “And You made him lack but a little of God, and with glory and majesty You crown him; You make him rule over the works of Your hands; You have set all beneath his feet” (Psalms 8:6-7).
 
 @sitrei 6.15 עד: עלו"ל תח"ת הרו"ח
 And its secret is as the secret of “and under His feet, like a work of sapphire stone” (Exodus 24:10), which is like “exile” and “freedom,” as in the secret of חרות על הלוחת (engraved upon the tablets), which is עלול תחת הרוח (an effect beneath the spirit).
@@ -1277,7 +1313,7 @@ And he wakes him again, and says to him, “Do you not remember, when we were in
 And he tells him many more signs, and with each and every sign he wakes him, and brings him near to remembering what he forgot.
 
 @sitrei 6.15 עד: שוכח ולא שוכח זוכר ולא זוכר
-As they said of one who dozes, that it is such a one as, when they remind him, he remembers. And he is asleep and not asleep, awake and not awake, whose meaning is that he forgets and does not forget, remembers and does not remember.
+As [the Sages] said of one who dozes: he is one who, when he is reminded, remembers. And he is asleep and not asleep, awake and not awake; and the meaning is that he forgets and does not forget, remembers and does not remember.
 
 @none the English says what the Aramaic says
 
@@ -1305,13 +1341,13 @@ For “The LORD’s war is with Amalek from generation to generation” (Exodus 
 ### The Horn Is Kingship
 
 @nefesh 6.14 עד: אילי מואב
-Ram (איל) too is from the language of kingship: “the rams (אילי) of Moab” (Exodus 15:15).
+Ram (איל) is also from the language of kingship: “the rams (אילי) of Moab” (Exodus 15:15).
 
 @nefesh 6.14 עד: וירם קרן למשיחו
 Horn (קרן) too is a word for kingship: “and He will raise the horn of His anointed” (1 Samuel 2:10).
 
 @nefesh 6.14 עד: מזרע יצחק היחיד
-If so, when it says “the one with the horns” (Daniel 8:20), it points to four kingdoms, which hang and stand in judgment until the passing of the seed of Abraham that comes from the seed of Isaac, the only one.
+If so, when it says “the one with the horns” (Daniel 8:20), it points to four kingdoms, which hang and stand in judgment until the seed of Abraham that comes from the seed of Isaac, the only one, passes over.
 
 ::: {.biur}
 **the one with the horns**: from the vision of Daniel: “The ram that you saw, the one with the horns, is the kings of Media and Persia” (Daniel 8:20).
@@ -1404,13 +1440,13 @@ This is the secret of His saying, “a day for a year, a day for a year, you sha
 And He had already said, “by the number of the days in which you spied out the land” (Numbers 14:34).
 
 @nefesh 6.15 עד: מדה כנגד מדה
-It is a divine measure, which is called among us a squared measure, measure for measure.
+It is a divine measure, which is called among us a squared measure (מדה מרובעת), measure for measure.
 
 @nefesh 6.15 עד: שבע על חטאתיכם
 So too the attribute of justice is seven for one, as it says, “and I will discipline you seven times more for your sins” (Leviticus 26:18).
 
 @nefesh 6.15 עד: השבועה בדין הארץ
-This wording comes four times in the matter of the curses, as I revealed in the secret of the fourfold. The sin is for the annulling of the [seventh] in the law of the land.
+This wording comes four times in the matter of the curses, as I revealed in the secret of the square (הרבוע). The sin is for the annulling of the [seventh] in the law of the land.
 
 ::: {.biur}
 **the annulling of the [seventh]**: that they annulled the seventh year, in which the land is to be let alone.
@@ -1428,6 +1464,10 @@ He said of this further, “because, indeed because, they despised My judgments 
 >
 > For when providence is absent, [a man] is abandoned, and is left a target for all that may come and befall him, and his good and his evil are by chance … {{moreh 1.23.3}}
 
+::: {.biur .en}
+**the Shechinah**: God’s presence, dwelling in a place.
+:::
+
 @nefesh 6.15 עד: שם לו חק ומשפט
 The secret of statute and judgment (חוק ומשפט) is the root of the whole Torah: “There He set for him a statute and a judgment” (Exodus 15:25).
 
@@ -1439,7 +1479,7 @@ Our Sages, of blessed memory, said: Shabbat and laws, they were commanded (אי�
 :::
 
 @nefesh 6.15 עד: כי זה חק הנפש
-Statute (חוק) is a word for a thing, the engraving (חקיקה) of faith in the soul; for this is the statute of the soul.
+Statute (חוק) is a word for a thing engraved: the engraving (חקיקה) of faith in the soul; for this is the statute of the soul.
 
 @nefesh 6.15 עד: אם בחקותי תלכו
 Therefore He began by saying, “If you walk in My statutes” (Leviticus 26:3).
@@ -1460,7 +1500,7 @@ In the return He said nothing but remembering: “And I will remember My covenan
 Because the secret is in Rosh Hashanah, which is a day of remembrance of the going out of Egypt, it was not needed to mention remembering for Isaac; and we were bound to say, “Remember us for life.”
 
 ::: {.biur}
-**it was not needed to mention remembering for Isaac**: in the verse “I will remember” is not said of Isaac, for his powers are in the hand of his sons’ sons, [“who blow the shofar of a ram on Rosh Hashanah”]{he="שהם תוקעים בשופר של איל בראש השנה" at="maf 4.6"}.
+**it was not needed to mention remembering for Isaac**: in the verse “I will remember” is not said of Isaac, for his powers are in the hand of his son’s sons, [“who blow the shofar of a ram on Rosh Hashanah”]{he="שהם תוקעים בשופר של איל בראש השנה" at="maf 4.6"}.
 :::
 
 @nefesh 6.17 עד: בינו ובין בני ישראל
@@ -1476,7 +1516,7 @@ As it comes of Shabbat: “Between Me and the children of Israel it is a sign fo
 Already before it He had said that it is an everlasting covenant: “And the children of Israel shall keep the Shabbat, to make the Shabbat through their generations, an everlasting covenant” (Exodus 31:16).
 
 @nefesh 6.17 עד: ככל בשר אשר על הארץ
-But the covenant of the rainbow is between God and every living soul, and it is as all flesh that is on the earth.
+But the covenant of the rainbow is between God and every living soul, with all flesh that is on the earth (Genesis 9:16).
 
 @nefesh 6.17 עד: הרי ע
 For the nations are seventy, and Israel are facing them all, for they are sixty myriads; and ten of them are holy: so, seventy.
@@ -1539,7 +1579,7 @@ And [אף] is that by which God frightened His people: “I too (אף) will do t
 “And I too (אף) will walk with you by chance” (Leviticus 26:24), “and I too (אף) will discipline you” (Leviticus 26:28).
 
 ::: {.biur}
-**by chance**: “if you think of them that they are chance, I will add to you of that chance” {{nefesh 36.5}}.
+**by chance**: He says of the troubles, “if you think of them that they are chance, I will add to you of that chance” {{nefesh 36.5}}.
 :::
 
 @nefesh 6.18 עד: בעונות אבותם אתם ימקו

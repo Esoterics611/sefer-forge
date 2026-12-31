@@ -1,6 +1,6 @@
 # The Throne
 
-<style>.nusach p { line-height: 1.5 !important; } .src { line-height: 1.46 !important; } .biur { line-height: 1.42 !important; margin-bottom: 3.6mm !important; } .nusach { margin-bottom: 3mm !important; } .grid + .src { break-before: page !important; }</style>
+<style>.nusach p { line-height: 1.5 !important; } .src { line-height: 1.46 !important; } .biur { line-height: 1.42 !important; margin-bottom: 3.6mm !important; } .nusach { margin-bottom: 3mm !important; } .grid + .src + .biur + .nusach { break-before: page !important; }</style>
 
 ### A Throne That Encompasses, and a Throne That Is Encompassed
 

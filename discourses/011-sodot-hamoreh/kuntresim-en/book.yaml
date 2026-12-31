@@ -99,8 +99,6 @@ backs:
       - at: sitrei 6.13
         text: "Everyone who loves fears, and not everyone who fears loves"
         breaks: ["and not"]
-      - at: nefesh 6.18
-        text: "As He strikes with אף, so He heals with אף"
     qr: "qr-sefer-forge.svg"
     brand: "Sefer Forge"
     tagline: "The inner Torah, explained with precision and studied with life"

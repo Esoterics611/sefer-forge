@@ -65,3 +65,4 @@ em { hyphens: none; }
 /* there is no bold italic: a word in italics inside the heavy type is set in the regular one */
 .nusach em, strong em { font-weight: normal; }
 th em { font-style: normal; }
+.biur:has(+ table) { break-after: avoid; }
