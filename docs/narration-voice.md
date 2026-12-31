@@ -25,3 +25,5 @@ It says Rambam, Maimonides, Abulafia, Belshazzar, mene, tekel by themselves, and
 
 ## Not known
 No one but Ronnie judges how it sounds. Tried and measured: Ryan and Aiden (Aiden goes up and down more). Not tried: ElevenLabs and Google (they need a key), Chatterbox (its makers are said to have stopped).
+
+A whole reading alone: `--read`. The way of a whole video: `docs/video-workflow.md`.

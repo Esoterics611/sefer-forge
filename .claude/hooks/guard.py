@@ -239,7 +239,8 @@ def main() -> int:
                       "permissionDecisionReason": "The lexicon has errors; correct them, then save: " + "; ".join(wrong)[:900]}}, ensure_ascii=False))
                 return 0
         rec = re.search(r"build-narration\.py[^;&|]*?(\S+\.yaml)", cmd)
-        if rec and not re.search(r"--(?:script|names|frame|thumbnail|preview|sample|say)\b", cmd):     # a recording: of a narration written for the ear, only one a listener stays with (2026-12-31)
+        many = re.search(r"--sample\s+(?:\$\(|\d+(?:,\d+){3})", cmd)            # a "sample" of more than three chapters is a recording (2026-12-31)
+        if rec and (many or not re.search(r"--(?:script|names|frame|thumbnail|preview|sample|say)\b", cmd)):     # a recording: of a narration written for the ear, only one a listener stays with (2026-12-31)
             m = re.search(r"^script:\s*(\S+)", (ROOT / rec[1]).read_text(encoding="utf-8"), re.M) if (ROOT / rec[1]).is_file() else None
             r = m and subprocess.run([sys.executable, str(ROOT / "scripts" / "check-listen.py"), str(ROOT / m[1]), "--listener"], cwd=ROOT, capture_output=True, text=True, timeout=50)
             if r and r.returncode:

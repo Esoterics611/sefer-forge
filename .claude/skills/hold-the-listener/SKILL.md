@@ -47,3 +47,5 @@ Opening on the text's own words, 45 at most; our sentences up to 26 words, any s
 address, bracket or Hebrew letter in what is spoken (letters are for the screen); none of the forms in `prompts/listen-academic.yaml` (where it is written, pointing about in the book, the lecture, the pitch); nothing said again; every picture with
 its reason, no decoration, and a notice of each stretch over four minutes with no picture; the length asked for. חיי הנפש as printed fails it in 93 places. **It cannot hear whether a thing grips: 0 errors is the floor, step 5 is the test.** Trials: `python scripts/plant-errors.py listens`.
 A new way of losing him that Ronnie names goes into the yaml the same day.
+
+The whole way of a video, from the book to YouTube, with what went wrong before: `docs/video-workflow.md`.

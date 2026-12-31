@@ -660,6 +660,26 @@ def _part(job) -> str:
     return path
 
 
+def _die_with_parent():
+    """A build that is stopped takes its workers with it (2026-12-31: four of them went on drawing an old version for half an hour, and slowed all the rest)."""
+    try:
+        import ctypes
+        import signal
+        ctypes.CDLL("libc.so.6").prctl(1, signal.SIGKILL)
+    except OSError:                                         # not Linux
+        pass
+
+
+def _whole_part(job):
+    """A part that is there is whole: it takes its name only when it is finished."""
+    to = Path(job[5])
+    if not to.exists():
+        half = to.with_name("half-" + to.name)
+        _part((*job[:5], str(half), *job[6:]))
+        half.rename(to)
+    return str(to)
+
+
 def video(data: Path, plan: dict, end: float, wav: Path, out: Path, loudnorm: str, fps: int = FPS, jobs: int = 0, only: tuple | None = None) -> Path:
     """The whole, or with `only` (from, to) one stretch of it, in seconds."""
     from concurrent.futures import ProcessPoolExecutor
@@ -669,10 +689,16 @@ def video(data: Path, plan: dict, end: float, wav: Path, out: Path, loudnorm: st
     step = max(fps * 8, min(fps * 60, math.ceil((total - first) / jobs)))
     tmp = out.parent / (out.stem + "-parts")
     tmp.mkdir(exist_ok=True)
-    work = [(str(data), plan, end, a, min(total, a + step), str(tmp / f"{i:03}.mp4"), fps) for i, a in enumerate(range(first, total, step))]
+    folder = ROOT / plan["pictures"] if plan.get("pictures") else None        # a part is kept under the print of all it was made from: a build that was stopped goes on where it stood
+    made = [data, Path(__file__), *sorted((ROOT / "animation").glob("*.py")), *(sorted(folder.glob("*.py")) if folder else [])]
+    key = hashlib.sha256(b"".join(x.read_bytes() for x in made) + json.dumps(plan, sort_keys=True, default=str).encode()).hexdigest()[:12]
+    work = [(str(data), plan, end, a, min(total, a + step), str(tmp / f"{key}-{i:03}.mp4"), fps) for i, a in enumerate(range(first, total, step))]
+    for x in tmp.glob("*.mp4"):
+        if not x.name.startswith(key):
+            x.unlink()
     done = []
-    with ProcessPoolExecutor(jobs, mp_context=multiprocessing.get_context("spawn")) as ex:
-        for path in ex.map(_part, work):
+    with ProcessPoolExecutor(jobs, mp_context=multiprocessing.get_context("spawn"), initializer=_die_with_parent) as ex:
+        for path in ex.map(_whole_part, work):
             done.append(path)
             print(f"  drawn {min(total - first, len(done) * step) / fps / 60:.1f} of {(total - first) / fps / 60:.1f} minutes", flush=True)
     (tmp / "list.txt").write_text("".join(f"file '{Path(x).resolve()}'\n" for x in done), encoding="utf-8")
@@ -705,7 +731,7 @@ def thumbnail(plan: dict, out: Path) -> Path | None:
 
 
 def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
-    """scripts/build-narration.py <plan with script:> [--script | --names | --sample 1,5 [--clip] | --preview 12.5,40 | --video | --heard | --thumbnail]"""
+    """scripts/build-narration.py <plan with script:> [--script | --names | --read | --sample 1,5 [--clip] | --preview 12.5,40 | --video | --heard | --thumbnail]"""
     script = ROOT / plan["script"]
     out = ROOT / bn.OUT / plan_path.stem
     out.mkdir(parents=True, exist_ok=True)
@@ -715,8 +741,15 @@ def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
     pieces = read(script)
     names = [p["text"] for p in pieces if p["kind"] == "chapter"]
     only = [int(x) for x in argv[argv.index("--sample") + 1].split(",")] if "--sample" in argv else None
+    if only and len(set(only)) >= len(names):               # every chapter: it is the narration itself (2026-12-31: a whole film was drawn under the name of a sample)
+        only = None
     if only:
         pieces = [p for p in pieces if p["chapter"] + 1 in only]
+    lock = out / "building"                                 # one build of a plan at a time: two read and drew the same film side by side
+    if not {"--script", "--names", "--preview"} & set(argv):
+        if lock.exists() and lock.read_text().isdigit() and Path(f"/proc/{lock.read_text()}").exists() and int(lock.read_text()) != os.getpid():
+            sys.exit(f"  {plan_path.stem}: a build of it is running already (process {lock.read_text()}); stop it first")
+        lock.write_text(str(os.getpid()))
     lines_ = [f"# {p['text']}" if p["kind"] == "chapter" else f"({(plan.get('speakers') or {}).get(p['kind'], '')}) {p['text']}".replace("() ", "")
               for p in pieces if talks(p) or p["kind"] == "chapter"]
     (out / "script.txt").write_text("\n\n".join(lines_) + "\n", encoding="utf-8")
@@ -744,6 +777,8 @@ def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
     bn.write_audio(samples, RATE, wav)
     said = sum(len(p["words"]) for p in pieces if "words" in p)
     print(f"  {wav}  ({end / 60:.1f} minutes, {said / end * 60:.0f} words a minute, voice {plan['reader']['speaker'] if plan.get('reader') else plan['voice']})")
+    if "--read" in argv:                                    # the voice alone; the drawing is asked for apart
+        return
     if "--heard" in argv:
         d, w0, w1 = heard(wav, pieces, min(end, 240))
         x = sorted(abs(i[0]) for i in d)

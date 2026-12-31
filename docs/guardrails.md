@@ -69,6 +69,9 @@ these rules to protect me from you in the future." Read at the start of every se
 33. A word of the old translators is first asked: does it mean this today? (`glossary/false-friends.yaml`.) Silence over such a word misleads more than silence over a strange one.
 34. After corrections the whole is read again, not only what was corrected.
 35. A check's result is read **before** the work is saved or sent, not after.
+36. **Long work is done once.** What it stands on is settled and tried on a small piece first; the words are frozen before the building; one heavy job at a time, the one nearest to being published first; what
+    is finished goes out the same hour. (2026-12-31: three films read aloud three times over, workers of a stopped job slowing everything, a film finished for half an hour and reported as an hour away.
+    Ronnie: "you wasted way too much time doing things over and over and over again". The table of what happened: `docs/video-workflow.md`.)
 
 ## The critical review: what every piece of writing goes through
 
