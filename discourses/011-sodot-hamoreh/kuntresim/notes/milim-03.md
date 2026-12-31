@@ -52,6 +52,6 @@ what is taken from it is looked up again here. The order of the pamphlet follows
 ## Not found, and left with nothing under it on the page
 - **"המתגלגל מן ה"ה"** (סתרי תורה 5.9): that ט"מ and ה"ה are together the letters of המטה is counted, and his next words are "וא"ת המט"ה הז"ה"; that he means this is a reading.
 - **"הו"א הו"א"** (5.6): it may only say that the two are the very same one; it stands also in 13.10, unexplained. **"סוד ההפוך הידוע"** (5.10): nearest is אוצר עדן גנוז 2.48, "ראש התנין הפך זנבו".
-- **"בארבע מלכיות"** with the ladder (5.9; elsewhere only חיי הנפש 6.14). **"והנה מגן"**, **"הכסא של שלש רגלים"** (5.4). **"שהיא עולם האוירי"** (חיי הנפש 5.7).
+- **"בארבע מלכיות"** with the ladder (5.9; elsewhere only חיי הנפש 6.14). **"והנה מגן"** (5.4). (**"הכסא של שלש רגלים"**: found 2026-12-31 by the critic of the English: the three are the Fathers, and David is "שהוא רגל רביעי למרכבת האבות" {{sitrei 13.9}}.) **"שהיא עולם האוירי"** (חיי הנפש 5.7).
 - "וזה בנפש האדם לבדו" (חיי הנפש 5.3): it may close only the second of the three answers.
 - פרקי דרבי אליעזר ה is not in the library: the words stand in his text.

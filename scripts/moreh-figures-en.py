@@ -94,7 +94,8 @@ def english(svg: str, words: dict[str, str], keep: tuple = ()) -> str:
 def camps():
     w = {"מחנה הלויים": "the Levites", "תוך המחנות": "within the camps", "צפון": "north", "דרום": "south", "מזרח": "east", "מערב": "west",
          "דגל דן": "banner of Dan", "דגל יהודה": "banner of Judah", "דגל ראובן": "banner of Reuben", "דגל אפרים": "banner of Ephraim"}
-    return english(F.camps(), {**w, **{"פני " + k: "face of " + ("an " if v in ("eagle", "ox") else "a ") + v for k, v in FACES.items()}})
+    svg = english(F.camps(), {**w, **{"פני " + k: "face of " + ("an " if v in ("eagle", "ox") else "a ") + v for k, v in FACES.items()}})
+    return svg.replace('font-size="18.6"', 'font-size="16.2"')         # “face of an eagle” is wider than the Hebrew: room in its box
 
 
 def mazalot():

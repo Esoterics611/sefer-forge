@@ -374,7 +374,7 @@ def chapter_html(md: Path, over: str | None, pictures: bool = True) -> tuple[str
     text = text.replace("سسس", B.WAVE)                 # the trembling blast of the shofar, as he draws it
     text = B.REF.sub(lambda r: f"[({small(cite(r[1], r[2], r[3]))})]{{.cite}}", text)
     text = re.sub(r'\[(“[^”]*”)\]\{he="[^"]*" at="(\w+) ([\d.]+)(?:-[\d.]+)?"\}', lambda m: f"{m[1]} [({small(cite(m[2], m[3]))})]{{.cite}}", text)
-    body = subprocess.run(["pandoc", "-f", "markdown", "-t", "html5", "--wrap=none"], input=text, capture_output=True, text=True, check=True).stdout
+    body = subprocess.run(["pandoc", "-f", "markdown-implicit_header_references", "-t", "html5", "--wrap=none"], input=text, capture_output=True, text=True, check=True).stdout
     body = re.sub(r" (…|\.\.\.)(?=[\s<.,”])", "\u00a0\\1", body)       # the mark of words left out never opens a line by itself
     body = re.sub(r"⟨(.*?)⟩", r'<span class="eq">\1</span>', body)
     body = re.sub(r"<colgroup>.*?</colgroup>", "", body, flags=re.S)

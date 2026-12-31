@@ -4,22 +4,22 @@
 <text x="235.0" y="183.0" font-size="13.1" text-anchor="middle" font-family="EB Garamond, serif" fill="#444">within the camps</text>
 <rect x="177" y="8" width="116" height="76" fill="white" stroke="#111" stroke-width="0.9"/>
 <text x="235.0" y="28.0" font-size="13.1" text-anchor="middle" font-family="EB Garamond, serif" fill="#444">north</text>
-<text x="235.0" y="51.0" font-size="18.6" text-anchor="middle" font-family="EB Garamond, serif" fill="#111" font-weight="bold">face of a man</text>
+<text x="235.0" y="51.0" font-size="16.2" text-anchor="middle" font-family="EB Garamond, serif" fill="#111" font-weight="bold">face of a man</text>
 <text x="235.0" y="73.0" font-size="14.6" text-anchor="middle" font-family="EB Garamond, serif" fill="#111">banner of Dan</text>
 <line x1="235" y1="84" x2="235" y2="131" stroke="#777" stroke-width="1"/>
 <rect x="346" y="127" width="116" height="76" fill="white" stroke="#111" stroke-width="0.9"/>
 <text x="404.0" y="147.0" font-size="13.1" text-anchor="middle" font-family="EB Garamond, serif" fill="#444">east</text>
-<text x="404.0" y="170.0" font-size="18.6" text-anchor="middle" font-family="EB Garamond, serif" fill="#111" font-weight="bold">face of a lion</text>
+<text x="404.0" y="170.0" font-size="16.2" text-anchor="middle" font-family="EB Garamond, serif" fill="#111" font-weight="bold">face of a lion</text>
 <text x="404.0" y="192.0" font-size="14.6" text-anchor="middle" font-family="EB Garamond, serif" fill="#111">banner of Judah</text>
 <line x1="346" y1="165" x2="293" y2="165" stroke="#777" stroke-width="1"/>
 <rect x="177" y="246" width="116" height="76" fill="white" stroke="#111" stroke-width="0.9"/>
 <text x="235.0" y="266.0" font-size="13.1" text-anchor="middle" font-family="EB Garamond, serif" fill="#444">south</text>
-<text x="235.0" y="289.0" font-size="18.6" text-anchor="middle" font-family="EB Garamond, serif" fill="#111" font-weight="bold">face of an eagle</text>
+<text x="235.0" y="289.0" font-size="16.2" text-anchor="middle" font-family="EB Garamond, serif" fill="#111" font-weight="bold">face of an eagle</text>
 <text x="235.0" y="311.0" font-size="14.6" text-anchor="middle" font-family="EB Garamond, serif" fill="#111">banner of Reuben</text>
 <line x1="235" y1="246" x2="235" y2="199" stroke="#777" stroke-width="1"/>
 <rect x="8" y="127" width="116" height="76" fill="white" stroke="#111" stroke-width="0.9"/>
 <text x="66.0" y="147.0" font-size="13.1" text-anchor="middle" font-family="EB Garamond, serif" fill="#444">west</text>
-<text x="66.0" y="170.0" font-size="18.6" text-anchor="middle" font-family="EB Garamond, serif" fill="#111" font-weight="bold">face of an ox</text>
+<text x="66.0" y="170.0" font-size="16.2" text-anchor="middle" font-family="EB Garamond, serif" fill="#111" font-weight="bold">face of an ox</text>
 <text x="66.0" y="192.0" font-size="14.6" text-anchor="middle" font-family="EB Garamond, serif" fill="#111">banner of Ephraim</text>
 <line x1="124" y1="165" x2="177" y2="165" stroke="#777" stroke-width="1"/>
 </svg>
