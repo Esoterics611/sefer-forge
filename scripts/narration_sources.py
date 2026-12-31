@@ -54,7 +54,28 @@ def sources(plan: dict) -> str:
             sys.exit(f"sources: the chapters are {chapters}")
         return "\n".join(["Sources, chapter by chapter:"] + [f"• {c}: " + "; ".join(r) + "." for c, r in plan["sources"].items()] + ([plan["sources_note"]] if plan.get("sources_note") else []))
     full = written(plan, False)
-    return full if len(full.encode()) < 3700 else written(plan, True)
+    if len(full.encode()) < 3700:
+        return full
+    brief = written(plan, True)
+    return brief if len(brief.encode()) < 3300 else joined(brief)
+
+
+def joined(brief: str) -> str:
+    """For a video of an hour: chapters that stand one after another on the same secret are one line, "from … to …", with all their places (2026-12-31: part three, 5795 bytes)."""
+    out, last = [], None
+    for x in brief.split("\n"):
+        m = re.match(r"• (.+?): CH (3?[^,]*(?:, opening)?), p\. (\d+)(?:-(\d+))?(?:; (.*?))?\.$", x)
+        if not m:
+            out.append(x)
+            last = None
+            continue
+        name, sec, a, z, rest = m[1], m[2], int(m[3]), int(m[4] or m[3]), [r for r in (m[5] or "").split("; ") if r]
+        if last and last["sec"] == sec:
+            last.update(to=name, a=min(last["a"], a), z=max(last["z"], z), rest=last["rest"] + [r for r in rest if r not in last["rest"]])
+        else:
+            last = dict(name=name, to=None, sec=sec, a=a, z=z, rest=rest)
+            out.append(last)
+    return "\n".join(x if isinstance(x, str) else f"• {x['name']}{' … ' + x['to'] if x['to'] else ''}: " + "; ".join([f"CH {x['sec']}, p. {x['a']}" + (f"-{x['z']}" if x["z"] > x["a"] else ""), *x["rest"]]) + "." for x in out)
 
 
 def written(plan: dict, short: bool) -> str:

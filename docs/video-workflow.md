@@ -46,7 +46,9 @@ The record is `booklets/narration/youtube.yaml`. All are public, each with its p
 | Prophecy (23:46) | public, https://youtu.be/ds-KFBJY9lk |
 | The Explicit Name (23:46) | public, https://youtu.be/j2mdPpnSPjk |
 | The Life of the Soul: Part Two (43:06) | public, https://youtu.be/OXh_eDIKwyE |
-| The Life of the Soul: Part Three (59½ min, to the end of the book) | voice read, film being drawn; then steps 8 to 11. If this line still says so: `python -u scripts/build-narration.py booklets/narration/the-life-of-the-soul-part-three.yaml`, and on from step 8 |
+| The Life of the Soul: Part Three (59:42, to the end of the book) | public, https://youtu.be/QdHi7D2-jYw |
+
+**The Life of the Soul is finished** (Ronnie: "if the Life of the Soul is done, we can rest for now"). Not read in any video: five short chapters, 2, 7, 11, 22 and 23, about 3% of the book; told to Ronnie, who can ask for them.
 
 **Next**, each for Ronnie to say:
 1. The shorts for Instagram and TikTok: `docs/shorts-plan.md`, "Start here". Ronnie wanted this in a new session.

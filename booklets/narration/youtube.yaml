@@ -144,6 +144,7 @@ queue:
 - prophecy    # up 2026-12-31
 - the-explicit-name    # up 2026-12-31
 - the-life-of-the-soul-part-two    # up 2026-12-31
+- the-life-of-the-soul-part-three    # up 2026-12-31
 playlists:
   en: PLHmoqTnaBo-E
   fr: PLC9BzDyQnm5U
@@ -316,8 +317,14 @@ uploaded:
     id: OXh_eDIKwyE
     date: '2026-12-31'
     playlist: true
-    public: true
     length: '43:06'
+    public: true
+  the-life-of-the-soul-part-three:
+    id: QdHi7D2-jYw
+    date: '2026-12-31'
+    playlist: true
+    public: true
+    length: '59:43'
 days:
   '2026-11-01':
     units: 8752
@@ -344,5 +351,5 @@ days:
     units: 3400
     uploads: 2
   '2026-12-31':
-    units: 7786
-    uploads: 4
+    units: 9793
+    uploads: 5
