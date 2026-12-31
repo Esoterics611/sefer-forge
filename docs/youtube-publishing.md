@@ -177,7 +177,9 @@ Ronnie, 2026-12-31: "optimize the video description and include a link to the wo
 From YouTube's own pages, by a search of 2026-12-31: [descriptions](https://support.google.com/youtube/answer/12948449), [titles](https://support.google.com/youtube/answer/12340300), [chapters](https://support.google.com/youtube/answer/9884579).
 A link in a description can be pressed only when the channel has "advanced features" (Studio, Settings, Channel, Feature eligibility: [links](https://support.google.com/youtube/answer/13748639)).
 
-6. **Only the videos in the record are ever touched.** The channel also holds Ronnie's own private videos from years ago, of the family too: "all videos" means the episodes made here (`uploaded:` in the record), never the channel whole.
+6. **The thumbnail is one of the video's own pictures** (Ronnie, 2026-12-31: "Picture thumbnails"), its strongest moment, the title large under it and nothing else: `thumb: {picture: <name>, at: <seconds from its start>}` in the plan,
+   made with the video or by `build-narration.py <plan> --thumbnail`; looked at small, as on a phone, before it goes up. The plain title card stays inside the video, and on the plans with no `thumb:`.
+7. **Only the videos in the record are ever touched.** The channel also holds Ronnie's own private videos from years ago, of the family too: "all videos" means the episodes made here (`uploaded:` in the record), never the channel whole.
 
 ## Limits, and the upgrades for later
 

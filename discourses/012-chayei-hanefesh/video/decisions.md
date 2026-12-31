@@ -28,3 +28,5 @@ Ronnie's to do: make it public in YouTube Studio, and add the captions (`narrati
 - **All the episodes public** (Ronnie, 2026-12-31: "make all videos public"): the six of ours still private were made public the same day, and `privacy: public` is now the setting, for part two as well. Ronnie’s older private videos on the channel (family, drafts) were not touched. The same message: speed before three doubtful words of the voice in Prophecy (to, tekel, peres): not checked further.
 
 - **Prophecy is on the channel, public** (2026-12-31): https://youtu.be/ds-KFBJY9lk, 23:46, 14 chapters, 18 pictures. Each picture looked at in three frames; the whole voice against the text by Whisper; loudness -16.8. On the book’s page of the site, and in the details of the first video.
+
+- **Thumbnails: a picture from the video, the title under it** (Ronnie, 2026-12-31: "Picture thumbnails"): the lightning; the wheel of the Name; for part two, the flame of Yah.

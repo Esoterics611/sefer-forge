@@ -14,6 +14,7 @@ about: >
   and who goes out of the prison house.
 tags: ["Abraham Abulafia", "Abulafia", "Chayei HaNefesh", "The Life of the Soul", "Maimonides", "Rambam", "Guide for the Perplexed", "Kabbalah", "Hebrew letters", "gematria", "soul", "Jewish wisdom", "read along"]
 hashtags: "#Abulafia #Kabbalah #Rambam"
+thumb: {picture: the flame of Yah, at: 12}      # the moment of the video on its thumbnail, the title under it
 search: "Kabbalah in English"          # after the title and the series, in the title on YouTube
 read:                     # the work on the site, in the first lines of the details (docs/youtube-publishing.md)
   work: chayei-hanefesh

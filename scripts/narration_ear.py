@@ -654,11 +654,35 @@ def video(data: Path, plan: dict, end: float, wav: Path, out: Path, loudnorm: st
     return out
 
 
+def thumbnail(plan: dict, out: Path) -> Path | None:
+    """`thumb: {picture: <name>, at: <seconds from its start>}` (Ronnie, 2026-12-31: "Picture thumbnails"): that moment of the finished video, and the title large under it. Nothing else is written there: it is seen small."""
+    from PIL import Image, ImageDraw, ImageFont
+    want = plan.get("thumb")
+    if not want or not (out / "video.mp4").exists():
+        return None
+    p = next((p for p in json.loads((out / "narration.json").read_text(encoding="utf-8")) if p["kind"] == "picture" and p["text"].partition("|")[0].strip() == want["picture"]), None)
+    if p is None:
+        sys.exit(f"  thumb: no picture “{want['picture']}”")
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{p['start'] + want['at']:.2f}", "-i", str(out / "video.mp4"), "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+    f = Image.frombytes("RGB", (W, H), raw).crop((0, 0, W, 850)).resize((1280, 567), Image.LANCZOS)
+    im = Image.new("RGB", (1280, 720), f.getpixel((4, 562)))
+    im.paste(f, (0, 0))
+    size, d = 124, ImageDraw.Draw(im)
+    while d.textlength(plan["title"], font=(ty := ImageFont.truetype(str(FONT / "EBGaramond-Regular.ttf"), size))) > 1080:      # the corner under it is for YouTube's length of the video
+        size -= 4
+    d.text((640, 630), plan["title"], font=ty, fill=(246, 226, 178), anchor="mm")
+    im.save(out / "thumbnail.jpg", quality=94)
+    return out / "thumbnail.jpg"
+
+
 def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
-    """scripts/build-narration.py <plan with script:> [--script | --names | --sample 1,5 [--clip] | --preview 12.5,40 | --video | --heard]"""
+    """scripts/build-narration.py <plan with script:> [--script | --names | --sample 1,5 [--clip] | --preview 12.5,40 | --video | --heard | --thumbnail]"""
     script = ROOT / plan["script"]
     out = ROOT / bn.OUT / plan_path.stem
     out.mkdir(parents=True, exist_ok=True)
+    if "--thumbnail" in argv:                               # of a video already made; it never builds one
+        print(f"  {thumbnail(plan, out) or 'no thumb: in the plan, or no video.mp4 to take it from'}")
+        return
     pieces = read(script)
     names = [p["text"] for p in pieces if p["kind"] == "chapter"]
     only = [int(x) for x in argv[argv.index("--sample") + 1].split(",")] if "--sample" in argv else None
@@ -731,3 +755,5 @@ def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
         starts = [(0.0 if i == 0 else p["start"], p["text"]) for i, p in enumerate(q for q in pieces if q["kind"] == "chapter")]
         (out / "chapters.txt").write_text("".join(f"{bn.stamp(t, srt=False)} {c}\n" for t, c in starts), encoding="utf-8")
     print(f"  {video(data, plan, end, wav, out / ('sample.mp4' if only else 'video.mp4'), bn.LOUDNORM)}")
+    if not only:
+        thumbnail(plan, out)

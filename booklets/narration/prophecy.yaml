@@ -15,6 +15,7 @@ about: >
 tags: ["Abraham Abulafia", "Abulafia", "prophecy", "Chayei HaNefesh", "Maimonides", "Rambam", "Guide for the Perplexed", "Kabbalah", "Hebrew letters", "Daniel", "Jewish wisdom", "read along"]
 hashtags: "#Abulafia #Kabbalah #Rambam"
 privacy: public           # Ronnie, 2026-12-31, asked for this video: "Prophecy public"
+thumb: {picture: the wheel of the Name, at: 57}      # the moment of the video on its thumbnail, the title under it
 search: "Kabbalah in English"          # after the title and the series, in the title on YouTube
 read:                     # the work on the site, in the first lines of the details (docs/youtube-publishing.md)
   work: chayei-hanefesh

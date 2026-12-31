@@ -21,6 +21,7 @@ about: >
   in a man remains, what it lives by, and what never comes apart.
 tags: ["Abraham Abulafia", "Abulafia", "Chayei HaNefesh", "The Life of the Soul", "Maimonides", "Rambam", "Guide for the Perplexed", "Kabbalah", "soul", "Jewish wisdom", "read along"]
 hashtags: "#Abulafia #Kabbalah #Rambam"
+thumb: {picture: the lightning, at: 20.43}      # the moment of the video on its thumbnail, the title under it
 search: "Kabbalah in English"          # after the title and the series, in the title on YouTube
 read:                     # the work on the site, in the first lines of the details (docs/youtube-publishing.md)
   work: chayei-hanefesh
