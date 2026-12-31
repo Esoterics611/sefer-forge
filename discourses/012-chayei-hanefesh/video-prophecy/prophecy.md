@@ -13,11 +13,15 @@ A 29.3: And who is the fool who would not run from death, once he knew what deat
 
 This is Rabbi Abraham Abulafia. He left his birthplace in Spain, and went from place to place to find the secrets of the Torah. What he writes of here is how a man comes to prophecy.
 
+[picture: they run from life | a great light stands there and the small ones run from it, each dimmer the farther it has come, and one after another they are out]
+
 A 29.3: Most people do not choose life. They run from it, and choose for themselves the life of an hour.
 
 A 29.3: They are very busy, and they go to great trouble, to put themselves to death before their time; and they leave their money to others, perhaps to those who hate them, perhaps to their children.
 
 A 29.3: And so they forget life eternal, until they go back to the darkness from which they were created.
+
+[dark]
 
 # When Shall I Rise?
 
@@ -51,7 +55,11 @@ A 29.2: And you know that when a man is hungry, it is not right for him to say: 
 
 A 29.2: He should be glad with whatever food comes to his hand in its time. So do with wisdom. If you hunger for it, and thirst for it, take your fill of what is to be found.
 
+[picture: he would fly for bread | one small light runs from town to town over a dark country, and when no town has bread for it it rises, and looks for bread from the air]
+
 A 29.3: If the food of your body were kept from you, you would not bear it. You would cry out to God, and to people, to feed you. You would run from city to city. And if you could fly in the air, you would fly, to look for your food on every side.
+
+[dark]
 
 A 29.3: If God helps you to see this, and to believe it, and to follow it with all your strength, then no weakness will hold you back from wisdom, and no poverty, and no exile; not even if you were in prison.
 
@@ -125,7 +133,11 @@ R 2.37.6: And one to whom that greater measure has come must call to men, whethe
 
 R 2.37.6: And so you find Jeremiah. When he was shamed by those who rebelled and did not believe, he tried to close up his prophecy, and not to call them to the truth that they despised. And he could not bear it.
 
+[picture: fire in the bones | a fire is shut in behind dark ribs, and it is kept down, and it grows, until the ribs are only lines in the light of it]
+
 R 2.37.6: And he said: I will not speak of Him, and I will say no more in His name. And it was in my heart like a burning fire, shut up in my bones; and I am weary of holding it in, and I cannot.
+
+[dark]
 
 And one who is not sent? Abulafia speaks of him.
 
@@ -275,10 +287,18 @@ A 29.10: And there is no doubt that for you it will be like something pictured i
 
 A 29.10: But when you test, and turn the letters, and grasp it from yourself, your mind will not be confused, and nothing at all will be in doubt.
 
-A 29.10: But you must grow used to this little by little, running and returning, as I have commanded you. And if you keep this commandment of mine in your heart: The Lord bless you, and keep you.
+A 29.10: But you must grow used to this little by little, running and returning, as I have commanded you.
+
+[picture: the threefold blessing | three words, and under them five, and under them seven: the blessing is seen to grow line by line, which no translation can keep]
+
+A 29.10: And if you keep this commandment of mine in your heart: The Lord bless you, and keep you.
 
 A 29.10: If you love it with all your heart: The Lord make His face shine upon you, and be gracious to you.
 
 A 29.10: If you ask for mercy upon it always, with all your might: The Lord lift up His face to you, and give you peace.
+
+[dark]
+
+[picture: the watered garden | a spring opens in dry ground and does not stop, and as far as its water comes the ground is alive]
 
 A 29.10: And if you understand, and make your ways prosper, you will be like a watered garden, and like a spring whose waters do not fail.

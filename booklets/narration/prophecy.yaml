@@ -31,6 +31,16 @@ holds:                    # seconds a picture stands before the words, and alone
   delight and plague: [1.2, 3.0]
   the writing on the wall: [2.0, 3.5]
   the seven steps: [1.8, 4.0]
+verses:                   # for the details of the video: the verses and the words of the Sages, chapter by chapter
+  When Shall I Rise?: ["cf. Exodus 1:14, 5:18"]
+  The Fruit That Fell: ["Bereshit Rabbah (the fallen fruit)", "Genesis 37:34-35"]
+  A Thousand in the House: ["Psalms 90:12"]
+  Fire in the Bones: ["Jeremiah 20:9"]
+  The Root: ["Shevuot 35a (the Names that are not erased)", "Deuteronomy 22:7"]
+  "One Word, Many Words": ["Deuteronomy 4:24", "Exodus 19:18"]
+  Run and Return: ["Proverbs 25:16 (the honey)", "Sefer Yetzirah (running and returning; delight and plague)"]
+  The Writing on the Wall: ["Daniel 5:1-30"]
+  Awake: ["Numbers 6:24-26", "Isaiah 58:11"]
 speakers: {A: "Abulafia", R: "The Rambam"}
 say:
   Abulafia: Ahboo-lahfia

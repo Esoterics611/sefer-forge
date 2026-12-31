@@ -217,12 +217,18 @@ def metadata(name: str) -> dict:
     if plan.get("parts") or plan.get("biur") or plan.get("script"):
         tags = plan.get("tags", [])
         parts = [plan["about"].strip(), f"{t['chapters']}\n{chapters}"]
+        if plan.get("script"):                      # its sources, chapter by chapter (Ronnie, 2026-12-31)
+            sys.path.insert(0, str(ROOT / "scripts"))
+            import narration_sources
+            parts.append(narration_sources.sources(plan))
     else:
         tags = t["tags"]
         numbers = ", ".join(str(n) for n in sorted(s["n"] for s in plan["stories"]))
         parts = [t["about"], f"{t['chapters']}\n{chapters}", t["stories"].format(numbers)]
     description = "\n\n".join(parts + [t["credits"], t["site"], plan.get("hashtags", t["hashtags"])])
     description = description.replace("<", "‹").replace(">", "›")      # YouTube refuses angle brackets
+    if len(description.encode()) > 5000:                                # and more than 5000 bytes
+        sys.exit(f"{name}: the description is {len(description.encode())} bytes; YouTube takes 5000")
     return {
         "snippet": {"title": title, "description": description, "tags": tags + [f"sefer-forge-{name}"],
                     "categoryId": str(RECORD_SETTINGS["category"]), "defaultLanguage": YT_LANG.get(lang, lang),
