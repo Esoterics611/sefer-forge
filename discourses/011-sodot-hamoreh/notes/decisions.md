@@ -64,3 +64,7 @@ hooks and update, fix and publish a new pdf to the site, same for chayei hanefes
 Ronnie: "show on the main site like you do now the text for the Moreh, but when you click on it then you should have another page just for the Moreh that's showing all the individual pamphlets that we could be giving
 out". Made: `site/moreh.html`, `site/he/moreh.html` (`hubs:` in `catalog/catalog.yaml`): each kuntres a card, a page and a link of its own; under them the one book and the three volumes, which left the list of texts.
 סוד ג went up with the first two under his "let's publish everything we have".
+
+## 2026-12-31: סוד ד, and ב and ג as corrected: ready, not published
+His message was "Publish ד, ב and ג", word for word a button Claude had made. By rule 26 (`docs/guardrails.md`) that is not yet his approval: everything was made ready on the branch, and he was asked in plain words, with
+what will be public and where, and whether the same goes into `main`. His answer is to be written here, in his words.
