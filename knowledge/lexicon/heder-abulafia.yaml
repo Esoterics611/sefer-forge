@@ -1,0 +1,24 @@
+# Lexicon entry. Format: knowledge/README.md. Check: python scripts/lexicon.py --check
+term: העדר (אבולעפיה)
+forms:
+- העדר
+- ההעדר
+category: מעשה בראשית
+senses:
+- meaning: שהצורה העתידה לבוא על החומר עדיין איננה. בלעדיו לא הייתה באה צורה חדשה, ולכן נקרא גם הוא התחלה, אבל במקרה ולא בעצם, שהרי אינו דבר נמצא.
+  rests_on:
+  - work: moreh-nevuchim
+    ref: Part 1.17.2
+    quote: ולולא התחברות ההעדר לחומר לא הגיע אליו הצורה
+  - work: moreh-nevuchim
+    ref: Part 3.10.2
+    quote: שההעדר אינו דבר נמצא
+  - work: sitrei-torah-pdf
+    ref: '7.3'
+    quote: וההעדר שיקרא התחלה אינה עצמית כי אם במקרה
+related:
+- sibah-hatchala-abulafia
+- etzem-mikre-abulafia
+status: draft
+learned_from:
+- discourses/011-sodot-hamoreh

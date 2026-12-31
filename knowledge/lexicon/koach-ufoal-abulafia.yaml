@@ -5,6 +5,8 @@ forms:
 - בכח
 - בפועל
 - בפעל
+- כח קרוב
+- כח רחוק
 category: מעשה בראשית
 senses:
 - meaning: 'שלושה מיני כח: מה שעדיין איננו; מי שמוכן לקבל; ומה שנמצא בפועל מצד עצמו, ובכח מצד זולתו, כאור לעין שאינה מוכנה.'
@@ -12,6 +14,18 @@ senses:
   - work: chayei-hanefesh-pdf
     ref: '18.10'
     quote: הכח השלישי הוא הנמצא בפעל מעצמו, ובכח מזולתו
+- meaning: מה שבכח הוא מה שמזומן לצאת לפועל אם לא ימנעוהו מונעים. מי שאין בטבעו הכנה אינו נקרא "בכח". יש כח רחוק ויש כח קרוב, כסופר מהיר בשעה שאינו כותב.
+  rests_on:
+  - work: sitrei-torah-pdf
+    ref: '18.4'
+    quote: מפני שהוא מזומן לצאת לפועל אם לא ימנעוהו מונעים
+  - work: sitrei-torah-pdf
+    ref: '18.4'
+    quote: יחלק לשני חלקים, והם כח רחוק וכח קרוב
+  - work: moreh-nevuchim
+    ref: Part 3.51.17
+    quote: והוא דומה בעת ההיא לסופר המהיר בשעה שאינו כותב
 status: draft
 learned_from:
 - discourses/012-chayei-hanefesh
+- discourses/011-sodot-hamoreh

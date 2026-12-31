@@ -156,6 +156,10 @@ How Abulafia is read in general: `discourses/009-chochmat-hatzeruf/course/unders
   נפח; 354 = חבור צמח = רוח בצמח (this last is ours: he sets the words side by side without marks, "ושניהם חיבור צמח רוח בצמח").
 - Not settled: "כ"ו פעמים הפעולה בידו" (st 7.4).
 - Sefaria's text of mn 2.30.1, 2.30.4 and 2.30.7 repeats a line; the passage printed steps around it.
+- (2026-12-31, for the pamphlet) The turn of the secret, st 7.6: the active intellect is for us "פועלו", "צורה", "תכלית": the three causes the Rambam gives to God and the world (m 1.69.3). What remains of a man
+  remains because "כל מתקיים יש לו מקיים". The hindrances are causes too (7.3), as he who takes one away is said to act (st 18.6).
+- st 7.3 "ולא יושכל בו מניין נספר, אבל יאמר בו עילה וסבה" is the Rambam's sixteenth premise (m 2.0.22). "בכח קרוב" (7.7): st 18.4; the scribe who is not writing, m 3.51.17. "רב הליחה": the infant's wet eyes, st 18.7.
+- Open: "אב השכל", "כ"ו פעמים הפעולה בידו", "עצם בחור" (`kuntresim/notes/milim-05.md`).
 
 ## א, סוד ו: מלאך ושכל (cn 8, st 8)
 - Angel is messenger: every power, every body, every being but Him, "ואפילו השד" (cn 8.2; mn 2.6.2, 2.6.4; the Satan among "בני האלהים", 3.22.8).
