@@ -11,5 +11,7 @@
 | 2026-12-31 | A title before the first line | "it should have the title", "nothing fancy" | Ronnie |
 | 2026-12-31 | Where it is published | the existing channel ("let's publish to this channel, less hassle"), once he has watched it whole and says so | Ronnie |
 | 2026-12-31 | The voice a little slower (0.92 for 0.95) and more silence between the lines | he heard the sample: "looks good" | |
+| 2026-12-31 | The finished video (37:40) goes on his existing channel, as it is | "post it to my channel as is now go" | Ronnie |
 
-Nothing goes to YouTube without his own words.
+Nothing goes to YouTube without his own words. Given for this video on 2026-12-31 (above): it need not be asked again. **Not up yet**: no YouTube key was set in the session. He uploads it in YouTube Studio, or, once the
+keys are in the environment, `python scripts/youtube-publish.py publish --build --extra the-life-of-the-soul` (it goes up private; he makes it public), then the captions by hand.
