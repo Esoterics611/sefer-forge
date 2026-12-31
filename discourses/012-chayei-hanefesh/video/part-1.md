@@ -14,7 +14,13 @@ A 1.17: And the lesser is all that stands against it. It is the seeking of power
 
 A 1.17: These are not natural, and they are not needed. They are excess. They do harm, and they put the soul to death; and they do not give life to the body either. And so all of them are evil.
 
+A 10.11: Most men have held back from asking to know God, and they were lazy in the search for wisdom. They took some things on faith, and stood still there, with what they had received when they were small.
+
+A 10.11: So it was with their prayers, which have great wisdoms in them. They thought it was enough for a man to say them with his mouth, with no picture in the intellect, and no knowledge added day by day. As if they had never seen the words of the prophets: Seek Me, and live.
+
 This is Rabbi Abraham Abulafia. He left his birthplace in Spain, and went from place to place to find the wisdom of the Torah and its secrets.
+
+A 1.16: My heart woke me, for the honor of the God of my father, who put His spirit within me. And the spirit of the Lord spoke in me, to write this book, to give life by it to the understanding soul, on whom are the hope and the waiting.
 
 A 1.17: I called this book The Life of the Soul, because one who wants to reach that life in truth will reach it here, as he looks into its secrets with an intellect set in order.
 
@@ -32,13 +38,13 @@ The Rambam, Maimonides, tells why there is never enough of it.
 
 R 3.12.7: The things that are needed are few, and they have an end. What is excess has no end. If you crave to have your cups of silver, is it not finer that they be of gold? And others have made them of sapphire.
 
-R 3.12.7: And the fool never leaves his pain and his sighing, because he cannot have the excess that some other man has.
+R 3.12.7: And the fool never leaves his pain and his sighing, because he cannot have the excess that some other man has. He goes over the sea for it, and serves kings for it. And when harm meets him on those roads, he complains of the judgment of God.
 
 And he tells of two men who have to serve the body, one free and one a slave.
 
-R 3.8.4: The free man is like one with whom the king was angry, and ordered him to carry dung from place to place, to shame him. He tries with all his strength to hide. Perhaps he will move a little of it, to a place close by, so that no one will see him.
+R 3.8.4: A king was angry with a man, and ordered him to carry dung from place to place, to shame him. If the man is free, he tries with all his strength to hide. Perhaps he will move a little of it, to a place close by, so that no one will see him.
 
-R 3.8.4: But the slave is glad of it. He sees that no heavy load was put on him. He throws his whole body into the dung, and dirties his face and his hands. He carries it in the open, and he laughs, and claps his hands.
+R 3.8.4: But if he is a slave, he is glad of it. He sees that no heavy load was put on him. He throws his whole body into the dung, and dirties his face and his hands. He carries it in the open, and he laughs, and claps his hands.
 
 A 1.2: But He before whom every knee will bow saw that gold was working me with crushing labor.
 
@@ -90,9 +96,7 @@ A 10.2: All these are wondrous things, and each of them has to be settled by pro
 
 A 10.2: And because this is the first root of faith, and of the wisdom of man, I called the whole of this book The Life of the Soul.
 
-This is what he says of the soul that searches.
-
-A 1.16: She alone is given over to God. She is the soul that remains, and she is kept forever.
+A 1.16: And the soul that searches out her own secret: she alone is given over to God. She is the soul that remains, and she is kept forever.
 
 A 1.16: For she knows that the greatness, and the might, and the splendor are the Lord’s. And she was sold to Him as a maidservant.
 
@@ -120,15 +124,25 @@ A 1.16: Because he plotted to break the covenant of faith. He denied the words o
 
 A 1.16: They gave right explanations of them, and bore witness that they are more precious than pearls, and than every kind of stone. And the pearls of God, who will not hold them holy?
 
-There is another man, and he asks for God by name.
+There is another man.
 
 A 1.16: He seeks the honored and awesome Name, to find Him, and to know Him, and to serve Him with all his soul and all his might. He will receive delight from Him. And he will refute the words of the one who says: He is not.
 
-A 1.16: And every man who truly seeks those pearls, and searches for them for the honor of his Maker, and explains them rightly, makes them new out of his heart at every hour.
+A 1.16: And everyone who truly seeks those pearls: he searches for them for the honor of his Maker, and explains them rightly, and makes them new out of his heart at every hour.
 
 A 1.16: He writes them down, for a remembrance and for a name. And day after day he whispers them in the ears of those who understand.
 
 A 1.16: That man alone is always with God, and he is everlasting in the Name.
+
+The Rambam says what it is to be with God.
+
+R 3.51.18: When a man turns his thought to God, and rejoices in what he has grasped, no kind of evil can befall that man then; for he is with God, and God is with him.
+
+R 3.51.18: But when he takes his thought away from God, he is parted from God, and God is parted from him. And then he lies open to every evil that may find him.
+
+R 3.51.17: The one who has never known God is like a man in the dark, who has seen no light at all. The one whose whole mind is on what he knows is like a man in the bright light of the sun.
+
+R 3.51.17: And the one who knows, and is busy with other things, is like a man on a cloudy day: the sun does not shine on him, because of the cloud between it and him.
 
 # Days of Delight
 
@@ -154,7 +168,7 @@ Abulafia says what the delight is in.
 
 A 18.3: The last reward, the true one, is the life of the World to Come. The delight of the soul is in cleaving to God: to the splendor of the Shechinah, which is the light of the intellect that overflows from the Creator.
 
-A 18.3: And this is not a cleaving of body to body, near or far, above or below, to the right or to the left. It is a cleaving of knowledge, of the one who knows to the everlasting One who is known, blessed be His name.
+A 18.3: And this is not a cleaving of body to body, near or far, above or below, to the right or to the left. It is a cleaving of knowledge. The one who knows cleaves to the One who is known, the Everlasting, blessed be His name.
 
 # The Fruit That Holds the Tree
 
@@ -181,6 +195,8 @@ A 1.17: The Rambam grasped that most of the hints in his book will be understood
 A 1.17: And he taught us that from one to whom God has granted knowledge, it is not right to hide those hints in any way.
 
 A 1.17: They should be handed on, as the occasion comes, in writing or by mouth, lest the wisdom be lost to one who is fit for it.
+
+A 4.6: Of this Solomon said: Stolen waters are sweet, and bread of secrets is pleasant. For the secrets of the Torah are said in a whisper, and they become known to the intellect by much thought.
 
 The Rambam was afraid of this loss. He wrote of what he had come to understand:
 
@@ -210,7 +226,7 @@ A 12.4: When she cleaves to the intellect, and separates from the body, she and 
 
 How can two be one thing? The Rambam shows it with a tree.
 
-R 1.68.3: When a man has understood the form of this tree, the intellect that he now has in act is the form of the tree. They are not two things.
+R 1.68.3: When a man has understood the form of the tree in front of him, the intellect that he now has in act is the form of the tree. They are not two things.
 
 R 1.68.4: The intellect, the one who understands, and what is understood are always one and the same thing.
 
@@ -252,11 +268,15 @@ A 3.3: But when you see by the intellect what he is, that is the true engraving.
 
 So there is a man like the one in the water, and a man in truth. They have two names, and both of them were in the verse.
 
-A 3.3: For the last two joinings, of imagination and of intellect, the Torah wrote likeness and image, because both of them are hidden things.
+A 3.3: For imagination and for intellect the Torah wrote likeness and image, because both of them are hidden things.
 
 A 3.3: One of them is natural, and that is the likeness. The other is divine, and that is the intellect, which is called image.
 
-A 3.4: The meaning of image is the form of the intellect. The meaning of likeness is the imagining of knowledge. Understand this.
+And so the Rambam reads the verse.
+
+R 1.1.9: Man was singled out by a thing most wondrous in him, and nothing else on the earth has it: the grasp of the intellect. No sense is used in it, and no act of the body, neither hand nor foot.
+
+R 1.1.9: And because of this, because of the divine intellect that cleaves to him, it was said of man that he is in the image of God and in His likeness; and not that God is a body, and has a figure.
 
 # Lightning
 
@@ -280,7 +300,11 @@ R 0.12: And even that small light, which shines on us, is not constant. It glimm
 
 R 0.13: And there are those who never saw a light, not for one day. They grope in the night. All of the truth is hidden from them, for all that it is so plain to see.
 
-Ezekiel saw a great fire, and out of the fire a color that he called chashmal. Abulafia says who this is.
+Ezekiel saw a great fire, and in it four living beings, and each of them had the face of a man. They bore a throne. And on the throne was a likeness, like the look of a man.
+
+A 3.3: Man, in truth, has degrees below the throne and above the throne. He is among the living beings that bear the throne, and he is among those who sit upon the throne.
+
+And in the fire there was a color that Ezekiel called chashmal. Abulafia says who this is.
 
 A 3.3: It is the living being that speaks. He is called chashmal: a living being that utters and speaks. His color is like the color of chashmal, bright and giving light.
 
@@ -314,6 +338,8 @@ R 1.2.5: And when he rebelled, and turned to the cravings of his imagination and
 
 R 1.2.5: The eyes of both of them were opened, and they knew that they were naked. It does not say: they saw. What he saw before is what he saw after. No blindness was taken off his eyes. But a new thing had come into him, and he called ugly what he had not called ugly before.
 
+R 1.2.7: He had been free to eat of what is pleasant, at rest and in safety. And when his craving grew, and he ran after his pleasures, and ate what he was warned not to eat, all of it was withheld from him. And he had to eat the poorest of food, and even that after toil and trouble.
+
 Two trees stood in that garden, and Abulafia says what grows on each.
 
 A 3.4: Good and evil are born from the tree of knowledge, and they are grasped through accepted opinions. True and false are born from the two trees together, from the tree of life and from the tree of knowledge.
@@ -326,7 +352,7 @@ A 3.4: If Israel are the hosts of the Lord, then Moses their king is as God, and
 
 As God in this one thing: that the one weighs as much as the many.
 
-A 3.4: The kind, and the many who are parts of the kind, were created in a divine likeness. For they are like the hosts above and below.
+A 3.4: Man as a kind, and the many who are parts of the kind, were created in a divine likeness. For they are like the hosts above and below.
 
 A 3.4: And the one man who is singled out is the man of understanding, or the prophet, the father and first master of the whole kind. He is the one who was created in the image of God. For he alone is a likeness of the First Cause, among the hosts.
 
@@ -350,19 +376,29 @@ R 1.7.3: Whoever has not reached this form is not a man, but an animal in the sh
 
 R 1.7.3: The intellect and the thought were made ready in him for a wholeness that he did not reach. He uses them for every kind of scheme that brings evil, and gives birth to harm, as if he were a thing that looks like a man, or mimics him.
 
-A 4.5: This one murders, and that one is murdered, and the two of them are equal brothers. And Cain’s sin will be forgiven him, though it is too great to bear.
+A 4.5: This one murders, and that one is murdered, and the two of them are equal brothers.
+
+A 3.2: Whoever sheds the blood of man, by man shall his blood be shed. And the Torah gave the reason: that man was created in the image of God.
+
+A 4.5: And Cain’s sin will be forgiven him, though it is too great to bear.
 
 A 4.5: Abel is a shepherd. His powers are his flock, for he leads them like a flock. He is alive, and all his powers are alive with him. He is the younger in time, and the greater in rank.
 
-A 4.5: And his brother is a living slave, and he serves a dead thing. All his powers are dead during his life, but they grow.
+A 4.5: And his brother is a living slave, and he serves a dead thing.
 
-The dead thing is the ground he worked. What he has in him feeds and grows, as it does in a plant.
+The ground he worked.
+
+A 4.5: All his powers are dead during his life, but they grow.
+
+It is the life of a plant.
 
 A 4.5: And his food is the grass of the field in which his brother was killed.
 
-Abel is dead, and Cain is a wanderer. Then a third is born.
+A 4.5: And the curse of Cain is: A wanderer and a drifter you will be on the earth. It is like: From roaming the earth, and from walking about in it.
 
-A 4.5: In Seth existence was kept, because he was born in the image of God, and in His likeness. As it says: And he fathered in his likeness, in his image, and he called his name Seth. The name is from the word for foundation.
+So the Satan answers, when God asks him where he comes from. Abel is dead, and Cain wanders. Then a third is born.
+
+A 4.5: In Seth the existence of the world was kept, because he was born in the image of God, and in His likeness. As it says: And he fathered in his likeness, in his image, and he called his name Seth. The name is from the word for foundation.
 
 R 1.7.3: To all the sons who came before him, the human form did not come in truth. But when Adam had taught Seth, and given him understanding, and he was found whole with the wholeness of man, it was said of him: He fathered in his likeness, after his image.
 
@@ -386,17 +422,23 @@ A 4.5: The serpent has no nearness to Adam, and there is no speech between them.
 
 Eve here is the body and its cravings. Adam is the intellect.
 
+R 3.8.2: How wondrous is what Solomon said in his wisdom, when he likened matter to a harlot who is a man’s wife. She is never without a husband, and she is always looking for another man, to put him in her husband’s place.
+
 R 3.8.3: All the crimes of man, and his sins, follow only from his matter, and not from his form.
 
 A 3.3: He will put venom and filth into her, when she eats of the tree of the knowledge of good and evil. And she will give her husband Adam to eat. And by the counsel of the serpent, both of them will die.
 
-In the story of Job the Rambam found how far the rider’s power goes.
+A 4.6: And the woman defeats the serpent at first, and he defeats her in the end.
+
+R 2.30.22: How wondrous is the bond of the serpent with Eve, of his seed with her seed, in head and heel: that she defeats him at the head, and he defeats her at the heel.
+
+At its beginning a craving can still be driven off. Once it is a habit, it is hard to part from. And in the story of Job, the Rambam found how far the rider’s power goes.
 
 R 3.22.4: There is a man who is not shaken when he loses his money, but the death of his children makes him tremble, and kills him with grief. And there is a man who will bear even that; but the pains of the body, no one who feels can bear.
 
 R 3.22.6: The Satan was given rule over all these earthly things, and he was held back from the soul. This is what was said to him: Only guard his soul.
 
-R 3.22.6: And I have already told you that this is said of the thing that remains of a man after death. That is the thing over which the Satan has no rule.
+R 3.22.6: And I have already told you that soul is the name of the thing that remains of a man after death. That is the thing over which the Satan has no rule.
 
 A 3.3: And if a man stands at Mount Sinai, the filth of the serpent will cease from him. And if it bites him, it will not kill him, for he has taken from the tree of life, and eaten of it.
 
@@ -404,11 +446,9 @@ A 3.3: And if a man stands at Mount Sinai, the filth of the serpent will cease f
 
 A 4.6: A man envies everyone, except his son and his student.
 
-A 4.6: And for this the Sages would hand it on to their sons and to their students, once in seven years.
+A 4.6: And so the Sages would hand on the Name to their sons and to their students, once in seven years.
 
-What they handed on is what makes the soul last.
-
-A 4.6: The lasting thing, which truly makes the soul last, is the knowledge of the Name, and the grasp of His ways and His acts, and the receiving of the secrets of His Torah.
+A 4.6: For the lasting thing, which truly makes the soul last, is the knowledge of the Name, and the grasp of His ways and His acts, and the receiving of the secrets of His Torah.
 
 R 1.7.2: Whoever teaches a man some matter, and gives him knowledge by it, it is as if he had fathered that man, inasmuch as he is one who has that knowledge.
 
@@ -416,20 +456,24 @@ A 4.6: Every student who is the true son will learn the lasting truth of his own
 
 A 4.6: And by this he too will last, by the lasting of the thing that he understood. From it he was born, and founded, and built, a building for all time.
 
+R 1.62.4: This wisdom cannot be forgotten. And this is the meaning of what was said: His learning stays in his hand.
+
 Ben is a son, and binyan is a building. Shem is a name, and shemamah is a desolation.
 
-A 4.6: A name is from desolation and ruin. And so we had to join to it a son, who is its opposite: the building of the desolate, and the lasting of the ruined.
+A 4.6: A name is from desolation and ruin. And for it to last, a son had to be joined to it, who is its opposite: the building of the desolate, and the lasting of the ruined.
+
+A 4.6: This is lasting, and a tower built on high, which will not be uprooted, and will not be torn down, for all eternity.
 
 A 4.6: The mercy of a father on his son is very strong. As a father has mercy on his sons, the Lord has mercy on those who fear Him. And they alone are truly His sons.
 
 [picture: you are sons | the letters of the words you are sons change their places before the eye, and with none added and none left over they are the word prophesying]
 
-A 4.6: You are sons of the Lord your God, when you prophesy; that is, when you seek prophecy. For you are sons, the two words joined together, are prophesying.
+A 4.6: You are sons of the Lord your God, when you prophesy; that is, when you seek prophecy. For the two words, you are sons, joined together, are the word prophesying.
 
 The same seven letters.
 
 [dark]
 
-A 4.6: And every son is an effect of his father, who is his cause. And all the days that the cause lasts, the effect lasts by its lasting, and it will not be parted from it.
+A 4.6: And the student, or the son, is bound to his father or to his teacher with the bond of an effect to its cause. And all the days that the cause lasts, the effect lasts by its lasting, and it will not be parted from it.
 
 A 4.6: And this is what is called cleaving: And you who cleave to the Lord are alive, all of you, today.
