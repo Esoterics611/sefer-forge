@@ -277,7 +277,7 @@ class JacobHouse(Scene):
     """31.6: the intellect, four spirits, twelve thoughts, and one daughter, one thought that strays (the book's figure n31)."""
     def setup(self):
         t = self.t
-        self.w, self.m, self.s, self.d = t("These are two high") - .2, t("and two powers that are lower") - .2, t("divided into twelve") - .3, t("it has one daughter only") - .2
+        self.w, self.m, self.s, self.d = t("Two are high and excellent") - .2, t("And two are lower") - .2, t("divided into twelve") - .3, t("it has one daughter only") - .2
         self.st = t("and which strays") - .3
         self.g = soft(C, 400, 760, 340)
 
@@ -896,7 +896,7 @@ class Road(Scene):
         for i in range(13):
             x1 = C + (i - 6) * 150 + r.uniform(-20, 20)
             self.p.append((x1, r.uniform(.35, .8), r.uniform(-60, 60)))
-        self.gr = ground(330, 57, bright=26)
+        self.gr = ground(330, 57, bright=26) * ease((YX[0] - 380) / 480)          # no line of a horizon for the road to cross
         self.top = soft(C, 40, 460, 300, 1.5)
 
     def draw(self, cv, t):

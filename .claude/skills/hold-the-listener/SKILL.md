@@ -39,6 +39,7 @@ ones that are stupid; "use them"; "don't stop to show me, we are making too many
 - The four-letter Name may stand on the screen where the text itself writes it (the wheel of its joinings, nefesh 29): Ronnie, 2026-12-31, "Prophecy with the wheel". It is shown, never read out letter by letter or said.
 - It comes on the word it belongs to and leaves when that is done. In the file: `[picture: name | what it shows]` … `[dark]`.
 - **Letters that move are what he waits for** ("can't wait to see what you do with the letter manipulations"): where the text turns a word, the letters turn.
+- **The library first** (`animation/README.md`, `INDEX.md`; Ronnie, 2026-12-31: "reusing components ... save the components in the repo properly made and indexed"): `python scripts/animation.py find <words>` before one is drawn; new ones stand on `animation/parts.py`; `still <plan>` shows twelve moments of each before the recording; `index --stills` and `--check` when the last is done.
 - **Ronnie is not stopped to be shown them.** Claude looks at every picture itself, moving, and mends what is lame; he sees them in the finished video.
 
 ## What the script holds (`scripts/check-listen.py`)
