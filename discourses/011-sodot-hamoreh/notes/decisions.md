@@ -72,3 +72,9 @@ what will be public and where, and whether the same goes into `main`. His answer
 
 ## 2026-12-31: the four pamphlets in English
 Ronnie: "and let's do a careful English translation for the 4 pamphlets we have, be so careful reading it as a new student etc." Before סוד ה, whose reading is kept in `kuntresim/notes/milim-05.md`.
+
+## 2026-12-31: the English pamphlets published, and the corrected Hebrew ones
+Ronnie: "deploy everything when done, then keep going to next secret". On the site the same day: secrets 1-4 in English (20, 32, 44, 68 pages), each on the same card, page and address as its Hebrew; the Hebrew
+again, with what the critics of the English found: א (a passage moved to its place, one short note), ב (that the serpent is the imagination), ג (David, the fourth leg), ד (the note on Hezekiah's leap month, which had the
+Gemara's reason turned round). Every changed file compared live. `main` was not merged: he did not say it, and is asked. The faults found in the published English of חיי הנפש are listed in `kuntresim-en/notes/for-012.md`, not
+entered: he is asked.
