@@ -152,6 +152,8 @@ uploaded:
     id: dNmZPXKALk4
     date: '2026-11-01'
     playlist: true
+    public: true
+    length: '14:30'
   the-locked-gate:
     id: OOPQ_lxY5zg
     date: '2026-11-01'
@@ -164,14 +166,20 @@ uploaded:
     id: 9XDAhmKB7G8
     date: '2026-11-01'
     playlist: true
+    public: true
+    length: '10:09'
   le-garcon-qui-n-avait-pas-peur:
     id: LN-_wQ3XcAw
     date: '2026-11-01'
     playlist: true
+    public: true
+    length: '12:58'
   la-porte-verrouillee:
     id: QYZccSf1GE8
     date: '2026-11-02'
     playlist: true
+    public: true
+    length: '9:34'
   the-passing-of-the-baal-shem-tov:
     id: KECS3M-2Jcw
     date: '2026-11-02'
@@ -180,46 +188,68 @@ uploaded:
     id: anXirPFyZk4
     date: '2026-11-02'
     playlist: true
+    public: true
+    length: '6:28'
   the-hidden-years-and-the-revelation:
     id: -RINsUucRN4
     date: '2026-11-02'
     playlist: true
+    public: true
+    length: '12:18'
   la-grenouille-dans-le-desert:
     id: SuNP547qCzg
     date: '2026-11-02'
     playlist: true
+    public: true
+    length: '6:38'
   rabbi-gershon-of-kitov:
     id: Evf7J6669dc
     date: '2026-11-03'
     playlist: true
+    public: true
+    length: '12:12'
   le-langage-des-oiseaux:
     id: j_cSaktpNmw
     date: '2026-11-03'
     playlist: true
+    public: true
+    length: '9:08'
   the-gate-of-unity-part-one:
     id: gqACBh9UdL4
     date: '2026-11-03'
     playlist: true
+    public: true
+    length: '39:30'
   the-gate-of-unity-part-two:
     id: J5qLragaWmg
     date: '2026-11-03'
     playlist: true
+    public: true
+    length: '41:58'
   the-land-of-israel-and-the-way-there:
     id: c7GvzxqKIzc
     date: '2026-11-04'
     playlist: true
+    public: true
+    length: '17:12'
   la-mort-du-baal-chem-tov:
     id: 88gDdsBJ_K0
     date: '2026-11-04'
     playlist: true
+    public: true
+    length: '9:12'
   in-prayer:
     id: dO6lLZPxatk
     date: '2026-11-05'
     playlist: true
+    public: true
+    length: '12:02'
   l-introduction-de-l-auteur:
     id: YYi24qkSFyU
     date: '2026-11-05'
     playlist: true
+    public: true
+    length: '5:36'
   his-ways-and-customs:
     id: ZwkEGZO45Bo
     date: '2026-11-06'
@@ -236,18 +266,26 @@ uploaded:
     id: fehD8ouCV3o
     date: '2026-11-07'
     playlist: true
+    public: true
+    length: '11:03'
   the-mokhiach-of-polonne-part-one:
     id: SyiinYHGgks
     date: '2026-11-08'
     playlist: true
+    public: true
+    length: '14:48'
   la-terre-d-israel-et-le-chemin-qui-y-mene:
     id: UVooBZxfzSQ
     date: '2026-11-08'
     playlist: true
+    public: true
+    length: '15:14'
   the-life-of-the-soul:
     id: p8-htfEvkNU
     date: '2026-12-31'
     playlist: true
+    public: true
+    length: '37:41'
 days:
   '2026-11-01':
     units: 8752
@@ -274,5 +312,5 @@ days:
     units: 3400
     uploads: 2
   '2026-12-31':
-    units: 1751
+    units: 1858
     uploads: 1

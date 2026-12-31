@@ -162,9 +162,25 @@ chapters, its tags the plan's, and it goes in a playlist named after its
   `made_for_kids` in the record if the user decides otherwise: YouTube asks
   it of every video.
 
+## The details of a video, and the links both ways
+
+Ronnie, 2026-12-31: "optimize the video description and include a link to the work on Esoterics611, and add on Esoterics611 a link to the YouTube video as well". For every video made from a work:
+
+1. **Title:** the name of the video first, then `series:`, then `search:`, the words people search by ("Kabbalah in English"). YouTube shows only its beginning on a phone, so what matters stands first.
+2. **The first lines** are all that shows before "more": the text's strongest line, then the work itself and its link. `read: {work: <slug>, line: "..."}` in the plan; the page `site/read/<slug>.html` must be there, or the upload stops.
+   The one or two main words stand in both the title and these lines.
+3. Then what it is in a sentence, the chapters (from 0:00, three or more), the other videos of the same work that are public, the sources, the voice, the site, three hashtags. Tags matter little (YouTube: for misspellings); they stay few and true.
+4. **On the site:** `videos: [<plan>, ...]` on the work in `catalog/catalog.yaml` puts them on its page, in English and Hebrew. Only a public video is shown, for a private one opens for nobody.
+5. **When Ronnie makes a video public:** `python scripts/youtube-publish.py sync` (writes `public:` and the length in the record), `python scripts/build-catalog.py`, commit, `bash scripts/deploy-site.sh`,
+   and `python scripts/youtube-publish.py update <its sisters>`, so that they link to it.
+
+From YouTube's own pages, by a search of 2026-12-31: [descriptions](https://support.google.com/youtube/answer/12948449), [titles](https://support.google.com/youtube/answer/12340300), [chapters](https://support.google.com/youtube/answer/9884579).
+A link in a description can be pressed only when the channel has "advanced features" (Studio, Settings, Channel, Feature eligibility: [links](https://support.google.com/youtube/answer/13748639)).
+
 ## Limits, and the upgrades for later
 
-- **Private, maybe locked.** Google restricts videos uploaded through an
+- **No longer locked** (seen 2026-12-31): videos sent by this script were made public in Studio by hand. What follows is how it was before.
+- **Private, maybe locked.** Google restricted videos uploaded through an
   unverified API project (one made after 28 July 2020) to private. YouTube
   Studio may show them as "Locked (private)", which the user cannot change
   by hand. Check this on the first day's videos.

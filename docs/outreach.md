@@ -237,7 +237,7 @@ In order: what each step needs is already in the repo, or is named.
 8. **YouTube.** The 24 episodes are private for now. When they go public, each description should carry
    "Print booklets to give out" with the support page's link: one line in `scripts/youtube-publish.py`,
    then `python scripts/youtube-publish.py update` puts it on every episode already up.
-9. **Instagram and TikTok:** short vertical clips, each one story or one line of the text, cut from the
+9. **Instagram and TikTok** (the plan, and where a new session starts: `docs/shorts-plan.md`): short vertical clips, each one story or one line of the text, cut from the
    episodes. This would be a new output of the narration build (a short, vertical cut). It is worth
    building once the Facebook page has posts going.
 10. **Every booklet carries the QR code.** It leads to the site's Hebrew home page, where the first thing

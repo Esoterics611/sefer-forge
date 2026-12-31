@@ -14,6 +14,10 @@ about: >
   and who goes out of the prison house.
 tags: ["Abraham Abulafia", "Abulafia", "Chayei HaNefesh", "The Life of the Soul", "Maimonides", "Rambam", "Guide for the Perplexed", "Kabbalah", "Hebrew letters", "gematria", "soul", "Jewish wisdom", "read along"]
 hashtags: "#Abulafia #Kabbalah #Rambam"
+search: "Kabbalah in English"          # after the title and the series, in the title on YouTube
+read:                     # the work on the site, in the first lines of the details (docs/youtube-publishing.md)
+  work: chayei-hanefesh
+  line: "Rabbi Abraham Abulafia’s Life of the Soul, the whole book in English and Hebrew, free to read:"
 voice: am_michael         # only if there is no reader:
 speed: 0.92
 reader:                   # docs/narration-voice.md

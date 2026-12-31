@@ -21,6 +21,10 @@ about: >
   in a man remains, what it lives by, and what never comes apart.
 tags: ["Abraham Abulafia", "Abulafia", "Chayei HaNefesh", "The Life of the Soul", "Maimonides", "Rambam", "Guide for the Perplexed", "Kabbalah", "soul", "Jewish wisdom", "read along"]
 hashtags: "#Abulafia #Kabbalah #Rambam"
+search: "Kabbalah in English"          # after the title and the series, in the title on YouTube
+read:                     # the work on the site, in the first lines of the details (docs/youtube-publishing.md)
+  work: chayei-hanefesh
+  line: "Rabbi Abraham Abulafia’s Life of the Soul, the whole book in English and Hebrew, free to read:"
 voice: am_michael
 speed: 0.92               # a little under the read-along's 0.95: these are lines to stand in
 gaps: {sentence: 0.55, piece: 1.45, chapter: 3.4, end: 1.8}

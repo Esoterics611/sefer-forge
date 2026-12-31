@@ -211,12 +211,20 @@ def metadata(name: str) -> dict:
     # series, description, tags and playlist.
     series = plan.get("series") or yaml.safe_load(SERIES.read_text(encoding="utf-8"))["languages"][lang]["series"]
     title = re.sub(r"(?<=\w)'", "’", plan["title"])
-    if len(f"{title} | {series}") <= 100:
-        title = f"{title} | {series}"
+    tail = ", ".join(x for x in (series, plan.get("search")) if x)      # the name first, then the words people search by
+    if len(f"{title} | {tail}") <= 100:
+        title = f"{title} | {tail}"
     chapters = (OUT / name / "chapters.txt").read_text(encoding="utf-8").strip()
     if plan.get("parts") or plan.get("biur") or plan.get("script"):
         tags = plan.get("tags", [])
-        parts = [plan["about"].strip(), f"{t['chapters']}\n{chapters}"]
+        about = plan["about"].strip()
+        if plan.get("read"):                        # the work itself on the site, inside the lines YouTube shows unopened
+            first, _, rest = about.partition("\n\n")
+            about = "\n\n".join(x for x in (f"{first}\n{work_line(plan)}", rest.strip()) if x)
+        parts = [about, f"{t['chapters']}\n{chapters}"]
+        more = sisters(name, plan)
+        if more:
+            parts.append(more)
         if plan.get("script"):                      # its sources, chapter by chapter (Ronnie, 2026-12-31)
             sys.path.insert(0, str(ROOT / "scripts"))
             import narration_sources
@@ -225,7 +233,8 @@ def metadata(name: str) -> dict:
         tags = t["tags"]
         numbers = ", ".join(str(n) for n in sorted(s["n"] for s in plan["stories"]))
         parts = [t["about"], f"{t['chapters']}\n{chapters}", t["stories"].format(numbers)]
-    description = "\n\n".join(parts + [t["credits"], t["site"], plan.get("hashtags", t["hashtags"])])
+    credits = "Narration: a synthetic voice (Qwen3-TTS)." if plan.get("reader") and lang == "en" else t["credits"]
+    description = "\n\n".join(parts + [credits, t["site"], plan.get("hashtags", t["hashtags"])])
     description = description.replace("<", "‹").replace(">", "›")      # YouTube refuses angle brackets
     if len(description.encode()) > 5000:                                # and more than 5000 bytes
         sys.exit(f"{name}: the description is {len(description.encode())} bytes; YouTube takes 5000")
@@ -239,6 +248,32 @@ def metadata(name: str) -> dict:
         # The booklet stories have a playlist per language; a series of its own, its own playlist.
         "playlist": (plan["series"], plan["series"]) if plan.get("series") else (lang, TEXT[lang]["playlist"].format(series)),
     }
+
+
+SITE = "https://esoterics611.github.io/"
+
+
+def work_line(plan: dict) -> str:
+    """`read: {work: <slug in catalog/catalog.yaml>, line: "..."}`: the page of the work on the site. A page that is not there stops the upload."""
+    slug = plan["read"]["work"]
+    if not (ROOT / "site" / "read" / f"{slug}.html").exists():
+        sys.exit(f"read: the site has no page read/{slug}.html")
+    return f"{plan['read']['line'].strip()} {SITE}read/{slug}.html"
+
+
+def sisters(name: str, plan: dict) -> str:
+    """The other videos of the same work that anyone can open: a private one is never linked."""
+    if not plan.get("read"):
+        return ""
+    out = []
+    for other, r in load()["uploaded"].items():
+        path = ROOT / "booklets" / "narration" / f"{other}.yaml"
+        if other == name or not r.get("public") or not path.exists():
+            continue
+        p = plan_of(other)
+        if (p.get("read") or {}).get("work") == plan["read"]["work"]:
+            out.append(f"{p['title']}: https://youtu.be/{r['id']}")
+    return "\n".join(["More from this book:"] + out) if out else ""
 
 
 def built(name: str) -> bool:
@@ -582,7 +617,7 @@ def sync(rec: dict) -> None:
             break
     found = 0
     for k in range(0, len(ids), 50):
-        vids = api("GET", "videos", params={"part": "snippet", "id": ",".join(ids[k:k + 50])})
+        vids = api("GET", "videos", params={"part": "snippet,status,contentDetails", "id": ",".join(ids[k:k + 50])})
         spend(rec, COST["list"])
         for v in vids.get("items", []):
             for tag in v["snippet"].get("tags", []):
@@ -590,7 +625,17 @@ def sync(rec: dict) -> None:
                     day = v["snippet"]["publishedAt"][:10]
                     rec["uploaded"][tag[12:]] = {"id": v["id"], "date": day, "playlist": False}
                     found += 1
+                if tag.startswith("sefer-forge-") and tag[12:] in rec["uploaded"]:      # who can open it, and its length: the site links the public ones
+                    r = rec["uploaded"][tag[12:]]
+                    if r["id"] != v["id"]:
+                        continue
+                    r.pop("public", None)
+                    if v["status"]["privacyStatus"] == "public":
+                        r["public"] = True
+                        h, m, s = (int(x or 0) for x in re.fullmatch(r"P(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?", v["contentDetails"]["duration"]).groups())
+                        r["length"] = f"{h}:{m:02}:{s:02}" if h else f"{m}:{s:02}"
     save(rec)
+    print("  public: " + (", ".join(n for n, r in rec["uploaded"].items() if r.get("public")) or "none"))
     print(f"  {found} videos found that the record lacked (their playlist entries are made on the next publish).")
 
 

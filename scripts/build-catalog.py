@@ -228,6 +228,48 @@ def pictures(works: list[dict]) -> None:
 
 # ── cards ─────────────────────────────────────────────────────────────────
 
+VIDEOS = SITE / "assets" / "videos"
+
+
+def videos(w: dict, lang: str) -> str:
+    """`videos:` of a work: the plans in booklets/narration/ made from it. Only what anyone can open on YouTube is shown
+    (`public: true` in booklets/narration/youtube.yaml, written by `youtube-publish.py sync`)."""
+    if not w.get("videos"):
+        return ""
+    up = yaml.safe_load((ROOT / "booklets/narration/youtube.yaml").read_text(encoding="utf-8"))["uploaded"]
+    out = []
+    for name in w["videos"]:
+        plan = yaml.safe_load((ROOT / f"booklets/narration/{name}.yaml").read_text(encoding="utf-8"))
+        r = up.get(name) or {}
+        if not r.get("public"):
+            continue
+        img, made = VIDEOS / f"{name}.webp", ROOT / "output" / "narration" / name / "thumbnail.jpg"
+        if made.exists():
+            VIDEOS.mkdir(parents=True, exist_ok=True)
+            Image.open(made).convert("RGB").resize((960, 540), Image.LANCZOS).save(img, quality=84)
+        if not img.exists():
+            sys.exit(f"{name}: no picture {img.relative_to(ROOT)}, and no thumbnail in output/ to make it from")
+        url, title = f"https://youtu.be/{r['id']}", esc(plan["title"])
+        out.append(f"""      <article class="product">
+        <a class="product-img" href="{url}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{'../../' if lang == 'he' else '../'}assets/videos/{name}.webp" width="960" height="540" alt="" loading="lazy"></a>
+        <div class="product-body">
+          <p class="product-kicker">{'יוטיוב · באנגלית · ' if lang == 'he' else 'YouTube · '}<span dir="ltr">{r['length']}</span></p>
+          <h3 class="product-title"><a href="{url}" target="_blank" rel="noopener" lang="en" dir="ltr">{title}</a></h3>
+          <div class="product-actions"><span class="btn primary small-btn go">{'לצפייה' if lang == 'he' else 'Watch'}</span></div>
+        </div>
+      </article>""")
+    if not out:
+        return ""
+    return f"""  <section class="block" id="videos">
+    <h2>{'הספר בקול' if lang == 'he' else 'Hear it read'}</h2>
+    <div class="products compact videos">
+{chr(10).join(out)}
+    </div>
+  </section>
+
+"""
+
+
 def first_pdf(w: dict, lang: str) -> str | None:
     for d in docs_in_order(w, lang):
         if d.get("pdf"):
@@ -457,7 +499,7 @@ def work_page(w: dict, works: list[dict], lang: str) -> str:
     </div>
   </section>
 
-  <section class="block about-work">
+{videos(w, lang)}  <section class="block about-work">
     <h2>{t["inside"]}</h2>
     <p class="prose">{w["about"][lang]}</p>
   </section>
