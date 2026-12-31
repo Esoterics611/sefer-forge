@@ -166,6 +166,7 @@ where a script can see it, a check and a planted error, the same day.
 | (The pamphlets in English, 2026-12-31) A translation with every check green had 23 errors of meaning in the first pamphlet and 18 in the second; the published English of חיי הנפש, its base, has some of the same | The critics who did not translate them | A translation gets its own critic, the Hebrew open, before he gets it; what is copied from an edition of ours is read again as if it were new, and a fault found there is written down for it (`kuntresim-en/notes/for-012.md`) and told |
 | (the same) Four lines printed with a working mark before them ("=6.8:"), and a cover whose last line fell on page 2: the proof said 0 errors | Claude, looking at the pages | Both are now refused by the builder. The pages are looked at even when the proof is clean: what no one thought of, no check has |
 | (the same) His "I don't see the 4th pamphlet here", after two askings: he had answered with the button and was asked again | Ronnie | The rule stays (26); but the second asking is one short line at the top of the answer, not at its end after a report |
+| (the same day, סוד ה) Made him a button "Publish secret 5", and when he pressed it asked him again, by rule 26 | Ronnie ("just do it") | **No button is made for publishing, `main` or a price.** The question is asked in the text, naming what goes public and where, and he answers in his own words, once |
 
 ## What holds them
 

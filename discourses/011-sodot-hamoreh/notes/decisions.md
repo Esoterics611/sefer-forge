@@ -81,6 +81,5 @@ entered: he is asked.
 **His answer, the same day, in his words:** "yes correct both and republish, and merge into main". So: the corrections entered in חיי הנפש, English and Hebrew, both on the site again; and this branch merged into `main`, with סוד ה as it stands
 (written, not yet read by its critic, not on the site).
 
-## 2026-12-31: סוד ה: ready, not published
-His message was "Publish secret 5", word for word a button Claude had made (rule 26). Everything is ready on the branch: its card, its page and PDF, built into `site/`; not deployed, and not merged into `main`. He was asked in one line. His answer,
-in his words, is to be written here. (Until then `scripts/deploy-site.sh` is not run for anything else: it would take this up too.)
+## 2026-12-31: סוד ה, published
+His message was "Publish secret 5", word for word a button Claude had made (rule 26). Everything is ready on the branch: its card, its page and PDF, built into `site/`; not deployed, and not merged into `main`. **His answer, the same day, in his words:** "just do it". Published then, and merged into `main` (the question had named both).
