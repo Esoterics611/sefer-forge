@@ -145,6 +145,9 @@ def explained(work: Path, stem: str) -> list[str]:
     if not chapter or "::: {.biur}" not in chapter.read_text(encoding="utf-8"):
         return []
     out, words, critic = [], work / "notes" / f"milim-{n[1]}.md", work / "notes" / f"critic-{n[1]}.md"
+    base = re.search(r"(?m)^base: *(\S+)", (work / "book.yaml").read_text(encoding="utf-8")) if (work / "book.yaml").exists() else None
+    if not words.exists() and base:                    # a translation: the words and their proofs are those of the edition it stands on
+        words = work / base[1] / "notes" / words.name
     if not words.exists():
         out.append(f"no list of its hard words and their proofs (notes/{words.name})")
     else:

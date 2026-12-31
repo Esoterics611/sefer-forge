@@ -58,6 +58,19 @@ And in סוד ד (2026-12-30; 30 findings, 10 of them errors of meaning, on 68 s
 | "He does not say", and he says it in the next sentence | what is to be forgotten: the memory of עמלק; the sentence had been printed forty pages later |
 | The praise of one reading set on another | "נצחי וקיים", said of the acquired intellect only, put on any understanding |
 
+And in the English of these pamphlets (2026-12-31; 98 findings on the first two, 41 of them errors of meaning, every script green):
+
+| The kind | The case |
+|---|---|
+| **An imperative made a statement** | "ועליהם בנה חדרי בינה": "chambers were built"; he calls on the reader: build |
+| Who does what to whom | "הדומה לאלוהית אשר היא הדבקה עמה": it is the divine grasp that cleaves to man's |
+| **English says the opposite of what was meant** | "takes leave" (says goodbye) for נוטל רשות (gets permission); "we do not hold it of every son" (of some) for "of none"; "past searching out" for "without number" |
+| One word of his in two English words, where the proof hangs on the word | דעת: "understanding" and then "mind" |
+| "Matter" for עניין, beside matter and form | "the matter of image is the form of the intellect": say meaning, thing, respect |
+| **What the Hebrew reader sees in the word itself** | אדם is both Adam and man; דמות and דמיון are one root; עובד אדמה works and serves: a short note, or the Hebrew beside the word |
+| A "he", "it", "this" plain in Hebrew by its gender | "his first wife" after "the Rav": whose? The name in [brackets] |
+| A comma that changes who is meant | "every student, who is the true son" |
+
 ## What he gives
 `notes/critic-NN.md`: a table, errors of meaning first, then hard words left silent, then the writer's own thoughts and repetitions:
 
