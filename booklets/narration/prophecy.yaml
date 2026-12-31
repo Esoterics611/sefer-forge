@@ -14,10 +14,20 @@ about: >
   the wheel of the letters of the Name, running and returning, and the writing on the wall.
 tags: ["Abraham Abulafia", "Abulafia", "prophecy", "Chayei HaNefesh", "Maimonides", "Rambam", "Guide for the Perplexed", "Kabbalah", "Hebrew letters", "Daniel", "Jewish wisdom", "read along"]
 hashtags: "#Abulafia #Kabbalah #Rambam"
-voice: am_michael
+voice: am_michael         # only if there is no reader:
 speed: 0.92
-gaps: {sentence: 0.55, piece: 1.45, chapter: 3.4, end: 1.8}
+reader:                   # Qwen3-TTS, every passage read whole (docs/narration-voice.md)
+  speaker: Ryan
+  instruct: "A calm, deep, warm narrator. Smooth and connected, with steady flow and only short pauses, serious and intimate."
+  seed: 7
+  say: {peres: Pehres}
+gaps: {sentence: 0.55, piece: 1.1, chapter: 3.0, end: 1.6}
 holds:                    # seconds a picture stands before the words, and alone after them
+  they run from life: [1.5, 2.5]
+  he would fly for bread: [1.5, 3.0]
+  fire in the bones: [1.5, 3.0]
+  the threefold blessing: [1.0, 2.5]
+  the watered garden: [1.8, 6.0]
   straw and understanding: [1.6, 2.2]
   lovers and beloved: [1.0, 2.5]
   the fruit that fell: [2.0, 4.0]

@@ -219,6 +219,8 @@ lit as it is said, and many moving pictures, the book's own diagrams among them 
   sentence begins with its sound (measured on 72 sentences); Whisper opens most words about a fifth of a second sooner, in the silence before them. A word is dim before it is said and full from then on.
 - **The screen**: the ground of the read-along; the text gold, the Rambam a pale blue, ours ivory; the speaker's name small below, the chapter's above (not
   over a picture). Up to four lines; the shorter the words, the larger. Under a picture two lines.
+- **The voice**: Qwen3-TTS, every passage read whole (`reader:` in the plan; `docs/narration-voice.md`; Ronnie, 2026-12-31: the first video was "a bit choppy").
+- **The sources** stand in the video's details, chapter by chapter, with the printed pages (`scripts/narration_sources.py`, from the address of each line; the verses are the plan's `verses:`; Ronnie, 2026-12-31).
 - **The opening**: the title card, silent, three seconds, there from the first frame of all (Ronnie, 2026-12-31: "nothing fancy but it should have the title"): the
   title and the author's name in the colours of the text, בס״ד above. Then the strongest line, with nothing else before it. The card returns after the last words, so that the
   end is heard as the end, and it is the thumbnail.

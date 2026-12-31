@@ -134,6 +134,40 @@ class Voice:
         return wav, spans
 
 
+class Whole:
+    """Qwen3-TTS (scripts/narration_voice.py, in an environment of its own): every passage read whole, not sentence by sentence (Ronnie, 2026-12-31: "it is a bit choppy ... smooth narration").
+    In the plan: `reader: {speaker: ..., instruct: ..., say: {word: as it is said}}`. The environment and the two models: QWEN_PYTHON, QWEN_MODEL, QWEN_EAR (docs/narration-voice.md)."""
+
+    def __init__(self, reader: dict):
+        self.r = reader
+        self.say = {k.lower(): w for k, w in (reader.get("say") or {}).items()}
+        self.key = f"{reader['speaker']} | {reader.get('instruct', '')} | {reader.get('seed', 7)}"
+
+    def words(self, text: str) -> list[str]:
+        out = []
+        for w in re.sub(r"[“”\[\]()]", "", text).split():
+            core = re.sub(r"^\W+|\W+$", "", w)
+            out.append(w.replace(core, self.say[core.lower()]) if core.lower() in self.say else w)
+        return out
+
+    def file(self, text: str, store: Path) -> Path:
+        return store / (hashlib.sha1(f"{self.key} {' '.join(self.words(text))}".encode()).hexdigest()[:20] + ".whole.npz")
+
+    def read(self, spoken: list[dict], store: Path) -> None:
+        jobs = [{"words": self.words(p["text"]), "out": str(self.file(p["text"], store))} for p in spoken]
+        if all(Path(j["out"]).exists() for j in jobs):
+            return
+        left, two = [j for j in jobs if not Path(j["out"]).exists()], []
+        for k in range(2):                                      # two readers side by side, two cores each
+            f = store / f"jobs-{k}.json"
+            f.write_text(json.dumps({"model": os.environ["QWEN_MODEL"], "aligner": os.environ["QWEN_EAR"], "speaker": self.r["speaker"], "instruct": self.r.get("instruct"), "seed": self.r.get("seed", 7),
+                                     "threads": max(1, (os.cpu_count() or 4) // 2), "jobs": left[k::2]}, ensure_ascii=False), encoding="utf-8")
+            if left[k::2]:
+                two.append(subprocess.Popen([os.environ["QWEN_PYTHON"], "-u", str(ROOT / "scripts/narration_voice.py"), str(f)]))
+        if any([p.wait() for p in two]):
+            sys.exit("  the voice stopped; what it read is kept, run again")
+
+
 def align(a: str, b: str) -> list[tuple[int, int]]:
     """The pairs of places of two strings that answer to each other (least edits; a changed sound still answers)."""
     n, m = len(a), len(b)
@@ -165,6 +199,8 @@ def voice(pieces: list[dict], v: Voice, gap: dict, lead: float, out: Path):
     store.mkdir(parents=True, exist_ok=True)
     audio, t = [np.zeros(int(lead * RATE), np.float32)], lead
     spoken = [p for p in pieces if p["kind"] in ("A", "R", "ours")]
+    if isinstance(v, Whole):
+        v.read(spoken, store)
     for i, p in enumerate(pieces):
         if p["kind"] == "chapter":
             p["start"] = t
@@ -182,6 +218,23 @@ def voice(pieces: list[dict], v: Voice, gap: dict, lead: float, out: Path):
             continue
         p["start"], p["words"], p["breaths"] = t, [], []
         parts = sentences(p["text"])
+        if isinstance(v, Whole):                                           # read whole, in one breath: the times of its words are laid over it
+            z = np.load(v.file(p["text"], store))
+            wav, ws = z["wav"], p["text"].split()
+            assert len(ws) == len(z["spans"]), p["text"]
+            p["words"] = [(w, round(t + float(a), 3), round(t + float(b), 3)) for w, (a, b) in zip(ws, z["spans"])]
+            n = 0
+            for s in parts:
+                n += len(s.split())
+                p["breaths"].append(n)
+            audio.append(np.asarray(wav, np.float32))
+            t += len(wav) / RATE
+            p["end"] = t
+            nxt = next((q for q in pieces[i + 1:] if q["kind"] in ("A", "R", "ours", "chapter")), None)
+            quiet = gap["end"] if nxt is None or nxt["kind"] == "chapter" else gap["piece"]
+            audio.append(np.zeros(int(quiet * RATE), np.float32))
+            t += quiet
+            continue
         for j, s in enumerate(parts):
             f = store / (hashlib.sha1(f"{v.key} {v.spoken(s, v.say, v.lang)}".encode()).hexdigest()[:20] + ".npz")
             if f.exists():
@@ -617,7 +670,7 @@ def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
     print(f"  {out / 'script.txt'}  ({sum(len(x.split()) for x in lines_)} words, {len(names) if not only else len(only)} chapters)")
     if "--script" in argv:
         return
-    v = Voice(plan["voice"], plan.get("speed", 1.0), say, bn.spoken)
+    v = Whole(plan["reader"]) if plan.get("reader") and "--names" not in argv else Voice(plan["voice"], plan.get("speed", 1.0), say, bn.spoken)
     if "--names" in argv:
         text = " ".join(p["text"] for p in pieces if p["kind"] in ("A", "R", "ours"))
         for w in sorted({*re.findall(r"(?<![\w’])[A-Z][\w’-]*", text), *[k for k in say if k in text]}):
@@ -636,7 +689,7 @@ def run(plan: dict, plan_path: Path, argv: list[str], say: dict, bn) -> None:
     data.write_text(json.dumps(pieces, ensure_ascii=False), encoding="utf-8")
     bn.write_audio(samples, RATE, wav)
     said = sum(len(p["words"]) for p in pieces if "words" in p)
-    print(f"  {wav}  ({end / 60:.1f} minutes, {said / end * 60:.0f} words a minute, voice {plan['voice']})")
+    print(f"  {wav}  ({end / 60:.1f} minutes, {said / end * 60:.0f} words a minute, voice {plan['reader']['speaker'] if plan.get('reader') else plan['voice']})")
     if "--heard" in argv:
         d, w0, w1 = heard(wav, pieces, min(end, 240))
         x = sorted(abs(i[0]) for i in d)

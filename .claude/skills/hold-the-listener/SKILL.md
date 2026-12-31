@@ -35,9 +35,10 @@ ones that are stupid; "use them"; "don't stop to show me, we are making too many
 - **Made for the screen, not pasted from the page**: light on the dark ground, large, few words, each part coming in on the word that speaks of it. Letters move to their places, a wheel turns, a stair is climbed step by step.
 - **Beside them, new ones**: the thing happening (a reflection that breaks, a light that goes out). The Hebrew letters are the best of them: where the meaning is in the letters, an English listener cannot hear it and can see it.
 - **No long stretch without one**: every chapter is asked for its picture, and the check names each stretch of more than four minutes with none. It is a notice, not a quota to fill with lame ones.
-- Still never: stock, mood, decoration, a man's face, a likeness of what is above.
+- Still never: stock, mood, decoration, a man's face, a likeness of what is above; and no shape that reads as a cross (leaves straight across a stem did, in the garden of Prophecy: looked for in every picture).
 - The four-letter Name may stand on the screen where the text itself writes it (the wheel of its joinings, nefesh 29): Ronnie, 2026-12-31, "Prophecy with the wheel". It is shown, never read out letter by letter or said.
 - It comes on the word it belongs to and leaves when that is done. In the file: `[picture: name | what it shows]` … `[dark]`.
+- **Letters that move are what he waits for** ("can't wait to see what you do with the letter manipulations"): where the text turns a word, the letters turn.
 - **Ronnie is not stopped to be shown them.** Claude looks at every picture itself, moving, and mends what is lame; he sees them in the finished video.
 
 ## What the script holds (`scripts/check-listen.py`)

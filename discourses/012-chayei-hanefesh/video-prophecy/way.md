@@ -30,3 +30,6 @@ Tables of the chapter not made into pictures: Psalm 80, the crowns, the ones-ten
 The Names in Psalm 80 and the Name of forty-two (29.5); the three kinds of crowns, the three rows, the numbers 525 and 529 (29.7-8); the receivers back to Moses (29.9); the Sages' three orders of the writing, Darius, Persia and Greece (29.9); the Prince of the Face (29.6);
 good intentions without wisdom, "learning brings to deeds" (29.2); the citron (29.6); from the Guide, the three opinions on prophecy (2.32), the three classes of men (2.37.2, .4), courage and foresight (2.38.1-3).
 The Name is shown and never said: "do not speak the Names with your mouth" (29.4).
+
+## Pictures added after (Ronnie: "plenty of illustrations along the whole reading")
+They run from life (29.3); he would fly for bread (29.3); fire in the bones (Jeremiah 20:9); the threefold blessing (Numbers 6:24-26, three words, five, seven); the watered garden (Isaiah 58:11). Eighteen in all.

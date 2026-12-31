@@ -73,7 +73,7 @@ episode from the English or French booklet stories with free tools only.
 Every story not flagged MATURE has an English and a French episode planned
 (the rules' tables: 39 each, 2026-10-30). Left for later, with how:
 
-- **A better voice.** Kokoro says "Tov" as "tahv", which the user dislikes,
+- **A better voice.** (For narrations with `script:` done, 2026-12-31: `docs/narration-voice.md`; the booklet episodes are still Kokoro's.) Kokoro says "Tov" as "tahv", which the user dislikes,
   and it has no Hebrew. Swap the engine in `load_model()` and the
   `model.create(...)` call in `synthesize()`, behind an `engine:` field in the
   plan. Everything else keeps working, because the subtitles are timed from

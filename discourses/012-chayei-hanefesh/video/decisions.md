@@ -15,6 +15,9 @@
 | 2026-12-31 | More pictures, and the book's diagrams | this video stays as it is; the next one has them, all but the lame ones, and he is not stopped to be shown them | Ronnie |
 | 2026-12-31 | Everything into `main` | "merge everything into main" | Ronnie |
 | 2026-12-31 | The next video | Prophecy (chapter 29), with the wheel of the Name on the screen: "Prophecy with the wheel" | Ronnie |
+| 2026-12-31 | The voice | "pick the best voice and smooth narration": Qwen3-TTS, Ryan, chosen by Claude | Ronnie |
+| 2026-12-31 | The sources | "we should include detailed source references in the video detail" | Ronnie |
+| 2026-12-31 | Prophecy goes up without being shown first | "don't stop to show me - publish straight to YT and we will correct in future videos" (private, as the record's setting is) | Ronnie |
 
 Nothing goes to YouTube without his own words. Given for this video on 2026-12-31 (above): it need not be asked again. **Up since 2026-12-31**: https://youtu.be/p8-htfEvkNU, on "Kabbalah Redemption", private, with its title picture, in a
 playlist of its own ("Rabbi Abraham Abulafia", private too). Drawn again from the same files in a new session: 37:40, 16 chapters, no faults, the same loudness; 24 frames looked at, the sound not listened to again.
