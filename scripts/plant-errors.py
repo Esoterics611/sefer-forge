@@ -43,6 +43,13 @@ TRIALS += [
     ("a wording explained that the text does not have", "script", KUNTRES, 1, "**חקוק**: חריתה.", "**טהור מכל סיג**: חריתה."),
     ("explanation past what a reader needs", "script", KUNTRES, 1, "**חקוק**: חריתה.", "**חקוק**: חריתה. " + "כלומר דבר שכל קורא כבר הבין מעצמו. " * 60),
 ]
+PEN = "discourses/011-sodot-hamoreh/kuntresim-en"            # the pamphlets in English (2026-12-31)
+TRIALS += [
+    ("a wording explained that the English does not have", "script", PEN, 1, "**comes upon Eve**", "**sleeps beside Eve**"),
+    ("a note of the Hebrew left out of the English, with no word why", "script", PEN, 2, "@none the English says seven years\n", ""),
+    ("a working mark left in the English", "script", PEN, 1, "Of image and likeness, the Rav", "=3.4: Of image and likeness, the Rav"),
+    ("a passage passed over in the Hebrew, forgotten in the English", "script", PEN, 1, "@- sitrei 3.1-3.2\n", ""),
+]
 HINTS = [                                              # what --doubts must name: a place to open, not an error (2026-12-30)
     ("a conclusion of the writer's own", "**מעץ החיים**: זו ידיעת האמת.", "**מעץ החיים**: זו ידיעת האמת, ולכן אין לו מוות.", "leap"),
     ("an address with none of its words", "**מעץ החיים**: זו ידיעת האמת.", "**מעץ החיים**: זו ידיעת האמת {{moreh 2.30.22}}.", "address"),

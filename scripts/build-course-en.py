@@ -520,7 +520,7 @@ def main(argv: list[str]) -> int:
     if chapter is not None:                            # nothing of the cover runs over, and nothing of it is cut off
         import pymupdf
         with pymupdf.open(pdf) as d:
-            first, second = d[0].get_text().split(), d[1].get_text().split()
+            first, second = d[0].get_text().split(), [w for w in d[1].get_text().split() if not w.isdigit()]
         own = (yaml.safe_load((folder / "book.yaml").read_text(encoding="utf-8")).get("covers") or {}).get(chapter, {}).get("line")
         if second[:1] not in (["Secret"], ["The"]) and WOVEN[0] or own and cite(*own["at"].split()).split()[-1] not in first:
             print(f"  the cover runs over its page: page 2 opens “{' '.join(second[:6])}”")
