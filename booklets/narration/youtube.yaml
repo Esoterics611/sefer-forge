@@ -42,106 +42,106 @@ queue:
 - rabbi-guershon-de-kitov    # up 2026-11-07
 - the-mokhiach-of-polonne-part-one    # up 2026-11-08
 - la-terre-d-israel-et-le-chemin-qui-y-mene    # up 2026-11-08
-  # planned for 2026-12-31
-- the-mokhiach-of-polonne-part-two
   # planned for 2027-01-01
+- the-mokhiach-of-polonne-part-two
 - dans-la-priere
-- the-maggid-of-mezritch
   # planned for 2027-01-02
+- the-maggid-of-mezritch
 - ses-vertus-et-ses-coutumes
-- the-maggids-household-and-disciples
   # planned for 2027-01-03
+- the-maggids-household-and-disciples
 - le-rav-de-polonne
-- rabbi-nachman-of-horodenka
   # planned for 2027-01-04
+- rabbi-nachman-of-horodenka
 - le-mokhiah-de-polonne-premiere-partie
-- rabbi-yitzchak-of-drohobych
   # planned for 2027-01-05
+- rabbi-yitzchak-of-drohobych
 - le-mokhiah-de-polonne-deuxieme-partie
-- tzaddikim-of-his-generation-part-one
   # planned for 2027-01-06
+- tzaddikim-of-his-generation-part-one
 - le-maguid-de-mezritch
-- tzaddikim-of-his-generation-part-two
   # planned for 2027-01-07
+- tzaddikim-of-his-generation-part-two
 - la-maison-du-maguid-et-ses-disciples
-- opponents-and-testers
   # planned for 2027-01-08
+- opponents-and-testers
 - rabbi-nahman-de-horodenka
-- opponents-who-drew-close-part-one
   # planned for 2027-01-09
+- opponents-who-drew-close-part-one
 - rabbi-itshak-de-drohobytch
-- opponents-who-drew-close-part-two
   # planned for 2027-01-10
+- opponents-who-drew-close-part-two
 - les-tsaddikim-de-sa-generation-premiere-partie
-- seeing-from-afar
   # planned for 2027-01-11
+- seeing-from-afar
 - les-tsaddikim-de-sa-generation-deuxieme-partie
-- wonders-on-the-road
   # planned for 2027-01-12
+- wonders-on-the-road
 - opposants-et-examinateurs
-- leaseholders-and-noblemen-part-one
   # planned for 2027-01-13
+- leaseholders-and-noblemen-part-one
 - des-opposants-qui-se-sont-rapproches-premiere-partie
-- leaseholders-and-noblemen-part-two
   # planned for 2027-01-14
+- leaseholders-and-noblemen-part-two
 - des-opposants-qui-se-sont-rapproches-deuxieme-partie
-- charity-and-money
   # planned for 2027-01-15
+- charity-and-money
 - voir-de-loin
-- simple-jews-and-hidden-tzaddikim
   # planned for 2027-01-16
+- simple-jews-and-hidden-tzaddikim
 - prodiges-en-chemin
-- fit-and-unfit
   # planned for 2027-01-17
+- fit-and-unfit
 - fermiers-et-seigneurs-premiere-partie
-- healings-part-one
   # planned for 2027-01-18
+- healings-part-one
 - fermiers-et-seigneurs-deuxieme-partie
-- healings-part-two
   # planned for 2027-01-19
+- healings-part-two
 - charite-et-argent
-- sons-for-the-childless-part-one
   # planned for 2027-01-20
+- sons-for-the-childless-part-one
 - juifs-simples-et-tsaddikim-caches
-- sons-for-the-childless-part-two
   # planned for 2027-01-21
+- sons-for-the-childless-part-two
 - valide-et-invalide
-- demons-sorcerers-and-harmful-spirits
   # planned for 2027-01-22
+- demons-sorcerers-and-harmful-spirits
 - guerisons-premiere-partie
-- false-accusations-and-dangers
   # planned for 2027-01-23
+- false-accusations-and-dangers
 - guerisons-deuxieme-partie
-- the-garden-of-eden-and-gehinnom
   # planned for 2027-01-24
+- the-garden-of-eden-and-gehinnom
 - des-fils-pour-les-sans-enfants-premiere-partie
-- sin-repentance-and-reincarnation
   # planned for 2027-01-25
+- sin-repentance-and-reincarnation
 - des-fils-pour-les-sans-enfants-deuxieme-partie
-- his-last-days
   # planned for 2027-01-26
+- his-last-days
 - demons-sorciers-et-esprits-malfaisants
-- fausses-accusations-et-dangers
   # planned for 2027-01-27
+- fausses-accusations-et-dangers
 - le-jardin-d-eden-et-la-gehenne
-- faute-repentir-et-reincarnation
   # planned for 2027-01-28
+- faute-repentir-et-reincarnation
 - ses-derniers-jours
-- hayeled-shelo-pachad
   # planned for 2027-01-29
+- hayeled-shelo-pachad
 - hashaar-hanaul
-- hatzefardea-bamidbar
   # planned for 2027-01-30
+- hatzefardea-bamidbar
 - sichat-haofot
-- histalkut-habaal-shem-tov
   # planned for 2027-01-31
+- histalkut-habaal-shem-tov
 - hakdamat-hakotev
+  # planned for 2027-02-01
 - hashanim-hanistarot-vehahitgalut
 - the-gate-of-unity-part-one    # up 2026-11-03
 - the-gate-of-unity-part-two    # up 2026-11-03
-  # planned for 2027-02-01
 - he-redeemed-my-soul-in-peace
 - the-life-of-the-soul    # up 2026-12-31
+- prophecy    # up 2026-12-31
 playlists:
   en: PLHmoqTnaBo-E
   fr: PLC9BzDyQnm5U
@@ -158,14 +158,14 @@ uploaded:
     id: OOPQ_lxY5zg
     date: '2026-11-01'
     playlist: true
-    public: true
     length: '10:38'
+    public: true
   the-frog-in-the-wilderness:
     id: IzUOMXp3q1k
     date: '2026-11-01'
     playlist: true
-    public: true
     length: '7:25'
+    public: true
   the-speech-of-the-birds:
     id: 9XDAhmKB7G8
     date: '2026-11-01'
@@ -188,8 +188,8 @@ uploaded:
     id: KECS3M-2Jcw
     date: '2026-11-02'
     playlist: true
-    public: true
     length: '10:28'
+    public: true
   the-authors-introduction:
     id: anXirPFyZk4
     date: '2026-11-02'
@@ -260,20 +260,20 @@ uploaded:
     id: ZwkEGZO45Bo
     date: '2026-11-06'
     playlist: true
-    public: true
     length: '7:34'
+    public: true
   les-annees-cachees-et-la-revelation:
     id: jxU9Ie4FP34
     date: '2026-11-06'
     playlist: true
-    public: true
     length: '11:00'
+    public: true
   the-rabbi-of-polonne:
     id: m0mQgj_yqoU
     date: '2026-11-07'
     playlist: true
-    public: true
     length: '17:05'
+    public: true
   rabbi-guershon-de-kitov:
     id: fehD8ouCV3o
     date: '2026-11-07'
@@ -298,6 +298,12 @@ uploaded:
     playlist: true
     length: '37:41'
     public: true
+  prophecy:
+    id: ds-KFBJY9lk
+    date: '2026-12-31'
+    playlist: true
+    public: true
+    length: '23:46'
 days:
   '2026-11-01':
     units: 8752
@@ -324,5 +330,5 @@ days:
     units: 3400
     uploads: 2
   '2026-12-31':
-    units: 2165
-    uploads: 1
+    units: 3972
+    uploads: 2
