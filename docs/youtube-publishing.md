@@ -84,7 +84,8 @@ The channel's Google account is the one the user signs in to Claude with.
    again and replace `YOUTUBE_REFRESH_TOKEN`.
 
 **Where it stands (2026-12-31):** `YOUTUBE_CLIENT_ID` and `YOUTUBE_CLIENT_SECRET` (the TV client) are in the environment **Default**; none is in `sefer-forge`. So a publishing session is started on
-Default and signs in with a code (`auth`). It cannot fetch the voice's model there (huggingface.co is refused): it moves its network to `sefer-forge`, or asks for those hosts. The app is now "In production"
+Default and signs in with a code (`auth`). The voice's model can be fetched there since the same day (huggingface.co and its hosts allowed by Ronnie). On a new machine, before a plan with
+`script:` is built: `apt-get update` before the graphics libraries, and `voices-v1.0.bin` fetched into `~/.cache/sefer-forge/kokoro/` from `MODEL_URL` in `scripts/build-narration.py` (that builder does not fetch it itself). The app is now "In production"
 (Ronnie, the same day), so a sign-in no longer ends after a week; step 8 is only for doing without a code. The channel's phone is verified. By a search of the same day, Google's revision history of the YouTube
 Data API says that since 2026-11-02 videos sent by an unverified project are no longer held to private; the page itself could not be opened from here.
 

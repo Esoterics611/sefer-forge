@@ -13,5 +13,6 @@
 | 2026-12-31 | The voice a little slower (0.92 for 0.95) and more silence between the lines | he heard the sample: "looks good" | |
 | 2026-12-31 | The finished video (37:40) goes on his existing channel, as it is | "post it to my channel as is now go" | Ronnie |
 
-Nothing goes to YouTube without his own words. Given for this video on 2026-12-31 (above): it need not be asked again. **Not up yet**: the keys are in the environment Default; a session was started there to upload it ("you can do it from new session"). He uploads it in YouTube Studio, or, once the
-keys are in the environment, `python scripts/youtube-publish.py publish --build --extra the-life-of-the-soul` (it goes up private; he makes it public), then the captions by hand.
+Nothing goes to YouTube without his own words. Given for this video on 2026-12-31 (above): it need not be asked again. **Up since 2026-12-31**: https://youtu.be/p8-htfEvkNU, on "Kabbalah Redemption", private, with its title picture, in a
+playlist of its own ("Rabbi Abraham Abulafia", private too). Drawn again from the same files in a new session: 37:40, 16 chapters, no faults, the same loudness; 24 frames looked at, the sound not listened to again.
+Ronnie's to do: make it public in YouTube Studio, and add the captions (`narration.srt`) by hand.
