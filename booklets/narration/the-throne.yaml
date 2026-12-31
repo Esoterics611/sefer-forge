@@ -1,0 +1,74 @@
+# The third English pamphlet of the secrets of the Guide, read word for word (Ronnie, 2026-12-31: "1 video per each of the English pamphlets on the Guide of the Perplexed ... word for word, same high standards").
+# The words and the letter pictures are made from the pamphlet by scripts/pamphlet-narration.py discourses/011-sodot-hamoreh/video/the-throne.yaml.
+script: discourses/011-sodot-hamoreh/video/the-throne.md
+pictures: discourses/011-sodot-hamoreh/video/the-throne
+title: "The Throne"
+subtitle: "The Secrets of the Guide, 3"
+series: "Maimonides and Rabbi Abraham Abulafia"
+lang: en
+about: >
+  “The secret of the throne and the secret of the tablets.”
+
+
+  What carries what? The third secret of the Guide for the Perplexed, word for word: the Rambam (Maimonides) on the throne of God that nothing carries, and what Rabbi Abraham Abulafia teaches on it: the
+  four living beings and the four banners, the twelve constellations, the staff that became a serpent, and the throne that turns, letter for letter, into the tablets.
+tags: ["Guide for the Perplexed", "Maimonides", "Rambam", "Abraham Abulafia", "Abulafia", "Throne of Glory", "Merkavah", "Ezekiel", "Kabbalah", "zodiac", "Hebrew letters", "gematria", "Jewish philosophy"]
+hashtags: ["Guide for the Perplexed", "Maimonides", "Rambam", "Abraham Abulafia", "Abulafia", "Throne of Glory", "Merkavah", "Ezekiel", "Kabbalah", "zodiac", "Hebrew letters", "gematria", "Jewish philosophy"]
+search: "Guide for the Perplexed explained"
+thumb: {picture: twelve constellations, at: 14}
+read:
+  work: sodot-hamoreh-kuntresim
+  page: moreh-sod-3
+  line: "This pamphlet, free to read in English and Hebrew:"
+voice: am_michael
+speed: 0.92
+whole: true
+gaps: {sentence: 0.40, piece: 0.9, chapter: 2.8, end: 1.6}
+speakers: {A: "Abulafia, The Life of the Soul", S: "Abulafia, Secrets of the Torah", R: "The Rambam", K: "Abulafia, Key of the Sefirot", C: "Abulafia, The Life of the World to Come"}
+sources_file: discourses/011-sodot-hamoreh/video/the-throne.sources.yaml
+sources_note: "The pamphlet, with every quotation at its place, is at the link above. The English here is made from the Hebrew."
+say:
+  Abulafia: Ahboo-lahfia
+  Rambam: Rahmbahm
+  Maimonides: My-monideez
+  Rav: Rahv
+  chashmal: khahshmahl
+  Chashmal: Khahshmahl
+  chash: khahsh
+  Chash: Khahsh
+  mal: mahl
+  Mal: Mahl
+  Yud: Yood
+  Kuf: Koof
+  Alef: Ah-lef
+  Yomit: Yo-meet
+  Lilith: Lillith
+  Metatron: Meta-tron
+  Samael: Sah-mah-el
+  Keturah: Keh-toorah
+  Zimran: Zim-rahn
+  Jokshan: Yok-shahn
+  Lakish: Lah-keesh
+  Shimon: Shim-own
+  Tav: Tahv
+  Shin: Sheen
+  Chet: Khet
+  Dalet: Dah-let
+  Kaf: Kahf
+  Vav: Vahv
+  Hey: Hay
+  Bet: Bait
+  Shechinah: Sheh-kheena
+  tefillin: tefill-in
+  Shaddai: Shah-dye
+  Onkelos: Onkelos
+  Aravot: Ah-rah-vote
+  Tanchuma: Tahn-khooma
+  Farabi: Fah-rahbee
+  Tishrei: Teeshray
+  Nisan: Nee-sahn
+  Marcheshvan: Mar-khesh-vahn
+  Elul: Eh-lool
+  Yetzirah: Yeh-tsee-rah
+  Midrashim: Mid-rah-sheem
+  Ephraim: Ef-rah-yim

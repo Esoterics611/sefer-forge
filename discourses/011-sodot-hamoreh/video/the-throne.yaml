@@ -1,2 +1,69 @@
+# The third pamphlet, read word for word: scripts/pamphlet-narration.py. The plan of the video: booklets/narration/the-throne.yaml.
 title: 'The Throne'
 of: discourses/011-sodot-hamoreh/kuntresim-en/03-hakise.md
+as:
+  - ["such as אב and בא", "such as ⟦אב|father⟧“father” and ⟦בא|comes⟧“comes.”"]
+  - ["the sign of the two is יחידי**: each", "the sign of the two**: each"]
+  - ["the sign of the two is יחידי", "the sign of the two is ⟦יחידי|the sign: 42⟧one word"]
+  - ["ח is 8, י is 10, ד is 4. So חי is eighteen and ידי is twenty-four, and יחידי is the two together", "Chet is eight, Yud is ten, Dalet is four. So ⟦חי|I live: 18⟧“I live” is eighteen and ⟦ידי|My hand: 24⟧“My hand” is twenty-four, and ⟦יחידי|the sign: 42⟧the sign is the two together"]
+  - ["live (יחי … דוד) for ever", "live for ever"]
+  - ["The week is ⟨7 × 24 = 168⟩ hours, and a quarter of it is ⟨168 ÷ 4 = 42⟩: ⟨12 + 12 + 12 + 6 = 42⟩", "The week is seven times twenty-four, a hundred and sixty-eight hours, and a quarter of it is forty-two: twelve and twelve and twelve and six"]
+  - ["חנוך comes to 84", "⟦חנוך|Enoch: 84⟧Enoch comes to eighty-four"]
+  - ["is 84,", "is eighty-four,"]
+  - ["after 84 hours", "after eighty-four hours"]
+  - ["the name יהו is engraved", "the name of ⟦יהו|three letters⟧three letters is engraved"]
+  - ["**הללויה … הללוהו**: in the one stands יה and in the other הו, the two halves", "**Praise the LORD … praise Him**: in ⟦הללויה|praise the LORD⟧the one stands ⟦יה|one half⟧one half and in ⟦הללוהו|praise Him⟧the other ⟦הו|the other half⟧the other half, the two halves"]
+  - ["שדי comes to the number of מטטרון, 314", "⟦שדי|Shaddai: 314⟧Shaddai comes to the number of ⟦מטטרון|Metatron: 314⟧Metatron, three hundred and fourteen"]
+  - ['טא"ק, fire (Ram, Lion, Archer); שב"ג, earth (Bull, Virgin, Goat); תמ"ד, air (Twins, Scales, Water Bearer); סע"ד, water (Crab, Scorpion, Fish)', "fire: Ram, Lion, Archer; earth: Bull, Virgin, Goat; air: Twins, Scales, Water Bearer; water: Crab, Scorpion, Fish"]
+  - ['**טא"ק … סע"ד**: each letter is the first letter of a constellation’s name in Hebrew', 'In Hebrew ⟦טא"ק|Ram, Lion, Archer⟧they are named by letters: ⟦שב"ג|Bull, Virgin, Goat⟧each letter is ⟦תמ"ד|Twins, Scales, Water Bearer⟧the first letter ⟦סע"ד|Crab, Scorpion, Fish⟧of a constellation’s name']
+  - ['For א"ב and מ"ע (the Lion and the Virgin, the Scales and the Scorpion), which', 'For ⟦א"ב|the Lion and the Virgin⟧the Lion and the Virgin, and ⟦מ"ע|the Scales and the Scorpion⟧the Scales and the Scorpion, which']
+  - ['For א"ב is the reverse of מ"ע in', 'For the first two are the reverse of the second two in']
+  - ['And so ד"ד is the reverse of ט"ש, and so ק"ג of ת"ס', 'And so the Water Bearer and the Fish are the reverse of the Ram and the Bull, and so the Archer and the Goat of the Twins and the Crab']
+  - ['**ד"ד … ט"ש … ק"ג … ת"ס**: the Water Bearer and the Fish; the Ram and the Bull; the Archer and the Goat; the Twins and the Crab.', '']
+  - ['in the secret of ט"מ, which comes by turning from ה"ה', 'in the secret of ⟦ט"מ|the Ram and the Scales⟧the Ram and the Scales, which comes by turning from ⟦ה"ה|the two letters Hey⟧the two letters Hey']
+  - ["the Explicit Name is יהוה {{nefesh 13.2}}, and in it are two ה", "the Explicit Name is ⟦יהוה|the Name⟧the Name of four letters {{nefesh 13.2}}, and in it are two of the letter Hey"]
+  - ['**ט"מ**: the Ram (טלה) and', '**The Ram and the Scales**: the Ram (טלה) and']
+  - ['ט"מ and ה"ה together are the letters of המטה (the staff)', '⟦ט"מ|the Ram and the Scales⟧the letters of the Ram and the Scales, and ⟦ה"ה|two of the letter Hey⟧the two of the letter Hey, together are the letters of ⟦המטה|the staff⟧the staff']
+  - ['In כ"ף ו"ו: for by the ו"ו in בכפ"ו (in his palm), they are in כ"ף ו"ו.', 'In Kaf, Vav: for by the letter Vav in בכפו (in his palm), they are in Kaf, Vav.']
+  - ['**In כ"ף ו"ו**: the word בכפו is ב (in), כף (palm) and ו. These are also כ"ו and פ"ו, 26 and 86, the number of the Name יהוה and the number of אלהים (God)', '**In Kaf, Vav**: the word ⟦בכפו|in his palm⟧“in his palm” is ⟦ב|in⟧in, ⟦כף|palm⟧palm, and the letter Vav. These are also ⟦כ"ו|26⟧twenty-six and ⟦פ"ו|86⟧eighty-six, the number of ⟦יהוה|the Name: 26⟧the Name and the number of אלהים (God)']
+  - ['in א"ת ב"ש, is לחת (tablets)', 'in exchanged letters, is לחת (tablets)']
+  - ['**א"ת ב"ש**: each letter is exchanged for the one that stands as far from the other end of the alphabet: א for ת, ב for ש.', '**In exchanged letters**: each letter is exchanged for the one that stands as far from the other end of the alphabet: Alef for Tav, Bet for Shin.']
+  - ["in the verse, without ו, and so", "in the verse, without the letter Vav, and so"]
+  - ["For he is he (הוא הוא); Enoch", "For ⟦הוא הוא|he is he: 24⟧he is he; Enoch"]
+gloss:
+  חנוך: Enoch
+  יחידי: the sign
+  כבודי: My honor
+  ולכבודי: for My glory
+  כי בי: for … Me
+  השלם: the whole One
+  שלום: peace
+  בכפו: in his palm
+  ידי: My hand
+  חי: I live
+  הכסא: the throne
+  הלחת: the tablets
+  זה: this
+  וזה: and this
+  מגן: a shield
+  אלהים: God, 86
+pictures:
+  - {at: And where this name comes and points to Himself, to: nothing encompasses Him, name: He encompasses, shows: "circles within a light: each has its edge, and the light that is about them all has none", class: Encompass}
+  - {at: And in this respect the whole world was, to: the lowness a footstool, name: the world is like a ladder, shows: "a light goes up from step to step, from the foot of a ladder to its head", class: LadderWorld}
+  - {at: For the world is a great man, to: is a small world, name: a great man and a small world, shows: "the circles and the lights of the world, and beside them the very same ones, small", class: SmallWorld}
+  - {at: And so the Fathers of whom it is said, to: it is a faithful witness, name: the four legs of the throne, shows: "a throne stands on three legs and leans; the fourth comes, and it stands level", class: Legs}
+  - {at: And the proof of this is the living body, to: does not move of itself, name: the body when it dies, shows: "a garment that moved with the one who wore it is left behind and sinks", again: [discourses/012-chayei-hanefesh/video-part-3/pictures/world.py, Garment, {For if it were alive of itself: when the soul parts}]}
+  - {at: And they are God blessed be He, name: six ranks, shows: "six lights stand one under another, each lit by the one above it", class: SixRanks}
+  - {at: And the rider too is the one who moves, to: is not a power in it, name: the rider, shows: "what is ridden turns, and he who turns it is not on it and does not turn", again: [discourses/012-chayei-hanefesh/video-part-2/pictures/one.py, Rider, {The rider moves: the rider too is, but outside it: but outside it, carries all: mover of the highest sphere}]}
+  - {at: But matter for Him, to: a created thing, name: clay in the hand of the potter, shows: "a lump turns, and rises, and takes the form that is willed", class: Potter}
+  - {at: the four elements which became partners, name: four become one, shows: "four lights, each of its own color, go round one another and are one of none of their colors", class: Blend}
+  - {at: But the tree is composed of the three, to: leaves and fruits, name: neighbors in one tree, shows: "one tree, and in it the root, the branch, the leaf and the fruit are lit each by itself", class: Dwell}
+  - {at: And these ranks in composed things are five, to: animals that do not speak, name: from the elements to man, shows: "five steps going up; the more a thing is composed, the higher its light", class: FiveRanks}
+  - {at: That over the four living beings there is a firmament, to: the appearance of a man, name: the likeness upon the throne, shows: "four living beings, a firmament bent over them, and over it, upon the throne, one light", again: [discourses/011-sodot-hamoreh/video/hand.py, Living, {among the living beings that: over the four living, among those who sit: over the throne a}]}
+  - {at: Now Dan is in the north, to: it is within the camps, name: the camp, shows: "the four faces go each to its side of the world, and the camp stands about the holy one", again: [discourses/012-chayei-hanefesh/video-part-2/pictures/one.py, Camp, {The lion is Judah: .6, The ox is Joseph: .9, The eagle: 1.2, And the form of man: 1.5, form of man: 1.5, Joseph’s banner: Ephraim is in the west, were gathered into: within the camps}]}
+  - {at: a power that brings about the mixing, name: four powers, shows: "four lights are lit upward: the stone, the plant, the animal and the one who speaks", class: FourPowers}
+  - {at: just as the week is divided, to: and twelve and six, name: the week in four, shows: "the nights and the days of a week stand in a row and part into four, and each is a night, a day, a night and half a day", class: Week}
+  - {at: This is as it is known of the powers, name: twelve constellations, shows: "the twelve stand in their ring, and three by three they take the color of fire, earth, air and water", class: Zodiac}
+  - {at: And so the Water Bearer and the Fish are the reverse, name: the one the reverse of the other, shows: "the twelve in their ring, and lines join those whose day is as the night of the others", class: ZodiacPairs}
+  - {at: And the staff that was turned into a serpent you shall take, to: a staff in his palm, name: the staff and the serpent, shows: "a straight staff winds and is alive, and is held, and is straight again", class: Staff}
+  - {at: In exchanged letters each letter is exchanged, name: letters exchanged, shows: "the alphabet is folded in two, each letter over the one it is changed for; and the letters of throne go over one by one and are the tablets", class: Atbash}

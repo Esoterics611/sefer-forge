@@ -2,8 +2,9 @@
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
-from animation.parts import Words
+from animation.parts import Sums
 
 
-class Picture(Words):
-    ROWS = [('מ"ע', 'the Lion and the Virgin, the Scales and the Scorpion', 'the lion and', 1)]
+class Picture(Sums):
+    N = 18
+    ROWS = [('חי', 'I live', 'I live', 1)]

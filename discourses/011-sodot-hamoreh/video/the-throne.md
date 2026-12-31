@@ -21,9 +21,15 @@ S 5.3: And we will say that the word “throne” points to the covering of a th
 
 [dark]
 
-S 5.3: And at times that covered and concealed thing will cover and encompass others, and at times it will be covered and encompassed. And where this name comes and points to Himself, blessed be He, as in “upon the throne of the LORD”, and as in “Your throne is from generation to generation”, and those like them, it teaches that He encompasses and is not encompassed.
+S 5.3: And at times that covered and concealed thing will cover and encompass others, and at times it will be covered and encompassed.
+
+[picture: He encompasses | circles within a light: each has its edge, and the light that is about them all has none]
+
+S 5.3: And where this name comes and points to Himself, blessed be He, as in “upon the throne of the LORD”, and as in “Your throne is from generation to generation”, and those like them, it teaches that He encompasses and is not encompassed.
 
 S 5.3: For He, blessed be He, grasps every thing that exists and encompasses it, with a knowledge that encompasses and is everlasting; and no existing thing besides Him grasps Him. And if so, nothing encompasses Him, blessed be His name.
+
+[dark]
 
 A knowledge that encompasses: one who knows a thing to its end encompasses it.
 
@@ -33,7 +39,7 @@ The rank of Him who brought it into being: here the throne is a created thing, a
 
 [picture: table throne its verse | the table of the pamphlet, each line as it is said]
 
-“Throne”: That points to Himself; Its verse: “upon the throne of the LORD”; : It encompasses, and is not encompassed. “Throne”: That points to the rank of Him who brought it into being; Its verse: “The heavens are My throne”; : It is encompassed by His knowledge, and receives His light.
+“Throne”: That points to Himself; Its verse: “Upon the throne of the LORD”; It encompasses, and is not encompassed. “Throne”: That points to the rank of Him who brought it into being; Its verse: “The heavens are My throne”; It is encompassed by His knowledge, and receives His light.
 
 [dark]
 
@@ -47,9 +53,19 @@ S 5.4: And that overflow is the cause of the being [of all that He encompasses],
 
 That overflow: the light and the radiance that God lets flow upon the heavens and all that is like them, as he said above.
 
+[picture: the world is like a ladder | a light goes up from step to step, from the foot of a ladder to its head]
+
 S 5.4: And in this respect the whole world was in the likeness of a ladder. It begins from the utmost lowness, in place and in rank, and it goes up and rises to the utmost height, in place and in rank. And the height is called a throne, and the lowness a footstool.
 
-S 5.4: And since the matter is so, we found this way in what exists, and we sensed with our senses and understood with our intellect that man in general is in the likeness of the world. For the world is a great man, and man is a small world; and we grasped that each particular man too is a small world.
+[dark]
+
+S 5.4: And since the matter is so, we found this way in what exists, and we sensed with our senses and understood with our intellect that man in general is in the likeness of the world.
+
+[picture: a great man and a small world | the circles and the lights of the world, and beside them the very same ones, small]
+
+S 5.4: For the world is a great man, and man is a small world; and we grasped that each particular man too is a small world.
+
+[dark]
 
 Man is a small world: as there is in the world one who leads the whole of it, so there is one in man, and it is the intellect.
 
@@ -61,11 +77,9 @@ S 5.4: And after this had been made clear to us by a proof, we set our mind also
 
 The Shechinah: God’s presence, dwelling in a place.
 
-S 5.4: And so the Fathers, of whom it is said, “They themselves are the Chariot”; for it is known that the four holy living beings carry the throne of three legs. And see, David is the fourth leg;
+[picture: the four legs of the throne | a throne stands on three legs and leans; the fourth comes, and it stands level]
 
-[picture: the letters of shield | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
-
-S 5.4: and see, a shield: it is a faithful witness.
+S 5.4: And so the Fathers, of whom it is said, “They themselves are the Chariot”; for it is known that the four holy living beings carry the throne of three legs. And see, David is the fourth leg; and see, a shield: it is a faithful witness.
 
 [dark]
 
@@ -91,7 +105,11 @@ Matter is not a body, and form too is not a body: wood that has no form at all i
 
 A 5.2: That is, matter which is not form, and which has no form either, when it is regarded in its own truth; and form which is not matter and has no matter, when it is regarded in its own truth. And this is so although the one has no being without the other, except in the intellect; that is, the one who understands knows that this thing that exists is composed of two things.
 
+[picture: the body when it dies | a garment that moved with the one who wore it is left behind and sinks]
+
 A 5.2: And the proof of this is the living body, when it dies. For at the time when the soul parts from it, which is the thing that was composed with it and in partnership with it, and gave it life, all its powers cease at once, that is, its senses and its motions and all that belongs to them; and it remains dead, like the body of a stone, which does not sense and does not move of itself.
+
+[dark]
 
 The proof of this: in death one sees with one’s eyes that the one was two.
 
@@ -109,7 +127,13 @@ The spheres: the globes of the heavens, which turn around the earth.
 
 An accident: what happens to a thing and does not make it what it is, “such as standing and sitting for Reuben”.
 
-A 5.2: For the beginnings of existence are six ranks, as Abu Nasr al-Farabi mentioned in The Book of the Beginnings. And they are: God, blessed be He; and the angels; and the Active Intellect, which acts in us; and also the souls; and the forms; and the matters.
+A 5.2: For the beginnings of existence are six ranks, as Abu Nasr al-Farabi mentioned in The Book of the Beginnings.
+
+[picture: six ranks | six lights stand one under another, each lit by the one above it]
+
+A 5.2: And they are: God, blessed be He; and the angels; and the Active Intellect, which acts in us; and also the souls; and the forms; and the matters.
+
+[dark]
 
 The Active Intellect: an intellect that has no body, and that brings our intellect to understand.
 
@@ -135,7 +159,11 @@ One shared name: one word that is used for several things.
 
 # One, and Not Carried
 
+[picture: the rider | what is ridden turns, and he who turns it is not on it and does not turn]
+
 R 1.70.3: And the rider too is the one who moves the beast and leads it as he wishes, and it is a tool for him, which he uses as he wills; and he is clear of it, not attached to it, but outside it. So God, exalted be His name, is the mover of the highest sphere, by whose motion everything that moves within it moves; and He, blessed be He, is set apart from it, and is not a power in it.
+
+[dark]
 
 The rider: this is said on the verse “Him who rides upon Aravot”. Aravot is the name of the highest sphere.
 
@@ -143,7 +171,13 @@ A 5.4: And so it has become clear to you from our words: we believe that God, bl
 
 A first thing known to the intellect: what the intellect knows at once, without a proof.
 
-A 5.4: But matter, for Him, blessed be He, is like clay in the hand of the potter, by way of a parable; I mean, that He makes of it according to His will and the power of His desire, and by the decree of His wisdom; and He created it out of nothing, and made it a created thing. And therefore it is like a tool for Him, for every act and for every work, whether of the upper beings or of the lower, that is, the Work of the Chariot and the Work of Creation.
+[picture: clay in the hand of the potter | a lump turns, and rises, and takes the form that is willed]
+
+A 5.4: But matter, for Him, blessed be He, is like clay in the hand of the potter, by way of a parable; I mean, that He makes of it according to His will and the power of His desire, and by the decree of His wisdom; and He created it out of nothing, and made it a created thing.
+
+[dark]
+
+A 5.4: And therefore it is like a tool for Him, for every act and for every work, whether of the upper beings or of the lower, that is, the Work of the Chariot and the Work of Creation.
 
 By way of a parable: the potter finds the clay ready, and the Creator created the matter too.
 
@@ -161,11 +195,23 @@ All the more: these two are built only upon matter and form.
 
 Dwelling together: as neighbors do: each is by himself, and they live side by side.
 
-A 5.5: And the composition of the blend is the one found in things composed first of matters and forms: the four elements, which became partners after being composed in their first composition, receive a second composition. And these two compositions are grasped by the intellect and not by the senses; and they are found in the four kinds of composed things, which are the mineral, the plant, the animal and the one who speaks.
+[picture: four become one | four lights, each of its own color, go round one another and are one of none of their colors]
+
+A 5.5: And the composition of the blend is the one found in things composed first of matters and forms: the four elements, which became partners after being composed in their first composition, receive a second composition.
+
+[dark]
+
+A 5.5: And these two compositions are grasped by the intellect and not by the senses; and they are found in the four kinds of composed things, which are the mineral, the plant, the animal and the one who speaks.
 
 A 5.5: But the third composition, which is the composition of dwelling together, is the dwelling of two things, each composed in the first two compositions, together in one body, with one part of it attached to another; or of more things than two, however many; only that each one is a creature by itself, and they were joined to dwell as one.
 
-A 5.5: This composition is not found in the plant [part by part], for its root is not its leaves, and its leaves are not its branches, and its branches are not its fruit. But the tree is composed of the three compositions together, since it is one body that has a root and a branch and leaves and fruits.
+A 5.5: This composition is not found in the plant [part by part], for its root is not its leaves, and its leaves are not its branches, and its branches are not its fruit.
+
+[picture: neighbors in one tree | one tree, and in it the root, the branch, the leaf and the fruit are lit each by itself]
+
+A 5.5: But the tree is composed of the three compositions together, since it is one body that has a root and a branch and leaves and fruits.
+
+[dark]
 
 The tree is composed of the three compositions together: when one looks at the whole of it, one sees neighbors in it.
 
@@ -189,7 +235,11 @@ A 5.6: And know that the more a thing was composed out of the first matter and o
 
 The more a thing was composed: there is more composition in a plant than in a stone, and so it is higher than the stone.
 
+[picture: from the elements to man | five steps going up; the more a thing is composed, the higher its light]
+
 A 5.6: And these ranks in composed things are five, and they are from the elements to man, in whom all the elements and the compositions were made whole. And from the elements began the three in the middle, and they are the minerals, the plants, and the animals that do not speak.
+
+[dark]
 
 A 5.6: But those that were stripped of the compositions, and became more of a unity, from the matter of the sphere and its form and upward, were refined and rose the more, until the final stripping and oneness and rank and perfection were reached, after which there is no stripping and oneness and rank and perfection, nor any of the names like these that are used here: up to God, blessed be He.
 
@@ -209,7 +259,7 @@ A 5.6: Suppose that one of the sons of man was made whole in the two highest ran
 
 A 5.6: Then it is only just that his two ranks should be made known in Scripture.
 
-[picture: the letters of one | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of the whole one | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
 A 5.6: And therefore it was said of him that by his name is called God, the whole One, blessed be He, and He is the King to whom peace belongs.
 
@@ -233,7 +283,11 @@ The perfection: Riches; What it is, for Abulafia: Human; In the Guide, III:54: T
 
 # The Man upon the Throne, and the Four Forms
 
+[picture: the likeness upon the throne | four living beings, a firmament bent over them, and over it, upon the throne, one light]
+
 R 3.2.5: That over the four living beings there is a firmament, and over the firmament the likeness of a throne, and over the throne “a likeness like the appearance of a man”.
+
+[dark]
 
 A 5.7: And after I have made all this clear to you, together with what you will understand of it from the words of the Rav, it is right for you not to believe that “throne,” in any place where it is said of God, blessed be He, or of man, is anything but rank and perfection; apart from what its plain sense points to in a man, where the intellect does not prevent it from being as its plain sense has it, such as “And Eli [the priest] was sitting upon the throne”, and the like.
 
@@ -269,7 +323,11 @@ Over which the watching is stronger: God’s watching over man follows the intel
 
 R 2.10.5: And in all the Midrashim it is mentioned that “there are four camps of angels”; and they came back to this many times.
 
+[picture: the camp | the four faces go each to its side of the world, and the camp stands about the holy one]
+
 A 5.8: Now Dan is in the north, and the banner of his camp is on the north side; and Reuben is in the south, and the banner of his camp is on the south side. And Judah is in the east, and the banner of his camp is on the east side; and Ephraim is in the west, and the banner of his camp is on the west side, and that is the banner of Joseph. But the banner of the camp of the Levites is holy, and it is within the camps.
+
+[dark]
 
 The banner of his camp: so the tribes camped in the wilderness, round about the Tent of Meeting.
 
@@ -295,7 +353,13 @@ A 5.8: And two stones build two houses; and four rows are four banners; and four
 
 Four rings are four feet: the Ark had four rings of gold, at its four feet.
 
-Two stones build two houses: this is the language of Sefer Yetzirah, about the letters: from two letters two words are made, such as אב and בא. Here they are the two stones of the ephod.
+[picture: the letters of father | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+
+Two stones build two houses: this is the language of Sefer Yetzirah, about the letters: from two letters two words are made, such as “father” and “comes.”.
+
+[dark]
+
+Here they are the two stones of the ephod.
 
 A 5.8: And all that are like them, wherever they are found in Scripture, came to teach us the way of the Work of the Chariot and of the Work of Creation, from which God is grasped, to the utmost of what it is possible for us to grasp of Him, blessed be He.
 
@@ -337,15 +401,19 @@ His sharing with us His watching: “loving,” “glad” and “angry” say h
 
 [picture: the letters of throne again | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-A 5.9: And know that the word “throne” also points to the covering of a thing and to its encompassing;
+A 5.9: And know that the word “throne” also points to the covering of a thing and to its encompassing; and of this kind is “The heavens are My throne”.
 
 [dark]
 
-A 5.9: and of this kind is “The heavens are My throne”. And know this.
+A 5.9: And know this.
 
 # Four in Man
 
+[picture: four powers | four lights are lit upward: the stone, the plant, the animal and the one who speaks]
+
 R 1.72.7: The powers that come to this world from the spheres, as has been made clear, are four powers: a power that brings about the mixing and the composition, and there is no doubt that this is enough for the composition of the minerals; and a power that gives the growing soul to every plant; and a power that gives the living soul to every animal; and a power that gives speech to every one that speaks
+
+[dark]
 
 S 5.5: You already know that man is composed of four things that are essences, [both in his matter and in his form]. They are matter, composed of four elements, and form, composed in its truth of four first forms, which are the forms of the four elements: the form of fire, the form of air, the form of water, and the form of earth.
 
@@ -373,9 +441,13 @@ S 5.6: And there is no doubt that all these are the works of the sphere. And the
 
 The four turnings of the sun: the four times of the year when it enters the Ram, the Crab, the Scales and the Goat.
 
-S 5.6: And we will know that they are also in the earth, which is composed of four elements. And so it is again in the settled world, although it is divided into seven parts, just as the week is divided into four parts. And each and every part is forty-two hours, which are a night and a day and a night and half a day.
+S 5.6: And we will know that they are also in the earth, which is composed of four elements.
 
-The week is ⟨7 × 24 = 168⟩ hours, and a quarter of it is ⟨168 ÷ 4 = 42⟩: ⟨12 + 12 + 12 + 6 = 42⟩.
+[picture: the week in four | the nights and the days of a week stand in a row and part into four, and each is a night, a day, a night and half a day]
+
+S 5.6: And so it is again in the settled world, although it is divided into seven parts, just as the week is divided into four parts. And each and every part is forty-two hours, which are a night and a day and a night and half a day.
+
+The week is seven times twenty-four, a hundred and sixty-eight hours, and a quarter of it is forty-two: twelve and twelve and twelve and six.
 
 [picture: the letters of a time times and half a | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
@@ -389,19 +461,27 @@ A time, times, and half a time: the end of days, as it was revealed to Daniel, i
 
 S 5.6: For the “appointed time” is a whole day of twelve hours, and its half is six hours: together, eighteen hours; and “appointed times” are two nights, which are twenty-four hours.
 
-[picture: the letters of hand | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of the sign 42 | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-S 5.6: And the sign of the two is יחידי, and the secret is “For I lift My hand to heaven, and I say, As I live for ever”.
+S 5.6: And the sign of the two is one word, and the secret is “For I lift My hand to heaven, and I say, As I live for ever”.
 
 [dark]
 
-The sign of the two is יחידי: each Hebrew letter is also a number: ח is 8, י is 10, ד is 4. So חי is eighteen and ידי is twenty-four, and יחידי is the two together. Both of them stand in the verse too.
+The sign of the two: each Hebrew letter is also a number: Chet is eight, Yud is ten, Dalet is four.
 
-[picture: the letters of honor | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of i live 18 | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-S 5.6: And your sign is “And if I am a father, where is My honor?”. And the root of it is “May my lord King David live יחי… דוד for ever”. And so again, “Everyone who is called by My name, and whom I created for My glory, whom I formed, whom I also made”.
+So “I live” is eighteen and “My hand” is twenty-four, and the sign is the two together.
 
-[picture: the letters of me | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[dark]
+
+Both of them stand in the verse too.
+
+[picture: the letters of my honor | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+
+S 5.6: And your sign is “And if I am a father, where is My honor?”. And the root of it is “May my lord King David live for ever”. And so again, “Everyone who is called by My name, and whom I created for My glory, whom I formed, whom I also made”.
+
+[picture: the letters of for me | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
 S 5.6: And upon them build, and understand: “For he has set his desire on Me, and I will rescue him; I will set him on high, for he knows My name”; “For by Me your days will be many, and years of life will be added to you”.
 
@@ -413,9 +493,9 @@ Forty-two: the sign; may David live; My honor; for … Me.
 
 Twenty-four: My hand.
 
-[picture: sum 18 living | the letters of 1 phrases are counted, and each comes to 18]
+[picture: sum 18 i live | the letters of 1 phrases are counted, and each comes to 18]
 
-Eighteen: living.
+Eighteen: I live.
 
 [picture: the letters of this | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
@@ -427,35 +507,43 @@ S 5.6: For all of them are bound one to another.
 
 [picture: the letters of enoch | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-S 5.6: And if you understand the course of those that lead the week, you will understand, from the doubling, the secret of [the Sages’] saying, “Enoch is Metatron.” For he is he;
+S 5.6: And if you understand the course of those that lead the week, you will understand, from the doubling, the secret of [the Sages’] saying, “Enoch is Metatron.” For he is he; Enoch is twice forty-two.
 
 [dark]
-
-S 5.6: Enoch is twice forty-two.
 
 Those that lead the week: the seven stars, which rule its hours by turns.
 
-From the doubling: twice forty-two is 84, “as the number of the hours of half a week”.
+From the doubling: twice forty-two is eighty-four, “as the number of the hours of half a week”.
 
-[picture: the letters of enoch again | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of enoch again | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-Enoch is Metatron: Enoch is he of whom it is said, “and he was not, for God took him”, and Metatron is an angel.
-
-[dark]
-
-חנוך comes to 84. For Abulafia, Metatron is the Active Intellect.
-
-[picture: the letters of praise the lord | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
-
-S 5.6: And then you will understand the secret of the night’s being day and the day’s being night, and you will understand the secret of praise the LORD and the secret of praise Him. And you will come to know that the name יהו is engraved upon the night and the day, as our Sages of blessed memory said in the Chapters of Rabbi Eliezer, “Three letters of the Name that is His alone are engraved in the heart of the sun.” And then you will know “the knowledge of the Most High,” and you will see “the vision of Shaddai.”
+Enoch is Metatron: Enoch is he of whom it is said, “and he was not, for God took him”, and Metatron is an angel. Enoch comes to eighty-four.
 
 [dark]
 
-The night’s being day: after 84 hours, twelve rounds of the seven, the same star comes again, and this time by day. The star “that rules the first night” “rules the fourth day as well”.
+For Abulafia, Metatron is the Active Intellect.
 
-הללויה… הללוהו: in the one stands יה and in the other הו, the two halves of the Name.
+[picture: the letters of praise the lord | 4 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-The knowledge of the Most High… the vision of Shaddai: the words of Balaam. שדי comes to the number of מטטרון, 314.
+S 5.6: And then you will understand the secret of the night’s being day and the day’s being night, and you will understand the secret of praise the LORD and the secret of praise Him. And you will come to know that the name of three letters is engraved upon the night and the day, as our Sages of blessed memory said in the Chapters of Rabbi Eliezer, “Three letters of the Name that is His alone are engraved in the heart of the sun.” And then you will know “the knowledge of the Most High,” and you will see “the vision of Shaddai.”
+
+[dark]
+
+The night’s being day: after eighty-four hours, twelve rounds of the seven, the same star comes again, and this time by day. The star “that rules the first night” “rules the fourth day as well”.
+
+[picture: the letters of praise the lord again | 4 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+
+Praise the LORD… praise Him: in the one stands one half and in the other the other half, the two halves of the Name.
+
+[dark]
+
+The knowledge of the Most High… the vision of Shaddai: the words of Balaam.
+
+[picture: the letters of shaddai 314 | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+
+Shaddai comes to the number of Metatron, three hundred and fourteen.
+
+[dark]
 
 # The Constellations
 
@@ -469,23 +557,33 @@ S 5.7: And from them you will come to know the meaning of the four rows of stone
 
 S 5.7: And the twelve tribes are divided into four banners, toward the four ends of the world, which are east, west, north and south. And so the twelve constellations in the world are divided into four parts, with three constellations in each part.
 
-S 5.7: This is as it is known of the powers: טא"ק, fire Ram, Lion, Archer; שב"ג, earth Bull, Virgin, Goat; תמ"ד, air Twins, Scales, Water Bearer; סע"ד, water Crab, Scorpion, Fish.
+[picture: twelve constellations | the twelve stand in their ring, and three by three they take the color of fire, earth, air and water]
 
-טא"ק… סע"ד: each letter is the first letter of a constellation’s name in Hebrew.
+S 5.7: This is as it is known of the powers: fire: Ram, Lion, Archer; earth: Bull, Virgin, Goat; air: Twins, Scales, Water Bearer; water: Crab, Scorpion, Fish.
 
-S 5.7: And as these four elements act, some of them upon others, and are acted upon, some of them by others, so all twelve constellations help one another in their works, and are helped by one another.
+[picture: the letters of ram lion archer | 4 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-[picture: the letters of the lion and the virgin the | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
-
-S 5.7: For א"ב and the Lion and the Virgin, the Scales and the Scorpion, which are in the middle: the course of the sun in them is reversed in equal measure.
+In Hebrew they are named by letters: each letter is the first letter of a constellation’s name.
 
 [dark]
 
-S 5.7: For א"ב is the reverse of מ"ע in the course of the day and the night, and in the going around of the night and the day, the one the reverse of the other. And so ד"ד is the reverse of ט"ש, and so ק"ג of ת"ס.
+S 5.7: And as these four elements act, some of them upon others, and are acted upon, some of them by others, so all twelve constellations help one another in their works, and are helped by one another.
+
+[picture: the letters of the lion and the virgin | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+
+S 5.7: For the Lion and the Virgin, and the Scales and the Scorpion, which are in the middle: the course of the sun in them is reversed in equal measure.
+
+[dark]
+
+S 5.7: For the first two are the reverse of the second two in the course of the day and the night, and in the going around of the night and the day, the one the reverse of the other.
+
+[picture: the one the reverse of the other | the twelve in their ring, and lines join those whose day is as the night of the others]
+
+S 5.7: And so the Water Bearer and the Fish are the reverse of the Ram and the Bull, and so the Archer and the Goat of the Twins and the Crab.
+
+[dark]
 
 Reversed in equal measure: in Av and Elul, the end of summer, the hours of light are many. In Tishrei and Marcheshvan, the beginning of autumn, the hours of dark are many, and by the same measure.
-
-ד"ד… ט"ש… ק"ג… ת"ס: the Water Bearer and the Fish; the Ram and the Bull; the Archer and the Goat; the Twins and the Crab.
 
 S 5.7: And in their works too the lower beings are reversed, as [the constellations] go on their course, with the powers that come from them. And therefore all the general things below endure, which are the genera and the kinds that are of the essence, together with their accidents of genus and of position.
 
@@ -523,7 +621,7 @@ S 5.9: It is as bread is found composed of flour and water: to the senses it is 
 
 S 5.9: And all of it is to be found already in the books on nature.
 
-[picture: the letters of throne again again | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of the throne | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
 S 5.9: And we were bound to mention it here, because of the changing of the works and the lasting of existence: that the living beings carry the known forms, and carry the throne, and the forms of all mankind are in their form.
 
@@ -537,17 +635,21 @@ S 5.9: And so in the particulars of man: see, he is fourfold. For there are twel
 
 Twelve leaders in the soul: twelve limbs.
 
-S 5.9: And therefore there were in [the Name] two equal letters, which teach that God, blessed be He, leads by His power the two turnings of the sun in one equality, in the secret of ט"מ, which comes by turning from ה"ה; and the two together are masters of all the signs.
+[picture: the letters of the ram and the scales | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-Two equal letters: the Explicit Name is יהוה, and in it are two ה.
+S 5.9: And therefore there were in [the Name] two equal letters, which teach that God, blessed be He, leads by His power the two turnings of the sun in one equality, in the secret of the Ram and the Scales, which comes by turning from the two letters Hey; and the two together are masters of all the signs.
+
+[picture: the letters of the name | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+
+Two equal letters: the Explicit Name is the Name of four letters, and in it are two of the letter Hey.
 
 [picture: the letters of ram | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-ט"מ: the Ram and the Scales, the constellations of Nisan and Tishrei, in which the day and the night are equal.
+The Ram and the Scales: the Ram and the Scales, the constellations of Nisan and Tishrei, in which the day and the night are equal.
 
-[picture: the letters of the staff | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of the ram and the scales again | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-The two together are masters of all the signs: ט"מ and ה"ה together are the letters of the staff, by which the signs were done.
+The two together are masters of all the signs: the letters of the Ram and the Scales, and the two of the letter Hey, together are the letters of the staff, by which the signs were done.
 
 [dark]
 
@@ -569,11 +671,9 @@ Act upon matter and upon form: the same matter takes on another form: a staff, a
 
 S 5.9: And when you come to know the serpent that is called “the straight serpent, the twisting serpent”, you will know the secret of the saying, “The elder, the honored one, is the head, and the prophet who teaches falsehood is the tail”. “And the LORD will set you as the head and not as the tail”.
 
-S 5.9: “And the staff that was turned into a serpent you shall take in your hand”. And Scripture says, “And it became a serpent, and Moses fled from before it”. And it is said, “Put out your hand and take hold of its tail;
+[picture: the staff and the serpent | a straight staff winds and is alive, and is held, and is straight again]
 
-[picture: the letters of palm | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
-
-S 5.9: and he put out his hand and held it fast, and it became a staff in his palm”.
+S 5.9: “And the staff that was turned into a serpent you shall take in your hand”. And Scripture says, “And it became a serpent, and Moses fled from before it”. And it is said, “Put out your hand and take hold of its tail; and he put out his hand and held it fast, and it became a staff in his palm”.
 
 [dark]
 
@@ -581,15 +681,13 @@ Take hold of its tail: he reads this of the powers of man: “our powers are bou
 
 [picture: the letters of in his palm | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-S 5.9: In כ"ף ו"ו: for by the ו"ו in in his palm, they are in כ"ף ו"ו.
+S 5.9: In Kaf, Vav: for by the letter Vav in in his palm, they are in Kaf, Vav.
 
-[picture: the letters of in | 3 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of in his palm again | 7 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-In כ"ף ו"ו: the word בכפו is in, palm and ו. These are also כ"ו and פ"ו, 26 and 86, the number of the Name יהוה and the number of God, “which are two;
+In Kaf, Vav: the word “in his palm” is in, palm, and the letter Vav. These are also twenty-six and eighty-six, the number of the Name and the number of God, “which are two; and it is one”.
 
 [dark]
-
-and it is one”.
 
 # The Throne and the Tablets
 
@@ -611,25 +709,23 @@ Which is called chashmal: man, “a living being that utters and speaks”.
 
 [picture: the letters of dragon again | 5 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-S 5.10: And so you will know the secret of the dragon, and the secret of the sphere, and the secret of the heart. And the tefillin of the hand and of the head are two witnesses, fit to testify to every thing, and they will reveal to you the secret of the throne and the secret of the tablets. For so throne, in א"ת ב"ש, is tablets.
+S 5.10: And so you will know the secret of the dragon, and the secret of the sphere, and the secret of the heart. And the tefillin of the hand and of the head are two witnesses, fit to testify to every thing, and they will reveal to you the secret of the throne and the secret of the tablets. For so throne, in exchanged letters, is tablets.
 
 [dark]
 
 The dragon… the sphere… the heart: the three kings of Sefer Yetzirah: “the dragon in the world like a king on his throne, the sphere in the year like a king in his province, the heart in the soul like a king at war”.
 
-א"ת ב"ש: each letter is exchanged for the one that stands as far from the other end of the alphabet: א for ת, ב for ש.
+[picture: letters exchanged | the alphabet is folded in two, each letter over the one it is changed for; and the letters of throne go over one by one and are the tablets]
 
-[picture: table  | the table of the pamphlet, each line as it is said]
-
-כ: ל; ס: ח; א: ת.
+In exchanged letters: each letter is exchanged for the one that stands as far from the other end of the alphabet: Alef for Tav, Bet for Shin.
 
 [dark]
 
-R 1.28.3: “and under His feet, like a work of sapphire stone”. Onkelos [the translator of the Torah into Aramaic] explained it as you know: he made the “His” in “His feet” go back to the throne, and said, “and under the throne of His glory.”
+R 1.28.3: “And under His feet, like a work of sapphire stone”. Onkelos [the translator of the Torah into Aramaic] explained it as you know: he made the “His” in “His feet” go back to the throne, and said, “and under the throne of His glory.”
 
 Go back to the throne: whose feet are they? The throne’s, and not the Creator’s.
 
-[picture: the letters of tablets | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of the tablets | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
 S 5.10: “And the tablets were the work of God, and the writing was the writing of God, engraved upon the tablets”.
 
@@ -637,9 +733,9 @@ S 5.10: “And the tablets were the work of God, and the writing was the writing
 
 S 5.10: And the tablets were of sapphire, and the throne is of sapphire stone.
 
-[picture: the letters of tablets again | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of the tablets again | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-The tablets: so the word is written in the verse, without ו, and so it is “throne” in exchanged letters.
+The tablets: so the word is written in the verse, without the letter Vav, and so it is “throne” in exchanged letters.
 
 [dark]
 

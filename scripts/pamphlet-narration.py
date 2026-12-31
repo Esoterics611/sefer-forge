@@ -72,6 +72,8 @@ def blocks(path: Path):
                 for part in re.split(r"  +", " ".join(t or "  " for t in text)):
                     if part.strip():
                         out.append(("quote", "", part.strip()))
+            elif x.startswith("|") and div == "grid":                 # a square of Hebrew letters: it is seen, not said
+                lines.pop(0)
             elif x.startswith("|"):
                 rows = []
                 while lines and lines[0].startswith("|"):
@@ -133,7 +135,7 @@ class Pamphlet:
         t = re.sub(rf"(“[^“”]+”|[\w’-]+)([,.]?)\s*\(({H})\)", lambda m: mark(m[3], m[1]) + m[1] + m[2], t)
         t = re.sub(r"(⟧“[^”]+),”", r"\1”", t)                                   # “image,” in apposition to its Hebrew: the comma goes with it
         bare = re.sub(r"⟦[^⟧]*⟧", "", t)
-        if re.search("[א-ת]", bare):
+        if re.search("[א-ת⟨⟩×÷=]", bare):
             self.left.append(re.sub(r"\s+", " ", t))
         t = re.sub(r"^…\s*|\s*…$", "", t.strip())
         t = re.sub(r"\s+([,.;:?!])", r"\1", re.sub(r"\s+", " ", t)).replace(" …", "…")
@@ -196,9 +198,14 @@ wc = lambda s: len(re.findall(r"[\w’'-]+", bare(s)))                          
 norm = lambda s: re.findall(r"[a-z0-9]+", bare(s).lower().replace("’", ""))     # noqa: E731
 
 
+def cue(s):
+    """The words as the picture hears them (narration_ear.Said.at): parted at spaces, a hyphen or an apostrophe within."""
+    return [w for w in (re.sub(r"[^\w’]", "", w).lower() for w in bare(s).split()) if w]
+
+
 def count_before(hay, needle):
     """How many times the words stand in hay."""
-    a, b = norm(hay), norm(needle)
+    a, b = cue(hay), cue(needle)
     return sum(a[i:i + len(b)] == b for i in range(len(a) - len(b) + 1))
 
 
@@ -312,9 +319,9 @@ def module(kind, data):
                 if not c:
                     line.append(None)
                     continue
-                cue = f"{h} {c}".strip()
-                line.append((cue, count_before(seen, cue) + 1))
-                seen += " " + cue
+                at = f"{h} {c}".strip()
+                line.append((at, count_before(seen, at) + 1))
+                seen += " " + at
             cues.append(line)
         return top + f"from animation.parts import Table\n\n\nclass Picture(Table):\n    ROWS = {rows!r}\n    CUES = {cues!r}\n"
     rows, seen = [], ""
@@ -324,10 +331,10 @@ def module(kind, data):
             if not m:
                 seen += " " + x
                 if rows and rows[-1][2] is None:
-                    said = " ".join(norm(x)[:3])
+                    said = " ".join(cue(x)[:3])
                     if said:
                         rows[-1][2] = said
-                        rows[-1][3] = count_before(seen, said) if count_before(" ".join(norm(x)), said) == 1 else count_before(seen, said) - count_before(" ".join(norm(x)), said) + 1
+                        rows[-1][3] = count_before(seen, said) if count_before(x, said) == 1 else count_before(seen, said) - count_before(x, said) + 1
             else:
                 if rows and rows[-1][2] is None:
                     rows[-1][2] = "?"

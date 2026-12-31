@@ -428,5 +428,6 @@ class Steps(Scene):
 
     def label_at(self, cv, l, x, y, i, al):
         if l:
-            f = self.font(50, True)
-            self.en(cv, l, x + self.r(i) * 1.6 + 50 + f.measureText(l) / 2, y + 14, 50, al)
+            w = self.font(50, True).measureText(l)
+            right = x + self.r(i) * 1.6 + 50 + w < W - 24                       # where there is no room at its right, at its left
+            self.en(cv, l, x + (self.r(i) * 1.6 + 50 + w / 2) * (1 if right else -1), y + 14 - (0 if right else 26), 50, al)

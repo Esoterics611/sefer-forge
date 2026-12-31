@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 from animation.parts import *  # noqa: E402,F401,F403
-from animation.parts import ASH, C, FIRE, GOLD, IVORY, WHITE, YX, Scene, ease, ground, mix, np, soft, spread  # noqa: E402
+from animation.parts import ASH, C, FIRE, GOLD, IVORY, WHITE, YX, Scene, Steps, ease, ground, mix, np, soft, spread  # noqa: E402
 
 GREEN, WOOD = (120, 150, 92), (120, 86, 58)
 
@@ -483,3 +483,302 @@ class Tower(Scene):
             cv.drawRect(rc, self.paint(mix((62, 54, 47), (150, 122, 84), q), a))
             cv.drawRect(rc, self.paint(mix((96, 84, 70), mix(GOLD, WHITE, .3), q), a * .9, 0, 2.5))
             cv.restore()
+
+
+class Encompass(Scene):
+    """5.3: He encompasses and is not encompassed: every thing stands within the light, and the light within none."""
+    def setup(self):
+        t = self.t
+        self.e, self.n = t("He encompasses and is not") - .3, t("nothing encompasses Him") - .3
+        self.g = soft(C, 430, 1500, 760, 1.1)
+        r = np.random.default_rng(15)
+        self.p = [(r.uniform(-620, 620), r.uniform(-250, 250), r.uniform(26, 90)) for _ in range(15)]
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.4, 1.6)
+        e, n = float(ease((t - self.e) / 2.5)), float(ease((t - self.n) / 2.0))
+        self.light(self.g[:, :, None] * np.array([26, 58, 88], np.float32) * (.25 + .8 * e + .25 * n) * a, t)
+        for i, (x, y, r) in enumerate(self.p):
+            v = float(ease((t - .12 * i) / 1.2))
+            self.ring(cv, C + x + 14 * np.sin(t * .4 + i), 430 + y, r, r * .92, a * v * .75, 3, mix(IVORY, WOOD, .4))
+            self.orb(cv, C + x + 14 * np.sin(t * .4 + i), 430 + y, r * .16, a * v, mix(GOLD, IVORY, .5), 2.4)
+
+
+class LadderWorld(Steps):
+    """5.4: the whole world is like a ladder: from the utmost lowness, a footstool, to the utmost height, a throne."""
+    STEPS = [("the height: a throne", "the height is called a throne"), ("", None), ("", None), ("the lowness: a footstool", "It begins from the utmost lowness")]
+    UP, WALK = True, True
+
+    def setup(self):
+        super().setup()
+        a, z = self.t("it goes up and rises") - .2, self.t("to the utmost height") - .2
+        self.s[2], self.s[1], self.s[0] = a, (a + z) / 2, z
+        self.s[3] = self.t("It begins from the utmost lowness") - .2
+
+
+class SmallWorld(Scene):
+    """5.4: the world is a great man, and man is a small world."""
+    def setup(self):
+        t = self.t
+        self.w, self.m = t("the world is a great man") - .2, t("man is a small world") - .2
+        r = np.random.default_rng(8)
+        self.p = [(r.uniform(0, 6.28), k, r.uniform(3, 6)) for k in (.35, .55, .78, 1.0) for _ in range(9)]
+        self.g = soft(C, 430, 900, 420, 1.8)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        self.glow(t, a, (self.g, .8))
+        for v, x, R, l in ((float(ease((t - self.w) / 1.2)), C + 380, 330, "the world"), (float(ease((t - self.m) / 1.2)), C - 560, 105, "man")):
+            for k in (.35, .55, .78, 1.0):
+                self.ring(cv, x, 400, R * k, R * k, a * v * .55, 2.5, mix(ASH, GOLD, .6))
+            for th, k, r in self.p:
+                q = th + t * .12 / k
+                self.orb(cv, x + R * k * np.cos(q), 400 + R * k * np.sin(q), r * (.45 + .55 * R / 330), a * v, mix(GOLD, WHITE, .4), 2.4)
+            self.orb(cv, x, 400, 15 * (.5 + .5 * R / 330), a * v, WHITE, 5)
+            self.en(cv, l, x, 400 + R + 82, 54, a * v)
+
+
+class Legs(Scene):
+    """5.4: the Fathers are the Chariot, a throne of three legs; and David is the fourth leg."""
+    def setup(self):
+        t = self.t
+        self.f, self.d = t("the Fathers of whom") - .2, t("David is the fourth leg") - .3
+        self.g = soft(C, 170, 620, 260, 1.6)
+
+    def draw(self, cv, t):
+        a, d = self.whole(t, 1.1), float(ease((t - self.d) / 1.4))
+        self.glow(t, a, (self.g, .5 + 1.5 * d))
+        tilt = 26 * (1 - d)
+        xs = (C + 480, C + 160, C - 160, C - 480)
+        p = self.sk.Path()
+        p.moveTo(float(C + 580), 262)
+        p.lineTo(float(C - 580), float(262 + tilt))
+        p.lineTo(float(C - 580), float(300 + tilt))
+        p.lineTo(float(C + 580), 300)
+        p.close()
+        for bl, q in ((16, .35), (0, .95)):
+            cv.drawPath(p, self.paint(mix(GOLD, WHITE, .4 * d), a * q, bl))
+        for i, (x, l) in enumerate(zip(xs, ("Abraham", "Isaac", "Jacob", "David"))):
+            v = float(ease((t - self.f - .5 * i) / .9)) if i < 3 else d
+            for bl, q in ((14, .35), (0, 1)):
+                cv.drawLine(float(x), float(306 + tilt * (i / 3)), float(x), float(306 + 330 * v), self.paint(mix(GOLD, WHITE, .5 if i == 3 else .1), a * v * q, bl, 22))
+            self.en(cv, l, x, 730, 54, a * v)
+        self.orb(cv, C, 150, 34 + 12 * d, a * (.5 + .5 * d), WHITE, 5)
+
+
+class SixRanks(Steps):
+    """5.2: the six ranks of the beginnings of existence, as al-Farabi counted them."""
+    STEPS = [("God, blessed be He", "God blessed be He"), ("the angels", "and the angels"), ("the Active Intellect", "the Active Intellect which acts"), ("the souls", "also the souls"), ("the forms", "and the forms"), ("the matters", "and the matters")]
+
+
+class FiveRanks(Steps):
+    """5.6: from the elements to man: the more a thing is composed, the higher."""
+    STEPS = [("man", "to man in whom"), ("animals", "the animals that do not speak"), ("plants", "the plants"), ("minerals", "they are the minerals"), ("elements", "they are from the elements")]
+    UP = True
+
+
+class FourPowers(Steps):
+    """Guide 1.72.7: the four powers that come to this world from the spheres."""
+    STEPS = [("speech, to every one that speaks", "a power that gives speech"), ("a living soul, to every animal", "a power that gives the living"), ("a growing soul, to every plant", "a power that gives the growing"), ("the mixing: the minerals", "a power that brings about")]
+    UP = True
+
+
+class Potter(Scene):
+    """5.4: matter for Him is like clay in the hand of the potter: a lump turns, and takes the form that is willed."""
+    def setup(self):
+        self.s = self.t("like clay in the hand") - .3
+        self.g = soft(C, 380, 520, 360, 1.7)
+        y = np.linspace(0, 1, 60)
+        self.lump = 250 * np.sqrt(np.clip(1 - (1 - y) ** 2, 0, 1)) * (1 - .1 * y)
+        self.jar = 70 + 150 * np.sin(np.pi * np.clip(y * 1.12 - .05, 0, 1)) ** 1.2 + 40 * (y < .1)
+
+    def draw(self, cv, t):
+        a, k = self.whole(t, 1.2), float(ease((t - self.s) / 6.0))
+        self.glow(t, a, (self.g, .5 + .9 * k))
+        h, foot = 210 + 330 * k, 720
+        w = self.lump * (1 - k) + self.jar * k
+        p = self.sk.Path()
+        ys = foot - h + h * np.linspace(0, 1, 60)
+        wob = 7 * (1 - k) * np.sin(t * 6 + np.linspace(0, 5, 60))
+        p.moveTo(float(C - w[0]), float(ys[0]))
+        for x, y in zip(C + w + wob, ys):
+            p.lineTo(float(x), float(y))
+        for x, y in zip((C - w + wob)[::-1], ys[::-1]):
+            p.lineTo(float(x), float(y))
+        p.close()
+        cv.drawPath(p, self.paint(mix((92, 66, 48), (150, 104, 68), k), a))
+        for i in range(4, 56, 4):                                               # the marks of the turning
+            x = w[i] * np.cos(t * 3 + i * .7)
+            cv.drawLine(float(C + x - 26), float(ys[i]), float(C + x + 26), float(ys[i] + 3), self.paint(mix(IVORY, WOOD, .4), a * .28, 0, 3))
+        cv.drawPath(p, self.paint(mix(WOOD, GOLD, .5 + .5 * k), a * .8, 0, 3))
+        self.ring(cv, C, foot + 12, 340, 34, a * .8, 4, ASH)
+
+
+class Blend(Scene):
+    """5.5: the four elements become partners, and are one thing, that is grasped by the intellect and not by the senses."""
+    def setup(self):
+        self.s, self.o = self.t("the four elements which became") - .2, self.t("receive a second composition") - .2
+        self.g = soft(C, 420, 520, 330, 1.7)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        k = float(ease((t - self.o) / 3.0))
+        self.glow(t, a, (self.g, .3 + 1.3 * k))
+        R = 330 * (1 - k)
+        for i, (l, c) in enumerate((("fire", (232, 116, 50)), ("air", (206, 214, 222)), ("water", (92, 150, 200)), ("earth", (132, 98, 62)))):
+            v, th = float(ease((t - self.s - .35 * i) / .8)), np.pi / 4 + i * np.pi / 2 + 2.2 * k + t * .1
+            x, y = C + 1.7 * R * np.cos(th), 420 + .8 * R * np.sin(th)
+            self.orb(cv, x, y, 60, a * v * (1 - .35 * k), c, 3)
+            self.en(cv, l, x, y + 118, 50, a * v * (1 - float(ease(k * 3))))
+        self.orb(cv, C, 420, 66, a * float(ease(k * 4 - 3)), mix(GOLD, WHITE, .35), 4)
+
+
+class Dwell(Scene):
+    """5.5: a tree is composed of the three compositions together: root and branch, leaf and fruit dwell as neighbors in it."""
+    def setup(self):
+        t = self.t
+        self.s = [t("one body that has a root") + .5, t("and a branch") - .1, t("and leaves") - .1, t("and fruits") - .1]
+        self.b = branches(31, 7, 0, 0, 140)
+        self.r = [(x0, -y0 * .55, x1, -y1 * .55, w * .7, k) for x0, y0, x1, y1, w, k in branches(5, 5, 0, 0, 110)]
+        self.gr = ground(560, 13, bright=46)
+        self.g = soft(C, 300, 560, 360, 1.8)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        r, b, l, f = [float(ease((t - s) / 1.0)) for s in self.s]
+        self.light((spread(self.gr, (.35, .5, .62)) + self.g[:, :, None] * np.array([10, 24, 34], np.float32)) * a, t)
+        for x0, y0, x1, y1, w, k in self.r:
+            self.line(cv, C + x0, 566 + y0, C + x1, 566 + y1, a * (.4 + .6 * r), w, mix(WOOD, GOLD, .75 * r))
+        for x0, y0, x1, y1, w, k in self.b:
+            self.line(cv, C + x0, 566 + y0, C + x1, 566 + y1, a * (.45 + .55 * b), w, mix(WOOD, GOLD, .6 * b))
+            if k == 6:
+                self.orb(cv, C + x1, 566 + y1, 7, a * (.25 + .75 * l), mix((70, 88, 56), (150, 190, 96), l), 2)
+        for i, (x0, y0, x1, y1, w, k) in enumerate(self.b):
+            if k == 5 and i % 5 == 0:
+                self.orb(cv, C + x1, 566 + y1 + 16, 12, a * f, (226, 120, 60), 3)
+        for n, (s, v, y) in enumerate((("fruit", f, 170), ("leaf", l, 280), ("branch", b, 400), ("root", r, 700))):
+            self.en(cv, s, C + 640, y, 58, a * v, mix(IVORY, GOLD, .3))
+
+
+class Week(Scene):
+    """5.6: the week has a hundred and sixty-eight hours, and each quarter of it is forty-two: a night, a day, a night and half a day."""
+    def setup(self):
+        self.s = self.t("the week is divided into four") - .3
+        self.q = self.t("forty-two hours which are") - .2
+        self.g = soft(C, 420, 1000, 330, 2)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        w, q = float(ease((t - .4) / 3.0)), float(ease((t - self.s) / 1.6))
+        self.glow(t, a, (self.g, .6))
+        W0 = 1640
+        gap = 46 * q
+        for d in range(28):                                                     # quarters of a day: from the right; a night first
+            night = (d // 2) % 2 == 0
+            k = d // 7
+            x1 = C + W0 / 2 - d * W0 / 28 + gap * (1.5 - k)
+            v = float(ease(w * 28 - d))
+            f = float(ease((t - self.q - .35 * (d % 7)) / .5)) if k == 0 else 0
+            col = (44, 54, 86) if night else (206, 160, 82)
+            cv.drawRect(self.sk.Rect.MakeLTRB(float(x1 - W0 / 28 + 1), 330, float(x1), 500), self.paint(mix(col, WHITE, .25 * f), a * v * (.8 + .2 * f)))
+        for k in range(4):
+            x = C + W0 / 2 - (k + .5) * W0 / 4 + gap * (1.5 - k)
+            self.en(cv, "42", x, 610, 90, a * float(ease((t - self.q - .25 * k) / .8)), GOLD)
+
+
+SIGNS = [("the Ram", 0), ("the Bull", 1), ("the Twins", 2), ("the Crab", 3), ("the Lion", 0), ("the Virgin", 1), ("the Scales", 2), ("the Scorpion", 3), ("the Archer", 0), ("the Goat", 1), ("the Water Bearer", 2), ("the Fish", 3)]
+ELEMENT = [("fire", (232, 116, 50)), ("earth", (158, 122, 80)), ("air", (206, 214, 222)), ("water", (92, 150, 200))]
+
+
+class Zodiac(Scene):
+    """5.7, the book's figure: the twelve constellations, three to each element."""
+    PAIRS = ()
+
+    def setup(self):
+        t = self.t
+        self.s = [t("fire Ram") - .2, t("earth Bull") - .2, t("air Twins") - .2, t("water Crab") - .2] if not self.PAIRS else [-9] * 4
+        self.p = [t(c) - .2 for *_, c in self.PAIRS]
+        self.g = soft(C, 430, 620, 380, 1.8)
+
+    def at_(self, i):
+        th = -np.pi / 2 - (i + .5) * np.pi / 6
+        return C + 640 * np.cos(th), 415 + 290 * np.sin(th)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        self.glow(t, a, (self.g, .7))
+        self.ring(cv, C, 415, 640, 290, a * .45, 2.5, ASH)
+        for (i, j, _), s in zip(self.PAIRS, self.p):
+            v = float(ease((t - s) / 1.0))
+            (x0, y0), (x1, y1) = self.at_(i), self.at_(j)
+            self.beam(cv, x0, y0, x1, y1, v, a, t, WHITE, 4, 10, .3)
+        for i, (l, e) in enumerate(SIGNS):
+            v = float(ease((t - self.s[e] - .5 * (i // 4)) / .8))
+            x, y = self.at_(i)
+            f = max([float(ease((t - s) / .8)) for (p, q, _), s in zip(self.PAIRS, self.p) if i in (p, q)] or [0])
+            self.orb(cv, x, y, 19 + 7 * f, a * (.18 + .82 * v), mix(mix(ASH, ELEMENT[e][1], v), WHITE, .3 * f), 3.4)
+            self.en(cv, l, x + (46 + self.font(40, True).measureText(l) / 2) * np.cos(np.arctan2(y - 415, x - C)), y + 14 + 58 * np.sin(np.arctan2(y - 415, x - C)), 40, a * (.35 + .65 * v))
+        if not self.PAIRS:
+            for (l, c), s, dy in zip(ELEMENT, self.s, (-105, -35, 35, 105)):
+                self.en(cv, l, C, 430 + dy, 54, a * ease((t - s) / .8), c)
+
+
+class ZodiacPairs(Zodiac):
+    """5.7: each two constellations of which the day of the one is as the night of the other."""
+    PAIRS = ((4, 7, "And so the Water"), (5, 6, "And so the Water"), (11, 0, "the Ram and the Bull"), (10, 1, "the Ram and the Bull"), (8, 3, "the Twins and the Crab"), (9, 2, "the Twins and the Crab"))
+
+
+class Staff(Scene):
+    """5.9: the staff that was turned into a serpent; he holds it fast by its tail, and it is a staff in his palm."""
+    def setup(self):
+        t = self.t
+        self.o, self.b = t("it became a serpent") - .2, t("it became a staff in his") - .2
+        self.gr = ground(640, 27, bright=40)
+        self.g = soft(C, 400, 620, 330, 1.7)
+
+    def draw(self, cv, t):
+        a = self.whole(t, 1.1)
+        k = float(ease((t - self.o) / 1.6) * (1 - ease((t - self.b) / 1.4)))
+        z = float(ease((t - self.b) / 1.4))
+        self.light((spread(self.gr, (.4, .55, .7)) + self.g[:, :, None] * np.array([10, 24, 36], np.float32) * (.4 + 1.2 * z)) * a, t)
+        n = 130
+        for i in range(n):
+            u = i / (n - 1)
+            x = C + 560 - 1120 * u + 30 * k * np.sin(t * 2)
+            y = 470 + k * (100 * np.sin(u * 11 - t * 3.2) * (.3 + .7 * u)) - 40 * (u - .5) * (1 - k)
+            r = 13 * (1 - k) + k * (17 * np.sin(np.pi * (.12 + .84 * u)) + 3)
+            cv.drawCircle(float(x), float(y), float(r), self.paint(mix(mix(WOOD, GOLD, .3 + .4 * z), mix((52, 84, 58), (118, 134, 72), .5 + .5 * np.sin(i * .8)), k), a))
+
+
+class Atbash(Scene):
+    """5.10: א for ת, ב for ש: the alphabet is folded in two; and throne, כסא, exchanged letter for letter, is tablets, לחת."""
+    PAIRS = "אבגדהוזחטיכ", "תשרקצפעסנמל"
+
+    def setup(self):
+        t = self.t
+        self.f = t("each letter is exchanged") - .2
+        self.s = t("Alef for Tav") - .3
+        a, b = self.PAIRS
+        assert all(a.index(x) == b.index(y) if x in a else b.index(x) == a.index(y) for x, y in zip("כסא", "לחת"))
+        self.g = soft(C, 600, 620, 230, 1.7)
+
+    def draw(self, cv, t):
+        a, f = self.whole(t, 1.1), float(ease((t - self.f) / 2.0))
+        k = float(ease((t - self.s) / 1.0))
+        w = float(ease((t - self.s - 1.4) / 2.0))
+        self.glow(t, a, (self.g, .3 + 1.4 * w))
+        for i, (x, y) in enumerate(zip(*self.PAIRS)):
+            xx = C + 750 - 150 * i
+            hot = x + y in ("אתבש", "את", "חס", "כל")
+            for c, yy, dy in ((x, 170, -30), (y, 330, 30)):
+                self.ch(cv, c, xx, yy + dy * (1 - f), 104, a * f * (1 - .45 * w * (not hot)), mix(GOLD, WHITE, .8 * k * hot), .3 + .3 * k * hot)
+        S = 210
+        a1, b1 = self.row("כסא", C + 420, S), self.row("לחת", C - 420, S)
+        for i, (c, d) in enumerate(zip("כסא", "לחת")):
+            v = float(ease((t - self.s - .8 - .3 * i) / .8))
+            q = float(ease((t - self.s - 1.8 - .4 * i) / 1.2))
+            self.ch(cv, c, a1[i], 660, S, a * v)
+            self.ch(cv, c, a1[i] + (b1[i] - a1[i]) * q, 660 - 60 * np.sin(np.pi * q), S, a * v * (1 - q) * (q > 0), WHITE)
+            self.ch(cv, d, a1[i] + (b1[i] - a1[i]) * q, 660 - 60 * np.sin(np.pi * q), S, a * q, mix(GOLD, WHITE, .7), .5)
+        self.en(cv, "throne", C + 420, 790, 54, a * ease((t - self.s - .8) / .8))
+        self.en(cv, "tablets", C - 420, 790, 54, a * w)
