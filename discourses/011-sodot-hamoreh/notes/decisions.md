@@ -78,3 +78,5 @@ Ronnie: "deploy everything when done, then keep going to next secret". On the si
 again, with what the critics of the English found: א (a passage moved to its place, one short note), ב (that the serpent is the imagination), ג (David, the fourth leg), ד (the note on Hezekiah's leap month, which had the
 Gemara's reason turned round). Every changed file compared live. `main` was not merged: he did not say it, and is asked. The faults found in the published English of חיי הנפש are listed in `kuntresim-en/notes/for-012.md`, not
 entered: he is asked.
+**His answer, the same day, in his words:** "yes correct both and republish, and merge into main". So: the corrections entered in חיי הנפש, English and Hebrew, both on the site again; and this branch merged into `main`, with סוד ה as it stands
+(written, not yet read by its critic, not on the site).

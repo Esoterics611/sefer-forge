@@ -417,7 +417,7 @@ For He has already said that this is, for some, for good and for providence: He 
 @| יעקב חבל נחלתו
 As it is written, “Israel is holy to the LORD, the first of His harvest; all who eat of it will be guilty, evil will come upon them, says the LORD” (Jeremiah 2:3). The Torah and the Prophets and the Writings and the tradition are full of the secret of the setting apart, by the true reason, which is known: “For the LORD's portion is His people, Jacob the lot of His inheritance” (Deuteronomy 32:9).
 
-Holy and weekday are the words by which Shabbat was set apart from the days (paragraph 3). As it is one of the days and is set apart from them, so Israel are one of the nations and are set apart from them.
+Holy and weekday are the words by which Shabbat was set apart from the days (paragraph 3). As it is one of the days and is set apart from them, so is Israel among the nations.
 
 ## A Visiting for Good
 

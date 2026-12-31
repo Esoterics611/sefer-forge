@@ -10,7 +10,7 @@ The root of the secret of the shared name “son,” and the root of the matter 
 
 A shared name is one word that has several meanings. A “son” (בן) is one who is born of his father, and the word is said also of one who has received knowledge from the man who taught him:
 
-> … whoever teaches a man some matter, and gives him knowledge by it, it is as if he had begotten that man, as the man who has that knowledge; and in this sense the students of the prophets were called “the sons of the prophets” … {{moreh 1.7.2}}
+> … whoever teaches a man some matter, and gives him knowledge by it, it is as if he had begotten that man, inasmuch as he is one who has that knowledge; and in this sense the students of the prophets were called “the sons of the prophets” … {{moreh 1.7.2}}
 
 “Son” comes in the language of the Sages also about the Name of the Holy One, blessed be He, יהוה. They call it שם בן ארבע אותיות {{moreh 1.61.6}}. This is how Hebrew says “a name of four letters,” and word for word it says “a name, a son of four letters.”
 
@@ -51,7 +51,7 @@ What the intellect reasons is what it concludes from what it already knows.
 Now the Rav, the Rambam, of blessed memory, stirred us to this when he spoke of the shared name “place.” In chapter 8 he said: “An example of this is what we explained of the matter of ‘place’ when we say, ‘Blessed is the glory of the LORD from His place’ (Ezekiel 3:12).
 
 @| ההתבודדות והשגת השלמות
-“For you will know that this very matter is the matter of ‘Here is a place by Me’ (Exodus 33:21): a rank of study and the gaze of the intellect, not the gaze of the eye, joined to the place on the mountain that the verse points to, where he was alone and where wholeness was grasped.”
+“For you will know that this very matter is the matter of ‘Here is a place by Me’ (Exodus 33:21): a rank of contemplation and of the gaze of the intellect, not the gaze of the eye, joined to the place on the mountain that the verse points to, where he was alone and where wholeness was grasped.”
 
 > … And afterward the language widened and made it a name for a man’s rank and worth, I mean, for his wholeness in some matter, until people say, “So-and-so is in the place of so-and-so” in such a matter … {{moreh 1.8.1}}
 
@@ -208,7 +208,7 @@ And the name of his rider is Samael; he is the one called the Satan, and he is t
 @| ועיון היוצר בגמל ורוכבו
 As they said [of the angel of death], “He gets permission, and takes the soul.” And the gaze of the Maker is upon the camel and its rider.
 
-> … “Rabbi Shimon ben Lakish said: He is the Satan, he is the evil inclination, he is the angel of death” … And the early Sages of the Mishnah said as well: “It was taught: he goes down and leads astray, goes up and accuses, takes leave and takes the soul” … {{moreh 3.22.7}}
+> … “Rabbi Shimon ben Lakish said: He is the Satan, he is the evil inclination, he is the angel of death” … And the early Sages of the Mishnah said as well: “It was taught: he goes down and leads astray, goes up and accuses, gets permission, and takes the soul” … {{moreh 3.22.7}}
 
 Of the laughter the Midrash said: [“Samael was riding upon it, and the Holy One, blessed be He, laughs at the camel and its rider”]{he="היה סמאל רוכב עליו – והקב״ה שוחק על גמל ורוכבו" at="moreh 2.30.21"}.
 
@@ -265,7 +265,7 @@ And the witness is that God was angry with him and cursed him, and it said, “A
 
 In the Torah, “for he has despised the word of the LORD” comes after the one who sins “with a high hand” (Numbers 15:30), and it was received that the verse speaks of the worship of idols, because one who worships them disputes the foundations of the Torah {{moreh 3.41.21}}. This is how the sin of Adam is called here: he disputed the command, and that is the worship of idols. In the Torah, “the LORD regretted” is said of the generation of the flood; here “man” is Adam.
 
-## Nature Keeps the Kind, and God Keeps the Single Man
+## Nature Keeps the Kind, and God Keeps the Man Who Is Singled Out
 
 @| בריאת המין וקיומו לעד
 So at the beginning of the formation of the world three kinds of transgressions were contained: the worship of idols, forbidden relations, and the shedding of blood. And so in the secret of circumcision are these three, because from there [the place of circumcision] is the beginning of the making of the kind, and its lasting forever.
@@ -279,9 +279,9 @@ For the natural intention, which is the Work of Creation, is to keep the kind al
 @| להאמין הכתובים כפשוטם
 And the divine intention, which is the Work of the Chariot, is to keep the man who is singled out always, by the uncovering of hidden things. And these, to the many who are the kind, are like the uncovering of nakedness, matters ugly to speak of, and not fit to be heard, like words of lewdness; and they are the root, and what is other than they is secondary. And because of this the many of the kind were obliged to believe the verses as their plain sense has them.
 
-The Work of Creation is the wisdom of nature, and the Work of the Chariot is the wisdom of the divine {{moreh 0.8}}. “The uncovering of nakedness” (גילוי עריות) is the Hebrew name for forbidden relations; here it is the coupling of man and woman, by which people are born. In circumcision blood is shed and nakedness is uncovered {{nefesh 3.3}}. It is done in the place by which nature keeps the kind, and it cuts away a covering and reveals: “the secret of the foreskin (ערלה) is covering, and the secret of uncovering (פריעה) is revealing” {{nefesh 3.3}}. In this way it turns the first intention toward the last.
+The Work of Creation is the wisdom of nature, and the Work of the Chariot is the wisdom of the divine {{moreh 0.8}}. “The uncovering of nakedness” (גילוי עריות) is the Hebrew name for forbidden relations; here it is the coupling of man and woman, by which people are born. In circumcision blood is shed and nakedness is uncovered {{nefesh 3.3}}. It is done in the place by which nature keeps the kind, and it cuts away a covering and reveals: “the secret of the foreskin (ערלה) is covering, and the secret of uncovering (פריעה) is revealing” {{nefesh 3.3}}. In this way it reverses the first intention.
 
-| | The natural intention, the first | The divine intention, the last |
+| | The natural intention, the first | The divine intention, the final |
 |---|---|---|
 | The work | the Work of Creation | the Work of the Chariot |
 | What lasts always | the kind | the man who is singled out |
@@ -329,7 +329,7 @@ And the mercy of a father on his son is very strong: “As a father has mercy on
 
 A cause is that by whose power a thing exists, and an effect is what exists by its power.
 
-![The letters of בנים אתם (you are sons) are the letters of מתנבאים (prophesying)](figures/n04_mitnabim.svg){height=56mm}
+![The letters of בנים אתם (you are sons) are the letters of מתנבאים (prophesying)](figures/n04_mitnabim.svg){height=72mm}
 
 @| גם הם התחלה לכל שם
 But אנכי הייתי ואהיה (I was and I will be) is in the secret of twenty beings (הוויות). And they are “in Israel, statute and judgment” (בישראל חק ומשפט) (Ezra 7:10), “and the LORD at their head” (Micah 2:13); they too are a beginning for every name.
@@ -358,7 +358,7 @@ The sons of God in the book of Job are the angels {{moreh 3.22.8}}, and they too
 And therefore the lasting thing that truly makes the soul last, which is the knowledge of the Name and the grasp of His attributes, which are His traits and His ways and His acts, and the receiving of the secrets of His teachings and of the wonders of His commandments, is called “a name, a son of so many letters.”
 
 @| וענייניהם כאשר הם
-That is, by grasping what is taught by those letters, which are called a name, every student, who is the true son, will learn the lasting truth of the matters of his own being, and the root of the matters of the being of the world, and all their matters as they are.
+That is, by grasping what is taught by those letters, which are called a name, every student who is the true son will learn the lasting truth of the matters of his own being, and the root of the matters of the being of the world, and all their matters as they are.
 
 > … that the thing which was taught was the learning of the matters to which those names point, and not only the pronouncing of the letters, bare of any picture in the mind … {{moreh 1.62.4}}
 

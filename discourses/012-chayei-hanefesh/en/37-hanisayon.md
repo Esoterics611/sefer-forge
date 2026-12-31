@@ -140,7 +140,7 @@ And perhaps the imagination will try him, and he will accept its trial and think
 The words for “formed things” (יצורים) and “pictures” (ציורים) are the same letters. The inclination that is in a man is the picture that is in his thought.
 
 @| ואחד רע לאיש
-And without doubt these are the intellect and the imagination. Both of them are angels, even though this one is a good angel and that one is an angel who is its opposite; this one is an angel, and that one a Satan. And both of them alike are good for the kind, and one is good and one is evil for the single man.
+And without doubt these are the intellect and the imagination. Both of them are angels, even though this one is a good angel and that one is an angel who is its opposite; this one is an angel, and that one a Satan. And both of them alike are good for the kind, and one is good and one is evil for one man by himself.
 
 “Good for the kind”: desire is of the inclination, and the Sages called its power [“an angel who is appointed over desire”]{he="מלאך שהוא ממונה על התאוה" at="moreh 2.6.4"}. Without it no people would be born. Death too is good for the kind, [“for the lasting of coming-to-be, and the going on of existence, as this one comes after that one is gone”]{he="להתמדת ההויה והמשך המציאות בבוא זה אחר סור זה" at="moreh 3.10.4"}.
 
@@ -291,7 +291,7 @@ And he carried the matter on to the end of the premises, to show the great diffe
 | The imagination | The intellect |
 |---|---|
 | bodies and their powers | what the intellect grasps |
-| particulars, the single man | generals, the kind |
+| particulars, one man | generals, the kind |
 | puts together: a man whose head is the head of a horse | separates what is put together into its parts |
 
 @| והאפשר והנמנע

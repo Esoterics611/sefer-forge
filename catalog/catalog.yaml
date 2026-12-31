@@ -531,7 +531,7 @@ works:
       en: 'The Life of the Soul, in Hebrew'
     dir: samples/chayei-hanefesh/
     prefix: he
-    pdf: samples/chayei-hanefesh/chayei-hanefesh.pdf?v=317
+    pdf: samples/chayei-hanefesh/chayei-hanefesh.pdf?v=317b
     pages:
     - he: ['השער (עמ׳ 1)', 'שלושים ושישה הסודות סביב, בשלושת ה"ימים" של המחבר, ובאמצע דבריו: "חיי הנפש באמת הם השכל והמדע והחסד והצדק".']
       en: ['Front page (p. 1)', 'The thirty-six secrets round about, in the author’s three “days”, and in the middle his words: “the life of the soul, in truth, is intellect and knowledge and kindness and righteousness.”']
@@ -587,7 +587,7 @@ works:
       en: The Life of the Soul
     dir: samples/chayei-hanefesh/
     prefix: en
-    pdf: samples/chayei-hanefesh/chayei-hanefesh-en.pdf?v=407
+    pdf: samples/chayei-hanefesh/chayei-hanefesh-en.pdf?v=407b
     ltr: true
     pages:
     - he: ['השער (עמ׳ 1)', 'שלושים ושישה הסודות סביב, בשלושת ה"ימים" של המחבר, ובאמצע דבריו: "חיי הנפש באמת הם השכל והמדע והחסד והצדק".']

@@ -6,9 +6,9 @@ The third secret is known from chapters 9, 45 and 69 in the first part, and also
 ## Nothing Carries God
 
 @nefesh 5.2 עד: חומר לו שישאהו
-The root of the secret of the throne. In the third part too it is hinted at, in the Chariot. And [the root of the secret of the throne] is this: when “throne” is said of One who is not a body and not a power in a body, it cannot be said that it is matter for Him, that would carry Him.
+The root of the secret of the throne. In the third part too it is hinted at, in the Chariot. And it is this: when “throne” is said of One who is not a body and not a power in a body, it cannot be said that it is matter for Him, that would carry Him.
 
-> … not that there is a body upon which God is lifted (may He be exalted far above this!); for it will be made clear to you by proofs that He, blessed be He, is not a body, and how could He have a place, or a dwelling upon a body? … {{moreh 1.9.2}}
+> … not that there is a body upon which God is carried (may He be exalted far above this!); for it will be made clear to you by proofs that He, blessed be He, is not a body, and how could He have a place, or a dwelling upon a body? … {{moreh 1.9.2}}
 
 @| אינו גוף ולא כח בגוף
 For this has already been made clear by many proofs in the *Guide*, and the sages of truth acknowledge it as well; and everyone who translated any of the matters of Scripture acknowledged it; and all the sages of our Torah have received it, without doubt: that God, blessed be He, is not a body and not a power in a body.
@@ -233,7 +233,7 @@ Now Dan is in the north, and the banner of his camp is on the north side; and Re
 
 This is how Israel camped in the wilderness, four banners around the Tent of Meeting (Numbers 2:2-25).
 
-![The four banners, the faces of the living beings, and the camp of the Levites](figures/n05_degalim.svg)
+![The four banners, the faces of the living beings, and the camp of the Levites](figures/n05_degalim.svg){width=74%}
 
 @| צדק ומשפט מכון כסאך
 And the beginning of the Chariot is in the north: “And I looked, and see, a storm wind was coming from the north” (Ezekiel 1:4). And so is judgment, as it is written of judgment where it speaks of the throne, “Righteousness and judgment are the foundation of Your throne” (Psalms 89:15).
