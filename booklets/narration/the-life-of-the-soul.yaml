@@ -13,6 +13,15 @@ title: "The Life of the Soul"
 subtitle: "Read in English"
 series: "Rabbi Abraham Abulafia"
 lang: en
+channel: seferforge        # Ronnie, 2026-12-31: "publish it using my new sefer forge google account"; only on his own words
+about: >
+  “I have seen the main thing forgotten, and the lesser thing remembered.”
+
+
+  From Chayei HaNefesh, The Life of the Soul, by Rabbi Abraham Abulafia, with the words of the Rambam (Maimonides) in the Guide for the Perplexed: what
+  in a man remains, what it lives by, and what never comes apart.
+tags: ["Abraham Abulafia", "Abulafia", "Chayei HaNefesh", "The Life of the Soul", "Maimonides", "Rambam", "Guide for the Perplexed", "Kabbalah", "soul", "Jewish wisdom", "read along"]
+hashtags: "#Abulafia #Kabbalah #Rambam"
 voice: am_michael
 speed: 0.92               # a little under the read-along's 0.95: these are lines to stand in
 gaps: {sentence: 0.55, piece: 1.45, chapter: 3.4, end: 1.8}
