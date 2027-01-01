@@ -7,6 +7,8 @@ The animations of the videos of Kabbalah Redemption: letters that change places,
 - **`data.py`**: the values of the letters, the Names (4, 12, 42, 72) with the verses they come from, `table()`, `exchanged()`. Each asserted against its own count.
 - **`parts.py`**: `Scene` (stars, flame, beam, `morph`: one word becoming another with a letter more or less, gather), `glyphs` (points that draw a word), and two whole pictures that need only their data: `Sums` (phrases of one number) and `Steps` (lights on steps, down or up).
 
+- **`Words`, `Table`** in `parts.py`, and **`again`**: Hebrew words that stand as their English is said (their common letters lit, the same letters flying from one to the other), a table line by line, and a picture of another video told over other words. `scripts/pamphlet-narration.py` makes the first two by itself from a pamphlet; those are not in the index.
+
 ## A new picture
 1. `find` one that does the thing already. The same class with other words is the first choice; a picture is repeated only where the text itself repeats.
 2. In the video's `pictures/` folder, a class over `Scene` (or `Sums`, `Steps`):

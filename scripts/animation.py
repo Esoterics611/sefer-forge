@@ -43,6 +43,9 @@ def pictures():
         d = ROOT / plan["pictures"]
         for m in re.findall(r"^\[picture: ([^\]]*)\]", (ROOT / plan["script"]).read_text(), re.M):
             name, _, shows = [x.strip() for x in m.partition("|")]
+            made = d / f"{slug(name)}.py"
+            if made.exists() and "Written by scripts/pamphlet-narration.py; never by hand" in made.read_text(encoding="utf-8")[:120]:
+                continue                                                        # the letters, sums and tables a pamphlet makes by itself: Words, Sums, Table of parts.py
             p = dict(plan=f.stem, title=plan["title"], name=name, shows=shows, slug=slug(name), file=d / f"{slug(name)}.py", cls="Picture", line=1, parts=[])
             if p["file"].exists():
                 s = re.search(r"^from (\w+) import (\w+) as Picture", p["file"].read_text(), re.M)
