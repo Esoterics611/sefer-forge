@@ -60,6 +60,12 @@ The record is `booklets/narration/youtube.yaml`. All are public, each with its p
 | The Explicit Name (23:46) | public, https://youtu.be/j2mdPpnSPjk |
 | The Life of the Soul: Part Two (43:06) | public, https://youtu.be/OXh_eDIKwyE |
 | The Life of the Soul: Part Three (59:42, to the end of the book) | public, https://youtu.be/QdHi7D2-jYw |
+| The Guide, secret 1: Image and Likeness (29:30) | public, https://youtu.be/71Fi-0fC92U |
+| The Guide, secret 2: The Shared Name “Son” (46:34) | public, https://youtu.be/gK4g_cK1PD4 |
+| The Guide, secret 3: The Throne (62:57) | public, https://youtu.be/0lSsGYnG0gI |
+| The Guide, secret 4: Visiting and Remembering (1:44:31) | public, https://youtu.be/IdHAYcv4SxA |
+
+The four pamphlets of the Guide that are in English are all up (2027-01-01), word for word. Secrets 5 and 6 are in Hebrew only: their English first (`discourses/011-sodot-hamoreh/kuntresim-en/notes/way.md`), then "A pamphlet read word for word" above.
 
 **The Life of the Soul is finished** (Ronnie: "if the Life of the Soul is done, we can rest for now"). Not read in any video: five short chapters, 2, 7, 11, 22 and 23, about 3% of the book; told to Ronnie, who can ask for them.
 

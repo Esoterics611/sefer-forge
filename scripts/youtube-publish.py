@@ -632,7 +632,14 @@ def sync(rec: dict) -> None:
                     r.pop("public", None)
                     if v["status"]["privacyStatus"] == "public":
                         r["public"] = True
-                        h, m, s = (int(x or 0) for x in re.fullmatch(r"P(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?", v["contentDetails"]["duration"]).groups())
+                        d = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", v["contentDetails"].get("duration", ""))
+                        if d:
+                            h, m, s = (int(x or 0) for x in d.groups())
+                        elif (OUT / tag[12:] / "video.mp4").exists():           # YouTube is still at work on it and says P0D: the length of the film itself
+                            n = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(OUT / tag[12:] / "video.mp4")], capture_output=True, text=True, check=True).stdout))
+                            h, m, s = n // 3600, n // 60 % 60, n % 60
+                        else:
+                            continue
                         r["length"] = f"{h}:{m:02}:{s:02}" if h else f"{m}:{s:02}"
     save(rec)
     print("  public: " + (", ".join(n for n, r in rec["uploaded"].items() if r.get("public")) or "none"))
