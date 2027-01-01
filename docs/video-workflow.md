@@ -27,6 +27,8 @@ Ronnie, 2026-12-31: "1 video per each of the English pamphlets on the Guide of t
 2. `LEFT` lines are places where Hebrew stands with no English beside it: `as:` pairs say them (`⟦Hebrew|caption⟧` before the word at which it comes). `gloss:` mends a caption.
 3. The hand pictures: `pictures:` with `at:` / `to:` (words of the pamphlet), a `class:` of `video/hand.py`, or `again: [file, class, {old cue: new cue}, {label: label}]` for one of another video. 900 is a cue that never comes.
 4. `check-listen.py` asks one thing of it: that it is the pamphlet, word for word (`mode: pamphlet`). Then from step 5 of the table above. `videos:` stands on the pamphlet's own doc in the catalog.
+   Then `python scripts/check-word-for-word.py <narration.md> ...`: the same question by another road, which does not trust the script that made the narration. Every line it prints is read. (2027-01-01: three sums of the fourth pamphlet
+   were lost under a hand picture and the voice said "sums 462"; the first check, made of the same script, passed it. It was seen only in the finished film.)
 5. The next pamphlets (secrets 5 and 6 are in Hebrew only as yet) go the same way as soon as their English is there.
 
 ## What went wrong on 2026-12-31, and what holds it now
@@ -40,6 +42,8 @@ Ronnie, 2026-12-31: "1 video per each of the English pamphlets on the Guide of t
 | Two films and a third voice were run at once | none was finished sooner; all came late | One heavy job at a time, the one nearest to YouTube first |
 | Words were still changed after the pictures were drawn; cues broke | redrawing, lookups, three rounds of readers for one film | The text is frozen at step 4. `animation.py still` finds a broken cue in a minute, before the build |
 | Ronnie was told "drawing" for half an hour while the film was ready | had to ask | The files are looked at, not the job's last line; a job that ends in silence is looked at after its time |
+| An evening's uploads used the day's 10,000 units of YouTube; the sixth waited for midnight Pacific (08:00 UTC) | a night | About five films a day. A heavy day is planned so; what is ready waits with `send_later` for 08:04 UTC |
+| A speaker with no color stopped a film after half an hour of drawing | an hour | `faults()` draws three moments of every picture and a line of every speaker before the drawing starts |
 
 Single doubtful words are not a reason to build again (Ronnie: "optimize for speed and execution over getting these three words correct").
 

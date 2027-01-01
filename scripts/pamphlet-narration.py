@@ -166,7 +166,7 @@ class Pamphlet:
                     if not m:
                         self.left.append(f"sum: {y}")
                         continue
-                    rows.append((m[1], (self.c.get("gloss") or {}).get(m[1], m[2]) + (", the same letters" if m[3] else "")))
+                    rows.append((m[1], (m[2] if not re.search(r"\d", m[2]) else (self.c.get("gloss") or {}).get(m[1], m[2])) + (", the same letters" if m[3] else "")))
                 n = int(at.replace(",", ""))
                 out.append(("sums", n, rows))
             elif k == "table":
@@ -246,21 +246,20 @@ def build(conf: Path):
     auto = {}
     while n < len(S):
         s = S[n]
+        if s["k"] == "sums":                                                    # said in any case, also where a hand picture stands over it (2027-01-01: three sums were lost under one, and "sums 462" was said)
+            s["text"], s["k2"] = f"{say_number(s['at']).capitalize()}: {'; '.join(e for _, e in s['t'])}.", "ours"
+        elif s["k"] == "table":
+            s["text"], s["k2"] = " ".join("; ".join(f"{h}: {c}" if h else c for h, c in zip(s["t"][0], r) if c) + "." for r in s["t"][1:]), "ours"
         if s["pic"] or s["k"] in ("chapter",):
             n += 1
             continue
         if s["k"] == "sums":
-            words = "; ".join(e for _, e in s["t"])
             name = "sum " + str(s["at"]) + " " + " ".join(norm(s["t"][0][1])[:4])
             while name in auto:
                 name += " again"
             s["pic"], auto[name] = ("auto", name, f"the letters of {len(s['t'])} phrases are counted, and each comes to {s['at']}"), ("sums", s)
-            s["text"] = f"{say_number(s['at']).capitalize()}: {words}."
-            s["k2"] = "ours"
         elif s["k"] == "table":
             head, rows = s["t"][0], s["t"][1:]
-            s["text"] = " ".join("; ".join(f"{h}: {c}" if h else c for h, c in zip(head, r) if c) + "." for r in rows)
-            s["k2"] = "ours"
             name = "table " + " ".join(norm(" ".join(head))[:7])
             while name in auto:
                 name += " again"
@@ -303,6 +302,9 @@ def build(conf: Path):
         last = (s["i"], k)
     if now:
         out.append("[dark]")
+    for x in out:                                                               # nothing of the script's own is ever said, and no piece is empty
+        if re.match(r"(?:sums|table|quote)\b", x) or not wc(re.sub(r"^[A-Z] [\d.]*: ", "", x)) and x != "[dark]":
+            p.left.append(f"not words of the pamphlet: {x[:60]}")
     words = sum(wc(x) for x in out if not x.startswith(("#", "[")))
     head = f"---\ntitle: {p.c['title']}\nmode: pamphlet      # word for word from {p.c['of']}; written by scripts/pamphlet-narration.py {conf.relative_to(ROOT)}, never by hand\n---\n\n"
     for i, (a, _) in enumerate(p.c.get("as") or []):

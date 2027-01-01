@@ -625,19 +625,23 @@ A sign in His own host: “He has a sign, by which He is set apart from all that
 
 And the name “of hosts” is put together of the two words host and sign.
 
-[picture: the letters of all that was formed in the | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
+[picture: the letters of all that was formed in the | 5 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-S 6.12: And one who understands the secret of the creation of writing will grasp the secret of all that was formed in the world, which all writing contains.
+S 6.12: And one who understands the secret of the creation of writing will grasp the secret of all that was formed in the world, which all writing contains. And it is twice the two hundred and thirty-one gates that are in Sefer Yetzirah, from which we knew in the beginning and the Chariot. For the head of every creature is writing, and also the head of writing is a creature, by the joining of the letters.
+
+[picture: sum 512 all that was formed | the letters of 2 phrases are counted, and each comes to 512]
+
+Five hundred and twelve: all that was formed in the world; all writing.
+
+[picture: sum 462 writing | the letters of 1 phrases are counted, and each comes to 462]
+
+Four hundred and sixty-two: writing.
+
+[picture: sum 1180 in the beginning the | the letters of 2 phrases are counted, and each comes to 1180]
+
+One thousand one hundred and eighty: in the beginning, the Chariot; the head of writing is a creature.
 
 [picture: the gates of the letters | the twenty-two letters stand in a wheel, and a line goes from every one of them to every other: two hundred and thirty-one]
-
-S 6.12: And it is twice the two hundred and thirty-one gates that are in Sefer Yetzirah, from which we knew in the beginning and the Chariot. For the head of every creature is writing, and also the head of writing is a creature, by the joining of the letters.
-
-sums 512: 
-
-sums 462: 
-
-sums 1180: 
 
 Twice the two hundred and thirty-one gates: all the pairs of the letters, forward and back: twice two hundred and thirty-one, four hundred and sixty-two.
 
@@ -1553,7 +1557,7 @@ R 1.36.2: You will not find the language of anger, nor the language of wrath, no
 
 [picture: the letters of too | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-A 6.18: And “too”] is that by which God frightened His people: “I too will do this to you”.
+A 6.18: And “too” is that by which God frightened His people: “I too will do this to you”.
 
 [picture: the letters of too again | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 

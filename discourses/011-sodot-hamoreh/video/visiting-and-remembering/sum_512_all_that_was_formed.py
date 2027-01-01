@@ -6,5 +6,5 @@ from animation.parts import Sums
 
 
 class Picture(Sums):
-    N = 18
-    ROWS = [('חי', 'I live', 'I live', 1)]
+    N = 512
+    ROWS = [('כל יצורי עולם', 'all that was formed in the world', 'all that was formed in the world', 1), ('כל מכתב', 'all writing', 'all writing', 1)]

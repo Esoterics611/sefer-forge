@@ -493,9 +493,9 @@ Forty-two: the sign; may David live; My honor; for … Me.
 
 Twenty-four: My hand.
 
-[picture: sum 18 i live | the letters of 1 phrases are counted, and each comes to 18]
+[picture: sum 18 living | the letters of 1 phrases are counted, and each comes to 18]
 
-Eighteen: I live.
+Eighteen: living.
 
 [picture: the letters of this | 2 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
@@ -681,7 +681,7 @@ Take hold of its tail: he reads this of the powers of man: “our powers are bou
 
 [picture: the letters of in his palm | 1 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
-S 5.9: In Kaf, Vav: for by the letter Vav in in his palm, they are in Kaf, Vav.
+S 5.9: In Kaf, Vav: for by the letter Vav in the word “in his palm” they are in Kaf, Vav.
 
 [picture: the letters of in his palm again | 7 Hebrew word(s) of the line stand as they are named; letters they share are lit]
 
